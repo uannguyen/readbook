@@ -1,615 +1,987 @@
 # Chương 826: Trở về quê
 
-Trong võ quán nhỏ của huyện thành Tiên Du quận Thanh Nguyên bỗng dưng xuất hiện thêm một nhóm khách nhân lớn nhỏ, cấm đêm huyện thành thế mà không có nửa điểm tin tức, chưa từng ghi vào danh sách, huyện nha bên kia nhận được tin tức, sáng sớm liền vội vàng hò hét chạy tới cửa, đòi văn điệp thông quan với võ quán bên này. Chuyện bực này, giao tình giữa huyện lão gia cùng Từ lão ca cho dù tốt, nha dịch cũng không dám nhắm một mắt mở một mắt, xảy ra bất cứ sơ suất gì, nhưng mà phải rơi đầu, một chuỗi lớn, từ huyện lão gia đến thái thú, đi thẳng lên trên, đều sẽ bị truy cứu, có vài người mất đi mũ quan, có người thì mất đi mũ quan., Không khác gì mất đầu. May mà võ quán bên này không làm khó bọn họ, một vị huyện úy trẻ tuổi tự mình dẫn đội, sau khi hắn thấy ba phần quan điệp kiểu dáng khác thường, lập tức một khuỷu tay đánh rơi đầu một viên quan lại nhỏ nha môn bên người, nghiêng người, cẩn thận lật xem, sau khi tất cung tất kính trả lại cho cô gái trẻ tuổi kia, cô gái trước mắt này còn tốt, người giang hồ, hai phần quan điệp còn lại, thế mà đều là Hộ bộ Đại Ly định chế, Lễ bộ ban phát quan điệp Sơn Thủy, như vậy đô úy trẻ tuổi liền trong lòng hiểu rõ, đừng nói là bên người mang theo chín đứa nhỏ, dù là chín mươi đứa, ở huyện Tiên Du quận Thanh Nguyên này, cũng có thể tùy tiện "tiên du".
+Võ quán nhỏ trong huyện thành Tiên Du, quận Thanh Nguyên bỗng có thêm một đoàn khách, cả người lớn lẫn trẻ con. Đám lính giữ thành ban đêm chẳng hay biết gì, sổ sách cũng không có tên. Huyện nha vừa nhận được tin, sáng sớm đã vội phái người tới võ quán kiểm tra văn điệp thông quan.
 
-Trần Bình An hiếm khi rời giường muộn như vậy, mặt trời lên cao mới đi ra khỏi phòng, vừa ra ngoài duỗi lưng một cái, nhìn thấy Bùi Tiền đi cọc sáu bước, khí định thần nhàn, nhóc mập Trình Triêu Lộ cùng hai tiểu cô nương, bên cạnh đi theo tẩu thung, Trình Triêu Lộ đi rất nghiêm túc, Nạp Lan ngọc điệp và Diêu Tiểu Nghiên chỉ là trò đùa, Khương Thượng Chân thì hai tay che tay áo, ngồi xổm trên bậc thang, nhìn nam tử võ quán không biết là xem quyền hay là nhìn nữ tử trẻ tuổi.
+Chuyện này dù huyện lão gia có giao tình tốt đến đâu với Từ lão ca, nha dịch cũng không dám nhắm mắt cho qua. Một khi xảy ra sơ suất, đó là chuyện mất đầu, còn liên lụy cả một chuỗi quan viên, từ huyện lệnh đến thái thú rồi lên nữa, ai cũng bị truy cứu. Có người mất mũ quan; với một số người, mất mũ quan cũng chẳng khác gì mất đầu.
 
-Đêm qua bắt chuyện một phen với người trẻ tuổi tự xưng đã từng đọc sách, không tốn một văn tiền, liền biết được ân oán tình cừu của sư phụ võ phu trẻ tuổi cùng vị tiên tử nào đó trên núi, Khương Thượng Chân nghe mà thổn thức không thôi, liên tục nói không nên.
+May mà võ quán không làm khó. Huyện úy trẻ tuổi đích thân dẫn người tới, vừa thấy ba tấm quan điệp có kiểu dáng khác thường, lập tức huých khuỷu tay, đẩy đầu viên tiểu lại đang ghé bên cạnh sang chỗ khác [?]. Hắn nghiêng người, cẩn thận xem xét, rồi cung kính trả lại cho nữ tử trẻ tuổi trước mặt.
 
-Trần Bình An mới ra cửa đã bị Từ Viễn Hà mang theo hai bầu rượu chặn trở về, nói là lấy rượu giải hồn nhất, trên đời này vật giải rượu nhất, khẳng định vĩnh viễn là chén tiếp theo.
+Quan điệp của nàng còn dễ nói, chỉ là người giang hồ. Hai tấm còn lại lại do Hộ bộ Đại Ly định chế, Lễ bộ ban phát, là quan điệp sơn thủy. Huyện úy trẻ tuổi lập tức hiểu ra: đừng nói bọn họ mang theo chín đứa trẻ, dù chín mươi đứa cũng có thể mặc sức “tiên du” trong huyện Tiên Du, quận Thanh Nguyên này.
 
-Trần Bình An đành chịu, đành phải về phòng cùng Từ Viễn Hà uống rượu từ sáng sớm, phòng có chén rượu, trên bàn còn có mấy quyển sách lật xem không nhiều lắm, xem sách rất mới tinh, sách thánh hiền nho gia, điển tịch đạo gia, bút ký văn nhân, đều có.
+Hiếm khi Trần Bình An ngủ dậy muộn như vậy. Mặt trời đã lên cao hắn mới bước khỏi phòng, duỗi lưng, thấy Bùi Tiền đang ung dung đi bộ thung sáu bước. Nhóc mập Trình Triêu Lộ cùng hai tiểu cô nương đi theo bên cạnh. Trình Triêu Lộ luyện rất nghiêm túc, còn Nạp Lan Ngọc Điệp và Diêu Tiểu Nghiên chỉ coi như trò chơi.
 
-Một gian phòng để lại cho bằng hữu, qua nhiều năm như vậy, được một lão nhân quen đi lại giang hồ thu thập sạch sẽ, chỉnh tề.
+Khương Thượng Chân lồng hai tay trong tay áo, ngồi xổm trên bậc thềm. Hắn nhìn nam tử của võ quán, cũng chẳng biết người nọ đang ngắm quyền hay ngắm nữ tử trẻ tuổi.
 
-Từ Viễn Hà nghe xong chút chuyện sơn thủy của Đồng Diệp châu, hỏi: "Thải Y quốc Yên Chi quốc, Thẩm Thành Hoàng bên kia, sau khi đi ngang qua có từng vào thành kính hương hay không?"
+Đêm qua, chỉ cần trò chuyện với người trẻ tuổi tự xưng từng đọc sách kia, không mất một đồng, Khương Thượng Chân đã nghe hết chuyện ân oán tình thù giữa sư phụ võ phu trẻ tuổi ấy và một vị tiên tử trên núi. Hắn nghe mà thổn thức, liên tục nói không nên như vậy.
 
-Lão nhân đã hy vọng người trẻ tuổi không quên những lễ nghi giang hồ này, sẽ cảm thấy vui mừng, lại nghĩ nhỡ đâu người trẻ tuổi không cẩn thận quên, mình sẽ có cơ hội nhắc tới vài câu.
+Trần Bình An vừa ra cửa đã bị Từ Viễn Hà cầm hai bầu rượu chặn trở vào. Lão bảo rượu giải rượu tốt nhất, thứ giải rượu hiệu nghiệm nhất trên đời vĩnh viễn là chén tiếp theo.
 
-Trần Bình An nhẹ nhàng nhấp một ngụm rượu, buông chén rượu xuống, nói: "Đương nhiên không quên."
+Trần Bình An đành quay lại phòng, uống rượu buổi sáng với lão. Trong phòng sẵn chén, trên bàn còn đặt mấy quyển sách ít được giở nên trông rất mới. Sách thánh hiền Nho gia, điển tịch Đạo gia, bút ký văn nhân, loại nào cũng có.
 
-Từ Viễn Hà gật gật đầu, giống như thật sự không có gì muốn nói, liền bắt đầu yên lặng uống rượu.
+Một gian phòng dành cho bằng hữu, qua ngần ấy năm vẫn được lão nhân vốn quen hành tẩu giang hồ giữ gìn sạch sẽ, ngăn nắp.
 
-Trần Bình An hỏi: "Thực không đi xem cùng ta tới Lạc Phách Sơn?"
+Nghe vài chuyện sơn thủy ở Đồng Diệp Châu, Từ Viễn Hà hỏi:
 
-Từ Viễn Hà cười lắc đầu, "Không đi, lát nữa ngươi và ngọn núi cùng nhau đến thăm ta, đi giang hồ, làm đại ca, phải có mặt mũi."
+- Lúc đi qua Thải Y quốc, Yên Chi quốc, bên Thẩm Thành Hoàng ấy, ngươi có vào thành kính hương không?
 
-Nói thì nói như thế, nhưng trên thực tế lão nhân lại rất tức giận, chờ hai bằng hữu còn rất trẻ đến tìm mình uống rượu.
+Lão mong người trẻ tuổi vẫn nhớ những lễ nghĩa giang hồ này, như vậy lão sẽ vui. Nhưng lỡ hắn vô tình quên, mình cũng có dịp nhắc nhở mấy câu.
 
-Trần Bình An không khuyên nhiều nữa.
+Trần Bình An nhấp một ngụm rượu, đặt chén xuống:
 
-Từ Viễn Hà nhắc nhở: "Lần này ngươi về quê nhà, khẳng định sẽ rất bận rộn, cho nên không cần sốt ruột kéo ngọn núi cùng nhau uống rượu, các ngươi đều bận trước. Tranh thủ mười mấy hai mươi năm này, ba người chúng ta lại uống hai bữa rượu. Bằng không mỗi lần đều là hai người uống rượu, mắt lớn trừng mắt nhỏ, bớt chút tư vị, rốt cuộc chi bằng ba người gom một đống. Nói rồi, lần sau uống rượu, ta một đánh hai người các ngươi."
+- Đương nhiên không quên.
 
-Trần Bình An trêu chọc nói: "Một đánh hai? Phàm là có một đĩa nhỏ đồ ăn rượu, đều không nói nên lời như vậy."
+Từ Viễn Hà gật đầu, dường như thật sự hết chuyện để nói, chỉ yên lặng uống rượu.
 
-Từ Viễn Hà liếc mắt nhìn thanh trường kiếm treo trên vách tường Trần Bình An treo, không khỏi nhớ tới một câu mười năm không gặp lão tiên ông, long xà bay trên vách đá. Chỉ có điều từ ngữ tốt nhưng không hợp với tình hình. Từ Viễn Hà thu hồi tầm mắt, nói đùa: "Ngươi cũng biết, cuộc đời ta ngưỡng mộ Tô Tử Từ Thiên nhất. Sau này nếu ngươi có cơ hội nhìn thấy lão thần tiên Tô Tử hắn, nhớ rõ nhất định phải giúp ta nói một câu, một quyển Tô Tử Từ mang theo bên người nhiều năm, tiết kiệm rất nhiều tiền cho du hiệp giang hồ tên là Từ Viễn Hà."
+Trần Bình An hỏi:
 
-Trần Bình An cười gật đầu nói: "Không thành vấn đề, về sau nếu thật sự gặp vị Tô Tử kia, ta còn muốn bình luận mấy thiên vè của Từ đại ca, cầu lão nhân gia ông ấy dễ nói chuyện, nếu vị tiền bối kia dễ nói chuyện, ta sẽ mặt dày mày dạn xin mời hắn giúp ngươi viết thứ tự của sơn thủy du ký kia, nhưng mà trên bàn rượu nói chuyện, trước tiên là trước tiên đem da trâu thổi ra ngoài, thật sự không coi là thật, phải xem rượu của Từ đại ca sâu cạn."
+- Thật sự không theo ta đến Lạc Phách sơn xem thử sao?
 
-Từ Viễn Hà quơ quơ bầu rượu trong tay, không còn lại bao nhiêu, liền đưa tay phủ lên chén rượu trên bàn, cười hỏi: "Quy củ cũ?"
+Từ Viễn Hà cười lắc đầu:
 
-Trần Bình An cười gật đầu, "Trước để sau vậy."
+- Không đi. Sau này ngươi với Sơn Phong cùng tới thăm ta. Đi giang hồ, làm đại ca phải có chút thể diện chứ.
 
-Từ Viễn Hà trầm mặc một lát, thấy Trần Bình An kia thủy chung không có động tĩnh, nghi hoặc nói: "Tiểu tử ngươi còn không động thân lên đường?"
+Miệng nói vậy, thật ra lão chỉ muốn giữ một hơi tinh thần, chờ hai bằng hữu còn trẻ ấy tới tìm mình uống rượu [?].
 
-Thật vất vả từ Kiếm Khí Trường Thành quay về Hạo Nhiên Thiên Hạ, đã bao nhiêu năm rồi không trở về Lạc Phách Sơn, tiểu tử này khẳng định sốt ruột lên đường. Tựa như Trần Bình An mới nói, trên bàn rượu trước tiên thổi bay da trâu, bữa rượu đêm qua, Trần Bình An uống say đến rối tinh rối mù, giọng nói không nhỏ, chỉ là tửu phẩm thật sự không tệ, chẳng những không phát tửu điên, ngược lại thần thái sáng láng, so với người chưa uống rượu còn ánh mắt sáng ngời hơn, người trẻ tuổi nói một ít chuyện khiến Từ Viễn Hà rất kinh tâm động phách lại rất... tâm thần hướng tới, ngay từ đầu Từ Viễn Hà cũng lầm tưởng tiểu tử này thật sự là ngàn chén không say, sau đó một cái không hề có dấu hiệu, phịch một tiếng, đầu đập bàn, say đến bất tỉnh nhân sự, tiếng ngáy như sấm.
+Trần Bình An không khuyên nữa.
 
-Trần Bình An sửng sốt một chút, cười mắng: "Con mẹ nó ta không thể ở lại nơi này thêm mấy ngày? Chẳng lẽ võ quán đã nghèo đói không chịu nổi rồi? Rượu ngon không đủ, nước trà luôn có mà."
+Từ Viễn Hà dặn:
 
-Lúc còn trẻ, luôn nghĩ đến sau này uống rượu, nhất định phải uống rượu ngon, rượu đắt nhất, nhưng thật ra rượu gì đó lên bàn, đều có thể uống. Năm tháng không tha người, đợi đến lúc mua được bất kỳ rượu nào, ngược lại bắt đầu uống nhiều trà, cho dù uống rượu cũng rất ít cùng người uống sảng khoái.
+- Lần này về quê, chắc chắn ngươi có nhiều việc phải lo. Không cần vội kéo Sơn Phong tới uống rượu, cứ làm việc của các ngươi trước. Tranh thủ trong mười mấy, hai mươi năm tới, ba chúng ta lại uống với nhau vài bữa. Lần nào cũng chỉ có hai người, mắt lớn trừng mắt nhỏ, vẫn thiếu chút tư vị, chẳng bằng ba người tụ họp. Nói trước, lần tới ta chấp cả hai ngươi.
 
-Từ Viễn Hà cười to nói: "Dễ nói!"
+Trần Bình An trêu:
 
-Vài ngày kế tiếp, Từ Viễn Hà mang theo bọn Trần Bình An đi dạo huyện Tiên Du, tiên gia môn phái trong núi sâu ngoài thành kia, cũng du lịch một chuyến, chủ yếu vẫn là nam nhân tên là Chu Phì kia, không biết thế nào tương đương hợp với một vị đệ tử thân truyền của Từ Viễn Hà, tên là Quách Thuần Hi, cũng chính là bị một vị thanh mai trúc mã thương thấu tim, ba mươi mấy người, vẫn là kẻ độc thân, suốt ngày hận không thể ngâm mình ở trong vại rượu, bằng không Quách Thuần Hi sẽ là một người có tiền đồ nhất trong đích truyền của Từ Viễn Hà..., Đời này là có hy vọng chen thân võ phu ngũ cảnh, ở một tiểu quốc giang hồ, cũng coi như một vị thái đấu võ lâm đủ để khai sơn lập phái. Chu Phì lén tìm được Từ Viễn Hà, nói hắn là có chút tình hương khói trên núi, tính dẫn theo Quách huynh đệ rời nhà giải sầu một chuyến, hắn biết chút tướng thuật, cảm thấy Quách Thuần Hi vừa nhìn là biết tướng mạo người trên núi, kiếm ăn ở võ quán, ban ngày tập võ lấy lệ, buổi tối mộng du, khuất tài ở trong vại rượu. Từ Viễn Hà tin được bằng hữu của Trần Bình An, nên không ngăn cản việc này, để Chu Phì cứ việc mang đi Quách Thuần Hi.
+- Một chấp hai? Phàm có thêm một đĩa đồ nhắm, huynh cũng chẳng nói được câu ấy.
 
-Tiên gia trên núi kia tên là Thanh Chi phái, tổ sư khai sơn, là lão tiên sư Quan Hải cảnh, nghe nói còn có một cung phụng thủ tịch Long Môn cảnh, mà nữ tử Quách Thuần Hi tâm tâm niệm niệm niệm kia, hôm nay chẳng những là đích truyền tổ sư đường của Thanh Chi phái, còn là một trong những ứng cử viên dự khuyết cho sơn chủ đời tiếp theo. Chưởng môn tiên sư phái Thanh Chi, thật ra rõ ràng nhất công phu sâu cạn của lão quan chủ huyện Tiên Du Từ Viễn Hà, bởi vì Từ Viễn Hà năm xưa vì đệ tử Quách Thuần Hi, treo một thanh pháp đao, lên núi giảng qua một phen đạo lý, chưởng môn phái Thanh Chi phái cũng coi như phân rõ phải trái, không thật sự là đánh uyên ương như thế nào, chẳng qua cuối cùng lòng cô gái kia không ở dưới núi, hữu duyên vô phận với Quách Thuần Hi, Từ Viễn Hà làm sư phụ, còn náo loạn cả trong ngoài không phải người.
+Từ Viễn Hà liếc thanh trường kiếm Trần Bình An treo trên vách, bất giác nhớ tới câu “Mười năm chẳng gặp lão tiên ông, rồng rắn bay trên vách”. Câu hay, chỉ tiếc chẳng hợp cảnh. Lão thu mắt về, đùa:
 
-Trần Bình An không mang theo Bùi Tiền, để cho nó ở lại võ quán nhìn những đứa nhỏ này. Chỉ có Bạch Huyền hai tay chắp sau lưng, cùng nhau lên núi bái phỏng phái Thanh Chi với bọn họ, đứa nhỏ đi theo bên cạnh Từ Viễn Hà, học Tào sư phụ, mở miệng là Từ đại ca, Từ Viễn Hà biết bọn họ đều là đứa nhỏ đến từ Kiếm Khí Trường Thành, cho nên đặc biệt dễ nói chuyện, mở miệng một câu Bạch lão đệ, khiến ấn tượng của Bạch Huyền đối với Từ Viễn Hà đặc biệt tốt, lén ước định với Từ đại ca, về sau hắn chính là khách khanh ký danh của võ quán, về sau có người đập phá quán, truyền tin Lạc Phách sơn, luận cãi nhau, luận quyền cước, luận kiếm thuật, tiểu gia đều là một tay hảo thủ.
+- Ngươi cũng biết, đời này ta ngưỡng mộ từ của Tô Tử nhất. Sau này có dịp gặp vị lão thần tiên ấy, nhớ nói giúp một câu: một quyển từ Tô Tử mang bên mình bao năm đã tiết kiệm không biết bao nhiêu tiền cho du hiệp giang hồ tên Từ Viễn Hà này.
 
-Khương Thượng Chân yên lặng ghi nhớ Bạch Huyền gọi Từ đại ca mấy lần, Từ Viễn Hà trả lời Bạch lão đệ vài câu, bản thân quay đầu lại tranh công với đại sư tỷ không phải sao?
+Trần Bình An cười gật đầu:
 
-Về phần Quách Thuần Hi tóc tai bù xù, mặt đầy râu ria kia, khó hiểu, trên người mặc bộ quần áo mới Chu Phì tặng cho hắn, thanh địa tử, chức sơn thủy vân văn, nghe nói là công nghệ dệt tơ tằm gì đó, dù sao Quách Thuần Hi cũng nghe không hiểu, nhẹ nhàng, mặc không khác gì mặc, khiến Quách Thuần Hi mười phần không quen. Chỉ là trên chân còn mang một đôi giày da đệ tử hỗ trợ may vá, tay áo không ngắn, lại không dám tùy tiện xắn tay áo lên, sợ hỏng rồi, khiến cho hai tay hán tử cũng không biết để vào đâu, tựa như một vị phụ nhân già cỗi, thoa đầy son phấn, cười một cái, hoặc là ngẩng đầu, liền lộ ra vẻ sợ hãi, khiến người bên ngoài nhìn thấy mà phải nhịn cười.
+- Không thành vấn đề. Nếu thật sự gặp Tô Tử, ta còn muốn đem mấy bài vè của Từ đại ca ra nhờ lão nhân gia bình phẩm. Nếu tiền bối dễ nói chuyện, ta sẽ mặt dày xin người viết lời tựa cho quyển sơn thủy du ký của huynh. Có điều đây là chuyện trên bàn rượu, cứ khoác lác trước đã, có thành thật hay không còn phải xem rượu của Từ đại ca đậm nhạt thế nào.
 
-Từ Viễn Hà đương nhiên hiểu được đó là một chiếc pháp bào trên núi, chỉ là phẩm trật cao thấp, nhìn không ra, tụ âm thành tuyến hỏi Trần Bình An, Trần Bình An đáp: "Là pháp bào xuất từ Vân Quật Phúc Địa mười tám cảnh chi một khắc sắc phường, tiên nữ ươm tơ, x**n th** Vân Văn, rất nổi tiếng ở trên núi Đồng Diệp Châu, cái này cũng là lấy từ trong tay Chu Phì, cho nên như thế nào cũng nên có pháp bảo phẩm trật chứ. Thi triển tiên gia Chướng Nhãn pháp cho Chu Phì, lại đè xuống thần thông "Bẻ tơ" thông kinh đoạn pháp bào độc hữu, bằng không Quách Thuần Hi mặc không nổi. Một khi Chu Phì rút đi thuật pháp, Thanh Chi phái lúc này sơn thủy linh khí, nếu là tổ sư đường trận pháp ngăn không được, lập tức sẽ ít đi một nửa, linh khí bị pháp bào rút ra, dung nhập vào trong những đường kinh tuyến đó."
+Từ Viễn Hà lắc bầu rượu, thấy chẳng còn bao nhiêu, liền úp tay che chén trên bàn, cười hỏi:
 
-Từ Viễn Hà càng thêm tò mò, "Bằng hữu này của ngươi muốn làm gì?"
+- Quy củ cũ?
 
-Nghe pháp bào này, nếu là cho Luyện Khí Sĩ mặc lên người, bản thân chính là một món trọng bảo công phạt?
+Trần Bình An cười gật đầu:
 
-Trần Bình An cười đưa ra chân tướng, "Chu Phì làm việc, tùy tâm sở dục, thường xuyên ăn no rỗi việc, chúng ta quen rồi là được."
+- Cứ để dành lại trước.
 
-Từ Viễn Hà nói: "Kẻ Thuần Hi này, chính là võ phu thuần túy cảnh giới không cao, ở trong mắt những kẻ này các ngươi, không coi là thiên tài tập võ gì cả, hắn không tiếp được phần cơ duyên trên núi này nhỉ?"
+Từ Viễn Hà im lặng một lát, thấy hắn vẫn không nhúc nhích, nghi hoặc:
 
-Trần Bình An nói: "Từ đại ca ngươi yên tâm đi, Chu Phì làm việc rất có chừng mực."
+- Tiểu tử ngươi còn chưa lên đường?
 
-Tựa như đứa nhỏ năm đó được Bắc Câu Lô Châu cứu, sau khi được Khương Thượng Chân đưa đến Thư Giản Hồ Chân Cảnh tông, đặt tên trên gia phả Ngọc Khuê Tông là Chu Thải Chân. Đại khái là Chu Phì Chu, Trử Thải Thải, Khương Thượng Chân thật sự.
+Khó khăn lắm mới từ Kiếm Khí Trường Thành trở về Hạo Nhiên Thiên Hạ, lại xa Lạc Phách sơn bao nhiêu năm, hẳn hắn sốt ruột trở về lắm. Cũng như Trần Bình An vừa nói, trên bàn rượu cứ khoác lác trước đã. Đêm qua hắn say bí tỉ, giọng không nhỏ, nhưng tửu phẩm thật sự tốt. Hắn chẳng làm loạn, ngược lại tinh thần sáng láng, ánh mắt còn sáng hơn lúc chưa uống, kể những chuyện khiến Từ Viễn Hà vừa kinh tâm động phách vừa... lòng đầy hướng tới.
 
-Sau đó hai đời tông chủ kiếm tiên Vi Tránh, tiên nhân Lưu lão thành, đến Ngọc Phác Lưu Chí Mậu, Nguyên Anh Lý Phù Huề, lại đến Kim Đan kiếm tu Tùy Hữu Biên, đều rất chiếu cố đứa nhỏ này. Toàn bộ quy củ nghiêm ngặt, thư giản hồ cung Liễu đảo thiên tài xuất hiện lớp lớp, nhiều năm qua như vậy, Chu Thải Chân tư chất tu đạo có thể nói không đáng nhắc tới, lại hoàn toàn xứng đáng là sủng nhi. Chẳng qua tiểu cô nương tính tình tương đối nhu thuận, đến nay còn chưa từng rời khỏi Thư Giản hồ, trái lại thường xuyên đi tìm Điền Hồ quân cùng một vị nữ tử trông cửa đảo Thanh Hạp tâm sự.
+Ban đầu lão còn tưởng tiểu tử này thật sự ngàn chén không say. Ai ngờ không một dấu hiệu báo trước, đầu hắn bỗng đập “bịch” xuống bàn, say bất tỉnh, ngáy như sấm.
 
-Điều này khiến cho một đứa nhỏ vốn không có chút tư chất tu đạo, lại được truyền tiên quyết cho từ đường Khương thị, đạo pháp đích truyền Chân cảnh tông, một đống tiền thần tiên, phúc duyên trên núi tích lũy ra Động Phủ cảnh. Sau khi Trần Bình An biết được, nói một tiếng cảm ơn từ đáy lòng với Khương Thượng Chân, Khương Thượng Chân trả lời câu đừng mắng chửi người. Khiến Trần Bình An lòng mang áy náy, nói đến tổ sư đường Kỳ Sắc phong, lần sau nghị sự..., Vị sơn chủ này của mình, ở trên chuyện thủ tịch cung phụng kia, nếu có gợn sóng, mình nhất định sẽ lực bài chúng nghị. Khương Thượng Chân lúc ấy nhìn sơn chủ ánh mắt đặc biệt chân thành, lại nghĩ đến cái gọi là thứ tịch cung phụng lúc trước của Bùi Tiền, cùng với sơn chủ đại nhân vội vã trở về Lạc Phách Sơn một chuyến, không biết sao nhớ tới một câu "chuyện tốt không sợ mài nhiều", chỉ là nghĩ đến một câu tiền nhỏ có thể sai khiến quỷ xay cối xay, tiền lớn có thể khiến ma đẩy, Khương Thượng Chân liền lập tức yên tâm vài phần.
+Trần Bình An ngẩn ra rồi cười mắng:
 
-Vì sao họ Chu, ở trên núi lại có chú ý, Khương Thượng Chân dùng tên giả là "Chu Phì", hơn nữa còn dùng cái tên này để làm cung phụng, nhét vào gia phả sơn thủy ở Ly Sắc phong, như vậy có nghĩa là Chu Phì không còn dùng tên giả, đứa bé kia theo họ Khương Thượng Chân mà không phải họ Trần, chẳng khác nào Khương Thượng Chân thay thế Trần Bình An, nhận được tất cả nhân quả.
+- Con mẹ nó, ta không thể ở thêm vài ngày sao? Chẳng lẽ võ quán nghèo đến mức ấy rồi? Không đủ rượu ngon thì nước trà chắc vẫn có chứ.
 
-Đoàn người được hưởng ánh sáng của Từ Viễn Hà, bên phía sơn môn phái Thanh Chi chẳng những thông hành không trở ngại, người gác cổng còn truyền tin cho Tổ Sư Đường, nói là Từ lão quán chủ đã đến bái phỏng.
+Lúc trẻ luôn nghĩ sau này phải uống rượu ngon, rượu đắt nhất, nhưng thật ra trên bàn có rượu gì cũng uống được. Năm tháng chẳng tha người, tới khi mua nổi bất kỳ thứ rượu nào, người ta lại bắt đầu uống trà nhiều hơn. Dù uống rượu, cũng hiếm khi cùng ai uống cho thật sảng khoái.
 
-Người họ hàng xa không bằng láng giềng gần, phái Thanh Chi và Từ Viễn Hà quan hệ cũng không tệ lắm, một vị võ phu lục cảnh thích đi xa lúc tuổi còn trẻ, dù sao không thể khinh thường. Chẳng qua theo Từ Viễn Hà tuổi càng lúc càng lớn, vốn là một ít tin tức nho nhỏ, phân lượng cũng càng lúc càng nhẹ, cho nên sau khi bên tổ sư đường nhận được truyền tin, cũng chưa quấy rầy chưởng môn Tọa Vong Thanh Tu, chỉ là một vị đệ tử đích truyền lộ diện, tu sĩ Động Phủ cảnh, trung ngũ cảnh, sáu mươi tuổi, cũng là một trong những thiên tài tu đạo sơn chủ dự khuyết, thân truyền chưởng môn, tên là Thái Tiên, hôm nay là hắn phụ trách tiếp đãi đoàn người lấy Từ Viễn Hà làm đầu.
+Từ Viễn Hà cười lớn:
 
-Nếu trên đường lên núi, Từ Viễn Hà kia là tư thế cung kính bồi mạt tọa, như vậy chưởng môn phái Thanh Chi khẳng định sẽ "xuất quan đoạn tu hành". Nhưng nếu Từ lão vũ phu dẫn đầu, những người còn lại đều là đi theo lên núi, nhưng không có phần đãi ngộ này.
+- Dễ nói!
 
-Thái Tiên đứng ở trên bậc thang trên đỉnh núi, cung nghênh khách quý.
+Mấy ngày sau, lão dẫn bọn Trần Bình An dạo huyện Tiên Du, còn tới thăm một môn phái tiên gia trong núi sâu ngoài thành. Chủ yếu là nam tử tên Chu Phì kia chẳng hiểu sao rất hợp ý một đệ tử thân truyền của lão, Quách Thuần Hi.
 
-Từ Viễn Hà xa xa ôm quyền: "Gặp qua Thái tiên sư."
+Hán tử ấy bị thanh mai trúc mã làm tổn thương đến tận đáy lòng, hơn ba mươi tuổi vẫn độc thân, cả ngày chỉ hận không thể ngâm mình trong vại rượu. Nếu không, hắn vốn là một trong những đệ tử có tiền đồ nhất của Từ Viễn Hà. Đời này có hy vọng trở thành võ phu ngũ cảnh, trong giang hồ một nước nhỏ cũng đủ làm bậc thái đấu khai sơn lập phái.
 
-Thái Tiên mặt mang ý cười, chắp tay hoàn lễ: "Từ quán chủ."
+Chu Phì lén tìm Từ Viễn Hà, nói mình có chút hương hỏa tình trên núi, muốn dẫn Quách huynh đệ ra ngoài giải sầu. Hắn còn biết chút tướng thuật, vừa nhìn đã thấy Quách Thuần Hi có tướng người tu hành. Cứ ở võ quán kiếm cơm, ban ngày qua loa luyện võ, ban đêm mộng du, chôn tài trong vại rượu thì thật đáng tiếc.
 
-Thái Tiên kỳ thật vẫn luôn quan sát đám người bên cạnh Từ Viễn Hà, về phần Quách Thuần Hi thay một bộ trang phục sáng sủa, thoáng nhìn qua, không cần nhìn nhiều, áo gấm tục tử, cũng đừng lên núi.
+Từ Viễn Hà tin bằng hữu của Trần Bình An nên không ngăn cản, để Chu Phì cứ việc dẫn Quách Thuần Hi đi.
 
-Bên cạnh Quách Thuần Hi là một nam tử anh tuấn đôi mắt hẹp dài, một thân trường bào màu tím, chất liệu tơ lụa, giống như là đệ tử xuất thân thế gia vọng tộc.
+Môn phái trên núi ấy tên Thanh Chi phái. Tổ sư khai sơn là một lão tiên sư Quan Hải cảnh, nghe nói còn có thủ tịch cung phụng Long Môn cảnh. Nữ tử Quách Thuần Hi ngày nhớ đêm mong nay chẳng những là đích truyền tổ sư đường, còn là một trong những người được chọn cho ngôi vị sơn chủ đời sau.
 
-Còn có nam tử nho nhã mặc áo dài màu xanh, nụ cười ấm áp, lúc trước ở lúc Từ Viễn Hà ôm quyền, nam tử ôm quyền, lại chưa mở miệng nói chuyện.
+Chưởng môn Thanh Chi phái thật ra biết rõ nhất công phu của lão quán chủ huyện Tiên Du. Năm xưa, vì đệ tử Quách Thuần Hi, Từ Viễn Hà từng đeo một thanh pháp đao lên núi giảng đạo lý. Chưởng môn cũng phân rõ phải trái, không thật sự chia loan rẽ thúy. Chỉ tiếc cuối cùng lòng nữ tử đã chẳng còn ở dưới núi, nàng và Quách Thuần Hi hữu duyên vô phận. Từ Viễn Hà làm sư phụ, thành ra trong ngoài đều khó xử.
 
-Còn có một đứa nhỏ mắt cũng không phải mọc ở ót mà là bạch y sinh trưởng ở trên trời, hai tay chắp sau lưng, Từ Viễn Hà ôm quyền, không có động tĩnh, đợi cho nam tử áo sam xanh ôm quyền, đứa nhỏ mới không tình nguyện ôm quyền theo.
+Trần Bình An không mang Bùi Tiền theo, để nàng ở lại võ quán trông đám trẻ. Chỉ có Bạch Huyền chắp hai tay sau lưng theo bọn họ bái phỏng Thanh Chi phái. Nó đi bên Từ Viễn Hà, học Tào sư phụ gọi lão từng tiếng Từ đại ca.
 
-Đến đỉnh núi, một mảng lớn phủ đệ tiên gia phong thuỷ tinh chuẩn, mây khói lượn lờ, tiên khí mờ mịt, Trần Bình An nhìn quanh bốn phía, Khương Thượng Chân cười lấy tiếng lòng nói: "Sao, giấu diếm huyền cơ?"
+Từ Viễn Hà biết chúng đều tới từ Kiếm Khí Trường Thành, thành thử đặc biệt dễ nói chuyện, cũng gọi nó từng tiếng Bạch lão đệ. Bạch Huyền vì vậy rất có thiện cảm với lão. Nó còn lén ước định, từ nay mình là khách khanh ký danh của võ quán. Sau này có ai tới đập quán, cứ truyền tin tới Lạc Phách sơn. Cãi nhau, quyền cước hay kiếm thuật, tiểu gia đều là hảo thủ.
 
-Trần Bình An đáp: "Không có. Chỉ là một khi bị rắn cắn mười năm sợ dây thừng, lo lắng cất giấu cao nhân thế ngoại cùng loại kiếm thuật như Bùi Sàm."
+Khương Thượng Chân lặng lẽ đếm Bạch Huyền gọi mấy tiếng Từ đại ca, Từ Viễn Hà đáp mấy tiếng Bạch lão đệ. Quay về chẳng phải đã có chuyện để tranh công với đại sư tỷ rồi sao?
 
-Khương Thượng Chân bất đắc dĩ nói: "Đi đâu thế."
+Quách Thuần Hi tóc tai bù xù, râu ria đầy mặt, chẳng hiểu sao lại mặc bộ áo mới Chu Phì tặng. Áo nền xanh, dệt vân mây sơn thủy, nghe nói dùng một loại kỹ nghệ dệt lụa nào đó. Hắn nghe chẳng hiểu, chỉ thấy áo nhẹ bẫng, mặc mà như không, hết sức không quen.
 
-Trần Bình An cười nói: "Khương lão tông chủ không phải đứng ở chỗ này sao?"
+Chân hắn vẫn mang đôi giày da được đệ tử vá hộ. Tay áo hơi dài, hắn lại không dám xắn lên vì sợ làm hỏng, hai tay cũng chẳng biết để đâu. Cứ như một phụ nhân đã già thoa đầy son phấn, vừa cười hay ngẩng mặt đã lộ vẻ khiếp đảm, khiến người ngoài trông thấy phải cố nhịn cười.
 
-Khương Thượng Chân xoa xoa cằm: "Có lý."
+Từ Viễn Hà đương nhiên biết đó là pháp bào trên núi, chỉ không nhìn ra phẩm trật. Lão tụ âm thành tuyến hỏi, Trần Bình An đáp:
 
-Trên núi Thanh Chi phái, hôm nay thậm chí có một trận trăng trong nước trong gương, là một trận cờ trong đình của hai vị tiên tử, nhưng khoảng cách không gần, ở chỗ vách núi, cách mấy dặm đường núi.
+- Pháp bào do Khắc Ty phường [?], một trong mười tám thắng cảnh Vân Quật phúc địa, làm ra. Tiên nữ ươm tơ, dệt thêu vân mây, rất nổi tiếng trên núi Đồng Diệp Châu. Lại lấy từ tay Chu Phì, thế nào cũng phải có phẩm trật pháp bảo. Hắn đã dùng chướng nhãn pháp, đồng thời áp chế thần thông “bẻ tơ”, thông kinh đoạn vĩ riêng của pháp bào [?], nếu không Quách Thuần Hi chẳng mặc nổi. Một khi Chu Phì thu thuật, nếu trận pháp tổ sư đường Thanh Chi phái không ngăn nổi, linh khí sơn thủy nơi đây lập tức mất đi một nửa, bị pháp bào hút vào những đường kinh tuyến ấy.
 
-Thái Tiên vốn định pha một ấm trà sơn, là có thể tiễn khách xuống núi, chỉ liếc mắt nhìn Quách Thuần Hi kia, rồi thay đổi chủ ý, mời đoàn người đi đài ngắm cảnh sườn núi kia làm khách, chỉ là nói một phen quy củ sơn thủy, nhớ không thể xâm nhập vào trong "mầm mắt kính hoa thủy nguyệt" kia, Thái Tiên nói cẩn thận, nói tốt nhất cách đình nghỉ mát ít nhất chín mươi bước. Đoàn người cứ theo quy củ, dọc theo một con đường mòn trong rừng, tầm nhìn sáng sủa trở nên sáng sủa thì dừng bước, xa xa nhìn thấy đình nghỉ mát nhỏ có mái hiên cong cong, treo tấm biển "Ngôi Sao".
+Từ Viễn Hà càng tò mò:
 
-Có đình nhưỡng, nguy cơ cao tai, cao tai đình, Trần Bình An cảm thấy cái tên này không tệ.
+- Bằng hữu ngươi định làm gì vậy?
 
-Loại chuyện đặt tên này, vô luận là tên tông môn bang phái, hay là phi kiếm đặt tên, núi non sông ngòi khắc, về sau người chính là chịu thiệt, đạo lý cùng làm thơ viết từ là không khác biệt lắm.
+Nghe thế, nếu pháp bào được tu sĩ mặc lên, bản thân nó chẳng phải một món trọng bảo công phạt sao?
 
-Trần Bình An nhịn không được tiếng lòng hỏi: "Hạo Nhiên Thiên Hạ, đặt tên là đình Cao Tai Đình, nơi khác có hay không?"
+Trần Bình An cười nói rõ:
 
-Khương Thượng Chân cười nói: "Không có một trăm, cũng nên có mấy chục người."
+- Chu Phì làm việc tùy tâm, thường xuyên ăn no rỗi việc. Quen là được.
 
-Trần Bình An gật gật đầu, vậy ta sẽ không khách khí.
+Từ Viễn Hà nói:
 
-Dù sao bên Kỳ Sắc phong đã có một tòa Sơn Thủy đình, không thiếu một tòa Cao Tai đình.
+- Thuần Hi chỉ là võ phu thuần túy cảnh giới không cao, trong mắt các ngươi chẳng tính là thiên tài luyện võ. Nó có gánh nổi phần cơ duyên trên núi này không?
 
-Trần Bình An nhìn Quách Thuần Hi, hán tử trung niên vẻ mặt hoảng hốt, trừng to mắt, kinh ngạc nhìn một cô gái trẻ tuổi chơi cờ trong đình nghỉ mát.
+- Từ đại ca yên tâm, Chu Phì làm việc có chừng mực.
 
-Trần Bình An thu hồi tầm mắt, một lần nữa nhìn phía đình nghỉ mát kia, thật ra hắn có chút kinh ngạc, bởi vì tiên tử trên núi trong đình nghỉ mát cùng nữ tu phái Thanh Chi đánh cờ với nhau, nữ quan đạo môn trang phục, trên đầu không đội đạo quan, mà là có một búi tóc kiểu dáng mai, khắc dấu một hàng chữ nhỏ Thanh Mai quan.
+Cũng như đứa trẻ năm xưa được cứu ở Bắc Câu Lô Châu. Khương Thượng Chân đưa nó tới Chân Cảnh tông bên Thư Giản hồ, ghi tên vào gia phả Ngọc Khuê tông là Chu Thải Chân. Đại khái lấy chữ Chu trong Chu Phì, chữ Thải trong Trử Thải, chữ Chân trong Khương Thượng Chân.
 
-Trần Bình An từng nghe nói về Thanh Mai quan ở hồ Nam Đường kia, nghe nói cách nói nồng đậm nhất của Thảo Đường Mai Ổ Xuân, là một tiên gia đạo môn không lớn, bởi vì từng ở trên đường núi lớn phía tây quê hương, từng gặp được một nữ tu tên là Chu Quỳnh Lâm, lúc ấy nàng đi theo bên cạnh Tống Viên, Lưu Vân Nhuận, Trần Bình An còn nhớ rõ sau khi hai bên tách ra, ấn tượng của Bùi Tiền đối với nàng rất tốt, lúc ấy khiến Trần Bình An cảm thấy rất bất ngờ, Bùi Tiền nói giữa hồ tim Chu Quỳnh Lâm kia, có rất nhiều đứa nhỏ đáng thương quần áo tả tơi, gầy trơ xương, nàng đối diện với một cái chậu cơm lớn rỗng tuếch, cực kỳ thương tâm.
+Từ hai đời tông chủ là kiếm tiên Vi Huỳnh, tiên nhân Lưu Lão Thành, tới Lưu Chí Mậu Ngọc Phác cảnh, Lý Phù Cừ Nguyên Anh cảnh, rồi kiếm tu Kim Đan Tùy Hữu Biên, ai cũng chiếu cố đứa trẻ ấy. Cung Liễu đảo ở Thư Giản hồ quy củ nghiêm ngặt, thiên tài lớp lớp, Chu Thải Chân có tư chất tu đạo chẳng đáng nhắc tới, vậy mà bao năm qua vẫn là đứa trẻ được cưng chiều nhất.
 
-Khương Thượng Chân tinh mắt nhiều, lập tức phát giác được dấu vết, hỏi: "Sơn chủ nhận ra vị tỷ tỷ này? Chúng ta có muốn chào hỏi hay không?"
+Tiểu cô nương lại ngoan ngoãn, tới nay chưa từng rời Thư Giản hồ, chỉ thường tìm Điền Hồ Quân và nữ tử giữ cửa Thanh Hạp đảo trò chuyện.
 
-Trần Bình An lắc đầu nói: "Không nhận ra, chỉ nghe nói qua Thanh Mai quan ở hồ Nam Đường."
+Một đứa trẻ vốn chẳng có tư chất tu hành, nhờ tiên quyết truyền từ tổ sư đường Khương thị, đạo pháp đích truyền Chân Cảnh tông, một đống tiền thần tiên cùng phúc duyên trên núi, cứ thế được đắp thành Động Phủ cảnh.
 
-Khương Thượng Chân cười nói: "Thanh Mai quan, môn phái nhỏ, toàn bộ Nam Đường hồ cũng không còn, nói gì một tòa tiểu đạo quan không có chân. May mà thương vong không lớn, cho nên những năm này các tiên tử tỷ tỷ xuất thân đạo quan, ai cũng khó sống an nhàn thanh tịnh tu hành, không thể không vân du bốn phương, vất vả hóa duyên, làm cho người ta thương tiếc. Lúc ta làm tông chủ ở Thư Giản hồ, còn mua Thanh Mai quan dùng để quan sát một gốc cây mai hoa trong gương, trăng trong nước, đáng tiếc, không gặp lại được cảnh tượng "Mai hoa giơ tay thấp, hoá trang mặt mỹ nhân"."
+Trần Bình An biết chuyện, chân thành nói một tiếng cảm ơn. Khương Thượng Chân chỉ đáp đừng mắng người. Hắn càng áy náy, bèn nói lần sau nghị sự ở tổ sư đường Tễ Sắc phong, nếu ngôi vị thủ tịch cung phụng có sóng gió, sơn chủ như mình nhất định sẽ dốc sức bác bỏ mọi ý kiến phản đối.
 
-Trần Bình An bất đắc dĩ nói: "Cả một cây mai?"
+Khương Thượng Chân nhìn ánh mắt hết sức chân thành của sơn chủ, lại nghĩ tới câu “thứ tịch cung phụng” Bùi Tiền từng nói, cùng việc sơn chủ vội về Lạc Phách sơn trước một chuyến, chẳng hiểu sao nhớ tới câu “việc tốt thường lắm gian nan”. Nhưng rồi nghĩ tiền nhỏ sai được quỷ xay cối, tiền lớn khiến ma đẩy cối, hắn lại yên lòng vài phần.
 
-Khương Thượng Chân gật đầu nói: "Cần thiết, mỗi lần đạo quan hoa gương thủy nguyệt mở ra, người khác mất một đồng tiền Tiểu Thử mới có đãi ngộ, ta chỉ cần ném một đồng Tuyết Hoa tiền là được, mua bán có lời."
+Đứa trẻ vì sao mang họ Chu cũng có dụng ý trên núi. Khương Thượng Chân dùng tên giả Chu Phì, lại lấy tên ấy làm cung phụng, ghi vào gia phả sơn thủy Tễ Sắc phong, như vậy Chu Phì đã không còn đơn thuần là tên giả. Đứa trẻ theo họ hắn chứ không theo họ Trần, tương đương Khương Thượng Chân thay Trần Bình An gánh toàn bộ nhân quả.
 
-Trần Bình An cười nói: "Vứt xong tuyết hoa tiền, bị gọi vài tiếng ca, lại "ào ào" ném Tiểu Thử tiền?"
+Nhờ Từ Viễn Hà, đoàn người chẳng những qua sơn môn Thanh Chi phái thuận lợi, người giữ cửa còn truyền tin lên tổ sư đường, báo Từ lão quán chủ tới thăm.
 
-Khương Thượng Chân bất đắc dĩ nói: "Dù sao cũng không phải thường xuyên ngắm trăng trong gương, trăng trong nước của Thanh Mai quan, trong tay áo của ta có mấy trăm món, rất bận rộn, quanh năm suốt tháng đều phải cẩn thận từng li từng tí, cố gắng cầu mưa móc đều dính, không để cho bất kỳ một vị tỷ tỷ nào bị ghẻ lạnh, sơn chủ cho rằng rất đơn giản, so với lúc tu hành nhàn hạ, càng hao tổn tâm thần hơn."
+Bà con xa không bằng láng giềng gần. Thanh Chi phái có quan hệ khá tốt với Từ Viễn Hà. Một võ phu lục cảnh từng thích du lịch xa khi còn trẻ, dù sao cũng không thể xem thường. Chỉ là lão ngày càng già, những tin tức nhỏ vốn có trước kia cũng ngày càng nhẹ cân. Tổ sư đường nhận tin nhưng không quấy rầy chưởng môn đang tọa vong thanh tu, chỉ cử một đích truyền lộ diện.
 
-Nhàn hạ mới tu hành...Kiếm tiền tiêu tiền mới là chính nghiệp. Loại bị sét đánh này, cũng chỉ có Khương Thượng Chân nói ra khỏi miệng, mấu chốt vẫn là lời nói thật.
+Người ấy tên Thái Tiên, sáu mươi tuổi, là tu sĩ Động Phủ cảnh thuộc trung ngũ cảnh, đệ tử thân truyền chưởng môn, một thiên tài tu đạo cũng có phần tranh ngôi sơn chủ. Hôm nay hắn phụ trách tiếp đãi đoàn khách do Từ Viễn Hà dẫn đầu.
 
-Sơn chủ trẻ tuổi bên cạnh lúc này còn không rõ ràng lắm, Khương Thượng Chân năm xưa còn thông qua Kính Hoa Thủy Nguyệt, "Chỉ tốn một đồng Cốc Vũ tiền, mua một cây mai ngay tại bên trong Thanh Mai quan. Cho nên chỉ cần Chu đại ca mỗi lần dùng tên giả "Chu Thâm Tình" mở miệng, tiên tử tỷ tỷ Thanh Mai quan, liền đều cười nói thản nhiên, muốn đi trú chân dưới một cây mai ngàn năm nào đó một lát, vãn cành điểm ngạch, bằng không lấy đâu ra "mhoa mai trang điểm mỹ nhân mặt"?
+Nếu trên đường lên núi, Từ Viễn Hà cung kính đi sau bồi tiếp người khác, chưởng môn nhất định sẽ “xuất quan, tạm ngừng tu hành”. Nhưng Từ lão võ phu lại đi đầu, những người khác theo lão lên núi, thành thử không có phần đãi ngộ ấy.
 
-Trần Bình An đột nhiên quay đầu, cười nhìn phía "Thái động phủ" Thanh Chi phái cực kỳ biết nhìn sắc mặt nói chuyện kia, hỏi: "Thái tiên sư, như thế nào mới có thể quan khán Kính Hoa Thủy Nguyệt của núi này?"
+Thái Tiên đứng trên bậc thềm đỉnh núi đón khách.
 
-Thái Tiên cười nói: "Mua một cây Thanh Ngọc linh chi là được, giá cả không đắt, năm đồng Tuyết Hoa tiền, dựa theo giá thị trường hiện nay, ước chừng tương đương sáu ngàn lượng bạc dưới núi. Ngươi đã là bằng hữu của Từ quán chủ, thì không nói đến tiền thần tiên kia có giá trị là hơn một lượng bạc trắng. Mua vật này, chúng ta sẽ tặng cho ngươi một quyển sách sơn thủy, chuyên môn giảng giải chuyện hoa trong gương, trăng trong nước."
+Từ Viễn Hà từ xa ôm quyền:
 
-Thái Tiên suy nghĩ một chút, bồi thêm một câu: "Chẳng qua trên người ta cũng không mang theo Thanh Ngọc linh chi, nếu như các ngươi thật cảm thấy hứng thú, sau này ta lại mang các ngươi đi linh chi đường nhìn một cái, trừ Thanh Ngọc linh chi, thật ra còn có không ít linh khí tương đối quý hiếm trên núi, trừ những thứ đó ra, còn bán một ít những thứ tinh xảo linh lung, văn phòng thanh cung, đều là thanh chi ngọc chỉ môn phái chúng ta tỉ mỉ luyện chế, tạo hình mài giũa, giá cả có cao có thấp."
+- Bái kiến Thái tiên sư.
 
-Khương Thượng Chân cười cười, Thái động phủ này còn tương đối biết làm người, một thiên tài tu đạo trong ngũ cảnh, khí thế cũng không quá kinh người, ai nấy đều biết chủ động cho người ta bậc thang đi xuống.
+Thái Tiên mỉm cười chắp tay đáp lễ:
 
-Khó trách Quách Thuần Hi lại thua Thái Động Phủ, không chỉ là khác nhau một trời một vực trên núi mà thôi.
+- Từ quán chủ.
 
-Phái Thanh Chi kia cũng là nữ tu gia phả Động Phủ cảnh, trong lúc đánh cờ, liếc mắt nhìn bên này, khách khí gật đầu thăm hỏi Quách Thuần Hi, lại cười sáng mắt với Thái Tiên Tiên, không phải một đôi đạo lữ thần tiên dắt tay ngự phong, không có sóng thu lưu chuyển như vậy. phái Thanh Chi loại tiểu tiên gia này, hai Động Phủ cảnh tuổi còn trẻ, tương lai ai làm chưởng môn, đều là vật trong túi của mình, nhắm chừng chưởng môn đương nhiệm cũng sẽ vui vẻ nhìn thấy thành tựu, bằng không đổi thành hai vị tổ sư đường đích truyền khác., Tranh tới tranh lui, còn phải tổn thương hòa khí, vạn nhất người nào tức giận mà đi, lại càng tổn thương đến gân cốt. Nhưng xem ra, vị tiên tử và Thái Tiên kia còn chưa có gạo nấu thành cơm, thật ra ngoài ý muốn vẫn sẽ có, ví dụ như người trước phá cảnh quá nhanh, trở thành Long Môn cảnh tu sĩ đứng đầu trong lịch sử Thanh Chi phái, đến lúc đó chưởng môn này của nàng sẽ lại xem thường giữa sườn núi, so với Quách Thuần Hi năm đó nàng vào núi liền xem thường ngoài núi, không khác biệt lắm.
+Hắn vẫn âm thầm quan sát những người đi bên Từ Viễn Hà. Quách Thuần Hi thay một bộ quần áo sáng sủa, hắn liếc qua là đủ, chẳng cần nhìn thêm. Kẻ tục tử áo gấm, tốt nhất đừng lên núi.
 
-Đáng tiếc vị lão thần tiên Quan Hải cảnh kia kiêu ngạo, không lộ diện, bằng không có thể nhìn thấy món pháp bào kia trên người Quách Thuần Hi khác thường, sau chuyện sẽ trở nên cực thú vị, ví dụ như nữ tu xuống núi về quê thăm người thân, đi ngang qua võ quán huyện thành Tiên Du, hán tử trẻ tuổi trúc mã lôi thôi nghèo túng không thôi năm đó, thế mà lại đề tâm khí, ra ngoài đi xa, không thấy tung tích... Sau khi về núi, chưởng môn lại hỏi, nữ tử càng nghĩ càng huyền diệu, càng nghĩ càng nhớ, từ nay về sau lo lắng lo lắng, một cái tên thiếu chút nữa đã hoàn toàn quên, một lần nữa đảo quanh trong lòng... Thôi, coi như là Quách huynh đệ vứt mị nhãn cho người mù nhìn. Trên núi chậm chạp, luôn có lúc gặp lại.
+Bên cạnh Quách Thuần Hi là nam tử anh tuấn có đôi mắt dài hẹp, mặc trường bào tím bằng tơ lụa, trông như con cháu thế gia vọng tộc.
 
-Khương Thượng Chân nhìn quang cảnh khí phủ của cô gái kia, chen thân Kim Đan, tương đối khó, nhưng tu sĩ trở thành Long Môn cảnh, quả thật hy vọng rất lớn. Đối với Thanh Chi phái tiên gia góc cạnh như vậy mà có thể tìm được một vị phôi thai tu đạo như vậy, đã xem như khói xanh cuồn cuộn của tổ sư đường rồi. Chẳng qua Khương Thượng Chân vẫn thương cảm nhiều hơn chút, người còn lại trong kỳ dịch Lương Đình, tiểu cô nương Thanh Mai quan không quen biết kia, kiếm tiền quá không dễ dàng, đều cần đến Thanh Chi phái loại hoa trăng trong gương này, nếu đã có giao hảo với sơn chủ nhà mình, như vậy Khương Thượng Chân liền lặng lẽ bỏ lại một đồng tiền Tiểu Thử, lại dùng tâm tư nói mật ngực trong sơn thủy cấm chế của Kính Hoa Thủy Nguyệt: "Có nhận ra Chu đại ca hay không?"
+Còn có nam tử thanh sam nho nhã, nụ cười ôn hòa. Lúc Từ Viễn Hà ôm quyền, người ấy cũng ôm quyền theo, nhưng không lên tiếng.
 
-Thanh Chi phái nữ tử kia không hiểu ra sao, chỉ là khó tránh khỏi vui sướng, cả một đồng tiền Tiểu Thử linh khí gợn sóng, nơi đình nghỉ mát nho nhỏ trong gang tấc chợt linh khí tràn trề, làm người ta như say rượu say lòng người.
+Cuối cùng là một đứa trẻ áo trắng, mắt chẳng phải mọc trên trán mà đã mọc tận trên trời. Nó chắp tay sau lưng, lúc Từ Viễn Hà ôm quyền thì chẳng động đậy. Tới khi nam tử thanh sam hành lễ, nó mới miễn cưỡng ôm quyền theo.
 
-Mà nữ quan trẻ tuổi Thanh Mai quan kia càng nhảy nhót không thôi, buông quân cờ trong tay xuống, đột nhiên đứng dậy, mặt hướng ngoài vách núi, làm cái vạn phúc, sau đó mở miệng hỏi: "Chu Thâm Tình? Chu tiên sư?!"
+Trên đỉnh núi là một vùng phủ đệ tiên gia được chọn phong thủy kỹ lưỡng, mây khói lượn lờ, tiên khí mờ mịt. Trần Bình An nhìn quanh, Khương Thượng Chân truyền tiếng lòng, cười hỏi:
 
-Khương Thượng Chân vừa định trả lời nàng ta một câu "Gọi Chu tiên sư cái gì, gọi Chu đại ca", kết quả trúng khuỷu tay Trần Bình An, đành phải lại ném một đồng tiền Tiểu Thử, đổi câu khác "Chu đại ca hôm nay có việc đi trước, lần sau lại trò chuyện".
+- Sao, có huyền cơ ẩn giấu à?
 
-Trần Bình An khẽ nhíu mày, nghi hoặc nói: "Trên núi này hoa trong gương, trăng trong nước, nếu là thoáng thư thả vài phần, không phải cũng tính là một loại sơn thủy đệ báo?"
+- Không. Chỉ là một lần bị rắn cắn, mười năm sợ dây thừng. Ta lo nơi này cũng giấu cao nhân thế ngoại có kiếm thuật như Bùi Sàm.
 
-Khương Thượng Chân cười nói: "Đây vẫn là điểm đầu tiên triều đình Đại Ly khai sáng, thật ra lúc mới bắt đầu, Sơn Thủy đệ báo và Kính Hoa Thủy Nguyệt của Hạo Nhiên thiên hạ đều bị cấm tuyệt, thế nhưng Bảo Bình châu bên này, không quan tâm quy củ văn miếu bên kia, dẫn đầu khởi động lại Kính Hoa Thủy Nguyệt, nhưng lấy biện pháp chiết trung, không thể đàm luận trận chiến sự kia, bằng không sẽ bị Lễ bộ triều đình các quốc gia ghi lại trong danh sách, lại bị tu sĩ Đại Ly tìm tới cửa, ai cũng chịu không nổi, nếu đại chiến đều kết thúc., Không có lý do để bị tội này. Đương nhiên cũng có chút tiên gia trên núi đầu rất cứng không quá để tâm, cảm thấy một sơn hà đã giảm phân nửa, vương triều Đại Ly bản đồ còn có thể tiếp tục giảm bớt xuống, khẳng định ốc còn không mang nổi mình ốc, về phần kết cục cuối cùng sao, rất không bất ngờ. Đại Ly Tống thị kia cũng thật sự âm hiểm, bí mật xử trí một đám lớn thế lực tiên gia không tuân thủ quy củ, cố tình không nóng nảy chiêu cáo một châu, đợi gom đủ năm mươi nhà, mới phát ra tin tức. Trung thổ văn miếu bên kia, chẳng những chưa hỏi trách Đại Ly, dứt khoát học theo."
+Khương Thượng Chân bất đắc dĩ:
 
-Trong đầu Trần Bình An nảy ra hai từ ngữ, cán dính, câu cá.
+- Làm gì có lắm như vậy.
 
-Khương Thượng Chân cảm khái nói: "Trên núi Bảo Bình châu, đều nói đây là thủ đoạn của Đại Ly lão thượng thư Lễ bộ Liễu Thanh Phong bồi đô thị, người này cũng là không chừa lại đường lui cho mình, nhưng căn cứ phía sau màn Chân cảnh tông truyền đến tin tức, thật ra là chủ ý của Hình bộ thị lang Triệu Diêu kinh thành Đại Ly, người trẻ tuổi từ Ly Châu động thiên đi ra, nhất là người đọc sách, quả thật đều tâm ngoan thủ lạt. Nhưng điều này càng tỏ ra ý chí sắt đá của Liễu Thanh Phong."
+Trần Bình An cười:
 
-Trần Bình An gật đầu nói: "Thật ra ta đã sớm quen biết Liễu Thanh Phong, cực kỳ thực dụng, rất lợi hại, đi theo con đường nội thánh ngoại vương kiêm bá, không hề có chút sinh ý, thậm chí tuyệt đại đa số thời điểm thậm chí cũng không giống một đệ tử Nho gia. Nếu Liễu Thanh Phong là người tu hành, Triệu Diêu không có bao nhiêu cơ hội làm quốc sư. Thật ra rất nhiều ý tưởng của người đọc sách đều quá mức trống rỗng, không có bước tiếp cận bậc thang, hai tay trống trơn, căn bản không chống đỡ nổi một kỳ tư diệu tưởng nào đó, Liễu Thanh Phong hoàn toàn khác, hắn rất am hiểu tạo thế, thậm chí cũng không phải là dựa thế. Năm đó khi ta còn có thể rời khỏi hành cung tránh nắng đi Phiên Trai Đảo Huyền sơn, chuyên môn lưu tâm sự tích quan trường của Liễu Thanh Phong."
+- Khương lão tông chủ chẳng đang đứng đây sao?
 
-Khương Thượng Chân thở dài: "Người đọc sách có thể được ngươi tán thưởng như thế, đương nhiên lợi hại."
+Khương Thượng Chân xoa cằm:
 
-Lương đình dịch kỳ vẫn như cũ, nữ quan trẻ tuổi Thanh Mai quan kia cùng nữ tu phái Thanh Chi vừa chơi cờ, vừa dùng tiếng lòng nói, nói tới vị "Chu thâm tình" vung tiền như rác kia, cùng với tình hương khói cùng Thanh Mai quan, nghe xong tâm thần chấn động, thế gian lại có đại tu sĩ coi tiền thần tiên như bạc chi tiêu như thế? Chẳng lẽ là một vị lục địa thần tiên cảnh giới cao hơn Bạch Vân Gian?
+- Có lý.
 
-Đoàn người Trần Bình An rời khỏi đỉnh núi Thanh Chi phái, ở trước khi xuống núi, Trần Bình An lấy ra mười đồng Tuyết Hoa tiền, mua hai thanh ngọc linh chi, đến chân núi, giao cho Từ Viễn Hà.
+Hôm nay Thanh Chi phái còn mở một buổi kính hoa thủy nguyệt. Hai vị tiên tử đánh cờ trong đình bên vách núi, cách nơi này mấy dặm đường núi.
 
-Từ Viễn Hà cười nói: "Ta muốn cái đồ chơi này làm cái gì, chút gia sản võ quán kia, cũng khinh thường hai lần trăng trong nước."
+Thái Tiên vốn định mời một ấm trà rồi tiễn khách, nhưng liếc Quách Thuần Hi một cái lại đổi ý, mời mọi người tới đài ngắm cảnh bên ấy. Hắn giảng qua quy củ, dặn không được đi vào phạm vi thu hình của kính hoa thủy nguyệt, tốt nhất đứng cách đình ít nhất chín mươi bước.
 
-Trần Bình An giải thích: "Nếu thật có việc gấp, gửi thư quá chậm, thì đi đỉnh núi Thanh Chi phái, mở ra hoa trong gương, trăng trong nước, ta sẽ chạy tới trước."
+Đoàn người theo đúng quy củ, men theo đường mòn trong rừng, tới chỗ tầm mắt thoáng đãng thì dừng. Từ xa nhìn lại, đình nhỏ mái cong treo tấm biển “Cao Tai” [?].
 
-Từ Viễn Hà tức giận cười nói: "Không lẽ ngươi ở Lạc Phách Sơn, mỗi ngày chỉ trông coi hoa trong gương, trăng trong nước của phái Thanh Chi? Ngươi một sơn chủ, không ngại khó coi chứ?"
+Có đình vươn cao, cao thay, cao thay. Trần Bình An cảm thấy cái tên rất hay [?].
 
-Trần Bình An nói: "Đương nhiên ta sẽ không mỗi ngày đều tự mình nhìn chằm chằm, sẽ có người lưu tâm là được. Tốt xấu là sơn chủ một núi, khách khanh cung phụng, vẫn là có mấy người."
+Đặt tên cũng vậy, từ tên tông môn bang phái, tên phi kiếm tới chữ khắc nơi sông núi, người đến sau luôn chịu thiệt, chẳng khác gì làm thơ viết từ.
 
-Từ Viễn Hà hỏi: "Vậy ngươi là trông mong ta có việc?"
+Hắn không nhịn được, truyền tiếng lòng hỏi:
 
-Trần Bình An nghĩ cũng đúng, quả thật điềm xấu, đành phải thu hồi Thanh Ngọc linh chi, suy nghĩ một chút, chuyển tay ném cho Khương Thượng Chân: "Một miếng của ngươi, cho ngươi."
+- Trong Hạo Nhiên Thiên Hạ, nơi khác có đình tên Cao Tai không?
 
-Khương Thượng Chân thu vào trong tay áo, không khách khí.
+Khương Thượng Chân cười:
 
-Bên võ quán còn có nghề nghiệp kiếm tiền, mọi người cưỡi mấy con ngựa lùn, Bạch Huyền đại khái là cảm thấy lưng ngựa nóng mông, liền một người đứng dậy, hai tay chắp sau lưng, đứng ở trên lưng ngựa phía sau Khương Thượng Chân, không đợi Tào sư phụ mở miệng, Bạch Huyền đã nói chỉ cần trên đường gặp được người, hắn khẳng định ngoan ngoãn ngồi xuống. Bạch Huyền đột nhiên đưa tay vỗ đầu Khương Thượng Chân, "Chu lão ca, giục ngựa chạy như điên, bốn chân đều chậm rì rì, so với hai chân tiểu gia đi đường còn chậm hơn."
+- Không một trăm thì cũng mấy chục.
 
-Khương Thượng Chân cười nói: "Sao ngươi không nằm rạp trên mặt đất, dùng chân bước đi."
+Trần Bình An gật đầu, vậy ta không khách khí nữa.
 
-Mình đã bao nhiêu năm không cưỡi ngựa hành tẩu giang hồ? Khương Thượng Chân cẩn thận suy nghĩ, ước chừng mấy trăm năm. Quả nhiên vẫn là nhờ phúc của sơn chủ.
+Dù sao Tễ Sắc phong đã có một tòa Sơn Thủy đình, thêm một tòa Cao Tai đình cũng chẳng sao.
 
-Bạch Huyền thẹn quá hóa giận, khom lưng đưa tay vòng lấy cổ Khương Thượng Chân: "Gan chó! Sao lại nói chuyện với ta thế?!"
+Hắn nhìn Quách Thuần Hi. Hán tử trung niên vẻ mặt ngẩn ngơ, mở to mắt nhìn một nữ tử trẻ tuổi đang đánh cờ trong đình.
 
-Trần Bình An và Từ Viễn Hà hai cưỡi ở đầu tiên, Trần Bình An quay đầu, Bạch Huyền lập tức buông tay ra, xoa xoa đầu Khương Thượng Chân, hai tay vỗ vỗ gò má Khương Thượng Chân: "Cưỡi ngựa chậm chút, mặt đầy tro bụi, Chu lão ca cũng không anh tuấn."
+Trần Bình An thu mắt về, lại nhìn ngôi đình. Hắn hơi ngạc nhiên vì người đánh cờ với nữ tu Thanh Chi phái mặc trang phục nữ quan Đạo môn. Nàng không đội đạo quan, mà cài trâm dáng cành mai [?], trên khắc một hàng chữ nhỏ “Thanh Mai quan”.
 
-Khương Thượng Chân cười nói: "Bạch Huyền, sau này ngươi cũng có thể dựa vào mặt mà kiếm cơm. Lạc Phách Sơn bên kia nếu có hoa trong gương, trăng trong nước, qua vài chục năm trăm năm nữa, đoán chừng ngươi chính là người gánh."
+Trần Bình An từng nghe về Thanh Mai quan bên Nam Đường hồ, nơi có câu “Xuân thảo đường, mai ổ đậm hương” [?]. Đó là một tiên gia Đạo môn không lớn. Năm xưa trên đường núi phía tây quê nhà, hắn từng gặp nữ tu Chu Quỳnh Lâm. Nàng khi ấy đi bên Tống Viên, Lưu Vân Nhuận.
 
-Bạch Huyền cười lạnh nói: "Tiểu gia không thể để mất mặt được."
+Hắn còn nhớ sau khi hai bên chia tay, Bùi Tiền rất có thiện cảm với nàng, khiến hắn hết sức bất ngờ. Bùi Tiền kể trong hồ tâm của Chu Quỳnh Lâm có rất nhiều đứa trẻ đáng thương áo quần rách rưới, gầy trơ xương. Nàng đối diện một chậu cơm to trống rỗng, trong lòng vô cùng đau buồn.
 
-Trần Bình An nghe vậy lại quay đầu, nhìn phía Bạch Huyền.
+Khương Thượng Chân tinh mắt hơn, lập tức nhận ra manh mối:
 
-Bạch Huyền lập tức biết không ổn, vô cùng lo lắng nói: "Tào sư phụ, chúng ta làm người cũng không thể quá mất tiền nha, Nạp Lan Tiểu Hoa mê tiền, Diêu Tiểu Đa mơ hồ, Hạ ngốc tử, Ngu tiểu đạo trưởng, bọn họ làm cái này thích hợp biết bao nhiêu, ta cùng với cái đấu gà mắt còn có mắt cá chết, đều không thành, cho dù là Trình Triêu Lộ tiểu đầu bếp này, cũng mạnh hơn ba người chúng ta a."
+- Sơn chủ quen vị tỷ tỷ này? Có muốn chào một tiếng không?
 
-Trần Bình An quay đầu lại, không để ý tới thằng nhóc thích đặt biệt hiệu cho người ta kia.
+Trần Bình An lắc đầu:
 
-Quách Thuần Hi đang sánh vai cùng Khương Thượng Chân đột nhiên nói: "Chu đại ca, huynh và Trần Bình An đều là người trên núi, đúng không?"
+- Không quen, chỉ từng nghe Thanh Mai quan ở Nam Đường hồ.
 
-Không phải tu sĩ trên núi, cũng không lấy ra được nhiều tiền thần tiên như vậy. Hai món bảo vật trên núi, một vạn lượng bạc, mắt cũng không nháy một cái, liền đưa cho phái Thanh Chi.
+Khương Thượng Chân cười:
 
-Quách Thuần Hi thật không ngờ sư phụ mình lại có bằng hữu giang hồ như vậy.
+- Môn phái nhỏ thôi. Cả Nam Đường hồ còn chẳng giữ được, huống chi một tòa đạo quan nhỏ không biết đi. May mà thương vong không lớn. Mấy năm nay, các tiên tử tỷ tỷ xuất thân từ đó đều khó an tâm thanh tu, phải vân du bốn phương, vất vả hóa duyên, thật khiến người ta thương tiếc. Khi làm tông chủ ở Thư Giản hồ, ta từng qua kính hoa thủy nguyệt mua một gốc mai của Thanh Mai quan. Tiếc rằng không được ngắm lại cảnh “Cành mai nâng tay thấp, điểm trang mặt mỹ nhân” [?].
 
-Khương Thượng Chân lấy từ trong tay áo ra một cây linh chi thanh ngọc, vứt cho Quách Thuần Hi, lấy tiếng lòng cười nói: "Mang theo cái này, về sau có thể làm phần lễ gặp mặt. Ngươi đi một nơi tên là Thư Giản hồ Liễu đảo, tìm được một bà lão tên là Lý Phù Huề, nói ngươi cùng một người tên là Chu Phì, là bạn thân, về sau để cho nàng mang ngươi lên núi tu hành. Lại nói cho nàng một câu, nếu trong năm mươi năm, ngươi không tễ thân Động Phủ cảnh, cho dù ta nhìn ánh mắt quá kém, cũng trách Quách huynh đệ không đủ phúc duyên, đến lúc đó để nàng đánh chết hai huynh đệ chúng ta là được rồi. Quách huynh đệ, ngươi có dám đi hay không?"
+Trần Bình An bất đắc dĩ:
 
-Quách Thuần Hi vội vàng hấp tấp tiếp nhận năm sáu ngàn lượng bạc kia, hán tử cũng chưa thể từ sư phụ bên kia học được tụ âm thành tuyến bí truyền trên giang hồ, không phải sư phụ không dạy, là hắn học không được, cũng không muốn học, trừ uống rượu nói những lời say vô liêm sỉ, hán tử thật ra ngay cả hứng thú nói chuyện với người ta cũng không có. Quách Thuần Hi nở nụ cười, "Có cái gì dám không dám, có thể sống thêm năm mươi năm nữa hay không cũng khó mà nói, đời này ta cũng chưa chính nhi bát kinh đi qua giang hồ gì đó, địa phương xa nhất đi, chính là quận thành, võ quán áp tiêu cách vách cũng không gọi ta, bởi vì uống rượu lầm việc. Quả thật cũng nên học sư phụ, thừa dịp đi lại còn lưu loát, ra ngoài đi dạo một chút, người sống không thể bị nghẹn chết."
+- Mua cả cây mai?
 
-Khương Thượng Chân cười gật đầu: "Trước tiên nói rõ, chuyến đi Thư Giản hồ này, sơn thủy xa xôi, ngoài ý muốn nhiều hơn, dọc theo đường đi nhớ cẩn thận một chút, nếu nửa đường chết rồi, ta sẽ không nhặt xác giúp ngươi."
+Khương Thượng Chân gật đầu:
 
-Quách Thuần Hi sang sảng cười nói: "Đều chết nhiều năm rồi, lão tử còn sợ cái này?"
+- Đương nhiên. Mỗi lần đạo quan mở kính hoa thủy nguyệt, người khác tốn một đồng tiền tiểu thử mới được đối đãi như vậy, ta chỉ cần ném một đồng tuyết hoa. Mua bán có lời.
 
-Bạch Huyền liếc mắt nhìn hán tử kia, giơ ngón tay cái lên.
+Trần Bình An cười:
 
-Quê nhà bên kia, thật ra có rất nhiều tửu quỷ như Quách Thuần Hi.
+- Ném tiền tuyết hoa xong, nghe người ta gọi vài tiếng ca ca, lại ào ào ném tiền tiểu thử?
 
-Trần Bình An lấy tiếng lòng hỏi Khương Thượng Chân: "Ngọc Khuê Tông và Vân Quật phúc địa, cộng thêm Chân Cảnh tông, trừ Sơn Thủy đệ báo bị các ngươi khống chế bên ngoài còn có bao nhiêu?"
+Khương Thượng Chân thở dài:
 
-Khương Thượng Chân cười nói: "Rất nhiều, không dưới mười phần. Nói câu không biết xấu hổ, năm đó nếu không phải ta, tổ sư đường của Thần Cáo phong căn bản không vui vẻ tiêu tiền oan uổng này."
+- Ta đâu có thường xem kính hoa thủy nguyệt của Thanh Mai quan. Trong tay áo ta có tới mấy trăm món, bận lắm. Suốt năm phải cẩn thận, cố gắng mưa móc đều khắp, không để tỷ tỷ nào bị lạnh nhạt. Sơn chủ tưởng dễ lắm sao? Còn hao tâm hơn cả lúc rảnh rỗi tu hành.
 
-Trần Bình An gật đầu nói: "Bên Đồng Diệp châu, Vân Quật phúc địa nắm giữ Sơn Thủy đệ báo, lát nữa cho ta mượn dùng một lát, đương nhiên phải nhẹ nhàng thoải mái tính sổ, mỗi lần bảo những cây bút trên núi viết công báo, đến lúc đó đều ghi sổ, mười năm một kết. Về phần Bảo Bình châu và Bắc Câu Lô châu, ta tự mình trải đường cho tốt rồi."
+Rảnh rỗi mới tu hành... Kiếm tiền, tiêu tiền mới là chính nghiệp. Loại lời dễ bị sét đánh ấy chỉ Khương Thượng Chân mới nói nổi, mấu chốt lại là lời thật.
 
-Khương Thượng Chân hỏi: "Vào thời điểm mấu chốt, tìm người mắng ngươi?"
+Sơn chủ trẻ tuổi bên cạnh còn chưa biết, năm xưa hắn chỉ tốn một đồng tiền cốc vũ qua kính hoa thủy nguyệt đã mua được một cây mai trong Thanh Mai quan. Bởi vậy, chỉ cần Chu đại ca dùng tên “Chu Thâm Tình” lên tiếng, các tiên tử tỷ tỷ đều tươi cười, tới đứng dưới gốc mai ngàn năm, vin cành điểm trán. Nếu không, lấy đâu ra cảnh “hoa mai điểm trang mặt mỹ nhân”?
 
-Trần Bình An cười nói: "Bằng không?"
+Trần Bình An chợt quay đầu nhìn “Thái Động Phủ” rất biết lựa lời xem sắc mặt của Thanh Chi phái, cười hỏi:
 
-Khương Thượng Chân nói: "Khó nắm giữ chừng mực."
+- Thái tiên sư, làm thế nào mới xem được kính hoa thủy nguyệt của quý phái?
 
-Trần Bình An nói: "Trên đời này tốt nhất giảng, không phải là lời công đạo?"
+Thái Tiên cười:
 
-Khương Thượng Chân cảm thán nói: "Ta lúc trước mân mê mấy cái Sơn Thủy đệ báo kia, vừa lúc hoàn toàn thiếu hai chữ "Công đạo" này."
+- Mua một cây Thanh Ngọc linh chi là được, giá không đắt, năm đồng tiền tuyết hoa. Theo giá hiện nay, khoảng sáu ngàn lượng bạc dưới núi. Đã là bằng hữu của Từ quán chủ, chúng ta không tính thêm giá tiền thần tiên ngoài chợ, chỉ đổi theo giá bạc [?]. Mua vật này còn được tặng một quyển sách sơn thủy, chuyên giảng cách dùng kính hoa thủy nguyệt.
 
-Trần Bình An cười trả lời một câu, "Tâm hại người không thể có, tâm phòng người không thể không có."
+Hắn nghĩ một chút rồi nói thêm:
 
-trầm mặc một lát, Khương Thượng Chân nở nụ cười: "Đám người đọc sách các ngươi!"
+- Chỉ là ta không mang Thanh Ngọc linh chi bên mình. Nếu các vị có hứng thú, lát nữa ta dẫn tới Linh Chi đường xem thử. Ngoài Thanh Ngọc linh chi còn có không ít linh vật quý hiếm trên núi, cả những vật nhỏ tinh xảo, đồ thanh cung nơi thư phòng, đều dùng ngọc chỉ Thanh Chi của bổn phái luyện chế, tạo hình mài giũa kỹ lưỡng. Giá cả có cao có thấp.
 
-Một số Sơn thủy công báo nào đó phối hợp một số hoa trong gương trăng trong nước, là có thể tụ tập rất nhiều tu sĩ trên núi giấu cũng không được, bỏ mặc vài chục năm hơn trăm năm là được, ở trong đó chỉ cần Lạc Phách sơn lưu tâm thêm chút, ghi lại những lời căm phẫn kia, là có thể tìm hiểu nguồn gốc, mang tất cả gia phả đỉnh núi to nhỏ tùy tiện sờ đáy lên trời.
+Khương Thượng Chân cười. Thái Động Phủ này khá biết làm người. Là thiên tài tu đạo đã vào trung ngũ cảnh nhưng không quá lấn lướt, còn biết chủ động cho người khác bậc thang xuống.
+
+Chẳng trách Quách Thuần Hi thua hắn, nguyên do không chỉ là sự cách biệt trên núi với dưới núi.
+
+Nữ tu Thanh Chi phái cũng có tu vi Động Phủ cảnh, đang đánh cờ liền liếc bên này, khách khí gật đầu chào Quách Thuần Hi, rồi lại cười với Thái Tiên, mắt sáng lên. Chưa phải một đôi đạo lữ thần tiên cùng ngự gió thì đâu có ánh mắt đưa tình như thế.
+
+Tiên gia nhỏ như Thanh Chi phái có hai Động Phủ cảnh trẻ tuổi, sau này ai làm chưởng môn cũng là của nhà mình. Chưởng môn đương nhiệm hẳn vui thấy chuyện thành. Nếu đổi thành hai đích truyền khác tranh giành, khó tránh tổn thương hòa khí, lỡ một người tức giận bỏ đi thì càng tổn thương nguyên khí.
+
+Nhưng xem ra nữ tử và Thái Tiên còn chưa gạo nấu thành cơm, thật ra vẫn có thể xảy ra chuyện ngoài ý muốn. Chẳng hạn nàng phá cảnh quá nhanh, trở thành tu sĩ Long Môn cảnh đứng đầu lịch sử Thanh Chi phái. Khi ấy vị chưởng môn tương lai này lại coi thường người ở lưng chừng núi, cũng chẳng khác năm xưa nàng vào núi rồi xem thường Quách Thuần Hi ngoài núi.
+
+Tiếc rằng lão thần tiên Quan Hải cảnh kia giữ giá, không chịu lộ mặt, nếu không hẳn đã nhận ra chiếc pháp bào Quách Thuần Hi mặc có điều khác thường. Chuyện sau đó sẽ thú vị lắm. Chẳng hạn nữ tu xuống núi về quê thăm thân, ghé võ quán huyện Tiên Du mới biết thanh mai trúc mã từng lôi thôi nghèo túng nay đã vực dậy chí khí, đi xa không rõ tung tích...
+
+Nàng trở về núi, chưởng môn lại hỏi đến, càng nghĩ càng huyền diệu, càng nghĩ càng nhớ. Cái tên vốn gần như quên hẳn lại quanh quẩn trong lòng, từ nay canh cánh không yên...
+
+Thôi, coi như Quách huynh đệ liếc mắt đưa tình cho người mù. Thời gian trên núi dài, sẽ có ngày gặp lại.
+
+Khương Thượng Chân quan sát khí phủ của nàng. Muốn vào Kim Đan khá khó, nhưng thành Long Môn cảnh thì hy vọng rất lớn. Một tiên gia hẻo lánh như Thanh Chi phái tìm được mầm tu đạo như vậy, đã coi như tổ sư đường bốc khói xanh cuồn cuộn.
+
+Tuy nhiên hắn thương nữ quan trẻ tuổi Thanh Mai quan hơn. Kiếm tiền thật chẳng dễ dàng, đã phải tới Thanh Chi phái tham dự kính hoa thủy nguyệt. Đã có chút giao tình với sơn chủ nhà mình, Khương Thượng Chân lặng lẽ ném một đồng tiền tiểu thử, đồng thời truyền tiếng lòng qua cấm chế sơn thủy:
+
+- Có nhận ra Chu đại ca không?
+
+Nữ tu Thanh Chi phái chẳng hiểu ra sao, nhưng khó tránh vui mừng. Sóng linh khí của cả đồng tiền tiểu thử khiến ngôi đình nhỏ bỗng tràn trề linh khí, say người như rượu.
+
+Nữ quan Thanh Mai quan lại càng mừng rỡ. Nàng đặt quân cờ xuống, đứng bật dậy, hướng ra ngoài vách núi làm lễ vạn phúc, rồi hỏi:
+
+- Chu Thâm Tình? Chu tiên sư?!
+
+Khương Thượng Chân vừa định đáp “Gọi Chu tiên sư gì, gọi Chu đại ca”, đã trúng một khuỷu tay của Trần Bình An, đành ném thêm đồng tiền tiểu thử nữa, đổi lời:
+
+- Hôm nay Chu đại ca có việc đi trước, lần sau lại trò chuyện.
+
+Trần Bình An hơi nhíu mày:
+
+- Kính hoa thủy nguyệt trên núi, nếu quản lỏng một chút, chẳng phải cũng là một loại sơn thủy đệ báo sao?
+
+Khương Thượng Chân cười:
+
+- Chuyện này phải nói triều đình Đại Ly khai sáng trước. Ban đầu sơn thủy đệ báo lẫn kính hoa thủy nguyệt trong Hạo Nhiên Thiên Hạ đều bị cấm. Nhưng Bảo Bình Châu chẳng chờ quy củ bên Văn Miếu, đã cho mở lại kính hoa thủy nguyệt trước tiên, chỉ chọn cách dung hòa: không được bàn trận chiến ấy. Nếu phạm, Lễ bộ các nước ghi vào sổ, rồi tu sĩ Đại Ly tới cửa, ai chịu nổi? Đại chiến đã xong, chẳng có lý do gì tự chuốc tội.
+
+- Đương nhiên có những tiên gia cứng đầu, chẳng coi ra gì. Họ nghĩ giang sơn Đại Ly đã mất một nửa, bản đồ còn có thể thu hẹp nữa, hẳn ốc chẳng mang nổi mình ốc. Kết cục thì chẳng bất ngờ. Đại Ly Tống thị cũng thật âm hiểm, bí mật xử lý cả đám tiên gia không tuân quy củ nhưng cố tình chưa công bố. Chờ gom đủ năm mươi nhà mới tung tin. Văn Miếu Trung Thổ chẳng những không trách Đại Ly, còn học theo luôn.
+
+Trong đầu Trần Bình An hiện lên hai chữ: dính chim, câu cá [?].
+
+Khương Thượng Chân cảm khái:
+
+- Trên núi Bảo Bình Châu đều nói đây là thủ đoạn của Liễu Thanh Phong, lão thượng thư Lễ bộ ở bồi đô Đại Ly. Người này cũng chẳng chừa đường lui cho mình. Nhưng theo tin ngầm Chân Cảnh tông có được, thật ra chủ ý do Hình bộ thị lang Triệu Diêu ở kinh thành đưa ra. Người trẻ tuổi từ Ly Châu động thiên, nhất là người đọc sách, quả thật đều tâm ngoan thủ lạt. Càng như vậy càng thấy Liễu Thanh Phong lòng dạ sắt đá.
+
+Trần Bình An gật đầu:
+
+- Ta quen Liễu Thanh Phong từ lâu. Hắn rất thực tế, rất lợi hại, đi con đường nội thánh ngoại vương kiêm bá, chẳng có chút khí chất thư sinh [?], thậm chí phần lớn thời gian không giống đệ tử Nho gia. Nếu hắn là người tu hành, Triệu Diêu chẳng có mấy cơ hội làm quốc sư. Nhiều ý tưởng của người đọc sách quá trống rỗng, không có bậc thang để tới nơi, hai tay trắng chẳng chống đỡ nổi kỳ tư diệu tưởng. Liễu Thanh Phong khác hẳn, hắn giỏi tạo thế, thậm chí không chỉ mượn thế. Năm xưa còn có thể rời hành cung tránh nóng tới Phiên Trai [?] trên Đảo Huyền sơn, ta từng đặc biệt lưu ý những sự tích quan trường của hắn.
+
+Khương Thượng Chân thở dài:
+
+- Người đọc sách được ngươi khen như vậy, đương nhiên lợi hại.
+
+Trong đình vẫn đánh cờ. Nữ quan Thanh Mai quan vừa chơi vừa truyền tiếng lòng với nữ tu Thanh Chi phái, kể về vị Chu Thâm Tình vung tiền như rác cùng hương hỏa tình với đạo quan. Người nghe lòng chấn động: thế gian có đại tu sĩ tiêu tiền thần tiên như bạc thật sao? Chẳng lẽ là lục địa thần tiên còn cao cảnh giới hơn Bạch Vân Gian?
+
+Trước khi xuống núi, Trần Bình An bỏ mười đồng tiền tuyết hoa mua hai cây Thanh Ngọc linh chi. Tới chân núi, hắn đưa cho Từ Viễn Hà.
+
+Lão cười:
+
+- Ta lấy thứ này làm gì? Chút gia sản võ quán, xem kính hoa thủy nguyệt đôi lần cũng chẳng đáng.
+
+Trần Bình An giải thích:
+
+- Nếu thật có việc gấp, gửi thư quá chậm, huynh cứ tới Thanh Chi phái mở kính hoa thủy nguyệt, ta sẽ lập tức chạy tới.
+
+Từ Viễn Hà vừa tức vừa buồn cười:
+
+- Chẳng lẽ ở Lạc Phách sơn, ngày nào ngươi cũng trông kính hoa thủy nguyệt Thanh Chi phái? Sơn chủ như ngươi không ngại mất mặt sao?
+
+- Đương nhiên ta chẳng tự mình nhìn chằm chằm mỗi ngày, sẽ có người lưu ý. Tốt xấu cũng là sơn chủ, vẫn có vài khách khanh, cung phụng.
+
+- Vậy là ngươi mong ta gặp chuyện?
+
+Trần Bình An nghĩ cũng phải, thật chẳng may mắn, đành thu Thanh Ngọc linh chi về. Nghĩ ngợi một chút, hắn quay tay ném cho Khương Thượng Chân:
+
+- Một phần của ngươi, cho ngươi.
+
+Khương Thượng Chân không khách khí, cất vào tay áo.
+
+Võ quán còn có nghề phụ kiếm tiền [?]. Mọi người cưỡi mấy con ngựa thấp nhỏ. Bạch Huyền có lẽ thấy lưng ngựa nóng mông, bèn đứng hẳn dậy, chắp tay sau lưng trên lưng ngựa phía sau Khương Thượng Chân. Không đợi Tào sư phụ mở miệng, nó đã hứa chỉ cần gặp người trên đường là nhất định ngoan ngoãn ngồi xuống.
+
+Nó chợt vỗ đầu Khương Thượng Chân:
+
+- Chu lão ca, giục ngựa chạy nhanh lên. Bốn chân còn chậm hơn tiểu gia đi hai chân.
+
+Khương Thượng Chân cười:
+
+- Sao ngươi không bò xuống đất, đi bằng chân?
+
+Đã bao nhiêu năm mình chẳng cưỡi ngựa hành tẩu giang hồ? Hắn ngẫm kỹ, ước chừng mấy trăm năm. Quả nhiên vẫn nhờ phúc sơn chủ.
+
+Bạch Huyền thẹn quá hóa giận, khom người quàng tay quanh cổ hắn:
+
+- To gan! Dám nói với ta như vậy?!
+
+Trần Bình An và Từ Viễn Hà cưỡi ngựa phía trước. Trần Bình An quay đầu, Bạch Huyền lập tức buông tay, xoa đầu Khương Thượng Chân rồi vỗ vỗ hai má hắn:
+
+- Cưỡi chậm thôi, bụi đầy mặt, Chu lão ca chẳng còn anh tuấn nữa.
+
+Khương Thượng Chân cười:
+
+- Bạch Huyền, sau này ngươi cũng có thể dựa vào mặt kiếm cơm. Nếu Lạc Phách sơn mở kính hoa thủy nguyệt, vài chục hay trăm năm nữa, chắc ngươi chính là người gánh vác.
+
+Bạch Huyền cười lạnh:
+
+- Tiểu gia chẳng mất mặt như thế.
+
+Trần Bình An nghe vậy lại quay đầu nhìn nó.
+
+Bạch Huyền lập tức biết hỏng, cuống quýt:
+
+- Tào sư phụ, làm người đâu thể chỉ nghĩ tới tiền [?]. Nạp Lan Tiểu Hoa mê tiền, Diêu Tiểu Đa ngơ ngác, Hạ ngốc tử, Ngu tiểu đạo trưởng, bọn họ làm chẳng phải thích hợp lắm sao? Ta với Mắt Chọi Gà, Mắt Cá Chết đều không được. Ngay cả Trình Triêu Lộ đầu bếp nhỏ cũng hơn ba chúng ta mà.
+
+Trần Bình An quay đầu lại, chẳng thèm để ý thằng nhóc thích đặt biệt hiệu cho người khác.
+
+Quách Thuần Hi đi ngang Khương Thượng Chân chợt hỏi:
+
+- Chu đại ca, huynh với Trần Bình An đều là người trên núi, đúng không?
+
+Không phải tu sĩ thì làm sao lấy ra được ngần ấy tiền thần tiên? Hai món bảo vật trên núi, cả vạn lượng bạc, chẳng chớp mắt đã đưa cho Thanh Chi phái. Hắn không ngờ sư phụ có bằng hữu giang hồ như vậy.
+
+Khương Thượng Chân lấy một cây Thanh Ngọc linh chi ném cho hắn, truyền tiếng lòng cười nói:
+
+- Mang theo vật này, sau có thể làm lễ ra mắt. Ngươi tới Cung Liễu đảo [?] ở Thư Giản hồ, tìm bà lão tên Lý Phù Cừ. Nói ngươi là bằng hữu chí cốt của Chu Phì, để nàng dẫn lên núi tu hành. Nói thêm một câu, nếu trong năm mươi năm ngươi chẳng vào được Động Phủ cảnh, coi như ta nhìn lầm, cũng trách Quách huynh đệ không đủ phúc duyên, khi ấy để nàng đánh chết cả hai huynh đệ ta là xong. Quách huynh đệ, dám đi không?
+
+Quách Thuần Hi luống cuống đón lấy món đồ đáng giá năm sáu ngàn lượng bạc. Hắn chưa học được bí truyền tụ âm thành tuyến của sư phụ. Chẳng phải sư phụ không dạy, mà hắn không học nổi, cũng không muốn học. Trừ uống rượu nói những lời say vô liêm sỉ, thật ra hắn chẳng hứng thú trò chuyện với ai.
+
+Hắn cười:
+
+- Có gì mà không dám? Ta sống thêm được năm mươi năm hay không còn khó nói. Đời này ta chưa thật sự đi giang hồ, nơi xa nhất từng tới chỉ là quận thành. Võ quán áp tiêu bên cạnh cũng chẳng gọi, vì uống rượu hỏng việc. Đúng là nên học sư phụ, tranh thủ chân cẳng còn nhanh nhẹn thì ra ngoài đi một chút, người sống đâu thể để bị nghẹn chết.
+
+Khương Thượng Chân cười gật đầu:
+
+- Nói trước, chuyến này tới Thư Giản hồ núi cao sông dài, chuyện bất ngờ rất nhiều. Dọc đường nhớ cẩn thận. Chết nửa đường thì ta không nhặt xác cho đâu.
+
+Quách Thuần Hi sang sảng:
+
+- Đã chết bao nhiêu năm rồi, lão tử còn sợ cái ấy?
+
+Bạch Huyền liếc hắn, giơ ngón cái.
+
+Quê nhà thật ra có rất nhiều tửu quỷ như Quách Thuần Hi.
+
+Trần Bình An truyền tiếng lòng hỏi Khương Thượng Chân:
+
+- Ngọc Khuê tông, Vân Quật phúc địa, thêm Chân Cảnh tông, ngoài những sơn thủy đệ báo các ngươi trực tiếp nắm giữ, còn khống chế bao nhiêu tờ nữa?
+
+Khương Thượng Chân cười:
+
+- Rất nhiều, không dưới mười tờ. Nói câu chẳng biết xấu hổ, năm đó không có ta, tổ sư đường Thần Cáo phong căn bản không chịu bỏ khoản tiền oan này.
+
+Trần Bình An gật đầu:
+
+- Sơn thủy đệ báo do Vân Quật phúc địa nắm ở Đồng Diệp Châu, sau này cho ta mượn dùng. Đương nhiên sổ sách phải rõ ràng. Mỗi lần nhờ những cây bút trên núi viết đệ báo cứ ghi lại, mười năm tính một lần. Bảo Bình Châu và Bắc Câu Lô Châu thì ta tự mở đường rồi.
+
+- Tới lúc mấu chốt, tìm người mắng ngươi?
+
+- Nếu không thì sao?
+
+- Khó nắm chừng mực lắm.
+
+- Trên đời này dễ nói nhất chẳng phải lời công đạo sao?
+
+Khương Thượng Chân cảm thán:
+
+- Mấy tờ sơn thủy đệ báo trước kia ta lo liệu, vừa khéo thiếu đúng hai chữ “công đạo”.
+
+Trần Bình An cười đáp:
+
+- Không được có lòng hại người, nhưng lòng phòng người thì không thể thiếu.
+
+Im lặng một lát, Khương Thượng Chân bật cười:
+
+- Đám người đọc sách các ngươi!
+
+Một vài tờ sơn thủy đệ báo phối hợp với kính hoa thủy nguyệt có thể tụ tập rất nhiều tu sĩ trên núi chẳng thể giấu được. Cứ thả đó vài chục hay hơn trăm năm, Lạc Phách sơn chỉ cần lưu tâm, ghi lại những lời căm phẫn là có thể lần theo đầu mối, dễ dàng dò rõ gốc gác các ngọn núi gia phả lớn nhỏ.
 
 Nuôi cá.
 
-Có thể tâm hữu linh tê với sơn chủ trẻ tuổi như vậy, ngươi một lời ta một câu, hơn nữa ý tưởng cực xa cũng không ngại, Khương Thượng Chân và Thôi Đông Sơn đều có thể thoải mái làm được.
+Có thể tâm ý tương thông với sơn chủ trẻ tuổi, mỗi người một câu, ý tưởng xa đến đâu cũng không ngại, Khương Thượng Chân và Thôi Đông Sơn đều làm được rất nhẹ nhàng.
 
-Bí mật bồi dưỡng lên mấy phần sơn thủy công báo "dung ta nói một câu công đạo", đồng thời chú ý tương lai chuyện trăng trong nước trên núi Bảo Bình châu, Trần Bình An thật ra ngay cả người phụ trách trong cảm nhận cũng có, lão đạo nhân mù cửa hàng Thảo Đầu ngõ Kỵ Long, Giả Thịnh. Còn có tiểu phu tử phòng thu chi trên Lạc Phách sơn, Trương Gia Trinh. Nhưng Trần Bình An có chút hoài niệm hành cung tránh nóng năm đó, thật ra kiếm tu nhất mạch Ẩn Quan, người người là cao thủ này, cho dù tự mình ra trận viết sơn thủy công báo, đều là hạ bút thành văn, Lâm Quân Bích, Cố Kiến Long, Tào Cổn, Huyền Tham...
+Bí mật nuôi vài tờ sơn thủy đệ báo chuyên “để ta nói một câu công đạo”, đồng thời lưu ý kính hoa thủy nguyệt tương lai ở Bảo Bình Châu, thật ra Trần Bình An đã nghĩ sẵn người phụ trách. Một là lão đạo mù Giả Thịnh ở cửa hàng Thảo Đầu, ngõ Kỵ Long, một là tiểu phu tử phòng thu chi Trương Gia Trinh trên Lạc Phách sơn.
 
-Đợi đến khi tông môn và hạ tông sự, đúng là phải đi Trung Thổ Thần Châu một chuyến.
+Hắn hơi nhớ hành cung tránh nóng năm xưa. Kiếm tu nhất mạch Ẩn Quan ai cũng là cao thủ việc này, dù tự ra trận viết sơn thủy đệ báo cũng hạ bút thành văn: Lâm Quân Bích, Cố Kiến Long, Tào Cổn, Huyền Tham...
 
-Trở về võ quán huyện thành, Trần Bình An từ trên tường tháo xuống bội kiếm, đeo ở sau lưng.
+Đợi xong chuyện tông môn và hạ tông, đúng là phải tới Trung Thổ Thần Châu một chuyến.
 
-Từ Viễn Hà ngồi ở bên cạnh bàn đứng lên.
+Trở lại võ quán huyện thành, Trần Bình An tháo bội kiếm trên vách xuống, đeo sau lưng.
 
-Trần Bình An vừa muốn nói chuyện, nói một ít bản thảo đã ấp ủ từ lâu, nào ngờ lão nhân cười khoát tay, đi tới trước mặt nàng, đưa tay sửa lại vạt áo Trần Bình An, nhẹ giọng cười mắng, "Tiểu tử thối, ngươi cho rằng Từ Viễn Hà đời này, cũng chỉ là vì muốn cùng hai người các ngươi uống rượu mà sống? Trở lại quê nhà, nhiều năm như vậy, chẳng lẽ mỗi ngày đều trông mong chờ các ngươi đến thăm ta sao? Không có chuyện gì, mở võ quán, cùng bằng hữu giang hồ uống rượu uống trà, cùng quan phủ làm chút quan hệ, ban ngày truyền thụ các đệ tử công phu quyền cước, buổi tối tu sửa sơn thủy du ký, rất bận. Người đến trên đời, đi một lần này, sống đến tuổi này của ta, có thể sống thì sống, nên đi thì đi."
+Từ Viễn Hà đứng dậy bên bàn.
+
+Hắn vừa định nói, đem những lời đã ấp ủ từ lâu ra, lão nhân đã cười khoát tay, bước tới sửa vạt áo cho hắn, nhẹ giọng mắng:
+
+- Tiểu tử thối, ngươi tưởng đời này Từ Viễn Hà chỉ sống để uống rượu với hai ngươi thôi sao? Về quê bao nhiêu năm, chẳng lẽ ngày nào cũng ngóng các ngươi tới thăm? Không có đâu. Mở võ quán, uống rượu uống trà với bằng hữu giang hồ, qua lại quan phủ, ban ngày dạy đệ tử quyền cước, ban đêm sửa sơn thủy du ký, bận lắm. Người đến thế gian đi một chuyến, sống tới tuổi ta, còn sống được thì sống, tới lúc đi thì đi.
 
 Trần Bình An muốn nói lại thôi.
 
-Từ Viễn Hà lui về phía sau hai bước, cười gật gật đầu, Trần Bình An gã này bộ dáng còn rất đoan chính, là anh tuấn vài phần so với Trương Sơn Phong tiểu tử kia.
+Từ Viễn Hà lùi hai bước, cười gật đầu. Tiểu tử này dáng vẻ khá đoan chính, còn anh tuấn hơn Trương Sơn Phong vài phần.
 
-Lão nhân cuối cùng nói: "Ba vầng trăng sáng thiên hạ hoang dã, có bao nhiêu kiếm khách chết tha hương, không phải cũng là mỗi người nói đi là đi sao? Suy nghĩ một chút bọn họ, quay đầu lại nhìn Từ Viễn Hà, thì không nên lải nhải như đàn bà."
+Cuối cùng lão nói:
 
-Trần Bình An hai tay ôm quyền, "Từ đại ca, bảo trọng nhiều hơn."
+- Dưới ba vầng trăng sáng của Man Hoang Thiên Hạ, biết bao kiếm khách chết nơi đất khách, ai chẳng nói đi là đi? Nghĩ tới họ rồi quay lại nhìn Từ Viễn Hà, đừng lải nhải như đàn bà nữa.
 
-Lão nhân tóc bạc thẳng lưng, ôm quyền thật mạnh, "Núi cao nước dài, thuận buồm xuôi gió."
+Trần Bình An ôm quyền:
 
-Đoàn người đi bộ rời khỏi huyện thành tiên du, ở chỗ sơn thủy yên tĩnh, Khương Thượng Chân run lên tay áo, trước mang đám trẻ con kia đều thu vào trong tay áo càn khôn, sau đó cùng Trần Bình An cùng Bùi Tiền, ngự phong đi hướng chiếc đò ngang vân thuyền kia, thật ra độ thuyền cách đỉnh núi phái Thanh Chi chỉ ba trăm dặm, chẳng qua tiên nhân chướng nhãn, chỉ bằng vị lão thần tiên Quan Hải cảnh thích thanh tịnh tu hành kia, nhắm chừng trừng mắt tìm mấy trăm năm cũng không được.
+- Từ đại ca, bảo trọng.
 
-Độ thuyền chuyến này đi về phương bắc, tự nhiên sẽ đi ngang qua con sông lớn vào biển ở cửa nhà Vân Lâm Khương thị.
+Lão nhân tóc bạc đứng thẳng lưng, trịnh trọng ôm quyền:
 
-Trần Bình An đi đến đầu thuyền, quan sát con sông lớn uốn lượn như rồng kia.
+- Núi cao nước dài, thuận buồm xuôi gió.
 
-Khương Thượng Chân và Bùi Tiền đi tới bên cạnh.
+Đoàn người đi bộ rời huyện Tiên Du. Tới nơi sơn thủy vắng vẻ, Khương Thượng Chân giũ tay áo, trước thu hết đám trẻ vào tụ lý càn khôn, rồi cùng Trần Bình An, Bùi Tiền ngự gió tới chiếc vân thuyền.
 
-Bùi Tiền nhẹ giọng nói: "Sư phụ, Vương Chu kia, hình như bế quan ở nơi nào đó trong bí cảnh dưới đáy biển, có dấu hiệu phá cảnh."
+Thật ra độ thuyền chỉ cách đỉnh Thanh Chi phái ba trăm dặm. Nhưng có tiên nhân chướng nhãn pháp, lão thần tiên Quan Hải cảnh thích thanh tu ấy dù trợn mắt tìm mấy trăm năm, e cũng không thấy.
 
-Trần Bình An gật gật đầu.
+Chuyến này thuyền đi về bắc, tự nhiên sẽ qua cửa sông Đại Độc đổ ra biển trước nhà Vân Lâm Khương thị.
 
-Trĩ Khuê là chân long duy nhất trên thế gian, tụ tập vô số khí vận trong người, khi Vương Chu lúc trước vẫn là Tiên Nhân cảnh bình cảnh, đã có thể đối đãi như nửa Phi Thăng cảnh. Cho nên mới có thể bắt đôi chém giết một trận với Phi Phi kia, ở chiến trường Lão Long thành, còn có thể chịu một côn khuynh lực của Viên Thủ, cũng chỉ là bị thương nặng trên gân cốt da thịt, lại chưa từng chân chính tổn thương tới căn bản đại đạo của nàng.
+Trần Bình An tới mũi thuyền, nhìn xuống dòng sông lớn uốn lượn như rồng.
 
-Khương Thượng Chân ghé vào lan can, thổn thức không thôi: "Nếu không phải còn có Thanh Chung phu nhân của Chuyên Thủy Hố, được chức "Vũ Sư" của văn miếu phong chính, chỉ huy toàn bộ loài giao long trên lục địa, chia đi một bộ phận thuỷ vận cuồn cuộn, bằng không Vương Chu tiểu quỷ này, một khi xuất quan tễ thân Phi Thăng cảnh, sẽ thật sự là vô pháp vô thiên."
+Khương Thượng Chân và Bùi Tiền cũng tới bên cạnh.
 
-Trần Bình An ánh mắt đen tối không rõ, nói: "Nàng luôn am hiểu xu lợi tránh hại, huống chi đối với áp thắng người tự nhiên đối với nàng, chỉ biết đi một người, lại tới một người, dù sao mặc kệ là ai, khẳng định vẫn luôn sẽ có."
+Bùi Tiền khẽ nói:
 
-Khương Thượng Chân nói: "Chỉ riêng ngõ Nê Bình kia của ngươi, khiến người ta đi mà nơm nớp lo sợ nhất. Không nói chuyện sơn chủ, phiên vương Tống Mục hôm nay đang ở bên đô, tỳ nữ càng là một con chân long sắp phi thăng cảnh, lão Tào gia tổ trạch ở bên kia, Tào Hi Tào Tuấn một nhà hai kiếm tiên, hơn nữa Cố Xán ở Bạch Đế thành kia, lúc này cũng sống rất phong sinh thủy khởi, nghe nói vài năm trước đây, lần thứ hai xuống núi rèn luyện, quấn lấy đạo lý một vị Ngọc Phác cảnh xuất thân dã tu, đuổi theo nói nhiều năm, mỗi ngày chém giết bên cạnh cằn nhằn, dã tu Ngọc Phác cảnh kia thiếu chút nữa bị Cố Xán bức điên, cuối cùng thế mà cùng Cố Xán trở về Bạch Đế thành."
+- Sư phụ, Vương Chu hình như đang bế quan trong một bí cảnh dưới đáy biển, có dấu hiệu phá cảnh.
 
-Trần Bình An hỏi: "Không phải dã tu Ngọc Phác cảnh kiêng kị Bạch Đế thành, hoặc là đã sớm thèm nhỏ dãi đạo pháp Bạch Đế thành?"
+Trần Bình An gật đầu.
 
-Khương Thượng Chân lắc đầu: "Đúng là không phải, chỉ là đạo tâm không chịu nổi Cố Xán."
+Trĩ Khuê là chân long duy nhất trên đời, vô số khí vận tụ vào một thân. Khi còn ở bình cảnh Tiên Nhân, Vương Chu đã có thể xem như nửa Phi Thăng cảnh. Bởi thế nàng mới có thể đánh một trận ngang ngửa với Phi Phi, ở chiến trường Lão Long thành lại chịu được một côn dốc sức của Viên Thủ, chỉ trọng thương da thịt gân cốt, chẳng thật sự tổn hại căn bản đại đạo.
 
-Trần Bình An im lặng không lên tiếng.
+Khương Thượng Chân tựa lan can, thổn thức:
 
-Chỉ nói đến kiên nhẫn, thật ra năm đó trong ba người, Cố Xán nhỏ tuổi nhất luôn là tốt nhất.
+- Nếu không còn Thanh Chung phu nhân [?] ở Chuyên Thủy khanh [?], được Văn Miếu phong chính chức Vũ Sư, thống lĩnh giao long trên lục địa, chia bớt một phần thủy vận cuồn cuộn, tiểu quỷ Vương Chu xuất quan vào Phi Thăng cảnh rồi sẽ thật sự vô pháp vô thiên.
 
-Nghĩ tới những người từng có nước mũi, nghĩ tới Lưu Tiện Dương, nhớ tới Lưu Tiện Dương, lập tức nghĩ đến một tên Xa Nguyệt không quen biết, trong nháy mắt nghĩ đến suy nghĩ, nghĩ đến Tư Đồ Long Diệp hình như có chút ý tưởng đối với Lưu Tiện Dương, nhớ tới vị kiếm tu bình cảnh Long Môn cảnh trên phố Ngọc Liễn này, khó tránh khỏi nhớ tới năm tuyệt mới cũ của Kiếm Khí Trường Thành, nhớ tới cái này, lại nhớ tới kiếm thuật Hạo Nhiên Tam Tuyệt của Bùi Sàm ở bên trong, lại nhớ tới ba sự kiện Hạo Nhiên Cẩm Tú của Thôi Sàm, nghĩ đến đại sư huynh "Vất vả hộ đạo vấn tâm cục", Trần Bình An liền lập tức hồi tưởng lại tâm niệm, một lần nữa nhớ tới Ngũ Tuyệt kia...
+Ánh mắt Trần Bình An tối đi:
 
-A Lương là vật đánh cược tốt nhất, nước bọt gội đầu, lão điếc là người thì nói tiếng người, sắc nước hương trời của Lục Chi, từ xưa đại kiếm tiên gạo thâm tình không lưu được.
+- Nàng xưa nay giỏi xu lợi tránh hại. Huống hồ người trời sinh áp thắng nàng đi một người lại có một người tới. Dù là ai, tóm lại luôn có.
 
-Ta thề của Tư Đồ Long Tướng là thật, lão tử nói một câu công bằng, Đổng Hắc than tiêu tiền như nước chảy, trước khi Vương Hãn Thủy đánh nhau ta có thể, sau khi đánh nhau tính cho ta.
+Khương Thượng Chân nói:
 
-Trần Bình An cũng nằm úp sấp trên lan can, gió mát quất vào mặt.
+- Chỉ riêng ngõ Nê Bình nhà ngươi đã khiến người ta đi qua mà nơm nớp. Không nói sơn chủ, phiên vương Tống Mục nay ở bồi đô, tỳ nữ lại là chân long sắp vào Phi Thăng cảnh. Nhà tổ lão Tào ở đó có Tào Hi, Tào Tuấn, một nhà hai kiếm tiên. Cố Sán bên Bạch Đế thành cũng sống rất tốt. Nghe nói vài năm trước xuống núi rèn luyện lần thứ hai, hắn bám lấy một Ngọc Phác cảnh xuất thân dã tu để giảng đạo lý, đuổi theo mấy năm, ngày nào cũng vừa chém giết vừa lải nhải, suýt ép người ta phát điên. Cuối cùng dã tu ấy lại theo hắn về Bạch Đế thành.
 
-Khương Thượng Chân đột nhiên nói: "Chuyện ý niệm phải chú ý. Một khi chân chính hiển hóa thành tâm viên ý mã, tương đương với một nửa hóa thiên ma ngoại thiên, mặc dù ta chưa từng trải qua loại chuyện này, nhưng kẻ ngu lên núi cũng biết, rất phiền toái."
+Trần Bình An hỏi:
 
-Trần Bình An gật gật đầu, "Đang sửa."
+- Không phải vì kiêng kỵ Bạch Đế thành, hay vốn thèm đạo pháp nơi đó sao?
 
-Đây là di chứng để lại ở Kiếm Khí Trường Thành quá lâu, để lại. Tu lực còn tốt hơn một chút, chuyện tu tâm, từ xưa đã là con dao hai lưỡi. Trần Bình An lại không muốn đi con đường trảm tam thi "Thư sinh" Dương Ngưng tính, quá mức tới gần đạo môn. Nhưng từng có một vị tăng nhân trong núi, nói rõ với Trần Bình An, nghiên cứu tập phật pháp, cũng không phải là đào thiện. Có những lời này, Trần Bình An sẽ yên tâm hơn rất nhiều.
+Khương Thượng Chân lắc đầu:
 
-Cho nên trước đó hỏi Diêu Tiên Chi vị "Tăng nhân trẻ tuổi" kia, có ở tòa chùa miếu nào đó của Tích Đồng Diệp Châu hay không, thật ra chính là Trần Bình An muốn chủ động tìm kiếm phương pháp phá giải, tốt nhất là có thể giúp mình trực chỉ bản tâm. Phật pháp Ngưu Đầu Thiền nhất mạch, chỉ là một câu "Thanh thanh thúy trúc tất cả đều là pháp thân, sầu não hoa vàng không gì không thể sánh bằng", vẫn là không đủ, cho dù Trần Bình An mượn điều này kéo dài ngộ ra, ở bên bờ bờ hoàng hạc phúc địa Vân Quật phúc địa nói ra một câu "hoa sen không rơi", như hoa như hoa tự nở, vẫn là không đủ.
+- Thật sự không. Chỉ là đạo tâm chịu chẳng nổi Cố Sán.
 
-Trần Bình An đột nhiên ngẩng đầu nhìn màn trời, lại cúi đầu nhìn theo con sông lớn kia, vẫn nhìn về phía trung bộ Bảo Bình châu, nói: "Ta đi một chuyến đến Đại Độc từ miếu, hội hợp ở phụ cận bồi đô."
+Trần Bình An im lặng.
 
-Khương Thượng Chân nói: "Mối quấy chưởng của sơn chủ, phải xuất thần nhập hóa."
+Chỉ nói kiên nhẫn, trong ba người năm xưa, Cố Sán nhỏ tuổi nhất vốn luôn giỏi nhất.
 
-Bùi Tiền hỏi: "Ta và sư phụ cùng đi?"
+Nghĩ tới thằng nhóc thò lò mũi xanh, hắn lại nghĩ tới Lưu Tiện Dương. Từ Lưu Tiện Dương nghĩ ngay tới Xa Nguyệt chưa từng gặp, tâm niệm xoay chuyển, nhớ Tư Đồ Long Diệp hình như có chút ý với Lưu Tiện Dương. Nghĩ tới nữ kiếm tu bình cảnh Long Môn ở phố Ngọc Liễn ấy, khó tránh nhớ Ngũ Tuyệt cũ mới của Kiếm Khí Trường Thành. Rồi từ đó nghĩ tới Hạo Nhiên tam tuyệt về kiếm thuật, có Bùi Sàm trong đó; lại nhớ ba chuyện “cẩm tú Hạo Nhiên” của Thôi Sàm, nhớ đại sư huynh vất vả bày cục hộ đạo vấn tâm.
 
-Trần Bình An lắc đầu cười nói: "Ngự kiếm cực nhanh, ngươi không theo kịp."
+Trần Bình An lập tức thu tâm niệm về, nghĩ lại Ngũ Tuyệt kia...
 
-Bùi Tiền gật gật đầu.
+A Lương đánh cược giỏi nhất, gội đầu bằng nước bọt; lão điếc gặp người nói tiếng người; Lục Chi quốc sắc thiên hương; từ xưa thâm tình không giữ nổi Mễ đại kiếm tiên [?].
 
-Trần Bình An vươn hai ngón tay, hướng về phía trước quét một cái, "Đi."
+Tư Đồ Long Tương thề là thật; lão Cố Kiến Long nói một câu công đạo; Đổng Than Đen tiêu tiền như nước; Vương Hãn Thủy trước khi đánh thì “để ta”, đánh xong lại “tính cho ta” [?].
 
-Trường kiếm ra khỏi vỏ, nhanh như chớp, xông thẳng lên trời.
+Trần Bình An cũng tựa người lên lan can, gió mát phả mặt.
 
-Trần Bình An hai đầu gối khẽ khụy xuống, một người đột ngột từ mặt đất bay lên, toàn bộ thuyền đò trên mây đều theo đó chìm xuống, thế mà trực tiếp hạ xuống mấy chục trượng, rơi vào trong một mảng lớn biển mây.
+Khương Thượng Chân chợt nói:
 
-Bùi Tiền ngửa đầu nhìn phía sư phụ chợt lóe rồi biến mất, rất nhanh đã cạn kiệt thị lực cũng không thấy tung tích, gãi gãi đầu, "Quả thật không theo kịp."
+- Phải để ý tâm niệm. Một khi thật sự hiện thành tâm viên ý mã, tương đương nửa Hóa Ngoại Thiên Ma. Tuy ta chưa từng trải qua, nhưng kẻ ngốc lên núi cũng biết chuyện ấy phiền phức lắm.
 
-Khương Thượng Chân cười nói: "Khí phách của kiếm tiên, thể phách của võ phu chỉ cảnh, dốc sức ngự kiếm, dù sao ngươi vẫn là cảnh giới đỉnh phong, có thể đuổi kịp đã kỳ quái rồi. Bằng không sư phụ ngươi làm sao có thể hỏi kiếm Bùi Chẩn."
+Trần Bình An gật đầu:
 
-Bùi Tiền tò mò hỏi: "Nếu lúc ấy ngươi vượt qua tràng vấn kiếm của sư phụ ta, lại thêm tiểu sư huynh?"
+- Đang sửa.
 
-Sư phụ là kiếm tu Ngọc Phác cảnh, võ phu chỉ cảnh.
+Đây là di chứng của việc ở Kiếm Khí Trường Thành quá lâu. Tu lực còn đỡ, tu tâm từ xưa vốn là dao hai lưỡi. Hắn lại không muốn đi đường trảm tam thi của “Thư sinh” Dương Ngưng Tính, quá gần Đạo môn. Nhưng từng có tăng nhân trong núi nói rõ với hắn, nghiên cứu Phật pháp không phải trốn vào cửa thiền. Có lời ấy, hắn yên tâm hơn nhiều.
 
-Chu Phì là kiếm tu Tiên Nhân cảnh hạ cảnh từ Phi Thăng cảnh.
+Bởi vậy, trước kia hỏi Diêu Tiên Chi xem “tăng nhân trẻ tuổi” ấy còn ở một ngôi chùa nào đó của Đồng Diệp Châu không, thật ra là hắn chủ động muốn tìm cách hóa giải, tốt nhất có thể giúp mình trực chỉ bản tâm.
 
-Tiểu sư huynh là bình cảnh Tiên Nhân cảnh.
+Phật pháp nhất mạch Ngưu Đầu thiền, chỉ một câu “Trúc xanh xanh đều là pháp thân, hoa vàng rợp rợp không ngoài Bát Nhã” [?] vẫn chưa đủ. Dù hắn từ đó suy rộng, bên bờ Hoàng Hạc ky ở Vân Quật phúc địa nói câu “hoa sen không rơi”, để hoa tự nở, vẫn chưa đủ [?].
 
-Sư phụ không cần nói nhiều nửa câu, hai người còn lại đều cực kỳ am hiểu chém giết cùng... Chạy trốn.
+Trần Bình An chợt ngẩng nhìn màn trời, lại cúi nhìn theo Đại Độc tới miền giữa Bảo Bình Châu:
 
-Thuật pháp, thần thông, pháp bảo, cùng với bản lĩnh áp đáy hòm, càng là rất nhiều rất nhiều.
+- Ta tới từ miếu Đại Độc một chuyến, hội hợp gần bồi đô.
 
-Nếu Bùi Sàm kia không phải kiếm tu, chỉ là một vị Luyện khí sĩ Phi Thăng cảnh tầm thường, Bùi Tiền căn bản không cần hỏi vấn đề như vậy, rơi vào trong tay ba người sư phụ, không phải bị tươi sống đánh chết, thì cũng là bị chậm rãi hao tổn chết.
+Khương Thượng Chân nói:
 
-Kết quả Khương Thượng Chân nói những lời cơ hồ không khác gì Thôi Đông Sơn: "Bảo toàn tính mạng có biện pháp bảo mệnh, liều mạng có đấu pháp liều mạng."
+- Sơn chủ dùng chiêu quấy nhiễu này, quả thật xuất thần nhập hóa [?].
 
-Bùi Tiền nằm úp sấp trên lan can, nhìn ra phương xa, "Khương tông chủ, cảm ơn."
+Bùi Tiền hỏi:
 
-Khương Thượng Chân nhìn về phương xa, cười nói: "Cám ơn ta đã đi tới thành Thận Cảnh?"
+- Ta theo sư phụ?
 
-Bùi Tiền lắc đầu, "Cảm tạ Vân Quật phúc địa của ngươi, bảo ta gặp sư phụ sớm chút."
+Trần Bình An cười lắc đầu:
+
+- Ngự kiếm rất nhanh, ngươi không theo kịp.
+
+Bùi Tiền gật đầu.
+
+Hắn duỗi hai ngón tay, quét về phía trước:
+
+- Đi.
+
+Trường kiếm ra khỏi vỏ, nhanh như chớp lao thẳng lên trời.
+
+Trần Bình An hơi khuỵu gối, thân hình đột ngột vọt lên. Cả chiếc vân thuyền chìm xuống theo, trực tiếp hạ mấy chục trượng vào một vùng biển mây rộng lớn.
+
+Bùi Tiền ngửa đầu nhìn sư phụ thoắt biến mất, rất nhanh đã hết tầm mắt cũng không còn thấy bóng dáng. Nàng gãi đầu:
+
+- Quả thật không theo kịp.
+
+Khương Thượng Chân cười:
+
+- Khí phách kiếm tiên, thể phách võ phu Chỉ cảnh, dốc sức ngự kiếm. Ngươi dù sao vẫn là Sơn Điên cảnh, đuổi kịp mới lạ. Nếu không sư phụ ngươi sao có thể hỏi kiếm Bùi Sàm?
+
+Bùi Tiền tò mò:
+
+- Khi ấy nếu ngươi kịp tới trận hỏi kiếm của sư phụ, lại thêm tiểu sư huynh thì sao?
+
+Sư phụ là kiếm tu Ngọc Phác cảnh, võ phu Chỉ cảnh.
+
+Chu Phì là kiếm tu từ Phi Thăng cảnh rơi xuống Tiên Nhân cảnh.
+
+Tiểu sư huynh ở bình cảnh Tiên Nhân.
+
+Sư phụ khỏi cần nói, hai người còn lại cũng đặc biệt giỏi chém giết và... chạy trốn.
+
+Thuật pháp, thần thông, pháp bảo cùng những bản lĩnh giữ lại cuối cùng lại càng nhiều.
+
+Nếu Bùi Sàm không phải kiếm tu, chỉ là tu sĩ Phi Thăng cảnh bình thường, Bùi Tiền chẳng cần hỏi. Rơi vào tay ba người sư phụ, hoặc bị đánh chết, hoặc bị chậm rãi tiêu hao tới chết.
+
+Khương Thượng Chân lại đáp gần như hệt Thôi Đông Sơn:
+
+- Giữ mạng có cách giữ mạng, liều mạng có đấu pháp liều mạng.
+
+Bùi Tiền tựa lan can nhìn xa:
+
+- Khương tông chủ, cảm ơn.
+
+Khương Thượng Chân nhìn ra phương xa, cười:
+
+- Cảm ơn ta đã tới Thận Cảnh thành?
+
+Nàng lắc đầu:
+
+- Cảm ơn Vân Quật phúc địa của ngươi, giúp ta gặp sư phụ sớm hơn.
 
 Khương Thượng Chân thở dài.
 
-Ý nghĩ mình có thể đuổi kịp sơn chủ trẻ tuổi, thật đúng là không đuổi kịp ý tưởng của Bùi Tiền.
+Mình theo kịp ý nghĩ sơn chủ trẻ tuổi, lại thật sự chẳng theo kịp ý nghĩ Bùi Tiền.
 
-Bùi Tiền vẻ mặt lạnh nhạt, "Khương tông chủ, về sau nếu có người không thích hợp ra tay, nói với ta một tiếng, ta đi hỏi quyền. Nhưng ngươi nhất định phải cam đoan, không nói cho sư phụ ta, cùng với sư phụ sau khi biết chuyện, cũng sẽ không quá tức giận."
+Nàng thản nhiên nói:
 
-Khương Thượng Chân tươi cười xán lạn nói: "Một lời đã định!"
+- Khương tông chủ, sau này có người nào ngươi không tiện ra tay, cứ nói với ta, ta đi hỏi quyền. Nhưng ngươi phải cam đoan không nói với sư phụ ta. Dù sau này người biết cũng không quá tức giận.
 
-Bùi Tiền cười nheo mắt.
+Khương Thượng Chân cười rạng rỡ:
 
-Khương Thượng Chân đột nhiên lén lén lút lút, nhỏ giọng hỏi: "Đại sư tỷ, sao ta nghe nói Lưu U Châu có ý đối với ngươi như vậy?"
+- Một lời đã định!
 
-Bùi Tiền vẻ mặt nghi hoặc, sau đó lắc đầu, "Không thể nào. Ai thiếu tâm nhãn như vậy, truyền tin tức mù, ta và hắn chỉ gặp một lần ở Lôi Công miếu bên kia, cũng chưa nói chuyện phiếm, dù sao nhìn ngu quá đi."
+Bùi Tiền nheo mắt cười.
 
-Bùi Tiền là thật lòng cảm thấy chuyện này không có khả năng, thích nó làm cái gì, lại bộ dạng không đẹp.
+Hắn chợt lén lút hạ giọng:
 
-Ấn tượng duy nhất đối với Ngai Ngai châu Lưu thị, Bùi Tiền chính là có tiền, khi một mình du lịch vương triều Đại Đoan, Bùi Tiền đã đích thân tới chuyện này. Về phần Lưu U Châu kia, ấn tượng duy nhất, chính là pháp bào trúc y trên người tên ngốc lúc ấy, nhìn thấy kẻ trộm đáng tiền.
+- Đại sư tỷ, sao ta nghe nói Lưu U Châu có ý với ngươi?
 
-Nơi màn trời, một bộ thanh sam ngự kiếm huyền đình.
+Bùi Tiền nghi hoặc rồi lắc đầu:
 
-Trần Bình An hai tay lồng trong tay áo, quan sát nhân gian.
+- Không thể nào. Ai thiếu tâm nhãn thế, truyền tin bậy bạ. Ta với hắn chỉ gặp một lần ở Lôi Công miếu, còn chẳng trò chuyện mấy câu. Dù sao nhìn cũng ngốc lắm.
 
-Đáng tiếc Bảo Bình châu hôm nay, không còn thánh hiền Văn Miếu tọa trấn màn trời nữa.
+Nàng thật lòng cảm thấy chẳng thể có chuyện ấy. Thích mình làm gì, bộ dạng mình lại chẳng đẹp.
 
-Trần Bình An bước ra một bước, thân hình rơi xuống đất, trường kiếm tự trở vào bao.
+Ấn tượng duy nhất của nàng về Lưu thị Ngai Ngai Châu là có tiền. Khi một mình du lịch vương triều Đại Đoan, nàng từng tận mắt chứng kiến. Còn Lưu U Châu, thứ duy nhất để lại ấn tượng là pháp bào trúc y trên người tên ngốc ấy, nhìn đã biết đáng giá vô cùng.
 
-Cách Đại Độc từ miếu còn hơn mười dặm, một bộ thanh sam nhẹ nhàng rơi xuống đất.
+Trên màn trời, một bóng thanh sam ngự kiếm dừng giữa không trung.
 
-Trên quan đạo ngựa xe như nước.
+Trần Bình An lồng tay trong tay áo, nhìn xuống nhân gian.
 
-Trần Bình An đi bên bờ Đại Độc, thu hồi thủ thuật che mắt, quay đầu cười nói: "Thất lễ. Hứa tiên sinh."
+Tiếc rằng Bảo Bình Châu hôm nay không còn thánh hiền Văn Miếu tọa trấn màn trời.
 
-Bên cạnh đột nhiên xuất hiện một nam tử sau lưng Hoành Kiếm, mỉm cười gật đầu nói: "Ta đã nói ai lá gan lớn như vậy, dám từ trên trời thẳng tắp không rét mà rơi xuống như vậy."
+Hắn bước một bước, thân hình rơi xuống, trường kiếm tự về vỏ.
 
-Mặc gia du hiệp, Kiếm Tiên Hứa Nhược.
+Cách từ miếu Đại Độc hơn mười dặm, một bóng thanh sam nhẹ nhàng chạm đất.
 
-Trần Bình An chắp tay hành lễ.
+Trên quan đạo xe ngựa như nước.
 
-Hứa Nhược ôm quyền hoàn lễ.
+Trần Bình An đi ven Đại Độc, thu chướng nhãn pháp, quay đầu cười:
 
-Hai người cùng đi về phía Tế Độc từ miếu.
+- Thất lễ, Hứa tiên sinh.
 
-Trần Bình An hỏi: "Lâm Thủ Nhất còn làm người coi miếu trước mặt?"
+Bên cạnh chợt xuất hiện nam tử đeo ngang kiếm sau lưng, mỉm cười gật đầu:
 
-Hứa Nhược lắc đầu nói: "Không đúng lúc, Lâm Thủ Nhất vừa mới dỡ bỏ chức vụ từ miếu, trở về thư viện Sơn Nhai, lập tức sẽ đảm nhiệm phó sơn trưởng."
+- Ta còn nghĩ ai to gan thế, dám từ trên trời rơi thẳng xuống không kiêng dè.
 
-Trần Bình An hỏi: "Sơn trưởng tân nhiệm của thư viện Sơn Nhai cũng có?"
+Mặc gia du hiệp, kiếm tiên Hứa Nhược.
 
-Hứa Nhược ừ một tiếng, Trần Bình An đã đưa qua một vò rượu ánh trăng, Hứa Nhược tự nhiên mà vậy tiếp nhận bầu rượu, uống một ngụm, nói câu rượu ngon, nói: "Là một vị đại quân tử của thư viện Quan Hồ, Trần Bình An, ngươi không có khúc mắc chứ?"
+Trần Bình An chắp tay hành lễ, Hứa Nhược ôm quyền đáp lễ.
 
-Trần Bình An cười nói: "Lời này nói từ đâu ra, không có chuyện gì."
+Hai người cùng tới từ miếu Tế Độc.
 
-Hứa Nhược đưa Trần Bình An đến quảng trường ngoài cửa từ miếu, giọng nói nửa đùa nửa thật nói: "Giữa ta và ngươi, uống rượu là được rồi, tốt nhất đừng hỏi kiếm."
+Trần Bình An hỏi:
 
-Trần Bình An cười gật đầu, "Rất khó."
+- Lâm Thủ Nhất vẫn làm người coi miếu ở đây?
 
-Hứa Nhược xoay người rời đi.
+Hứa Nhược lắc đầu:
 
-Trong mắt người bình thường, vị du hiệp Mặc gia này chỉ là một hán tử lười nhác.
+- Không khéo rồi. Hắn vừa thôi chức, trở về thư viện Sơn Nhai, sắp làm phó sơn trưởng.
 
-Trần Bình An chỉnh lại vạt áo, một mình đi hướng cửa chính từ miếu.
+- Thư viện cũng có sơn trưởng mới rồi?
 
-Trần Bình An đột nhiên dừng bước, quay đầu nhìn phía một hàng ba người.
+Hứa Nhược ừ. Trần Bình An đã đưa tới một bầu rượu Ánh Trăng. Hắn tự nhiên nhận lấy, uống một ngụm, khen rượu ngon rồi nói:
 
-Người quen chiếm đa số.
+- Là một vị đại quân tử của thư viện Quan Hồ. Trần Bình An, ngươi không có khúc mắc chứ?
 
-Tống Tập Tân từng hàng xóm ngõ Nê Bình, hôm nay phiên vương Đại Ly Tống Mục.
+Trần Bình An cười:
 
-Ngõ Hạnh Hoa Mã Khổ Huyền.
+- Lời ấy từ đâu ra, không có chuyện gì.
 
-Còn có một Địa Tiên trẻ tuổi không quen biết, là kiếm tu không thể nghi ngờ, nhưng mà võ vận trên người, có chút không tầm thường.
+Hứa Nhược đưa hắn tới quảng trường trước cửa từ miếu, nửa đùa nửa thật:
 
-Có thể là vị bằng hữu bị Mã Khổ Huyền nói thành là "một nửa bằng hữu" bên trong. Kiếm tu Chân Võ sơn, công việc dư thừa, người này hình như còn được coi là Lý Đoàn Cảnh đệ tam Bảo Bình châu, bởi vì danh hiệu "Lý Đoàn Cảnh đệ nhị", từng rơi vào trên người Phong Tuyết miếu kiếm tiên Ngụy Tấn, chẳng qua nghe nói hôm nay Ngụy Tấn đã là đại kiếm tiên, cái này vốn là cách nói tán dương Ngụy Tấn tư chất luyện kiếm cực tốt, giống như biến thành mắng chửi người, cũng chỉ đành chuyện xưa không đề cập tới.
+- Ta với ngươi uống rượu là được, tốt nhất đừng hỏi kiếm.
 
-Mã Khổ Huyền chậc chậc nói: "Trận thứ ba, để cho ta đợi hơn hai mươi năm, Trần Bình An ngươi có thể a."
+Trần Bình An cười gật đầu:
 
-Trần Bình An xoay người, đối mặt ba người kia, cười tủm tỉm nói: "Một trong những dự khuyết trẻ tuổi, ta không thể trêu vào."
+- Khó lắm.
 
-Lúc dư thừa đó dừng bước, giơ hai tay lên, "Thần tiên đánh nhau, đừng mang theo ta."
+Hứa Nhược xoay người đi.
 
-Tống Tập Tân cùng người này sóng vai mà đứng, gật đầu nói: "Giống nhau."
+Trong mắt người thường, vị Mặc gia du hiệp ấy chỉ là một hán tử lười biếng.
 
-Mã Khổ Huyền vẫn đi về phía trước, ánh mắt cực nóng, "Mang Nguyệt của Man Hoang thiên hạ, thanh niên Khương thái công của Thanh Thần sơn, một người trong mười người trẻ tuổi, hai hậu bù, ta đều lĩnh giáo rồi, bình thường, rất hữu danh vô thực, chỉ xứng phân thắng bại, không xứng phân sinh tử."
+Trần Bình An sửa vạt áo, một mình tới cửa chính từ miếu.
 
-Trần Bình An cười nói: "Vậy ta sẽ phân thắng bại với ngươi? Hình như vừa vặn ba trận đều là như nhau. Nói trước cho tốt, chuyện không quá tam, quý trọng thật tốt một lần cơ hội cuối cùng."
+Chợt hắn dừng bước, quay đầu nhìn ba người đang tới.
 
-Mã Khổ Huyền dừng bước, hai tay mười ngón giao nhau, nhẹ nhàng ép xuống, "Đánh ở chỗ nào?"
+Phần nhiều là người quen.
 
-Trần Bình An nói: "Hôm nay thì thôi, sau đó là đi Chân Võ sơn, hay là đi Lạc Phách sơn, đều tùy ngươi."
+Tống Tập Tân, hàng xóm ngõ Nê Bình năm xưa, nay là phiên vương Đại Ly Tống Mục.
 
-Mã Khổ Huyền mỉm cười nói: "Không bằng ở chỗ này?"
+Mã Khổ Huyền ngõ Hạnh Hoa.
 
-Trần Bình An trầm mặc một lát, cười tươi, hai tay áo choàng, lặp lại nửa câu trước: "Hôm nay bỏ đi."
+Còn một Địa tiên trẻ tuổi không quen, chắc chắn là kiếm tu, nhưng võ vận trên người hơi khác thường.
 
-Tống Tập Tân đi hướng Trần Bình An, "Có ngại cùng đi không?"
+Hẳn là kẻ Mã Khổ Huyền từng gọi “nửa bằng hữu”, kiếm tu Chân Võ sơn Dư Thời Vụ. Hình như hắn còn được coi là Lý Đoàn Cảnh thứ ba của Bảo Bình Châu. Danh hiệu “Lý Đoàn Cảnh thứ hai” từng thuộc về kiếm tiên Ngụy Tấn của Phong Tuyết miếu. Nhưng nghe nói nay Ngụy Tấn đã là đại kiếm tiên, lời vốn khen tư chất luyện kiếm cực cao ấy lại thành ra mắng người, chỉ đành chẳng nhắc chuyện cũ.
 
-Trần Bình An không nói gì, cuối cùng hai người cùng nhau đi về phía cửa chính từ miếu, bước lên từng bậc, vượt qua bậc cửa.
+Mã Khổ Huyền chậc chậc:
 
-Người chân chính kiêng kỵ, không phải Mã Khổ Huyền, mà là Dư Thời Vụ hạ quyết tâm sống chết mặc bây.
+- Trận thứ ba, để ta đợi hơn hai mươi năm. Trần Bình An, ngươi khá lắm.
 
-Không phải kiêng kị tu vi cảnh giới của vị kiếm tu trẻ tuổi này, mà chỉ là Trần Bình An đã quen lo lắng lỡ như trên núi có một vạn thì chính là mười ngàn.
+Trần Bình An xoay lại, đối diện ba người, cười tủm tỉm:
 
-Mã Khổ Huyền cùng Dư Thời vụ lưu lại ngoài cửa, người sau mỉm cười nói: "Nếu phân thắng bại, hình như đánh không lại."
+- Một trong những người dự khuyết mười người trẻ tuổi, ta chẳng dám trêu.
 
-Mã Khổ Huyền biết tính tình của Dư Thời Vụ, thật đúng là không phải ngậm cát xạ ảnh, hoặc là châm ngòi thổi gió, nửa bằng hữu này, hoặc là không nói lời nào, hoặc là nói thật.
+Dư Thời Vụ dừng bước, giơ hai tay:
 
-Năm xưa Mã Khổ Huyền vừa đi Chân Võ sơn, ghét nhất là cái thừa thời vụ này, chẳng qua ở lâu trên núi, ngược lại chán ghét không nổi. Nếu dựa theo bối phận, tuổi tác không lớn, còn là sư bá tổ của Mã Khổ Huyền. Đơn giản mà nói, thời vụ còn lại chính là sư bá của Chân Võ sơn sơn chủ, về phần tuổi còn nhỏ, bối phận như thế nào, thuộc về từ trên trời rơi xuống. Hứa Bạch năm đó sở dĩ sẽ đi Chân Võ sơn, chính là theo hai vị binh gia lão tổ họ Úy lần lượt họ Khương, trước sau đến Phong Tuyết miếu cùng Chân Võ sơn hạ tông. Mà thời vụ còn lại, gọi hai vị binh gia tổ sư gia Trung Thổ Thần Châu, đều chỉ cần gọi một tiếng sư bá, sư thúc.
+- Thần tiên đánh nhau, đừng kéo ta vào.
 
-Một trận đại chiến cuốn theo hai tòa thiên hạ qua đi, phong lưu luôn bị mưa vùi gió thổi đi, người kết thúc vô số, đồng thời nước rơi đá mòn, ứng vận mà sinh, tranh độ, quật khởi rất nhiều. Nhưng cuối cùng ai độc chiếm ngôi đầu, Mã Khổ Huyền còn chưa cùng tên kia đánh trận thứ ba, là mình hay hắn, khó mà nói, nhưng mà Mã Khổ Huyền đã có thể khẳng định, tuyệt đối không phải là thiếu nguyệt, thuần thanh cùng Hứa Bạch. Về phần nửa thời vụ bằng hữu bên cạnh, thân là một Luyện khí sĩ, lại quá mức ỷ lại võ vận, hơn nữa khẩu vị quá lớn, chỉ có thể dựa vào chờ, cho dù binh gia vì ứng đối trận đại chiến kia, được văn miếu ngầm thừa nhận cho phép, phá lệ cho hai phần "võ vận", vẫn còn thiếu hai phần mới có thể bổ sung đủ, hôm nay đại chiến đều đã kết thúc, người này cũng chỉ có thể tiếp tục giương mắt nhìn.
+Tống Tập Tân đứng ngang hắn, gật đầu:
 
-Đoán chừng đây đều là tính toán của con Tú Hổ kia, văn miếu Trung Thổ cùng hai vị tổ sư gia binh gia, đều chỉ có thể bịt mũi nhận.
+- Ta cũng vậy.
 
-Mã Khổ Huyền cùng Dư Vụ đi đến bên sông Đại Độc, Mã Khổ Huyền nhai rễ cỏ, hai tay ôm lấy cái ót.
+Mã Khổ Huyền vẫn tiến tới, ánh mắt nóng rực:
 
-Lúc dừng chân ngồi ở một bên, cảm thán nói: "Trần Bình An hình như nhìn ra được nguồn gốc của ta, không hổ là một vị võ phu đăng đỉnh võ đạo chỉ cảnh."
+- Xa Nguyệt của Man Hoang Thiên Hạ, Thuần Thanh [?] ở Thanh Thần sơn, một trong mười người trẻ tuổi, hai người dự khuyết, ta đều lĩnh giáo rồi. Bình thường, hữu danh vô thực, chỉ đáng phân thắng bại, chẳng đáng phân sinh tử.
 
-Mã Khổ Huyền cười nói: "Cũng không phải Thập Nhất cảnh."
+Trần Bình An cười:
 
-Dư Thời Vụ khuyên nhủ: "Mã Khổ Huyền, nghe ta, thật sự đừng đánh."
+- Vậy ta phân thắng bại với ngươi? Hình như vừa khéo cả ba trận đều giống nhau. Nói trước, quá tam ba bận, quý trọng cơ hội cuối cùng cho tốt.
 
-Mã Khổ Huyền ngửa người ra sau, nhếch chân lên, nhếch nhếch khóe miệng: "Ngươi thật sự cho rằng ta không tìm hắn, tên kia sẽ không tới tìm ta?"
+Mã Khổ Huyền dừng lại, đan mười ngón tay, nhẹ nhàng ép xuống:
 
-Dư Thời Vụ nghi hoặc nói: "Ngươi vẫn luôn không thích kể chuyện quê nhà, trước kia ta cũng không hiếu kỳ về những thứ này, chẳng lẽ ngươi cùng Trần Bình An kia có khúc mắc bế tắc không giải được?"
+- Đánh ở đâu?
 
-Mã Khổ Huyền phun ra cỏ dại đã nhai nát, bắt đầu nhắm mắt dưỡng thần, không đưa ra đáp án. Có chút lão hoàng lịch, lật không được, phải có người đi xé bỏ.
+- Hôm nay thì thôi. Sau này tới Chân Võ sơn hay Lạc Phách sơn đều tùy ngươi.
 
-Chậm rãi đi ở trong từ miếu, Tống Tập Tân cười hỏi: "Ba quyển sách kia, khi nào trả lại cho ta?"
+Mã Khổ Huyền mỉm cười:
 
-Lúc trước hai người đều tự mình mời ba nén hương, trong từ miếu đầu người đông đúc, khắp nơi đều có vẻ hơi chen chúc.
+- Chi bằng ngay đây?
 
-Trần Bình An nói: "Ta đâu có lấy đâu."
+Trần Bình An im lặng một lát, nụ cười càng tươi, lồng hai tay trong tay áo, nhắc lại nửa câu đầu:
 
-Tống Tập Tân tức giận cười nói: "Trần Bình An, làm người có thể rộng rãi sáng sủa chút hay không?"
+- Hôm nay thì thôi.
 
-Năm đó Tề tiên sinh để lại cho Tống Tập Tân sáu quyển sách, trong đó ba quyển sách nho gia, 《Tiểu học》, 《 Lễ Nhạc》, 《 Quan Chỉ》. Ba quyển tạp thư, thuật toán 《 Tinh Vi 》, kỳ phổ《 Đào Lý》, văn tập 《Sơn Hải Sách》. Tống Tập Tân lúc trước cùng tỳ nữ Trĩ Khuê cùng nhau rời khỏi Ly Châu Động Thiên, theo Tống Trường Kính đi hướng kinh thành Đại Ly, ở trong tòa nhà ngõ Nê Bình để lại ba quyển đầu, chỉ mang đi ba quyển tạp thư.
+Tống Tập Tân đi tới:
 
-Trần Bình An nói: "Ta quả thật không lấy, nếu sách vở mọc chân, tự ngươi tìm đi. Nhắc nhở một câu, hỏi người bên cạnh một chút, đừng để dưới đèn tối."
+- Có ngại cùng đi không?
+
+Trần Bình An chẳng nói. Cuối cùng hai người cùng hướng tới cửa chính, bước lên từng bậc đá, vượt ngưỡng cửa từ miếu.
+
+Người hắn thật sự kiêng dè không phải Mã Khổ Huyền, mà là Dư Thời Vụ đã quyết đứng ngoài xem.
+
+Hắn không kiêng tu vi cảnh giới của kiếm tu trẻ tuổi này, chỉ là đã quen nghĩ tới vạn nhất. Trên núi, một khi chuyện vạn nhất xảy ra, đó chính là cả vạn [?].
+
+Mã Khổ Huyền và Dư Thời Vụ ở lại ngoài cửa. Người sau mỉm cười:
+
+- Nếu phân thắng bại, hình như ngươi đánh không lại.
+
+Mã Khổ Huyền hiểu tính hắn. Đây thật sự không phải bóng gió, cũng chẳng châm dầu vào lửa. Nửa bằng hữu này hoặc không nói, hoặc nói thật.
+
+Năm xưa mới tới Chân Võ sơn, người Mã Khổ Huyền ghét nhất chính là Dư Thời Vụ. Ở lâu rồi, ngược lại chẳng ghét nổi. Tuổi hắn không lớn, nhưng xét bối phận còn là sư bá tổ của Mã Khổ Huyền. Nói đơn giản, hắn là sư bá của sơn chủ Chân Võ sơn, còn tuổi nhỏ mà bối phận cao thế nào thì đó là từ trời rơi xuống.
+
+Năm ấy Hứa Bạch tới Chân Võ sơn vì hai lão tổ Binh gia, một họ Úy, một họ Khương, lần lượt tới hai hạ tông Phong Tuyết miếu và Chân Võ sơn. Dư Thời Vụ gọi hai tổ sư Binh gia ở Trung Thổ Thần Châu chỉ cần một tiếng sư bá, sư thúc.
+
+Đại chiến cuốn hai tòa thiên hạ đã qua, phong lưu luôn bị mưa vùi gió cuốn, vô số người rời sân. Đồng thời nước rút đá hiện, không ít người ứng vận mà sinh, tranh nhau vượt dòng, vùng lên.
+
+Cuối cùng ai độc chiếm ngôi đầu, Mã Khổ Huyền còn chưa đánh trận thứ ba với tên ấy, là mình hay hắn vẫn khó nói. Nhưng hắn đã có thể khẳng định, tuyệt đối không phải Xa Nguyệt, Thuần Thanh hay Hứa Bạch.
+
+Nửa bằng hữu Dư Thời Vụ bên cạnh, thân là luyện khí sĩ lại quá dựa vào võ vận, khẩu vị quá lớn, chỉ có thể chờ. Dù Binh gia vì đối phó đại chiến được Văn Miếu ngầm cho phép phá lệ chia hai phần võ vận, hắn vẫn thiếu hai phần nữa mới đủ. Nay chiến tranh đã xong, hắn đành tiếp tục giương mắt ngóng.
+
+E tất cả đều nằm trong tính toán của Tú Hổ. Văn Miếu Trung Thổ cùng hai tổ sư Binh gia chỉ đành bịt mũi nhận.
+
+Mã Khổ Huyền và Dư Thời Vụ tới bờ Đại Độc. Mã Khổ Huyền nhai rễ cỏ, hai tay ôm sau gáy.
+
+Dư Thời Vụ ngồi xuống cạnh hắn, cảm thán:
+
+- Trần Bình An hình như nhìn ra lai lịch ta rồi. Không hổ là võ phu đã đăng đỉnh Chỉ cảnh.
+
+Mã Khổ Huyền cười:
+
+- Có phải Thập Nhất cảnh đâu.
+
+Dư Thời Vụ khuyên:
+
+- Mã Khổ Huyền, nghe ta, thật sự đừng đánh.
+
+Hắn ngả người ra sau, nhấc chân, nhếch miệng:
+
+- Ngươi tưởng ta không tìm hắn thì hắn sẽ không tìm ta?
+
+Dư Thời Vụ nghi hoặc:
+
+- Ngươi xưa nay không thích kể chuyện quê, trước kia ta cũng chẳng tò mò. Chẳng lẽ giữa ngươi và Trần Bình An có khúc mắc không thể gỡ?
+
+Mã Khổ Huyền nhổ cỏ đã nhai nát, nhắm mắt dưỡng thần, không đáp.
+
+Có những trang lịch cũ chẳng lật qua được, phải có người xé bỏ.
+
+Chậm rãi bước trong từ miếu, Tống Tập Tân cười hỏi:
+
+- Ba quyển sách ấy, bao giờ trả ta?
+
+Vừa rồi mỗi người đều thỉnh ba nén hương. Trong miếu đông nghịt, đâu cũng hơi chen chúc.
+
+Trần Bình An nói:
+
+- Ta có lấy đâu.
+
+Tống Tập Tân tức quá hóa cười:
+
+- Trần Bình An, làm người có thể thẳng thắn một chút không?
+
+Năm xưa Tề tiên sinh để lại cho hắn sáu quyển sách. Ba quyển Nho gia là 《Tiểu Học》, 《Lễ Nhạc》, 《Quan Chỉ》; ba quyển tạp thư gồm sách toán 《Tinh Vi》, kỳ phổ 《Đào Lý》, văn tập 《Sơn Hải Sách》.
+
+Khi cùng tỳ nữ Trĩ Khuê rời Ly Châu động thiên, theo Tống Trường Kính tới kinh thành Đại Ly, Tống Tập Tân để ba quyển đầu ở nhà ngõ Nê Bình, chỉ mang ba quyển tạp thư theo.
+
+Trần Bình An nói:
+
+- Ta thật sự không lấy. Sách mọc chân thì ngươi tự đi tìm. Nhắc một câu, hỏi người bên cạnh, đừng để tối dưới chân đèn.
 
 Tống Tập Tân nửa tin nửa ngờ.
 
-Trần Bình An nói: "Ba quyển sách đó, hôm nay ở thị trường Đại Ly giá bao nhiêu, ta không rõ ràng lắm. Năm đó giá thị trường bao nhiêu, là ngươi không rõ ràng lắm, cho nên có hay không, thật ra vẫn không có gì khác nhau. Quyển 《Tiểu học 》kia, năm đó tính cả Đại Ly Đại Tùy cùng Hoàng Đình quốc ở trong, ta tìm được tổng cộng tám phiên bản, đắt nhất sáu mươi lăm văn, là ở trấn Hồng Chúc, rẻ nhất ba mươi sáu văn, là ở kinh thành Đại Tùy. Ta không cần thiết lấy sách của ngươi, trên sách viết cái gì, ta ở hơn hai mươi năm trước, đã đọc làu làu. Nếu Đại Ly hầu đô《Tiểu học 》, giá sách này vẫn là đắt hơn so với nơi khác, như vậy ta khuyên ngươi một câu, ngươi làm phiên vương, về sau đi đường ban đêm cẩn thận chút."
+- Ba quyển sách nay giá bao nhiêu ở Đại Ly, ta không rõ. Năm ấy giá bao nhiêu, ngươi lại chẳng rõ. Thành thử có hay không, thật ra chẳng khác nhau. Riêng 《Tiểu Học》, năm đó tính cả Đại Ly, Đại Tùy, Hoàng Đình quốc, ta tìm được tám bản. Đắt nhất sáu mươi lăm văn ở trấn Hồng Chúc, rẻ nhất ba mươi sáu văn ở kinh thành Đại Tùy. Ta chẳng cần lấy sách ngươi, những gì viết trong ấy, hơn hai mươi năm trước ta đã thuộc làu. Nếu 《Tiểu Học》 ở bồi đô Đại Ly vẫn đắt hơn nơi khác, khuyên ngươi một câu, làm phiên vương thì sau này đi đêm cẩn thận.
 
-Tống Tập Tân thở dài, lập tức cười nói: "Lời của ngươi hình như nhiều hơn so với trước kia."
+Tống Tập Tân thở dài rồi cười:
 
-Bạn cùng lứa tuổi trong ngõ Nê Bình này, chính là bị đánh mà không kêu, chịu khổ không kêu, thích suốt ngày câm điếc.
+- Hình như ngươi nói nhiều hơn trước.
 
-Trần Bình An sau khi vượt qua cửa chính Tế Độc từ miếu, không hai tay khoanh lại, thần sắc lạnh nhạt, "Cũng nhìn chỗ đó."
+Người đồng lứa ở ngõ Nê Bình này năm xưa bị đánh không kêu, chịu khổ không than, cả ngày chỉ thích làm người câm.
 
-Tống Tập Tân đột nhiên cố ý nói: "Có cần ta hỗ trợ dọn dẹp hay không? Tốt xấu là phiên vương, chút năng lực ấy vẫn phải có. Vị người coi miếu kia, thật ra đã nhận ra ta, ta đánh tiếng với hắn đi?"
+Qua cửa chính từ miếu Tế Độc, Trần Bình An vẫn lồng tay trong tay áo, vẻ mặt thờ ơ:
 
-Quả nhiên, hàng xóm năm đó mặc áo xanh đeo kiếm rõ ràng nhịn không được, vẫn dùng tiếng lòng mắng: "Con mẹ nó, đầu óc ngươi có phải có bệnh hay không?"
+- Cũng phải xem ở đâu.
 
-Chẳng qua Trần Bình An rất nhanh liền im lặng.
+Tống Tập Tân chợt cố ý hỏi:
 
-Tống Tập Tân nở nụ cười, "Cũng không khác gì so với trước kia, lúc trước thiếu chút nữa là không nhận ra, lúc này thì tốt rồi, vẫn là rất quen thuộc."
+- Có cần ta giúp dọn đường không? Tốt xấu cũng là phiên vương, chút khả năng ấy vẫn có. Người coi miếu thật ra đã nhận ra ta. Ta đánh tiếng với hắn nhé?
 
-Trên quảng trường ngoài chủ điện Tế Độc, Trần Bình An dừng bước, quay đầu hỏi: "Bằng không chờ ngươi nói xong trước?"
+Quả nhiên, hàng xóm năm xưa nay mặc thanh sam đeo kiếm chẳng nhịn nổi, truyền tiếng lòng mắng:
 
-Tống Tập Tân lắc đầu, "Không còn, nói chuyện với ngươi nhiều như vậy, ngươi phiền ta cũng phiền, kính hương xong, đường ai nấy đi."
+- Con mẹ nó, đầu óc ngươi có bệnh à?
 
-Trong từ miếu rộn ràng nhốn nháo, khách hành hương tới nơi này thành kính thắp hương rất nhiều.
+Nhưng rất nhanh hắn lại im lặng.
 
-Tống Tập Tân dẫn đầu nhóm lửa ba nén hương, chỉ là mặt hướng đại điện bên kia, chắp tay kính hương, lạy ba bái, liền đem hương khói tay trái c*m v** một lư hương lớn.
+Tống Tập Tân bật cười:
 
-Về phần đi hướng trong đại điện dập đầu lễ kính, vô luận là thân phận Đại Ly phiên vương của Tống Tập Tân, hay là thân phận từng học sinh, đều không thích hợp, cũng không cần.
+- Cũng chẳng khác trước. Vừa rồi suýt không nhận ra, bây giờ thì được rồi, vẫn rất quen thuộc.
 
-Mà Trần Bình An tay phải cầm hương, sau khi châm hương, hướng ba phương hướng, đều tự bái ba bái, hoàn toàn trái ngược với Tống Tập Tân, duy chỉ không có mặt hướng chủ điện tế bái tượng thần, tay phải nhẹ nhàng cắm hương khói vào lư hương, đi đến phía trước chủ điện, bộ thanh sam đầu cài ngọc trâm, chắp tay sau, thật lâu không dậy nổi.
+Trên quảng trường ngoài chủ điện Tế Độc, Trần Bình An dừng lại, quay đầu:
 
-Con sông lớn ngoài cửa từ miếu, nhân gian năm này qua năm khác xuân phong hòa thuận, cho nên lại là một năm dương liễu lả lướt, cỏ mọc chim bay.
+- Hay chờ ngươi nói hết trước?
 
-Xuân phong năm này qua năm khác lại về, thiếu niên giày rơm mười bốn tuổi lần đầu rời quê đi xa, ở lần đi xa này lại về quê, bất tri bất giác đã đi qua bốn mươi tuổi.
+Tống Tập Tân lắc đầu:
 
-Tiệm thợ rèn bên Long Tu hà, Lưu Tiện Dương hôm nay vẫn đang phơi nắng.
+- Hết rồi. Nói với ngươi ngần ấy, ngươi phiền, ta cũng phiền. Kính hương xong, ai đi đường nấy.
 
-Hắn không theo sư phụ đi kinh kỳ, vẫn như trước ở lại bên này mỗi ngày lười biếng, ngủ gật, ngồi trên ghế dựa, cắn hạt dưa, ngủ thêm chút nữa, lại ngủ, vòng đi vòng lại, ngoại lệ duy nhất, chính là cùng cô nương áo bông mặt tròn kia tán gẫu vài câu, cô nương mặt tròn thích ngẩn người, không thích nói chuyện, ngồi ở dưới mái hiên, vì phân rõ giới tuyến với Lưu Tiện Dương, giữa ghế trúc nhỏ cùng ghế gỗ nhỏ hai người đặt đầy, chỉ có ở thời điểm Lưu Tiện Dương mắng to người nào đó, cô nương mặt tròn mới có thể gật gật đầu, cho nên Lưu Tiện Dương mới thấy kỳ quái, cô nương Xa Nguyệt tính tình tốt đến một cảnh giới, đối với Mã Khổ Huyền kia cũng không ghi thù gì, vì sao đối với Trần Bình An thù lớn như vậy, cảm giác thiếu chút nữa đã chọc người rơm.
+Trong từ miếu rộn ràng, rất nhiều khách hành hương thành kính tới dâng hương.
 
-Kỳ thật tổ sư đường của Long Tuyền Kiếm Tông cũng đã dọn đi, nhưng Lưu Tiện Dương vẫn nguyện ý ở bên này thanh tĩnh.
+Tống Tập Tân châm ba nén hương trước, hướng về đại điện, chắp tay kính hương, vái ba lần, rồi dùng tay trái cắm vào lư hương lớn.
 
-Mấy năm nay, trấn nhỏ và núi lớn phía tây biến hóa rất lớn, trừ tông môn nhà mình dời về phía bắc, hậu viện cửa hàng Dương gia cũng không có người.
+Về phần vào điện quỳ dập đầu lễ kính, bất kể xét thân phận phiên vương Đại Ly hay thân phận từng là học trò, hắn đều không thích hợp làm vậy, cũng không cần.
 
-Vì thế tiểu tử Trần Bình An kia, đã thành địa chủ địa giới lớn nhất Long Châu, đỉnh núi hơn phân nửa thuộc về hắn, dưới núi hơn phân nửa thuộc về Đổng Thủy Tỉnh kia, chỉ tiếc Đổng Thủy Tỉnh vất vả kiếm tiền, đến cuối cùng thế mà vẫn không thể ôm mỹ nhân về, sau khi biết được tin tức nào đó, cùng Lâm Thủ Nhất chạy về quê nhà, hai kẻ đáng thương thất hồn lạc phách, hung hăng uống một chầu rượu, đầu tiên là mắng lẫn nhau, sau đó cùng nhau mắng người đọc sách nào đó của Bắc Câu Lô Châu, hình như là triều đình Hoa Linh vương họ Hàn, không biết làm sao lại thành phu quân Lý Liễu..., Sau đó Lâm Thủ Nhất và Đổng Thủy Tỉnh lại mắng nhau, ngay cả chén rượu cũng ném đi, bởi vì lúc ấy Lưu Tiện Dương an vị ở trên bàn rượu uống rượu, đợi Lý Liễu cùng cha mẹ nàng cộng thêm phu quân, một nhà bốn người từ bắc Câu Lô châu quay về trấn nhỏ quê nhà, Đổng Thủy Tỉnh và Lâm Thủ Nhất ngược lại rắm cũng không dám thả một cái, trước đó ở trên bàn rượu nói rất hay, một người so với một anh hùng hảo hán, một người tuyên bố muốn dùng tiền đập chết tên vương bát đản họ Hàn kia, một người luôn miệng nói chỉ cần thấy họ Hàn kia, ấn xuống đất giẫm chết, may mà Lưu Tiện Dương hảo ý, sau khi cùng họ Hàn kia xưng huynh gọi đệ một phen, liền lập tức truyền một phong thư cho Đổng Thủy Tỉnh cùng Lâm Thủ Nhất, kết quả con mẹ nó ngay cả hồi âm cũng không có.
+Trần Bình An cầm hương tay phải. Châm xong, hắn lần lượt hướng về ba phương, mỗi phương vái ba lần. Hoàn toàn trái với Tống Tập Tân, hắn chỉ không hướng chủ điện tế bái tượng thần. Tay phải nhẹ nhàng cắm hương vào lư, hắn đi tới trước chủ điện, thanh sam, trâm ngọc trên đầu, chắp tay cúi mình, thật lâu chẳng đứng thẳng lại.
 
-Cho nên phong thư thứ hai cũng lười gửi, bởi vì Lưu Tiện Dương thật ra liếc mắt một cái đã nhìn ra, Lý Liễu bệnh nặng một hồi kia, hình như là đang đoạn tuyệt hồng trần, hoàn lại món nợ nào đó trên núi. Chỉ là người đọc sách kia, cũng không chút ngại điều này, giống như có danh phận đạo lữ, đã hài lòng rồi. Si tình chủng a, thật sự là đồng đạo a, cho nên qua lại lại, Lưu Tiện Dương cùng vị đệ tử thế tộc nhất đẳng Bắc Câu Lô châu kia, làm bằng hữu, vì thế người đọc sách liền biết có hai tên tên là Đổng Thủy Tỉnh cùng Lâm Thủ Nhất, tùy thời tùy chỗ đều sẽ trùm bao tải của hắn, ở trấn nhỏ bên này, cuộc sống không quen thuộc nơi này., Mỗi ngày đều nơm nớp lo sợ, không dám ra khỏi cửa, ngẫu nhiên to gan tìm đến Lưu Tiện Dương, nói loại chuyện tùy duyên không thể cưỡng cầu này, thật lòng không thể trách hắn được. Thật sự oán không thể trách, lý là không thể, chỉ là Hàn Trừng Giang ngươi rõ ràng là thư sinh văn nhược, lúc nói lời này, miệng đừng tùy tiện như vậy. Vì thế Lưu Tiện Dương cảm thấy loại chuyện này vẫn là ba đương sự, ngồi ở trên một cái bàn nói chuyện tương đối tốt, đổi từ, gửi ra phong thư thứ hai, nói với hai người thương tâm kia, Hàn Trừng Giang tính nói trắng ra với các ngươi, muốn ở trên bàn rượu đụng đầu một cái, hơn nữa Lưu Tiện Dương hắn chỉ khuyên rượu không khuyên can, vừa vặn bốn người cùng một bàn.
+Ngoài cửa miếu là con sông lớn. Nhân gian năm này qua năm khác, gió xuân hòa thuận, lại một mùa dương liễu lả lướt, cỏ mọc chim bay.
 
-Đáng tiếc Đổng Thủy Tỉnh chỉ đi đường vòng đến cửa hàng bên này, uống rượu giải sầu nửa ngày, cuối cùng lảo đảo rời đi, chỉ nói không bắt nạt một người đọc sách tay trói gà không chặt.
+Gió xuân năm này qua năm khác lại về. Thiếu niên giày rơm mười bốn tuổi lần đầu xa quê, tới chuyến đi xa nay trở lại, bất giác đã qua tuổi bốn mươi.
 
-Lâm Thủ Nhất về sau cũng vụng trộm đến, ngồi ở ghế trúc, lẳng lặng không lên tiếng, cắn hạt dưa nửa ngày, cuối cùng hỏi Lưu Tiện Dương vài câu về chuyện Hàn Trừng Giang kia, cũng không dám đi tòa nhà phía tây nhất của trấn nhỏ, chỉ nói hắn không mặt mũi nào đánh một Luyện khí sĩ hạ ngũ cảnh.
+Tiệm rèn bên sông Long Tu, hôm nay Lưu Tiện Dương vẫn phơi nắng.
 
-Cô nương mặt tròn dùng tên giả Dư Thiến Nguyệt, tuy nói hai lần đều ngồi rất xa, nhưng nàng thật ra vẫn dựng thẳng lỗ tai nghe, nàng cảm thấy Hàn Trừng Giang kia rất không tệ, tu vi cảnh giới gì đó, cùng nữ tử có thích một người hay không, quan hệ lại không lớn. Nhưng nàng cũng cảm thấy Đổng Thủy Tỉnh và Lâm Thủ Nhất quả thật rất đáng tiếc, chỉ là nếu đã sớm thích Lý Liễu như vậy, sớm nên nói rồi, thích ai thì chọn rõ, cho dù đối phương không đáp ứng, tốt xấu gì mình nói, còn có thể tiếp tục thích đối phương, nhỡ đâu đối phương đáp ứng, chẳng phải thích lẫn nhau sao, thấy thế nào cũng không thiệt. Nàng càng nghĩ mình có đạo lý, chỉ tiếc mình đối với nam nữ tình yêu không có hứng thú gì, đáng tiếc đạo lý tốt như vậy.
+Hắn không theo sư phụ tới kinh kỳ, vẫn ở lại đây lười biếng mỗi ngày. Ngủ gật trên ghế dựa, cắn hạt dưa, ngủ thêm chút rồi lại ngủ, cứ thế lặp đi lặp lại. Ngoại lệ duy nhất là trò chuyện vài câu với cô nương áo bông mặt tròn.
 
-Hôm nay nàng ngồi ở một ghế trúc, ăn chút điểm tâm mua được từ cửa hàng Áp Tuế, đầu cũng không quay lại, mơ hồ không rõ nói: "Lưu Tiện Dương, nếu tên kia về nhà, ngươi thật có thể giảng đạo lý với hắn? Hắn cũng sẽ nghe lời ngươi?"
+Nàng thích ngẩn người, không thích nói chuyện, ngồi dưới mái hiên. Để phân rõ ranh giới với hắn, khoảng giữa ghế trúc nhỏ và ghế gỗ nhỏ của hai người chất đầy đồ [?]. Chỉ khi Lưu Tiện Dương mắng to một người nào đó, nàng mới gật đầu.
 
-Lưu Tiện Dương vừa mới mở mắt ra, cười nói: "Dư Thiến Nguyệt, nói với ngươi mấy lần mới bằng lòng tin, trên đời này, trừ Trữ Diêu, cũng chỉ có ta mới có thể khiến hắn đánh không đánh lại mắng không mắng trả, thực không khoác lác."
+Bởi thế hắn rất lấy làm lạ. Tính tình Xa Nguyệt tốt tới một cảnh giới, với Mã Khổ Huyền còn chẳng ghi thù, vì sao oán Trần Bình An sâu đến thế, cảm giác chỉ thiếu điều đâm hình nhân rơm.
 
-Xa Nguyệt thở dài, được rồi, lời của những người đọc sách các ngươi, quả thật vẫn không tin được.
+Thật ra tổ sư đường Long Tuyền Kiếm tông đã dời đi, nhưng Lưu Tiện Dương vẫn muốn ở đây cho thanh tĩnh.
 
-Muốn nói đánh không đánh trả, Xa Nguyệt miễn cưỡng tin Lưu Tiện Dương này vài phần, có thể mắng không mắng lại? Chỉ Lưu Tiện Dương ngươi, còn Trần Bình An kia?
+Mấy năm qua trấn nhỏ và vùng núi phía tây thay đổi rất nhiều. Ngoài tông môn nhà mình dời về bắc, hậu viện cửa hàng Dương gia cũng chẳng còn ai.
 
-Lưu Tiện Dương hỏi: "Ngươi đã sợ hắn như vậy, sao còn ở lại bên này?"
+Thành thử tiểu tử Trần Bình An đã là địa chủ lớn nhất Long Châu. Quá nửa đỉnh núi thuộc về hắn, quá nửa sản nghiệp dưới núi thuộc về Đổng Thủy Tỉnh. Tiếc rằng Đổng Thủy Tỉnh vất vả kiếm tiền, cuối cùng vẫn chẳng ôm được mỹ nhân về.
 
-Ký Nguyệt đương nhiên có đạo lý của mình, nàng chậm rãi nói: "Trên sách không phải nói, nơi nguy hiểm nhất trên đời này chính là nơi an toàn nhất."
+Biết một tin nào đó, hắn cùng Lâm Thủ Nhất chạy về quê, hai kẻ đáng thương thất hồn lạc phách uống một trận thật dữ. Đầu tiên mắng nhau, sau lại cùng mắng một người đọc sách họ Hàn bên Bắc Câu Lô Châu, hình như thuộc triều đình Hoa Linh vương triều [?], chẳng hiểu sao đã thành phu quân Lý Liễu.
 
-Lưu Tiện Dương bất đắc dĩ nói: "Ngươi thật sự tin à?"
+Rồi hai người lại mắng nhau, đến chén rượu cũng ném. Lưu Tiện Dương khi ấy ngồi cùng bàn, nghe họ nói hùng hồn lắm. Một người tuyên bố dùng tiền đập chết tên khốn họ Hàn, một người luôn miệng chỉ cần gặp là đè xuống đất giẫm chết.
 
-Xa Nguyệt cười ha ha, không nói nữa. Ngươi cũng thật tin. Ngốc ngốc khờ khờ như vậy, còn có thể khiến tên kia mắng không trả lời? Lưu Tiện Dương ngươi sao không lừa quỷ đi.
+Đợi Lý Liễu cùng cha mẹ và phu quân, một nhà bốn người từ Bắc Câu Lô Châu về trấn nhỏ, hai kẻ ấy lại chẳng dám đánh rắm một cái.
 
-Lưu Tiện Dương dựa lưng vào ghế, ngẩng đầu nhìn phía màn trời.
+May mà Lưu Tiện Dương tốt bụng, sau khi xưng huynh gọi đệ với họ Hàn, lập tức gửi thư cho Đổng Thủy Tỉnh và Lâm Thủ Nhất. Kết quả con mẹ nó, đến thư trả lời cũng không có.
 
-Quyển tổ truyền kiếm kinh kia, phần đầu có cách nói "Trăm năm ba vạn sáu ngàn trận, 《 Càn Khôn Đi vào giấc ngủ 》, ngay từ đầu không coi là thật, về sau Lưu Tiện Dương mới phát hiện, thực sự hàng thật giá thật, trong vòng trăm năm, chỉ cần người tu hành, cũng đủ cần cù, là thật có thể ở trong mộng viễn du ba vạn sáu ngàn lần chiến trường cổ kia, đặt mình trong đó, tâm thần Lưu Tiện Dương đi theo mộng cảnh, càng chạy càng xa., Tựa như dọc theo dòng sông thời gian đi thẳng đến đầu nguồn, Lưu Tiện Dương vài năm trước, sở dĩ có trận vấn đáp đó với Nguyễn Tú, là ở Lưu Tiện Dương nhận ra nàng, cùng với Lý Liễu, còn có Dương lão nhân, cùng với vô số thần linh viễn cổ khác, từng người lần lượt ngã xuống ở trên chiến trường, nhưng có hơn mười vị, chẳng những thủy chung sừng sững không ngã, thậm chí tuyệt đại đa số, hình như đều có thể phát hiện Lưu Tiện Dương tồn tại, chỉ là đều không quá để ý, hoặc là không thể để ý ở trên chiến trường.
+Vốn hắn lười gửi thư thứ hai. Thật ra nhìn một cái hắn đã nhận ra, Lý Liễu từng bệnh nặng, dường như đang đoạn hồng trần, trả một món nợ trên núi. Người đọc sách ấy lại chẳng ngại, có danh phận đạo lữ đã thỏa mãn.
 
-Trong lúc đó có giao long mênh mông cuồn cuộn che khuất bầu trời, thân thể khổng lồ, chạy ở giữa tinh hà lấp lánh, kết quả bị một vị tồn tại nguy nga ngồi cao vương tọa, bỗng nhiên hiện ra pháp tướng, đưa tay nắm lấy một ngôi sao đỏ tươi, tùy ý nghiền ép đánh giết hầu như không còn.
+Hạt giống si tình, đúng là người đồng đạo. Qua lại một thời gian, Lưu Tiện Dương thành bằng hữu với con cháu thế tộc hạng nhất Bắc Câu Lô Châu kia.
 
-Lại từng ở trên một chỗ chiến trường, một vị cầm kiếm giả cao lớn thân hình mơ hồ, thân hình cao lớn cầm kiếm trong đó, ngồi xếp bằng bên cạnh một người khổng lồ khôi ngô mặc giáp trụ màu vàng, ở trên chiến trường thần linh cùng đại yêu thi hài khắp nơi, tùy tay chém giết đại yêu, tùy tay ngăn cản những thần thông giống như có thể khai thiên tích địa, hai vị thần linh chí cao, người trước thậm chí có chút hăng hái nhìn phía Lưu Tiện Dương, giống như đang nói với hắn một câu, tiểu tử kia, thật sự là không sợ chết, có thể không chết.
+Vì vậy người đọc sách mới biết có hai kẻ tên Đổng Thủy Tỉnh và Lâm Thủ Nhất, tùy lúc tùy nơi có thể trùm bao tải mình. Lạ nước lạ cái ở trấn nhỏ, hắn ngày nào cũng nơm nớp, không dám ra cửa. Thỉnh thoảng lấy gan tới tìm Lưu Tiện Dương, nói chuyện phải tùy duyên, không thể cưỡng cầu này, thật lòng chẳng trách hắn được.
 
-Người cầm kiếm đưa tay ngăn cản người mặc giáp đang muốn đứng dậy, ngay sau đó, Lưu Tiện Dương bị ép rời khỏi mộng cảnh, mồ hôi đầm đìa, thế cho nên mỗi ngày Lưu Tiện Dương luyện kiếm không ngừng nghỉ, một lần duy nhất, suốt nửa tháng, mỗi ngày đều mở to hai mắt, ngay cả mí mắt cũng không dám nhắm lại, chỉ vì để cho mình không ngủ gật không ngủ không nằm mơ.
+Đúng là không thể oán, lý lẽ cũng vậy. Nhưng Hàn Trừng Giang, ngươi rõ ràng thư sinh yếu đuối, lúc nói lời ấy, khóe miệng đừng nhếch tùy tiện như vậy.
 
-Lưu Tiện Dương nhìn phía tòa Thần Tú sơn.
+Lưu Tiện Dương bèn thấy chuyện này vẫn nên để ba đương sự cùng ngồi một bàn nói rõ. Hắn đổi ý, gửi thư thứ hai, báo hai kẻ thương tâm rằng Hàn Trừng Giang muốn nói thẳng với họ, hẹn chạm mặt trên bàn rượu. Lưu Tiện Dương chỉ khuyên rượu, không khuyên can, vừa khéo bốn người đủ một bàn.
 
-Xa Nguyệt thở dài, "Muốn làm cái gì, lại không có quan hệ gì với ngươi."
+Tiếc rằng Đổng Thủy Tỉnh chỉ vòng tới tiệm rèn, uống rượu giải sầu nửa ngày rồi lảo đảo đi, bảo chẳng thèm bắt nạt người đọc sách trói gà không chặt.
 
-Lưu Tiện Dương cười khổ nói: "Sao lại không có chứ, thiếu chút nữa đã đi cùng Tống dời củi rồi..."
+Sau đó Lâm Thủ Nhất cũng lén tới, ngồi ghế trúc lặng thinh, cắn hạt dưa nửa ngày, cuối cùng hỏi vài câu về Hàn Trừng Giang. Hắn cũng chẳng dám tới căn nhà ở tận phía tây trấn, chỉ nói mình không có mặt mũi đánh một luyện khí sĩ hạ ngũ cảnh.
 
-Xa Nguyệt trừng mắt nói: "Tìm chết, có thể nghĩ, có thể nói sao? Thật không sợ nhân quả kia liên lụy à? Vạn nhất, ta nói là vạn nhất, lần sau còn có thể gặp lại, nàng dùng một đầu ngón tay nghiền chết loại tiểu Kim Đan như ngươi..."
+Cô nương mặt tròn dùng tên giả Dư Thiến Nguyệt, cả hai lần đều ngồi rất xa, nhưng tai vẫn dựng lên nghe. Nàng thấy Hàn Trừng Giang khá tốt. Tu vi cảnh giới gì đó, với việc nữ tử có thích một người hay không, liên quan chẳng lớn.
 
-Nàng nhanh chóng dừng câu chuyện, đại khái là cảm thấy cách nói này của mình tương đối đả thương người ta, khoát tay, vẻ mặt xin lỗi, sửa lời: "Kim Đan, kiếm tu, hay là bình cảnh, thật ra rất lợi hại."
+Nàng cũng thấy Đổng Thủy Tỉnh và Lâm Thủ Nhất đáng tiếc. Nếu sớm thích Lý Liễu như vậy thì đáng lẽ phải nói sớm. Thích ai cứ nói rõ, đối phương không đáp ứng, tốt xấu mình đã nói, vẫn có thể tiếp tục thích. Lỡ đối phương nhận lời, chẳng phải hai bên cùng thích sao? Tính thế nào cũng chẳng thiệt.
 
-Lưu Tiện Dương gật gật đầu, hai tay day day hai má.
+Càng nghĩ càng thấy có lý. Chỉ tiếc nàng không hứng thú chuyện tình ái nam nữ, uổng mất đạo lý hay như vậy.
 
-Đại sư tỷ à, Tú Tú cô nương ài.
+Hôm nay nàng ngồi ghế trúc, ăn điểm tâm mua ở cửa hàng Áp Tuế, chẳng ngoảnh đầu, nói lúng búng:
 
-Ăn tươi một "Lý Liễu" nào đó Nguyễn Tú, đánh nát một tòa Phi Thăng đài, lại mở ra một tòa Phi Thăng đài khác, do nàng dẫn đầu khai thiên cùng lên trời.
+- Lưu Tiện Dương, nếu tên kia về, ngươi thật sự giảng đạo lý với hắn được sao? Hắn chịu nghe ngươi?
 
-Bên cạnh nàng là một Man Hoang thiên hạ văn hải chu đáo chặt chẽ, một mình một người đứng sóng vai với nàng.
+Lưu Tiện Dương vừa mở mắt, cười:
 
-Sau đó là mấy vị đi theo, cuối cùng lại có mấy chục vị kiếm tu.
+- Dư Thiến Nguyệt, nói bao nhiêu lần ngươi mới tin? Trên đời ngoài Ninh Diêu, chỉ có ta khiến hắn đánh không đánh trả, mắng không mắng lại. Thật chẳng khoác lác.
 
-Long Tuyền Kiếm Tông, Thần Tú Sơn. Vách núi khắc bốn chữ to "Thiên Khai Thần Tú", quanh năm mây mù lượn lờ.
+Xa Nguyệt thở dài. Được rồi, lời người đọc sách các ngươi quả nhiên không tin nổi.
 
-Như vậy từ nhân gian ngẩng đầu nhìn lại, chính là Tú Thần khai thiên.
+Đánh không đánh trả thì nàng miễn cưỡng tin vài phần. Nhưng mắng không mắng lại? Chỉ bằng Lưu Tiện Dương ngươi, còn Trần Bình An kia?
 
-Mà nữ tử áo xanh trở nên rất xa lạ kia, sau khi lên trời, hai tay nàng vòng ra sau, chậm rãi giảm bớt bím tóc đuôi ngựa kia, cuối cùng nhìn thoáng qua nhân gian, cứ thế rời đi.
+Hắn hỏi:
+
+- Sợ hắn như vậy, sao ngươi còn ở lại đây?
+
+Xa Nguyệt đương nhiên có lý của mình, chậm rãi nói:
+
+- Sách chẳng bảo nơi nguy hiểm nhất trên đời chính là nơi an toàn nhất sao?
+
+Lưu Tiện Dương bất đắc dĩ:
+
+- Ngươi tin thật à?
+
+Nàng cười ha ha, không nói.
+
+Ngươi mới tin thật. Ngốc nghếch thế này mà khiến tên kia mắng không mắng trả? Lưu Tiện Dương, sao ngươi không đi lừa quỷ.
+
+Hắn dựa lưng vào ghế, ngẩng nhìn màn trời.
+
+Đầu quyển kiếm kinh gia truyền có câu “Trăm năm ba vạn sáu ngàn trận, càn khôn đi vào giấc ngủ” [?]. Ban đầu hắn chẳng coi thật, về sau mới phát hiện đúng là hàng thật giá thật. Trong trăm năm, chỉ cần người tu hành đủ cần cù, thật có thể viễn du trong mộng tới chiến trường cổ ấy ba vạn sáu ngàn lần.
+
+Đặt mình trong đó, tâm thần theo mộng càng đi càng xa, như men dòng sông thời gian ngược tới đầu nguồn.
+
+Mấy năm trước sở dĩ hắn có trận vấn đáp với Nguyễn Tú, là bởi trong mộng hắn đã nhận ra nàng, Lý Liễu, Dương lão nhân cùng vô số thần linh viễn cổ khác, từng người lần lượt ngã xuống chiến trường.
+
+Nhưng có hơn mười vị từ đầu đến cuối vẫn đứng sừng sững. Thậm chí phần lớn dường như nhận ra Lưu Tiện Dương tồn tại, chỉ là chẳng buồn để ý, hoặc trên chiến trường không rảnh để ý.
+
+Có lúc giao long cuồn cuộn che kín bầu trời, thân hình khổng lồ bơi giữa tinh hà lấp lánh, rồi một tồn tại nguy nga ngồi cao trên vương tọa chợt hiện pháp tướng, đưa tay nắm ngôi sao đỏ rực, tiện tay nghiền giết gần hết.
+
+Hắn cũng từng tới một chiến trường, thấy người cầm kiếm cao lớn, thân hình mơ hồ, ngồi xếp bằng cạnh một người khổng lồ khôi ngô khoác giáp vàng. Giữa thi hài thần linh, đại yêu la liệt, hai thần linh chí cao ấy tiện tay chém đại yêu, tùy ý cản những thần thông tưởng như khai thiên tích địa.
+
+Người cầm kiếm thậm chí còn hứng thú nhìn hắn, như đang nói: tiểu tử, thật chẳng sợ chết, nhưng cũng có thể không chết [?].
+
+Người ấy giơ tay cản kẻ mặc giáp đang định đứng dậy. Ngay sau đó Lưu Tiện Dương bị đẩy khỏi mộng, mồ hôi đầm đìa. Từ khi bắt đầu luyện kiếm không ngừng mỗi ngày, đó là lần duy nhất hắn suốt nửa tháng mở mắt, chẳng dám khép mi, chỉ để mình không ngủ gật, không ngủ, không nằm mơ.
+
+Lưu Tiện Dương nhìn Thần Tú sơn.
+
+Xa Nguyệt thở dài:
+
+- Nàng muốn làm gì cũng chẳng liên quan ngươi.
+
+Hắn cười khổ:
+
+- Sao chẳng liên quan? Suýt nữa đã cùng Tống Bàn Sài [?]...
+
+Nàng trợn mắt:
+
+- Muốn chết à? Chuyện ấy nghĩ được, nói được sao? Thật không sợ nhân quả liên lụy? Vạn nhất, ta nói vạn nhất, lần sau còn gặp lại, nàng dùng một ngón tay cũng nghiền chết tiểu Kim Đan như ngươi...
+
+Nàng vội ngừng, đại khái thấy cách nói làm tổn thương người ta, bèn xua tay, áy náy sửa lời:
+
+- Kim Đan, kiếm tu, lại ở bình cảnh, thật ra lợi hại lắm.
+
+Lưu Tiện Dương gật đầu, xoa hai má.
+
+Đại sư tỷ à, Tú Tú cô nương à.
+
+Nguyễn Tú nuốt sống một “Lý Liễu” nào đó, đập nát một tòa Phi Thăng đài rồi mở tòa khác, do nàng dẫn đầu khai thiên, cùng lên trời.
+
+Bên cạnh chỉ có một người đứng ngang hàng, Văn Hải Chu Mật của Man Hoang Thiên Hạ.
+
+Phía sau là mấy người đi theo, cuối cùng thêm mấy chục kiếm tu.
+
+Long Tuyền Kiếm tông, Thần Tú sơn. Trên vách khắc bốn chữ lớn “Thiên Khai Thần Tú”, quanh năm mây mù lượn lờ.
+
+Từ nhân gian ngẩng đầu nhìn lên, chính là Tú Thần khai thiên.
+
+Nữ tử áo xanh đã trở nên vô cùng xa lạ ấy, sau khi lên trời, vòng hai tay ra sau, chậm rãi tháo bím tóc đuôi ngựa, cuối cùng nhìn nhân gian một lần rồi cứ thế rời đi.

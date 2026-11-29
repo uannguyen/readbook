@@ -1,151 +1,273 @@
-# Chương 834: Dạ hàng thuyền
+# Chương 834: Dạ Hàng thuyền
 
-Thiệu Bảo Quyển cười nói: "Vị Thủy Thu Phong, người nguyện mắc câu."
+Thiệu Bảo Quyển cười nói:
 
-Trần Bình An hỏi: "Vậy nơi này chính là đường Huy Dương?"
+- Gió thu sông Vị, người nguyện mắc câu.
 
-Thiệu Bảo Quyển gật đầu nói: "Học thức tốt, cái này đều nhớ kỹ."
+Trần Bình An hỏi:
 
-Đời sau cho dù là hạng người một lòng hướng Phật, cẩn thận lật xem bàn xử án Phật môn, cũng thường thường sẽ không lưu tâm quá nhiều một địa danh không quan trọng gì.
+- Vậy nơi này chính là đường Huy Dương[?]?
 
-Trần Bình An giật mình. Hu Dị huyện cũng có một nơi quản lý, tên là Mộng Khê, khó trách vị Thẩm Hiệu kia sẽ đến đây dạo chơi, xem ra vẫn là khách quen chuyên bán cửa hàng sách phủ chí. Thẩm Hiệu hơn phân nửa là giống với Thiệu Bảo Quyển, đều không phải nhân sĩ địa phương ở thành phố này, chỉ là chiếm ưu thế ở sau, ngược lại chiếm hết tiên cơ, cho nên thích tìm kiếm chung quanh, giống như Thiệu Bảo Quyển chỉ trong nháy mắt, phải có vài món bảo vật, hơn nữa nhất định ở nơi khác trong thành còn có cơ duyên khác, đang chờ vị Thiệu thành chủ này dựa vào "Đá trên núi có thể công ngọc", đi thu hoạch từng cái một, thu vào trong túi. Thiệu Bảo Quyển khám cùng Thẩm Trường Sinh, hôm nay ở Điều Mục thành sở hữu cơ duyên pháp bảo, bất luận là quyển sách kia của Thẩm Hiệu, hay là bảo đao "Tiểu Mi", còn có một túi nhỏ xanh vàng và một đoạn dây thừng, đều rất hàng thật giá thật.
+Thiệu Bảo Quyển gật đầu:
 
-Về phần lão đạo sĩ khô gầy kia nhìn chằm chằm, Trần Bình An ngược lại không quá để ý, cũng không phải năm đó ở bãi quỷ hố sâu kia, nhất định chỉ có thể trốn không thể đánh. Trần Bình An lập tức lo lắng duy nhất, vẫn là sợ hãi rút dây động rừng, ví dụ như hán tử râu quai nón bên cạnh sạp đoán mệnh, nhất là Thiệu Bảo Quyển này, không biết còn giấu bao nhiêu hậu thủ đang chờ mình.
+- Học thức tốt, chuyện ấy cũng nhớ.
 
-Cái này giống như một kiếm tu trung thổ du lịch kiếm khí Trường Thành, đối mặt một mình đã đảm nhiệm ẩn quan, thắng bại cách xa, không ở chỗ cảnh giới cao thấp, mà ở thiên thời địa lợi.
+Người đời sau, dù một lòng hướng Phật, cẩn thận đọc công án Phật môn, thường cũng chẳng để tâm tới một địa danh không quan trọng như thế.
 
-Tăng nhân vốn định mua bánh điểm tâm ăn, hiển nhiên cũng nhìn thấy Trần Bình An, tăng nhân không hề nói chuyện với lão ẩu, một lần nữa nhấc lên từng chữ từng chữ đều là tự tay viết 《 Thanh Long sơ tiền giấy 》, hỏi: "Nhìn ngươi cũng là người quê hương phương bắc, cùng nhau đi nam gặp những người dưới lòng bàn chân?"
+Trần Bình An chợt hiểu. Huyện Hu Dị cũng có một nơi tên Mộng Khê, chẳng trách Thẩm hiệu khám tới đây dạo chơi, xem ra còn là khách quen của hiệu sách chuyên bán phủ chí.
 
-Thiệu Bảo Quyển im lặng, nhưng trong lòng hơi kinh ngạc. Tăng nhân mới gặp người này đã đánh giá "người quê hương phương bắc". Phải biết rằng Thiệu Bảo Quyển đọc sách cực tạp, bình sinh quen thuộc nhất các loại điển cố, lúc trước y dựa vào thân phận thành chủ một thành, có thể ung dung du lịch các thành, liền bấm thời cơ, nhiều lần đến Mục thành này chờ đợi, thiền vu tăng nhân, dù sao rập khuôn mấy chục cơ phong được ghi chép rõ ràng ở hậu thế, vẫn luôn không có thu hoạch gì ở bên tăng nhân. Vì thế tâm thần Thiệu Bảo Quyển nhanh chóng xoay chuyển, lập tức lại có chút suy tính.
+Vị ấy hẳn cũng như Thiệu Bảo Quyển, không phải người bản xứ thành này, chỉ nhờ sinh sau mà chiếm hết tiên cơ, nên thích đi khắp nơi tìm kiếm. Như Thiệu Bảo Quyển, chỉ một lát đã thu được vài món bảo vật. Ắt hẳn trong những thành khác còn cơ duyên đợi hắn lấy “đá núi khác có thể mài ngọc”, lần lượt tìm tới, thu vào túi.
 
-Trần Bình An chắp hai tay, hành lễ với vị tăng nhân đời sau được coi là "Chu Kim Cương" kia xong, lại lắc đầu, do dự một phen, thoáng nhìn Hành Sơn trượng trong tay Bùi Tiền cùng hạt gạo nhỏ, cười nói với tăng nhân kia: "Chi bằng nợ trước sáu mươi gậy."
+Những pháp bảo cơ duyên Thiệu Bảo Quyển và Thẩm hiệu khám có được hôm nay, dù quyển sách, thanh bảo đao “Tiểu Mi”, hay túi nhỏ thêu chữ xanh cùng một đoạn dây, đều là hàng thật giá thật.
 
-Dựa theo sách sử Hạo Nhiên Thiên Hạ ghi lại, tăng nhân sẽ nghỉ chân ở Long Đàm, sẽ đốt đi một gánh kinh thư do chính tay mình viết, còn có thể có một lời "Bất Nghi Thiên Hạ lão hòa thượng đầu lưỡi", càng có đỉnh núi kết mao kinh thế hãi tục kia, quát phật mắng tổ, lại có đạo lý đó, không thể nói là thiền môn công án ba mươi gậy.
+Trần Bình An trái lại không quá để ý lão đạo gầy khô đang nhìn mình chằm chằm. Dù sao cũng chẳng còn như hồi ở bãi tha ma, nhất định chỉ có thể chạy, không thể đánh.
 
-Bên tiệm sách, lão chưởng quầy dựa nghiêng vào cửa lớn, xa xa xem náo nhiệt.
+Điều hắn lo nhất lúc này vẫn là đánh rắn động cỏ. Chẳng hạn hán tử râu quai nón cạnh sạp xem tướng, đặc biệt là Thiệu Bảo Quyển, không biết còn giấu bao nhiêu nước cờ chờ mình.
 
-Những người xứ khác này lên thuyền tới đầu Mục thành, cũng không nhiều, đa phần là ở đó cân nhắc thành hoặc là thành Mạt xuống thuyền đặt chân. Hơn nữa năm này qua năm khác, dân bản xứ thấy nhiều ruồi bọ không đầu đâm loạn, giống như hôm nay kiếm khách áo xanh này, cẩn thận nói lời hành động như thế, hoàn chỉnh giống như là đã tính trước, có chuẩn bị mà đến, thật đúng là hiếm thấy. Về phần Thiệu Bảo Quyển kia phúc duyên thâm hậu, là ngoại lệ nhất. Chưởng quầy cửa hàng sách hơi thu hồi tầm mắt, liếc mắt nhìn cửa hàng binh khí, Đỗ tú tài kia cũng đứng ở cửa ra vào., Một tay bưng bát canh ô mai đến từ thành Bản Mạt, vừa gặm khối Đồng Lăng Bạch Khương, có vẻ thập phần nhàn hạ thoải mái. Xem ra vị ngũ tùng tiên sinh này, đã từ thành chủ Thiệu Bảo Quyển bên kia điền vào nội dung đầy đủ của bức 《 Hoa Khí Huân Nhân Thiếp》, như vậy Đỗ Tú Tài rất nhanh có thể thông qua bức tự thiếp này, đi thành Bạch Nhãn có giá trị, đổi lấy một cơ duyên tâm niệm. Trên độ thuyền, các tòa thành, một câu, một sự kiện, một vật, từ trước đến nay đều như vậy, quả thật không dễ dàng gì có được, được càng khó.
+Cũng như một kiếm tu Trung Thổ tới du lịch Kiếm Khí Trường Thành, đối diện với hắn khi đã giữ chức Ẩn Quan, thắng bại chênh lệch chẳng nằm ở cảnh giới cao thấp, mà ở thiên thời địa lợi.
 
-Chưởng quầy tiệm sách có chút kỳ quái, ánh mắt Đỗ tú tài này giống như nhiều lần dừng lại trên trường kiếm trên lưng vị khách mặc áo xanh kia. Chẳng lẽ là cố nhân? Tuyệt đối không thể, người trẻ tuổi kia không giống.
+Tăng nhân định mua bánh điểm tâm hiển nhiên cũng thấy Trần Bình An. Ông không nói chuyện với bà lão nữa, lại nhấc gánh “Thanh Long sớ sao”[?], từng chữ đều do mình tự viết, hỏi:
 
-Kỳ quái, Đỗ tú tài trước khi lên thuyền, từng là Luyện Sư trong núi nhất đẳng Hạo Nhiên Thiên Hạ, a xích điện dương Tử Yên, rất uy phong, nghe nói núi Đồng Lăng phụ cận quê nhà hắn, đều bị hắn luyện hơn phân nửa. Cho dù là trường kiếm bán tiên binh phẩm trật, cũng cực ít có thể lọt vào pháp nhãn của Đỗ tú tài. Lại bởi vì Đỗ tú tài khai sơn rèn đúc, vì thế còn gây ra một chuyện cười thiên đại., Ở trong Điều Mục thành đều nhập hồ sơ, căn cứ một mục đích của Thiên Hoang Đường ghi lại, bên cạnh quê nhà Đỗ tú tài từng có tòa Nguyên Thủy Thủy Thần Phủ, binh tôm tướng cua trong sông lớn, được vinh dự "Hạo Nhiên Thiên Hạ hùng kiện nhất". Kết quả bị vị tiên sinh ngũ tùng này cứng rắn luyện nấu non nửa, khiến thủy phủ đó khổ không thể tả, không thể không đi văn miếu kêu oan kể lể. Thanh trường kiếm người ngoài quê mang theo, chẳng lẽ là di vật tiên nhân Đỗ tú tài quen biết lúc trẻ?
+- Nhìn ngươi cũng là người quê phương bắc. Cùng xuống nam gặp đám dưới chân ấy chăng[?]?
 
-Tăng nhân trên đường có chút nghi hoặc, vẫn chắp tay trước ngực thi lễ một cái, sau đó trước khi xê dịch bước chân, thình lình cùng Trần Bình An hỏi: "Từ nghĩa học lý quật lật ngược mà ra, Tác-ta mang thư sinh đi ngược lại?"
+Thiệu Bảo Quyển im lặng, trong lòng hơi ngạc nhiên. Mới gặp, tăng nhân đã đánh giá người này là “người quê phương bắc”.
 
-Trần Bình An chỉ có thể nghẹn lời. Tăng nhân lắc đầu, gánh ra khỏi thành, chỉ là lúc sắp đi ngang qua vai Trần Bình An, bỗng nhiên dừng bước, quay đầu nhìn phía Trần Bình An, lại hỏi: "Vì sao chư nhãn có thể nhìn thấy rõ mọi việc, không thể nhìn thẳng mặt hắn?"
+Phải biết hắn đọc sách rất tạp, cả đời quen thuộc nhất đủ loại điển cố. Trước kia, dựa vào thân phận thành chủ, ung dung qua lại các thành, hắn đã canh đúng thời cơ, nhiều lần tới Điều Mục chờ, cùng tăng nhân nói thiền. Dù rập khuôn mấy chục cơ phong được hậu thế ghi rõ, hắn vẫn chẳng thu hoạch gì từ vị này.
 
-Trần Bình An đáp: "Chỉ chờ thiền đăng chiếu một cái, dưới thiên cổ thập phương long tượng, ấn mở chính nhãn, đốt cháy hoa mắt."
+Tâm tư Thiệu Bảo Quyển nhanh chóng xoay chuyển, lập tức lại có tính toán.
+
+Trần Bình An chắp hai tay, thi lễ với tăng nhân được đời sau gọi là “Chu Kim Cương”, rồi lắc đầu. Do dự một lát, hắn nhìn trúc trượng trong tay Bùi Tiền và Mễ Lạp, cười nói:
+
+- Chi bằng cho nợ trước sáu mươi gậy.
+
+Theo sách sử Hạo Nhiên Thiên Hạ, tăng nhân sẽ dừng chân ở Long Đàm, đốt hết một gánh kinh thư tự tay chép, rồi nói lời “không còn nghi đầu lưỡi lão hòa thượng khắp thiên hạ”[?]. Sau này ông kết am trên đỉnh núi, lời lẽ kinh thế hãi tục, quát Phật mắng Tổ mà vẫn có đạo lý, không thể cứ lấy ba mươi gậy của công án thiền môn mà xét.
+
+Bên hiệu sách, lão chưởng quầy tựa cửa, đứng xa xem náo nhiệt.
+
+Người xứ khác lên thuyền rồi tới Điều Mục không nhiều, phần lớn đều xuống ở thành Xưng Lượng hoặc thành Bản Mạt[?]. Hết năm này qua năm khác, dân bản xứ đã thấy quá nhiều khách như ruồi mất đầu, đâm loạn khắp nơi. Kiếm khách áo xanh hôm nay thận trọng từng lời từng bước, hoàn toàn như đã tính sẵn, có chuẩn bị mà tới, thật hiếm gặp.
+
+Còn Thiệu Bảo Quyển phúc duyên sâu dày kia là ngoại lệ trong ngoại lệ.
+
+Chưởng quầy hơi thu mắt, liếc tiệm binh khí. Đỗ tú tài cũng đang đứng trước cửa, một tay bưng bát canh ô mai từ thành Bản Mạt, miệng nhấm bạch khương Đồng Lăng, nhàn nhã vô cùng.
+
+Xem ra Ngũ Tùng tiên sinh đã nhờ Thiệu Bảo Quyển điền đầy đủ nội dung “Hoa Khí Huân Nhân thiếp”. Vậy Đỗ tú tài sắp có thể cầm bức thiếp tới thành Bạch Nhãn, đổi lấy một phần cơ duyên mong mỏi. Trên thuyền, giữa các thành, một câu nói, một việc, một món đồ, xưa nay vẫn vậy. Đến được đây vốn chẳng dễ, có được lại càng khó.
+
+Lão chưởng quầy hơi lạ. Ánh mắt Đỗ tú tài dường như nhiều lần dừng trên trường kiếm sau lưng vị khách áo xanh. Chẳng lẽ cố nhân? Tuyệt đối không thể, người trẻ tuổi kia không giống.
+
+Kỳ lạ. Trước khi lên thuyền, Đỗ tú tài từng là luyện sư hạng nhất Hạo Nhiên Thiên Hạ, khí thế “xích diễm tử yên”[?], uy phong lắm. Nghe nói cả vùng núi Đồng Lăng gần quê cũng bị hắn luyện mất hơn nửa. Trường kiếm dù phẩm trật bán tiên binh, hiếm thanh nào lọt pháp nhãn hắn.
+
+Vì khai sơn rèn luyện, hắn còn gây một chuyện cười lớn, được đưa vào hồ sơ thành Điều Mục. Theo một mục trong “Thiên Hoang Đường”[?], gần quê Đỗ tú tài từng có phủ thủy thần Nguyên Thủy. Binh tôm tướng cua ở sông lớn ấy được khen là “hùng kiện nhất Hạo Nhiên Thiên Hạ”. Kết quả, bị Ngũ Tùng tiên sinh luyện nấu mất gần nửa, thủy phủ khổ không kể xiết, đành tới Văn Miếu kêu oan.
+
+Trường kiếm khách ngoại hương mang theo, chẳng lẽ là di vật một tiên nhân Đỗ tú tài quen thuở trẻ?
+
+Tăng nhân trên phố hơi nghi hoặc, vẫn chắp tay đáp lễ. Trước khi bước đi, ông bỗng hỏi Trần Bình An:
+
+- Từ hang hốc nghĩa học nhảy ra, lại cõng thư sinh đi ngược về sao[?]?
+
+Trần Bình An chỉ có thể nghẹn lời.
+
+Tăng nhân lắc đầu, gánh đồ đi khỏi thành. Nhưng sắp lướt qua vai hắn, ông bỗng dừng, quay đầu hỏi tiếp:
+
+- Vì sao mọi con mắt thấy rõ muôn việc, lại không thể nhìn thẳng chính nó[?]?
+
+Trần Bình An đáp:
+
+- Chỉ đợi thiền đăng soi một lượt, long tượng mười phương nghìn đời, ấn mở chính nhãn, đốt sạch mắt hoa[?].
 
 Tăng nhân khẽ nhíu mày.
 
-Trần Bình An hỏi ngược lại: "Ai đốt đèn? Làm sao đốt đèn?"
+Hắn hỏi ngược:
 
-Tăng nhân cười to nói: "Hảo đáp. Chúng ta thế hệ, chúng ta, quả nhiên không phải hán tử phía nam kia."
+- Ai thắp đèn? Thắp đèn thế nào?
 
-Trần Bình An muốn nói lại thôi. Thiền tông Phật pháp của Hạo Nhiên Thiên Hạ, có phân chia nam bắc, nhưng ở trong mắt Trần Bình An, hai bên thật ra không phân cao thấp, luôn cho rằng dần dần là cùng một pháp môn.
+Tăng nhân cười lớn:
 
-Tăng nhân cũng đã gánh gánh đi xa, phảng phất như trong nháy mắt, thân hình đã biến mất ở cửa thành bên kia.
+- Đáp hay. Người cùng thế hệ, người cùng chúng ta, quả nhiên không phải hán tử phương nam kia.
 
-Thiệu Bảo Quyển dùng tiếng lòng nhắc nhở: "Cơ duyên khó cầu dễ mất, ngươi nên rèn sắt khi còn nóng."
+Trần Bình An muốn nói lại thôi. Thiền tông Phật pháp Hạo Nhiên có chia nam bắc, nhưng trong mắt hắn, hai bên không phân cao thấp, vẫn luôn cho rằng đốn, tiệm đều cùng một pháp môn.
 
-Trần Bình An im lặng không lên tiếng.
+Tăng nhân đã gánh đồ đi xa. Tựa chỉ trong nháy mắt, bóng dáng biến mất nơi cửa thành.
 
-Thiệu Bảo Quyển mỉm cười nói: "Ta vô tâm tính toán ngươi, là Ẩn Quan tự mình suy nghĩ nhiều."
+Thiệu Bảo Quyển dùng tiếng lòng nhắc:
 
-Trần Bình An híp mắt hỏi: "Sao, Thiệu thành chủ thật khí phách, là muốn gom đủ Đức Sơn Bổng, Lâm Tể uống, bánh Vân Môn, trà Triệu Châu?"
+- Cơ duyên khó cầu dễ mất, nên rèn sắt khi còn nóng.
 
-Thiệu Bảo Quyển bất đắc dĩ nói: "Lúc trước đúng là có chút tham lam, bây giờ lại bị Ẩn Quan chặn đường đoạt đi sáu mươi gậy, thậm chí không phải ba mươi gậy kia, đương nhiên là tuyệt đối không được."
+Trần Bình An không đáp.
 
-Thiệu Bảo Quyển đột nhiên cười, hỏi: "Chúng ta hòa nhau? Sau đó ngươi ta nước giếng không phạm nước sông? Tìm cơ duyên của mình?"
+Thiệu Bảo Quyển mỉm cười:
 
-Trần Bình An từ chối cho ý kiến, chỉ cười nói: "Thiệu thành chủ là thành chủ gì? Nếu nước giếng không phạm nước sông, cũng phải cho ta biết nước giếng, nước sông đều ở nơi nào mới được."
+- Ta không có ý tính kế, là Ẩn Quan tự nghĩ nhiều.
 
-Thiệu Bảo Quyển mỉm cười nói: "Lúc này nơi đây, không có học vấn không tốn tiền mà không lấy không, Ẩn Quan biết rõ còn cố hỏi."
+Trần Bình An nheo mắt hỏi:
 
-Trần Bình An thật ra đã nhìn ra manh mối đại khái, trên độ thuyền, ít nhất ở trong thành Điều Mục và quyển Mạt thành, kiến thức một người, ví dụ như Thẩm Hiệu khám biết chân tướng chư phong hình thành, Thiệu Bảo Quyển bổ sung chỗ trống cho bức thiếp không chữ kia, bổ sung nội dung văn tự, một khi bị độ thuyền "người nào đó" khám nghiệm xác thực không sai, có thể thắng một cơ duyên hoặc lớn hoặc nhỏ. Nhưng mà, trả giá là gì, vô cùng có khả năng chính là lưu lại một luồng hồn phách ở trên độ thuyền này, trở thành loại "thần tiên sống" Bùi Tiền nhìn thấy từ trên sách cổ., Thân hãm trong một số văn tự lao ngục nào đó. Nếu Trần Bình An không đoán sai mạch lạc này, như vậy chỉ cần đủ cẩn thận, học thành chủ Thiệu Bảo Quyển này, đi khắp phố, chỉ làm công tác xác định, chỉ nói xác thực, như vậy theo lý mà nói, leo lên độ thuyền này càng muộn, càng dễ thu lợi. Nhưng vấn đề ở chỗ, độ thuyền này ở Hạo Nhiên Thiên Hạ thanh danh không nổi, quá mức mịt mờ, rất dễ dàng trúng chiêu, một khi vô ý cả bàn đều thua.
+- Sao, Thiệu thành chủ khí phách thật lớn, muốn gom đủ gậy Đức Sơn, tiếng quát Lâm Tế, bánh Vân Môn, trà Triệu Châu[?]?
 
-Về phần vì sao Trần Bình An lúc trước có thể vừa thấy được "Đầu Mục thành", đã nhắc nhở Bùi Tiền cùng hạt gạo không cần trả lời, còn nguyên do năm đó cùng Lục Đài du lịch Đồng Diệp Châu, Lục Đài trong lúc vô tình nhắc tới một độ thuyền, còn nói giỡn, hỏi Trần Bình An chuyện khó đối phó nhất trên đời này là như thế nào. Sau lại đợi Trần Bình An lần nữa đi hướng Kiếm Khí Trường Thành, lúc nhàn hạ, lật hồ sơ bí mật hành cung tránh nóng, thật sự đã tìm được cho hắn một ghi chép về độ thuyền dưới chân, là đi cửa đi cửa đi nhà khác khi đọc sách, ở chỗ hoa văn trang cuối cùng của quyển《 Chân Châu Thuyền》, thấy được một đoạn ghi chép về thuyền hàng về đêm, Bởi vì quê nhà có ngọn núi nhà mình tên là Chân Châu sơn, hơn nữa Trần Bình An đối với nội dung Chân Châu thuyền viết hỗn tạp, lại cực kỳ cảm thấy hứng thú, cho nên không đọc qua loa như rất nhiều bộ sách, mà là từ đầu tới đuôi cẩn thận lật đến trang cuối, cho nên mới có thể nhìn thấy câu kia, "Trước có Chân Châu thuyền, sau có thuyền hàng dạ hải, biển học vô biên, một chiếc thuyền con, khâu vá, chở người đi lại trong thiên địa vạn cổ".
+Thiệu Bảo Quyển bất đắc dĩ:
 
-Bên cạnh văn tự, xiêu xiêu vẹo vẹo lại viết thêm một hàng chữ, Trần Bình An vừa nhìn đã biết là bút tích của ai, "Đi con mẹ ngươi, hai quyền đập nát."
+- Trước kia đúng là hơi tham. Nay bị Ẩn Quan chặn đường lấy mất sáu mươi gậy, thậm chí không phải ba mươi gậy, đương nhiên chẳng thành nữa.
 
-Cho nên sau này trên đường luyện mã ở đầu tường, Trần Bình An mới có câu nói vô tâm "Học vấn thiên hạ, chỉ có tàu hàng đêm khó đối phó nhất".
+Hắn bỗng cười, hỏi:
 
-Đợi cho Trần Bình An trở về Hạo Nhiên Thiên Hạ, đánh bậy đánh bạ ở thành Thận Cảnh bên kia, từ Hoàng Hoa Quan tìm ra dấu thư pháp Phỉ Nhiên cố ý ở lại bên cạnh Lưu Mậu, thấy được những ấn văn này, mới biết được hai câu nói trên sách năm đó, đại khái xem như là ẩn quan tiền nhiệm của Kiếm Khí Trường Thành Tiêu Quýnh, đối với một câu chú giải nhàm chán chu đáo của hình quan tiền nhiệm Văn Hải.
+- Coi như hòa nhé? Sau này nước giếng không phạm nước sông, ai tìm cơ duyên nấy?
 
-Về phần Thiệu thành chủ này, vì sao lại điên cuồng nhằm vào mình, chỉ cần tìm cho Trần Bình An mấy đường mạch lạc cơ bản của con tàu đêm này, tự nhiên có thể nhập gia tùy tục, lại tìm hiểu nguồn gốc, cùng Thiệu Bảo Quyển hỏi kiếm một hồi.
+Trần Bình An không đồng ý cũng chẳng phản đối, chỉ cười:
 
-Bùi Tiền không lo lắng thành chủ Thiệu Bảo Quyển gì đó, dù sao có sư phụ nhìn chằm chằm, Bùi Tiền chú ý nhiều hơn vẫn là ở trên thân lão đạo nhân gầy gò kia, liếc nhìn cây phướn viết "Muốn lấy Trường Sinh Quyết", đi qua tiên đàn này trước", lại nhìn trận pháp trên mặt đất trước sạp, Bùi Tiền tháo xuống cái sọt sau lưng, đặt xuống đất, để hạt gạo nhỏ một lần nữa đứng vững trong đó, Bùi Tiền lại lấy gậy leo núi trong tay chỉ hướng mặt đất, vòng quanh cái sọt vẽ một vòng, nhẹ nhàng chọc, gậy leo núi như cắt đậu phụ, c*m v** đất hơn tấc. Một cây gậy leo núi dựng đất, Bùi Tiền sau khi buông tay, mấy sợi dây tơ quấn quanh như kiếm khí nấn ná, tính cả lôi trì màu vàng kia, như một chỗ kiếm trận bỏ túi, hộ vệ cái sọt.
+- Thiệu thành chủ đứng đầu thành nào? Đã nước giếng không phạm nước sông, cũng phải cho ta biết giếng ở đâu, sông ở đâu chứ.
 
-Bùi Tiền nhẹ nhàng phất tay áo, tay phải lặng yên nắm lấy một con dao rọc giấy trúc vàng, là vật gang tấc ban cho nước đọng, Bùi Tiền lại lấy tay, dao rọc giấy trở về trong tay áo, trong tay trái lại có thêm một cây côn sắt cực kỳ nặng, thân hình hơi cong, bày ra Bạch Viên Bối Kiếm Thuật, cổ tay khẽ nhéo, trường côn vẽ một vòng tròn, cuối cùng một đầu nhẹ nhàng gõ xuống đất, từng gợn sóng, trên mặt đường như có vô số đạo thủy văn, tầng tầng nhộn nhạo ra.
+Thiệu Bảo Quyển mỉm cười:
 
-Ở bên Mã Hồ phủ Mã Châu Ngai, Lôi Công miếu, Bùi Tiền đem một món bán tiên binh thiết thương phù lục do Huyền tặng, chia ra làm ba, đem hai mũi thương sắc bén như mũi đao đánh gãy, cuối cùng biến thành song đao nhất côn.
+- Lúc này nơi đây, không có học vấn nào chẳng tốn tiền mà lấy không được. Ẩn Quan biết rõ còn hỏi.
 
-Hán tử râu quai nón nhìn Bùi Tiền lấy trượng làm kiếm vẽ bùa, nhẹ nhàng gật đầu, không chút che lấp vẻ tán thưởng của mình.
+Trần Bình An thật ra đã nhìn được đại khái. Trên thuyền, ít nhất trong thành Điều Mục và Bản Mạt, kiến thức một người có thể đổi thành cơ duyên. Chẳng hạn Thẩm hiệu khám biết nguyên do những ngọn núi hình thành, Thiệu Bảo Quyển điền nội dung còn thiếu vào bức thiếp trắng. Một khi được “ai đó” trên thuyền kiểm nghiệm là đúng, họ sẽ thắng lấy một cơ duyên lớn nhỏ.
 
-Lão đạo sĩ kia trong mắt thấy, không giống với vị lam khách hàng xóm này, tấm tắc lấy làm kỳ nói: "Tiểu cô nương, nhìn tuổi không lớn lắm, một chút thuật pháp không đề cập tới, tay chân cũng rất có mấy cân khí lực. Là cùng ai học quyền cước công phu? Hay là Câu Lô châu hậu sinh vương đến Đồng Diệp châu Ngô Sán? Nghe nói hôm nay dưới núi, phong cảnh rất tốt, nhiều võ sĩ, một núi còn cao hơn núi, chỉ tiếc cho nữ tử tranh giành trước. Ngươi cùng đàn bà kia, có sâu xa võ học hay không?"
+Nhưng cái giá là gì? Rất có thể chính là để lại một luồng hồn phách, trở thành “hoạt thần tiên” mà Bùi Tiền đọc được trong cổ thư, thân hãm nhà lao văn tự nào đó.
 
-Bùi Tiền nói: "Lão thần tiên muốn luận bàn đạo pháp với sư phụ ta, không ngại hỏi vãn bối mấy quyền trước."
+Nếu hắn đoán không sai, chỉ cần đủ cẩn thận, học Thiệu Bảo Quyển đi khắp phố phường, chỉ nói những điều đã xác định chắc chắn, vậy theo lý lên thuyền càng muộn càng dễ thu lợi.
 
-Hán tử ngồi ở trên đất kia có chút ý cười, "Phong quân là lão thần tiên không giả, đáng tiếc công phu quyền cước không quá lưu loát, nếu là hỏi quyền, cho dù đi địa bàn của Phong quân điểu cử sơn, lão thần tiên vẫn như cũ thua không thể nghi ngờ, tiểu cô nương rất thông minh."
+Vấn đề là chiếc thuyền này không nổi tiếng ở Hạo Nhiên Thiên Hạ, tung tích quá mịt mờ, rất dễ trúng chiêu. Chỉ sơ suất một bước đã có thể thua cả bàn.
 
-Lão đạo nhân xoay người, giậm chân mắng to: "Không Động phu nhân điểm Tình thành, có tên mỗi ngày soi gương tự soi, ồn ào "đầu đỡ đuôi", ai làm côn bằng?", nói cho ai nghe? Ngươi còn không biết xấu hổ nói bần đạo không ưa? Mười vạn giáp binh kia của ngươi, là cầm tới ăn cơm khô sao? Đừng quên, vẫn là bần đạo rải đậu thành binh, cắt giấy thành tướng, giúp ngươi tụ tập hơn vạn binh mã, mới gom đủ con số mười vạn, không có lương tâm..."
+Sở dĩ vừa thấy “thành Điều Mục”, Trần Bình An đã dặn Bùi Tiền và Mễ Lạp đừng trả lời, còn vì năm xưa du lịch Đồng Diệp Châu cùng Lục Đài, đối phương từng vô tình nhắc một chiếc thuyền, đùa hỏi hắn thứ học vấn nào khó đối phó nhất trên đời.
 
-Hán tử kia râu đỏ như râu quai nón, dứt khoát ngồi xuống đất, cười nói: "Ta cũng không trả ngươi một cánh cửa."
+Sau này, lần nữa tới Kiếm Khí Trường Thành, lúc rảnh đọc hồ sơ bí mật hành cung tránh nóng, hắn thật sự tìm được ghi chép về chiếc thuyền dưới chân. Khi đến nhà người khác đọc sách, hắn từng nhìn thấy ở trang cuối quyển “Chân Châu thuyền”, bên hoa văn, một đoạn chép về Dạ Hàng thuyền.
 
-Bùi Tiền lập tức lấy tiếng lòng nói: "Sư phụ, hình như những người này có được thủ đoạn "Động thiên khác", địa bàn phong quân gì đó chim giơ lên núi, còn có mười vạn binh giáp hảo tâm râu xồm này, nhắm chừng đều là có thể ở Mục thành này tự thành tiểu thiên địa."
+Bởi quê nhà có ngọn Chân Châu sơn, lại rất hứng thú với nội dung tạp nhặt trong sách, hắn không đọc lướt như nhiều quyển khác, mà xem kỹ từ đầu đến trang cuối. Nhờ vậy mới gặp câu:
 
-Trần Bình An lấy tiếng lòng đáp: "Vị phong quân này, nếu thật sự là đạo môn Cao Chân vị "Thanh Ngưu đạo sĩ" kia, đạo tràng quả thật chính là điểu cử sơn, như vậy lão thần tiên cũng rất nhiều tuổi rồi. Chúng ta yên lặng theo dõi kỳ biến."
+“Trước có Chân Châu thuyền, sau có Dạ Hàng thuyền. Biển học vô bờ, một chiếc thuyền con, khâu khâu vá vá, chở người qua lại trong thiên địa vạn cổ.”
 
-Lão đạo sĩ càng nói càng tức, một cước đá cho bình lọ trên sạp vải bông ngã trái ngã phải một mảng lớn, "Bần đạo bảo cánh tay khuỷu tay ngươi hướng ra ngoài, giúp người xứ khác bắt nạt người quê nhà, sau khi bần đạo thu quán, nhất định phải đi tố cáo với thành chủ với ngươi."
+Cạnh đoạn văn còn có một hàng xiêu vẹo viết thêm. Vừa nhìn, hắn đã biết bút tích ai:
 
-Hán tử kéo một góc vải bông, xê dịch, tận lực rời xa sạp thầy tướng số kia, vẻ mặt bất đắc dĩ nói: "So đo với ta cái gì, ngươi tìm nhầm người rồi chứ?"
+“Đi con mẹ ngươi, hai quyền đập nát.”
 
-Phong Quân lúc này mới nhớ rõ một lần nữa nhìn về phía khách ngoại hương áo xanh bối kiếm kia, hỏi: "Người gánh lậu lưu trên đường, không phải con lừa trọc là đạo sĩ, cũng không phải?! Nói thẳng với bần đạo! Chỉ cần tiểu tử ngươi nói một lời thật lòng!"
+Bởi vậy sau này luyện quyền tẩu thung trên đầu tường, Trần Bình An mới thuận miệng nói: “Học vấn thiên hạ, chỉ Dạ Hàng thuyền khó đối phó nhất.”
 
-Trần Bình An cười nói: "Đạo pháp có lẽ vô lậu, như vậy trên đường có đạo sĩ gánh lậu, trách ta làm cái gì?"
+Trở về Hạo Nhiên, tình cờ ở thành Thận Cảnh, hắn tìm được tại Hoàng Hoa quán những dấu ấn thư pháp Phỉ Nhiên cố ý để lại bên Lưu Mậu. Thấy những ấn văn ấy, hắn mới hiểu hai câu trên sách năm xưa đại khái là một câu của Văn Hải Chu Mật, hình quan tiền nhiệm, cùng lời chú giải nhàm chán của Ẩn Quan tiền nhiệm Tiêu Tiêu.
 
-Lão đạo nhân dậm chân, tức giận cười, "Tốt lắm, hôm nay nho sinh phân rõ phải trái, càng thêm lợi hại."
+Còn Thiệu thành chủ vì sao cứ nhằm vào mình, chỉ cần tìm được vài mạch lạc căn bản của Dạ Hàng thuyền, hắn tự nhiên có thể nhập gia tùy tục, lần theo đầu mối, hỏi kiếm Thiệu Bảo Quyển một trận.
 
-Thiệu Bảo Quyển đột nhiên xen vào, "Đại đạo năm mươi, thiên diễn bốn chín, như vậy rốt cuộc là viên mãn là thiếu sót, cũng là ngoài miệng có thể hưng phấn, trong lòng không nhất định."
+Bùi Tiền không lo Thiệu thành chủ, dù sao đã có sư phụ nhìn chằm chằm. Nàng chú ý hơn đến lão đạo gầy gò.
 
-Trần Bình An hỏi: "Thiệu thành chủ, ngươi vẫn chưa dứt?"
+Liếc lá phướn “Muốn được Trường Sinh quyết, trước qua tiên đàn này”, lại nhìn trận pháp trên đất trước sạp, nàng tháo sọt sau lưng đặt xuống, để Mễ Lạp đứng vững trong đó.
 
-Trong khoảnh khắc.
+Rồi Bùi Tiền dùng trúc trượng vạch một vòng quanh sọt, nhẹ nhàng cắm xuống. Trượng xuyên đất hơn một tấc, dễ như cắt đậu phụ. Nàng buông tay, từng tia khí cơ như kiếm khí quanh quẩn, cùng tòa lôi trì vàng tựa một kiếm trận bỏ túi, bảo vệ chiếc sọt.
 
-Trần Bình An phát hiện mình đang đặt mình ở một nơi non xanh nước biếc hình thắng.
+Nàng khẽ phất tay áo, tay phải lặng lẽ nắm một con dao rọc giấy bằng trúc vàng, vốn là chỉ xích vật được tặng trước kia[?]. Thu tay lại, dao về trong tay áo, tay trái đã có thêm một cây thiết côn cực nặng.
 
-Bên người không còn con đường Mục thành, trên sơn đạo chỉ có một lão đạo sĩ cưỡi trâu xanh, tay nải hành lý, đeo một hàng ống trúc, tiếng va chạm thanh thúy dễ nghe lẫn nhau, từ trên đường hướng trước mặt Trần Bình An mà đến.
+Bùi Tiền hơi khom mình, bày Bạch Viên Bối Kiếm thuật, khẽ xoay cổ tay cho trường côn vẽ một vòng, cuối cùng nhẹ chạm một đầu xuống đất. Từng gợn lan ra, mặt đường như có vô số vân nước, tầng tầng dập dờn.
 
-Trần Bình An nhìn con trâu xanh kia, trong lúc nhất thời thần sắc có chút hoảng hốt, sửng sốt cả buổi, bởi vì nếu hắn không nhớ lầm, năm đó khi Triệu Diêu rời khỏi Ly Châu động thiên, chính là cưỡi một chiếc xe bò tấm ván gỗ, thiếu niên áo sam xanh, trâu xanh dẫn dắt. Nghe nói lúc ấy còn có hán tử đánh xe thần sắc chất phác. Trần Bình An lại nhớ tới một chuyện, trong tầm mắt thành lúc trước vị tuần thành kỵ tướng cầm trường kích kia, nói câu rất không có đạo lý "Không được cử hình phi thăng", không lẽ vị Thanh Ngưu đạo sĩ trước mắt này, có thể ở trong động thiên khác, sẽ lấy tư thái quỷ quyệt của thần tiên sống, giả cảnh giới hư vô mờ mịt?
+Ở Lôi Công miếu, phủ Mã Hồ Ngai Ngai Châu, nàng đã chia món thiết thương phù lục phẩm trật bán tiên binh được tặng thành ba phần[?]. Hai đầu thương sắc bén như lưỡi đao bị bẻ ra, cuối cùng thành hai đao một côn.
 
-Trên đường, Thiệu Bảo Quyển hiểu ý cười. Trên đò cổ quái nhiều lắm, mặc cho Trần Bình An ngươi trời sinh cẩn thận, dù có cẩn thận thuyền vạn năm, cũng phải lật thuyền ở trong mương này.
+Hán tử râu quai nón nhìn nàng dùng trượng như kiếm vẽ phù, khẽ gật đầu, không giấu tán thưởng.
 
-Nếu như không phải Thiệu Bảo Quyển có tư chất tu đạo, thiên phú dị bẩm, thì cũng đã sớm biến thành thần tiên sống ở đây, càng đừng nói tới chuyện trở thành chủ nhân một thành. Trên đời này có khoảng ba người, ở đây được trời ưu ái nhất, một vị trong đó là Hỏa Long Chân Nhân Bắc Câu Lô Châu, một vị còn lại rất có khả năng sẽ tranh giành đại đạo với Thiệu Bảo Quyển vị "Mộng du khách" Lưu Hà Châu này.
+Lão đạo nhìn ra điều khác vị hàng xóm khách buôn lang bạt ấy, tấm tắc:
 
-Ở bên này của Điều Mục thành, chỉ là một lát sau.
+- Tiểu cô nương trông tuổi chẳng lớn, chút thuật pháp chưa nói, tay chân cũng có sức đấy. Học quyền cước với ai? Hay là hậu sinh họ Vương ở Câu Lô Châu, Ngô Sán Đồng Diệp Châu[?]? Nghe nói ngày nay phong cảnh dưới núi rất tốt, võ sĩ đông, núi này cao còn núi khác cao hơn. Chỉ tiếc một nữ tử giành trước. Ngươi với bà nương ấy có nguồn gốc võ học gì không?
 
-Trần Bình An giống như một bước bước ra cửa, thân hình tái hiện tại chỗ mục thành, chỉ là thanh trường kiếm "Dạ Du" sau lưng đã không biết tung tích.
+Bùi Tiền đáp:
 
-Cùng lúc đó, cái sạp toán mệnh cùng Thanh Ngưu đạo sĩ kia, cũng đều hư không tiêu thất.
+- Lão thần tiên muốn luận bàn đạo pháp với sư phụ ta, chi bằng hỏi quyền vãn bối trước.
 
-Bùi Tiền thần sắc trấn định, thậm chí không hỏi thêm một câu.
+Hán tử ngồi đất hơi cười:
 
-Trần Bình An vẫn nhẹ giọng an ủi: "Không sao."
+- Phong quân đúng là lão thần tiên, tiếc công phu quyền cước không mấy lưu loát. Nếu hỏi quyền, dù đến Điểu Cử sơn, địa bàn của Phong quân, lão thần tiên vẫn thua không nghi ngờ. Tiểu cô nương rất thông minh.
 
-Thiệu Bảo Quyển cười ha ha ôm quyền cáo từ.
+Lão đạo quay người, giậm chân mắng:
 
-Trần Bình An gật đầu nói: "Sau này còn gặp lại."
+- Trong thành Điểm Tình của Không Động phu nhân, có kẻ ngày ngày soi gương, hô hào “đầu đỡ đuôi, ai làm côn bằng”[?], là nói cho ai nghe? Ngươi còn mặt mũi chê bần đạo không ưa? Mười vạn giáp binh của ngươi để ăn không sao? Đừng quên, vẫn nhờ bần đạo rải đậu thành binh, cắt giấy thành tướng, gom thêm cho ngươi hơn vạn người, mới đủ con số mười vạn. Đồ vô lương tâm...
 
-Một thiếu nữ trẻ tuổi khoan thai đi tới, cười nói với Thiệu Bảo Quyển: "Thiệu thành chủ, đi ngay đây?"
+Hán tử râu đỏ như quai nón ngồi hẳn xuống đất, cười:
 
-Thiệu Bảo Quyển mỉm cười nói: "Lần sau vào thành, lại đi tiếp tiên sinh nhà ngươi."
+- Chẳng phải ta đã trả ngươi một cánh cửa sao?
 
-Thư sinh chỉ vừa sải bước ra, liền bỏ qua cấm chế thành trì, súc địa sơn hà, trong giây lát đã rời khỏi mục thành, có thể nói thắng lợi trở về.
+Bùi Tiền lập tức dùng tiếng lòng nói:
 
-Cô gái lúc này mới hướng Trần Bình An hành lễ vạn phúc, "Chủ nhân nhà ta nói, bảo kiếm tiên viết xuống một thiên 《 Tính Ác 》, là có thể từ Hảm mục thành cút đi. Nếu là sai một chữ, thì xin kiếm tiên tự gánh lấy hậu quả."
+- Sư phụ, hình như họ có thủ đoạn “biệt hữu động thiên”. Địa bàn Điểu Cử sơn của Phong quân, cùng mười vạn giáp binh của vị râu quai nón tốt bụng này, có lẽ đều tự thành tiểu thiên địa ngay trong Điều Mục.
 
-Trần Bình An cười hỏi: "Dám hỏi chủ nhân nhà ngươi là?"
+Trần Bình An đáp:
 
-Thiếu nữ cười đáp: "Chủ nhân nhà ta đương nhiệm thành chủ của Điều Mục thành, từng được xưng là Lý Thập Lang ở quê nhà của kiếm tiên."
+- Phong quân, nếu thật là vị cao chân Đạo môn “Thanh Ngưu đạo sĩ” ấy, đạo trường quả đúng Điểu Cử sơn, vậy tuổi lão thần tiên đã rất cao rồi. Chúng ta cứ yên lặng xem biến.
 
-Cùng lúc đó, Thiệu Bảo Quyển chân trước vừa đi, đã có người chân sau chạy đến, là một thiếu niên trống rỗng hiện ra thân hình, không để ý tới thiếu nữ trợn mắt nhìn nhau kia, thiếu niên tất cung tất kính, chỉ là chắp tay nói với Trần Bình An: "Thành chủ nhà ta đang bắt tay làm một bức ấn lột, tính làm vật treo trong thư phòng, ấn văn cầm đầu, là "Tửu Tiên Thi Phật, kiếm đồng vạn cổ", còn lại còn có mấy chục ấn văn, dựa vào một nhóm người ngoại hương nghe đồ thuyết, thật sự là quá khó sưu tập, cho nên cần Trần tiên sinh hỗ trợ tự mình bổ sung."
+Lão đạo càng nói càng tức, đá một cước khiến chai lọ trên tấm vải đổ ngổn ngang:
+
+- Bần đạo bảo ngươi khuỷu tay chĩa ra ngoài, giúp khách ngoại hương bắt nạt người nhà à! Thu sạp rồi, bần đạo nhất định tới thành chủ tố cáo ngươi.
+
+Hán tử kéo góc vải, dịch sạp xa lão hết mức, bất đắc dĩ:
+
+- So đo với ta làm gì, tìm nhầm người rồi thì phải?
+
+Bấy giờ Phong quân mới nhớ, quay nhìn khách áo xanh đeo kiếm, hỏi:
+
+- Kẻ gánh lậu trên đường, không phải lừa trọc thì là đạo sĩ, đúng không[?]? Nói thẳng với bần đạo, tiểu tử ngươi chỉ cần nói một câu thật lòng!
+
+Trần Bình An cười:
+
+- Đạo pháp có lẽ vô lậu. Vậy trên đường có đạo sĩ gánh lậu, trách ta làm gì[?]?
+
+Lão đạo giậm chân, tức đến bật cười:
+
+- Hay lắm, nho sinh thời nay giảng đạo lý càng lợi hại.
+
+Thiệu Bảo Quyển bỗng xen vào:
+
+- Đại đạo năm mươi, thiên diễn bốn mươi chín. Rốt cuộc viên mãn hay thiếu khuyết, ngoài miệng nói hăng, trong lòng chưa chắc.
+
+Trần Bình An hỏi:
+
+- Thiệu thành chủ, ngươi chưa xong sao?
+
+Chỉ trong khoảnh khắc, hắn phát hiện mình đang ở một nơi non xanh nước biếc, phong cảnh đẹp đẽ.
+
+Bên cạnh không còn đường phố Điều Mục. Trên sơn đạo chỉ có lão đạo cưỡi trâu xanh, mang hành lý, đeo một hàng ống trúc va nhau lanh canh, từ phía trước đi tới.
+
+Nhìn con trâu, thần sắc Trần Bình An hơi hoảng hốt, ngẩn ra hồi lâu. Nếu nhớ không nhầm, năm đó Triệu Diêu rời Ly Châu động thiên chính là ngồi xe ván gỗ do trâu kéo. Thiếu niên áo xanh, trâu xanh dẫn đường. Nghe nói còn có một hán tử đánh xe vẻ chất phác.
+
+Hắn lại nhớ viên tướng tuần thành cầm trường kích, lúc trước đã nói câu rất vô lý: “Không được tự tiện phi thăng.” Chẳng lẽ Thanh Ngưu đạo sĩ trước mặt, ở trong biệt hữu động thiên, có thể dùng tư thái quỷ quyệt của hoạt thần tiên, tạm mượn cảnh giới hư ảo nào đó[?]?
+
+Trên phố, Thiệu Bảo Quyển hiểu ý cười. Dạ Hàng thuyền quá nhiều cổ quái. Mặc Trần Bình An ngươi trời sinh cẩn thận, dù giữ được thuyền vạn năm, cũng phải lật trong con mương này.
+
+Nếu không nhờ tư chất tu đạo khác thường, thiên phú đặc biệt, Thiệu Bảo Quyển đã sớm trở thành một hoạt thần tiên ở đây, đừng nói làm chủ một thành.
+
+Trên đời chừng có ba người được nơi này ưu ái nhất. Một là Hỏa Long chân nhân Bắc Câu Lô Châu. Một người khác rất có thể sẽ tranh đại đạo với “Mộng Du khách” Lưu Hà Châu Thiệu Bảo Quyển hắn.
+
+Ở thành Điều Mục mới chỉ qua một lát.
+
+Trần Bình An như bước qua một cánh cửa, thân hình lại xuất hiện đúng chỗ cũ. Chỉ có trường kiếm “Dạ Du” sau lưng đã không biết ở đâu.
+
+Cùng lúc, cả sạp xem bói lẫn Thanh Ngưu đạo sĩ đều biến mất.
+
+Bùi Tiền trấn định, thậm chí không hỏi thêm câu nào.
+
+Trần Bình An vẫn nhẹ giọng an ủi:
+
+- Không sao.
+
+Thiệu Bảo Quyển cười ha hả, ôm quyền cáo từ.
+
+Trần Bình An gật đầu:
+
+- Sau này còn gặp.
+
+Một thiếu nữ thong thả đi tới, cười nói với Thiệu Bảo Quyển:
+
+- Thiệu thành chủ, đi ngay sao?
+
+Hắn mỉm cười:
+
+- Lần sau vào thành, lại tới thăm tiên sinh nhà ngươi.
+
+Thư sinh chỉ sải một bước đã vượt cấm chế thành trì, súc địa sơn hà, chớp mắt rời Điều Mục, có thể nói là thắng lợi trở về.
+
+Thiếu nữ lúc này mới hành lễ vạn phúc với Trần Bình An:
+
+- Chủ nhân nhà ta bảo kiếm tiên viết một thiên “Tính Ác”, là có thể cút khỏi thành Điều Mục. Nếu sai một chữ, xin kiếm tiên tự gánh hậu quả.
+
+Trần Bình An cười hỏi:
+
+- Dám hỏi chủ nhân nhà ngươi là ai?
+
+Nàng cười đáp:
+
+- Chủ nhân nhà ta hiện là thành chủ Điều Mục, từng được gọi là Lý Thập Lang ở quê nhà kiếm tiên.
+
+Cùng lúc, Thiệu Bảo Quyển vừa đi đã có người tới. Một thiếu niên bỗng hiện ra, chẳng để ý thiếu nữ đang trừng mắt với mình, chỉ cung kính chắp tay hướng về Trần Bình An:
+
+- Thành chủ nhà ta đang làm một bức ấn phổ, định treo thư phòng. Ấn văn đứng đầu là “Tửu tiên thi Phật, kiếm đồng vạn cổ”. Còn mấy chục ấn văn khác, chỉ dựa lời nghe kể của đám khách ngoại hương thật khó sưu tầm đầy đủ, nên cần Trần tiên sinh đích thân giúp bổ sung.

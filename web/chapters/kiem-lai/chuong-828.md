@@ -1,687 +1,919 @@
 # Chương 828: Trong tổ sư đường
 
-Bốn mươi ba vị gia phả tổ sư đường Kỳ Sắc phong ở phía trước, ba mươi sáu người xem lễ ở phía sau, đi theo sơn chủ Trần Bình An, kính hương treo tượng, chắp tay ba bái, sau đó đều tự dựa theo trình tự lễ kính, c*m v** lư hương, Trần Bình An làm chủ nhà, còn cần lễ cảm tạ cùng mỗi một vị xem lễ, chỉ việc này đã tiêu hao ước chừng ba khắc đồng hồ.
+Bốn mươi ba người có tên trong gia phả tổ sư đường Tễ Sắc phong đứng phía trước, ba mươi sáu khách nhân xem lễ đứng phía sau, cùng theo sơn chủ Trần Bình An dâng hương trước những bức họa, chắp tay vái ba lần. Sau đó, mọi người lần lượt tiến lên, cắm hương vào lư theo đúng thứ tự lễ nghi. Là chủ nhà, Trần Bình An còn phải đáp lễ từng vị khách. Chỉ riêng việc ấy đã mất chừng ba khắc.
 
-Ba bức họa treo dưới chân, một bàn hai ghế, một cái ghế dựa, một tấm thuộc về Trần Bình An, Trần Bình An thủy chung không ngồi xuống, nam tử mặc áo sam xanh, lưng hướng lên trên, mặt hướng về phía đại môn Tổ Sư đường, cùng mọi người dâng hương nhất nhất hoàn lễ, hơn ba mươi vị khách nhân xem lễ, hoặc là cùng sơn chủ mỉm cười gật đầu thăm hỏi, cho dù ngôn ngữ, cũng cực kỳ ngắn gọn ý nhiều, nhiều nhất nhẹ nhàng chúc một tiếng, không có ai ở loại thời điểm này, cùng Trần Bình An hàn huyên khách sáo quá nhiều.
+Dưới ba bức họa treo tường là một chiếc bàn và hai chiếc ghế, trong đó một chiếc thuộc về Trần Bình An. Hắn vẫn chưa ngồi xuống. Nam tử áo xanh quay lưng về phía những bức họa, mặt hướng ra cửa chính tổ sư đường, lần lượt đáp lễ mọi người đến dâng hương. Hơn ba mươi vị khách hoặc mỉm cười gật đầu với sơn chủ, hoặc nói vài lời chúc mừng ngắn gọn. Không ai chọn lúc này để kéo hắn vào những câu hàn huyên khách sáo.
 
-Tên họ trên gia phả là cây ấm Trần Như Sơ, bởi vì đảm nhiệm nữ quan hương sứ ngâm thơ sơn thủy, cho nên có thể đứng ở bên cạnh Trần Bình An, nàng cần hô ra tên khách nhân dâng hương, đỉnh núi tông môn, cuối cùng đi theo sơn chủ cùng nhau hoàn lễ với vị khách nhân kia.
+Noãn Thụ, tên trong gia phả là Trần Như Sơ, hôm nay đảm nhiệm nữ quan xướng lễ, nên được đứng bên cạnh Trần Bình An. Nàng xướng tên khách đến dâng hương cùng sơn môn của họ, rồi theo sơn chủ đáp lễ từng người.
 
-Trần Bình An dẫn đầu ngồi xuống, chủ khách hai bên theo đó đều ngồi xuống, ngay ngắn trật tự.
+Trần Bình An ngồi xuống trước, chủ khách hai bên cũng lần lượt an tọa, đâu vào đấy.
 
-Hôm nay ghế ngồi của Sàm Sắc phong tổ sư đường chia làm ba loại. Loại thứ nhất đương nhiên là có tư cách tham dự tổ sư đường Tầm Sắc phong nghị sự, thuộc về một cái ghế ngồi ở tổ sư đường Lạc Phách sơn đã có được "Sấm đánh không nổi", trừ sơn chủ Trần Bình An, còn có đệ tử Thôi Đông Sơn, khai sơn đại đệ tử Bùi Tiền, đệ tử Tào Tình Lãng.
+Ghế trong tổ sư đường Tễ Sắc phong hôm nay chia làm ba loại. Loại thứ nhất dành cho những người có quyền tham dự nghị sự tại đây. Chỗ ngồi ấy đã được xác định, có thể nói là vững như bàn thạch. Ngoài sơn chủ Trần Bình An, còn có học sinh Thôi Đông Sơn, khai sơn đại đệ tử Bùi Tiền và học sinh Tào Tình Lãng.
 
-Ngoài ra còn có đại quản gia Chu Liễm. Hộ sơn cung phụng chu mễ hạt. Tùy Hữu Biên, Lô Bạch Tượng, Ngụy Tiện. Chu Phì, Chủng Thu, Trịnh Đại Phong. Trần Linh Quân, Trần Như Sơ.
+Tiếp đó là đại quản gia Chu Liễm, cung phụng hộ sơn Chu Mễ Lạp; Tùy Hữu Biên, Lô Bạch Tượng, Ngụy Tiện; Chu Phì, Chủng Thu, Trịnh Đại Phong; Trần Linh Quân và Trần Như Sơ.
 
-Đương nhiên loại ghế dựa này, sẽ tăng thêm mấy cái trong hôm nay. Ví dụ như Chưởng luật mệnh dài, trướng phòng Vi Văn Long, Mễ Dụ, cung phụng Thôi Sàm, Bái Tương, dưới trướng.
+Hôm nay, loại ghế ấy tất nhiên sẽ tăng thêm mấy chiếc. Chẳng hạn như chưởng luật Trường Mệnh, tiên sinh phòng thu chi Vi Văn Long, Mễ Dụ, cung phụng Thôi Ngôi, Phái Tương và Hạ Bì[?].
 
-Lại nói tuy rằng được xếp vào gia phả sơn thủy của Tổ Sư đường, nhưng dựa theo bối phận thuộc về đệ tử đích truyền, ví dụ như đám người Sầm Uyên Cơ, Nguyên Bảo Nguyên. Tiếp theo chính là cung phụng, khách khanh, ví dụ như ba thầy trò Giả Thịnh ngõ Kỵ Long, Phi Ma Tông Đỗ Văn Tư, Bàng Lan Khê, mà khách khanh ký danh của Lạc Phách sơn.
+Loại tiếp theo dành cho những người tuy đã ghi tên trong gia phả sơn thủy, nhưng xét vai vế vẫn là hàng đệ tử đời sau, như Sầm Uyên Ky, Nguyên Bảo, Nguyên Lai. Còn có cung phụng, khách khanh, như ba thầy trò Giả Thịnh ở ngõ Kỵ Long, Đỗ Văn Tư và Bàng Lan Khê của Phi Ma tông. Hai người sau là khách khanh ký danh của núi Lạc Phách.
 
-Cuối cùng chính là hơn ba mươi vị khách nhân đến từ Hạo Nhiên các châu xem lễ.
+Cuối cùng mới là hơn ba mươi vị khách từ các châu Hạo Nhiên đến xem lễ.
 
-Hai loại ghế sau, chỉ có thể chuyển ra vào ngày hôm nay, để cho người ngồi.
+Ghế dành cho hai loại người sau chỉ được dọn ra trong ngày hôm nay.
 
-Hôm nay Kỳ Sắc phong tổ sư đường tất nhiên sẽ nhiều ra một nhóm khách khanh, đều từ trong khách nhân đến xem lễ.
+Dĩ nhiên, sau buổi lễ, trong số khách đến dự sẽ có thêm một nhóm trở thành khách khanh của tổ sư đường Tễ Sắc phong.
 
-Trần Bình An một mình một người, ngồi ở trên ghế dưới bức họa, nhìn phía học sinh Thôi Đông Sơn vừa rồi từ Trung Thổ Thần Châu chạy về Bảo Bình Châu, gật gật đầu.
+Trần Bình An ngồi một mình dưới những bức họa, nhìn học sinh Thôi Đông Sơn vừa từ Trung Thổ Thần Châu chạy về Bảo Bình Châu, khẽ gật đầu.
 
-Thôi Đông Sơn phá lệ sẽ mặc một bộ pháp bào trắng như tuyết, đổi thành áo sam xanh nho sĩ, đứng lên, nhẹ giọng nói: "Bùi Tiền, Tào Tình Lãng."
+Thôi Đông Sơn hôm nay hiếm khi cởi pháp bào trắng như tuyết, đổi sang áo xanh nho sĩ. Hắn đứng dậy, nhẹ giọng gọi:
 
-Bùi Tiền và Tào Tình Lãng đồng thời đứng dậy.
+- Bùi Tiền, Tào Tình Lãng.
 
-Trần Bình An đứng lên giống nhau, Thôi Đông Sơn mang kim thư, ngọc điệp từ văn miếu mang tới, phân biệt đưa cho Bùi Tiền cùng Tào Tình Lãng, sau đó vừa muốn dịch bước tiến lên, muốn mang một món lễ khí từ văn miếu mời ra giao cho tiên sinh, Trần Bình An lại nhẹ nhàng lắc đầu, chỉ là từ trong tay áo lấy ra một xấp sách, Thôi Đông Sơn hiểu ý cười, cũng không để ý chút lễ nghi quy củ ấy, trong tổ sư đường của Sàm Sắc phong đều là người trong nhà, không có ai sẽ đi bên kia văn miếu nói nhảm.
+Hai người cùng đứng lên.
 
-Kim thư ngọc điệp, ném thư lên trời, hóa thành một luồng thanh khí, chôn điệp trên đất, tương dung với khí vận sơn thủy, chia ra dùng chiêu cáo thiên địa, sơn hà một châu.
+Trần Bình An cũng đứng dậy. Thôi Đông Sơn lấy kim thư, ngọc điệp mang về từ Văn Miếu, chia cho Bùi Tiền và Tào Tình Lãng. Hắn vừa định bước lên, mời món lễ khí của Văn Miếu ra giao cho tiên sinh, Trần Bình An đã khẽ lắc đầu, lấy một chồng sách từ trong tay áo ra.
 
-Văn miếu Trung Thổ tặng một món lễ khí, cung phụng ở tổ sư đường tông môn.
+Thôi Đông Sơn hiểu ý, mỉm cười, chẳng câu nệ chút quy củ lễ nghi ấy. Trong tổ sư đường Tễ Sắc phong đều là người nhà, không ai chạy đến Văn Miếu nói ra nói vào.
 
-Trần Bình An cũng không phá hỏng quy củ này, chỉ là thêm vào tiên sinh nhà mình sáng tác, cùng nhau cung phụng.
+Kim thư được ném lên trời, hóa thành một luồng thanh khí; ngọc điệp được chôn xuống đất, hòa vào khí vận sơn thủy. Một thứ dùng để chiêu cáo trời đất, một thứ dùng để chiêu cáo sơn hà một châu.
 
-Tào Tình Lãng từ trong tay Thôi Đông Sơn tiếp nhận sách vàng, cao giọng đọc nội dung, nhưng hơn trăm chữ, đều là rập khuôn một bộ văn tự lễ chế cổ xưa.
+Còn món lễ khí do Văn Miếu Trung Thổ ban tặng sẽ được cung phụng trong tổ sư đường của tông môn.
 
-Bùi Tiền sau khi tiếp nhận ngọc điệp, học theo, đọc hết nội dung văn tự trên ngọc điệp.
+Trần Bình An không phá quy củ ấy, chỉ muốn đặt thêm trước tác của tiên sinh nhà mình lên, cùng nhau cung phụng.
 
-Vô luận là gia phả Lạc Phách Sơn, hay là người xem lễ, đều sớm đứng dậy lần nữa.
+Tào Tình Lãng nhận kim thư từ tay Thôi Đông Sơn, cao giọng đọc. Nội dung chỉ hơn trăm chữ, đều theo khuôn mẫu lễ chế cổ xưa.
 
-Đây đều là lễ nghi phiền phức không thể tránh khỏi.
+Bùi Tiền nhận ngọc điệp, cũng đọc hết những chữ khắc trên đó.
 
-Sau đó Tào Tình Lãng và Bùi Tiền sóng vai đi ra khỏi tổ sư đường, một người ngự phong đi chỗ cao, một người đi hướng chân núi.
+Tất cả người trong gia phả núi Lạc Phách cùng khách xem lễ đều đã đứng dậy từ trước.
 
-Hai người gặp nhau ở ngoài cửa lớn, cùng nhau trở về tổ sư đường, trước sau nói một câu "Lễ xong."
+Những lễ nghi rườm rà này, dù muốn cũng không thể bỏ.
 
-Cuối cùng Trần Bình An và Thôi Đông Sơn, phân biệt mang một chồng thư tịch cùng văn miếu lễ khí đặt ở trên bàn.
+Sau đó, Tào Tình Lãng và Bùi Tiền sóng vai đi ra khỏi tổ sư đường. Một người ngự phong lên cao, một người đi về chân núi.
 
-Trần Noãn Thụ tiếng nói thanh thúy: "Lễ thành!"
+Hai người gặp lại trước cửa lớn, cùng trở vào tổ sư đường, lần lượt bẩm một câu:
 
-Bảo Bình châu Lạc Phách sơn lập tức nổi lên, cũng đã chen thân hàng ngũ tông môn Hạo Nhiên.
+- Lễ xong.
 
-Hôm nay tổ sư đường tụ hội, toàn bộ người xem lễ nhìn thấy chi lễ, đương nhiên chính là đại lễ bậc đầu của tông môn đề thăng tông môn.
+Cuối cùng, Trần Bình An và Thôi Đông Sơn lần lượt đặt chồng sách cùng lễ khí của Văn Miếu lên bàn.
 
-Đỉnh núi tiên phủ bình thường của Hạo Nhiên Thiên Hạ, muốn chen thân tông môn, nếu không có thượng tông vận hành thao tác, lưu trình bình thường, chính là do hoàng đế bệ hạ tổ sư đường ở vương triều, trước tiên tiến cử văn miếu Trung Thổ, đề cử làm dự khuyết tông môn, ở sau khi vị nào đó tọa trấn màn trời một châu tiếp tế thánh hiền tán thành, lại giao cho văn miếu Trung Thổ thẩm tra, khám nghiệm, văn miếu chính phó tam giáo chủ, đại học cung tế tửu, phụ trách cùng nhau phê duyệt việc này, cuối cùng giao cho Lễ Thánh quyết đoán, bảy vị thánh hiền nho gia, chỉ cần trong đó có một người không gật đầu, thì đừng mơ chen thân tông môn, đương nhiên trên lịch sử cũng từng có sáu người gật đầu, chỉ có tình huống Lễ Thánh không gật đầu xuất hiện, chẳng qua tình huống này ở trong lịch sử vạn năm, chỉ xuất hiện hai lần.
+Giọng Trần Noãn Thụ vang lên trong trẻo:
 
-Thư Giản Hồ Chân cảnh tông, bởi vì thượng tông là Đồng Diệp châu Ngọc Khuê tông, lại có Tuân Uyên trù tính xảo diệu, thật ra quan hệ không lớn với hoàng đế Đại Ly Tống thị, cái này thật ra có chút phá hư quy củ, cho nên Khương Thượng Chân cùng Vi Ly trước sau hai tông chủ hạ tông, vô luận tính tình, cảnh giới, thủ đoạn cá nhân, cổ tay như thế nào, làm chủ đương gia bên Thư Giản hồ đều tỏ ra cực kỳ ẩn nhẫn, coi trọng tu sửa quan hệ với thiết kỵ Đại Ly, cố gắng cầu vào quê theo tục, sẽ lập công chuộc tội.
+- Lễ thành!
 
-Mà Long Tuyền Kiếm Tông của Nguyễn Cung, cùng với tông môn dự khuyết năm xưa, Chính Dương sơn và Thanh Phong thành, ba người đều cần hoàng đế Tống Hòa vương triều Đại Ly tiến cử, cuối cùng cũng đều thuận lợi trở thành tông môn mới nhất Bảo Bình châu, nghe nói Chính Dương sơn thậm chí đã bắt tay vào chuẩn bị chuẩn bị cho hạ tông nhiều năm, chỉ là Trung Nhạc sơn quân Tấn Thanh đối với việc này thái độ thủy chung mơ hồ, triều đình Đại Ly Tống thị bên kia, giữa hoàng đế kinh thành cùng hầu đô phiên vương cũng giống như có chút dị nghị, ý tứ hoàng đế Tống Hòa, là Chính Dương sơn chiến công tuy không quá đủ, nhưng mà nếu Chính Dương sơn đã cùng Thần Cáo tông, Vân Lâm Khương thị cùng Lão Long thành ở bên trong phần đông thế lực, mượn được không ít, thì không ngại thuận nước đẩy thuyền, lại nâng đỡ Chính Dương sơn một phen.
+Từ giờ phút này, núi Lạc Phách ở Bảo Bình Châu chính thức bước vào hàng ngũ tông môn Hạo Nhiên.
 
-Nhưng phiên vương Tống Mục vốn nên thân cận với Chính Dương sơn hơn, lại nói Chính Dương sơn cho dù may vá, ở bên trên sổ ghi chép công lao sơn thủy Đại Ly gom góp đủ chiến công, nhưng mà vẫn thiếu một khoản công đức lớn, cho dù Tống thị chúng ta tiến cử cho văn miếu Trung Thổ, cũng rất có khả năng sẽ bị đánh về Đại Ly, phê bình hai chữ "Tái nghị". Nay đã khác xưa, đã là thái bình thịnh thế, không nên đem Chính Dương sơn đút cho quá no, dễ dàng để cho các tông môn dự khuyết sơn còn lại lòng mang oán hận, cho rằng vương triều Đại Ly quá mức thiên vị.
+Đại lễ mà khách nhân hôm nay chứng kiến trong tổ sư đường chính là lễ thăng tông môn, đứng đầu trong các nghi lễ của một sơn môn.
 
-Tống Mục viết một câu cuối cùng trên bức mật thư gửi đến ngự thư phòng ở kinh thành, trừ phi kiếm tu Chính Dương sơn dám đi Man Hoang Thiên Hạ mở mang bờ cõi, dựa vào chiến công này tích góp công đức.
+Tiên phủ bình thường ở Hạo Nhiên Thiên Hạ muốn trở thành tông môn, nếu không có thượng tông đứng ra lo liệu, phải đi theo trình tự thông thường. Trước hết, hoàng đế vương triều nơi đặt tổ sư đường tiến cử với Văn Miếu Trung Thổ, xin đưa vào hàng dự khuyết. Được vị thánh hiền trấn giữ màn trời một châu chấp thuận rồi, hồ sơ mới chuyển đến Văn Miếu để thẩm tra, khám xét.
 
-Mặc kệ như thế nào, Lạc Phách Sơn chung quy là trở thành sơn môn đầu chữ Tông.
+Chính giáo chủ, hai vị phó giáo chủ Văn Miếu cùng đại tế tửu ba học cung sẽ cùng xét duyệt, cuối cùng giao cho Lễ Thánh quyết định. Trong bảy vị thánh hiền Nho gia ấy, chỉ cần một người không gật đầu, sơn môn kia đừng mong được thăng tông môn. Trong lịch sử cũng từng có chuyện sáu người đều chấp thuận, riêng Lễ Thánh không đồng ý, nhưng suốt vạn năm chỉ xảy ra hai lần.
 
-Theo như giờ khắc này mà nói, Lạc Phách Sơn còn sẽ là một tông môn "trẻ tuổi" nhất Hạo Nhiên Thiên Hạ.
+Chân Cảnh tông ở Thư Giản hồ có thượng tông là Ngọc Khuê tông của Đồng Diệp Châu, lại nhờ Tuân Uyên khéo léo thu xếp, nên chuyện thành lập không liên quan nhiều đến hoàng đế Đại Ly Tống thị. Việc này thật ra có phần phá lệ. Bởi vậy, hai đời tông chủ hạ tông là Khương Thượng Chân và Vi Huỳnh, bất kể tính tình, cảnh giới, thủ đoạn ra sao, khi làm chủ Thư Giản hồ đều hết sức nhẫn nhịn, chú trọng hàn gắn quan hệ với thiết kỵ Đại Ly, cố gắng nhập gia tùy tục, xem như lấy công chuộc lỗi.
 
-Trần Bình An nhẹ nhàng thở ra, nâng tay ấn hờ hai cái, cười nói: "Đều ngồi cũng ngồi, hôm nay đều là người trong nhà, kế tiếp chúng ta đều tùy ý chút, chỉ cần đừng để lộ ngực, hoặc là cởi giày ngồi xếp bằng, đều không có gì để chú ý."
+Long Tuyền Kiếm tông của Nguyễn Cung cùng Chính Dương sơn, Thanh Phong thành, vốn từng nằm trong hàng dự khuyết, đều phải nhờ hoàng đế Tống Hòa của Đại Ly tiến cử. Cuối cùng, cả ba thuận lợi trở thành những tông môn mới của Bảo Bình Châu.
 
-Sau khi mọi người đều ngồi xuống, Trần Bình An mới ngồi xuống, cười nhìn phía hữu hộ pháp Lạc Phách Sơn, nhẹ giọng nói: "Hạt gạo, bưng trà."
+Nghe nói Chính Dương sơn thậm chí đã chuẩn bị lập hạ tông từ nhiều năm trước. Có điều, Trung Nhạc sơn quân Tấn Thanh vẫn giữ thái độ mập mờ. Bên triều đình Đại Ly, hoàng đế ở kinh thành và phiên vương tại bồi đô dường như cũng có ý kiến khác nhau.
 
-"Tuân lệnh!"
+Theo ý Tống Hòa, chiến công của Chính Dương sơn tuy chưa thật đầy đủ, nhưng họ đã vay mượn được không ít công lao từ Thần Cáo tông, Vân Lâm Khương thị cùng nhiều thế lực, trong đó có Lão Long thành. Đã vậy, chi bằng thuận nước đẩy thuyền, nâng đỡ thêm một lần.
 
-Đầu vai Chu Mễ hạt nhoáng lên một cái, nhanh chóng trượt xuống cái ghế có chút lớn, ưỡn thẳng ngực, tiểu cô nương mặt đỏ lên, cuối cùng đến phiên mình lộ diện, hôm nay nàng lại có thêm một chức quan, trà thủy quan! Phụ trách bưng trà đưa nước cho tất cả mọi người tổ sư đường, có nhiều mặt mũi?! Noãn thụ tỷ tỷ và Cảnh Thanh Đô mới là phó sứ phụ giúp làm trà nước. Một tiểu cô nương áo đen, lập tức mang theo nữ đồng váy hồng cùng tiểu đồng áo xanh, bắt đầu phân phát nước trà cho mọi người, Trần Linh Quân phụ trách từ trong phương thốn vật lấy ra nước trà, một tay nâng một chén trà, hạt gạo cùng cây ấm phụ trách đưa trà cho người ta.
+Phiên vương Tống Mục, vốn lẽ ra phải gần gũi Chính Dương sơn hơn, lại cho rằng dù họ chắp vá đủ chiến công trên sổ công đức sơn thủy Đại Ly, vẫn thiếu một khoản công đức lớn. Tống thị có tiến cử lên Văn Miếu Trung Thổ, cũng rất có thể bị trả về, kèm hai chữ “Tái nghị”. Nay thời thế đã đổi, thiên hạ thái bình, không nên nuông chiều Chính Dương sơn quá mức, khiến những sơn môn dự khuyết khác sinh oán, cho rằng Đại Ly thiên vị.
 
-Lưu Tiện Dương từ nhỏ hạt gạo tiếp nhận nước trà, cười ha ha nói: "Đại thủy quái của hồ Câm Ba, danh tiếng thật sự lớn hơn trời."
+Cuối bức mật thư gửi đến ngự thư phòng kinh thành, Tống Mục viết: Trừ phi kiếm tu Chính Dương sơn dám sang Man Hoang Thiên Hạ mở mang bờ cõi, lấy chiến công ấy tích góp công đức.
 
-Chu Mễ hạt trừng mắt nhìn Lưu Tiện Dương, mình cũng không phải loại tính toán hư danh, chỉ là tiểu cô nương một cái không nhịn được, vẻ mặt tươi cười. Lưu Tiện Dương đưa tay xoa đầu tiểu cô nương, nhanh chóng cho Chu Mễ Hạt vỡ đầu, bước nhanh đi bưng trà cho vị khách tiếp theo.
+Dù thế nào, núi Lạc Phách cuối cùng cũng đã trở thành sơn môn mang chữ Tông.
 
-Trần Bình An chỉ là uống một ngụm nước trà mang tính tượng trưng, rồi buông chén trà.
+Tính từ giờ phút này, đó còn là một trong những tông môn “trẻ tuổi” nhất Hạo Nhiên Thiên Hạ.
 
-Gia phả sơn thủy Lạc Phách Sơn nâng lên một bậc thang lớn, từ ban đầu Lễ bộ Đại Ly, biến thành được văn miếu Trung Thổ ghi lại trong danh sách, Lạc Phách Sơn hiển nhiên hữu ý vô ý vòng qua vương triều Đại Ly. Không mượn lực với Đại Ly Tống thị, đòi phần tiến cử kia, Lạc Phách Sơn bên này chỉ là phi kiếm truyền tin Lễ bộ kinh thành, xem như nói với triều đình Đại Ly có chuyện như vậy, chào hỏi mà thôi.
+Trần Bình An khẽ thở ra, đưa hai tay ấn nhẹ xuống, cười nói:
 
-Chuyện xem lễ, thật ra Trần Bình An chỉ có thể tính là không xa lạ, bởi vì chỉ có một lần. Mà người lên núi, trừ sơn trạch dã tu, số lần tu sĩ gia phả trên núi xem lễ, vốn cũng không nên ít như thế. Càng là đại tiên gia đại tông môn, cơ hội xem lễ và số lần càng nhiều. Năm xưa Trần Bình An chỉ du lịch Thanh Loan quốc, đi ngang qua Kim Quế quan của Thanh Yếu sơn, lão quan chủ Kim Đan địa tiên Trương Quả, lúc ấy muốn thu chín vị đệ tử gia phả.
+- Mọi người ngồi đi. Hôm nay đều là người nhà, sau đây cứ tùy ý một chút. Chỉ cần đừng phanh ngực áo, hoặc cởi giày ngồi xếp bằng là được, không có gì phải quá câu nệ.
 
-So với Kim Quế quan thu đồ đệ, tổ sư đường của Kỳ Sắc phong, cho dù là đại điển chen thân tông tự đầu, thật ra đã coi như đơn giản đến mức không thể đơn giản hơn nữa.
+Đợi mọi người ngồi cả rồi, hắn mới ngồi xuống, nhìn hữu hộ pháp núi Lạc Phách, dịu giọng nói:
 
-Cùng là nghi thức tông môn, Thanh Phong thành và Chính Dương sơn, hầu như đều là từ sớm làm đến muộn, trong lúc đó chỉ là "mời ra" Kim thư ngọc điệp cùng văn miếu lễ khí, nghe nói đã hao phí hai canh giờ, lễ mừng tông môn, lễ tụng khách nhân đều ngồi vào chỗ của mình, vị quan xướng tụng tổ sư đường kia, đều sẽ dùng sự dài dòng tương tự đạo môn thanh từ bảo cáo, cực chậm cực chậm, mà Kim thư ngọc điệp chỉ hơn trăm chữ, ở trước khi lễ quan nâng ra đọc, đều sẽ có các loại nghi thức chúc mừng các loại sư đoàn khởi động chúng., Làm đệm, ví dụ như kiếm tu Chính Dương sơn dắt tay tế kiếm, để tế điện tổ sư các đời tổ sư của tổ sư đường, còn phải xây dựng ra các loại khí tượng điềm lành, từ sáu loại đến chín loại không đồng đều. Lại thông qua sơn thủy trận pháp, cùng với Kính Hoa Thủy Nguyệt mở ra, truyền khắp tiên gia trên núi một châu. Ngoài ra chỉ là chuyện cung cấp trà nước tiên gia khách quý xem lễ trên núi, dưa và trái cây trên núi, cùng với trồng hoa cỏ kỳ lạ ven đường, tiên hạc linh cầm đồng loạt kêu vang ở trời, chỗ lễ chế tổ sư đường, sẽ tỉ mỉ trù bị ít nhất hơn một tháng quang âm, vì thế tiêu hao tiền thần tiên, càng lấy tiền Cốc Vũ tính toán.
+- Mễ Lạp, bưng trà.
 
-Mà Lạc Phách sơn bên này, chỉ là một chén trà xanh đãi khách mà thôi.
+- Tuân lệnh!
 
-Lưu Tiện Dương, ù ù cạc cạc ngã xuống một cảnh, nhưng mà vô luận bản mạng phi kiếm, thể phách thần hồn, khí phủ kinh mạch, đều không có bất cứ tổn thương gì, chỉ là một viên nguyên anh, có bằng không, cực kỳ cổ quái, Nguyễn Cung mới đáp ứng để cho hắn ở lại cửa hàng thợ rèn bên kia dưỡng thương.
+Vai Chu Mễ Lạp thoáng động, nhanh nhẹn trượt xuống chiếc ghế hơi lớn so với mình, ưỡn ngực lên. Mặt tiểu cô nương đỏ bừng. Cuối cùng cũng đến lượt nàng ra mặt! Hôm nay nàng còn có thêm một chức quan, trà thủy quan! Chuyên lo bưng trà rót nước cho mọi người trong tổ sư đường, vẻ vang biết bao!
 
-Lưu Tiện Dương mỗi lần nhìn về phía Trần Bình An, đều cười tủm tỉm, mỗi lần tầm mắt giao hội, Trần Bình An đều bày ra một bộ biểu tình thân chính không sợ bóng nghiêng.
+Noãn Thụ tỷ tỷ và Cảnh Thanh đều chỉ là phó sứ phụ giúp nàng.
 
-Bắc Nhạc sơn quân Ngụy Bách, là vị sơn quân thượng ngũ cảnh đầu tiên trong lịch sử Bảo Bình châu, hôm nay lại là vị đại sơn quân đầu tiên có tu vi tương đương Tiên Nhân cảnh.
+Tiểu cô nương áo đen lập tức dẫn nữ đồng váy hồng và tiểu đồng áo xanh đi phân trà. Trần Linh Quân lấy trà từ phương thốn vật ra, mỗi tay nâng một chén; Mễ Lạp và Noãn Thụ phụ trách mang tới từng người.
 
-Cho nên vài năm trước Phi Vân Sơn lại tổ chức một bữa dạ du yến danh chính ngôn thuận, bởi vì sau khi đại chiến hạ màn, đều có chiến công tới tay, Đại Ly có nhiều phong thưởng, cho nên các lộ tiên sư, sơn thuỷ thần kỳ, túi tiền vốn khô quắt lại phồng lên, địa giới Bắc Nhạc, không đến mức đập nồi bán sắt, tiếng kêu than một mảng.
+Lưu Tiện Dương nhận trà từ tay Mễ Lạp, cười ha hả:
 
-Thái Huy Kiếm Tông, tông chủ tiền nhiệm Hàn Hòe Tử, chết trận ở Kiếm Khí Trường Thành. Chưởng luật lão tổ Hoàng Đồng, chết trận ở chiến trường trung bộ Bảo Bình Châu. Đều chết ở tha hương.
+- Đại thủy quái hồ Ách Ba, danh tiếng đúng là lớn hơn trời.
 
-Thế cho nên cả tông môn hiện giờ, cũng chỉ có một vị kiếm tiên thượng ngũ cảnh Lưu Cảnh Long, Ngọc Phác Cảnh. Đệ tử đầu bạc, kiếm tu kim đan. Sau khi kết đan có thể khai phong, trở thành sơn chủ tân nhiệm Phiên Nhiên phong.
+Chu Mễ Lạp trừng mắt nhìn hắn. Nàng đâu phải người ham hư danh. Có điều, tiểu cô nương vẫn không nhịn được mà cười tươi rói. Lưu Tiện Dương đưa tay xoa đầu nàng, Mễ Lạp vội nghiêng đầu tránh, bước nhanh đi đưa trà cho vị khách tiếp theo.
 
-Hôm nay Bạch Thủ cảm thấy có chút kỳ quái, bên trong chín đứa nhóc con Kiếm Khí Trường Thành, có tiểu tử tên là Bạch Huyền, luôn nhìn mình, giống như rất quen thuộc với mình.
+Trần Bình An chỉ nhấp một ngụm lấy lệ rồi đặt chén xuống.
 
-Kim Ô Cung Liễu Chất Thanh, Vân Thượng Thành Từ Hạnh Tửu, đều ngồi ở phụ cận Lưu Cảnh Long, hai người đều từng đi Phiên Nhiên Phong, tìm tông chủ trẻ tuổi của Thái Huy Kiếm Tông uống rượu. Hiện giờ Lưu Cảnh Long hưởng dự tửu lượng hai châu, Từ Hạnh Tửu và Liễu Chất Thanh đều có công lao không nhỏ. Hơn nữa sau đó đám người nữ tử Kiếm Tiên Lệ Thái, lão võ phu Vương đến Phù Huề trợ giúp, xem như có kết luận, Lưu Kiếm Tiên hoặc là không uống, chỉ cần uống, tửu lượng sẽ vô địch.
+Gia phả sơn thủy núi Lạc Phách đã tiến thêm một bậc lớn. Trước đây chỉ ghi danh ở Lễ bộ Đại Ly, nay đã có tên trong sổ sách Văn Miếu Trung Thổ. Dù hữu ý hay vô tình, núi Lạc Phách cũng đã đi vòng qua vương triều Đại Ly. Không mượn sức Tống thị, không xin họ tiến cử, bên này chỉ dùng phi kiếm truyền tin tới Lễ bộ kinh thành, coi như báo cho triều đình biết có chuyện ấy, chào hỏi một tiếng mà thôi.
 
-Cho nên lần này đến nhà làm khách, Lưu Cảnh Long đã là chúc mừng cho Lạc Phách Sơn, cũng muốn nói lời cảm tạ với Trần Bình An.
+Với chuyện xem lễ, Trần Bình An chỉ có thể coi là không xa lạ, bởi hắn mới dự một lần. Người tu hành, trừ đám sơn trạch dã tu, tu sĩ có gia phả vốn không nên ít đi xem lễ đến thế. Sơn môn càng lớn, cơ hội và số lần dự lễ càng nhiều. Năm xưa, lúc du lịch Thanh Loan quốc, Trần Bình An từng đi qua Kim Quế quán ở Thanh Yếu sơn, gặp dịp lão quán chủ Trương Quả, một vị địa tiên Kim Đan, thu chín đệ tử vào gia phả.
 
-Đại đệ tử khai sơn Đổng Cốc của Long Tuyền Kiếm Tông, cũng chính là đại sư huynh của Lưu Tiện Dương, hôm nay là Nguyên Anh cảnh, lại không phải kiếm tu. Sư muội Từ Tiểu Kiều, kiếm tu Kim Đan cảnh. Tạ Linh, kiếm tu Nguyên Anh cảnh, đồng thời tinh thông phù lục, trận pháp. Mười người trẻ tuổi chen thân Bảo Bình châu, hơn nữa trong mấy năm nay, thứ tự không ngừng tăng lên. Hôm nay đã vượt qua kiếm tu Phong Lôi viên Lưu Bá Kiều.
+So với lễ thu đồ đệ ở Kim Quế quán, dù đây là đại điển thăng tông môn, lễ nghi tại tổ sư đường Tễ Sắc phong vẫn có thể nói là giản lược hết mức.
 
-Mười người trẻ tuổi, người cầm đầu, Chân Võ sơn Mã Khổ Huyền. Trừ đích truyền Tạ Linh của Long Tuyền kiếm tông, còn có kiếm tu Nguyên Anh Lưu Bá Kiều. Vân Lâm Khương thị, Nguyên Anh tu sĩ Khương Dao. Thư viện Quan Hồ, từng có ba lần hiền nhân Chu Củ quân tử, ở trên danh hiệu quân tử hiền nhân qua lại, làm không biết mệt. Chân cảnh tông, kiếm tu bình cảnh của Kim Đan Tùy Hữu Biên, ngoài ra mười người trẻ tuổi, đều là gương mặt mới quật khởi ở trong đại chiến, ví dụ sư bá, tu sĩ binh gia Dư Thời của Mã Khổ Huyền.
+Cũng là lễ thăng tông môn, bên Thanh Phong thành và Chính Dương sơn gần như làm từ sáng đến tối. Nghe nói chỉ riêng việc “mời” kim thư, ngọc điệp và lễ khí Văn Miếu ra đã mất hai canh giờ. Sau khi khách dự lễ ngồi vào chỗ, vị lễ quan xướng tụng trong tổ sư đường sẽ đọc những bài văn dài như thanh từ bảo cáo của Đạo môn, chậm đến không thể chậm hơn.
 
-Bảo Bình châu còn có dự khuyết mười người. Trong đó có một vị kiếm tu thiếu niên Chính Dương sơn, hạt giống kiếm tiên, tên là Ngô Đề Kinh, thời điểm Chính Dương sơn chen thân tông môn, thiếu niên đồng thời được Chính Dương sơn sơn chủ thu làm quan môn đệ tử.
+Kim thư, ngọc điệp chỉ hơn trăm chữ, nhưng trước khi lễ quan nâng ra đọc, còn phải có đủ loại nghi thức phô trương làm nền. Chẳng hạn kiếm tu Chính Dương sơn cùng tế kiếm, kính cáo tổ sư các đời, rồi tạo ra từ sáu đến chín loại khí tượng cát tường. Lại dùng trận pháp sơn thủy, mở kính hoa thủy nguyệt, truyền cảnh tượng đi khắp các tiên gia trong một châu.
 
-Mười người trẻ tuổi Bảo Bình châu và mười người dự khuyết, tổng cộng hai mươi vị thiên tài tu đạo, Lạc Phách sơn bên này may mắn còn có Tùy Hữu Biên, chiếm một chỗ.
+Ngay cả trà tiên, quả quý dùng đãi khách, kỳ hoa dị thảo trồng ven đường, tiên hạc linh cầm đồng loạt cất tiếng trên trời, cũng phải do bộ phận phụ trách lễ chế trong tổ sư đường chuẩn bị tỉ mỉ hơn một tháng. Tiền thần tiên tiêu vào đó phải lấy tiền cốc vũ mà tính.
 
-Đổng Cốc ngồi ở một bên Phong Tuyết miếu đại kiếm tiên Ngụy Tấn, dù sao Phong Tuyết miếu xem như "Nương gia" của Long Tuyền kiếm tông, mà Ngụy Tấn hôm nay lại hoàn toàn xứng đáng là đệ nhất nhân kiếm tu Bảo Bình châu, Đổng Cốc ở Ngụy Tấn bên này, tự nhiên mười phần cung kính. Mà Ngụy đại kiếm tiên ở trên núi luôn luôn thanh cao đến quái gở, đối với đại đệ tử Long Tuyền kiếm tông sơn trạch tinh quái này cũng coi như ngoại lệ, ngôn ngữ tuy không nhiều lắm, nhưng mang theo vài phần ý cười. Phải biết Ngụy Tấn có tiếng sẽ không khách khí với người ta, cho dù là trở lại Phong Tuyết miếu, Ngụy Tấn cũng chỉ đi Thần Tiên Thai.
+Còn núi Lạc Phách, chỉ có một chén trà xanh đãi khách.
 
-Hai trận trước sau hỏi kiếm thiên quân Tạ Thực, ở chiến trường hai nơi Kiếm Khí Trường Thành cùng Bảo Bình châu hỏi kiếm đại yêu, đều là không nói một lời, chỉ có đưa kiếm mà thôi.
+Lưu Tiện Dương chẳng hiểu sao lại rơi mất một cảnh. Từ phi kiếm bản mạng, thể phách, thần hồn đến khí phủ, kinh mạch đều không hề tổn thương, chỉ riêng nguyên anh biến mất không còn, cổ quái vô cùng. Bởi vậy, Nguyễn Cung mới chịu cho hắn ở lại lò rèn dưỡng thương.
 
-Gia chủ Tôn thị Tôn Gia Thụ, cùng Kim Túc đích truyền duy nhất của Quế phu nhân, đã kết làm vợ chồng, cũng là một đôi đạo lữ trên núi.
+Mỗi lần Lưu Tiện Dương nhìn sang đều cười tủm tỉm. Cứ chạm mắt nhau, Trần Bình An lại bày ra vẻ cây ngay không sợ chết đứng.
 
-Trương Sơn Phong ái đồ của Hỏa Long Chân Nhân nằm sấp Địa Phong đang bế quan, cho nên chưa thể tham dự dự buổi lễ, dựa theo cách nói của chỉ Huyền Phong Viên Linh điện, tiểu sư đệ Trương Sơn Phong, lần này Động Phủ cảnh chen thân Quan Hải cảnh. Năm đó từ biệt ở Thanh Loan quốc, Trương Sơn Phong còn không phải tu sĩ trong ngũ cảnh.
+Bắc Nhạc sơn quân Ngụy Bách là vị sơn quân đầu tiên của Bảo Bình Châu bước vào thượng ngũ cảnh. Nay hắn lại trở thành vị đại sơn quân đầu tiên có tu vi tương đương Tiên Nhân cảnh.
 
-Bên ngoài Viên Linh điện ở Lạc Phách Sơn, mấy vị sư huynh, tính cả sư phụ, cùng nhau "hộ đạo" cho Trương Sơn Phong. Bế quan cầu Quan Hải... Một vị Hỏa Long Chân Nhân Phi Thăng cảnh, tổ sư Bạch Vân nhất mạch, Đào Sơn nhất mạch, Thái Hà nhất mạch, đều ở ngoài cửa hang hộ đạo cho một vị tu sĩ Động Phủ cảnh...
+Bởi vậy, mấy năm trước, Phi Vân sơn lại danh chính ngôn thuận mở một bữa dạ du yến. Đại chiến đã kết thúc, mọi người đều có chiến công, được Đại Ly ban thưởng hậu hĩnh. Túi tiền xẹp lép của tiên sư và thần linh sơn thủy các nơi vừa phồng trở lại, nên lần này trong địa giới Bắc Nhạc không đến nỗi kêu than khắp chốn, phải bán cả gia sản để lo quà mừng.
 
-Loại chuyện này, nhắm chừng cũng chỉ nằm úp sấp ở Địa Phong làm ra. Nhưng cái gọi là hộ đạo, thật ra cũng chính là mấy vị sư huynh đệ cùng lão nhân gia cùng nhau tán gẫu, bày bàn, chuẩn bị rượu, rượu và thức ăn đưa tới mấy đĩa, dưa và trái cây một chậu lớn, ngắm trăng, ngắm nhìn mưa gió, đợi sư phụ vui vẻ thi hứng, làm thơ xoàng như vậy, sau đó từng người ánh mắt chân thành tha thiết, vỗ bàn kêu tuyệt... Viên Linh điện không vừa mắt hai vị sư huynh nịnh nọt kia đã rất nhiều năm, nhất là lần này, vốn dĩ hắn đều chuẩn bị sẵn giấy và bút mực, luôn cảm thấy khẳng định có thể hòa nhau một ván, chưa từng nghĩ sư phụ muốn hắn đến Lạc Phách Sơn xem lễ, kết quả không thể phát huy công dụng.
+Thái Huy Kiếm tông, tông chủ tiền nhiệm Hàn Hòe Tử chết trận ở Kiếm Khí Trường Thành. Chưởng luật lão tổ Hoàng Đồng chết tại chiến trường miền trung Bảo Bình Châu. Cả hai đều bỏ mình nơi đất khách.
 
-Lý Hi Thánh mang theo thư đồng Thôi Tứ, đang du lịch Thiên Ngung Động Thiên Lưu Hà châu.
+Đến nay, cả tông môn chỉ còn một vị kiếm tiên thượng ngũ cảnh là Lưu Cảnh Long, tu vi Ngọc Phác. Đệ tử Bạch Thủ đã trở thành kiếm tu Kim Đan. Kết đan rồi được khai phong, hắn trở thành sơn chủ mới của Phiên Nhiên phong.
 
-Chung Khôi, cùng Cao Thừa thành chủ Kinh Quan thành bãi xương Quỷ Lâu cốc, ở dưới Á Thánh từ Man Hoang thiên hạ Thác Nguyệt sơn trở về Hạo Nhiên hộ tống, theo lão hòa thượng canh gà kia, cùng đi Phật quốc phương tây.
+Hôm nay, Bạch Thủ hơi lấy làm lạ. Trong chín đứa nhỏ của Kiếm Khí Trường Thành, có tên Bạch Huyền cứ nhìn mình mãi, như thể đã quen từ lâu.
 
-Quan môn đệ tử của thành chủ thành Bạch Đế Cố Xán, hiện giờ đang ở Phù Diêu châu, nghe nói dưới nhân duyên gặp gỡ, được hắn tìm được một tiểu động thiên bí cảnh, đang bế quan luyện hóa.
+Liễu Chất Thanh ở Kim Ô cung và Từ Hạnh Tửu của Vân Thượng thành đều ngồi gần Lưu Cảnh Long. Hai người từng đến Phiên Nhiên phong tìm vị tông chủ trẻ tuổi của Thái Huy Kiếm tông uống rượu. Tửu lượng của Lưu Cảnh Long nay nổi danh hai châu, công lao của họ thật không nhỏ. Sau đó, lại có nữ tử kiếm tiên Ly Thải và lão võ phu Vương Phó Tố[?] góp sức, coi như đóng đinh kết luận: Lưu kiếm tiên hoặc là không uống, đã uống thì tửu lượng vô địch.
 
-Phi Ma tông tông tông chủ Trúc Tuyền, đi Trung Thổ thượng tông.
+Cho nên lần này tới nhà làm khách, Lưu Cảnh Long vừa chúc mừng núi Lạc Phách, vừa muốn cảm tạ Trần Bình An.
 
-Thiệu Vân Nham và Dục Nhan phu nhân dắt tay nhau vân du, đi tới Bảo Bình châu. Thiệu Kiếm Tiên năm đó để Lưu Cảnh Long và Lô Tuệ Sơn cùng nhau mang theo chuỗi hồ lô của Xuân Phiên Trai, năm đó kết ra mười bốn hồ lô nhỏ, cuối cùng chín muồi, Xuân Phiên Trai vận đạo vô cùng tốt, vậy mà nhiều hơn xa bảy hồ lô dưỡng kiếm như mong muốn, nhiều đến mười cái hồ lô dưỡng kiếm. Trừ bảy cái đã sớm dự định ra, cho nên trên tay Thiệu Vân Nham hiện giờ còn có ba hồ lô dưỡng kiếm phẩm trật cực cao., Lễ vật chúc mừng lần này chính là một đôi hồ lô dưỡng kiếm, ngụ ý chuyện tốt thành đôi, đồng thời xem như giúp cho Khám Nhan phu nhân xấu hổ vì túi tiền rỗng tuếch một đại ân. Bằng không thì dọc đường đi Khám Nhan phu nhân đi mà lo sợ bất an, trước khi lên núi, thiếu chút nữa quay đầu bước đi, tính toán ở lại trấn nhỏ bên kia, đánh chết cũng không dám gặp vị Ẩn Quan đại nhân kia, Thiệu Vân Nham lâm thời tặng nàng một quả hồ lô dưỡng kiếm, Khám Nhan phu nhân mới có gan lên núi chúc mừng Lạc Phách Sơn.
+Đổng Cốc, khai sơn đại đệ tử Long Tuyền Kiếm tông, cũng là đại sư huynh Lưu Tiện Dương, nay ở Nguyên Anh cảnh, nhưng không phải kiếm tu. Sư muội Từ Tiểu Kiều là kiếm tu Kim Đan. Tạ Linh là kiếm tu Nguyên Anh, đồng thời tinh thông phù lục và trận pháp, đã có tên trong mười người trẻ tuổi Bảo Bình Châu. Mấy năm nay thứ hạng của hắn liên tục tăng, hiện đã vượt qua Lưu Bá Kiều của Phong Lôi viên.
 
-Lâm Quân Bích và Úc Dận Phu, là bị Thôi Đông Sơn "thuận đường" mang đến Lạc Phách Sơn.
+Đứng đầu mười người trẻ tuổi là Mã Khổ Huyền của Chân Vũ sơn. Ngoài Tạ Linh, còn có kiếm tu Nguyên Anh Lưu Bá Kiều, tu sĩ Nguyên Anh Khương Dao[?] của Vân Lâm Khương thị, Chu Củ của thư viện Quan Hồ, người đã ba lần lên xuống giữa danh hiệu quân tử và hiền nhân, vẫn vui vẻ không biết mệt; cùng kiếm tu ở bình cảnh Kim Đan Tùy Hữu Biên của Chân Cảnh tông.
 
-Lạc Phách Sơn lần này không mời tu sĩ vườn xuân.
+Những người còn lại đều là gương mặt mới nổi lên trong đại chiến, như Dư Thời, tu sĩ Binh gia, sư bá của Mã Khổ Huyền.
 
-Thừa dịp khoảng cách giữa mọi người đều uống trà, Trần Bình An và Thôi Đông Sơn nhanh chóng tiếng lòng nói chuyện, mới biết được chuyến đi Trung Thổ văn miếu lần này của vị học sinh này, quả thật rất bận.
+Bảo Bình Châu còn có mười người dự khuyết. Trong đó có thiếu niên kiếm tu Chính Dương sơn tên Ngô Đề Kinh, được xem là hạt giống kiếm tiên. Lúc Chính Dương sơn thăng tông môn, thiếu niên cũng được sơn chủ thu làm quan môn đệ tử.
 
-Thôi Đông Sơn từ vương triều Đại Tuyền Đồng Diệp châu xuất phát, vượt châu đi xa, đầu tiên là đi Công Đức Lâm một chuyến, gặp tiên sinh của tiên sinh, tổ sư lão tú tài, rất tốt, ở bên kia cùng một Đổng lão phu tử được coi là "Thiên hạ nho giả tông", còn có sơn trưởng phù du thư viện Bắc Câu Lô châu, ba cái sọt cờ thối thường xuyên chơi cờ. Sau đó Thôi Đông Sơn được tổ sư gia bày mưu đặt kế, trước để lại phương tàng thư ấn kia, lại được tổ sư gia nhắn nhủ, cùng với một phong thư của Đổng lão nhân, đi Lễ Ký học cung tìm đại tế tửu.
+Mười người trẻ tuổi cùng mười dự khuyết, cả thảy hai mươi thiên tài tu đạo, núi Lạc Phách may còn có Tùy Hữu Biên chiếm một chỗ.
 
-Mà Mao Tiểu Đông từ đi phó sơn trưởng thư viện Sơn Nhai Đại Tùy, tiến vào Lễ Ký học cung, đảm nhiệm chức vụ ti nghiệp, gần với Đại tế tửu. Dựa theo phép tính sơn thủy quan trường trên núi, chức tư của học cung, thấp hơn tế tửu, lại hơi cao hơn sơn trưởng bảy mươi hai thư viện, hiền nhân quân tử, lại "Chính nhân" quân tử, thư viện sơn trưởng, học cung ti nghiệp, học cung đại tế tửu, bồi tự thánh hiền, văn miếu phó giáo chủ, văn miếu giáo chủ, đây là "quan trường tiến giai" văn miếu Nho gia tương đối theo đúng mục tiêu.
+Đổng Cốc ngồi cạnh đại kiếm tiên Ngụy Tấn của Phong Tuyết miếu. Dù sao Phong Tuyết miếu cũng được coi là “nhà mẹ đẻ” của Long Tuyền Kiếm tông. Ngụy Tấn nay lại xứng đáng là người đứng đầu kiếm tu Bảo Bình Châu, Đổng Cốc đối với hắn tất nhiên vô cùng cung kính.
 
-Mao Tiểu Đông mang theo Lý Bảo Bình, Lý Hòe. Còn có một nhóm nho sinh học cung, một đường nam hạ, trước sau du lịch Bà Sa châu, Vũ Long tông, Kiếm Khí Trường Thành.
+Ngụy đại kiếm tiên xưa nay thanh cao đến mức quái gở, nhưng với vị đại đệ tử Long Tuyền Kiếm tông xuất thân sơn trạch tinh quái này lại có phần ngoại lệ. Hắn nói không nhiều, nhưng vẫn mang ý cười. Phải biết Ngụy Tấn có tiếng chẳng khách khí với ai. Ngay cả khi trở về Phong Tuyết miếu, hắn cũng chỉ tới Thần Tiên đài.
 
-Hôm nay đoàn người hẳn là đang ở Kiếm Khí Trường Thành, sơn thủy xa xôi, cho nên bỏ lỡ buổi xem lễ này.
+Trước sau hai lần hỏi kiếm thiên quân Tạ Thực, rồi hỏi kiếm đại yêu ở Kiếm Khí Trường Thành và chiến trường Bảo Bình Châu, hắn đều chẳng nói một lời, chỉ có xuất kiếm.
 
-Thôi Đông Sơn cùng Đại Tế Ti của Học Cung kia bàn bạc lại, lấy danh nghĩa Mao ti nghiệp của Lễ Ký học cung, tiến cử Lạc Phách Sơn tăng lên tông môn.
+Gia chủ Tôn thị Tôn Gia Thụ và Kim Túc, đích truyền duy nhất của Quế phu nhân, đã kết thành phu thê, cũng là một đôi đạo lữ trên núi.
 
-Thôi Đông Sơn còn rẽ ngang rẽ dọc, tìm được một vị lão thánh hiền văn miếu, bối phận cực cao, Phục Thắng công đức cực lớn. Vì thế trong tay liền có thêm một phong thư tiến cử, cuối cùng cộng thêm sắp đi Đồng Diệp Châu đảm nhiệm sơn trưởng một tòa thư viện chu đáo. Sơn trưởng, ti nghiệp, bồi thánh hiền, ba phong thư tiến cử trong tay, lại chạy tới văn miếu Trung Thổ, tìm được phó giáo chủ Hàn lão phu tử. Cuối cùng ba vị chính phó giáo chủ cùng ba vị đại tế tửu của học cung, ở tụ tập nghị sự tại văn miếu, trong đó có hai người hy vọng "Tái nghị", lý do là nếu sơn chủ Lạc Phách sơn, dựa theo cách nói của Thôi Đông Sơn ngươi, chỉ là "Kiếm tu Nguyên Anh cùng võ phu cửu cảnh", tăng lên tông môn, không hợp với lễ.
+Trương Sơn Phong, ái đồ của Hỏa Long chân nhân ở Bát Địa phong[?], đang bế quan, nên không thể tới dự. Theo lời Viên Linh Điện của Chỉ Huyền phong, lần này tiểu sư đệ muốn từ Động Phủ cảnh bước vào Quan Hải cảnh. Năm đó chia tay ở Thanh Loan quốc, Trương Sơn Phong còn chưa phải tu sĩ trung ngũ cảnh.
 
-Thôi Đông Sơn tức giận thiếu chút nữa khóc lóc om sòm lăn lộn, kết quả Lễ Thánh hiện thân, chỉ nói một câu, không cần bàn nữa.
+Viên Linh Điện đến núi Lạc Phách, còn mấy vị sư huynh khác, kể cả sư phụ, đều ở nhà cùng “hộ đạo” cho Trương Sơn Phong. Bế quan cầu Quan Hải mà thôi, lại có một Hỏa Long chân nhân Phi Thăng cảnh, cùng tổ sư ba mạch Bạch Vân, Đào Sơn, Thái Hà, ngồi ngoài động phủ hộ đạo cho một tu sĩ Động Phủ cảnh...
 
-Như vậy tự nhiên cũng không cần bàn lại.
+E rằng cũng chỉ Bát Địa phong mới làm ra chuyện ấy.
 
-Đợi đến khi bưng ba chén trà hạt châu, tất cả mọi người đều uống trà.
+Nhưng gọi là hộ đạo, thật ra chẳng qua là mấy sư huynh đệ cùng lão nhân gia chuyện trò, bày bàn, lấy rượu, thêm mấy đĩa thức ăn, một chậu hoa quả lớn, ngắm trăng rồi ngắm mưa gió. Đợi sư phụ cao hứng làm vài bài thơ xoàng, người nào người nấy liền nhìn bằng ánh mắt chân thành, vỗ bàn khen tuyệt.
 
-Bùi Tiền và Tào Tình Lãng đã dọn một cái bàn, đặt ở giữa vị trí Trần Bình An cùng đạo hữu sống lâu, là chuẩn bị cho chuyện cầm bút ghi lại gia phả, bởi vì sống lâu, Mễ Dụ và Vi Văn Long ở trong một đống gia phả lớn, bởi vì Trần Bình An nhiều năm chưa từng quay về quê nhà, thật ra chưa thật sự ghi lại gia phả sơn thủy của tổ sư đường Ly Sắc phong, cho nên hôm nay phải bổ sung, Trần Bình An đứng dậy đi về phía cái bàn kia, cười nói: "Chuyện ghi lại tên trên núi gia phả, dựa theo quy củ trên núi, vốn nên là chưởng luật chấp bút, Lạc Phách sơn chúng ta, tương đối tiểu môn tiểu hộ, lúc trước còn chưa kịp bố trí chức chưởng luật, cho nên hôm nay ta làm thay, đợi ta tự mình ghi tên cho mệnh dài ở trên gia phả, lại để chưởng luật mệnh dài ngồi ở bên này."
+Viên Linh Điện đã ngứa mắt hai vị sư huynh nịnh nọt ấy từ nhiều năm rồi. Nhất là lần này, hắn chuẩn bị cả giấy bút, mực nghiên, cứ nghĩ nhất định có thể gỡ lại một ván. Ai ngờ sư phụ bảo hắn tới núi Lạc Phách xem lễ, thành ra chẳng có dịp trổ tài.
 
-Tuy Bùi Tiền ở trong ba vị đích truyền của Trần Bình An, lúc kính hương, vị trí đứng chỉ đứng sau sơn chủ Trần Bình An, nhưng mà an trí ghế ngồi Lạc Phách Sơn, gần nhất tấm "Đầu gác ghế" kia của Trần Bình An, lại là đạo hữu lâu dài, trướng phòng Vi Văn Long, sau đó mới là ba người bọn Tào Tình Lãng.
+Lý Hi Thánh dẫn thư đồng Thôi Tứ du lịch Thiên Ngung động thiên ở Lưu Hà Châu.
 
-Đây chính là quy củ trên núi. Chưởng luật, phòng thu chi, thủ tịch cung phụng, ngồi ở ba vị trí này, ghế dựa của Tổ Sư Đường đều sẽ cực kỳ gần phía trước.
+Chung Khôi cùng Cao Thừa, thành chủ Kinh Quan thành trong Quỷ Vực cốc, được Á Thánh hộ tống từ Thác Nguyệt sơn của Man Hoang trở lại Hạo Nhiên, rồi theo vị lão hòa thượng thích nói lời canh gà kia sang Phật quốc phương tây.
 
-Đạo hữu Trường Mệnh đứng lên, nàng trước tiên cùng sơn chủ chắp tay bái lễ, sau đó lại cùng mọi người chắp tay thi lễ.
+Cố Sán, quan môn đệ tử của thành chủ Bạch Đế thành, hiện ở Phù Diêu Châu. Nghe nói hắn tình cờ tìm được một bí cảnh tiểu động thiên, đang bế quan luyện hóa.
 
-Thật ra toàn bộ người cách Lạc Phách Sơn tương đối xa xem lễ, đều rất tò mò vị nữ tử mặc một bộ trường bào tuyết trắng, nụ cười ấm áp này, rốt cuộc là thần thánh phương nào, thế mà có thể trổ hết tài năng, một hơi trở thành chưởng luật Lạc Phách Sơn.
+Tông chủ Phi Ma tông Trúc Tuyền đã tới thượng tông ở Trung Thổ.
 
-Chưởng luật tổ sư Lạc Phách Sơn, phân lượng rốt cuộc nặng bao nhiêu, người đang ngồi xem lễ, cho dù là nữ tu Kim Túc của Lão Long thành, tìm sư phụ tốt giống như nàng, lại tìm người trượng phu tốt, cho nên trước sau không quá cần để ý tới chuyện trên núi, cũng có tính toán trong lòng, rất có tính toán. Trần Bình An vốn chính là một người nổi danh thích giảng đạo lý, mà chưởng luật tổ sư Lạc Phách Sơn, liền ý nghĩa là ở Lạc Phách Sơn, "đạo lý" duy nhất ở trên danh nghĩa cũng lớn giống với sơn chủ Trần Bình An, thậm chí có một số đạo lý trước mắt còn muốn tồn tại siêu nhiên hơn nữa.
+Thiệu Vân Nham và Dục Nhan phu nhân cùng vân du đến Bảo Bình Châu. Năm đó Thiệu kiếm tiên nhờ Lưu Cảnh Long và Lô Tuệ cùng mang dây hồ lô của Xuân Phiên trai đi. Mười bốn trái hồ lô nhỏ khi ấy cuối cùng đã chín. Vận may Xuân Phiên trai thật tốt, số hồ lô dưỡng kiếm kết thành vượt xa bảy trái dự tính, lên tới mười trái.
 
-Trần Bình An viết xuống hai chữ "Chưởng luật" ở trang đầu tiên của quyển gia phả Lạc Phách Sơn kia.
+Trừ bảy trái đã được đặt trước, trong tay Thiệu Vân Nham vẫn còn ba hồ lô dưỡng kiếm phẩm trật rất cao. Quà mừng lần này là một đôi, mang ý chuyện tốt thành đôi, cũng tiện thể giúp Dục Nhan phu nhân đang rỗng túi một phen.
 
-Sau đó Trần Bình An cười liền đặt bút lên dậy, sống lâu đi hướng bên kia, thay thế Trần Bình An đặt bút xuống.
+Bằng không, dọc đường nàng cứ thấp thỏm không yên, tới trước sơn môn suýt quay đầu đi, định ở lại trấn nhỏ, đánh chết cũng không dám gặp vị Ẩn Quan đại nhân kia. Thiệu Vân Nham tạm tặng nàng một hồ lô dưỡng kiếm, bấy giờ nàng mới có gan lên núi chúc mừng.
 
-Ngay sau đó là phủ chủ Lạc Phách Sơn Tuyền phủ, Vi Văn Long.
+Lâm Quân Bích và Úc Dận Phu là do Thôi Đông Sơn “tiện đường” dẫn tới.
 
-Vi Văn Long đứng dậy trước tiên ôm quyền thi lễ với Trần Bình An, sau đó cùng mọi người hành lễ, cuối cùng ôm quyền không buông, nhìn phía vị ân sư truyền đạo kia, kiếm tiên Xuân Phiên Trai Thiệu Vân Nham.
+Lần này núi Lạc Phách không mời tu sĩ Xuân Đình phủ[?].
 
-Thiệu Vân Nham cười lớn đứng lên, chấp ngang vai vế, ôm quyền hoàn lễ với Vi Văn Long, dựa theo quy củ trên núi, trong Tổ Sư đường của Cù Sắc phong, cùng với việc hai bên ra khỏi cửa chính hôm nay, có thể tính toán cấp bậc lễ nghĩa.
+Nhân lúc mọi người uống trà, Trần Bình An nhanh chóng nói chuyện bằng tiếng lòng với Thôi Đông Sơn, mới biết chuyến đi Văn Miếu Trung Thổ vừa rồi của học sinh bận rộn đến mức nào.
 
-Thiệu Kiếm Tiên thật sự không ngờ vị đích truyền tư chất tu hành bình thường này của mình lại có thể trở thành tiên sinh kế toán của Lạc Phách Sơn, cánh tay phải của Ẩn Quan đại nhân.
+Thôi Đông Sơn xuất phát từ vương triều Đại Tuyền ở Đồng Diệp Châu, vượt châu đi xa, trước tiên tới Công Đức Lâm gặp tiên sinh của tiên sinh, tức tổ sư lão tú tài. Tổ sư gia vẫn khỏe, ở đó thường xuyên đánh cờ với Đổng lão phu tử, vị được tôn là “Thiên hạ nho giả tông”, cùng sơn trưởng thư viện Phù Du của Bắc Câu Lô Châu. Ba tay cờ tồi tụ lại một chỗ.
 
-Cù Nhan phu nhân liếc mắt nhìn Thiệu Vân Nham mặt mũi đỏ bừng, có chút cảm giác khó chịu. Cùng là tứ đại tư trạch ở Đảo Huyền sơn, Xuân Phiên Trai đại khái đặt tên lấy được là tốt nhất, hiện giờ ngược lại là xuân phong đắc ý nhất.
+Được tổ sư gia chỉ bảo, Thôi Đông Sơn trước hết để lại phương ấn tàng thư, sau đó mang lời nhắn của tổ sư gia cùng một phong thư của Đổng lão nhân, tới học cung Lễ Ký tìm đại tế tửu.
 
-Nàng lập tức thu liễm tầm mắt, ngồi nghiêm chỉnh, thì ra là vị Ẩn Quan trẻ tuổi kia cười tủm tỉm nhìn về phía mình.
+Mao Tiểu Đông đã từ chức phó sơn trưởng thư viện Sơn Nhai ở Đại Tùy, vào học cung Lễ Ký làm ti nghiệp, chỉ dưới đại tế tửu. Theo cách tính của chốn quan trường sơn thủy, ti nghiệp học cung thấp hơn tế tửu, nhưng hơi cao hơn sơn trưởng trong bảy mươi hai thư viện.
 
-Hạo Nhiên Thiên Hạ bốn vị phu nhân, hôm nay trong tổ sư đường Lạc Phách Sơn, thế mà còn có hai vị, Phù Nhan phu nhân của Mai hoa viên tử, Quế phu nhân Quế Hoa Đảo.
+Từ hiền nhân, quân tử, rồi chính nhân quân tử, sơn trưởng thư viện, ti nghiệp học cung, đại tế tửu học cung, thánh hiền được phối thờ, phó giáo chủ Văn Miếu, giáo chủ Văn Miếu, đó là con đường thăng tiến tương đối rõ ràng trong “quan trường” Nho gia.
 
-Chưởng luật mệnh dài, sau Vi Văn Long ở Tuyền phủ là Kiếm Tiên Mễ Dụ, người trước đó không lâu vừa từ chức khách khanh từ chức vụ Phi Vân Sơn.
+Mao Tiểu Đông dẫn Lý Bảo Bình, Lý Hòe cùng một nhóm nho sinh học cung đi về phía nam, lần lượt du lịch Bà Sa Châu, Vũ Long tông và Kiếm Khí Trường Thành.
 
-Sau đó là Nguyên Anh kiếm tu Thôi Sàm, Trương Gia Trinh của chi thu chi Trương Gia Trinh, tu sĩ Phù Lục Tưởng Khứ. Triệu Thụ Hạ, Triệu Loan, đại đệ tử khai sơn của Bùi Tiền, Chu Tuấn Thần tên hiệu A Man.
+Lúc này, đoàn người hẳn đang ở Kiếm Khí Trường Thành. Đường sá xa xôi nên bỏ lỡ lễ hôm nay.
 
-Những năm này đều là Nguyên Anh Hồ Mị Bái Tương tu hành ở Liên Ngẫu phúc địa, dưới Nguyên Anh Thủy Hử, Vân Tử vừa mới kết Kim Đan.
+Thôi Đông Sơn bàn bạc với đại tế tửu học cung, lấy danh nghĩa Mao ti nghiệp của học cung Lễ Ký tiến cử núi Lạc Phách thăng tông môn.
 
-Cùng với chín vị phôi tử kiếm tiên đến từ Kiếm Khí Trường Thành.
+Hắn còn vòng vèo tìm đến Phục Thắng, vị lão thánh hiền Văn Miếu có bối phận rất cao, công đức cực lớn, xin thêm một phong thư tiến cử. Cuối cùng, lại thêm một phong tiến cử của vị sơn trưởng sắp đến nhậm chức tại một thư viện ở Đồng Diệp Châu[?].
 
-Sau đó, lại có ba lễ nghi.
+Sơn trưởng, ti nghiệp, thánh hiền được phối thờ, ba phong thư trong tay, hắn lại chạy đến Văn Miếu Trung Thổ tìm phó giáo chủ Hàn lão phu tử.
 
-Chuyện thứ nhất, là kiếm tu Quách Trúc Tửu, ở trang thứ hai trong gia phả Tổ Sư Đường "Tông chủ đích truyền", mang tên của nàng ghi lại trong danh sách, trở thành đệ tử đích truyền của sơn chủ Trần Bình An.
+Ba vị chính, phó giáo chủ cùng ba đại tế tửu học cung họp bàn ở Văn Miếu. Trong đó có hai người muốn “Tái nghị”, lý do là: Nếu sơn chủ núi Lạc Phách, theo lời Thôi Đông Sơn ngươi, chỉ là “kiếm tu Nguyên Anh kiêm võ phu cửu cảnh”, vậy thăng tông môn là không hợp lễ.
 
-Chuyện thứ hai, võ phu trẻ tuổi Triệu Thụ Hạ, cũng là bái Trần Bình An làm thầy, chính thức trở thành một vị đệ tử đích truyền của sơn chủ Trần Bình An.
+Thôi Đông Sơn tức đến suýt khóc lóc lăn lộn. Kết quả, Lễ Thánh hiện thân, chỉ nói một câu: Không cần bàn nữa.
 
-Bắt đầu từ bây giờ, trong đệ tử đích truyền của Trần Bình An, có Thôi Đông Sơn, Bùi Tiền, Tào Tình Lãng, Quách Trúc Tửu, dưới Triệu Thụ, tổng cộng năm người.
+Đã vậy, tất nhiên không phải bàn lại.
 
-Chuyện thứ ba, Chu Tuấn Thần, bái Bùi Tiền làm thầy, thật ra chẳng khác nào đồng thời trở thành đệ tử đích truyền của Trần Bình An.
+Đợi ba người Mễ Lạp bưng trà xong, mọi người đều có trà uống, Bùi Tiền và Tào Tình Lãng dọn một chiếc bàn tới giữa chỗ Trần Bình An và đạo hữu Trường Mệnh, chuẩn bị ghi chép gia phả.
 
-Lễ bái sư, cần đệ tử dập đầu, sư phụ uống trà.
+Trường Mệnh, Mễ Dụ, Vi Văn Long cùng không ít người khác, vì Trần Bình An nhiều năm chưa về quê, thật ra vẫn chưa chính thức được ghi vào gia phả sơn thủy của tổ sư đường Tễ Sắc phong. Hôm nay phải bổ sung.
 
-Sau khi cùng đệ tử Bùi Tiền đều tự thu đồ đệ, Trần Bình An trước sau uống một chén trà bái sư dưới gốc cây, Chu Tuấn Thần một chén trà bái tổ sư. Sau khi buông chén trà, Trần Bình An cười nói: "Các vị, chuyện Lạc Phách sơn bọn ta mời khách khanh, chúng ta không bằng rèn sắt khi còn nóng, hôm nay đều quyết định xong chứ?"
+Trần Bình An đứng dậy đi tới cạnh bàn, cười nói:
 
-Nếu không phải ngại quy củ sơn thủy, Trần Bình An lúc này đã bảo Thôi Đông Sơn đi đóng cửa chính.
+- Theo quy củ trên núi, việc ghi tên vào gia phả vốn phải do chưởng luật chấp bút. Núi Lạc Phách trước đây chỉ là sơn môn nhỏ, chưa kịp đặt chức chưởng luật, nên hôm nay ta làm thay trước. Đợi ta tự tay ghi tên Trường Mệnh vào gia phả rồi, sẽ để chưởng luật ngồi đây.
 
-Có chút là người đọc sách thân ở trong cùng một văn mạch của Văn Thánh, không cần dệt hoa trên gấm, ví dụ như Lâm Thủ Nhất, Vu Lộc, Tạ Tạ, Đổng Thủy Tỉnh.
+Bùi Tiền là khai sơn đại đệ tử trong ba vị đích truyền của Trần Bình An. Khi dâng hương, nàng đứng ngay sau sơn chủ. Nhưng lúc xếp ghế, hai chỗ gần ghế chủ tọa nhất lại dành cho đạo hữu Trường Mệnh và tiên sinh phòng thu chi Vi Văn Long, sau đó mới tới ba người Thôi Đông Sơn.
 
-Ngụy Hoằng là Bắc Nhạc sơn quân, Lưu Cảnh Long là người đứng đầu một tông, Lưu Trọng Nhuận là người đứng đầu một đảo, Tôn Thanh là chưởng môn Thải Tước phủ, Từ Hạnh Tửu là thành chủ Vân Thượng thành, về lễ không hợp, chỉ có thể từ bỏ.
+Đây là quy củ trên núi. Chưởng luật, người coi phòng thu chi, thủ tịch cung phụng, ba chức vị ấy đều có ghế xếp rất cao trong tổ sư đường.
 
-Có chút là minh hữu làm ăn lui tới, không cần vẽ rắn thêm chân, miễn cho lẫn lộn không rõ, khó có thể tính sổ rõ ràng, ví dụ như Lão Long thành Phạm Nhị, Tôn Gia Thụ, Phi Ma Tông Vi Vũ Tùng.
+Đạo hữu Trường Mệnh đứng lên, trước hết chắp tay thi lễ với sơn chủ, rồi lại hướng về mọi người hành lễ.
 
-Cho nên cuối cùng trở thành khách khanh ký danh của Lạc Phách Sơn, theo thứ tự là Thiệu Vân Nhan, Bột Nhan phu nhân, Hoàn Vân, Tạ Tùng Hoa, Liễu Chất Thanh, Lý Phù Quân.
+Những vị khách ở xa núi Lạc Phách đều hết sức tò mò: Nữ tử mặc trường bào trắng như tuyết, nụ cười ôn hòa kia rốt cuộc là thần thánh phương nào, lại có thể một bước trở thành chưởng luật núi Lạc Phách?
 
-Còn có Phong Tuyết miếu Ngụy Tấn, chỉ Huyền Phong Viên Linh điện, hai vị này thật ra đối với đảm nhiệm khách khanh, cũng không có ý tưởng gì, nhưng đều bị Trần Bình An lần lượt lấy lý phục người, đ*ng t*nh, thay đổi chủ ý. thuyết phục Ngụy Tấn, không khó, Ngụy đại kiếm tiên ngươi tốt xấu gì cũng từng tiếp nhận Tả Hữu kiếm thuật chỉ điểm của sư huynh ta, chút mặt mũi ấy cũng không cho, nói không thông. Về phần chỉ Huyền Phong Viên tiền bối, là nể mặt tiểu sư đệ Trương Sơn Phong, hơn nữa bản thân lại quen biết với Trần Bình An, nên đã đáp ứng.
+Chức chưởng luật tổ sư ấy nặng đến đâu, khách ngồi đây đều biết rõ. Ngay cả Kim Túc của Lão Long thành, nhờ có sư phụ tốt rồi lại lấy được trượng phu tốt, trước sau không cần quá để tâm đến việc trên núi, trong lòng cũng hiểu rất rõ.
 
-Người cuối cùng, là Trần Lý lấy tiếng lòng nói với Ẩn Quan đại nhân, chủ động thỉnh cầu đảm nhiệm khách khanh Phù Bình Kiếm Hồ "Tiểu Ẩn Quan" của Trần Lý.
+Trần Bình An vốn nổi tiếng thích giảng đạo lý. Chưởng luật núi Lạc Phách, trên danh nghĩa, chính là người duy nhất ở đây có “đạo lý” ngang với sơn chủ. Thậm chí với một số đạo lý cụ thể, địa vị của nàng còn siêu nhiên hơn hắn.
 
-Trần Lý cùng bạch thủ kia là cảm giác không sai biệt lắm, có chút kỳ quái, vì sao phôi thai Kiếm Tiên tên là Bạch Huyền kia, giống như trong ánh mắt, lộ ra một cỗ vô cùng không đạo lý thân cận.
+Trần Bình An viết hai chữ “Chưởng luật” cùng tên nàng lên trang đầu quyển gia phả, rồi mỉm cười đặt bút xuống, đứng dậy. Trường Mệnh đi tới thay hắn chấp bút.
 
-Mà Bạch Thủ lại càng thức thời hơn so với Trần Lý, càng có ý thức nguy cơ, cảm thấy sắc mặt cùng ý cười như biển chữ vàng của Bùi Tiền kia, càng thêm làm người ta sởn tóc gáy.
+Người tiếp theo là phủ chủ Tuyền phủ núi Lạc Phách, Vi Văn Long.
 
-Đầu bạc hạ quyết tâm, muốn tránh cho Bạch Huyền kia cách xa một chút, để tránh bị tai bay vạ gió. Phải biết rằng Bùi Tiền lần thứ hai du lịch Trung Thổ Thần Châu, trước khi đi vấn quyền với Tào Từ, khi nó lại đi ngang qua Bắc Câu Lô Châu Thái Huy Kiếm Tông, lúc ấy đầu bạc vừa mới chen thân kiếm tu Kim Đan, không đi được ở Phiên Nhiên Phong, vừa vặn gặp Bùi Tiền lên núi làm khách, xa cách lâu ngày gặp lại, trốn không thoát ngày mùng một đêm mười lăm, không biết như thế nào, Bùi Tiền cùng họ Lưu tán gẫu, liền dính tới nó., Lúc ấy đầu bạc tự cân nhắc bản thân, lại thấy Bùi Tiền vóc dáng rất cao, đáng tiếc như cây gậy trúc gầy, không giống như nắm tay nặng, đầu bạc cảm thấy mình chen thân Kim Đan, không dám nói chắc thắng Bùi Tiền, cuối cùng lực đánh một trận nên có, liền nghênh ngang luận bàn một trận với Bùi Tiền, kết quả chính là Bùi Tiền phụ trách một quyền, nó phụ trách ngã xuống đất không dậy nổi, miệng sùi bọt mép, một kiếm tu Kim Đan, nằm co giật không thôi, giống như võ phu đi cọc vậy.
+Vi Văn Long đứng dậy, trước hết ôm quyền thi lễ với Trần Bình An, rồi hướng về mọi người hành lễ. Cuối cùng, hắn vẫn giữ tư thế ôm quyền, nhìn vị ân sư truyền đạo của mình, kiếm tiên Thiệu Vân Nham ở Xuân Phiên trai.
 
-Chờ hắn ngất lịm trên giường tỉnh lại, Bùi Tiền và họ Lưu tùy tiện tìm cớ, đã chạy trốn. Lúc đó đầu bạc đau buồn, cuộn chăn lên, tiếp tục giả vờ ngủ.
+Thiệu Vân Nham cười lớn đứng lên, lấy lễ ngang hàng mà ôm quyền đáp lại. Theo quy củ trên núi, ở trong tổ sư đường Tễ Sắc phong hôm nay phải tính như vậy; đợi ra khỏi cửa rồi mới lại nói đến vai vế sư đồ.
 
-Ở lúc Trần Bình An đã rất hài lòng, Lý Liễu đột nhiên cười tiếng lòng, nói nàng cũng phải đảm nhiệm khách khanh Lạc Phách Sơn.
+Thiệu kiếm tiên thật không ngờ vị đích truyền có tư chất tu hành bình thường của mình lại trở thành tiên sinh phòng thu chi núi Lạc Phách, cánh tay đắc lực của Ẩn Quan đại nhân.
 
-Trần Bình An đương nhiên không có cách nào từ chối.
+Dục Nhan phu nhân liếc Thiệu Vân Nham mặt mày rạng rỡ, trong lòng hơi khó chịu. Cùng là bốn tư trạch lớn ở Đảo Huyền sơn, cái tên Xuân Phiên trai có lẽ đặt hay nhất. Đến nay, quả nhiên cũng là người xuân phong đắc ý nhất.
 
-Mà Lý Liễu tuy sắc mặt trắng bệch, bộ dáng bệnh nặng chưa lành, càng tỏ ra nhu nhu nhược nhược, nhưng vị Lý Liễu nhìn như yếu đuối này, cho dù hạ cảnh, vẫn là một vị tiên nhân.
+Nàng lập tức thu mắt, ngồi ngay ngắn. Thì ra vị Ẩn Quan trẻ tuổi kia đang cười tủm tỉm nhìn mình.
 
-Mà Thôi Đông Sơn từng nói, tu sĩ cùng cảnh, Lý Liễu, Khương Thượng Chân, đều là loại tiên nhân khó chơi nhất, đương nhiên còn phải thêm một Trĩ Khuê năm đó. So với đại kiếm tiên trên ý nghĩa bình thường, ví dụ như Mặc gia Hứa Nhược, Phong Tuyết miếu Ngụy Tấn, sẽ chỉ càng thêm khó chơi.
+Trong bốn vị phu nhân Hạo Nhiên Thiên Hạ, hôm nay tổ sư đường núi Lạc Phách đã có tới hai: Dục Nhan phu nhân của Mai Hoa viên tử và Quế phu nhân của đảo Quế Hoa.
 
-Đứng đầu Hồ quốc Phái Tương, sự lo sợ bất an của nàng, đại khái không thua gì Sàm Nhan phu nhân chút nào.
+Sau chưởng luật Trường Mệnh và phủ chủ Tuyền phủ Vi Văn Long là kiếm tiên Mễ Dụ, người vừa từ chức khách khanh Phi Vân sơn không lâu.
 
-Nàng lo lắng hôm nay sau một trận xem lễ lớn như vậy, nhiều người phức tạp, ngày mai Thanh Phong thành sẽ biết tung tích của nàng cùng cả tòa Hồ quốc.
+Tiếp đó là kiếm tu Nguyên Anh Thôi Ngôi, Trương Gia Trinh ở phòng thu chi, tu sĩ phù lục Tưởng Khứ; Triệu Thụ Hạ, Triệu Loan, khai sơn đại đệ tử của Bùi Tiền là Chu Tuấn Thần, biệt hiệu A Man.
 
-Nàng không phải sợ Hứa Hồn Thanh Phong thành hưng sư vấn tội, một vị binh gia tu sĩ Ngọc Phác cảnh, cho dù tới, lại có thể như thế nào? Núi Lạc Phách phải lưu khách, nhắm chừng Hứa Hồn sẽ không cần đi nữa.
+Rồi đến Phái Tương, hồ mị Nguyên Anh mấy năm nay tu hành trong Liên Ngẫu phúc địa, thủy giao Nguyên Anh Hạ Bì và Vân Tử vừa kết Kim Đan.
 
-Phái Tương chỉ lo lắng thủ đoạn của người đứng sau màn của vị phụ nhân Hứa thị kia.
+Cùng chín hạt giống kiếm tiên từ Kiếm Khí Trường Thành tới.
 
-Dưới sự kinh ngạc của Đi Giang Hóa Giao, là lần đầu tiên chính thức nhìn thấy vị sơn chủ trẻ tuổi kia, đối mặt một vị Trần Bình An vẻ mặt cực kỳ hiền lành đối với nàng, ở sâu trong nội tâm Nguyên Anh Nguyễn Cung lại nổi lên một loại kính sợ thiên nhiên.
+Sau đó còn ba lễ nghi nữa.
 
-Dưới Bá Tương và Bá Thượng ngồi sát nhau, hai vị đường đường là đại tu sĩ Nguyên Anh cảnh, các nàng phát hiện hình như đối phương còn khẩn trương hơn cả mình, tâm cảnh ngược lại dần dần bình tĩnh lại.
+Thứ nhất, tên kiếm tu Quách Trúc Tửu được ghi vào trang “Tông chủ đích truyền”, trang thứ hai của gia phả tổ sư đường. Nàng chính thức trở thành đệ tử đích truyền của sơn chủ Trần Bình An.
 
-Thỏa đàm xong chuyện khách khanh.
+Thứ hai, võ phu trẻ tuổi Triệu Thụ Hạ cũng bái Trần Bình An làm sư, chính thức trở thành đích truyền của sơn chủ.
 
-Lạc Phách Sơn xem lễ, liền kết thúc một đoạn thời gian.
+Từ giờ, Trần Bình An có năm đệ tử đích truyền: Thôi Đông Sơn, Bùi Tiền, Tào Tình Lãng, Quách Trúc Tửu và Triệu Thụ Hạ.
 
-Kế tiếp tổ sư đường còn cần đóng cửa nghị sự, đề cập cơ mật tông môn, Trần Bình An sẽ tiễn khách đến cửa chính tổ sư đường, toàn bộ khách nhân xem lễ, đều ngủ lại giữa một mảng lớn phủ đệ tiên gia giữa sườn núi Kỳ Sắc phong, đợi khi nghị sự xong xuôi, Trần Bình An khẳng định còn cần đi bái phỏng khắp nơi.
+Thứ ba, Chu Tuấn Thần bái Bùi Tiền làm sư, cũng chính là trở thành đệ tử đời sau trong đích truyền của Trần Bình An.
 
-Lạc Phách Sơn có được ba ngọn núi, chủ phong tập linh phong, cũng chính là trúc lâu, từ miếu đỉnh núi, tòa Ly Sắc phong kiến tạo tổ sư đường này, thật ra là thứ phong.
+Lễ bái sư cần đệ tử dập đầu, sư phụ uống trà.
 
-Bởi vì là tổ sư đường nghị sự, rất nhiều Lạc Phách Sơn lại truyền đệ tử, bình thường cung phụng đều cần rời khỏi, đi theo các khách nhân xem lễ cùng nhau xuống núi. Cho dù là Triệu Thụ Hạ đích truyền của Trần Bình An, bởi vì tư lịch không đủ, hôm nay vẫn không thể lưu lại. Nhưng đối với một người trẻ tuổi võ phu hôm nay mới tứ cảnh mà nói, vẫn như trước mộng du bái sư, mộng du rời khỏi, cho tới bây giờ, võ phu trẻ tuổi còn chưa hoàn hồn hoàn thần, bởi vì trước đó Lạc Phách Sơn căn bản không có ai nói cho hắn, hôm nay mình sẽ trở thành đệ tử đích truyền của Trần tiên sinh.
+Sau khi sư đồ hai người đều thu đồ đệ, Trần Bình An lần lượt uống trà bái sư của Triệu Thụ Hạ và trà bái tổ sư của Chu Tuấn Thần. Đặt chén xuống, hắn cười nói:
 
-Triệu Thụ Thụ quay đầu nói khẽ với Triệu Loan bên cạnh: "Khặc khặc khặc, ta không phải nằm mơ chứ?"
+- Các vị, chuyện mời khách khanh của núi Lạc Phách, chi bằng rèn sắt khi còn nóng, hôm nay quyết định luôn?
 
-Cô gái trẻ tuổi dung mạo cực đẹp, mặc một bộ pháp bào tiên gia Thải Tước phủ, cười nói: "Đánh mình một quyền, bị đau cũng không phải nằm mơ."
+Nếu không phải ngại quy củ sơn thủy, lúc này hắn đã bảo Thôi Đông Sơn đóng cửa chính lại.
 
-Triệu Thụ Hạ thở dài, "Sớm biết như vậy, nên nói một tiếng với Trần tiên sinh, đổi ta thành ngươi thì tốt biết bao, tư chất của ngươi tốt biết bao, hiện giờ đều là Long Môn cảnh, ta luyện hai trăm vạn quyền, mới lảo đảo võ phu tứ cảnh chen thân."
+Có những người đọc sách cùng thuộc văn mạch Văn Thánh, không cần gấm thêm hoa, như Lâm Thủ Nhất, Vu Lộc, Tạ Tạ, Đổng Thủy Tỉnh.
 
-Không ngờ Triệu Loan lại híp đôi mắt xinh đẹp thành hình trăng lưỡi liềm, giống như mình không trở thành đệ tử đích truyền của Trần tiên sinh, nàng vui vẻ hơn chút.
+Ngụy Bách là Bắc Nhạc sơn quân, Lưu Cảnh Long đứng đầu một tông, Lưu Trọng Nhuận đứng đầu một đảo, Tôn Thanh là phủ chủ Thải Tước phủ, Từ Hạnh Tửu là thành chủ Vân Thượng thành. Mời họ thì không hợp lễ, chỉ đành bỏ qua.
 
-Lưu Tiện Dương tự nhiên muốn đồng hành cùng đại sư huynh Đổng Cốc, mang theo đại kiếm tiên Phong Tuyết miếu Ngụy Tấn.
+Có những người là đồng minh làm ăn, không cần vẽ rắn thêm chân, tránh lẫn lộn khiến sau này khó tính sổ, như Phạm Nhị, Tôn Gia Thụ ở Lão Long thành và Vi Vũ Tùng của Phi Ma tông.
 
-Quế phu nhân cùng Sàm Nhan phu nhân dắt tay nhau mà đi, nói những lời thì thầm giữa các nữ tử.
+Cuối cùng, những người trở thành khách khanh ký danh núi Lạc Phách lần lượt là Thiệu Vân Nham, Dục Nhan phu nhân, Hoàn Vân, Tạ Tùng Hoa, Liễu Chất Thanh và Lý Phù Cừ.
 
-Thiệu Vân Nham tìm được Lưu Cảnh Long, đương nhiên nhận ra Liễu Chất Thanh, Từ Hạnh Tửu và lão Chân Nhân Hoàn Vân. Thật ra đoàn người đều là đồng hương Bắc Câu Lô Châu, chuyện trò vui vẻ.
+Còn có Ngụy Tấn ở Phong Tuyết miếu và Viên Linh Điện ở Chỉ Huyền phong. Hai người vốn chẳng định làm khách khanh, nhưng đều bị Trần Bình An lấy lý phục người, lấy tình cảm thuyết phục, lần lượt đổi ý.
 
-Trần Lý mang theo Cao Ấu Thanh, còn có triêu hình và triêu mộ, bốn vị kiếm tiên bại hoại sớm rời khỏi Kiếm Khí Trường Thành, cùng với chín đứa nhỏ đi theo Ẩn Quan Đại Nhân cùng nhau đến Lạc Phách Sơn.
+Ngụy Tấn không khó khuyên. Ngụy đại kiếm tiên tốt xấu cũng từng được sư huynh Tả Hữu của ta chỉ điểm kiếm thuật, chút mặt mũi này còn không cho thì không nói nổi. Còn Viên tiền bối Chỉ Huyền phong là nể tiểu sư đệ Trương Sơn Phong, bản thân lại quen biết Trần Bình An, nên cũng nhận lời.
 
-Còn là một nhóm lớn đồng hương.
+Người cuối cùng là “tiểu Ẩn Quan” Trần Lý. Hắn dùng tiếng lòng chủ động xin Ẩn Quan đại nhân cho mình đảm nhiệm khách khanh. Trần Lý nay là đích truyền Phù Bình Kiếm hồ.
 
-Bốn vị đồng môn của Lâm Thủ Nhất ở bên trong sóng vai mà đi.
+Hắn có cảm giác gần giống Bạch Thủ, đều lấy làm lạ: Vì sao đứa nhỏ tên Bạch Huyền kia lại nhìn mình bằng ánh mắt thân thiết đến mức chẳng có chút đạo lý nào?
 
-Đi phía trước bọn họ là võ phu Lý Nhị chỉ cảnh, tiên nhân Lý Liễu, luyện khí sĩ hạ ngũ cảnh Hàn Trừng Giang, hiện giờ là người một nhà.
+Bạch Thủ thì thức thời hơn Trần Lý, cũng có ý thức nguy cơ hơn. Hắn thấy nụ cười tựa biển hiệu chữ vàng của Bùi Tiền càng khiến người ta sởn tóc gáy.
 
-Lưu Tiện Dương cùng Ngụy Tấn tán gẫu xong, bước nhanh chạy đến bên Lâm Thủ Nhất cùng Đổng Thủy Tỉnh, một tay khoác lên bả vai một người, sau đó cười hì hì hô hào Hàn Trừng Giang.
+Bạch Thủ hạ quyết tâm phải tránh xa Bạch Huyền, đề phòng tai bay vạ gió.
 
-Hàn Trừng Giang sắc mặt cứng ngắc, thân thể căng cứng, quay đầu, nặn ra một khuôn mặt tươi cười với Lưu Tiện Dương, nhìn không chớp mắt.
+Phải biết lần thứ hai Bùi Tiền du lịch Trung Thổ Thần Châu, trước khi hỏi quyền Tào Từ, nàng từng đi qua Thái Huy Kiếm tông ở Bắc Câu Lô Châu. Khi ấy Bạch Thủ vừa bước vào Kim Đan, không thể rời Phiên Nhiên phong, vừa hay gặp nàng lên núi làm khách.
 
-Lâm Thủ Nhất làm ông từ Tề Độ nheo mắt lại, Xa Đao Nhân Đổng Thủy Tỉnh nhếch khóe miệng.
+Xa cách lâu ngày gặp lại, trốn được mùng một không trốn được mười lăm. Chẳng hiểu thế nào, Bùi Tiền nói chuyện với họ Lưu rồi lại nhắc tới hắn. Bạch Thủ cân nhắc mình đã kết Kim Đan, nhìn nàng vóc dáng tuy cao nhưng gầy như cây trúc, không giống người có nắm tay nặng. Hắn nghĩ mình không dám nói chắc thắng, nhưng ít ra cũng có sức đánh một trận, bèn nghênh ngang luận bàn với nàng.
 
-Người đọc sách Hàn Trừng Giang lập tức trán chảy ra mồ hôi.
+Kết quả, Bùi Tiền phụ trách đánh một quyền, hắn phụ trách nằm đất không dậy nổi, miệng sùi bọt mép. Một kiếm tu Kim Đan nằm co giật mãi, cứ như đang diễn luyện quyền thung.
 
-Thật ra vương triều Hoa Linh là đại vương triều có thể đếm được trên đầu ngón tay ở Bắc Câu Lô Châu, mà Hàn thị lại là "Thái thượng hoàng" của vương triều Hoa Linh, địa vị có chút tương tự với Úc thị Trung Thổ, Hàn Trừng Giang là con vợ cả của Hàn thị, thật ra cũng coi như xuất thân gia đình nổi tiếng nhất Hạo Nhiên Thiên Hạ, chỉ là người ở nơi xa lạ, cuộc sống không quen, trong lòng khó tránh khỏi không có suy nghĩ, hắn ngược lại không ngại ăn rau muối uống rượu kém, mỗi ngày làm chút việc vặt gánh nước đốn củi, ngược lại vui vẻ ở trong đó,, Chẳng qua thật là bị bạn tốt duy nhất kết giao ở trấn nhỏ Lưu Tiện Dương dọa chạy, dựa theo cách nói của Lưu Tiện Dương, Lâm Thủ Nhất kia cùng Đổng Thủy Tỉnh từ nhỏ đã là hỗn thế ma vương quê nhà, thích nửa đường bị người ta bao vây lấy bao tải quyền cước đấm đá một trận trong ruộng, Hàn Trừng Giang không sợ cãi nhau, nhưng mà sợ đánh nhau a, nếu là mặt mũi bầm dập trở về nhà bên kia, Hàn Trừng Giang cho dù mình không cảm thấy mất mặt, nhưng mà mẹ vợ vợ tốt nhất là mặt mũi, hàng xóm láng giềng càng là một người so với một người tai báo thần, hắn có thể làm sao? Nói là ngã trên đường?
+Tới khi tỉnh dậy trên giường, Bùi Tiền và họ Lưu đã tùy tiện tìm cớ chuồn mất. Khi ấy Bạch Thủ đau lòng khôn xiết, kéo chăn cuộn mình lại, tiếp tục giả ngủ.
 
-Đợi tới khi Lý Liễu hơi quay đầu, nhìn về phía sau, Lâm Thủ Nhất cùng Đổng Thủy Tỉnh lập tức vân đạm phong khinh, dời tầm mắt.
+Lúc Trần Bình An đã rất hài lòng, Lý Liễu bỗng cười, dùng tiếng lòng nói nàng cũng muốn làm khách khanh núi Lạc Phách.
 
-Tôn Thanh của Thải Tước phủ mang theo Liễu Côi Bảo đích truyền, cùng với nữ tu Nguyên Anh Chân Cảnh Tông Lý Phù Miểu, đích truyền của nàng Chu Thái Chân, cùng nhau đi sau đoàn người của Lưu Cảnh Long.
+Hắn đương nhiên không thể từ chối.
 
-Đầu bạc biết huyền cơ bên này, Tôn phủ chủ phía sau cùng Lô Tuệ của Thủy Kinh Sơn kia, đều là một trong mười đại tiên tử Bắc Câu Lô Châu, lại đều bị ma quỷ ám ảnh ái mộ họ Lưu, sau đó Xuân Phiên Trai Thiệu Kiếm Tiên lại cùng sư phụ của Lô Tuệ, là nửa đạo lữ hữu duyên vô phận, cho nên lúc này trước sau hai nhóm người, chỉ cách một thước, sát khí lại tứ phía.
+Lý Liễu sắc mặt trắng bệch, tựa người bệnh nặng chưa khỏi, càng tỏ ra yếu đuối. Nhưng vị nữ tử nhìn mỏng manh ấy, dù đã rơi cảnh, vẫn là một vị tiên nhân.
 
-Phạm Nhị, Tôn Gia Thụ, Kim Túc, cùng Phi Ma tông Tài thần gia Vi Vũ Tùng nói chuyện.
+Thôi Đông Sơn từng nói, trong số tu sĩ cùng cảnh, Lý Liễu và Khương Thượng Chân đều thuộc hạng tiên nhân khó đối phó nhất. Tất nhiên còn phải tính Trĩ Khuê năm đó. So với những đại kiếm tiên thông thường, như Hứa Nhược của Mặc gia, Ngụy Tấn của Phong Tuyết miếu, họ chỉ càng khó chơi hơn.
 
-Sơn quân Ngụy Bách, nữ tử kiếm tiên Tạ Tùng Hoa, chỉ Viên Linh điện Huyền phong, Úc Thỉ phu, Lâm Quân Bích, năm vị lại đến từ bốn châu, trò chuyện với nhau thật vui.
+Phái Tương, chủ Hồ quốc, thấp thỏm chẳng kém Dục Nhan phu nhân.
 
-Hai cửa hàng cùng xuất thân "đường Kỵ Long nhất mạch", Thạch Nhu, người câm A Man, đạo nhân mù Cổ Thịnh, Triệu Đăng Cao, Điền Tửu Nhi. Lại cùng làm nhị chưởng quầy tiểu nhị, lại đi qua ngõ Kỵ Long Trương Gia Trinh cùng Tưởng Đi, cùng nhau xuống núi.
+Nàng lo lễ lớn hôm nay đông người nhiều miệng, chỉ sang ngày mai, Thanh Phong thành đã biết tung tích của mình cùng cả Hồ quốc.
 
-Lão đạo nhân vuốt râu mà cười, thần thanh khí sảng, không có cách nào, hôm nay lại thăng quan, ngăn cũng không ngăn được, cung phụng Lạc Phách sơn phân ra tam đẳng, hắn là nằm nằm, hưởng phúc của cung phụng nhị đẳng.
+Nàng không sợ Hứa Hồn tới hỏi tội. Một tu sĩ Binh gia Ngọc Phác cảnh, đến rồi thì sao? Núi Lạc Phách mà muốn giữ khách, e rằng Hứa Hồn không cần đi nữa.
 
-Đến nơi ở giữa sườn núi, Phù Sắc phong phủ đệ tiên gia này, cùng kiến trúc san sát nối tiếp nhau ở hậu sơn Lạc Phách sơn, đều là dựa vào hầu bao năm đó cung phụng Chu Phì móc ra, bỏ ra hơn mười đồng tiền Cốc Vũ tạo ra. Mỗi một tòa nhà, đều là đại quản gia Chu Liễm tự mình cấu tạo, tự mình đốc tạo, không hổ là lão đầu bếp từng ở Ngẫu Hoa phúc địa biên soạn một bộ 《 Doanh Tạo Pháp Thức》. So với phủ đệ phụ cận Tập Linh phong trúc lâu kia, có thể nói kẻ đến sau ở trên, nhưng mà ai cũng rõ ràng, không tính là "lão nhân" chân chính của Lạc Phách sơn, hay là xem ở trúc lâu bên kia, có một chỗ "nhà rách nát" không đáng tiền hay không. Cái này cũng giống như quen thuộc với Lạc Phách sơn, xem có cắn hạt dưa hay không là cùng một đạo lý.
+Phái Tương chỉ sợ những thủ đoạn sau màn của vị phụ nhân Hứa thị kia.
 
-Tất cả khách nhân xem lễ đều phát hiện đội ngũ ban đầu đang tán gẫu trên đường, hầu như không cần phân tán thế nào, bởi vì chỗ sụp xuống đều lân cận nhau. Cho nên phần lớn tiếp tục chọn một tòa nhà, tiếp tục nói chuyện phiếm. Tu sĩ tu đạo, trên núi đều tự tu hành, lại bốn phương tám hướng của Hạo Nhiên Thiên Hạ, cơ hội gặp mặt như hôm nay thật ra không nhiều.
+Còn Hạ Bì, thủy giao đã đi sông hóa giao, đây là lần đầu chính thức gặp sơn chủ trẻ tuổi. Đối diện Trần Bình An hết sức hòa nhã với mình, trong sâu thẳm lòng nàng lại dâng lên một nỗi kính sợ tự nhiên.
 
-Mà những thứ này đều là Tiểu Noãn thụ và lão đầu bếp, Vi trướng phòng cẩn thận thương lượng qua, chỉ là bản nháp đã dùng hết trên giấy, tiểu quản gia Trần Noãn thụ đã lấp đầy một cái sọt giấy.
+Phái Tương và Hạ Bì ngồi cạnh nhau. Hai vị đại tu sĩ Nguyên Anh đường đường chính chính, phát hiện đối phương dường như còn căng thẳng hơn mình, tâm cảnh trái lại dần bình ổn.
 
-Bởi vì phải tham gia nghị sự của Tổ Sư Đường, lúc trước Noãn Thụ đã giao vài chuỗi chìa khóa cho Điền Tửu Nhi và Tiểu A Man, Tửu Nhi tỷ tỷ cho tới bây giờ đều cẩn thận, đừng nhìn A Man giống như một người câm, kỳ thật đầu óc rất thông minh.
+Bàn xong chuyện khách khanh, lễ của núi Lạc Phách tạm kết thúc.
 
-Mà A Man tên thật Chu Tuấn Thần, ở dưới núi, chỉ có quan hệ tốt với chưởng quầy Thạch Nhu, ở trên núi, chỉ nói mấy câu với cây ấm. Cho dù đến chỗ sư phụ Bùi Tiền bên kia, A Man vẫn thích câm điếc như cũ.
+Sau đây tổ sư đường phải đóng cửa nghị sự, liên quan đến cơ mật tông môn. Trần Bình An tiễn khách tới cửa chính. Toàn bộ khách xem lễ đều nghỉ lại ở dãy phủ đệ tiên gia lưng chừng Tễ Sắc phong. Đợi nghị sự xong, hắn còn phải lần lượt đến thăm hỏi.
 
-Ở bên cạnh một tòa đại viện, "Tiểu Ẩn Quan" Trần Lý, ngồi nghiêng trên bàn đá, nhìn "Ẩn Quan nho nhỏ" Bạch Huyền hai tay chắp sau lưng.
+Núi Lạc Phách có ba ngọn. Chủ phong Tập Linh phong là nơi đặt lầu trúc và miếu trên đỉnh núi. Tễ Sắc phong, nơi xây tổ sư đường, thật ra chỉ là ngọn thứ hai.
 
-Trần Lý hỏi: "Bạch Huyền, ngươi có Quan Hải Cảnh không?"
+Đến lúc nghị sự, nhiều đệ tử đời sau cùng cung phụng bình thường đều phải rời đi, theo khách xuống núi. Ngay cả đích truyền Triệu Thụ Hạ cũng chưa đủ tư lịch để ở lại hôm nay.
 
-Bạch Huyền như bị sét đánh, sau đó oán thầm không thôi, ngươi con mẹ nó nói chuyện với ta như thế nào đây? Ngươi được công nhận là Tiểu Ẩn Quan của Kiếm Khí Trường Thành, đi theo bên cạnh Tào sư phụ mấy ngày a?
+Nhưng với một võ phu trẻ tuổi mới tứ cảnh, việc bái sư đã như nằm mộng, lúc rời đi vẫn như nằm mộng. Đến giờ hắn còn chưa tỉnh hồn. Bởi trước buổi lễ, trên núi chẳng một ai nói cho hắn biết hôm nay mình sẽ trở thành đích truyền của Trần tiên sinh.
 
-Cao Ấu Thanh có chút bênh vực kẻ yếu thay đứa nhỏ kia, oán giận nói: "Trần Lý, không có khi dễ người như ngươi, Bạch Huyền bây giờ còn chưa tới mười tuổi đâu."
+Triệu Thụ Hạ quay đầu, khẽ hỏi Triệu Loan bên cạnh:
 
-Thiếu niên cử hình ngồi ở bậc thang bên kia, trên đầu gối đặt ngang một cây trượng trúc xanh lục, cười xem náo nhiệt. Hắn hôm nay là kiếm tu Long Môn cảnh, bình cảnh, so với Trần Lý thấp hơn một cảnh giới.
+- Triệu Loan, ta không nằm mơ đấy chứ?
 
-Cùng là thiếu nữ hoàng hôn của đích truyền Tạ Tùng Hoa, nhưng mới chỉ là kiếm tu Quan Hải cảnh.
+Thiếu nữ dung mạo rất đẹp, mặc pháp bào tiên gia của Thải Tước phủ, cười đáp:
 
-Trần Lý liếc mắt một cái, Cao Ấu Thanh lập tức không nói lời nào, Trần Lý lại hỏi: "Lúc trước ở bên trong tổ sư đường, còn có trên đường xuống núi, ngươi nhìn cái gì?"
+- Tự đánh mình một quyền, thấy đau thì không phải nằm mơ.
 
-Bạch Huyền đảo mắt một cái, cợt nhả nói: "Ngưỡng mộ phong thái của tiểu ẩn quan."
+Triệu Thụ Hạ thở dài:
 
-Trần Lý nói: "Sau này cố gắng tu hành."
+- Sớm biết thế này, ta đã thưa với Trần tiên sinh, đổi thành ngươi thì tốt biết mấy. Tư chất ngươi tốt thế, nay đã là Long Môn cảnh. Ta luyện hai trăm vạn quyền mới loạng choạng bước vào võ phu tứ cảnh.
 
-Bạch Huyền nhịn xuống xúc động trợn trắng mắt, cười ha ha ôm quyền nói: "Việc nhỏ."
+Không ngờ đôi mắt xinh đẹp của Triệu Loan lại cong thành trăng non. Dường như không trở thành đích truyền của Trần tiên sinh, nàng còn vui hơn một chút.
 
-Nạp Lan Ngọc Điệp và Diêu Tiểu Nghiên đều là Cao Ấu Thanh quen biết, lúc này đang một trái một phải ngồi xổm bên cạnh Cao tỷ tỷ, đều thèm thuồng cái hòm trúc nhỏ nghe nói là Bùi Tiền tỷ tỷ tặng kia.
+Lưu Tiện Dương tất nhiên đi cùng đại sư huynh Đổng Cốc, kéo theo đại kiếm tiên Phong Tuyết miếu Ngụy Tấn.
 
-Mà Ngu Thanh Chương cùng Hạ Hương Đình ngồi ở bên cạnh, dùng tiếng quê nhà, hỏi phong thổ Tuyết Ngai châu.
+Quế phu nhân và Dục Nhan phu nhân sánh vai, thì thầm những chuyện riêng của nữ tử.
 
-Kiếm Khí Trường Thành nói lớn rất lớn, kiếm tu, kiếm tiên thật sự quá nhiều. Nói nhỏ lại rất nhỏ, thật ra chỉ có vài người như vậy.
+Thiệu Vân Nham tìm Lưu Cảnh Long, dĩ nhiên cũng nhận ra Liễu Chất Thanh, Từ Hạnh Tửu và lão chân nhân Hoàn Vân. Cả nhóm đều là đồng hương Bắc Câu Lô Châu, nói cười rất vui.
 
-Hơn nữa trước kia cho dù là đứa nhỏ ở quê hương ngõ phố từng đối mặt, đến Hạo Nhiên Thiên Hạ, cũng sẽ trở nên quan hệ rất tốt.
+Trần Lý dẫn Cao Ấu Thanh, Cử Hình[?] và Triêu Mộ, bốn hạt giống kiếm tiên đã rời Kiếm Khí Trường Thành từ sớm, đi cùng chín đứa nhỏ theo Ẩn Quan đại nhân đến núi Lạc Phách.
 
-Chỉ có một ngoại lệ, chính là tiểu cô nương đã dẫn đầu chọn lựa một gian phòng, bắt đầu một mình ôn dưỡng phi kiếm, Tôn Xuân Vương.
+Lại là một nhóm đồng hương đông đảo.
 
-Trong Tổ Sư đường của Khám Sắc phong.
+Bốn đồng môn, trong đó có Lâm Thủ Nhất, sóng vai mà đi.
 
-Bắt đầu đóng cửa nghị sự.
+Phía trước là võ phu Chỉ Cảnh Lý Nhị, tiên nhân Lý Liễu và luyện khí sĩ hạ ngũ cảnh Hàn Trừng Giang, nay đã thành người một nhà.
 
-Những chiếc ghế dư thừa đều đã được thu lại.
+Lưu Tiện Dương nói chuyện với Ngụy Tấn xong, bước nhanh tới bên Lâm Thủ Nhất và Đổng Thủy Tỉnh, mỗi tay khoác vai một người, cười hì hì gọi Hàn Trừng Giang.
 
-Chỉ có hai cái ghế trống, người trông cửa Trịnh Đại Phong, đích truyền sơn chủ Quách Trúc Tửu.
+Sắc mặt Hàn Trừng Giang cứng đờ, người cũng căng lên. Hắn quay đầu, cố nặn ra nụ cười với Lưu Tiện Dương, mắt nhìn thẳng.
 
-Những người còn lại đều đã ngồi xuống.
+Lâm Thủ Nhất, người coi miếu ở Tề Độ, nheo mắt. Đổng Thủy Tỉnh, vị Xa Đao Nhân kia, nhếch khóe miệng.
 
-Sơn chủ đầu chữ Tông Trần Bình An.
+Trán người đọc sách Hàn Trừng Giang lập tức đổ mồ hôi.
 
-Chưởng luật trường mệnh, Ngọc Phác Cảnh.
+Thật ra Hoa Linh là một trong những đại vương triều hàng đầu Bắc Câu Lô Châu. Hàn thị lại là “thái thượng hoàng” của vương triều ấy, địa vị hơi giống Úc thị Trung Thổ. Hàn Trừng Giang là con đích của Hàn thị, xét ra cũng xuất thân từ một trong những gia tộc hiển hách nhất Hạo Nhiên Thiên Hạ.
 
-Phòng thu chi của Tuyền phủ Vi Văn Long, Kim Đan cảnh.
+Chỉ vì đến nơi xa lạ, trong lòng hắn khó tránh khỏi thiếu chỗ dựa. Hắn không ngại ăn dưa muối, uống rượu xoàng, ngày ngày gánh nước đốn củi làm việc vặt, thậm chí còn vui vẻ với những việc ấy. Chẳng qua, hắn thật sự bị Lưu Tiện Dương, vị bằng hữu duy nhất quen ở trấn nhỏ, dọa cho sợ.
+
+Theo lời Lưu Tiện Dương, Lâm Thủ Nhất và Đổng Thủy Tỉnh từ nhỏ đã là hỗn thế ma vương quê nhà, thích chặn đường trùm bao tải người khác, lôi ra ruộng đánh một trận.
+
+Hàn Trừng Giang không sợ cãi nhau, chỉ sợ đánh nhau. Mặt mày bầm dập trở về, hắn không thấy mất mặt cũng thôi, nhưng nhạc mẫu và thê tử lại rất coi trọng thể diện. Hàng xóm láng giềng người sau còn thính tin hơn người trước, hắn biết làm sao? Nói mình đi đường bị ngã ư?
+
+Đợi Lý Liễu hơi quay đầu nhìn lại, Lâm Thủ Nhất và Đổng Thủy Tỉnh lập tức bình thản như không, dời mắt đi.
+
+Phủ chủ Thải Tước phủ Tôn Thanh dẫn đích truyền Liễu Côi Bảo, đi cùng nữ tu Nguyên Anh Chân Cảnh tông Lý Phù Cừ và đích truyền Chu Thải Chân của nàng, theo sau nhóm Lưu Cảnh Long.
+
+Bạch Thủ biết huyền cơ trong đó. Tôn phủ chủ phía sau và Lô Tuệ của Thủy Kinh sơn đều nằm trong mười tiên tử lớn Bắc Câu Lô Châu, lại đều như bị ma xui quỷ khiến, ái mộ họ Lưu. Thiệu kiếm tiên Xuân Phiên trai và sư phụ Lô Tuệ còn là đôi nửa đạo lữ, có duyên mà không phận. Cho nên hai nhóm người trước sau cách nhau chỉ một thước, mà sát khí tỏa ra bốn phía.
+
+Phạm Nhị, Tôn Gia Thụ, Kim Túc thì chuyện trò với vị Tài thần gia Phi Ma tông Vi Vũ Tùng.
+
+Sơn quân Ngụy Bách, nữ tử kiếm tiên Tạ Tùng Hoa, Viên Linh Điện ở Chỉ Huyền phong, Úc Dận Phu và Lâm Quân Bích, năm người đến từ bốn châu, cũng nói chuyện hết sức vui vẻ.
+
+Những người xuất thân hai cửa hàng thuộc “một mạch ngõ Kỵ Long” gồm Thạch Nhu, A Man ít nói, đạo nhân mù Giả Thịnh, Triệu Đăng Cao và Điền Tửu Nhi, đi cùng Trương Gia Trinh và Tưởng Khứ, hai người từng làm nhị chưởng quầy, tiểu nhị, cũng từng đến ngõ Kỵ Long.
+
+Lão đạo nhân vuốt râu cười, tinh thần khoan khoái. Chẳng còn cách nào, hôm nay lại thăng quan, muốn ngăn cũng không ngăn được. Cung phụng núi Lạc Phách chia ba bậc, hắn cứ nằm yên hưởng phúc mà thành cung phụng bậc hai.
+
+Tới khu nhà ở lưng chừng núi, những phủ đệ tiên gia trên Tễ Sắc phong này cũng như dãy kiến trúc san sát sau núi Lạc Phách, đều được xây bằng tiền cung phụng Chu Phì móc ra năm đó, tốn hơn mười đồng cốc vũ.
+
+Mỗi tòa nhà đều do đại quản gia Chu Liễm tự tay thiết kế, đích thân trông coi việc xây cất. Không hổ là lão đầu bếp từng biên soạn một bộ “Doanh Tạo Pháp Thức” trong Ngẫu Hoa phúc địa.
+
+So với những căn nhà gần lầu trúc Tập Linh phong, đám phủ đệ này có thể nói là kẻ đến sau vượt người đi trước. Nhưng ai cũng biết, muốn xem có phải “lão nhân” thật sự của núi Lạc Phách hay không, phải nhìn xem bên lầu trúc có một căn “nhà rách” chẳng đáng mấy tiền dành cho mình không. Cũng như muốn biết có thân với núi Lạc Phách hay không, cứ xem có cắn hạt dưa hay không, cùng một đạo lý.
+
+Khách xem lễ đều phát hiện những nhóm vốn nói chuyện dọc đường hầu như không cần tách ra, bởi chỗ nghỉ đều ở cạnh nhau. Phần lớn bèn chọn một tòa viện rồi tiếp tục chuyện trò. Tu sĩ ngày thường ở riêng trên núi tu hành, lại phân tán bốn phương Hạo Nhiên, hiếm có dịp gặp mặt như hôm nay.
+
+Tất cả đều do tiểu Noãn Thụ, lão đầu bếp và Vi trướng phòng bàn bạc kỹ lưỡng. Chỉ riêng bản nháp đã dùng không biết bao nhiêu giấy, tiểu quản gia Trần Noãn Thụ viết đầy cả một sọt.
+
+Vì còn phải dự nghị sự trong tổ sư đường, trước đó Noãn Thụ đã giao mấy xâu chìa khóa cho Điền Tửu Nhi và tiểu A Man. Tửu Nhi tỷ tỷ xưa nay cẩn thận; còn A Man trông chẳng khác người câm, thật ra đầu óc rất lanh lợi.
+
+A Man tên thật Chu Tuấn Thần. Ở dưới núi, hắn chỉ thân với chưởng quầy Thạch Nhu; lên núi cũng chỉ nói được mấy câu với Noãn Thụ. Ngay cả khi ở bên sư phụ Bùi Tiền, A Man vẫn thích im thin thít.
+
+Bên một tòa đại viện, “tiểu Ẩn Quan” Trần Lý ngồi nghiêng trên bàn đá, nhìn “Ẩn Quan nho nhỏ” Bạch Huyền đang chắp tay sau lưng.
+
+Trần Lý hỏi:
+
+- Bạch Huyền, ngươi đã đến Quan Hải cảnh chưa?
+
+Bạch Huyền như bị sét đánh, sau đó thầm oán không thôi. Ngươi con mẹ nó nói chuyện với ta kiểu gì vậy? Ngươi là tiểu Ẩn Quan được Kiếm Khí Trường Thành công nhận, đi theo Tào sư phụ được mấy ngày rồi hả?
+
+Cao Ấu Thanh hơi bất bình thay đứa nhỏ, trách:
+
+- Trần Lý, ai lại bắt nạt người như ngươi. Bạch Huyền còn chưa đến mười tuổi.
+
+Thiếu niên Cử Hình ngồi trên bậc thềm, đặt ngang gối một cây trúc trượng xanh biếc, cười xem náo nhiệt. Nay hắn là kiếm tu ở bình cảnh Long Môn, thấp hơn Trần Lý một cảnh.
+
+Triêu Mộ, thiếu nữ cũng là đích truyền của Tạ Tùng Hoa, thì mới ở Quan Hải cảnh.
+
+Trần Lý liếc một cái, Cao Ấu Thanh lập tức im. Hắn lại hỏi:
+
+- Khi nãy ở trong tổ sư đường, rồi trên đường xuống núi, ngươi nhìn cái gì?
+
+Mắt Bạch Huyền đảo một vòng, cười cợt nhả:
+
+- Ngưỡng mộ phong thái tiểu Ẩn Quan.
+
+Trần Lý nói:
+
+- Sau này chăm chỉ tu hành.
+
+Bạch Huyền cố nhịn ý muốn trợn trắng mắt, cười ha hả ôm quyền:
+
+- Chuyện nhỏ.
+
+Nạp Lan Ngọc Điệp và Diêu Tiểu Nghiên đều quen Cao Ấu Thanh, lúc này ngồi xổm hai bên Cao tỷ tỷ, thèm thuồng nhìn chiếc hòm trúc nhỏ nghe nói là Bùi Tiền tỷ tỷ tặng.
+
+Ngu Thanh Chương và Hạ Hương Đình ngồi cạnh, dùng tiếng quê nhà hỏi chuyện phong thổ Ngai Ngai Châu.
+
+Kiếm Khí Trường Thành nói lớn thì rất lớn, kiếm tu, kiếm tiên thật sự quá nhiều. Nói nhỏ lại rất nhỏ, thật ra cũng chỉ ngần ấy người.
+
+Hơn nữa, dù trước kia chỉ từng chạm mặt nhau trong ngõ phố quê nhà, sang Hạo Nhiên Thiên Hạ rồi, quan hệ cũng sẽ trở nên thân thiết.
+
+Chỉ có một ngoại lệ là Tôn Xuân Vương. Tiểu cô nương đã chọn phòng trước tiên, một mình bắt đầu ôn dưỡng phi kiếm.
+
+Trong tổ sư đường Tễ Sắc phong, cửa đã đóng lại, bắt đầu nghị sự.
+
+Những chiếc ghế thừa đều được dọn đi.
+
+Chỉ còn hai ghế trống, dành cho người giữ cửa Trịnh Đại Phong và đích truyền sơn chủ Quách Trúc Tửu.
+
+Những người khác đều an tọa.
+
+Sơn chủ tông môn Trần Bình An.
+
+Chưởng luật Trường Mệnh, Ngọc Phác cảnh.
+
+Phủ chủ Tuyền phủ, tiên sinh phòng thu chi Vi Văn Long, Kim Đan cảnh.
 
 Thôi Đông Sơn, tiên nhân.
 
-Bùi Tiền, võ phu viên mãn Sơn Điên cảnh.
+Bùi Tiền, võ phu Sơn Điên cảnh viên mãn.
 
 Tào Tình Lãng, tu sĩ Long Môn cảnh.
 
-Hộ sơn cung phụng hạt gạo châu, Động Phủ cảnh.
+Cung phụng hộ sơn Chu Mễ Lạp, Động Phủ cảnh.
 
 Đại quản gia Chu Liễm, võ phu Sơn Điên cảnh.
 
-Tùy Hữu Biên, kiếm tu bình cảnh Kim Đan.
+Tùy Hữu Biên, kiếm tu ở bình cảnh Kim Đan.
 
 Lô Bạch Tượng, võ phu Viễn Du cảnh.
 
 Ngụy Tiện, võ phu Viễn Du cảnh.
 
-Chủng Thu, võ phu Viễn Du cảnh. Đồng thời còn là Kim Đan Địa Tiên, Luyện khí sĩ nho gia.
+Chủng Thu, võ phu Viễn Du cảnh, đồng thời cũng là địa tiên Kim Đan, luyện khí sĩ Nho gia.
 
-Trần Linh Quân, Nguyên Anh cảnh khinh dâm hóa giao.
+Trần Linh Quân, đã đi sông hóa giao, Nguyên Anh cảnh.
 
-Cây Trần Noãn, Long Môn cảnh luyện hóa văn vận ở Ngẫu Hoa phúc địa.
+Trần Noãn Thụ, đã luyện hóa văn vận Ngẫu Hoa phúc địa, Long Môn cảnh.
 
-"Chu Phì", Tiên Nhân cảnh, kiếm tu.
+“Chu Phì”, kiếm tu Tiên Nhân cảnh.
 
-Mễ Dụ, kiếm tu bình cảnh Ngọc Phác cảnh.
+Mễ Dụ, kiếm tu ở bình cảnh Ngọc Phác.
 
-Thôi Sàm, kiếm tu Nguyên Anh.
+Thôi Ngôi, kiếm tu Nguyên Anh.
 
-Phái Tương, Nguyên Anh Hồ Mị.
+Phái Tương, hồ mị Nguyên Anh.
 
-Dưới mông lung, Nguyên Anh Thủy Giao.
+Hạ Bì, thủy giao Nguyên Anh.
 
-Trong Tổ Sư đường Cù Sắc phong, giờ phút này tổng cộng mười chín vị.
+Giờ phút này, tổ sư đường Tễ Sắc phong có tổng cộng mười chín người.
 
-Luyện khí sĩ thượng ngũ cảnh, năm vị. Trần Bình An, Trường Mệnh, Thôi Đông Sơn, Khương Thượng Chân, Mễ Dụ.
+Năm luyện khí sĩ thượng ngũ cảnh: Trần Bình An, Trường Mệnh, Thôi Đông Sơn, Khương Thượng Chân, Mễ Dụ.
 
-Viễn Du cảnh cùng với trên thượng võ phu, sáu vị. Trần Bình An, Bùi Tiền, Chu Liễm, Lô Bạch Tượng, Ngụy Tiện, Chủng Thu.
+Sáu võ phu từ Viễn Du cảnh trở lên: Trần Bình An, Bùi Tiền, Chu Liễm, Lô Bạch Tượng, Ngụy Tiện, Chủng Thu.
 
-Bốn vị tu sĩ Nguyên Anh cảnh. Trần Linh Quân, Thôi Sàm, Phái Tương, Bá Tương.
+Bốn tu sĩ Nguyên Anh: Trần Linh Quân, Thôi Ngôi, Phái Tương, Hạ Bì.
 
-Đây còn không tính cả Trịnh Đại Phong và Quách Trúc Tửu.
+Đó còn chưa tính Trịnh Đại Phong và Quách Trúc Tửu.
 
-Một tông môn như vậy, đã không phải quái vật khổng lồ trên ý nghĩa bình thường.
+Tông môn như vậy đã chẳng còn là quái vật khổng lồ theo nghĩa thông thường.
 
-Như một đầu Giao Long chiếm cứ giếng cổ tĩnh mịch, đang chậm rãi ngẩng đầu.
+Tựa một con giao long nằm trong giếng cổ tĩnh lặng, đang chậm rãi ngẩng đầu.
 
-Trừ thiếu một vị Phi Thăng cảnh tọa trấn đỉnh núi, Lạc Phách Sơn thật ra không có bất cứ thiếu sót nào đáng nói.
+Ngoài việc thiếu một vị Phi Thăng cảnh trấn giữ đỉnh núi, núi Lạc Phách thật ra chẳng còn khuyết thiếu gì.
 
-Quan trọng nhất, là gia phả tu sĩ Lạc Phách Sơn, đều rất trẻ tuổi, trẻ tuổi lại cảnh giới cao đến không thể tưởng tượng.
+Quan trọng nhất là tu sĩ trong gia phả đều quá trẻ, trẻ tuổi mà cảnh giới cao đến khó tin.
 
-Trần Bình An một tay hai ngón đặt lên chén trà, nhẹ nhàng xoay tròn, bắt đầu nhắm mắt dưỡng thần.
+Trần Bình An đặt hai ngón tay lên chén trà, nhẹ nhàng xoay, bắt đầu nhắm mắt dưỡng thần.
 
-Phân tâm vô số, suy nghĩ nổi lên bốn phía, cũng không câu thúc.
+Tâm tư chia ra muôn ngả, ý nghĩ dấy lên khắp nơi, hắn cũng không gò bó.
 
-Hai vị gương mặt mới này của Bái Tương và Bá Hạ, thở mạnh cũng không dám thở mạnh. Thôi Sàm thật ra cũng không thoải mái, vị sơn chủ trẻ tuổi này, rốt cuộc là Ẩn Quan Đại Nhân một người đóng giữ Kiếm Khí Trường Thành nhiều năm, hay là một trong mười người trẻ tuổi của mấy tòa thiên hạ, hôm nay càng là đứng đầu một tông của Hạo Nhiên Thiên Hạ.
+Hai gương mặt mới Phái Tương và Hạ Bì không dám thở mạnh. Thôi Ngôi thật ra cũng chẳng nhẹ nhõm. Sơn chủ trẻ tuổi trước mắt dù sao cũng là Ẩn Quan đại nhân một mình giữ Kiếm Khí Trường Thành nhiều năm, một trong mười người trẻ tuổi của mấy tòa thiên hạ, nay lại đứng đầu một tông môn Hạo Nhiên.
 
-Trần Bình An chậm rãi mở mắt, cười nói: "Ta rất may mắn, có thể quen biết các vị, hơn nữa trở thành người trong đồng đạo. Thực vinh hạnh, các vị đang ngồi đây, có thể xuất hiện ở Sàm Sắc phong tổ sư đường."
+Trần Bình An chậm rãi mở mắt, cười nói:
 
-Bên trong Tổ Sư đường yên tĩnh không tiếng động, tiếng kim rơi cũng có thể nghe thấy.
+- Ta rất may mắn được quen biết các vị, lại trở thành đồng đạo. Thật vinh hạnh khi các vị có thể ngồi ở tổ sư đường Tễ Sắc phong hôm nay.
 
-Chỉ có hạt gạo nhỏ vỗ tay lại im ắng.
+Trong tổ sư đường im phăng phắc, tiếng kim rơi cũng nghe thấy.
 
-Trần Bình An ánh mắt dịu dàng, đợi hạt kê dừng động tác, lúc này mới tiếp tục nói: "Sắp tới Lạc Phách sơn chúng ta, vẫn sẽ không quá mức gióng trống khua chiêng, cách nói đối ngoại, chính là Mễ đại kiếm tiên thoát ly gia phả sơn thủy Phi Vân sơn, đỉnh lực ủng hộ Lạc Phách sơn chúng ta, cho nên mới có thể một hơi tấn thăng tông môn, về phần tin hay không tin ngoại giới, chúng ta quản không được. Về phần vì sao giấu dốt như thế, lặp đi lặp lại nhiều lần, ta lát nữa sẽ giải thích chi tiết với mọi người."
+Chỉ có Mễ Lạp vỗ tay, rồi lại yên ắng.
 
-Mễ Dụ ngây người.
+Ánh mắt Trần Bình An dịu dàng. Đợi tiểu cô nương dừng lại, hắn mới tiếp:
 
-Khương Thượng Chân tán thưởng nói: "May mà có Mễ Kiếm Tiên mới có thể man thiên quá hải như nước chảy thành sông, không lộ dấu vết."
+- Sắp tới, núi Lạc Phách vẫn chưa gióng trống khua chiêng. Đối ngoại, cứ nói Mễ đại kiếm tiên rời gia phả sơn thủy Phi Vân sơn, dốc sức nâng đỡ chúng ta, nên núi Lạc Phách mới một lần thăng tông môn. Người ngoài tin hay không, chúng ta không quản được. Vì sao phải hết lần này đến lần khác giấu thực lực như vậy, lát nữa ta sẽ giải thích kỹ.
 
-Thôi Đông Sơn dùng sức gật đầu, "Đúng vậy đúng vậy, Mễ đại kiếm tiên không làm thủ tịch cung phụng này, về tình về lý đều không thể nào nói nổi."
+Mễ Dụ ngẩn ra.
 
-Khương Thượng Chân sửng sốt, rùng mình một cái, là thư gì? Lúc trước trên phong thư mật kia, cung phụng thủ tịch ván đã nói là đứng đầu trên ván đã đóng thuyền đâu? Đã nói là sẽ một khóc hai nháo ba thắt cổ bên chỗ tiên sinh ngươi mà?
+Khương Thượng Chân tán thưởng:
 
-Trần Bình An cười tủm tỉm nói: "Cho nên hôm nay nghị sự, việc lớn thứ nhất, chính là thương nghị Lạc Phách Sơn thủ tịch cung phụng, rốt cuộc có ai đảm nhiệm."
+- May có Mễ kiếm tiên, chúng ta mới có thể giấu trời qua biển một cách tự nhiên, không để lại dấu vết như thế.
 
-Bùi Tiền nói: "Sư phụ, cung phụng thủ tịch ai làm, con cũng không có ý kiến, chỉ nghe ý tứ của sư phụ và chưởng luật. Dù sao con đề nghị Chu Phì đảm nhiệm thứ tịch cung phụng, miễn cho tiết lộ thân phận Khương lão tông chủ của Chu Phì."
+Thôi Đông Sơn gật đầu lia lịa:
 
-Ngọc Khuê Tông Khương lão tông chủ? Chính là người Đồng Diệp châu kia, lại dương danh lập vạn ở Bắc Câu Lô Châu? Cuối cùng đại kiếm tiên cơ hồ có thể tính toán dựa vào sức một mình bảo vệ Thần Cương Phong?
+- Đúng vậy, đúng vậy. Mễ đại kiếm tiên mà không làm thủ tịch cung phụng thì về tình về lý đều không nói nổi.
 
-Trần Linh Quân mí mắt run lên, lập tức bắt đầu thật cẩn thận tính toán, trước kia Chu Phì huynh đệ mấy lần đến Lạc Phách Sơn làm khách, mình có chút lời nói mạo phạm, hành động nào không.
+Khương Thượng Chân sững người, giật thót. Thư đâu? Trên bức mật thư khi trước chẳng phải đã nói ghế thủ tịch là ván đã đóng thuyền sao? Chẳng phải đã hứa sẽ một khóc hai náo ba thắt cổ trước mặt tiên sinh ngươi sao?
 
-Sắc mặt của Hạ Kỳ và Phái Tương lại càng trắng bệch.
+Trần Bình An cười tủm tỉm:
 
-Khương Thượng Chân, tông chủ tiền nhiệm của Ngọc Khuê Tông!
+- Vậy việc lớn đầu tiên hôm nay là bàn xem ai sẽ đảm nhiệm thủ tịch cung phụng núi Lạc Phách.
 
-Đồng Diệp châu đệ nhất nhân ngăn cơn sóng dữ!
+Bùi Tiền nói:
 
-Chu Mễ há hốc mồm, tiểu cô nương nhanh quay đầu, dùng ánh mắt tán thưởng chân thành nhất với Khương Thượng Chân, cung phụng dùng tên giả Chu Phì này rất hào phóng, chỉ là nhìn cũng không thấy già.
+- Sư phụ, ai làm thủ tịch con cũng không có ý kiến, chỉ nghe sư phụ và chưởng luật. Có điều, con đề nghị để Chu Phì làm thứ tịch cung phụng, tránh lộ thân phận Khương lão tông chủ của hắn.
 
-Đại bộ tiền xuất sắc, Khương Thượng Chân không hổ là người họ Chu.
+Khương lão tông chủ Ngọc Khuê tông? Chính là vị ở Đồng Diệp Châu, lại nổi danh tại Bắc Câu Lô Châu, vị đại kiếm tiên cuối cùng gần như một mình bảo vệ Thần Cương phong?
 
-Chu Liễm mỉm cười nói: "Chu lão ca làm thứ tịch cung phụng, rất có thể phục chúng. Ai không phục, chính là cùng ta vấn quyền, vấn quyền ta nhận thua, nhưng mà còn có thể kiên trì ý kiến của mình, trừ Chu lão ca, ai làm thứ tịch ta đều không phục."
+Mí mắt Trần Linh Quân giật giật. Hắn lập tức cẩn thận nhớ lại mấy lần Chu Phì huynh đệ đến làm khách, mình có lời nào thất lễ, việc nào mạo phạm hay không.
 
-Lô Bạch Tượng phụ họa nói: "Khương lão tông chủ chung quy công việc bận rộn, đảm nhiệm thứ tịch cung phụng của Lạc Phách sơn chúng ta, tuy nói rất là nhân tài không được trọng dụng, nhưng thật sự là chuyện không có cách nào."
+Hạ Bì và Phái Tương càng tái mặt.
 
-Khương Thượng Chân ai oán không thôi, bất đắc dĩ nói: "Ta không bận chút nào. Ngọc Khuê Tông, Chân Cảnh tông, ta đều không phải tông chủ."
+Khương Thượng Chân, tông chủ tiền nhiệm Ngọc Khuê tông!
 
-Ngụy Tiện hai tay vẫn luôn ôm ngực ngủ gật, cuối cùng bổ sung một câu: "Ta là người thô kệch, nói chuyện trực tiếp, Chu Phì ngươi vừa nhìn liền đoán được một khối Phi Thăng cảnh, sau này bế quan không thiếu, thủ tịch cung phụng là nơi mặt một sơn môn, càng cần thỉnh thoảng lẻn xuống núi, đi đánh đánh giết giết, ở Lạc Phách sơn không tiện làm lỡ Chu lão ca tu hành."
+Người đứng đầu Đồng Diệp Châu, ngăn cơn sóng dữ!
 
-Mễ Dụ nghe thấy mà run sợ trong lòng, trong tổ sư đường, chắc chắn hắn rất hy vọng Khương Thượng Chân đến làm thủ tịch cung phụng. Cho hắn một gia phả cung phụng là được, đừng nói thủ tịch, thứ tịch cũng không cần.
+Chu Mễ Lạp há miệng, vội quay đầu nhìn Khương Thượng Chân bằng ánh mắt tán thưởng chân thành nhất. Vị cung phụng dùng tên giả Chu Phì này rất hào phóng, chỉ là trông chẳng già chút nào.
 
-Tào Tình Lãng hơi kinh ngạc, nhưng vẫn đưa ra ý kiến của mình, "Ta cảm thấy Khương lão tông chủ đảm nhiệm thủ tịch cung phụng, tương đối hợp lý. Lại để Mễ kiếm tiên đảm nhiệm thứ tịch cung phụng, nhưng chúng ta có thể tạm thời giấu diếm nhân tuyển thủ tịch, thứ tịch hai cung phụng đối ngoại."
+Ra tay hào phóng, thật xuất sắc[?], Khương Thượng Chân quả không hổ là người họ Chu.
 
-Khương Thượng Chân thiếu chút nữa lệ nóng lưng tròng, cuối cùng có người bênh vực lẽ phải, quả nhiên vẫn phải dựa vào dòng nước trong này của Lạc Phách sơn, môn phong đảm đương Tào Tình Lãng!
+Chu Liễm mỉm cười:
 
-Trần Bình An nhịn cười, quay đầu nhìn phía trường mệnh, "Khác nhau rất lớn đó, chưởng luật nói như thế nào?"
+- Chu lão ca làm thứ tịch cung phụng, nhất định có thể phục chúng. Ai không phục thì cứ hỏi quyền ta. Hỏi quyền, ta nhận thua, nhưng ý kiến vẫn giữ nguyên. Ngoài Chu lão ca, ai làm thứ tịch ta cũng không phục.
 
-Đạo hữu Trường Mệnh đứng dậy nói: "Sơn chủ nhất ngôn quyết chi, Trường Mệnh chỉ phụ trách bổ sung gia phả thủ tịch, cột ghế thứ tịch trống không."
+Lô Bạch Tượng phụ họa:
 
-Trường mệnh đi về phía thư án vẫn chưa thu hồi, một lần nữa lấy ra gia phả của Soạn Sắc phong tổ sư đường, mở ra, vừa vặn lật đến thủ tịch cung phụng thiên, hai trang trống không.
+- Khương lão tông chủ dù sao cũng bận trăm công nghìn việc. Làm thứ tịch cung phụng núi Lạc Phách tuy có phần nhân tài không được trọng dụng, nhưng thật chẳng còn cách nào.
 
-Thôi Đông Sơn hai tay áo trắng như tuyết buông thõng trên tay cầm ghế dựa, sau khi châm ngòi thổi gió, liền hạ quyết tâm bàng quan.
+Khương Thượng Chân ai oán, bất đắc dĩ nói:
 
-Một tên thối không biết xấu hổ quyết tâm muốn làm thủ tịch, một tên sợ đến mức kiếm tâm bất ổn đánh chết thủ tịch.
+- Ta chẳng bận chút nào. Ngọc Khuê tông hay Chân Cảnh tông, ta đều không còn là tông chủ.
 
-Loại tình hình này, quả nhiên chỉ có tổ sư đường nhà mình mới có thể có.
+Ngụy Tiện vẫn khoanh tay trước ngực ngủ gật, cuối cùng bồi thêm:
 
-Còn về phần Khương Thượng Chân có oán trách hắn không phúc hận hay không, con mẹ nó đây là nghị sự của tổ sư đường, có quan hệ nửa đồng tiền với Thôi Đông Sơn ta sao?
+- Ta là người thô lỗ, có gì nói thẳng. Chu Phì, vừa nhìn đã biết ngươi là hạt giống Phi Thăng cảnh, sau này phải bế quan không ít. Thủ tịch cung phụng là thể diện của một sơn môn, thường phải lẻn xuống núi đánh đánh giết giết. Núi Lạc Phách không tiện làm lỡ việc tu hành của Chu lão ca.
 
-Trần Bình An đột nhiên cười đứng lên, ôm quyền hướng Khương Thượng Chân, "Chúc mừng Chu thủ tịch, về sau làm phiền rồi."
+Mễ Dụ nghe mà kinh hồn bạt vía. Trong tổ sư đường, chắc chắn hắn là người mong Khương Thượng Chân làm thủ tịch nhất. Cho hắn một chỗ cung phụng ghi trong gia phả là đủ, đừng nói thủ tịch, thứ tịch hắn cũng chẳng cần.
 
-Trong tổ sư đường, ngoại trừ Khương Thượng Chân, gần như đồng thời đều đứng lên, ôm quyền thi lễ với Khương Thượng Chân, chúc mừng liên tục.
+Tào Tình Lãng hơi ngạc nhiên, nhưng vẫn nói ý kiến của mình:
 
-Mễ Dụ được người ta mở miệng gọi là kiếm tiên đại kiếm tiên càng chân thành hơn.
+- Ta thấy Khương lão tông chủ làm thủ tịch cung phụng hợp lý hơn. Để Mễ kiếm tiên làm thứ tịch. Chúng ta có thể tạm giấu thân phận hai vị với bên ngoài.
 
-Khương Thượng Chân run run tay áo, chỉnh vạt áo, ôm quyền hoàn lễ, cười vang nói: "Nhi vì hậu ái, nhận thì ngại, đức không xứng vị, nhận thì ngại đấy."
+Khương Thượng Chân suýt rơi nước mắt. Cuối cùng cũng có người bênh vực lẽ phải! Quả nhiên vẫn phải trông vào dòng nước trong của núi Lạc Phách, Tào Tình Lãng, người giữ gìn môn phong!
 
-Thấy sơn chủ mỉm cười, Khương Thượng Chân lập tức thay đổi ý tứ: "Nếu mọi người đã mong, không ai dị nghị, ta đành dời ghế ngồi."
+Trần Bình An nhịn cười, quay sang Trường Mệnh:
 
-Khương Thượng Chân đứng dậy cầm lấy ghế dựa, lon ton chuyển ghế đến vị trí phía sau Vi Văn Long, cùng lúc đó, Thôi Đông Sơn, Bùi Tiền, Tào Tình Lãng tất cả mọi người ở bên trong đều cười cùng nhau dịch chuyển vị trí.
+- Ý kiến khác nhau nhiều quá. Chưởng luật thấy sao?
 
-Một vị trí thủ tịch cung phụng trong Tổ Sư Đường, vị trí ghế ngồi tự nhiên cực kỳ gần phía trước.
+Đạo hữu Trường Mệnh đứng dậy:
 
-Khương Thượng Chân đặt mông ngồi trên ghế, xoay người cười nói: "Thôi lão đệ, hai chúng ta coi như hàng xóm rồi."
+- Sơn chủ một lời quyết định. Trường Mệnh chỉ phụ trách điền tên vào hai trang thủ tịch, thứ tịch đang để trống trong gia phả.
 
-Thôi Đông Sơn xòe bàn tay, Khương Thượng Chân cười nhẹ nhàng vỗ tay.
+Nàng đi tới chiếc bàn vẫn chưa dọn đi, lấy gia phả tổ sư đường Tễ Sắc phong ra, mở đúng phần thủ tịch cung phụng, hai trang còn trống.
 
-Thôi Đông Sơn nắm chặt bàn tay Khương Thượng Chân, nhẹ giọng hỏi: " lì xì? Không lấy một viên trong tay ai, có băn khoăn không?"
+Hai tay áo Thôi Đông Sơn rủ trên tay vịn ghế. Châm ngòi thổi gió xong, hắn đã quyết định đứng ngoài xem.
 
-Khương Thượng Chân nói: "Mỗi người hai phần, đã sớm chuẩn bị xong."
+Một kẻ mặt dày, quyết tâm muốn làm thủ tịch. Một kẻ sợ đến kiếm tâm bất ổn, đánh chết cũng không chịu làm.
 
-Bùi Tiền day day trán.
+Cảnh tượng ấy quả nhiên chỉ tổ sư đường nhà mình mới có.
 
-Trần Bình An đứng dậy nói: "Đông Sơn, mở ra một bức họa cuộn tròn sơn thủy phía tây toàn bộ trấn nhỏ."
+Còn Khương Thượng Chân có oán trách hắn không phúc hậu hay không, con mẹ nó, đây là nghị sự tổ sư đường, liên quan nửa đồng tiền gì đến Thôi Đông Sơn ta?
 
-Thôi Đông Sơn búng tay một cái, trong tổ sư đường hiện ra một bức phong thủy đồ dãy núi phập phồng, mây mù bốc lên, linh khí lưu chuyển, mạch lạc rõ ràng.
+Trần Bình An bỗng cười đứng lên, ôm quyền với Khương Thượng Chân:
 
-Thôi Đông Sơn đứng lên, đi đến bên cạnh bức họa cuộn tròn, vươn một ngón tay, vẽ một vòng tròn nhỏ, bắt đầu vẽ một vòng tròn núi sông, chậm rãi nói: "Ở trong Phi Vân sơn chỗ sơn quân Ngụy Bách, tổng cộng sáu mươi hai đỉnh núi, Long Tuyền Kiếm Tông chiếm cứ Thần Tú sơn, Thiêu Đăng sơn cùng Hoành Sóc phong. Ngoài ra Bảo Lục sơn, Thải Vân phong và Tiên Thảo sơn xung quanh, thật ra đều là đỉnh núi phiên thuộc Lạc Phách sơn, chỉ là cho Long Tuyền Kiếm Tông thuê ba trăm năm. Long Tuyền Kiếm Tông từ nay về sau lại mua bốn đỉnh núi, trên đại thể là quay chung quanh tổ sơn, sau khi Nguyễn Cung mang tổ sư đường dời đến địa giới núi non cũ phía bắc vùng kinh kỳ, nếu không ra ngoài dự kiến, lấy tính tình Nguyễn Cung, sẽ mang bốn đỉnh núi này thuê, thậm chí có khả năng nhất định, lựa chọn trực tiếp bán cho Lạc Phách sơn chúng ta. Làm hồi lễ năm đó Lạc Phách sơn thuê ba núi."
+- Chúc mừng Chu thủ tịch. Sau này làm phiền rồi.
 
-Thôi Đông Sơn bắt đầu chỉ trỏ, "Tiên sinh mua ngọn núi xám xịt phương bắc Lạc Phách Sơn, chia đôi Ngưu Giác Sơn với Ngụy Sơn Quân nửa phần, Thanh Phong thành Hứa thị dời ra Chu Sa Sơn, tạm thời cho Ngao Ngư, Úy Hà Phong, ở Bái Kiếm Đài cực tây nhất, cùng với Chân Châu Sơn ở cực đông, hơn nữa Trần Linh đều dắt dây bắc cầu mua được Hoàng Hồ Sơn, ở trong lúc tiên sinh đi xa, ở dưới sự vận tác của Chu Liễm, Lạc Phách Sơn chúng ta lại lục tục mua vào núi lửa thơm giá thấp, Viễn Mạc Phong, chiếu đọc cương vị."
+Trong tổ sư đường, trừ Khương Thượng Chân, gần như tất cả đồng thời đứng lên, ôm quyền thi lễ, chúc mừng không ngớt.
 
-Thôi Đông Sơn mỗi lần "chỉ điểm", chân núi thủy vận to nhỏ sẽ lần lượt hiển hóa.
+Mễ Dụ, người vẫn được gọi là kiếm tiên, đại kiếm tiên, lại càng chân thành.
 
-Thôi Đông Sơn trầm giọng nói: "Trừ Long Tuyền Kiếm Tông, Long Tích sơn có Trảm Long Nhai kia, Phong Tuyết miếu cùng Chân Võ sơn khẳng định sẽ không từ bỏ, chúng ta cũng không nghĩ nhiều. Về phần đám tiên sư, gia phả tổ sư đường tu hành ở trên Y Đái phong, thật ra ở Mộng Khuyết quốc, là hàng xóm với Vân Hà sơn, người trước ở Bảo Bình châu thuộc loại thế lực tiên gia nhị lưu, hơn nữa tương đối đội sổ. Chỉ là quan hệ không tệ với Lạc Phách sơn chúng ta, cho nên cũng không cần nghĩ nhiều. Nhưng mà hơn mười thế lực tiên gia còn lại, không có tình hương khói gì, chúng ta cũng không bắt nạt bọn họ..."
+Khương Thượng Chân giũ tay áo, sửa vạt áo, ôm quyền đáp lễ, cười lớn:
 
-Nói tới đây, Thôi Đông Sơn nhìn về phía Khương Thượng Chân.
+- Các vị quá ưu ái, nhận thì hổ thẹn, đức chẳng xứng ngôi, thật hổ thẹn.
 
-Khương Thượng Chân mỉm cười nói: "Mua mua mua, bán bán, song phương ngươi tình ta nguyện, không phải sẽ có tình hương khói sao?"
+Thấy sơn chủ mỉm cười, hắn lập tức đổi giọng:
 
-Vi Văn Long nói: "Trên sổ sách của Tuyền phủ thực ra có chút lợi nhuận."
+- Nếu mọi người đã mong, không ai dị nghị, vậy ta đành chuyển ghế.
 
-Trần Bình An rốt cuộc xen vào, cười hỏi: "Như thế nào mà hơi có lợi nhuận?"
+Khương Thượng Chân cầm ghế, lon ton chuyển tới sau Vi Văn Long. Cùng lúc, Thôi Đông Sơn, Bùi Tiền, Tào Tình Lãng cùng những người khác đều cười, nhích chỗ theo.
 
-Vi Văn Long lập tức đứng lên, báo một khoản nợ.
+Thủ tịch cung phụng có vị trí rất cao trong tổ sư đường, ghế tất nhiên cũng xếp ở phía trước.
 
-Phi Ma Tông, Xuân Lộ Phố, Thải Tước phủ, Vân Thượng Thành một tuyến thương mại, lại thêm Phi Ma Tông mới mở ra, Phù Bình Kiếm Hồ, Long Cung Động Thiên lộ tuyến thương mậu thứ hai, còn phải thêm một khoản thu nhập lớn với Hồng Chúc trấn Tam Giang, Đổng Thủy Tỉnh, Lão Long thành Phạm gia, Tôn Gia Thụ. Ngoài ra, còn có bến đò Ngưu Giác Sơn, thu nhập của Bao Phục Trai, cùng với bình cảnh thượng đẳng Liên Ngẫu Phúc Địa.
+Khương Thượng Chân ngồi phịch xuống, quay đầu cười:
 
-Cho nên cái gọi là " Lược Hữu Thuẫn" của Vi Thuế Phòng là do Lạc Phách Sơn trả hết một khoản nợ lớn không nói, trên sổ sách còn có tiền mặt là ba ngàn sáu trăm đồng Cốc Vũ.
+- Thôi lão đệ, hai ta coi như hàng xóm rồi.
 
-Mấu chốt là ở ngoài, trong phòng thu chi Tuyền phủ còn có sáu trăm đồng tiền Kim Tinh.
+Thôi Đông Sơn xòe tay. Khương Thượng Chân mỉm cười, nhẹ vỗ vào một cái.
 
-Mà tiền lời của một tòa Ngẫu tiên phúc địa cùng ba con đường thương mại, cuồn cuộn không ngừng.
+Thôi Đông Sơn nắm tay hắn, khẽ hỏi:
 
-Trần Bình An nghĩ nghĩ, đứng dậy đi đến bên cạnh bức hoạ cuộn tròn, "Tổng cộng sáu mươi hai đỉnh núi, chúng ta tranh thủ trong vòng trăm năm, thâu tóm ít nhất một nửa. Đơn giản mà nói, chính là trừ Phi Vân sơn chỗ Ngụy Sơn Quân, Long Tuyền Kiếm Tông, Phong Tuyết miếu cùng Chân Vũ sơn chiếm cứ Long Tích sơn, Y Đái phong của Nguyễn Sơn, ngoài ra, toàn bộ ngọn núi bị hơn mười tiên gia chiếm cứ đều có thể đàm phán, đều có thể thương lượng. Nhưng mà nhớ lấy, nếu là thương lượng, thì thương lượng thật tốt, ép mua ép bán thì thôi, dù sao họ hàng xa không bằng láng giềng gần. Có thể liên miên thành một mảnh là tốt nhất, không được, thì ở Bảo Bình châu tìm kiếm mấy khối thuộc hạ phi địa."
+- Lì xì đâu? Không bỏ ra một khoản, trong lòng có thấy ngại không?
 
-Trần Bình An nhìn chằm chằm bức hoạ cuộn tròn, tự mình chậm rãi nói: "Bảo Lục sơn, Thải Vân phong và Tiên Thảo sơn, không nói đến nữa. Lạc Phách sơn là vị trí tổ sơn, Ngao Ngư Bối đã cho Lưu đảo chủ thuê, Chân Châu sơn thật sự quá nhỏ, Ngưu Giác sơn là cửa ra tiên gia, dưới Hốt đã mở thủy phủ ở đáy Hoàng Hồ sơn, Long vương lâu của Linh Quân và Noãn thụ, cũng ở Hoàng Hồ sơn bên kia luyện hóa thành sơn thủy đại trận. Như vậy đỉnh núi bây giờ bỏ trống, còn có Hôi Mông sơn, Chu Sa sơn, Úy Hà phong, Bái Kiếm đài, Hương Hỏa sơn, Viễn Mạc phong, chiếu đọc cương vị. Trong vòng mười năm, nghi thức khai phong sẽ không đi làm, bảy đỉnh núi, các ngươi bây giờ là có thể chọn lựa."
+Khương Thượng Chân đáp:
 
-Hạ Bì đứng dậy run giọng nói: "Sơn chủ, ta đã dọn đi Liên Ngẫu phúc địa, ở bên kia chiếm cứ một dòng sông, lẽ ra nên nhường ra Hoàng Hồ Sơn, Thủy Phủ đưa cho... Vân Tử được rồi."
+- Mỗi người hai phần, chuẩn bị từ lâu rồi.
 
-Trần Bình An ngẩng đầu, cười nhìn phía dưới mông ngựa, lắc đầu nói: "Không cần, tiên gia cơ duyên của ngươi ở núi Hoàng Hồ kia, về công về tư, ngươi cũng không thể nhường ra khỏi núi Hoàng Hồ."
+Bùi Tiền day trán.
 
-Nguyễn Cung còn muốn nói chuyện, Trần Bình An khoát tay, "Cứ yên tâm, để lại thủy phủ."
+Trần Bình An đứng dậy:
 
-Nguyễn Cung không dám nói nữa, vội vàng hành lễ vạn phúc, "Tạ ơn sơn chủ."
+- Đông Sơn, mở bức địa đồ sơn thủy toàn bộ vùng núi phía tây trấn nhỏ.
 
-Khương Thượng Chân cảm khái vạn phần, còn nói không phải Nhất Ngôn Đường? Nếu như ở tổ sư đường Thần Cương Phong kia, có bao nhiêu người nhổ nước bọt vào người mình, nện ghế?
+Thôi Đông Sơn búng tay. Trong tổ sư đường hiện ra một bức địa đồ, núi non trùng điệp, mây mù bốc lên, linh khí lưu chuyển, mạch lạc rõ ràng.
 
-Trần Bình An nhẹ giọng cười nói: "Khặc khặc khặc khặc khặc, không cần câu nệ như thế, tổ sư đường nghị sự, ngươi là một phần tử, là có ghế dựa, ở nơi này, đạo lý lớn nhất, ai dám ra khỏi tổ sư đường gây khó dễ cho ngươi, ngươi cứ việc tìm ta, ta tự mình giúp ngươi phân xử."
+Hắn đứng dậy đến bên địa đồ, vươn ngón tay vẽ một vòng nhỏ, rồi bắt đầu khoanh từng vùng núi sông, chậm rãi nói:
 
-Thôi Đông Sơn gật đầu nói: "Đúng vậy đúng vậy."
+- Tính cả Phi Vân sơn của sơn quân Ngụy Bách, tổng cộng có sáu mươi hai đỉnh núi. Long Tuyền Kiếm tông chiếm Thần Tú sơn, Thiêu Đăng sơn và Hoành Sóc phong. Ngoài ra, Bảo Lục sơn, Thải Vân phong, Tiên Thảo sơn gần đó thật ra đều thuộc núi Lạc Phách, chỉ cho Long Tuyền Kiếm tông thuê ba trăm năm.
 
-Trần Bình An tức giận cười nói: "Ta nói chính là ngươi, về sau đừng có việc không có việc gì thì hù dọa chút."
+- Về sau, Long Tuyền Kiếm tông lại mua bốn ngọn, đại thể vây quanh tổ sơn. Đợi Nguyễn Cung dời tổ sư đường tới vùng núi cũ phía bắc kinh kỳ, nếu không có gì bất ngờ, với tính tình của ông ấy, bốn ngọn này sẽ cho chúng ta thuê, thậm chí rất có thể bán thẳng cho núi Lạc Phách, coi như đáp lễ việc năm xưa chúng ta cho thuê ba núi.
 
-Khóe mắt Thôi Đông Sơn liếc nhìn dưới mông mông lung lung, Nguyễn Cung hạ theo bản năng nhìn về phía sơn chủ, vừa thu hồi tầm mắt nhìn về phía Trần Bình An bức họa cuộn tròn sơn thủy, thì đành phải lại nhìn về phía Thôi Đông Sơn, Thôi Đông Sơn đành phải giơ lên hai tay áo.
+Thôi Đông Sơn bắt đầu chỉ từng nơi:
 
-Tùy Hữu Biên vẫn luôn trầm mặc nói: "Ta muốn tòa tới bái kiếm đài làm nơi tu hành."
+- Tiên sinh mua Hôi Mông sơn phía bắc núi Lạc Phách; chia đôi Ngưu Giác sơn với Ngụy sơn quân; mua Chu Sa sơn sau khi Hứa thị Thanh Phong thành dời đi; còn có Ngao Ngư Bối tạm cho thuê, Úy Hà phong, Bái Kiếm đài ở cực tây, Chân Châu sơn ở cực đông, cùng Hoàng Hồ sơn do Trần Linh Quân đứng ra dắt mối mua được. Trong lúc tiên sinh đi xa, nhờ Chu Liễm thu xếp, núi Lạc Phách lại lần lượt mua rẻ Hương Hỏa sơn, Viễn Mạc phong và Chiếu Độc cương[?].
 
-Trần Bình An lắc đầu nói: "Không được."
+Mỗi lần hắn “chỉ điểm”, sơn căn thủy vận lớn nhỏ đều lần lượt hiện ra.
 
-Tùy Hữu Biên nhíu mày hỏi: "Vì sao?"
+Thôi Đông Sơn trầm giọng:
 
-Trần Bình An tùy tiện tìm lý do, "Tông môn nơi khác, Kim Đan khai phong, Lạc Phách sơn chúng ta phải là Nguyên Anh."
+- Trừ Long Tuyền Kiếm tông, Long Tích sơn có Trảm Long đài, Phong Tuyết miếu và Chân Vũ sơn chắc chắn không buông. Chúng ta cũng không cần nghĩ tới. Còn gia phả tổ sư đường của nhóm tiên sư tu hành trên Y Đái phong thật ra ở Mộng Lương quốc[?], là hàng xóm Vân Hà sơn. Họ thuộc hàng tiên gia nhị lưu tại Bảo Bình Châu, lại khá gần cuối bảng. Nhưng quan hệ với chúng ta không tệ, nên cũng không cần nghĩ tới. Hơn mười thế lực còn lại thì chẳng có tình hương khói gì, có điều chúng ta cũng không bắt nạt họ...
 
-Bái kiếm đài, trong lòng Trần Bình An là có người chọn, Thôi Sàm lĩnh hàm, phôi thai chín vị kiếm tiên, đều ở lại bên kia.
+Nói đến đây, hắn nhìn Khương Thượng Chân.
+
+Khương Thượng Chân mỉm cười:
+
+- Mua mua mua, bán bán bán, đôi bên ngươi tình ta nguyện, chẳng phải sẽ có tình hương khói sao?
+
+Vi Văn Long nói:
+
+- Trên sổ sách Tuyền phủ thật ra có chút dư dả.
+
+Cuối cùng Trần Bình An cũng chen lời, cười hỏi:
+
+- “Có chút dư dả” là thế nào?
+
+Vi Văn Long lập tức đứng dậy báo sổ.
+
+Một tuyến buôn bán nối Phi Ma tông, phố Xuân Lộ, Thải Tước phủ và Vân Thượng thành. Tuyến thứ hai mới mở nối Phi Ma tông, Phù Bình Kiếm hồ và Long Cung động thiên. Còn phải cộng khoản thu lớn từ ba sông trấn Hồng Chúc, Đổng Thủy Tỉnh, Phạm gia Lão Long thành, Tôn Gia Thụ. Ngoài ra còn có bến đò Ngưu Giác sơn, lợi tức Bao Phục trai cùng Liên Ngẫu phúc địa ở bình cảnh thượng đẳng.
+
+Bởi vậy, cái gọi là “có chút dư dả” của Vi trướng phòng, chính là núi Lạc Phách không những đã trả hết khoản nợ lớn, mà trên sổ còn có ba nghìn sáu trăm đồng tiền cốc vũ.
+
+Mấu chốt là, ngoài số ấy, phòng thu chi Tuyền phủ vẫn giữ sáu trăm đồng tiền kim tinh.
+
+Lợi tức từ Liên Ngẫu phúc địa và ba tuyến buôn bán vẫn cuồn cuộn chảy về, không hề đứt đoạn.
+
+Trần Bình An nghĩ một lát, đứng dậy đến bên địa đồ:
+
+- Tổng cộng sáu mươi hai ngọn, chúng ta cố gắng trong trăm năm mua được ít nhất một nửa. Nói đơn giản, trừ Phi Vân sơn của Ngụy sơn quân, địa bàn Long Tuyền Kiếm tông, Long Tích sơn do Phong Tuyết miếu và Chân Vũ sơn chiếm, cùng Y Đái phong của Nguyễn sơn[?], những ngọn còn lại trong tay hơn mười tiên gia đều có thể bàn bạc, thương lượng.
+
+- Nhưng phải nhớ, đã là thương lượng thì tử tế mà thương lượng. Không được ép mua ép bán, dù sao họ hàng xa không bằng láng giềng gần. Có thể nối liền thành một vùng là tốt nhất. Không được thì tìm mấy mảnh đất riêng thuộc chúng ta ở những nơi khác trong Bảo Bình Châu.
+
+Hắn nhìn địa đồ, chậm rãi nói tiếp:
+
+- Bảo Lục sơn, Thải Vân phong, Tiên Thảo sơn tạm không nhắc. Lạc Phách sơn là tổ sơn, Ngao Ngư Bối cho Lưu đảo chủ thuê, Chân Châu sơn quá nhỏ. Ngưu Giác sơn là bến đò tiên gia. Hạ Bì mở thủy phủ dưới đáy Hoàng Hồ sơn; Long Vương lâu của Linh Quân và Noãn Thụ cũng được luyện hóa thành đại trận sơn thủy ở đó.
+
+- Vậy những ngọn đang trống còn có Hôi Mông sơn, Chu Sa sơn, Úy Hà phong, Bái Kiếm đài, Hương Hỏa sơn, Viễn Mạc phong, Chiếu Độc cương. Trong mười năm chưa cần làm nghi thức khai phong. Bảy nơi này, bây giờ các vị đã có thể chọn.
+
+Hạ Bì đứng lên, giọng run run:
+
+- Sơn chủ, ta đã dời vào Liên Ngẫu phúc địa, chiếm cứ một dòng sông bên ấy. Theo lý nên nhường Hoàng Hồ sơn ra, thủy phủ cứ giao cho... Vân Tử cũng được.
+
+Trần Bình An ngẩng đầu nhìn nàng, cười lắc đầu:
+
+- Không cần. Cơ duyên tiên gia của ngươi ở chính Hoàng Hồ sơn. Về công hay tư, ngươi cũng không thể nhường nơi ấy ra.
+
+Hạ Bì còn định nói, hắn đã khoát tay:
+
+- Cứ yên tâm giữ thủy phủ.
+
+Nàng không dám nói thêm, vội hành lễ vạn phúc:
+
+- Đa tạ sơn chủ.
+
+Khương Thượng Chân cảm khái vô cùng. Còn bảo không phải nhất ngôn đường? Nếu ở tổ sư đường Thần Cương phong, đã có bao nhiêu người nhổ nước bọt vào mình, đập ghế rồi?
+
+Trần Bình An cười dịu giọng:
+
+- Hạ Bì, không cần câu nệ như vậy. Ngươi là một thành viên dự nghị sự, có ghế trong tổ sư đường. Ở đây, đạo lý là lớn nhất. Ai ra khỏi cửa rồi làm khó ngươi, cứ tới tìm ta. Ta sẽ tự phân xử giúp ngươi.
+
+Thôi Đông Sơn gật đầu:
+
+- Đúng vậy, đúng vậy.
+
+Trần Bình An tức cười:
+
+- Ta đang nói ngươi đấy. Sau này đừng rảnh là lại dọa nàng.
+
+Thôi Đông Sơn liếc Hạ Bì bằng khóe mắt. Nàng vô thức nhìn sơn chủ, nhưng Trần Bình An đã quay lại với địa đồ, đành nhìn sang Thôi Đông Sơn. Hắn chỉ còn cách giơ cả hai tay áo lên.
+
+Tùy Hữu Biên vẫn im lặng từ đầu tới giờ bỗng nói:
+
+- Ta muốn lấy Bái Kiếm đài làm nơi tu hành.
+
+Trần Bình An lắc đầu:
+
+- Không được.
+
+Tùy Hữu Biên nhíu mày:
+
+- Vì sao?
+
+Hắn thuận miệng tìm một lý do:
+
+- Tông môn nơi khác Kim Đan được khai phong, núi Lạc Phách chúng ta phải Nguyên Anh.
+
+Với Bái Kiếm đài, trong lòng Trần Bình An đã có người. Thôi Ngôi dẫn đầu chín hạt giống kiếm tiên, đều sẽ ở đó.
 
 Tùy Hữu Biên không phải kiếm tu Kiếm Khí Trường Thành, không thích hợp.
 
-Tùy Hữu Biên cười cười.
+Nàng cười cười.
 
-Trần Bình An biết Tùy Hữu Biên vì sao như thế, cô phá vỡ bình cảnh Kim Đan, thật ra không khó. Nếu thực muốn chen thân Nguyên Anh, năm đó Phi Thăng đài, cô có thể làm được. Chỉ là không biết vì sao, Tùy Hữu Biên cố ý đình trệ cảnh giới.
+Trần Bình An hiểu nàng cười vì sao. Với nàng, phá bình cảnh Kim Đan thật ra không khó. Nếu muốn bước vào Nguyên Anh, ngay từ hồi ở Phi Thăng đài năm đó nàng đã làm được. Chỉ không biết tại sao Tùy Hữu Biên cố ý dừng cảnh giới lại.
 
-Trần Bình An bồi thêm một câu, "Ngươi trước đừng sốt ruột hạ quyết định."
+Hắn nói thêm:
 
-Trần Bình An phất tay áo, thu hồi bức họa quyển kia, lui về phía sau vài bước, đứng ở ghế dựa bên kia, một tay đặt ở trên lưng ghế, nói: "Lạc Phách sơn sở dĩ tiếp tục giấu dốt, nguyên nhân có ba cái, thứ nhất, ta làm Ẩn Quan Kiếm Khí Trường Thành mười mấy năm, kẻ thù trốn tránh tránh tránh có không ít, không nhất định tất cả đều là Yêu tộc. Thứ hai, ta năm xưa có hai ân oán cá nhân, chuyện bản mạng từ, cùng vương triều Đại Ly Long Diêu đốc tạo, cha mẹ Mã Khổ Huyền ngõ Hạnh Hoa..., Có chút tử thù, liên lụy rất xa, nói không chừng Bắc Câu Lô Châu đều có người tham dự trong đó. Tiếp đó chính là năm đó Hứa thị Thanh Phong thành Hứa thị liên thủ Chính Dương sơn, ta cùng Lưu Tiện Dương đều thiếu chút nữa bị đánh chết. Thứ ba, ta làm đệ tử quan môn Văn Thánh nhất mạch, thân phận rất nhanh sẽ tra ra manh mối, đến lúc đó lợi hại đều có, hùng hổ đại thế, đến lúc đó rất nhiều phiền toái, chỉ dựa vào phi kiếm cùng nắm đấm, là vô dụng, ở chỗ này, ta trước tiên đánh với các ngươi, chư vị đều chuẩn bị sẵn sàng. Đương nhiên, có ta ở đây, đối phương cũng không phải dễ dàng có thể đạt được."
+- Ngươi đừng vội quyết định.
 
-"Chỉ là có lúc cần các vị xuất lực, ta và các ngươi sẽ không khách khí là được."
+Trần Bình An phất tay áo thu địa đồ, lùi mấy bước tới cạnh ghế, đặt một tay lên lưng ghế:
 
-Trần Bình An một tay chắp sau lưng, một tay vỗ nhẹ lưng ghế, "Cho nên trước đó, ta phải giải quyết dứt khoát, xử lý xong việc nhà gần đây trong tay, Đại Ly Tống thị, Chính Dương sơn, Thanh Phong thành, chủ yếu chỉ ba cái này. Ừm, còn phải thêm một Xuân Lộ Phố tương đối xử lý tương đối tốt. Cho nên sắp tới ta sẽ tự mình đi Bắc Câu Lô Châu một chuyến."
+- Núi Lạc Phách tiếp tục giấu thực lực, có ba nguyên nhân. Thứ nhất, ta làm Ẩn Quan ở Kiếm Khí Trường Thành hơn mười năm, kết thù không ít, mà kẻ thù chưa chắc đều là Yêu tộc.
 
-Trần Bình An nhìn phía Phái Tương, Hồ quốc chi chủ lập tức chủ động đứng lên.
+- Thứ hai, là hai mối ân oán riêng từ trước. Chuyện đồ sứ bản mạng dính líu đến đốc tạo lò rồng của vương triều Đại Ly, cha mẹ Mã Khổ Huyền ở ngõ Hạnh Hoa... Có những mối tử thù liên quan rất xa, nói không chừng ở Bắc Câu Lô Châu cũng có người tham dự. Rồi chuyện Hứa thị Thanh Phong thành liên thủ Chính Dương sơn, năm đó ta và Lưu Tiện Dương đều suýt bị đánh chết.
 
-Trần Bình An cười cười, "Phái Tương ngươi an tâm ở lại Liên Ngẫu phúc địa, xử lý thích đáng sự vụ Hồ quốc, trời không sập xuống được. Ngươi đã thành tổ sư đường Lạc Phách sơn chúng ta cung phụng, người một nhà không nói hai lời, cùng chút nhân quả đó của Thanh Phong thành Hứa thị, ta tự sẽ giúp ngươi chặt đứt, không lưu lại nửa điểm tai hoạ ngầm. Nhưng mà trước đó đã nói, không cần cố ý vì nịnh nọt tổ sư đường này, đi làm chút hành động có tổn hại ích lợi của Hồ quốc, hoàn toàn không cần thiết, Lạc Phách sơn chúng ta, không khí vẫn không quá giống với đỉnh núi bình thường, tương đối giảng đạo lý, ở chung nhiều năm như vậy, tin tưởng cung phụng Phái Tương hẳn là trong lòng có tính toán."
+- Thứ ba, thân phận quan môn đệ tử của Văn Thánh nhất mạch sẽ sớm lộ rõ. Đến lúc đó lợi hại đều có. Đại thế cuồn cuộn kéo tới, rất nhiều phiền phức không thể chỉ dùng phi kiếm và nắm tay mà giải quyết. Ta nói trước để các vị chuẩn bị. Đương nhiên, có ta ở đây, đối phương cũng chẳng dễ đạt được ý muốn.
+
+- Chỉ là khi cần các vị góp sức, ta sẽ không khách khí.
+
+Một tay hắn chắp sau lưng, tay kia vỗ nhẹ lưng ghế:
+
+- Cho nên trước đó, ta phải mau chóng xử lý dứt điểm những việc nhà đang có trong tay. Đại Ly Tống thị, Chính Dương sơn, Thanh Phong thành, chủ yếu ba nơi ấy. Ừm, còn phải thêm phố Xuân Lộ, bên đó dễ xử lý hơn. Sắp tới ta sẽ tự đi Bắc Câu Lô Châu một chuyến.
+
+Hắn nhìn Phái Tương. Chủ Hồ quốc lập tức đứng lên.
+
+Trần Bình An cười:
+
+- Phái Tương, ngươi cứ yên tâm ở Liên Ngẫu phúc địa, lo liệu việc Hồ quốc cho thỏa đáng, trời không sập được. Đã là cung phụng tổ sư đường núi Lạc Phách, người nhà không nói hai lời. Những nhân quả giữa ngươi với Hứa thị Thanh Phong thành, ta sẽ giúp chặt đứt, không để lại hậu họa.
+
+- Nhưng phải nói trước, không cần vì lấy lòng tổ sư đường mà cố ý làm tổn hại lợi ích Hồ quốc. Hoàn toàn không cần. Không khí núi Lạc Phách chúng ta khác sơn môn bình thường đôi chút, tương đối giảng đạo lý. Sống chung mấy năm rồi, tin rằng Phái cung phụng hẳn cũng hiểu trong lòng.
 
 Phái Tương lập tức hành lễ vạn phúc.
 
-Trần Bình An gật đầu thăm hỏi, sau đó tiếp tục nói: "Kế tiếp, chính là thương nghị chuyện Lạc Phách Sơn hạ tông, chọn địa chỉ Đồng Diệp Châu."
+Trần Bình An gật đầu đáp lại, tiếp tục:
 
-Trần Linh Quân trừng to mắt, cái gì? Hạ tông đều có sao? Vậy tông chủ đầu tiên của hạ tông, mình có chút ý tứ đương nhân bất nhượng, ho khan vài tiếng, vừa định đứng lên, Trần Bình An đã cười nói: "Thế nào, Linh Quân đại gia tính tự mình đi Đồng Diệp châu một chuyến? Có thể đại tài tiểu dụng hay không?"
+- Chuyện kế tiếp là lập hạ tông của núi Lạc Phách, chọn địa điểm ở Đồng Diệp Châu.
 
-Trần Linh Quân lập tức đặt mông về lại ghế, cười ha ha nói: "Không đi không đi, lão gia nói đùa rồi, cánh tay nhỏ chân nhỏ của ta, trọng trách ở Lạc Phách Sơn rất nặng."
+Trần Linh Quân tròn mắt. Cái gì? Đã có cả hạ tông rồi sao? Vậy chức tông chủ đầu tiên, mình cũng có chút đương nhân bất nhượng.
 
-Trần Bình An do dự một phen, vẫn gọn gàng dứt khoát nói: "Ta vốn tính để Tào Tình Lãng đảm nhiệm tông chủ đời đầu của hạ tông, nhưng lo lắng chuyện lựa chọn hạ tông, không đơn giản là Bảo Bình, Đồng Diệp và Bắc Câu Lô Tam Châu tình thế phức tạp, một khi hai thân phận của ta hiển lộ, sẽ có rất nhiều bất ngờ ngoài định mức, nhằm vào hạ tông."
+Hắn ho mấy tiếng, vừa định đứng lên, Trần Bình An đã cười:
 
-Thôi Đông Sơn cười nói: "Ta đến làm phó sơn trưởng của hạ tông được rồi, quá độ, quá độ một chút."
+- Sao nào, Linh Quân đại gia định đích thân đi Đồng Diệp Châu? Có phí tài quá không?
 
-Ra vẻ kinh ngạc ồ lên một tiếng, Thôi Đông Sơn nghiêng người về phía trước, vươn cổ, nhìn về phía Mễ Dụ kia, nói: "Giờ thì hay rồi, lại để lộ ra một cung phụng thủ tịch hạ tông, Mễ đại kiếm tiên? Ngươi nói có trùng hợp không?"
+Trần Linh Quân lập tức đặt mông trở lại ghế, cười ha hả:
 
-Mễ Dụ vừa mới thoải mái không bao lâu, lúc này lại như lâm đại địch, tội nghiệp nhìn về phía Trần Bình An, vẻ mặt đau khổ nói: "Ẩn Quan đại nhân, làm quan cái gì, ta thật sự không được. Cho dù ta không làm thủ tịch cung phụng gì, lại nhất định phải làm thủ tịch cung phụng, ta đều nhận!"
+- Không đi, không đi. Lão gia nói đùa rồi. Cánh tay nhỏ chân nhỏ như ta, trọng trách ở núi Lạc Phách còn nặng lắm.
 
-Bên Thải Tước phủ, không nói đến một cái Liễu Côi Bảo, còn có rất nhiều tiên tử gia phả ánh mắt cực nóng, đều khiến Mễ Dụ ưu sầu không thôi.
+Trần Bình An do dự một lát, cuối cùng nói thẳng:
 
-Trần Bình An cười nói: "Thủ tịch cung phụng hạ tông, có thể tạm định, lát nữa bàn lại sau. Dù sao chỉ cần ngươi chen thân tiên nhân, đều dễ nói."
+- Ta vốn định để Tào Tình Lãng làm tông chủ đầu tiên của hạ tông. Nhưng việc chọn nơi lập tông không đơn giản. Thế cục ba châu Bảo Bình, Đồng Diệp, Bắc Câu Lô phức tạp. Một khi hai thân phận của ta lộ ra, sẽ còn nhiều biến cố ngoài dự tính nhắm vào hạ tông.
 
-Mễ Dụ thở phào nhẹ nhõm, có thể kéo dài một ngày thì một ngày.
+Thôi Đông Sơn cười:
 
-Trần Bình An quay đầu nhìn phía Tùy Hữu Biên, dùng tiếng lòng nói: "Ở Vân Quật Phúc Địa, ta nhìn thấy tiên sinh của ngươi, hôm nay hắn dùng tên giả Nghê Tung, làm lão nạp sư chèo thuyền đưa đò ở Hoàng Hạc Ki. Rất sớm đã rời khỏi Ngẫu Hoa phúc địa, hôm nay là Ngọc Phác cảnh kiếm tu, còn có sự tích chém muỗi trên sông lưu truyền, lúc ngươi tu hành ở Ngọc Khuê Tông, thật ra hẳn là có nghe nói qua. Thành Kỵ Hạc mà chúng ta từng đi dạo qua, chính là một "tiên tích" mà tiên sinh ngươi "phi thăng" rời khỏi quê nhà để lại."
+- Để ta làm phó sơn trưởng hạ tông là được, quá độ một chút.
 
-Tùy Hữu Biên vẻ mặt phức tạp, nhẹ nhàng gật đầu, hai tay nắm chặt tay nắm ghế dựa.
+Hắn lại làm bộ kinh ngạc “ồ” một tiếng, nghiêng người, vươn cổ nhìn Mễ Dụ:
 
-Trần Bình An phất tay áo, xuất hiện một bức sơn hà vạn dặm phúc địa Lão Quân Sơn.
+- Hay rồi, vậy lại thừa ra ghế thủ tịch cung phụng hạ tông. Mễ đại kiếm tiên, ngươi nói có khéo không?
 
-Trần Bình An trước tiên đại khái nói rõ cho mọi người tình thế trên núi dưới núi Đồng Diệp châu hôm nay, Thái Bình sơn, Diêu thị Đại Tuyền xưng đế, liên minh lá đào, độ núi nhường núi, đỉnh Thiên Khuyết...
+Mễ Dụ mới thoải mái chưa bao lâu lại như gặp đại địch, nhìn Trần Bình An tội nghiệp, mặt mày khổ sở:
 
-Chủng Thu cảm khái nói: "Tuyển địa chỉ tại Đồng Diệp châu này, thật ra so với chọn Bảo Bình châu, càng thêm khó làm người, bởi vì một khi không cẩn thận, chúng ta sẽ kết thù với tu sĩ Bảo Bình châu cùng bắc Câu Lô châu. Hôm nay tu sĩ hai châu nam hạ thẩm thấu Đồng Diệp châu, thế như chẻ tre, rất dễ dàng xung đột ích lợi với bọn họ, nếu chỉ là cầu tài riêng của mình, nước giếng không phạm nước sông, còn dễ nói, nói không chừng còn có thể thuận thế kết minh, nhưng nếu là Lạc Phách sơn còn yêu cầu chữ lý, khó."
+- Ẩn Quan đại nhân, chuyện làm quan ta thật không được. Dù không làm thủ tịch cung phụng, lại phải làm thủ tịch cúng tiền[?], ta cũng nhận!
 
-Ngụy Tiện nheo mắt lại, nhìn về phía bức họa cuộn tròn sơn hà kia, "Khó? Ta thấy chưa hẳn, sau khi lựa chọn hạ tông, theo ý sơn chủ, khoái đao chặt đay rối, ví dụ như Bắc Câu Lô châu, lấy Quỳnh Lâm tông khai đao, Bảo Bình châu, lấy thành phạm Lão Long, họ lớn ngoài Tôn khai đao, chỉ cần đao đủ nhanh, người ngoài cho dù không trúng đao, nhưng chỉ cần không mù, nhìn thấy, đều sẽ cảm thấy đau."
+Bên Thải Tước phủ, chưa nói Liễu Côi Bảo, còn bao nhiêu tiên tử gia phả ánh mắt nóng rực, đều khiến hắn rầu rĩ không thôi.
 
-Thôi Đông Sơn mỉm cười gật đầu, nhưng tầm mắt vô tình hay cố ý, lại là nhìn về phía Tào Tình Lãng lâm vào trầm tư.
+Trần Bình An cười:
 
-Tào Tình Lãng trầm mặc một lát, "Thay vì ở một mặt mỗi bên chấp nhất một đám hỗn độn lý lẽ, không bằng nghe Ngụy Tiện, ở giữa thế lực hai châu, tìm hai người hoàn toàn không chiếm lý, như vậy chúng ta lại đến phân rõ phải trái, đã rất nhẹ nhàng khoan khoái, người ngoài nhìn thấy mũi nhọn của đao, quả thật sẽ theo đó phân rõ phải trái rất nhiều, ít nhất gặp được chúng ta, sẽ chủ động lựa chọn đi đường vòng, nhưng chúng ta như thế... Làm việc bá đạo, vẫn là không đủ, còn cần hợp tung liên hoành., Liên minh Đào Diệp? Chúng ta cũng biết, tiên sinh đã lấy ra quạt hương bồ vân thảo đường, Thiên Cơ phong, Đại Tuyền Diêu thị, thật ra lại thêm bắc Câu Lô châu và Bảo Bình châu, từ trong đó chọn ra một minh hữu, tốt nhất lại tạo quan hệ tốt với Ngai Ngai châu Lưu thị kia, vậy là đủ rồi! Ví dụ như Tạ Kiếm Tiên, đã là cung phụng Ngai Ngai châu Lưu thị, lại là khách khanh của chúng ta, có phải có thể làm phiền nàng giúp chúng ta chuyển lời hay không? Nhưng ngàn vạn ngàn vạn không thể để Tạ Kiếm Tiên cảm thấy khó xử, bằng không được không bù mất, lãng phí một phần tình hương khói cực kỳ đáng quý của tiên sinh."
+- Thủ tịch cung phụng hạ tông cứ tạm để đấy, lát nữa bàn tiếp. Dù sao chỉ cần ngươi bước vào Tiên Nhân cảnh, mọi chuyện đều dễ nói.
 
-Thôi Đông Sơn vỗ tay mà cười.
+Mễ Dụ thở phào. Kéo được ngày nào hay ngày ấy.
 
-Hạt gạo nhỏ nghe cũng không quá hiểu, dù sao đi theo vỗ tay cũng không kém.
+Trần Bình An quay sang Tùy Hữu Biên, dùng tiếng lòng nói:
 
-Tùy Hữu Biên đột nhiên nói: "Ta có thể đảm nhiệm cung phụng thủ tịch của hạ tông, chờ Nguyên Anh cảnh của ta."
+- Ở Vân Quật phúc địa, ta đã gặp tiên sinh của ngươi. Hiện hắn dùng tên giả Nghê Tung, làm người chèo đò ở Hoàng Hạc cơ. Hắn rời Ngẫu Hoa phúc địa từ rất sớm, nay đã là kiếm tu Ngọc Phác, còn có sự tích chém giao trên sông lưu truyền[?]. Khi tu hành ở Ngọc Khuê tông, hẳn ngươi từng nghe nói. Thành Kỵ Hạc mà chúng ta từng dạo qua chính là một “tiên tích” để lại lúc tiên sinh ngươi “phi thăng”, rời quê nhà.
 
-Chủng Thu cười nói: "Ta có thể đi cùng Tào Tình Lãng Đồng Diệp châu một chuyến, Tào Tình Lãng lịch luyện vài năm trước, không nóng nảy làm tông chủ gì hết."
+Vẻ mặt Tùy Hữu Biên phức tạp, khẽ gật đầu, hai bàn tay siết chặt tay vịn ghế.
 
-Mễ Dụ thấy đại cục đã định, lập tức thay đổi chủ ý, cười nói: "Ta có thể giúp một tay cho Chủng phu tử."
+Trần Bình An phất tay áo, một bức địa đồ sơn hà vạn dặm hiện ra trong tổ sư đường[?].
+
+Trước hết, hắn nói sơ qua tình thế trên núi dưới núi Đồng Diệp Châu: Thái Bình sơn, Diêu thị Đại Tuyền xưng đế, liên minh Đào Diệp, khu bến đò ở Nhượng sơn[?], Thiên Khuyết phong...
+
+Chủng Thu cảm khái:
+
+- Chọn Đồng Diệp Châu thật ra còn khó xử hơn Bảo Bình Châu. Chỉ sơ suất một chút, chúng ta có thể kết thù với tu sĩ cả Bảo Bình lẫn Bắc Câu Lô. Hiện tu sĩ hai châu đang tiến xuống phía nam, thâm nhập Đồng Diệp Châu như chẻ tre, rất dễ xung đột lợi ích. Nếu ai nấy chỉ cầu tài, nước giếng không phạm nước sông thì còn dễ, biết đâu thuận thế kết minh. Nhưng núi Lạc Phách còn muốn giữ một chữ lý, vậy thì khó.
+
+Ngụy Tiện nheo mắt nhìn địa đồ:
+
+- Khó? Ta thấy chưa chắc. Chọn chỗ lập hạ tông rồi, cứ theo ý sơn chủ, khoái đao chém loạn ma. Chẳng hạn ở Bắc Câu Lô Châu, lấy Quỳnh Lâm tông khai đao. Ở Bảo Bình Châu, lấy một đại tộc Lão Long thành ngoài Phạm gia và Tôn gia khai đao. Chỉ cần đao đủ nhanh, người ngoài dù không trúng, miễn chưa mù, nhìn thấy cũng phải biết đau.
+
+Thôi Đông Sơn mỉm cười gật đầu, nhưng vô tình hay cố ý, ánh mắt lại hướng về Tào Tình Lãng đang trầm tư.
+
+Tào Tình Lãng im lặng một lát rồi nói:
+
+- Thay vì giằng co với mỗi bên về một mớ lý lẽ hỗn độn, không bằng nghe Ngụy Tiện, chọn trong thế lực hai châu mỗi nơi một kẻ hoàn toàn không chiếm lý. Khi ấy giảng đạo lý sẽ nhẹ nhàng, rõ ràng hơn nhiều. Người ngoài thấy lưỡi đao sắc, quả thật cũng biết nói lý hơn. Ít nhất gặp chúng ta, họ sẽ chủ động tránh đường.
+
+- Nhưng chỉ làm việc bá đạo như thế vẫn chưa đủ, còn phải hợp tung liên hoành. Liên minh Đào Diệp, chúng ta cũng có thể tham gia[?]. Tiên sinh đã nhắc tới Bồ Vân thảo đường, Thiên Cơ phong, Diêu thị Đại Tuyền. Thật ra chọn thêm mỗi châu Bắc Câu Lô và Bảo Bình một đồng minh, rồi tốt nhất kết giao với Lưu thị Ngai Ngai Châu, vậy là đủ.
+
+- Chẳng hạn Tạ kiếm tiên vừa là cung phụng Lưu thị, vừa là khách khanh của chúng ta, có thể phiền nàng chuyển lời giúp không? Nhưng tuyệt đối đừng để Tạ kiếm tiên khó xử. Bằng không sẽ mất nhiều hơn được, uổng phí phần tình hương khói rất đáng quý ấy của tiên sinh.
+
+Thôi Đông Sơn vỗ tay cười.
+
+Mễ Lạp nghe không hiểu lắm, dù sao cứ vỗ tay theo là không sai.
+
+Tùy Hữu Biên bỗng nói:
+
+- Ta có thể làm thủ tịch cung phụng hạ tông, đợi ta bước vào Nguyên Anh.
+
+Chủng Thu cười:
+
+- Ta có thể đi cùng Tào Tình Lãng sang Đồng Diệp Châu. Cứ để Tình Lãng lịch luyện mấy năm trước, không vội làm tông chủ.
+
+Mễ Dụ thấy đại cục đã định, lập tức đổi ý, cười nói:
+
+- Ta có thể giúp Chủng phu tử một tay.
 
 Tào Tình Lãng, Thôi Đông Sơn, Chủng Thu, Mễ Dụ, Tùy Hữu Biên.
 
-Lại thêm một Khương Thượng Chân âm thầm phối hợp tác chiến.
+Lại thêm Khương Thượng Chân âm thầm tiếp ứng.
 
-Gần như có thể xem như không có chút sơ hở nào.
+Gần như có thể coi là chu toàn, không để lộ sơ hở.
 
-Trần Bình An hỏi: "Liên Ngẫu phúc địa?"
+Trần Bình An hỏi:
 
-Chủng Thu cười hỏi ngược lại: "Sơn chủ?"
+- Liên Ngẫu phúc địa thì sao?
+
+Chủng Thu cười hỏi lại:
+
+- Sơn chủ?
 
 Trần Bình An bật cười.
 
-Trường Mệnh đột nhiên hỏi: "Núi Hôi Mông bên kia?"
+Trường Mệnh bỗng hỏi:
 
-Ở núi Khôi Mông, thật ra còn có ba người ẩn cư tu hành, dư nghiệt vương triều Chu Huỳnh dùng tên giả Thiệu Pha tiên, tỳ nữ Mông Lung, năm đó dùng tên giả Đả Tiếu Thạch Ly, nữ tu độ thuyền Đả Tiếu sơn của Đả Tiếu châu, Thu Thực.
+- Còn bên Hôi Mông sơn?
 
-Trần Bình An trầm mặc một lát, gật đầu nói: "Đưa tiễn khách nhân xem lễ trước, ta lại đi núi Hôi Mông một chuyến. Nếu bọn họ tự nguyện, thì gia nhập gia phả núi Lạc Phách."
+Nơi ấy thật ra còn ba người ẩn cư tu hành. Một người là di dân vương triều Chu Huỳnh, dùng tên giả Thiệu Pha Tiên[?], cùng tỳ nữ Mông Lung, năm xưa mang tên giả Thạch Ly[?]. Người cuối là Thu Thực, nữ tu trên thuyền núi Đả Tiếu của Ngai Ngai Châu[?].
 
-Chưởng luật Trường Mệnh không nói gì nữa.
+Trần Bình An trầm mặc một lát, gật đầu:
 
-Trần Bình An ngồi ở trên ghế, hai tay lồng trong tay áo, kinh ngạc nhìn phía đại môn bên kia.
+- Tiễn khách xem lễ trước, ta sẽ tới Hôi Mông sơn. Nếu họ tự nguyện, thì cho gia nhập gia phả núi Lạc Phách.
 
-Thật ra còn có rất nhiều chuyện có thể thương nghị, ví dụ như con đường thương mại của Liên Ngẫu phúc địa, xử lý quan hệ với vương triều Đại Ly, phòng thu chi xử lý nhiều tiền thần tiên như vậy, núi sông báo bồi dưỡng, tòa di chỉ sơn thần từ đỉnh núi chủ phong tập trung ngọn núi linh phong kia, có thể tạo thành một tòa hộ sơn kiếm trận đầu mối hay không...
+Chưởng luật Trường Mệnh không nói thêm.
 
-Đợi đến khi Trần Bình An lấy lại tinh thần, phát hiện Tổ Sư đường đã trừ mình ra, thế mà đã đi hết toàn bộ rồi.
+Trần Bình An ngồi trên ghế, hai tay lồng trong tay áo, ngẩn ngơ nhìn về phía cửa chính.
 
-Trần Bình An đứng lên, xoay người bước lùi, dừng bước, ngẩng đầu nhìn phía ba bức họa treo trên tường.
+Thật ra còn rất nhiều chuyện có thể bàn. Như tuyến buôn bán Liên Ngẫu phúc địa, quan hệ với vương triều Đại Ly, phòng thu chi nên xử lý lượng tiền thần tiên lớn như vậy ra sao, bồi dưỡng sơn thủy đệ báo, hay liệu có thể dùng di chỉ miếu sơn thần trên chủ phong Tập Linh phong làm đầu mối cho một tòa kiếm trận hộ sơn...
 
-Không biết sao nhớ tới thời điểm mình còn là một tên chân đất, ở trước khi cầm kiếm chém Tuệ Sơn, từng trong lúc vô tình nói một câu, "Đánh thì đánh".
+Đến khi hoàn hồn, hắn phát hiện trong tổ sư đường, ngoài mình, mọi người đều đã đi hết.
 
-Là sau khi nói chuyện phiếm với A Lương, mới biết được ở vạn năm trước, sớm đã có một kiếm tu trẻ tuổi, ở bờ nước bỏ lại một câu, "Đánh thì đánh đi".
+Trần Bình An đứng lên, xoay người lùi mấy bước, dừng lại, ngẩng đầu nhìn ba bức họa trên tường.
 
-Trần Bình An cười lên, xoay người bước về phía cửa chính tổ sư đường bên kia.
+Chẳng hiểu sao hắn nhớ lúc mình còn là đứa chân đất, trước khi cầm kiếm chém Tuệ Sơn, từng vô tình nói một câu: “Đánh thì đánh.”
 
-Về phần ván bài thắng bại của giấc mơ thứ hai Vấn Tâm Cục, ở bên Tề Độ, Trần Bình An thật ra đã hiểu, muốn thắng đại sư huynh Thôi Sàm, trước hết phải có tâm khí ta có thể chơi cờ thắng Tú Hổ. Có tâm tư này, cũng chưa chắc có thể thắng, nhưng nếu không có tâm này, khẳng định mọi sự đều xong.
+Sau này chuyện trò với A Lương, hắn mới biết từ vạn năm trước, đã có một kiếm tu trẻ tuổi bỏ lại bên sông câu ấy: “Đánh thì đánh.”
 
-Một bộ thanh sam, đeo kiếm rời đi, mỉm cười nói: "Ta là Thanh Đô sơn thủy lang."
+Trần Bình An bật cười, xoay người đi về phía cửa chính tổ sư đường.
 
-Sau khi kiếm khách áo sam xanh vượt qua bậc cửa, ánh mặt trời chiếu rọi xuống, toàn bộ người chờ ở bên ngoài, không hẹn mà cùng nhau nhìn lại.
+Về thắng bại trong vấn tâm cục giấc mộng thứ hai, từ lúc ở Tề Độ, hắn thật ra đã hiểu. Muốn thắng đại sư huynh Thôi Sàm, trước hết phải có tâm khí rằng mình có thể thắng Tú Hổ trên bàn cờ. Có tâm ấy chưa chắc thắng; không có, mọi chuyện chắc chắn đều thôi.
 
-Bất kể là tiên sinh, hay là sư phụ, hoặc là sơn chủ.
+Một bộ thanh sam, đeo kiếm rời đi, mỉm cười nói:
 
-Đều cảm thấy nam nhân đi ra cửa kia, phảng phất như thần nhân.
+- Ta là Thanh Đô sơn thủy lang.
+
+Kiếm khách áo xanh bước qua bậc cửa, ánh nắng chiếu xuống. Những người chờ bên ngoài không hẹn mà cùng quay lại nhìn.
+
+Bất kể gọi hắn là tiên sinh, sư phụ hay sơn chủ.
+
+Đều cảm thấy nam tử vừa bước ra kia tựa như thần nhân.
