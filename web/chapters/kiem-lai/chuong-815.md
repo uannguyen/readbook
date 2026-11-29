@@ -476,7 +476,7 @@ Khương Thượng Chân trở lại, ném cho Trần Bình An một hòn đá �
 
 Trần Bình An nói hắn hiểu. Ân oán riêng không cản được việc hắn kính Tuân tiền bối là một hào kiệt. Khương Thượng Chân bảo một câu ấy đã đủ. Tuân lão nhi ngoài mặt không biết xấu hổ, thật ra coi trọng thể diện nhất, chỉ vì làm tông chủ nên nhiều chuyện chẳng theo ý mình.
 
-Trần Bình An hỏi Tả sư huynh. Khương Thượng Chân chưa có tin chắc. Có người nói Tả Hữu và kiếm tu cảnh mười bốn Tiêu Tiển [?] qua một cửa Quy Khư trên biển sang Man Hoang hỏi kiếm. Lại có người bảo hai vị phá màn trời, tới chiến trường cổ ngoài trời. Chỉ biết đến nay Tả Hữu chưa về.
+Trần Bình An hỏi Tả sư huynh. Khương Thượng Chân chưa có tin chắc. Có người nói Tả Hữu và kiếm tu cảnh mười bốn Tiêu Tiêu [?] qua một cửa Quy Khư trên biển sang Man Hoang hỏi kiếm. Lại có người bảo hai vị phá màn trời, tới chiến trường cổ ngoài trời. Chỉ biết đến nay Tả Hữu chưa về.
 
 Hắn lại hỏi thủy thần Mai Hà và Thanh Hổ cung ở Thiên Khuyết phong. Thanh Hổ cung đã dời tổ sư đường sang Bảo Bình châu, trở thành cung phụng Đại Ly, phát triển rất khá. Có vị bạn cũ suýt chẳng muốn về nam nữa. Còn thành Thận Cảnh của Đại Tuyền và Mai Hà nương nương, Khương Thượng Chân bảo hắn tự đi xem, nhất định không thất vọng. Trần Bình An nhẹ người.
 

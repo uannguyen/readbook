@@ -132,7 +132,7 @@ Có lẽ hôm nay quả là ngày lành của đại yêu Thanh Thu. Trần Bìn
 
 Khi người trẻ tuổi đi ngang qua, Thanh Thu lập tức tới sát hàng rào kiếm quang, hỏi: “Phải làm sao mới khiến Thừa Sơn thôi đến gây phiền toái cho ta?”
 
-Trần Bình An ngẩn người. Thừa Sơn là tên giả của lão điếc ở Man Hoang thiên hạ ư? Hồ sơ về lão điếc trong hành cung chỉ có hai trang. Ẩn Quan tiền nhiệm Tiêu Quýnh còn lấy mực bôi kín từng chữ một. Nàng chẳng xé trang giấy, cũng chẳng quệt mực cả mảng cho xong, cứ bôi từng chữ như đang làm chuyện gì thú vị lắm.
+Trần Bình An ngẩn người. Thừa Sơn là tên giả của lão điếc ở Man Hoang thiên hạ ư? Hồ sơ về lão điếc trong hành cung chỉ có hai trang. Ẩn Quan tiền nhiệm Tiêu Tiêu còn lấy mực bôi kín từng chữ một. Nàng chẳng xé trang giấy, cũng chẳng quệt mực cả mảng cho xong, cứ bôi từng chữ như đang làm chuyện gì thú vị lắm.
 
 Trần Bình An dừng bước, nhìn thẳng Thanh Thu: “Đơn giản lắm. Kể cho ta nghe chuyện đại yêu Ngưỡng Chỉ ở Duệ Lạc Hà, càng kỹ càng tốt.”
 

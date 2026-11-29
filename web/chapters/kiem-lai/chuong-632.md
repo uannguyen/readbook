@@ -216,7 +216,7 @@ Bốn người đứng hàng thứ ba hôm ấy là Chu Liễm, Lô Bạch Tư�
 
 Cả Bảo Bình châu rộng chừng ấy, biết đi đâu tìm?
 
-Nhưng điều thật sự khiến Lưu Trọng Nhuận đành nhận mệnh là lớp trẻ trong tổ sư đường Lạc Phách sơn. Bùi Tiền nàng thường gặp, thiếu niên Tào Tình Lãng đột nhiên xuất hiện, rồi Sầm Uyên Cơ, hai tỷ đệ Nguyên Bảo, Nguyên Lai...
+Nhưng điều thật sự khiến Lưu Trọng Nhuận đành nhận mệnh là lớp trẻ trong tổ sư đường Lạc Phách sơn. Bùi Tiền nàng thường gặp, thiếu niên Tào Tình Lãng đột nhiên xuất hiện, rồi Sầm Uyên Ky, hai tỷ đệ Nguyên Bảo, Nguyên Lai...
 
 Chính những đệ tử đời thứ hai còn nhỏ tuổi ấy làm nên căn cơ của Lạc Phách sơn, cũng quyết định ngọn núi này về sau có thể vươn cao đến đâu.
 

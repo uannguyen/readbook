@@ -178,7 +178,7 @@ Trần Bình An vỗ hồ lô dưỡng kiếm, sớm đã kích động phi ki�
 
 Theo Trần Bình An xem xét, có lẽ vị Long Môn cảnh tu sĩ này tại Thải Y quốc đã quen được thuận buồm xuôi gió quá lâu không nếm trải đau khổ, mà lại không thể chịu đựng được vết thương nhỏ này.
 
-Cho nên mới phải tương tự với Bùi Tiễn phải không?
+Cho nên mới phải tương tự với Bùi Tiền phải không?
 
 Trần Bình An nhìn sang Lữ Thính Tiêu, hỏi: "Ngươi cũng là chính chủ một trong, nên đến nói một chút xem."
 

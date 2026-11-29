@@ -22,11 +22,11 @@ Sương Hàng có chút khó chịu, cổ quái, rất cổ quái, cho dù Trầ
 
 Cái này giống như một hạt giống đọc sách thiên phú dị bẩm, lật xem một quyển sách thánh hiền, trong nhất thời nửa khắc, có lẽ nhìn hiểu được ngôn ngữ thánh hiền hàm súc vi diệu, nhưng không cách nào thật sự bắt lấy nghĩa lý tinh thâm.
 
-Chỉ có hai loại khả năng, một loại là Trần Thanh đều lén lút ra tay, đại đạo hiển hóa, không tiếc dẫn dắt cả tòa Kiếm Khí Trường Thành, tự mình giúp đỡ Trần Bình An luyện vật.
+Chỉ có hai loại khả năng, một loại là Trần Thanh Đô lén lút ra tay, đại đạo hiển hóa, không tiếc dẫn dắt cả tòa Kiếm Khí Trường Thành, tự mình giúp đỡ Trần Bình An luyện vật.
 
 Còn có một loại, Trần Bình An là chuyển thế của vị thần linh nào đó cùng di hài thần linh này có nguồn gốc sâu xa, một nửa truyền thừa, một nửa luyện hóa.
 
-Chẳng qua Sương Hàng cảm thấy hai loại khả năng này đều cực kỳ bé nhỏ, Trần Thanh đều không phải loại người tùy tiện bố thí, Trần Bình An nếu là viễn cổ thần linh chuyển thế, trước kia cầu trường sinh bị người ta cắt đứt, ít nhiều sẽ lưu lại chút dấu vết, Sương Hàng nhiều lần du lịch trong đó, hẳn là có phát hiện mới đúng.
+Chẳng qua Sương Hàng cảm thấy hai loại khả năng này đều cực kỳ bé nhỏ, Trần Thanh Đô không phải loại người tùy tiện bố thí, Trần Bình An nếu là viễn cổ thần linh chuyển thế, trước kia cầu trường sinh bị người ta cắt đứt, ít nhiều sẽ lưu lại chút dấu vết, Sương Hàng nhiều lần du lịch trong đó, hẳn là có phát hiện mới đúng.
 
 Đôi mắt Trần Bình An dần dần khôi phục bình thường, kim quang chậm rãi rút đi, động tĩnh nơi ngực cũng càng lúc càng nhỏ.
 
@@ -170,7 +170,7 @@ Nghiễm nhiên vẫn là tự cho mình là tỳ nữ.
 
 Sau đó Trần Bình An một mình đi dạo, nhưng trước khi chia tay, nàng vươn ngón tay để ở trán, lấy ra một đồng tiền Kim Tinh, giao cho Trần Bình An.
 
-Sương Hàng lôi kéo nữ tử đi nhặt bảo vật, song phương bàn bạc một phen, đầu tiên Sương Hàng là tính tự mình tìm, đương nhiên toàn bộ thuộc về mình, nàng tìm được, hai bên chín phần nợ nần, chưa từng nghĩ tới xú nương cảnh giới nát bét kia, không biết ai cho nàng mật chó, lại muốn chia năm năm. Chỉ là cảnh giới tu vi của nàng không đáng nhắc tới, lại là tổ tiền đồng tiền Kim Tinh, cho dù bị mình đánh giết hóa thân pháp tướng, cũng sẽ ở đồng tiền Kim Tinh mà Trần Bình An bỏ vào trong túi hiển hóa mà sinh ra., Đến lúc đó điêu ngoa cáo trạng, gió gối đầu, sương giáng đánh giá mình tiêu thụ không nổi, với tính tình đó của Trần Bình An, thích tính toán chi li ở loại chuyện nhỏ nhặt này, tám chín phần mười sẽ trực tiếp mời Trần Thanh một kiếm chém chết mình. Sương Hàng sẽ chỉ nói tốt nói tốt nói chuyện với nàng, cuối cùng thật không dễ gì nói tới bốn sáu phần sổ sách, sương xuống kiếm chút ít, chỉ cảm thấy so với dây dưa lão điếc tám mươi năm còn mệt hơn, chưa từng nghĩ nàng còn không hài lòng, ai oán nói thầm một câu, nô tỳ thực vô dụng, làm hại chủ nhân không công mất đi một phần lợi ích.
+Sương Hàng lôi kéo nữ tử đi nhặt bảo vật, song phương bàn bạc một phen, đầu tiên Sương Hàng là tính tự mình tìm, đương nhiên toàn bộ thuộc về mình, nàng tìm được, hai bên chín phần nợ nần, chưa từng nghĩ tới xú nương cảnh giới nát bét kia, không biết ai cho nàng mật chó, lại muốn chia năm năm. Chỉ là cảnh giới tu vi của nàng không đáng nhắc tới, lại là tổ tiền đồng tiền Kim Tinh, cho dù bị mình đánh giết hóa thân pháp tướng, cũng sẽ ở đồng tiền Kim Tinh mà Trần Bình An bỏ vào trong túi hiển hóa mà sinh ra., Đến lúc đó điêu ngoa cáo trạng, gió gối đầu, sương giáng đánh giá mình tiêu thụ không nổi, với tính tình đó của Trần Bình An, thích tính toán chi li ở loại chuyện nhỏ nhặt này, tám chín phần mười sẽ trực tiếp mời Trần Thanh Đô một kiếm chém chết mình. Sương Hàng sẽ chỉ nói tốt nói tốt nói chuyện với nàng, cuối cùng thật không dễ gì nói tới bốn sáu phần sổ sách, sương xuống kiếm chút ít, chỉ cảm thấy so với dây dưa lão điếc tám mươi năm còn mệt hơn, chưa từng nghĩ nàng còn không hài lòng, ai oán nói thầm một câu, nô tỳ thực vô dụng, làm hại chủ nhân không công mất đi một phần lợi ích.
 
 Sương Hàng thiếu chút nữa quỳ xuống dập đầu với vị cô nãi nãi này.
 

@@ -68,7 +68,7 @@ Lão cẩu đành mặc kệ. Mắng thì cứ mắng đi, lão mù cũng chỉ 
 
 Trong bụng nó còn nghĩ, một kẻ trông coi cảnh giới thứ mười bốn như lão mù, suốt ngày ngồi không ăn cơm, sao không đi đánh một trận cho sướng với đại tổ Thác Nguyệt sơn? Thắng thì cả Man Hoang thiên hạ là địa bàn của lão. Còn không thì đến Văn miếu Trung Thổ ăn vạ, kiểu gì họ cũng giữ hộ chút gia sản ở Thập Vạn Đại Sơn này[?].
 
-Đại tổ Thác Nguyệt sơn và Văn Hải Chu Mật rất thân thiết. Chuyện Tiêu Thiến[?], vị Ẩn Quan tiền nhiệm, cùng Trần Thanh Đô và Anh Linh điện rối rắm trong đầu lão cẩu. Một người hợp đạo cảnh giới thứ mười bốn ở đó, ngoài việc tăng thêm chiến lực đỉnh cao cho Man Hoang thiên hạ, hẳn còn mưu đồ khác[?]. Nghĩ đến những khúc mắc ấy, nó đau hết cả đầu, rồi chợt thấy lão mù cũng đáng mến. Giá lão thật sự trượt chân xuống vách núi, chỉ cần ngã gần chết là được.
+Đại tổ Thác Nguyệt sơn và Văn Hải Chu Mật rất thân thiết. Chuyện Tiêu Tiêu[?], vị Ẩn Quan tiền nhiệm, cùng Trần Thanh Đô và Anh Linh điện rối rắm trong đầu lão cẩu. Một người hợp đạo cảnh giới thứ mười bốn ở đó, ngoài việc tăng thêm chiến lực đỉnh cao cho Man Hoang thiên hạ, hẳn còn mưu đồ khác[?]. Nghĩ đến những khúc mắc ấy, nó đau hết cả đầu, rồi chợt thấy lão mù cũng đáng mến. Giá lão thật sự trượt chân xuống vách núi, chỉ cần ngã gần chết là được.
 
 Lão mù nhìn về Kiếm Khí Trường Thành, lại nhìn Thác Nguyệt sơn. Nghĩ đến đường tiến quân hiện nay của Man Hoang thiên hạ, lão cứ thấy chỗ nào cũng không ổn.
 

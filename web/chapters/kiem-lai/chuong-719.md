@@ -188,7 +188,7 @@ Tào Canh Tâm lắc lư bầu rượu, cười hì hì:
 
 Viên Chính Định hỏi tiếp:
 
-- Còn nhớ Quan Tịnh Nhiên và Lưu Khám không? Nếu ta nhớ không lầm, hồi nhỏ hai đệ đệ có mầm mống làm tướng ấy đều thích theo sau ngươi.
+- Còn nhớ Quan Ế Nhiên và Lưu Khám không? Nếu ta nhớ không lầm, hồi nhỏ hai đệ đệ có mầm mống làm tướng ấy đều thích theo sau ngươi.
 
 Bây giờ phẩm trật hai người kia tuy không quá cao, nhưng đã đủ ngồi ngang hàng với Viên Chính Định và Tào Canh Tâm. Quan trọng hơn là trên đường làm quan sau này, hai người xuất thân võ tướng ấy đã vượt qua một bình cảnh lớn: chuyển đổi thân phận văn võ.
 

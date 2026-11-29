@@ -84,7 +84,7 @@ Lưu Thập Lục tiếp tục kiên nhẫn chờ màn trời lại mở ra. Sơ
 
 Hắn đột nhiên cười: “Tiểu sư đệ, chỗ này của ngươi thật quá giấu tài, có phải bị rất nhiều người xem thường rồi không?”
 
-Mấy buổi dạ du yến ở Phi Vân sơn, đại quản gia Lạc Phách sơn Chu Liễm và Trần Linh Quân xuất thân Ngự Giang đều từng lộ mặt. Bùi Tiền, Trần Noãn Thụ và Chu Mễ Hạt khi đến Phi Vân sơn lại đứng xa xem náo nhiệt. Trên yến tiệc có gia phả tiên sư, thành hoàng lớn nhỏ và thần linh núi nước tụ tập, ba tiểu nha đầu không khiến người ta chú ý.
+Mấy buổi dạ du yến ở Phi Vân sơn, đại quản gia Lạc Phách sơn Chu Liễm và Trần Linh Quân xuất thân Ngự Giang đều từng lộ mặt. Bùi Tiền, Trần Noãn Thụ và Chu Mễ Lạp khi đến Phi Vân sơn lại đứng xa xem náo nhiệt. Trên yến tiệc có gia phả tiên sư, thành hoàng lớn nhỏ và thần linh núi nước tụ tập, ba tiểu nha đầu không khiến người ta chú ý.
 
 Người ở địa giới Bắc Nhạc có ấn tượng khá sâu với Lạc Phách sơn, ngọn núi khai sơn lập phái ngay sau Long Tuyền kiếm tông. Ngoài vị sơn chủ trẻ tuổi xuất thân ngõ nhỏ Ly Châu động thiên, phần nhiều bởi Bắc Nhạc đại sơn quân Ngụy Bách ưu ái nơi này, khiến người ta hâm mộ ghen tị.
 
@@ -102,26 +102,26 @@ Lưu Thập Lục mỉm cười. Một tiểu cô nương áo đen chạy một 
 
 Lưu Thập Lục quá cao, ngồi cũng có thể dễ dàng vỗ lưng Tiểu Mễ Hạt.
 
-Chu Mễ Hạt ngồi bên cạnh hỏi: “Ăn hạt dưa không?”
+Chu Mễ Lạp ngồi bên cạnh hỏi: “Ăn hạt dưa không?”
 
 Hắn lắc đầu.
 
 Nàng thở dài: “Vậy ta cũng không ăn nữa.”
 
-Ngồi cùng người to lớn một lúc lâu, Chu Mễ Hạt nói đi thăm bằng hữu, cáo từ rồi lại chạy đi. Nàng lấy ra ba túi hạt dưa nhỏ, nhẹ giọng gọi: “Ngụy sơn quân, Ngụy sơn quân.”
+Ngồi cùng người to lớn một lúc lâu, Chu Mễ Lạp nói đi thăm bằng hữu, cáo từ rồi lại chạy đi. Nàng lấy ra ba túi hạt dưa nhỏ, nhẹ giọng gọi: “Ngụy sơn quân, Ngụy sơn quân.”
 
 Ngụy Bách hiện thân gần từ miếu sơn thần, nhận ba túi hạt dưa, cười hỏi: “Muốn đến bên Hoàng Hồ sơn, hay là núi đất bùn xám?”
 
-Hôm nay Chu Mễ Hạt hơi áy náy. Nàng ôm gậy trúc xanh và đòn gánh nhỏ màu vàng, giơ một bàn tay: “Ngụy sơn quân, ta biết ngươi phải làm đại sự. Hôm nay là lần cuối, ta bảo đảm!”
+Hôm nay Chu Mễ Lạp hơi áy náy. Nàng ôm gậy trúc xanh và đòn gánh nhỏ màu vàng, giơ một bàn tay: “Ngụy sơn quân, ta biết ngươi phải làm đại sự. Hôm nay là lần cuối, ta bảo đảm!”
 
 Ngụy Bách cất hạt dưa vào tay áo, cười nói: “Tạm thời không có việc gì, Hữu hộ pháp không cần như vậy. Thật có việc thì ngươi gọi cũng vô dụng. Cho nên có việc hay không, ngươi gọi một tiếng ở Lạc Phách sơn đều không sao.”
 
-Chu Mễ Hạt lắc đầu: “Đã nói làm phiền Ngụy sơn quân lần cuối thì không thể không giữ lời. Hôm nay ta đến Hoàng Hồ sơn thăm Hạ tỷ tỷ.”
+Chu Mễ Lạp lắc đầu: “Đã nói làm phiền Ngụy sơn quân lần cuối thì không thể không giữ lời. Hôm nay ta đến Hoàng Hồ sơn thăm Hạ tỷ tỷ.”
 
 Ngụy Bách đành gật đầu, mang tiểu cô nương “ném” đến bên Hoàng Hồ sơn.
-Con đại mãng ấy hóa thành nữ tử áo vàng, tên thật là Phật Tùng, nhưng chỉ khi ở bên Chu Mễ Hạt mới thích tự xưng “Hạ Bì”.
+Con đại mãng ấy hóa thành nữ tử áo vàng, tên thật là Phật Tùng, nhưng chỉ khi ở bên Chu Mễ Lạp mới thích tự xưng “Hạ Bì”.
 
-Chu Mễ Hạt đặt đòn gánh và gậy trúc xuống, như trước hít sâu mấy hơi để lấy can đảm, rồi nằm nhoài bên bờ, thò đầu xuống nước mở to mắt nhìn.
+Chu Mễ Lạp đặt đòn gánh và gậy trúc xuống, như trước hít sâu mấy hơi để lấy can đảm, rồi nằm nhoài bên bờ, thò đầu xuống nước mở to mắt nhìn.
 
 Rất lâu vẫn không thấy Hạ tỷ tỷ. Thật ra nữ tử áo vàng nhạt đang cười tủm tỉm trên bờ, ngồi xổm bên cạnh, nhẹ nhàng vỗ đầu nàng.
 
@@ -129,17 +129,17 @@ Tiểu Mễ Hạt đáng thương sợ đến mức chui cả người xuống n
 
 Một lát sau tiểu cô nương thò đầu ra, ban đầu gấp đến phát khóc vì gia sản còn để hết trên bờ, nhưng rất nhanh đã nhếch miệng cười ha ha. Ở đây nàng có thể há miệng cười thật lớn, cũng chẳng ai quản.
 
-Chu Mễ Hạt nhảy khỏi mặt nước, nghênh ngang đạp sóng trở về, ngồi xổm vỗ đòn gánh và gậy trúc, nghiêm trang an ủi: “Đừng sợ, đừng sợ, ta đùa các ngươi thôi.”
+Chu Mễ Lạp nhảy khỏi mặt nước, nghênh ngang đạp sóng trở về, ngồi xổm vỗ đòn gánh và gậy trúc, nghiêm trang an ủi: “Đừng sợ, đừng sợ, ta đùa các ngươi thôi.”
 
-Hạ Bì[?] suy nghĩ rồi không hỏi Chu Mễ Hạt về luồng khí tức khủng bố như có như không ở Lạc Phách sơn. Chuyện liên quan đại đạo lớn bằng trời, càng không nên lôi tiểu cô nương vào.
+Hạ Bì[?] suy nghĩ rồi không hỏi Chu Mễ Lạp về luồng khí tức khủng bố như có như không ở Lạc Phách sơn. Chuyện liên quan đại đạo lớn bằng trời, càng không nên lôi tiểu cô nương vào.
 
 Nàng chỉ cười hỏi: “Hôm nay muốn kể chuyện giang hồ cho ta?”
 
-Chu Mễ Hạt cười ha ha: “Đúng là một câu non xanh nước biếc. Hiểu không, từng nghe chưa?”
+Chu Mễ Lạp cười ha ha: “Đúng là một câu non xanh nước biếc. Hiểu không, từng nghe chưa?”
 
 “Đã nghe rồi.”
 
-Chu Mễ Hạt ngẩn người. Xong đời, hôm nay không thể mở đầu thuận lợi.
+Chu Mễ Lạp ngẩn người. Xong đời, hôm nay không thể mở đầu thuận lợi.
 
 Hạ Bì bỗng sợ hãi trong lòng. Người khiến nàng căn bản không dám nảy sinh ý định tẩu giang lần đầu tiên tới Hoàng Hồ sơn: Nguyễn Tú của Long Tuyền kiếm tông.
 
@@ -157,21 +157,21 @@ Nguyễn Tú nói: “Sau khi ta rời đi, ngươi lập tức lăn đi tẩu g
 
 Hạ Bì[?] răng run cầm cập, chỉ có thể khẽ gật đầu. Thật ra nàng cũng không chắc mình có gật đầu hay không.
 
-Chu Mễ Hạt chớp mắt, nhìn Tú Tú tỷ đang cắn hạt dưa rồi nhìn Hạ tỷ tỷ, nhẹ giọng hỏi: “Tú Tú tỷ, sao Hạ tỷ tỷ hình như hơi sợ tỷ?”
+Chu Mễ Lạp chớp mắt, nhìn Tú Tú tỷ đang cắn hạt dưa rồi nhìn Hạ tỷ tỷ, nhẹ giọng hỏi: “Tú Tú tỷ, sao Hạ tỷ tỷ hình như hơi sợ tỷ?”
 
 Nguyễn Tú cười: “Lá gan nhỏ thôi, còn nhỏ hơn Tiểu Mễ Hạt.”
 
-Chu Mễ Hạt vốn muốn cười, nhưng Tú Tú tỷ đang nói Hạ tỷ tỷ của nàng, bèn nhịn lại, còn lén xua tay trước người với Hạ tỷ tỷ, ý bảo không phải đâu.
+Chu Mễ Lạp vốn muốn cười, nhưng Tú Tú tỷ đang nói Hạ tỷ tỷ của nàng, bèn nhịn lại, còn lén xua tay trước người với Hạ tỷ tỷ, ý bảo không phải đâu.
 
 Nguyễn Tú hỏi: “Chúng ta sang Thần Tú sơn chơi nhé?”
 
-Chu Mễ Hạt khó xử: “Ta vừa đến, còn chưa nói với Hạ tỷ tỷ được mấy câu.”
+Chu Mễ Lạp khó xử: “Ta vừa đến, còn chưa nói với Hạ tỷ tỷ được mấy câu.”
 
 “Vậy hai người cứ trò chuyện, ta ngồi bên cạnh.”
 
 Cuối cùng tiểu cô nương áo đen ngồi giữa. Hạ Bì sao dám ngồi cạnh Nguyễn Tú?
 
-Nghe một chuyện cũ về hồ Câm Điếc xong, Nguyễn Tú mở khăn lấy một miếng bánh đưa cho Tiểu Mễ Hạt. Chu Mễ Hạt lập tức hiểu ý, lắc lư đầu ăn bánh trước, rồi kể chuyện giang hồ liên quan đến sơn chủ tốt!
+Nghe một chuyện cũ về hồ Câm Điếc xong, Nguyễn Tú mở khăn lấy một miếng bánh đưa cho Tiểu Mễ Hạt. Chu Mễ Lạp lập tức hiểu ý, lắc lư đầu ăn bánh trước, rồi kể chuyện giang hồ liên quan đến sơn chủ tốt!
 
 Nàng có cả một sọt chuyện lớn.
 
@@ -713,7 +713,7 @@ Biết Bùi Tiền trước kia vô danh, nay đột nhiên xuất hiện, tuổ
 
 Hôm nay Bùi Tiền rời chiến trường muộn hơn Úc Dận Phu nhưng vẫn sớm hơn Tào Từ. Nàng lại một mình đến bờ sông, rửa vết máu trên quần áo rồi nhìn nước ngẩn người.
 
-Năm xưa trên núi quê nhà, có khi nằm ở tầng hai lầu trúc, ngồi bên bàn đá cạnh vách núi, cùng đi trên đường núi, cùng giẫm lên lan can bạch ngọc trên đỉnh núi, hoặc ở bàn cơm chỗ lão đầu bếp, Bùi Tiền nhỏ tuổi thường cùng Chu Mễ Hạt tùy tiện tán gẫu những chuyện chẳng đáng gọi là tâm sự.
+Năm xưa trên núi quê nhà, có khi nằm ở tầng hai lầu trúc, ngồi bên bàn đá cạnh vách núi, cùng đi trên đường núi, cùng giẫm lên lan can bạch ngọc trên đỉnh núi, hoặc ở bàn cơm chỗ lão đầu bếp, Bùi Tiền nhỏ tuổi thường cùng Chu Mễ Lạp tùy tiện tán gẫu những chuyện chẳng đáng gọi là tâm sự.
 
 “Mây trắng không chào hỏi đã đi, ánh trăng chẳng gõ cửa đã đến. Tiểu Mễ Hạt, ngươi nói xem có tức không? Làm sao giữ chúng lại đánh một trận?”
 

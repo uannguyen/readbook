@@ -254,7 +254,7 @@ Hai đứa trẻ mỗi người nâng một cái hộp gỗ, chào hàng một �
 
 Trần Bình An rất cẩn thận chọn vài món đồ nhỏ, mặc cả một hồi lâu, cuối cùng dùng mười hai khối Tuyết hoa tiền mua được ba món hàng: một cái tiền cổ nghiên mực mang dòng chữ "Vĩnh viễn chịu gia phúc", một đôi dấu ấn vàng lạnh cũ và một cái bát màu sắc trau chuốt.
 
-Ý định là trở về núi Lạc Phách sẽ tặng cho Bùi Tiễn, dù sao nha đầu kia không quá để ý đến giá cả, chỉ cầu mong càng nhiều càng tốt.
+Ý định là trở về núi Lạc Phách sẽ tặng cho Bùi Tiền, dù sao nha đầu kia không quá để ý đến giá cả, chỉ cầu mong càng nhiều càng tốt.
 
 Trần Bình An từ trong tay áo móc ra Tuyết hoa tiền, đồng thời cất ba món đồ vào trong tay áo.
 

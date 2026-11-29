@@ -1,6 +1,6 @@
 # Chương 825: Già rồi giang hồ
 
-Chu Mễ Hạt vểnh tai nghe ngóng. Đợi một lát vẫn không thấy động tĩnh gì, nàng cũng không dám quay đầu, chỉ thở dài, đáng thương nhìn Trần Linh Quân, hạ giọng nói:
+Chu Mễ Lạp vểnh tai nghe ngóng. Đợi một lát vẫn không thấy động tĩnh gì, nàng cũng không dám quay đầu, chỉ thở dài, đáng thương nhìn Trần Linh Quân, hạ giọng nói:
 
 - Cảnh Thanh, ta đang nằm mơ đấy. Chắc chắn là ta ngủ gật ở sơn môn, mơ mơ màng màng...
 
@@ -22,7 +22,7 @@ Trần Bình An xoay người xoa đầu nàng, cười nói:
 
 - Không phải nằm mơ, ta thật sự trở về rồi. Nhưng sau một nén hương, ta còn phải quay lại một ngọn núi vô danh ở phía nam trung bộ Bảo Bình châu. Nhiều nhất một tháng nữa, ta sẽ cùng Bùi Tiền bọn họ về nhà. Lần này nóng lòng muốn gặp các ngươi, ta mới dùng một lá phù vừa học được.
 
-Chu Mễ Hạt ôm chặt lấy hắn, khóc gọi:
+Chu Mễ Lạp ôm chặt lấy hắn, khóc gọi:
 
 - Ngươi dẫn ta đi cùng đi, rồi chúng ta cùng nhau trở về.
 
@@ -68,7 +68,7 @@ Trần Linh Quân đứng dậy, dùng tay áo lau mạnh ghế đá, lại cúi
 
 - Lão gia, mời ngồi chỗ này...
 
-Chu Mễ Hạt không ngồi xuống, chạy đi lấy gậy trúc xanh và đòn gánh nhỏ màu vàng, đứng bên cạnh sơn chủ người tốt, cùng Cảnh Thanh làm môn thần. Ba chỗ còn trống vừa hay nhường cho lão đầu bếp, tỷ tỷ Trường Mệnh và Ngụy sơn quân.
+Chu Mễ Lạp không ngồi xuống, chạy đi lấy gậy trúc xanh và đòn gánh nhỏ màu vàng, đứng bên cạnh sơn chủ người tốt, cùng Cảnh Thanh làm môn thần. Ba chỗ còn trống vừa hay nhường cho lão đầu bếp, tỷ tỷ Trường Mệnh và Ngụy sơn quân.
 
 Một thân thanh sam, đầu cài trâm ngọc, dáng người thon dài, bên hông đeo hồ lô rượu màu son. Trong mắt người ngoài, hắn đúng là ngọc thụ lâm phong; trong mắt người nhà lại càng thần thái sáng láng.
 

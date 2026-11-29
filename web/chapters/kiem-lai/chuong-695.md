@@ -132,7 +132,7 @@ Trần Bình An cáo từ. Trước khi đi hắn hỏi một chuyện, Trần T
 
 Đó là chuyện rời đầu tường giết yêu. Trần Thanh Đô nói không sao, kiếm tu nhánh Ẩn Quan chỉ cần tự nguyện, lại không chậm trễ chính sự, đều có thể đi.
 
-Khi tế ra phù chu, Trần Bình An liếc nhìn nhà tranh. Sư huynh Tả Hữu vẫn đang bế quan dưỡng thương. Một quyền của Tiêu Quýnh thật sự tâm ngoan thủ lạt. Lão đại kiếm tiên nói nếu đổi thành người như Nhạc Thanh, đã sớm chết rồi; ngay cả Lục Chi và Nạp Lan Thiêu Vi cũng sẽ trực tiếp rơi cảnh.
+Khi tế ra phù chu, Trần Bình An liếc nhìn nhà tranh. Sư huynh Tả Hữu vẫn đang bế quan dưỡng thương. Một quyền của Tiêu Tiêu thật sự tâm ngoan thủ lạt. Lão đại kiếm tiên nói nếu đổi thành người như Nhạc Thanh, đã sớm chết rồi; ngay cả Lục Chi và Nạp Lan Thiêu Vi cũng sẽ trực tiếp rơi cảnh.
 
 Phù chu của Trần Bình An vừa rời đầu tường phía bắc, đã có người ngự gió đáp xuống thuyền.
 

@@ -4,7 +4,7 @@ Trên Lạc Phách sơn, sơn chủ trẻ tuổi đã đi xa, lão nhân ở t�
 
 Gần đây Trần Linh Quân thôi lang thang bên ngoài, thỉnh thoảng lại tới ngồi bên bàn đá cạnh vách núi.
 
-Hắn biết mình là kẻ ít được ưa nhất trên Lạc Phách sơn. Hắn chẳng cần cù, lanh lợi bằng tiểu hỏa mãng mang văn vận xuất thân từ Chi Lan lâu của Tào thị, cũng chẳng ngốc nghếch đáng yêu bằng nhóc Chu Mễ Lạp. Sầm Uyên Cơ được Chu Liễm đưa lên núi, có tư chất, luyện quyền cũng chịu được khổ, ngày nào cũng bận rộn, chẳng thiếu việc làm. Thạch Nhu coi tiệm dưới trấn, kiếm chẳng được bao nhiêu, nhưng dù sao cũng kiếm tiền cho Lạc Phách sơn. Nàng lại thân với Bùi Tiền. Hễ rảnh là Bùi Tiền xuống thăm, miệng bảo sợ Thạch Nhu bỏ tiền vào túi riêng, thật ra chỉ sợ nàng thấy mình bị Lạc Phách sơn bỏ quên.
+Hắn biết mình là kẻ ít được ưa nhất trên Lạc Phách sơn. Hắn chẳng cần cù, lanh lợi bằng tiểu hỏa mãng mang văn vận xuất thân từ Chi Lan lâu của Tào thị, cũng chẳng ngốc nghếch đáng yêu bằng nhóc Chu Mễ Lạp. Sầm Uyên Ky được Chu Liễm đưa lên núi, có tư chất, luyện quyền cũng chịu được khổ, ngày nào cũng bận rộn, chẳng thiếu việc làm. Thạch Nhu coi tiệm dưới trấn, kiếm chẳng được bao nhiêu, nhưng dù sao cũng kiếm tiền cho Lạc Phách sơn. Nàng lại thân với Bùi Tiền. Hễ rảnh là Bùi Tiền xuống thăm, miệng bảo sợ Thạch Nhu bỏ tiền vào túi riêng, thật ra chỉ sợ nàng thấy mình bị Lạc Phách sơn bỏ quên.
 
 Chỉ riêng hắn sĩ diện đến chết, làm gì, nói gì cũng chẳng được lòng người.
 
@@ -26,7 +26,7 @@ Trần Linh Quân gục xuống bàn. Trước mặt là đống hạt dưa hắ
 
 Hắn nghĩ có nên ra sơn môn đấu khẩu với huynh đệ Đại Phong không. Đại Phong vẫn có cái khí chất giang hồ ấy, chỉ là đôi câu chửi tục của hắn quanh co quá, ngẫm cả buổi mới hiểu hết ý.
 
-Trần Linh Quân quay nhìn một căn nhà. Lão đầu bếp đã xuống núi, Bùi Tiền cũng đi rồi. Sầm Uyên Cơ không biết nấu cơm, lại ngại phiền, chỉ nhờ Trần Như Sơ chuẩn bị một đống điểm tâm. Chu Mễ Lạp thì là tiểu thủy quái, chẳng cần ăn cơm. Thế là trên núi không có khói bếp. Hoa đào hoa lý nở từng tầng trên núi, còn khói bếp lẫn trong mây lại là của nhà người khác.
+Trần Linh Quân quay nhìn một căn nhà. Lão đầu bếp đã xuống núi, Bùi Tiền cũng đi rồi. Sầm Uyên Ky không biết nấu cơm, lại ngại phiền, chỉ nhờ Trần Như Sơ chuẩn bị một đống điểm tâm. Chu Mễ Lạp thì là tiểu thủy quái, chẳng cần ăn cơm. Thế là trên núi không có khói bếp. Hoa đào hoa lý nở từng tầng trên núi, còn khói bếp lẫn trong mây lại là của nhà người khác.
 
 Trần Linh Quân thấy Lạc Phách sơn bây giờ ít người, ai bận việc nấy, hơi người cũng nhạt đi nhiều.
 

@@ -1,6 +1,6 @@
 # Chương 545: Cái khác Chu Liễm
 
-Bùi Tiễn thực sự không còn buồn ngủ, chỉ là muốn Trần Bình An đi ngủ. Khi Trần Bình An đi ngang qua căn nhà của Sầm Uyên Ky, trong nội viện vẫn vang lên những âm thanh nặng nề từ việc đánh quyền. Ở cửa sân bên kia, Chu Liễm đứng đó, mỉm cười nhìn Trần Bình An.
+Bùi Tiền thực sự không còn buồn ngủ, chỉ là muốn Trần Bình An đi ngủ. Khi Trần Bình An đi ngang qua căn nhà của Sầm Uyên Ky, trong nội viện vẫn vang lên những âm thanh nặng nề từ việc đánh quyền. Ở cửa sân bên kia, Chu Liễm đứng đó, mỉm cười nhìn Trần Bình An.
 
 Hai người sánh vai đi bên nhau, thân hình mỗi người cách xa nhau. Bảo Bình châu là người đàn ông cao lớn, Đại Ly thanh tráng lại càng có vóc dáng khôi ngô, thể lực xuất chúng, nổi danh trong vùng. Đại Ly chế tạo áo giáp và chiến đao theo kiểu "Tào gia" và "Viên gia", đều là những vũ khí nổi tiếng nặng nề, không phải ai cũng có thể đeo giáp trụ.
 
@@ -232,7 +232,7 @@ Khi mặt trời sắp mọc, Chu Liễm từ từ ngồi dậy, bốn bề vắ
 
 Ngụy Bách không biết từ khi nào đã xuất hiện bên cạnh Chu Liễm, cúi đầu liếc hắn, ngao ngán nói: "Ta tự ti mặc cảm."
 
-Chu Liễm ôm mặt, giả vờ như một tiểu kiều nương ngại ngùng, học giọng điệu của Bùi Tiễn và nói: "Thật khó vì tình nhỉ."
+Chu Liễm ôm mặt, giả vờ như một tiểu kiều nương ngại ngùng, học giọng điệu của Bùi Tiền và nói: "Thật khó vì tình nhỉ."
 
 Ngụy Bách nhịn không nổi, cũng bước đi, chỉ bỏ lại một câu: "Thật buồn nôn!"
 
@@ -248,27 +248,27 @@ Chu Liễm gật đầu, thoáng qua bên nàng.
 
 Cho đến khi lên đến đỉnh núi, Sầm Uyên Ky mới thu quyền lại, quay đầu nhìn, mơ hồ thấy được một bóng dáng gầy gò nhỏ như hạt gạo. Thiếu nữ nghĩ thầm: "Nam nhân như Chu lão thần tiên, dù chưa có được tướng mạo anh tuấn lúc trẻ, nhưng chắc chắn sẽ có nhiều nữ tử thích thú chứ?"
 
-Chu Liễm tới chỗ Bùi Tiễn và Trần Như Sơ, nơi mà các nữ đồng đã bắt đầu công việc bận rộn.
+Chu Liễm tới chỗ Bùi Tiền và Trần Như Sơ, nơi mà các nữ đồng đã bắt đầu công việc bận rộn.
 
-Bùi Tiễn chắc chắn vẫn còn đang trong tình trạng mơ màng, theo cách nói của nàng, chính là một người bạn tốt nhất dưới đời này, chính là tối hôm ấy chăn đệm, còn khó khăn nhất để đánh bại địch thủ chính là sáng sớm chăn đệm, may mà nàng ân oán rõ ràng.
+Bùi Tiền chắc chắn vẫn còn đang trong tình trạng mơ màng, theo cách nói của nàng, chính là một người bạn tốt nhất dưới đời này, chính là tối hôm ấy chăn đệm, còn khó khăn nhất để đánh bại địch thủ chính là sáng sớm chăn đệm, may mà nàng ân oán rõ ràng.
 
-Chu Liễm và Trần Như Sơ cười nói chuyện một hồi, rồi gõ cửa. Bùi Tiễn mơ màng tỉnh dậy hỏi: "Ai đấy?"
+Chu Liễm và Trần Như Sơ cười nói chuyện một hồi, rồi gõ cửa. Bùi Tiền mơ màng tỉnh dậy hỏi: "Ai đấy?"
 
 Chu Liễm cười tủm tỉm: "Thiếu gia đã rời khỏi núi Lạc Phách."
 
-Bùi Tiễn giật mình, tức giận nói: "Chu lão đầu bếp, sư phụ cưỡi thuyền ngày mai sẽ rời đi, ngươi đang hù dọa ai đấy?!"
+Bùi Tiền giật mình, tức giận nói: "Chu lão đầu bếp, sư phụ cưỡi thuyền ngày mai sẽ rời đi, ngươi đang hù dọa ai đấy?!"
 
 Chu Liễm "ồ" một tiếng: "Vậy thì ngươi cứ tiếp tục ngủ."
 
-Bùi Tiễn ngồi ngây tại giường, sau đó mắng to: "Chu lão đầu bếp, đừng có chạy, có bản lĩnh thì đừng cho ta nháy mắt một cái, đánh ta một trận mà xem!"
+Bùi Tiền ngồi ngây tại giường, sau đó mắng to: "Chu lão đầu bếp, đừng có chạy, có bản lĩnh thì đừng cho ta nháy mắt một cái, đánh ta một trận mà xem!"
 
 "Không có bản lĩnh." Chu Liễm ngạo mạn rời đi.
 
-Bùi Tiễn không ngủ cũng không được, đành phải lăn lộn trên giường, dùng sức vỗ vào đệm chăn.
+Bùi Tiền không ngủ cũng không được, đành phải lăn lộn trên giường, dùng sức vỗ vào đệm chăn.
 
-Hôm nay, Trần Bình An sẽ rời khỏi núi Lạc Phách vào giữa trưa, mang theo Bùi Tiễn bên mình, sang bên mộ của cha mẹ hắn, sau đó vào buổi tối sẽ gác đêm ở hẻm Nê Bình.
+Hôm nay, Trần Bình An sẽ rời khỏi núi Lạc Phách vào giữa trưa, mang theo Bùi Tiền bên mình, sang bên mộ của cha mẹ hắn, sau đó vào buổi tối sẽ gác đêm ở hẻm Nê Bình.
 
-Sáng sớm sau đó, Bùi Tiễn không được phép đi theo, Trần Bình An trực tiếp tới bến đò của Ngưu Giác tiên gia, Ngụy Bách đi theo, cùng nhau leo lên chiếc thuyền Hài Cốt, với tâm trạng như hồ nước, báo rằng: "Trên đường có thể sẽ có người muốn gặp ngươi, ở Đại Ly, chúng ta coi như có thân phận rất tôn quý."
+Sáng sớm sau đó, Bùi Tiền không được phép đi theo, Trần Bình An trực tiếp tới bến đò của Ngưu Giác tiên gia, Ngụy Bách đi theo, cùng nhau leo lên chiếc thuyền Hài Cốt, với tâm trạng như hồ nước, báo rằng: "Trên đường có thể sẽ có người muốn gặp ngươi, ở Đại Ly, chúng ta coi như có thân phận rất tôn quý."
 
 Trần Bình An hiểu rõ trong lòng, nhưng vẫn có chút nghi ngờ, nhìn về phía Ngụy Bách, người sau nhẹ nhàng gật đầu.
 
@@ -286,6 +286,6 @@ Một tòa mây mù lượn quanh vách núi, từ trên cao nhìn xuống khắ
 
 Một thiếu nữ buộc tóc đuôi gà, mặc áo xanh, và một tiểu hắc than ngồi sát bên nhau trên nét bút đầu tiên của chữ "Thiên".
 
-Bùi Tiễn vui vẻ đu đưa hai chân treo lơ lửng bên ngoài vách đá, nói: "Tú Tú tỷ tỷ, hai túi bánh quai chèo này ăn ngon lắm đấy, giòn xốp, sư phụ rất xa mới mua về đấy."
+Bùi Tiền vui vẻ đu đưa hai chân treo lơ lửng bên ngoài vách đá, nói: "Tú Tú tỷ tỷ, hai túi bánh quai chèo này ăn ngon lắm đấy, giòn xốp, sư phụ rất xa mới mua về đấy."
 
 Nguyễn Tú cũng cười, nheo mắt lại, gật đầu nói: "Ăn ngon."

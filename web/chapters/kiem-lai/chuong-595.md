@@ -232,7 +232,7 @@ Càng nhiều chuyện vẫn giấu sau màn.
 
 Từng việc, từng người.
 
-Cho nên mới nói, khai sơn đại đệ tử Bùi Tiễn thích ghi sổ, thật ra là giống sư phụ nàng.
+Cho nên mới nói, khai sơn đại đệ tử Bùi Tiền thích ghi sổ, thật ra là giống sư phụ nàng.
 
 Chỉ khác một người ghi bằng giấy bút, một người ghi trong lòng.
 

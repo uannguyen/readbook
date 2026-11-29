@@ -1,22 +1,22 @@
 # Chương 525: Đường nhỏ lại có mưa
 
-Lầu trúc bên này động tĩnh thực sự quá lớn, Bùi Tiễn tỉnh lại, lập tức mặc xong xiêm y, cài đao kiếm chéo nhau, cầm trong tay lại gậy leo núi, lao ra cửa đi.
+Lầu trúc bên này động tĩnh thực sự quá lớn, Bùi Tiền tỉnh lại, lập tức mặc xong xiêm y, cài đao kiếm chéo nhau, cầm trong tay lại gậy leo núi, lao ra cửa đi.
 
-Phấn váy nữ đồng từ nửa bước sau chạy tới, cũng mở cửa phòng, thấy Bùi Tiễn chạy nhanh về phía sân nhỏ, bóng lưng linh hoạt, nữ đồng liền nhận thấy có chút khác thường, tranh thủ thời gian lao theo, đuổi kịp Bùi Tiễn, quả nhiên thấy Bùi Tiễn mặt nghiêm, đằng đằng sát khí, một bên chạy vừa nói nhỏ. Phấn váy nữ đồng đại khái hiểu rõ tính khí của Bùi Tiễn, liền tranh thủ khuyên: "Cũng đừng xúc động a, lão gia sớm mấy năm ở trên núi luyện quyền, một mực là loại này."
+Phấn váy nữ đồng từ nửa bước sau chạy tới, cũng mở cửa phòng, thấy Bùi Tiền chạy nhanh về phía sân nhỏ, bóng lưng linh hoạt, nữ đồng liền nhận thấy có chút khác thường, tranh thủ thời gian lao theo, đuổi kịp Bùi Tiền, quả nhiên thấy Bùi Tiền mặt nghiêm, đằng đằng sát khí, một bên chạy vừa nói nhỏ. Phấn váy nữ đồng đại khái hiểu rõ tính khí của Bùi Tiền, liền tranh thủ khuyên: "Cũng đừng xúc động a, lão gia sớm mấy năm ở trên núi luyện quyền, một mực là loại này."
 
-Phấn váy nữ đồng cũng không phải không đau lòng cho lão gia của mình, mà là hiểu biết nặng nhẹ lợi hại, không muốn Bùi Tiễn bên lầu trúc chịu thiệt, huống chi Thôi lão tiên sinh đối với lão gia thật sự không có ý xấu.
+Phấn váy nữ đồng cũng không phải không đau lòng cho lão gia của mình, mà là hiểu biết nặng nhẹ lợi hại, không muốn Bùi Tiền bên lầu trúc chịu thiệt, huống chi Thôi lão tiên sinh đối với lão gia thật sự không có ý xấu.
 
-Bùi Tiễn vừa chạy vừa thở hổn hển nói: "Lão vương bát đản thật sự là muốn tạo phản, tòa đỉnh núi này đều là sư phụ ta, lầu trúc càng là của sư phụ ta, lão gia hỏa mặt dày mày dạn bá chiếm lầu hai không nói, sư phụ vừa mới lên núi đã bị hai ba quyền đánh ngất xỉu, vừa mở mắt ra, chỉ hàn huyên một lát, cũng không lâu lắm, rồi lại bị đánh, hiện tại lại đến! Sư phụ là hồi quê hương hưởng phúc, không phải để cho lão gia hỏa đó bắt nạt đâu!"
+Bùi Tiền vừa chạy vừa thở hổn hển nói: "Lão vương bát đản thật sự là muốn tạo phản, tòa đỉnh núi này đều là sư phụ ta, lầu trúc càng là của sư phụ ta, lão gia hỏa mặt dày mày dạn bá chiếm lầu hai không nói, sư phụ vừa mới lên núi đã bị hai ba quyền đánh ngất xỉu, vừa mở mắt ra, chỉ hàn huyên một lát, cũng không lâu lắm, rồi lại bị đánh, hiện tại lại đến! Sư phụ là hồi quê hương hưởng phúc, không phải để cho lão gia hỏa đó bắt nạt đâu!"
 
-Bùi Tiễn càng nói càng tức giận, liên tục lặp lại: "Tức chết ta. Tức chết ta..."
+Bùi Tiền càng nói càng tức giận, liên tục lặp lại: "Tức chết ta. Tức chết ta..."
 
-Phấn váy nữ đồng cuối cùng cũng là người bình thường, nhẹ nhàng bay đến bên Bùi Tiễn, rụt rè nói: "Thôi lão tiên sinh thật sự muốn tạo phản, chúng ta cũng không có cách a, chúng ta đánh không lại đâu."
+Phấn váy nữ đồng cuối cùng cũng là người bình thường, nhẹ nhàng bay đến bên Bùi Tiền, rụt rè nói: "Thôi lão tiên sinh thật sự muốn tạo phản, chúng ta cũng không có cách a, chúng ta đánh không lại đâu."
 
-Bùi Tiễn nghiêng đầu nhổ nước bọt, không thả chậm bước chân, nghiến răng nghiến lợi nói: "Vậy không đánh nhau, ta cùng lão vương bát đản phân rõ đúng sai đi! Ta chẳng tin dưới đời này còn có cái loại khách nhân vô phúc, dễ dàng bắt nạt sư phụ ta! Ta Bùi Tiễn không phải là người lương thiện! Ta là sư phụ khai sơn đại đệ tử, là Thôi Đông Sơn Đại sư tỷ!"
+Bùi Tiền nghiêng đầu nhổ nước bọt, không thả chậm bước chân, nghiến răng nghiến lợi nói: "Vậy không đánh nhau, ta cùng lão vương bát đản phân rõ đúng sai đi! Ta chẳng tin dưới đời này còn có cái loại khách nhân vô phúc, dễ dàng bắt nạt sư phụ ta! Ta Bùi Tiền không phải là người lương thiện! Ta là sư phụ khai sơn đại đệ tử, là Thôi Đông Sơn Đại sư tỷ!"
 
-Phấn váy nữ đồng lùi về, lượn lờ bên cạnh Bùi Tiễn, liếc nhìn vào gậy leo núi hắn cầm trong tay, bên hông đeo đao trúc kiếm trúc, có vẻ muốn nói mà lại thôi.
+Phấn váy nữ đồng lùi về, lượn lờ bên cạnh Bùi Tiền, liếc nhìn vào gậy leo núi hắn cầm trong tay, bên hông đeo đao trúc kiếm trúc, có vẻ muốn nói mà lại thôi.
 
-Bùi Tiễn ở gần đó, áo xanh tiểu đồng ngồi trên nóc nhà, ngáp, điểm vài tiếng sau, không để ý gì nhiều, so với năm đó hắn cõng toàn thân đẫm máu Trần Bình An xuống lầu thì hôm nay lầu trúc lầu hai "Luận bàn" này cũng không đáng nhắc tới. Bùi Tiễn vẫn là giang hồ lịch duyệt nông cạn.
+Bùi Tiền ở gần đó, áo xanh tiểu đồng ngồi trên nóc nhà, ngáp, điểm vài tiếng sau, không để ý gì nhiều, so với năm đó hắn cõng toàn thân đẫm máu Trần Bình An xuống lầu thì hôm nay lầu trúc lầu hai "Luận bàn" này cũng không đáng nhắc tới. Bùi Tiền vẫn là giang hồ lịch duyệt nông cạn.
 
 Trịnh Đại Phong đang cùng Chu Liễm trong sân uống rượu ngắm trăng, không trò chuyện về Trần Bình An, mà chỉ nói về nữ nhân, bằng không thì hai cái đại lão gia, đêm hôm khuya khoắt trò chuyện về một người nam nhân, rất là khó nói.
 
@@ -72,57 +72,57 @@ Hắn nghĩ mãi mà không rõ, vì sao Trần Bình An có thể theo chân b�
 
 Hơn nữa lại là bằng hữu chân chính.
 
-Lầu trúc bên kia, Bùi Tiễn gặp được đứng ở lầu hai hành lang chân trần lão nhân.
+Lầu trúc bên kia, Bùi Tiền gặp được đứng ở lầu hai hành lang chân trần lão nhân.
 
 Lão nhân cười hỏi: "Thế nào, định bênh vực kẻ yếu cho sư phụ ngươi sao?"
 
-Bùi Tiễn mở trừng hai mắt, "Lão tiên sinh, chúng ta đều là lăn lộn giang hồ, anh hùng hảo hán, bởi vậy muốn diễn giải nghĩa, có ơn tất báo, đúng không?"
+Bùi Tiền mở trừng hai mắt, "Lão tiên sinh, chúng ta đều là lăn lộn giang hồ, anh hùng hảo hán, bởi vậy muốn diễn giải nghĩa, có ơn tất báo, đúng không?"
 
 Lão nhân không nói gì.
 
-Hắn quan sát cái mà thấy thế nào cũng là khối võ vận phôi tử than đen nha đầu, có chút buồn bực, trong phòng tiểu tử kia làm sao lại cam lòng không dụng tâm mài dũa cái khối ngọc thô tuyệt thế này, Trần Bình An hảo hán này những thứ khác không nói, nhưng ánh mắt cũng có chút, không nên không nhận ra Bùi Tiễn thiên tư căn cốt mới đúng. Sao lại tùy dưới lầu xuống cái nhỏ bại hoại không thể chịu đựng, mà không đi khắc khổ tập võ, suốt ngày nghĩ đến một đêm luyện được tuyệt thế kiếm thuật, hai ngày luyện được cái vô địch thiên hạ.
+Hắn quan sát cái mà thấy thế nào cũng là khối võ vận phôi tử than đen nha đầu, có chút buồn bực, trong phòng tiểu tử kia làm sao lại cam lòng không dụng tâm mài dũa cái khối ngọc thô tuyệt thế này, Trần Bình An hảo hán này những thứ khác không nói, nhưng ánh mắt cũng có chút, không nên không nhận ra Bùi Tiền thiên tư căn cốt mới đúng. Sao lại tùy dưới lầu xuống cái nhỏ bại hoại không thể chịu đựng, mà không đi khắc khổ tập võ, suốt ngày nghĩ đến một đêm luyện được tuyệt thế kiếm thuật, hai ngày luyện được cái vô địch thiên hạ.
 
-Đâu là tiểu nha đầu nhận biết Trần Bình An làm sư phụ, coi như khăng khăng một mực như vậy, lão nhân sẽ không tốt tùy tiện nhúng tay, đây mới thực sự là giang hồ đạo nghĩa. Dù là tiểu hắc than mỗi ngày chơi bời lêu lổng, phung phí của trời, lão nhân cũng chỉ có thể đợi đến khi Trần Bình An trở về núi Lạc Phách mới có thể nói ra một chút, về phần cuối cùng Trần Bình An như thế nào đối với Bùi Tiễn truyền thụ võ học, như cũ là chuyện nhà của hai người.
+Đâu là tiểu nha đầu nhận biết Trần Bình An làm sư phụ, coi như khăng khăng một mực như vậy, lão nhân sẽ không tốt tùy tiện nhúng tay, đây mới thực sự là giang hồ đạo nghĩa. Dù là tiểu hắc than mỗi ngày chơi bời lêu lổng, phung phí của trời, lão nhân cũng chỉ có thể đợi đến khi Trần Bình An trở về núi Lạc Phách mới có thể nói ra một chút, về phần cuối cùng Trần Bình An như thế nào đối với Bùi Tiền truyền thụ võ học, như cũ là chuyện nhà của hai người.
 
 Lão nhân không nói lời nào.
 
-Bùi Tiễn lại càng không nắm chắc, không biết trước khí, nhưng đánh nhau thì chắc chắn là không đánh lại. Hắn kêu lên với lão đầu bếp rằng mọi người đều có thể sử dụng, và tự trách mình vì bộ kiếm pháp điên cuồng khó khăn để luyện thành. Nếu không, làm sao có kẻ như lão vương bát đản này ngang ngược càn rỡ như vậy chứ? Nếu sớm đánh bại hắn, có lẽ đã khiến hắn quỳ xuống đất dập đầu, để ta nhận sai từ sư phụ.
+Bùi Tiền lại càng không nắm chắc, không biết trước khí, nhưng đánh nhau thì chắc chắn là không đánh lại. Hắn kêu lên với lão đầu bếp rằng mọi người đều có thể sử dụng, và tự trách mình vì bộ kiếm pháp điên cuồng khó khăn để luyện thành. Nếu không, làm sao có kẻ như lão vương bát đản này ngang ngược càn rỡ như vậy chứ? Nếu sớm đánh bại hắn, có lẽ đã khiến hắn quỳ xuống đất dập đầu, để ta nhận sai từ sư phụ.
 
-Chỉ có điều, Bùi Tiễn hôm nay đặc biệt can đảm, không muốn quay đầu rời đi.
+Chỉ có điều, Bùi Tiền hôm nay đặc biệt can đảm, không muốn quay đầu rời đi.
 
-Hai nữ đồng phục váy phấn giật giật tay áo Bùi Tiễn, ý bảo rằng nếu nhìn thấy tốt thì hãy lấy.
+Hai nữ đồng phục váy phấn giật giật tay áo Bùi Tiền, ý bảo rằng nếu nhìn thấy tốt thì hãy lấy.
 
-Bùi Tiễn nhẹ nhàng vỗ tay áo của nữ đồng, ngẩng đầu ưỡn ngực, lớn tiếng nói: "Lão tiên sinh, chúng ta cùng đánh cờ ca rô. Quy tắc là do ta quyết định, người nào thắng sẽ nghe theo người đó, có dám không?!"
+Bùi Tiền nhẹ nhàng vỗ tay áo của nữ đồng, ngẩng đầu ưỡn ngực, lớn tiếng nói: "Lão tiên sinh, chúng ta cùng đánh cờ ca rô. Quy tắc là do ta quyết định, người nào thắng sẽ nghe theo người đó, có dám không?!"
 
 Lão nhân mặt không chút thay đổi đáp: "Không dám."
 
-Bùi Tiễn sững sờ tại chỗ.
+Bùi Tiền sững sờ tại chỗ.
 
 Lão nhân đột nhiên nói: "Có phải hay không ngươi phải đợi đến ngày nào đó sư phụ ngươi bị đánh chết, thì ngươi mới chịu dụng tâm luyện võ? Sau đó luyện vài ngày, lại cảm thấy không chịu đựng nổi, rồi thì dứt khoát bỏ cuộc, chỉ có thể hàng năm như vậy đến mộ phần sư phụ cha mẹ, mà trốn tránh một chút ân cần, vậy có thể yên tâm thoải mái được không?"
 
-Bùi Tiễn nước mắt trong suốt, dẩu dẩu môi, thò tay gắt gao nắm chặt chuôi đao bên hông.
+Bùi Tiền nước mắt trong suốt, dẩu dẩu môi, thò tay gắt gao nắm chặt chuôi đao bên hông.
 
-Nhưng vào lúc này, một thân hình trong bộ thanh sam lung la lung lay bước ra khỏi phòng, nghiêng người dựa vào lan can, phẩy tay về Bùi Tiễn nói: "Trở về ngủ đi, đừng nghe hắn, sư phụ không chết được đâu."
+Nhưng vào lúc này, một thân hình trong bộ thanh sam lung la lung lay bước ra khỏi phòng, nghiêng người dựa vào lan can, phẩy tay về Bùi Tiền nói: "Trở về ngủ đi, đừng nghe hắn, sư phụ không chết được đâu."
 
-Bùi Tiễn nước mắt lưng tròng nói: "Vạn nhất thì sao?"
+Bùi Tiền nước mắt lưng tròng nói: "Vạn nhất thì sao?"
 
 Trần Bình An buồn cười nói: "Vậy lên lầu đi, sư phụ lại cho hắn giúp ngươi bóp cầm gân cốt, hãy nhớ lại những gì đã nói ở Lão Long thành, có muốn không? Ta đếm tới ba, nếu ngươi không trở về ngủ, ta sẽ bắt ngươi đi lên, mà muốn chạy thì không chạy được, về sau sư phụ cũng sẽ không quản ngươi nữa, mọi chuyện cứ để lão tiền bối xử trí."
 
 Trần Bình An vừa đếm tới ba.
 
-Bùi Tiễn liền chạy ra, vừa chạy vừa hét: "Không có vạn nhất, làm gì có gì vạn nhất, sư phụ lợi hại lắm."
+Bùi Tiền liền chạy ra, vừa chạy vừa hét: "Không có vạn nhất, làm gì có gì vạn nhất, sư phụ lợi hại lắm."
 
 Lão nhân cười lạnh nói: "Lương tâm cũng không có bao nhiêu."
 
 Trần Bình An ho khan vài tiếng, ánh mắt ôn nhu, nhìn theo hai tiểu nha đầu dần xa khuất, cười nói: "Đứa trẻ lớn như vậy đã rất khá, nhưng càng mong mỏi xa vời nhiều hơn, chính là chúng ta không đúng."
 
-Lão nhân lắc đầu nói: "Nếu đổi thành đệ tử bình thường, muộn một chút cũng không sao. Bùi Tiễn thì không giống, hạt giống tốt như vậy, càng sớm chịu khổ, thì đau khổ càng lớn, tiền đồ càng lớn. Mười ba, mười bốn tuổi, không nhỏ đâu. Nếu ta không nhớ lầm, lúc ngươi bằng tuổi ấy, cũng đã gần đạt được bản Hám Sơn quyền, bắt đầu luyện quyền rồi."
+Lão nhân lắc đầu nói: "Nếu đổi thành đệ tử bình thường, muộn một chút cũng không sao. Bùi Tiền thì không giống, hạt giống tốt như vậy, càng sớm chịu khổ, thì đau khổ càng lớn, tiền đồ càng lớn. Mười ba, mười bốn tuổi, không nhỏ đâu. Nếu ta không nhớ lầm, lúc ngươi bằng tuổi ấy, cũng đã gần đạt được bản Hám Sơn quyền, bắt đầu luyện quyền rồi."
 
-Trần Bình An cười nói: "Dù sao ta mới là sư phụ của Bùi Tiễn, ngươi nói không tính."
+Trần Bình An cười nói: "Dù sao ta mới là sư phụ của Bùi Tiền, ngươi nói không tính."
 
-Lão nhân liếc mắt nói: "Thế nào, thật sự định nuôi Bùi Tiễn làm con gái nuôi? Ngươi cần phải hiểu rằng, núi Lạc Phách cần một nhà giàu khó khăn, hoặc một gân cốt cứng cỏi, tiêu chí võ vận."
+Lão nhân liếc mắt nói: "Thế nào, thật sự định nuôi Bùi Tiền làm con gái nuôi? Ngươi cần phải hiểu rằng, núi Lạc Phách cần một nhà giàu khó khăn, hoặc một gân cốt cứng cỏi, tiêu chí võ vận."
 
-Trần Bình An đặt hai tay lên lan can, "Ta không muốn những thứ này, chỉ muốn Bùi Tiễn ở độ tuổi này, đã làm được rất nhiều điều không thích, sao chép sách, luyện đao luyện kiếm, đã đủ bận rộn rồi, chẳng lẽ thực sự mỗi ngày đều chơi bời lêu lổng? Như vậy thì cũng phải làm chút việc mà nàng thích."
+Trần Bình An đặt hai tay lên lan can, "Ta không muốn những thứ này, chỉ muốn Bùi Tiền ở độ tuổi này, đã làm được rất nhiều điều không thích, sao chép sách, luyện đao luyện kiếm, đã đủ bận rộn rồi, chẳng lẽ thực sự mỗi ngày đều chơi bời lêu lổng? Như vậy thì cũng phải làm chút việc mà nàng thích."
 
 Lão nhân hỏi: "Cái tiểu nha đầu kia, rốt cuộc là chuyện gì xảy ra?"
 

@@ -100,7 +100,7 @@ Có một chuyện Trần Bình An không tiết lộ. Trong hai thanh phi kiế
 
 Trước mắt bao người, các kiếm tiên đã xuất kiếm ngăn địch, hai vị gia chủ có tên khắc trên đầu tường kia chẳng qua thuận thế nhặt món hời. Khi đó ai dám giữ sức? Không dám.
 
-Ngoài việc kết luận Ẩn Quan Tiêu Dực là phản đồ, Trần Bình An thật ra cũng không tin được hai vị lão kiếm tiên có sát lực cực cao này. Thoạt nhìn, đây vốn là một chuyện vô cùng tồi tệ.
+Ngoài việc kết luận Ẩn Quan Tiêu Tiêu là phản đồ, Trần Bình An thật ra cũng không tin được hai vị lão kiếm tiên có sát lực cực cao này. Thoạt nhìn, đây vốn là một chuyện vô cùng tồi tệ.
 
 Nhưng trên thực tế, người tin được thì có cách dùng người tin được. Người không tin được cũng có cách sắp xếp dành cho người không tin được.
 
@@ -144,7 +144,7 @@ Trần Bình An dừng bút, suy nghĩ một chút, rồi cầm chiếc quạt x
 
 - Sau đó là đại yêu Hoàng Loan. Trong số bọn họ, Ngưỡng Chỉ rõ ràng là người thẳng thắn nhất.[?] Ngay cả chuyện tranh đấu giữa Duệ Lạc Hà và đại yêu tử địch, dưới mắt chúng ta, mưu kế của nàng vẫn rất đơn giản. Cho nên người có khả năng ra tay nhất là Ngưỡng Chỉ, hy vọng còn lớn hơn Hoàng Loan.
 
-- Vạn nhất thành công, bất kể Hoàng Loan hay Ngưỡng Chỉ chết trên đầu tường, chỉ cần một đại yêu đỉnh phong bỏ mạng trước mắt tất cả kiếm tu, Kiếm Khí Trường Thành đã lời lớn. Di chứng do Tiêu Ngọc phản bội để lại, đám kiếm tu mới của Ẩn Quan nhất mạch như chúng ta có thể một hơi bù đắp.
+- Vạn nhất thành công, bất kể Hoàng Loan hay Ngưỡng Chỉ chết trên đầu tường, chỉ cần một đại yêu đỉnh phong bỏ mạng trước mắt tất cả kiếm tu, Kiếm Khí Trường Thành đã lời lớn. Di chứng do Tiêu Tiêu phản bội để lại, đám kiếm tu mới của Ẩn Quan nhất mạch như chúng ta có thể một hơi bù đắp.
 
 - Ta cược cái vạn nhất này không phải vì cho rằng Ngưỡng Chỉ đầu óc không đủ dùng, ngu đến mức không biết nặng nhẹ. Ta cược nàng đang mang tội, cược nàng thân bất do kỷ, cược Hoàng Loan sẽ nhân đó châm thêm một mồi lửa nhỏ.
 

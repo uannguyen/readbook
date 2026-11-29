@@ -14,7 +14,7 @@ Ngẩng đầu nhìn chữ "Hi", hắn nghĩ đến lời thư của Thôi Đôn
 
 Rồi hắn đã đến giếng Thiết Tỏa, giờ đây đã được tư nhân mua lại và trở thành cấm địa, không cho phép dân chúng địa phương lấy nước, xung quanh được rào lại bằng hàng rào thấp bé.
 
-Trần Bình An nghĩ ngay đến việc gặp gỡ thanh niên Phong Vĩ, một người cao lớn, tính tình ôn hòa, mặc áo đen, không chỉ riêng hắn mà cả Bùi Tiễn đều cảm thấy thanh niên đó là một người tốt, có lẽ thật sự là người tốt. Sau này, Trần Bình An mới dám can đảm mạo hiểm lên Cung Liễu đảo, cảm thấy may mắn vì có hắn, nghĩ rằng có thể dạy ra một người như thanh niên này từ Lưu Lão Thành, không thể là xấu được. Thực tế chứng minh Trần Bình An đã thành công, chỉ có điều có lúc mâu thuẫn với Lưu Lão Thành, mỗi lần nghĩ đến, vẫn khiến hắn thấy sợ hãi.
+Trần Bình An nghĩ ngay đến việc gặp gỡ thanh niên Phong Vĩ, một người cao lớn, tính tình ôn hòa, mặc áo đen, không chỉ riêng hắn mà cả Bùi Tiền đều cảm thấy thanh niên đó là một người tốt, có lẽ thật sự là người tốt. Sau này, Trần Bình An mới dám can đảm mạo hiểm lên Cung Liễu đảo, cảm thấy may mắn vì có hắn, nghĩ rằng có thể dạy ra một người như thanh niên này từ Lưu Lão Thành, không thể là xấu được. Thực tế chứng minh Trần Bình An đã thành công, chỉ có điều có lúc mâu thuẫn với Lưu Lão Thành, mỗi lần nghĩ đến, vẫn khiến hắn thấy sợ hãi.
 
 Đột nhiên, Trần Bình An nở nụ cười. Không biết tại sao, lúc này đứng bên ngoài hàng rào nhìn cái giếng, có chút giống như lúc đầu ở núi Đảo Huyền, nhìn xa về phía Kiếm Khí trường thành "Thiên Môn", nơi có một người đàn ông ôm kiếm ngồi trên tấm bia đá, và một tiểu đồng ngồi trên bồ đoàn đọc sách. Trần Bình An đi khắp nơi, cảm thấy nơi này, so với trấn nhỏ này, như chốn ngọa hổ tàng long, có lẽ chỉ có núi Đảo Huyền, với tư cách là một trong những ngôi chùa lớn nhất Đại Ly, đúng là do Đạo lão nhị viết nên.
 
@@ -134,13 +134,13 @@ Bởi vậy, câu châm ngôn "làm người giữ lại một đường" vẫn 
 
 Cuối cùng, một phong thư là gửi cho Đồng Diệp châu Thái Bình sơn của Chung Khôi. Cần gửi về hướng Lão Long thành, rồi gửi đi bằng phi kiếm. Những lá thư còn lại chỉ gửi đến núi Ngưu Giác, chỉ cần không phải là nơi quá vắng vẻ và quá yếu kém ở đỉnh núi là có thể thuận lợi đến. Thế nhưng, việc gửi bằng phi kiếm nay bị Đại Ly quân đội một mực khống chế, vì vậy vẫn cần nhờ đại kỳ của Ngụy Bách, chuyện không còn cách nào khác, đổi thành Nguyễn Cung thì tự nhiên không cần quá tốn sức. Dù sao, vẫn là khí hậu núi Lạc Phách chưa thay đổi.
 
-Viết xong một phong thư, Trần Bình An tìm được Bùi Tiễn và Chu Liễm để họ mang đến núi Ngưu Giác.
+Viết xong một phong thư, Trần Bình An tìm được Bùi Tiền và Chu Liễm để họ mang đến núi Ngưu Giác.
 
-Bùi Tiễn hào hứng bừng bừng.
+Bùi Tiền hào hứng bừng bừng.
 
 Hắn đã muốn rủ áo xanh tiểu đồng và phấn váy nữ đồng cùng nhau chạy đi, vui một mình chưa bằng vui chung.
 
-Chỉ là lại bị Trần Bình An gọi lại, Bùi Tiễn đành phải xuống núi cùng lão đầu bếp. Không hỏi qua sư phụ có thể mang theo con Cừ Hoàng hay không, Trần Bình An nói có thể, Bùi Tiễn lúc này mới vui vẻ đi ra sân nhỏ.
+Chỉ là lại bị Trần Bình An gọi lại, Bùi Tiền đành phải xuống núi cùng lão đầu bếp. Không hỏi qua sư phụ có thể mang theo con Cừ Hoàng hay không, Trần Bình An nói có thể, Bùi Tiền lúc này mới vui vẻ đi ra sân nhỏ.
 
 Vốn cho rằng mình chỉ có lần sau mới có thể lăn xả giang hồ, để cùng sư phụ đòi một thân da lông ngắn con lừa, không ngờ hôm nay đã có thể cưỡi con ngựa cao to, vậy thì về sau cũng không cần lăn lộn giang hồ nữa, cưỡi ngựa dạo chơi quanh núi Lạc Phách có sao đâu? Còn không phải cần phải đối mặt với nhiều người xấu, nếu đói bụng có thể trở về núi Lạc Phách, không lo ăn mặc, như vậy giang hồ, nhỏ thuộc về nhỏ, có thể nàng sẽ rất vừa lòng.
 
@@ -166,7 +166,7 @@ Trần Bình An dẫn theo áo xanh tiểu đồng và phấn váy nữ đồng,
 
 Phấn váy nữ đồng ngồi bên cạnh Trần Bình An, vị trí hướng về phía bắc, như vậy sẽ không có vật cản che mất tầm nhìn của lão gia mình về phía nam.
 
-Áo xanh tiểu đồng ngồi đối diện với Trần Bình An, khẽ vươn tay, khiến phấn váy nữ đồng lấy ra một thanh hạt dưa. Đã quen với việc gặm hạt dưa cùng với Bùi Tiễn, nàng cảm thấy mình như đang đóng vai người bán hạt dưa.
+Áo xanh tiểu đồng ngồi đối diện với Trần Bình An, khẽ vươn tay, khiến phấn váy nữ đồng lấy ra một thanh hạt dưa. Đã quen với việc gặm hạt dưa cùng với Bùi Tiền, nàng cảm thấy mình như đang đóng vai người bán hạt dưa.
 
 Trần Bình An nghiêm mặt nói: "Các ngươi vẫn chưa có chính thức tên, cũng không có chuyện gì. Về sau, núi Lạc Phách có thể sẽ có một môn phái, nói không chừng còn tổ sư đường nữa. Chỉ có điều tên gọi của các ngươi, các ngươi vẫn phải tự giấu kín. Ta đây mấy năm cũng không hỏi các ngươi, về sau cũng sẽ không. Dù cho núi Lạc Phách có trở thành đỉnh núi chính thức trong tu hành, ta cũng sẽ không có yêu cầu gì với các ngươi. Ta có thể đặt lời ở đây, về sau ai nhiều lời, cứ việc nói với ta, ta sẽ cùng hắn nói chuyện. Nhưng mà tương lai sẽ ghi trên gia phả tổ sư tên của các ngươi, bởi vậy các ngươi có thích dùng tên giả hay không?"
 

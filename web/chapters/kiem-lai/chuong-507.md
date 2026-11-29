@@ -442,7 +442,7 @@ Chuyện nhỏ đó thật sự rất nhỏ.
 
 Ở góc phố phía xa, có một thanh niên khôi ngô, tình cờ ở đó, và còn tình cờ là người quen của Trần Bình An. Chính là người đã nhận được cơ duyên từ giếng Thiết Tỏa tại Ly Châu động thiên, hắn đã nói với Trần Bình An rằng giếng nước tiên nhân đang được cất giữ ở đâu có thể mua được.
 
-Bùi Tiễn từng nói, đó là một người tốt.
+Bùi Tiền từng nói, đó là một người tốt.
 
 Trần Bình An cũng cảm thấy như vậy.
 

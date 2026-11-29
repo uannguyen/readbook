@@ -124,7 +124,7 @@ Trên đường đi, thỉnh thoảng Trần Bình An thấy các tu sĩ du lị
 
 Môi trường nuôi dưỡng con người, tu sĩ Bắc Câu Lô Châu, bất kể cao thấp cảnh giới, so với những người trong bến đò Bảo Bình châu lại có phần cởi mở hơn, thần sắc không coi ai ra gì, rất phóng khoáng.
 
-Nếu Bùi Tiễn có mặt ở đây, chắc chắn sẽ cảm thấy như cá gặp nước.
+Nếu Bùi Tiền có mặt ở đây, chắc chắn sẽ cảm thấy như cá gặp nước.
 
 Trần Bình An muốn gọi thêm hai chén trà âm trầm, không phải vì khát mà do quy định ở đây rằng ba bát nước trà sẽ phải trả một viên Tuyết hoa tiền. Uống không đầy ba bát thì cũng mất một viên Tuyết hoa tiền.
 
@@ -318,7 +318,7 @@ Lão lái đò chỉ biết thở dài, cảm thấy tiếc cho người trẻ t
 
 Trần Bình An rời khỏi bến đò, bắt đầu nhanh chân chạy, chỉ hận rằng ngự kiếm lên không đủ chói mắt, bằng không thì đã chạy xa hơn nữa.
 
-Gỡ hồ lô ra, uống một hớp rượu lớn, Trần Bình An đè nén cảm xúc, cười lớn, học theo Bùi Tiễn mà đi dạo một chút, hưng phấn nghĩ: "Ta Trần Bình An thế nhưng là một người từng trải!"
+Gỡ hồ lô ra, uống một hớp rượu lớn, Trần Bình An đè nén cảm xúc, cười lớn, học theo Bùi Tiền mà đi dạo một chút, hưng phấn nghĩ: "Ta Trần Bình An thế nhưng là một người từng trải!"
 
 Sau khi cười xong, Trần Bình An lại một phen hoảng sợ, lau mồ hôi lạnh trên trán, thật tốt, may mà mình nhạy bén, nếu không thì đã bị Ninh cô nương đánh cho mấy hồi, chưa kể lần sau gặp mặt còn dám mong ôm nàng một cái hay hôn môi sao...
 

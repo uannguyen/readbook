@@ -132,7 +132,7 @@ Bản lĩnh đoán tâm tư người khác, hắn học được khá nhiều t�
 
 Thôi Sàm nói:
 
-- Tả Hữu vốn định đón ngươi về Hạo Nhiên thiên hạ, nhưng bị Tiêu Sàm dây dưa, mãi không thoát thân được.[?]
+- Tả Hữu vốn định đón ngươi về Hạo Nhiên thiên hạ, nhưng bị Tiêu Tiêu dây dưa, mãi không thoát thân được.[?]
 
 Trần Bình An thở nhẹ. Không đến mới tốt. Chuyến này của Tả sư huynh vốn đã đầy nguy hiểm.
 
@@ -144,7 +144,7 @@ Nhìn về Thập Vạn Đại Sơn phía nam, Thôi Sàm nói:
 
 - Rất nhiều.
 
-Thôi Sàm chỉ lặp lại hai chữ ấy, nhưng trong thời gian qua đã có bao chuyện lớn xảy ra. Lưu Xoa hỏi kiếm Nhật Nguyệt tại Nam Bà Sa châu. Tiền nhiệm Ẩn Quan Tiêu Quýnh chém Phi Thăng cảnh Tuân Uyên ở Đồng Diệp châu.[?] Bạch Dã một mình mang bốn kiếm tới Phù Diêu châu, khiêu chiến mấy vị vương tọa.[?] Sau khi giải khế ước, Vương Chu mở đại độc ở Bảo Bình châu thành công, trở thành chân long đầu tiên của nhân gian.[?] Dương lão nhân mở lại Phi Thăng đài. Kiếm tu Bắc Câu Lô châu gấp rút xuống nam cứu viện Bảo Bình châu. Lão phu tử ngồi trên đỉnh Tuệ Sơn, trấn áp đại tổ Thác Nguyệt Sơn. Lễ Thánh canh giữ Hạo Nhiên ngoài trời.
+Thôi Sàm chỉ lặp lại hai chữ ấy, nhưng trong thời gian qua đã có bao chuyện lớn xảy ra. Lưu Xoa hỏi kiếm Nhật Nguyệt tại Nam Bà Sa châu. Tiền nhiệm Ẩn Quan Tiêu Tiêu chém Phi Thăng cảnh Tuân Uyên ở Đồng Diệp châu.[?] Bạch Dã một mình mang bốn kiếm tới Phù Diêu châu, khiêu chiến mấy vị vương tọa.[?] Sau khi giải khế ước, Vương Chu mở đại độc ở Bảo Bình châu thành công, trở thành chân long đầu tiên của nhân gian.[?] Dương lão nhân mở lại Phi Thăng đài. Kiếm tu Bắc Câu Lô châu gấp rút xuống nam cứu viện Bảo Bình châu. Lão phu tử ngồi trên đỉnh Tuệ Sơn, trấn áp đại tổ Thác Nguyệt Sơn. Lễ Thánh canh giữ Hạo Nhiên ngoài trời.
 
 Rồi hết việc lớn này đến việc lớn khác, khiến người ta hoa cả mắt. Bảo Bình châu bé nhỏ lại có nhiều người kỳ lạ và biến cố kinh người nhất.
 

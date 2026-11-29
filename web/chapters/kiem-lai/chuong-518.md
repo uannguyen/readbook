@@ -810,55 +810,55 @@ Sau khi trời sáng, ngoài hẻm Nê Bình tổ trạch, pháo nổ đùng đ�
 
 Một cái nha đầu than đen hai tay ôm ngực, gật gật đầu, tỏ vẻ tương đối hài lòng, sư phụ nhà năm nay vẫn hợp khẩu vị, còn rất phong phú.
 
-Bùi Tiễn chặt chẽ tuân thủ lời thầy, không dám chỉ lo chính mình thả pháo, bằng không thì nàng tính khí, hận không thể đánh thức toàn bộ dân chúng trong trấn nhỏ.
+Bùi Tiền chặt chẽ tuân thủ lời thầy, không dám chỉ lo chính mình thả pháo, bằng không thì nàng tính khí, hận không thể đánh thức toàn bộ dân chúng trong trấn nhỏ.
 
-Bùi Tiễn buông tha pháo, vung tay lên, "Đi, đánh nhau đi!"
+Bùi Tiền buông tha pháo, vung tay lên, "Đi, đánh nhau đi!"
 
-Nữ đồng mặc váy phấn không tham gia náo nhiệt, phải giữ nhà. Thạch Nhu càng không muốn phụng bồi Bùi Tiễn hồ đồ, nàng về Long Tuyền quận một thời gian sau, cũng dần thân cận với nữ đồng mặc váy phấn.
+Nữ đồng mặc váy phấn không tham gia náo nhiệt, phải giữ nhà. Thạch Nhu càng không muốn phụng bồi Bùi Tiền hồ đồ, nàng về Long Tuyền quận một thời gian sau, cũng dần thân cận với nữ đồng mặc váy phấn.
 
-Áo xanh tiểu đồng vội vàng đuổi theo Bùi Tiễn, lo lắng cho thiên hạ không loạn.
+Áo xanh tiểu đồng vội vàng đuổi theo Bùi Tiền, lo lắng cho thiên hạ không loạn.
 
 Áo xanh tiểu đồng, sau khi lần đầu nhìn thấy lão nhân còng xuống cùng nha đầu than đen, cảm thấy mình với tư cách là núi Lạc Phách tiền bối cao nhân, phải có sự thể hiện tương xứng, vì vậy luôn đè nặng tâm lý: nhanh nhẹn tính tình, mỗi ngày đều phải làm ra vẻ, rất là mệt mỏi, điều này làm cho nữ đồng mặc váy phấn rất không thích ứng.
 
 Về sau phát hiện tiểu hắc than căn bản không hiểu chính mình nói gì, chỉ là trợn to mắt ngẩn người ra, hắn liền buông tay buông chân, cùng nàng điên chơi, cưỡi con rắn đen bụng sinh kim tuyến, trèo đèo lội suối.
 
-Cùng Bùi Tiễn sống lâu như vậy, áo xanh tiểu đồng trong lòng những điều này quanh quẩn không đi, phiền muộn và thất vọng, trong lúc vô hình đã phai nhạt một vài phần.
+Cùng Bùi Tiền sống lâu như vậy, áo xanh tiểu đồng trong lòng những điều này quanh quẩn không đi, phiền muộn và thất vọng, trong lúc vô hình đã phai nhạt một vài phần.
 
 Về phần Chu Liễm, thấy lão nhân họ Thôi rất cung kính, nhưng chỉ dừng lại ở mức đó.
 
-Trong mắt Bùi Tiễn, giống như lão đầu bếp vừa đến Long Tuyền quận đã mất đi vẻ kiêu ngạo. Ngược lại, hắn và gương mặt tuấn mỹ của lão gia sơn thần lại nói chuyện rất hợp, thường xuyên đi núi Phi Vân đến nhà làm khách.
+Trong mắt Bùi Tiền, giống như lão đầu bếp vừa đến Long Tuyền quận đã mất đi vẻ kiêu ngạo. Ngược lại, hắn và gương mặt tuấn mỹ của lão gia sơn thần lại nói chuyện rất hợp, thường xuyên đi núi Phi Vân đến nhà làm khách.
 
-Bùi Tiễn mang theo áo xanh tiểu đồng đi khắp phố lớn ngõ nhỏ "Đi cửa này đến nhà khác", kết quả rất thất vọng.
+Bùi Tiền mang theo áo xanh tiểu đồng đi khắp phố lớn ngõ nhỏ "Đi cửa này đến nhà khác", kết quả rất thất vọng.
 
 Không một đối thủ nào dám bước ra một trận chiến.
 
-Bùi Tiễn đập chân, "Thật không có sức lực!"
+Bùi Tiền đập chân, "Thật không có sức lực!"
 
 Áo xanh tiểu đồng cười ha hả nói: "Không phải còn có cái tán loạn chó thổ nha, tìm nó đi!"
 
-Bùi Tiễn do dự một chút, "Tháng Giêng Mùng Một mà, không tốt lắm đâu?"
+Bùi Tiền do dự một chút, "Tháng Giêng Mùng Một mà, không tốt lắm đâu?"
 
 Áo xanh tiểu đồng gãi gãi cằm, "Cũng đúng. Vậy sáng mai hãy nói?"
 
-Bùi Tiễn gật gật đầu.
+Bùi Tiền gật gật đầu.
 
-Bùi Tiễn cái gọi là "đánh nhau", nhưng thật ra là trong trấn nhỏ, ngõ hẻm nuôi những con ngỗng trắng lớn, thật sự là kiêu ngạo đến cực điểm, ma cũ bắt nạt ma mới.
+Bùi Tiền cái gọi là "đánh nhau", nhưng thật ra là trong trấn nhỏ, ngõ hẻm nuôi những con ngỗng trắng lớn, thật sự là kiêu ngạo đến cực điểm, ma cũ bắt nạt ma mới.
 
 Lớn như vậy một cái ngõ hẻm, ai đi đường nấy, nước giếng không phạm nước sông, đều không được? Không nên mổ ta? Chẳng lẽ không biết khiêu khích cao thủ, là muốn trả giá bằng huyết lệ đại giới sao?
 
-Lúc trước, lần thứ nhất hiệp lộ tương phùng, Bùi Tiễn cùng vị kình địch kia đấu trí so sức, rốt cuộc đã bắt được cái ngỗng rõ ràng ở cổ, xoay tròn tại chỗ vài vòng, hét lớn: "Đi ngươi!"
+Lúc trước, lần thứ nhất hiệp lộ tương phùng, Bùi Tiền cùng vị kình địch kia đấu trí so sức, rốt cuộc đã bắt được cái ngỗng rõ ràng ở cổ, xoay tròn tại chỗ vài vòng, hét lớn: "Đi ngươi!"
 
 Chóng mặt chóng mặt.
 
-Chưa từng nghĩ rằng cái ngỗng kia càng bị áp chế thì bùng nổ càng mạnh, vỗ cánh chém giết, Bùi Tiễn cũng tìm ra được khiếu môn, lần lượt đắc thủ, trên đất đầy lông ngỗng trắng như tuyết, nàng nhặt lên, dùng đồng tiền làm đầu quả cầu.
+Chưa từng nghĩ rằng cái ngỗng kia càng bị áp chế thì bùng nổ càng mạnh, vỗ cánh chém giết, Bùi Tiền cũng tìm ra được khiếu môn, lần lượt đắc thủ, trên đất đầy lông ngỗng trắng như tuyết, nàng nhặt lên, dùng đồng tiền làm đầu quả cầu.
 
-Dần dần, mỗi khi chúng gặp cái đen thui nha đầu kia, chúng chủ động đi đường vòng. Điều này làm cho Bùi Tiễn cảm thấy có chút cô đơn, nhưng cũng vui vẻ, cảm giác mình đã nếm trải được vị trí cao cũng không khỏi rét vì lạnh của tông sư, nghĩ rằng mình còn trẻ mà đã có tiền đồ lớn như vậy, không hổ là đại đệ tử khai sơn, chưa để sư phụ mất mặt ở quê hương.
+Dần dần, mỗi khi chúng gặp cái đen thui nha đầu kia, chúng chủ động đi đường vòng. Điều này làm cho Bùi Tiền cảm thấy có chút cô đơn, nhưng cũng vui vẻ, cảm giác mình đã nếm trải được vị trí cao cũng không khỏi rét vì lạnh của tông sư, nghĩ rằng mình còn trẻ mà đã có tiền đồ lớn như vậy, không hổ là đại đệ tử khai sơn, chưa để sư phụ mất mặt ở quê hương.
 
-Sau đó, Bùi Tiễn cùng áo xanh tiểu đồng đang ở phía tây trong núi lớn, gặp một con chó dã đặc biệt.
+Sau đó, Bùi Tiền cùng áo xanh tiểu đồng đang ở phía tây trong núi lớn, gặp một con chó dã đặc biệt.
 
 Cái này còn chịu nổi sao?
 
-Bùi Tiễn thế nhưng có chí lớn, trong đó một cái, chính là muốn đánh con chó dã kia.
+Bùi Tiền thế nhưng có chí lớn, trong đó một cái, chính là muốn đánh con chó dã kia.
 
 Sau đó chính là một trận truy đuổi đầy khắp núi đồi.
 
@@ -866,11 +866,11 @@ Sau đó chính là một trận truy đuổi đầy khắp núi đồi.
 
 Đáng thương cho cái chó dã xui xẻo kia, hôm nay chỗ dựa vừa vặn không có ở Long Tuyền quận, chỉ có thể kẹp đuôi mà chạy trốn bốn phía. Quan trọng là, mặc dù nó chạy tới đỉnh Long Tuyền Kiếm Tông, cũng không thể tránh được một kiếp số phận. Hai cái tên khốn kiếp độc ác đó, vẫn không ngừng xông lên núi. Những đệ tử tiên sư gặp được cũng không dám quản, Nguyễn Cung thấy vậy, ngược lại còn vui vẻ, chẳng hề ngăn cản, để cho hai tên đang gây rối đó tùy ý.
 
-Bùi Tiễn thì không quên lễ nghi, cầm gậy leo núi, khi gặp Nguyễn Cung, ôm quyền hành lễ, rất có phong độ giang hồ.
+Bùi Tiền thì không quên lễ nghi, cầm gậy leo núi, khi gặp Nguyễn Cung, ôm quyền hành lễ, rất có phong độ giang hồ.
 
 Trong khi bên cạnh đệ tử không có chút tươi cười, Nguyễn Cung lại cười vuốt đầu tiểu nha đầu, nói rằng nếu sau này muốn vào tông môn học kiếm, bất kể treo hay không treo tên, đều có thể.
 
-Bùi Tiễn đã từ chối tại chỗ, bởi vì mình là đại đệ tử khai sơn.
+Bùi Tiền đã từ chối tại chỗ, bởi vì mình là đại đệ tử khai sơn.
 
 Nàng đối với vị thánh nhân lừng lẫy trong quân tử này, thực sự không sợ hãi, trái lại có chút thân cận, bởi vì nàng giấu một bí mật nhỏ.
 
@@ -882,53 +882,53 @@ Chắc rằng nếu hắn hiểu được ý nghĩ của tiểu nha đầu này,
 
 Còn muốn tức giận mắng cái tiểu tử họ Trần kia, thật sự là tâm đen không chết, thọc gậy bánh xe, làm người khác khó lòng đề phòng.
 
-Bùi Tiễn và áo xanh tiểu đồng đi đến hẻm Nê Bình gần đó, Bùi Tiễn đột nhiên chạy tới cái giếng Thiết Tỏa đã mất khóa, nằm bên cạnh đó, đi đến bên trong nhìn.
+Bùi Tiền và áo xanh tiểu đồng đi đến hẻm Nê Bình gần đó, Bùi Tiền đột nhiên chạy tới cái giếng Thiết Tỏa đã mất khóa, nằm bên cạnh đó, đi đến bên trong nhìn.
 
 Áo xanh tiểu đồng ngồi xổm bên cạnh, hỏi: "Làm gì vậy?"
 
-Bùi Tiễn nói khẽ: "Tự các ngươi nói Long Tuyền quận cất giấu nhiều đồ vật giá trị, ta muốn xem bên trong có bảo bối hay không, nếu có thì chẳng phải là phát tài sao?"
+Bùi Tiền nói khẽ: "Tự các ngươi nói Long Tuyền quận cất giấu nhiều đồ vật giá trị, ta muốn xem bên trong có bảo bối hay không, nếu có thì chẳng phải là phát tài sao?"
 
 Áo xanh tiểu đồng lườm mắt: "Ta khuyên ngươi đừng suy nghĩ, địa phương khác còn dễ nói, nhưng ở đây hôm nay là cấm địa tư gia rồi, cũng là vì mặt mũi của ta lớn, ngươi mới có thể không bị ai cản trở mà thoải mái đến đây. Ngươi có nhận ra là đã không có người dân nào ở trấn nhỏ đến cấp nước hay không?"
 
-Bùi Tiễn thất vọng, đánh tay vào nhau: "Thế nào lại như vậy, đã đến thăm quê hương của sư phụ, lại không tìm được thứ nào tốt!"
+Bùi Tiền thất vọng, đánh tay vào nhau: "Thế nào lại như vậy, đã đến thăm quê hương của sư phụ, lại không tìm được thứ nào tốt!"
 
 Áo xanh tiểu đồng gãi đầu, không biết phải làm thế nào.
 
-Cùng Bùi Tiễn nói về cơ duyên mà không chú ý, người ta căn bản mặc kệ, còn thuận miệng nói bóng gió, khiến người ta cảm thấy không thoải mái.
+Cùng Bùi Tiền nói về cơ duyên mà không chú ý, người ta căn bản mặc kệ, còn thuận miệng nói bóng gió, khiến người ta cảm thấy không thoải mái.
 
 Thật sự là đánh đàn cho trâu nghe, cảm giác mình đã cho áo xanh tiểu đồng đủ thứ dữ dội, song vẫn chẳng biết làm sao.
 
 Hai người ngồi ở miệng giếng, áo xanh tiểu đồng thở dài.
 
-Bùi Tiễn hỏi: "Có chuyện gì vậy?"
+Bùi Tiền hỏi: "Có chuyện gì vậy?"
 
 Áo xanh tiểu đồng nặn mặt: "Không hiểu nổi ta và vị Ngự Giang thủy thần huynh đệ kia, hôm nay không biết ra sao."
 
-Bùi Tiễn ồ một tiếng: "Thế thì sao, còn có thể thế nào, khoảng cách ngươi không còn, người ta có sống nổi đâu. Không phải ta nói ngươi, ngươi suy nghĩ quá nhiều, làm gì có ích gì."
+Bùi Tiền ồ một tiếng: "Thế thì sao, còn có thể thế nào, khoảng cách ngươi không còn, người ta có sống nổi đâu. Không phải ta nói ngươi, ngươi suy nghĩ quá nhiều, làm gì có ích gì."
 
 Áo xanh tiểu đồng liếc mắt.
 
-Bùi Tiễn khoanh tay trước ngực, không quan tâm đến những điều trên của áo xanh tiểu đồng, phối hợp ưu sầu nói: "Sư phụ cũng thật là, đã lâu chưa trở lại."
+Bùi Tiền khoanh tay trước ngực, không quan tâm đến những điều trên của áo xanh tiểu đồng, phối hợp ưu sầu nói: "Sư phụ cũng thật là, đã lâu chưa trở lại."
 
 Áo xanh tiểu đồng gật đầu: "Người này không đáng tin cậy, thế nhưng đang nợ ta nhiều cái hồng bao."
 
-Bùi Tiễn do dự một chút, xoay người, từ Lão Long thành Quế phu nhân đưa cho mình thêu trong túi bên cạnh, lấy ra vài đồng tiền, "Coi như là sư phụ ta đưa cho ngươi tiền lì xì, có đủ không?"
+Bùi Tiền do dự một chút, xoay người, từ Lão Long thành Quế phu nhân đưa cho mình thêu trong túi bên cạnh, lấy ra vài đồng tiền, "Coi như là sư phụ ta đưa cho ngươi tiền lì xì, có đủ không?"
 
-Áo xanh tiểu đồng sững sờ nhìn Bùi Tiễn, thấy nàng thả vài đồng tiền trong lòng bàn tay, lập tức đau buồn tràn đầy phẫn uất, nhưng vẫn vươn tay ra, muốn cầm lấy mấy đồng tiền đó.
+Áo xanh tiểu đồng sững sờ nhìn Bùi Tiền, thấy nàng thả vài đồng tiền trong lòng bàn tay, lập tức đau buồn tràn đầy phẫn uất, nhưng vẫn vươn tay ra, muốn cầm lấy mấy đồng tiền đó.
 
-Bùi Tiễn lại cười ha ha, thu tay lại, bỏ vào túi thêu, "Nằm mơ đi, nhiều tiền như vậy, ta không thể để lại."
+Bùi Tiền lại cười ha ha, thu tay lại, bỏ vào túi thêu, "Nằm mơ đi, nhiều tiền như vậy, ta không thể để lại."
 
-Sau đó, Bùi Tiễn thu liễm niềm vui, vỗ vỗ vai áo xanh tiểu đồng, "Lăn lộn đến bực bội như vậy, lại không buông tha cả mấy đồng tiền, ngươi cũng thật không dễ dàng. Không sao, sư phụ ta nói một câu, thủ được mây mờ trăng tỏ minh, ta sẽ tiễn đưa ngươi những lời này, ta giảng nghĩa khí có được không?"
+Sau đó, Bùi Tiền thu liễm niềm vui, vỗ vỗ vai áo xanh tiểu đồng, "Lăn lộn đến bực bội như vậy, lại không buông tha cả mấy đồng tiền, ngươi cũng thật không dễ dàng. Không sao, sư phụ ta nói một câu, thủ được mây mờ trăng tỏ minh, ta sẽ tiễn đưa ngươi những lời này, ta giảng nghĩa khí có được không?"
 
 Áo xanh tiểu đồng ôm đầu, k** r*n lên.
 
 Cái thời gian khổ sở này sao mà trôi qua lâu thế.
 
-Bùi Tiễn thở dài: "Thật là một cái chưa trưởng thành, đành phải một lần nữa xuất ra cái mấy đồng tiền kia, đưa cho áo xanh tiểu đồng, "Cầm lấy đi.""
+Bùi Tiền thở dài: "Thật là một cái chưa trưởng thành, đành phải một lần nữa xuất ra cái mấy đồng tiền kia, đưa cho áo xanh tiểu đồng, "Cầm lấy đi.""
 
 Áo xanh tiểu đồng lập tức tươi cười rạng rỡ.
 
-Bùi Tiễn làm ra vẻ lắc đầu, dạy dỗ: "Thấy tiền thì sáng mắt, không có tiền đồ!"
+Bùi Tiền làm ra vẻ lắc đầu, dạy dỗ: "Thấy tiền thì sáng mắt, không có tiền đồ!"
 
 Lại một năm nữa đã qua xuân.
 

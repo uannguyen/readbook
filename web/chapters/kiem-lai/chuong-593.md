@@ -408,7 +408,7 @@ Mọi thứ đều diễn ra thuận lợi. Có lẽ vị Chu Phì thực sự n
 
 Nếu như đến lần hợp tác này, đương nhiên hai bên sẽ so tài cao thấp.
 
-Khương Thượng Chân quyết định rằng đây là cơ hội không thể bỏ qua, vì Chu Liễm có đòn sát thủ chính là đệ tử khai sơn Bùi Tiễn của Trần Bình An.
+Khương Thượng Chân quyết định rằng đây là cơ hội không thể bỏ qua, vì Chu Liễm có đòn sát thủ chính là đệ tử khai sơn Bùi Tiền của Trần Bình An.
 
 Cuối cùng, Khương Thượng Chân đã bị thuyết phục.
 
@@ -510,25 +510,25 @@ Nguyên lý rất giản đơn.
 
 Trong lịch sử, Lý Liễu từng quản lý qua một số động thiên phúc địa, trong đó có một nơi gọi là Liên Y động thiên, Lưu Hà châu Bích Triều phúc địa. Chúng thậm chí đã từng nằm trong danh sách ba mươi sáu và bảy mươi hai, chỉ có điều kết cục so với động thiên Ly Châu hạ xuống còn tệ hơn, giờ đây đã bị nghiền nát và quên lãng.
 
-Mấy ngày qua, Bùi Tiễn đều trong trạng thái bế quan.
+Mấy ngày qua, Bùi Tiền đều trong trạng thái bế quan.
 
 Ngày dài đêm thâu, nàng chỉ làm một việc.
 
-Tại tòa lầu trúc, Bùi Tiễn chăm chú sao chép sách trên thư án.
+Tại tòa lầu trúc, Bùi Tiền chăm chú sao chép sách trên thư án.
 
 Nàng không thể làm nhanh.
 
 Chỉ có thể từng chữ từng chữ viết ra thật cẩn thận.
 
-Là đỉnh núi tiểu quản gia phấn váy, Trần Như Sơ, nàng đang cố gắng kiêm nhiệm cả công việc của Chu Mễ Lạp, đang giúp đỡ Bùi Tiễn sao chép sách, mang trà rót nước và bóp vai gõ lưng cho nàng.
+Là đỉnh núi tiểu quản gia phấn váy, Trần Như Sơ, nàng đang cố gắng kiêm nhiệm cả công việc của Chu Mễ Lạp, đang giúp đỡ Bùi Tiền sao chép sách, mang trà rót nước và bóp vai gõ lưng cho nàng.
 
-Cuối cùng, vào một buổi trưa, Bùi Tiễn nhẹ nhàng đặt bút xuống, đứng lên, làm một tư thế dồn khí, "Thần công đại thành!"
+Cuối cùng, vào một buổi trưa, Bùi Tiền nhẹ nhàng đặt bút xuống, đứng lên, làm một tư thế dồn khí, "Thần công đại thành!"
 
 Trần Như Sơ hỏi: "Thật sao? Đã sao chép xong rồi sao?"
 
-Bùi Tiễn liếc mắt nói: "Không chỉ trả sạch món nợ, còn học theo tỷ tỷ Bảo Bình, sao chép thêm một tuần sách."
+Bùi Tiền liếc mắt nói: "Không chỉ trả sạch món nợ, còn học theo tỷ tỷ Bảo Bình, sao chép thêm một tuần sách."
 
-Bùi Tiễn khoanh tay trước ngực, cười lạnh nói: "Từ ngày mai, ta sẽ bắt đầu luyện quyền, kế tiếp, Thôi tiền bối sẽ biết rõ, một Bùi Tiễn tâm vô tạp niệm, tuyệt đối không phải là hắn có thể tùy ý lải nhải."
+Bùi Tiền khoanh tay trước ngực, cười lạnh nói: "Từ ngày mai, ta sẽ bắt đầu luyện quyền, kế tiếp, Thôi tiền bối sẽ biết rõ, một Bùi Tiền tâm vô tạp niệm, tuyệt đối không phải là hắn có thể tùy ý lải nhải."
 
 Trần Như Sơ muốn nói nhưng lại thôi.
 
@@ -538,43 +538,43 @@ Nàng sẽ không làm mất đi tinh thần.
 
 Chu Mễ Lạp tranh thủ thời gian giơ hai tay lên, nhanh chóng vỗ tay.
 
-Bùi Tiễn ghé vào đống sách đã sao chép chồng chất trên thư án, chơi trong chốc lát với các bảo bối truyền thừa của mình, sau đó thu lại, vượt qua án thư, nói muốn dẫn hai nàng đi ra ngoài giải sầu.
+Bùi Tiền ghé vào đống sách đã sao chép chồng chất trên thư án, chơi trong chốc lát với các bảo bối truyền thừa của mình, sau đó thu lại, vượt qua án thư, nói muốn dẫn hai nàng đi ra ngoài giải sầu.
 
 Trần Như Sơ lấy thêm một ít hạt dưa, Chu Mễ Lạp cầm gậy leo núi.
 
-Bùi Tiễn tự tin tiến về phía tòa nhà của lão đầu bếp, muốn tìm sư phụ từ Bắc Câu Lô Châu, đã lừa gạt sư mẫu chưa về nhà.
+Bùi Tiền tự tin tiến về phía tòa nhà của lão đầu bếp, muốn tìm sư phụ từ Bắc Câu Lô Châu, đã lừa gạt sư mẫu chưa về nhà.
 
 Kết quả lại không có ở nhà.
 
-Bùi Tiễn quyết định tìm lão đầu bếp.
+Bùi Tiền quyết định tìm lão đầu bếp.
 
-Khi đi nửa đường, một con chó thổ xuất hiện, Bùi Tiễn một cái nhảy qua, tay tát mạnh vào đầu chó, tay kia giữ chặt miệng nó, thành thạo vặn qua, khiến cho con chó đó ngả đầu.
+Khi đi nửa đường, một con chó thổ xuất hiện, Bùi Tiền một cái nhảy qua, tay tát mạnh vào đầu chó, tay kia giữ chặt miệng nó, thành thạo vặn qua, khiến cho con chó đó ngả đầu.
 
-Bùi Tiễn ngồi chồm hổm trên mặt đất, hỏi: "Ngươi muốn tạo phản sao? Đã lâu như vậy không ló mặt? Nói đi! Cho một lời giải thích, tha cho ngươi khỏi chết!"
+Bùi Tiền ngồi chồm hổm trên mặt đất, hỏi: "Ngươi muốn tạo phản sao? Đã lâu như vậy không ló mặt? Nói đi! Cho một lời giải thích, tha cho ngươi khỏi chết!"
 
 Cảnh tượng đó khiến cho chú chó thổ nhỏ không ngừng nức nở nghẹn ngào.
 
-Bùi Tiễn khẽ vặn tay, đầu chú chó trong nháy mắt đã quay sang hướng khác, gật đầu tán thưởng: "Thật can đảm khi đương đầu với một cao thủ giết người như nhổ cỏ, có thể không nói một lời. Với khí chất anh hùng như vậy, chắc chắn sẽ không chết đâu."
+Bùi Tiền khẽ vặn tay, đầu chú chó trong nháy mắt đã quay sang hướng khác, gật đầu tán thưởng: "Thật can đảm khi đương đầu với một cao thủ giết người như nhổ cỏ, có thể không nói một lời. Với khí chất anh hùng như vậy, chắc chắn sẽ không chết đâu."
 
 Chú chó thổ, như hiểu được điều gì, liền vẫy đuôi.
 
-Bùi Tiễn lại không có ý định buông tha nó, "Tội chết có thể miễn, nhưng tội sống khó tha."
+Bùi Tiền lại không có ý định buông tha nó, "Tội chết có thể miễn, nhưng tội sống khó tha."
 
-Nàng nâng tay lên, Chu Mễ Lạp lập tức đưa tới một cây gậy leo núi. Đánh chó cần phải có công cụ, khi chọc tổ ong vò vẽ, gậy leo núi sẽ phát huy tác dụng nhiều hơn. Đó là những gì Bùi Tiễn tự nói, nhưng việc này khiến nàng tức giận, kêu lên: "Hạt dưa!"
+Nàng nâng tay lên, Chu Mễ Lạp lập tức đưa tới một cây gậy leo núi. Đánh chó cần phải có công cụ, khi chọc tổ ong vò vẽ, gậy leo núi sẽ phát huy tác dụng nhiều hơn. Đó là những gì Bùi Tiền tự nói, nhưng việc này khiến nàng tức giận, kêu lên: "Hạt dưa!"
 
-Nữ đồng trong phấn váy nhanh chóng thả một nắm hạt dưa vào tay Bùi Tiễn. Nàng vừa nhai hạt dưa vừa giữ chặt miệng chú chó thổ, "Này, học theo sách vở của bậc cao nhân, cười lạnh lùng một cái."
+Nữ đồng trong phấn váy nhanh chóng thả một nắm hạt dưa vào tay Bùi Tiền. Nàng vừa nhai hạt dưa vừa giữ chặt miệng chú chó thổ, "Này, học theo sách vở của bậc cao nhân, cười lạnh lùng một cái."
 
 Chú chó thổ có chút bối rối, miệng giật giật.
 
-Bùi Tiễn tiếp tục: "Đổi phong cách một chút, học theo những kẻ xấu trong tiểu thuyết võ hiệp, cười một cách tà mị đi."
+Bùi Tiền tiếp tục: "Đổi phong cách một chút, học theo những kẻ xấu trong tiểu thuyết võ hiệp, cười một cách tà mị đi."
 
 Chú chó thổ cũng cố gắng thay đổi biểu cảm, kéo khóe miệng lên.
 
-Bùi Tiễn nhíu mày, chú chó thổ bắt đầu cảm thấy không ổn và cố gắng giãy giụa.
+Bùi Tiền nhíu mày, chú chó thổ bắt đầu cảm thấy không ổn và cố gắng giãy giụa.
 
-Rồi Bùi Tiễn kéo chú chó thổ, nàng đứng dậy, xoay tròn một vòng, khiến nó bay ra xa khoảng bảy tám trượng.
+Rồi Bùi Tiền kéo chú chó thổ, nàng đứng dậy, xoay tròn một vòng, khiến nó bay ra xa khoảng bảy tám trượng.
 
-Sau đó, Bùi Tiễn tiếp tục nhai hạt dưa, nhìn sang bên cạnh, thấy một nam tử cùng một thiếu nữ trẻ tuổi đang đứng đó.
+Sau đó, Bùi Tiền tiếp tục nhai hạt dưa, nhìn sang bên cạnh, thấy một nam tử cùng một thiếu nữ trẻ tuổi đang đứng đó.
 
 Nàng nghiêng đầu nhìn hồi lâu, bỗng dưng nở nụ cười rạng rỡ rồi cúi người chào.
 
@@ -586,15 +586,15 @@ Chu Mễ Lạp cũng học theo.
 
 Khương Thượng Chân nhìn về phía cô bé đã từng khiến hắn chú ý khi lần đầu gặp gỡ. Hắn cười tủm tỉm nói: "Hôm nay đã trở thành đại đệ tử của Trần Bình An rồi à? Rất tốt! Ta thấy Trần Bình An có mắt nhìn, sẵn sàng dẫn ngươi rời khỏi Ngẫu Hoa phúc địa."
 
-Bùi Tiễn gật đầu như gà con mổ thóc.
+Bùi Tiền gật đầu như gà con mổ thóc.
 
 Hắn, người tâng bốc không chịu được, lại nhận biết được sư phụ của mình, thật sự là phúc khí tổ tiên, nên thành tâm thắp hương.
 
-Vì thế, Bùi Tiễn cười nói: "Tiền bối, có ghé qua miếu Sơn Thần trên đỉnh núi không?"
+Vì thế, Bùi Tiền cười nói: "Tiền bối, có ghé qua miếu Sơn Thần trên đỉnh núi không?"
 
 Khương Thượng Chân cười đáp: "Đã qua rồi."
 
-Bùi Tiễn lại hỏi: "Như vậy có ghé qua Long Châu Thành hoàng các không?"
+Bùi Tiền lại hỏi: "Như vậy có ghé qua Long Châu Thành hoàng các không?"
 
 Châu Thành Hoàng chính là một tiểu nhân có hương khói, hôm nay nàng là một tiểu lâu la nữa. Bởi vì trước đây nó dẫn đường tìm thấy tổ ong vò vẽ lớn, còn phải thưởng cho nàng một đồng tiền. Lão gia ở đó vẫn chưa đến đây nhận chức hầu, nhưng hai bên đã sớm nhận biết nhau từ trước, lúc đó Bảo Bình tỷ tỷ đã có mặt. Chỉ có điều thời gian gần đây, lão vẫn không thấy xuất hiện.
 
@@ -602,7 +602,7 @@ Vì vậy, nếu có cơ hội, nàng cũng nghĩ đến việc tăng thêm hư�
 
 Khương Thượng Chân lắc đầu nói: "Chỗ đó thực sự là ta chưa qua."
 
-Sau khi từ biệt Khương Thượng Chân, Bùi Tiễn dẫn hai người bạn đi lên bậc thang, cùng nhau ngồi lại.
+Sau khi từ biệt Khương Thượng Chân, Bùi Tiền dẫn hai người bạn đi lên bậc thang, cùng nhau ngồi lại.
 
 Chu Liễm đưa Sầm Uyên Ky từ bên sườn núi, cô đang từ giữa sườn núi đi l*n đ*nh luyện quyền.
 
@@ -796,17 +796,17 @@ Thôi Đông Sơn vung tay áo trắng như tuyết, miệng la hét như cưỡ
 
 Tại lầu trúc trên núi Lạc Phách tầng hai.
 
-Bùi Tiễn vừa mới khó khăn né tránh một đòn, đã bị một đòn tiếp theo đánh trúng trán, bị đẩy vào vách tường, bị đóng đinh bởi cú đấm đó.
+Bùi Tiền vừa mới khó khăn né tránh một đòn, đã bị một đòn tiếp theo đánh trúng trán, bị đẩy vào vách tường, bị đóng đinh bởi cú đấm đó.
 
 Lão nhân chân trần, mặt không đổi sắc nói: "Ta lấy thế gian chia bốn cảnh đánh ngươi ba cảnh, nhưng sao ngươi vẫn sống sót sau bao lần như vậy? Ngươi có phải là phế vật không? Nếu sư phụ của ngươi cũng là một phế vật, thì ngươi chính là một phế vật không có tư cách làm đệ tử của Trần Bình An!"
 
-Giống như đang bị treo trên tường, Bùi Tiễn chảy máu từ thất khiếu, nàng ráng sức mở to mắt và phun ra một búng máu vào lão nhân.
+Giống như đang bị treo trên tường, Bùi Tiền chảy máu từ thất khiếu, nàng ráng sức mở to mắt và phun ra một búng máu vào lão nhân.
 
 Lão nhân không tránh, chỉ dùng sức mạnh bạo phát ra, nếu như lầu trúc này là một ngôi nhà bình thường, có lẽ cái đầu nhỏ bé kia đã sớm dập vào.
 
 Lão nhân cười lạnh nói: "Không phục? Ngươi có bản lĩnh mở miệng nói không? Phế vật làm phế vật! Nếu ta là Trần Bình An, ta đã sớm cho ngươi ra đi để tránh cái thiếu mặt xấu hổ này!"
 
-Một cú đấm của lão nhân đánh cho Bùi Tiễn vốn dĩ đang chảy máu, đến nỗi khuôn mặt nàng không còn thấy một chút sức sống.
+Một cú đấm của lão nhân đánh cho Bùi Tiền vốn dĩ đang chảy máu, đến nỗi khuôn mặt nàng không còn thấy một chút sức sống.
 
 Một cánh tay nhỏ bé run rẩy nâng lên, không có chút sức lực, chỉ nhẹ nhàng chạm vào vai lão nhân.
 
@@ -814,7 +814,7 @@ Cảm giác này giống như cào gãi ngứa.
 
 Lão nhân tựa hồ đang tức giận, liền dùng bàn tay của mình nắm chặt đầu nàng, dựng lên và vung ra ngoài, đánh vào vách tường, rồi rơi xuống đất.
 
-Bùi Tiễn hoàn toàn hôn mê.
+Bùi Tiền hoàn toàn hôn mê.
 
 Lão nhân tiến lại bên cạnh nàng, ngồi xổm xuống, đưa ngón tay vào không trung điểm một cái.
 
@@ -828,4 +828,4 @@ Lão nhân cười thầm trong bụng, khoái ý như chưa từng có.
 
 Cú đấm này.
 
-Sẽ làm cho Bùi Tiễn mạnh mẽ nhất vào mọi cảnh giới!
+Sẽ làm cho Bùi Tiền mạnh mẽ nhất vào mọi cảnh giới!

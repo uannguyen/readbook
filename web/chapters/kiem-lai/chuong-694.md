@@ -1130,7 +1130,7 @@ Cố Xán cười:
 
 Tiệt Giang chân quân Lưu Chí Mậu ngày trước, nay là tu sĩ thượng ngũ cảnh, cung phụng Chân Cảnh tông, sau cuộc vấn đáp thầy trò trước khi bế quan đã hoàn toàn coi hắn là đích truyền duy nhất, để lại Tiệt Giang Chân Kinh liên quan căn bản đại đạo. Sư tỷ Điền Hồ Quân nay xem tiểu sư đệ là cọng cỏ cứu mạng cuối cùng.
 
-Đại Ly tướng quân trẻ tuổi Quan Thiên Nhiên từng đóng ở Vân Lâu thành tuy đã rời đi, võ tướng kế nhiệm rõ ràng là bằng hữu của vị đích huyền tôn Quan thị ấy, loại người trên bàn rượu chỉ nâng chén thấp hơn Quan Thiên Nhiên[?]. Cố Xán biết đó là bằng hữu mà cũng không phải bằng hữu, nhưng không quan trọng.
+Đại Ly tướng quân trẻ tuổi Quan Ế Nhiên từng đóng ở Vân Lâu thành tuy đã rời đi, võ tướng kế nhiệm rõ ràng là bằng hữu của vị đích huyền tôn Quan thị ấy, loại người trên bàn rượu chỉ nâng chén thấp hơn Quan Ế Nhiên[?]. Cố Xán biết đó là bằng hữu mà cũng không phải bằng hữu, nhưng không quan trọng.
 
 Tân đế Thạch Hào quốc Hàn Tĩnh Linh, Lễ bộ thị lang trẻ tuổi Hoàng Hạc[?] cùng nhiều “bạn cũ” Thư Giản hồ lần lượt tới tìm hắn.
 

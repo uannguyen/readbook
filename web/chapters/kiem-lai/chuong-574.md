@@ -186,11 +186,11 @@ Sau đó, hắn nhẹ nhàng đặt tay lên đầu nàng, "Ta biết ngươi kh
 
 Hắc y tiểu cô nương gật đầu, "Ta sẽ nhớ. Nhưng ta thật sự chỉ nhớ được hơn phân nửa."
 
-Trần Bình An uống rượu, "Những điều trước đó không nhớ cũng không sao. Nhưng những thứ tiếp theo ngươi nhất định phải ghi nhớ. Thứ nhất, quê hương ta là ở Bảo Bình châu, có một vùng gọi là Long Tuyền quận, ở đó có nhiều ngọn núi, trong số đó có một ngọn núi tên là Lạc Phách, ta có một đệ tử khai sơn tên là Bùi Tiễn. Ngươi nhất định không được nói lỡ miệng rằng ngươi đã gõ vào đầu nàng ấy, hơn nữa không phải chỉ một hay hai lần. Ngươi không cần sợ nàng ấy, hãy cứ làm theo những gì ta dạy, nói sư phụ nàng gửi lời, bảo nàng phải chăm chỉ sao chép và đọc sách. Như vậy là đủ rồi."
+Trần Bình An uống rượu, "Những điều trước đó không nhớ cũng không sao. Nhưng những thứ tiếp theo ngươi nhất định phải ghi nhớ. Thứ nhất, quê hương ta là ở Bảo Bình châu, có một vùng gọi là Long Tuyền quận, ở đó có nhiều ngọn núi, trong số đó có một ngọn núi tên là Lạc Phách, ta có một đệ tử khai sơn tên là Bùi Tiền. Ngươi nhất định không được nói lỡ miệng rằng ngươi đã gõ vào đầu nàng ấy, hơn nữa không phải chỉ một hay hai lần. Ngươi không cần sợ nàng ấy, hãy cứ làm theo những gì ta dạy, nói sư phụ nàng gửi lời, bảo nàng phải chăm chỉ sao chép và đọc sách. Như vậy là đủ rồi."
 
 Nói đến đây, Trần Bình An thu tay lại, loạng choàng bầu rượu, cười nói: "Có thể nói thêm, sư phụ nàng rất nhớ nàng đấy."
 
-Trần Bình An tiếp tục: "Chuyện thứ hai, ta còn có một học sinh tên là Thôi Đông Sơn. Nếu ngươi gặp hắn, nếu cảm thấy hắn thật sự ngốc nghếch hơn bất kỳ ai, thì đừng sợ hắn. Nếu hắn dám bắt nạt ngươi, hãy mượn một cuốn sổ của Bùi Tiễn viết lại, sau này ta sẽ giúp ngươi trả thù. Còn có một lão đầu bếp tên là Chu Liễm, nếu có chuyện gì, ngươi cũng có thể tìm họ để nói chuyện. Núi Lạc Phách còn nhiều người khác... Khi đến Long Tuyền quận, hãy tự mình làm quen với họ là tốt nhất."
+Trần Bình An tiếp tục: "Chuyện thứ hai, ta còn có một học sinh tên là Thôi Đông Sơn. Nếu ngươi gặp hắn, nếu cảm thấy hắn thật sự ngốc nghếch hơn bất kỳ ai, thì đừng sợ hắn. Nếu hắn dám bắt nạt ngươi, hãy mượn một cuốn sổ của Bùi Tiền viết lại, sau này ta sẽ giúp ngươi trả thù. Còn có một lão đầu bếp tên là Chu Liễm, nếu có chuyện gì, ngươi cũng có thể tìm họ để nói chuyện. Núi Lạc Phách còn nhiều người khác... Khi đến Long Tuyền quận, hãy tự mình làm quen với họ là tốt nhất."
 
 Trần Bình An quay đầu, nhẹ nhàng gọi: "Chu Mễ Lạp."
 

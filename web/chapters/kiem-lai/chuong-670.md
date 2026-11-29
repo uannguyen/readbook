@@ -46,7 +46,7 @@ Bùi Tiền không biết ngỗng trắng nghĩ gì, chắc hẳn gặp nhiều 
 
 Nàng có ấn tượng không tệ về Úc Thù Phu, cảm thấy nữ tử này rất rộng lượng. Lý do rất đơn giản: lúc trước vấn quyền thất bại, bị sư phụ ấn đầu xuống tường, nàng cũng không tức giận.
 
-Giá như Sầm Uyên Cơ và Bạch Thủ đều có lòng dạ như vậy thì tốt rồi.
+Giá như Sầm Uyên Ky và Bạch Thủ đều có lòng dạ như vậy thì tốt rồi.
 
 Đầu tường rất rộng, Úc Thù Phu không ngẩng đầu, chỉ nhìn trời đất bao la phía nam. Ba người lần lượt đi qua, cầm theo gậy leo núi.
 

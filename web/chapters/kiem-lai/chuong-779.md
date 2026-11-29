@@ -26,7 +26,7 @@ Ly Chân tương đối biết điều. Thấy tình thế không ổn, lo thầ
 
 Đại kiếm tiên Trương Lộc đang ngồi xếp bằng trên cọc buộc ngựa, bèn ném cho hắn một bình tiên tửu của Vũ Long tông:
 
-- Tiêu Ngọc sai người đưa tới. Ngươi uống tiết kiệm chút, ta đến hôm nay mới như chim én ngậm bùn, góp nhặt được hơn hai trăm vò.
+- Tiêu Tiêu sai người đưa tới. Ngươi uống tiết kiệm chút, ta đến hôm nay mới như chim én ngậm bùn, góp nhặt được hơn hai trăm vò.
 
 Ly Chân cảm thấy tập tục đời sau của Kiếm Khí Trường Thành thật sự bị những người đọc sách xứ khác như A Lương, Ẩn Quan làm hại. Hôm nay kiếm thuật không cao, nhưng ai nấy đều biết ăn nói.
 
@@ -314,7 +314,7 @@ Dù đã xác định bình rượu không có gì khác thường, chỉ là m�
 
 Vạn năm qua, ở Man Hoang thiên hạ, cường giả vi tôn. Lão già mù chiếm cứ một phương là một trong số ít cảnh giới thứ mười bốn đếm được trên đầu ngón tay ở mấy tòa thiên hạ.
 
-Man Hoang thiên hạ hiện giờ, sau khi Tiêu Tiển đi qua Cổ Tỉnh Thâm Uyên, lại có thêm một vị. Chẳng qua nàng dùng khí vận hợp đạo Man Hoang thiên hạ, không phải thuần túy dùng bản mạng phi kiếm hợp đạo thiên địa.
+Man Hoang thiên hạ hiện giờ, sau khi Tiêu Tiêu đi qua Cổ Tỉnh Thâm Uyên, lại có thêm một vị. Chẳng qua nàng dùng khí vận hợp đạo Man Hoang thiên hạ, không phải thuần túy dùng bản mạng phi kiếm hợp đạo thiên địa.
 
 Cảnh giới thứ mười bốn quá huyền diệu khó lường, khác biệt giữa hai bên rốt cuộc ở đâu, không ai có thể hỏi.
 

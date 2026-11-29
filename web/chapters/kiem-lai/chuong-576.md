@@ -368,47 +368,47 @@ Hoàng hôn buông xuống bên trong Long Tuyền quận, hẻm Kỵ Long, mộ
 
 Một cô nha đầu có nước da đen nhẻm bưng ghế đẩu ngồi ở cửa ra vào, bên trong cửa hàng, Thạch Nhu thỉnh thoảng liếc mắt ra bên ngoài để xem động tĩnh.
 
-Bùi Tiễn thường ngồi ở cửa ra vào, gặm hạt dưa. Thạch Nhu biết rõ, cô bé đang chờ sư phụ của mình.
+Bùi Tiền thường ngồi ở cửa ra vào, gặm hạt dưa. Thạch Nhu biết rõ, cô bé đang chờ sư phụ của mình.
 
-Khi Trần Bình An từ núi Ngưu Giác xuống bến đò và hướng về Bắc Câu Lô Châu, ngay từ đầu có Chu Liễm nhìn chằm chằm vào trường tư bên kia. Hắn đã chăm chú theo dõi khoảng một tuần. Cuối cùng, Bùi Tiễn cũng đã quen sống nơi đó, không còn nghĩ đến việc leo tường cúp học nữa.
+Khi Trần Bình An từ núi Ngưu Giác xuống bến đò và hướng về Bắc Câu Lô Châu, ngay từ đầu có Chu Liễm nhìn chằm chằm vào trường tư bên kia. Hắn đã chăm chú theo dõi khoảng một tuần. Cuối cùng, Bùi Tiền cũng đã quen sống nơi đó, không còn nghĩ đến việc leo tường cúp học nữa.
 
-Tuy nhiên, điều đó cũng không có nghĩa là hắn ngừng quan tâm. Một lần, Chu Liễm đi học và hỏi thăm về tình hình gần đây. Kết quả, hắn vừa vui mừng vừa lo lắng. Vui mừng vì Bùi Tiễn ở trường học không có xung đột hay cãi vã, nhưng lo lắng vì thầy đồ đối với Bùi Tiễn cực kỳ bất lực. Cô bé không hề có ý thức tôn trọng sách vở thánh hiền, mỗi khi đến lớp, cô thường ngồi cẩn thận bên cạnh cửa sổ, lặng lẽ vẽ những hình tiểu nhân ở các góc của sách. Sau khi tan học, cô lại xô đẩy sách ra, khiến một vị thầy đồ nổi giận lật xem tất cả sách vở của Bùi Tiễn. Kết quả thật đáng ngạc nhiên, không tờ nào còn nguyên vẹn. Những hình tiểu nhân đó vẽ thật đơn giản, chỉ là một vòng tròn cho đầu, năm nhánh cong cho thân hình và tứ chi. Cuối cùng, khi cô đóng sách lại, những tiểu nhân đó hoặc là đang đánh nhau, hoặc là tập luyện kiếm thuật.
+Tuy nhiên, điều đó cũng không có nghĩa là hắn ngừng quan tâm. Một lần, Chu Liễm đi học và hỏi thăm về tình hình gần đây. Kết quả, hắn vừa vui mừng vừa lo lắng. Vui mừng vì Bùi Tiền ở trường học không có xung đột hay cãi vã, nhưng lo lắng vì thầy đồ đối với Bùi Tiền cực kỳ bất lực. Cô bé không hề có ý thức tôn trọng sách vở thánh hiền, mỗi khi đến lớp, cô thường ngồi cẩn thận bên cạnh cửa sổ, lặng lẽ vẽ những hình tiểu nhân ở các góc của sách. Sau khi tan học, cô lại xô đẩy sách ra, khiến một vị thầy đồ nổi giận lật xem tất cả sách vở của Bùi Tiền. Kết quả thật đáng ngạc nhiên, không tờ nào còn nguyên vẹn. Những hình tiểu nhân đó vẽ thật đơn giản, chỉ là một vòng tròn cho đầu, năm nhánh cong cho thân hình và tứ chi. Cuối cùng, khi cô đóng sách lại, những tiểu nhân đó hoặc là đang đánh nhau, hoặc là tập luyện kiếm thuật.
 
-Vị thầy đồ ngày hôm đó vừa tức cười vừa buồn bã, nhưng không lập tức nổi giận. Hắn bắt đầu hỏi Bùi Tiễn về bài học, muốn nàng đọc thuộc lòng một đoạn văn, không ngờ tiểu cô nương lại có thể thuộc lòng một cách trôi chảy. Hắn cũng chỉ nhắc nhở nàng không được vẽ bậy lên sách vở thánh hiền, nếu không, nàng không biết làm thế nào để học cùng những giáo trình bên ngoài, còn việc học thì vẫn không có gì tiến triển, tiểu nhân vẫn cứ vẽ một cách chăm chỉ.
+Vị thầy đồ ngày hôm đó vừa tức cười vừa buồn bã, nhưng không lập tức nổi giận. Hắn bắt đầu hỏi Bùi Tiền về bài học, muốn nàng đọc thuộc lòng một đoạn văn, không ngờ tiểu cô nương lại có thể thuộc lòng một cách trôi chảy. Hắn cũng chỉ nhắc nhở nàng không được vẽ bậy lên sách vở thánh hiền, nếu không, nàng không biết làm thế nào để học cùng những giáo trình bên ngoài, còn việc học thì vẫn không có gì tiến triển, tiểu nhân vẫn cứ vẽ một cách chăm chỉ.
 
-Mỗi khi tan học, thỉnh thoảng Bùi Tiễn sẽ một mình đi xuống gốc cây gần đó để bắt trở về. Nàng thường đặt lên một tờ giấy Tuyên trắng như tuyết, một tay chắn trước bàn, tay còn lại cầm bút, vẽ lên giấy. Nàng thích vẽ những con kiến nằm trong một mê cung mà nàng tạo ra, làm cho chúng đi vòng quanh khổ sở. Bởi vì Long Vĩ khê Trần thị công tử đã dặn dò tất cả thầy cô, cứ đối đãi Bùi Tiễn như những đứa trẻ khác trong Long Tuyền quận, cho nên tất cả thầy cô đều chỉ biết đến tiểu hắc than này, sống ở cửa hàng Áp Tuế bên hẻm Kỵ Long. Trừ khi thảo luận với thầy, còn không, nàng hầu như không nói chuyện với ai tại trường. Mỗi khi tan học, nàng đều ưa thích đi lên cầu thang bên hẻm Kỵ Long và lại nghiêng người đi ngang, trông thật kỳ quái. Các bạn học ở trường tư không quá thân thiết với nàng.
+Mỗi khi tan học, thỉnh thoảng Bùi Tiền sẽ một mình đi xuống gốc cây gần đó để bắt trở về. Nàng thường đặt lên một tờ giấy Tuyên trắng như tuyết, một tay chắn trước bàn, tay còn lại cầm bút, vẽ lên giấy. Nàng thích vẽ những con kiến nằm trong một mê cung mà nàng tạo ra, làm cho chúng đi vòng quanh khổ sở. Bởi vì Long Vĩ khê Trần thị công tử đã dặn dò tất cả thầy cô, cứ đối đãi Bùi Tiền như những đứa trẻ khác trong Long Tuyền quận, cho nên tất cả thầy cô đều chỉ biết đến tiểu hắc than này, sống ở cửa hàng Áp Tuế bên hẻm Kỵ Long. Trừ khi thảo luận với thầy, còn không, nàng hầu như không nói chuyện với ai tại trường. Mỗi khi tan học, nàng đều ưa thích đi lên cầu thang bên hẻm Kỵ Long và lại nghiêng người đi ngang, trông thật kỳ quái. Các bạn học ở trường tư không quá thân thiết với nàng.
 
 Thời gian trôi qua, một số thông tin cũng được truyền ra rằng cô bé da đen này rất tham tiền, hàng ngày đều giúp đỡ cửa hàng Áp Tuế bán hàng kiếm tiền.
 
-Cũng đã có người khác khẳng định rằng trước đây họ đã từng thấy cô bé này thích tranh cãi với một con ngỗng trắng lớn. Có người còn nói Bùi Tiễn mỗi sáng tự ý hò hét như gà gáy, âm thanh thật ồn ào. Có người lại bảo cô bé đã từng bắt nạt ngỗng trắng lớn, thậm chí còn có thể cùng gà trống lớn ở phía Bắc thị trấn đánh nhau, vừa la hét vừa ra quyền.
+Cũng đã có người khác khẳng định rằng trước đây họ đã từng thấy cô bé này thích tranh cãi với một con ngỗng trắng lớn. Có người còn nói Bùi Tiền mỗi sáng tự ý hò hét như gà gáy, âm thanh thật ồn ào. Có người lại bảo cô bé đã từng bắt nạt ngỗng trắng lớn, thậm chí còn có thể cùng gà trống lớn ở phía Bắc thị trấn đánh nhau, vừa la hét vừa ra quyền.
 
-Sau khi Chu Liễm đến trường tư một lần, hắn về cửa hàng và đã trò chuyện với Bùi Tiễn, nhưng không thấy nàng vẽ tiểu nhân hay vẽ trên giấy Tuyên để ngăn cản con kiến nào.
+Sau khi Chu Liễm đến trường tư một lần, hắn về cửa hàng và đã trò chuyện với Bùi Tiền, nhưng không thấy nàng vẽ tiểu nhân hay vẽ trên giấy Tuyên để ngăn cản con kiến nào.
 
 Chỉ thấy sau giờ học, nàng tìm một nơi yên tĩnh ở gần hẻm Kỵ Long, dùng bùn đất làm thành những bức tượng nhỏ, tự mình sắp xếp và chỉ huy chúng đánh nhau. Nàng chỉ cần tạo ra ba bốn mươi bức tượng nhỏ, mỗi khi trận đấu kết thúc, nàng lại thu dọn ngay lập tức và cất giữ cẩn thận những bức tượng vừa làm xong.
 
 Thạch Nhu nhìn thấy cảnh tượng đó, đã thầm nói với Chu Liễm rằng không cần phải can thiệp vào chuyện này.
 
-Tuy nhiên, sau đó có hai chuyện xảy ra. Chuyện đầu tiên là có một ngày Bùi Tiễn chép sách xong thì xúc động chạy đến làm tướng quân trong một trận chiến mùa thu, nhưng nhanh chóng lại trở về.
+Tuy nhiên, sau đó có hai chuyện xảy ra. Chuyện đầu tiên là có một ngày Bùi Tiền chép sách xong thì xúc động chạy đến làm tướng quân trong một trận chiến mùa thu, nhưng nhanh chóng lại trở về.
 
-Khi Thạch Nhu hỏi, Bùi Tiễn có vẻ rầu rĩ, đứng sau quầy, tựa đầu lên quầy và kể rằng cách đó vài ngày trời đã đổ mưa to, không may hai quân tướng sĩ đã bỏ mạng.
+Khi Thạch Nhu hỏi, Bùi Tiền có vẻ rầu rĩ, đứng sau quầy, tựa đầu lên quầy và kể rằng cách đó vài ngày trời đã đổ mưa to, không may hai quân tướng sĩ đã bỏ mạng.
 
-Điều này khiến Thạch Nhu lo lắng, bởi cái khôn ngoan nhiệt huyết của Bùi Tiễn mà lại để cho những người lính phải chịu đựng mưa bão, có lẽ Chu Liễm cũng sẽ có ý kiến tương tự.
+Điều này khiến Thạch Nhu lo lắng, bởi cái khôn ngoan nhiệt huyết của Bùi Tiền mà lại để cho những người lính phải chịu đựng mưa bão, có lẽ Chu Liễm cũng sẽ có ý kiến tương tự.
 
 Chuyện thứ hai lại khiến Chu Liễm nhíu mày. Sau khi biết thông tin từ Thạch Nhu, hắn đã vội vã từ núi Lạc Phách chạy đến hẻm Kỵ Long.
 
-Thạch Nhu cho hắn biết rằng vào ngày tan học, Bùi Tiễn đã dẫn theo một con ngỗng trắng lớn đã chết về cửa hàng Áp Tuế và sau đó chôn nó ở đâu đó không rõ.
+Thạch Nhu cho hắn biết rằng vào ngày tan học, Bùi Tiền đã dẫn theo một con ngỗng trắng lớn đã chết về cửa hàng Áp Tuế và sau đó chôn nó ở đâu đó không rõ.
 
-Bùi Tiễn lúc đó đang ở trong phòng mình, chăm chú đọc sách.
+Bùi Tiền lúc đó đang ở trong phòng mình, chăm chú đọc sách.
 
-Chu Liễm đứng ở cửa lớn của cửa hàng. Thạch Nhu nói Bùi Tiễn không muốn nói gì, tự nàng đã tìm kiếm thông tin.
+Chu Liễm đứng ở cửa lớn của cửa hàng. Thạch Nhu nói Bùi Tiền không muốn nói gì, tự nàng đã tìm kiếm thông tin.
 
-Trên đường về sau giờ học, Bùi Tiễn đã bị một người phụ nữ trong phố chặn lại, họ khẳng định Bùi Tiễn đã đánh chết ngỗng trắng, mắng mỏ thật thậm tệ. Bùi Tiễn ban đầu đã phủ nhận, nhưng người phụ nữ đó vẫn lao vào đánh nàng. Bùi Tiễn tránh né và chỉ nói rằng không phải nàng là người gây ra chuyện này. Cuối cùng, Bùi Tiễn đã lấy ra túi tiền của mình, đưa cho người phụ nữ đó hai hạt bạc và một ít đồng tiền để nàng có thể mua con ngỗng đã chết, nhưng khẳng định rằng ngỗng trắng không phải do nàng đánh chết.
+Trên đường về sau giờ học, Bùi Tiền đã bị một người phụ nữ trong phố chặn lại, họ khẳng định Bùi Tiền đã đánh chết ngỗng trắng, mắng mỏ thật thậm tệ. Bùi Tiền ban đầu đã phủ nhận, nhưng người phụ nữ đó vẫn lao vào đánh nàng. Bùi Tiền tránh né và chỉ nói rằng không phải nàng là người gây ra chuyện này. Cuối cùng, Bùi Tiền đã lấy ra túi tiền của mình, đưa cho người phụ nữ đó hai hạt bạc và một ít đồng tiền để nàng có thể mua con ngỗng đã chết, nhưng khẳng định rằng ngỗng trắng không phải do nàng đánh chết.
 
-Thạch Nhu lo lắng hỏi Chu Liễm giờ phải làm sao, có cần nói chuyện với Bùi Tiễn hay không.
+Thạch Nhu lo lắng hỏi Chu Liễm giờ phải làm sao, có cần nói chuyện với Bùi Tiền hay không.
 
-Chu Liễm lúc ấy quay lưng về phía quầy hàng, nhìn ra con đường ở hẻm Kỵ Long, nói rằng không phải là không thể trò chuyện, nhưng vô ích thôi, Bùi Tiễn tính tình như vậy, chỉ biết nghe theo ai đó, ngươi Thạch Nhu có lẽ cũng không hiểu rõ ràng lắm.
+Chu Liễm lúc ấy quay lưng về phía quầy hàng, nhìn ra con đường ở hẻm Kỵ Long, nói rằng không phải là không thể trò chuyện, nhưng vô ích thôi, Bùi Tiền tính tình như vậy, chỉ biết nghe theo ai đó, ngươi Thạch Nhu có lẽ cũng không hiểu rõ ràng lắm.
 
-Thạch Nhu có ý nghĩ tìm cách, nói rằng sẽ đi tìm người phụ nữ đó nhờ giúp đỡ và dùng một chút thủ đoạn để tìm ra những đứa trẻ không tốt ở trường, để hai bên cùng xin lỗi Bùi Tiễn.
+Thạch Nhu có ý nghĩ tìm cách, nói rằng sẽ đi tìm người phụ nữ đó nhờ giúp đỡ và dùng một chút thủ đoạn để tìm ra những đứa trẻ không tốt ở trường, để hai bên cùng xin lỗi Bùi Tiền.
 
 Kết quả, cái người thích cười bông đùa là Chu Liễm lại bùng nổ, nhăn mặt nói rằng không cần phải làm gì cả, chỉ là việc này thôi sao?
 
@@ -416,37 +416,37 @@ Thậm chí Thạch Nhu còn trắng bệch mặt.
 
 Cuối cùng, Chu Liễm cũng chỉ đứng giữa trời ở cửa hàng, lặng lẽ quay về núi Lạc Phách, không làm gì cả.
 
-Sau đó, Bùi Tiễn tiếp tục không để người khác lo lắng về mình, ngoan ngoãn đến trường nghe giảng bài của thầy, đi học đúng giờ, về nhà đúng giờ. Khi rảnh rỗi, nàng lại giúp đỡ cửa hàng buôn bán, sao chép sách, tẩu thung, luyện tập kiếm pháp của mình. Tuy nhiên, điều này lại khiến Thạch Nhu càng thêm lo lắng.
+Sau đó, Bùi Tiền tiếp tục không để người khác lo lắng về mình, ngoan ngoãn đến trường nghe giảng bài của thầy, đi học đúng giờ, về nhà đúng giờ. Khi rảnh rỗi, nàng lại giúp đỡ cửa hàng buôn bán, sao chép sách, tẩu thung, luyện tập kiếm pháp của mình. Tuy nhiên, điều này lại khiến Thạch Nhu càng thêm lo lắng.
 
-Thạch Nhu thà rằng Bùi Tiễn đánh một cái vào người phụ nữ trong phố hoặc là cãi nhau với một thầy đồ nào đó ở trường.
+Thạch Nhu thà rằng Bùi Tiền đánh một cái vào người phụ nữ trong phố hoặc là cãi nhau với một thầy đồ nào đó ở trường.
 
 Nhưng tất cả những điều đó đều không xảy ra.
 
 Lúc này, Thạch Nhu mới nhận ra, không chỉ Trần Bình An ở lại nơi không có núi Lạc Phách, mà chính là hai cái núi Lạc Phách.
 
-Trong khi hắn không có ở bên Bùi Tiễn, có lẽ đang tồn tại hai phiên bản Bùi Tiễn khác nhau.
+Trong khi hắn không có ở bên Bùi Tiền, có lẽ đang tồn tại hai phiên bản Bùi Tiền khác nhau.
 
-Cũng may Bùi Tiễn hôm nay vẫn có thể như thế này, một người ngồi bưng băng ghế tại cửa hàng gần cửa ra vào, nhai hạt dưa, trong khi một người khác nói liên miên không ngừng, đôi lúc ngẩng đầu nhìn về phía cuối ngõ hẻm bên kia.
+Cũng may Bùi Tiền hôm nay vẫn có thể như thế này, một người ngồi bưng băng ghế tại cửa hàng gần cửa ra vào, nhai hạt dưa, trong khi một người khác nói liên miên không ngừng, đôi lúc ngẩng đầu nhìn về phía cuối ngõ hẻm bên kia.
 
-Thời điểm này, Bùi Tiễn và Thạch Nhu nhìn nhau có phần quen thuộc.
+Thời điểm này, Bùi Tiền và Thạch Nhu nhìn nhau có phần quen thuộc.
 
-Hôm nay, Bùi Tiễn vừa bưng băng ghế trở về từ cửa hàng ở hậu viện, với ý định luyện tập một chiêu kiếm pháp gần như hoàn hảo. Kế đó, nàng nghe thấy tiếng lão đầu bếp hô ở phía trước: "Bồi thường tiền hàng! Mau ra đây bồi thường tiền hàng!"
+Hôm nay, Bùi Tiền vừa bưng băng ghế trở về từ cửa hàng ở hậu viện, với ý định luyện tập một chiêu kiếm pháp gần như hoàn hảo. Kế đó, nàng nghe thấy tiếng lão đầu bếp hô ở phía trước: "Bồi thường tiền hàng! Mau ra đây bồi thường tiền hàng!"
 
-Bùi Tiễn cầm gậy leo núi trong tay, tức giận chạy ra, "Lão đầu bếp, ngươi muốn ăn đòn hả?!"
+Bùi Tiền cầm gậy leo núi trong tay, tức giận chạy ra, "Lão đầu bếp, ngươi muốn ăn đòn hả?!"
 
-Khi Bùi Tiễn tới cửa hàng phía trước, chứng kiến lão đầu bếp đứng đó với tay khoanh trước ngực bên cạnh một cô bé nhỏ nhắn, nàng đứng ở ngưỡng cửa với khuôn mặt bị băng bó, đối diện với Bùi Tiễn.
+Khi Bùi Tiền tới cửa hàng phía trước, chứng kiến lão đầu bếp đứng đó với tay khoanh trước ngực bên cạnh một cô bé nhỏ nhắn, nàng đứng ở ngưỡng cửa với khuôn mặt bị băng bó, đối diện với Bùi Tiền.
 
-Bùi Tiễn ngẩn người, nghiêm túc nói: "Cô bé này là ai? Có phải là con gái riêng lưu lạc của lão đầu bếp không? Cuối cùng cũng tìm được cô ấy về à?"
+Bùi Tiền ngẩn người, nghiêm túc nói: "Cô bé này là ai? Có phải là con gái riêng lưu lạc của lão đầu bếp không? Cuối cùng cũng tìm được cô ấy về à?"
 
 Chu Liễm lườm một cái, vỗ đầu cô bé đứng tại ngưỡng cửa, "Nàng tên là Chu Mễ Lạp, là sư phụ ngươi từ Bắc Câu Lô Châu phái tới."
 
-Bùi Tiễn cười tủm tỉm: "Sư phụ quả thật lợi hại, hôm nay không chỉ nhặt được tiền mà còn nhặt được cả cô bé nữa!"
+Bùi Tiền cười tủm tỉm: "Sư phụ quả thật lợi hại, hôm nay không chỉ nhặt được tiền mà còn nhặt được cả cô bé nữa!"
 
-Cô bé hắc y nhăn mặt, ánh mắt thoáng nghi ngờ nhìn về phía Bùi Tiễn, một người không cao lắm với làn da trắng.
+Cô bé hắc y nhăn mặt, ánh mắt thoáng nghi ngờ nhìn về phía Bùi Tiền, một người không cao lắm với làn da trắng.
 
-Bùi Tiễn mở lớn mắt và cười tủm tỉm: "Tối nay ta mời ngươi ăn cá luộc nhé?"
+Bùi Tiền mở lớn mắt và cười tủm tỉm: "Tối nay ta mời ngươi ăn cá luộc nhé?"
 
-Nói xong, Bùi Tiễn một tay biến gậy leo núi thành đao, tay kia làm thớt gỗ, cổ tay nhanh nhẹn xoay chuyển, tạo ra những động tác khiến người khác phải hoa mắt, rồi dồn khí vào đan điền, trầm giọng nói: "Kiếm pháp của ta hiện tại xếp thứ hai, chỉ thua sư phụ ta một chút thôi!"
+Nói xong, Bùi Tiền một tay biến gậy leo núi thành đao, tay kia làm thớt gỗ, cổ tay nhanh nhẹn xoay chuyển, tạo ra những động tác khiến người khác phải hoa mắt, rồi dồn khí vào đan điền, trầm giọng nói: "Kiếm pháp của ta hiện tại xếp thứ hai, chỉ thua sư phụ ta một chút thôi!"
 
 Sau đó, nàng đưa tay ra, hỏi: "Ngươi đã từng nếm thử cá lớn như vậy chưa? Đã từng nếm thử cua lớn như thế nào chưa?"
 
@@ -456,19 +456,19 @@ Thạch Nhu cười cười, không hổ là một đứa trẻ đáng yêu.
 
 Chu Mễ Lạp khẽ động, dùng tiếng phổ thông thường nói với giọng điệu ngọng ngạo: "Sư phụ ngươi gửi lời hỏi thăm, nói hắn rất nhớ ngươi."
 
-Bùi Tiễn bỗng chốc sáng mắt lên, cô bé hắc y lập cập nhảy xuống khỏi ngưỡng cửa, có chút sợ hãi.
+Bùi Tiền bỗng chốc sáng mắt lên, cô bé hắc y lập cập nhảy xuống khỏi ngưỡng cửa, có chút sợ hãi.
 
-Bùi Tiễn lại cầm gậy leo núi tựa vào vai, tự tin bước tới gần cô bé, mỉm cười trìu mến, "Ngươi không cao lắm, trắng như bí lùn vậy, không có vấn đề gì, ta sẽ không xem thường ngươi. Ta Bùi Tiễn, với tư cách là đệ tử lớn nhất của sư phụ, không phải loại người chỉ nhìn bề ngoài!"
+Bùi Tiền lại cầm gậy leo núi tựa vào vai, tự tin bước tới gần cô bé, mỉm cười trìu mến, "Ngươi không cao lắm, trắng như bí lùn vậy, không có vấn đề gì, ta sẽ không xem thường ngươi. Ta Bùi Tiền, với tư cách là đệ tử lớn nhất của sư phụ, không phải loại người chỉ nhìn bề ngoài!"
 
 Chu Mễ Lạp học được chút ít tiếng phổ thông, dù chưa nói trôi chảy nhưng vẫn đủ hiểu.
 
 Chu Liễm cười nói: "Từ nay, Chu Mễ Lạp sẽ do ngươi phụ trách, đó là ý của công tử. Ngươi có đồng ý không? Nếu không vui, ta sẽ đưa Chu Mễ Lạp quay về núi Lạc Phách ngay."
 
-Bùi Tiễn cắn cắn môi, liếc lão đầu bếp, "Giang hồ bao la, sư phụ dĩ nhiên là lớn nhất, từ nay cô bé này sẽ do ta chăm sóc. Ta sẽ cho nàng ăn bữa ngon..."
+Bùi Tiền cắn cắn môi, liếc lão đầu bếp, "Giang hồ bao la, sư phụ dĩ nhiên là lớn nhất, từ nay cô bé này sẽ do ta chăm sóc. Ta sẽ cho nàng ăn bữa ngon..."
 
 Chu Mễ Lạp ngay lập tức phản đối: "Chỉ cần không ăn cá, gì cũng được!"
 
-Bùi Tiễn cười tủm tỉm xoa đầu cô bé hắc y, "Rất ngoan."
+Bùi Tiền cười tủm tỉm xoa đầu cô bé hắc y, "Rất ngoan."
 
 Sau đó, Chu Liễm rời đi.
 
@@ -476,17 +476,17 @@ Thạch Nhu đứng dựa vào quầy hàng, trò chuyện nhỏ.
 
 Từ đó về sau, hẻm Kỵ Long này cũng có thêm một cô bé hắc y.
 
-Con chó quen thuộc cũng thường chạy tới, hàng ngày vào giờ tan học, Chu Mễ Lạp thường ngồi bên cạnh nó, đợi chờ Bùi Tiễn trở về hẻm Kỵ Long.
+Con chó quen thuộc cũng thường chạy tới, hàng ngày vào giờ tan học, Chu Mễ Lạp thường ngồi bên cạnh nó, đợi chờ Bùi Tiền trở về hẻm Kỵ Long.
 
-Hôm nay, Bùi Tiễn vội vàng chạy ra, thấy Chu Mễ Lạp ôm gậy leo núi, và con chó nằm dưới đất, nên ngồi xổm xuống, bắt lấy miệng con chó, véo một cái, "Nói đi, hôm nay có còn ai bắt nạt cô bé bí lùn này không?!"
+Hôm nay, Bùi Tiền vội vàng chạy ra, thấy Chu Mễ Lạp ôm gậy leo núi, và con chó nằm dưới đất, nên ngồi xổm xuống, bắt lấy miệng con chó, véo một cái, "Nói đi, hôm nay có còn ai bắt nạt cô bé bí lùn này không?!"
 
 Con chó đó đã gần như bị biến thành vật, chỉ biết ngồi im.
 
-Bùi Tiễn cổ tay lắc lư, vặn đầu con chó sang một bên, "Không nói?! Tất cả đều muốn làm phản à?!"
+Bùi Tiền cổ tay lắc lư, vặn đầu con chó sang một bên, "Không nói?! Tất cả đều muốn làm phản à?!"
 
 Chu Mễ Lạp hẹn hẹn nói: "Đại sư tỷ, không ai bắt nạt ta cả."
 
-Bùi Tiễn gật đầu, buông tay ra, một cái tát vỗ nhẹ lên đầu con chó, "Ngươi làm gì vậy, con chó hộ pháp bên hẻm Kỵ Long mà lại không biết tiến tới, chỉ có một Hữu hộ pháp thôi!"
+Bùi Tiền gật đầu, buông tay ra, một cái tát vỗ nhẹ lên đầu con chó, "Ngươi làm gì vậy, con chó hộ pháp bên hẻm Kỵ Long mà lại không biết tiến tới, chỉ có một Hữu hộ pháp thôi!"
 
 Chu Mễ Lạp lập tức đứng thẳng dậy, kiễng gót chân, hai tay giữ chặt gậy leo núi.
 
@@ -494,15 +494,15 @@ Bọn họ cùng nhau đi qua con phố nhỏ, về phía hẻm Kỵ Long, vừa
 
 Con chó thổ kẹp đuôi, quay đầu chạy mất.
 
-Chu Mễ Lạp có chút lo lắng, giật giật tay áo Bùi Tiễn, "Đại sư tỷ, người này là ai? Hung dữ quá."
+Chu Mễ Lạp có chút lo lắng, giật giật tay áo Bùi Tiền, "Đại sư tỷ, người này là ai? Hung dữ quá."
 
 Nàng thật sự không cảm thấy đối phương là một kẻ xấu lợi hại, nhưng lại lo lắng nếu hắn có sức mạnh lớn, có thể làm hại mình và Đại sư tỷ.
 
-Thấy Bùi Tiễn sắc mặt nghiêm trọng, nàng chầm chậm nói: "Hắn là một đại ma đầu nổi tiếng trong giang hồ, rất khó đối phó. Không biết bao nhiêu cao thủ giang hồ đã thất bại dưới tay hắn. Dù ta có ra tay cũng khó khăn; ngươi đứng sau ta nhé, yên tâm, hẻm Kỵ Long này ta sẽ bảo vệ, không cho kẻ ngoại lai nào lớn tiếng ở đây! Hãy xem ta xử lý hắn như thế nào!"
+Thấy Bùi Tiền sắc mặt nghiêm trọng, nàng chầm chậm nói: "Hắn là một đại ma đầu nổi tiếng trong giang hồ, rất khó đối phó. Không biết bao nhiêu cao thủ giang hồ đã thất bại dưới tay hắn. Dù ta có ra tay cũng khó khăn; ngươi đứng sau ta nhé, yên tâm, hẻm Kỵ Long này ta sẽ bảo vệ, không cho kẻ ngoại lai nào lớn tiếng ở đây! Hãy xem ta xử lý hắn như thế nào!"
 
 Chu Mễ Lạp gật đầu, lau mồ hôi trên trán, lùi lại một bước.
 
-Nàng lập tức chứng kiến Bùi Tiễn nhảy lên, rơi trúng bên cạnh người áo trắng, lập tức một cú quét gậy mạnh mẽ xả ra.
+Nàng lập tức chứng kiến Bùi Tiền nhảy lên, rơi trúng bên cạnh người áo trắng, lập tức một cú quét gậy mạnh mẽ xả ra.
 
 Chu Mễ Lạp trừng mắt, thất kinh, một cú đánh này như chậm lại, không nhanh bằng kiến chạy.
 
@@ -510,13 +510,13 @@ Người áo trắng chỉ khẽ ngả người ra sau, hai tay trắng như tuy
 
 Tránh thoát cú quét của gậy leo núi.
 
-Sau đó cả hai lao vào nhau, cú đòn chậm chạp đáng sợ, Bùi Tiễn một gậy, hắn giơ chân lên, Chu Mễ Lạp cảm thấy mình như thể muốn chạy xuống hết hẻm Kỵ Long rồi.
+Sau đó cả hai lao vào nhau, cú đòn chậm chạp đáng sợ, Bùi Tiền một gậy, hắn giơ chân lên, Chu Mễ Lạp cảm thấy mình như thể muốn chạy xuống hết hẻm Kỵ Long rồi.
 
 Lúc này, Chu Mễ Lạp đã gần như nín thở, nàng không hề hiểu rõ tình hình.
 
-Cuối cùng, Bùi Tiễn và người áo trắng đẹp trai có vẻ ngoài kì lạ, như hai kẻ đồng công, đồng thời thu tay lại, đều làm một động tác dồn khí vào đan điền.
+Cuối cùng, Bùi Tiền và người áo trắng đẹp trai có vẻ ngoài kì lạ, như hai kẻ đồng công, đồng thời thu tay lại, đều làm một động tác dồn khí vào đan điền.
 
-Bùi Tiễn thở nhẹ nói: "Cao thủ! Có thể ngăn cản được kiếm pháp điên cuồng này của ta, đánh khắp giang hồ không ai là đối thủ, thật sự phi thường."
+Bùi Tiền thở nhẹ nói: "Cao thủ! Có thể ngăn cản được kiếm pháp điên cuồng này của ta, đánh khắp giang hồ không ai là đối thủ, thật sự phi thường."
 
 Người áo trắng cũng gật đầu, "Xác thực như vậy."
 
@@ -528,9 +528,9 @@ Chu Mễ Lạp tranh thủ thời gian đứng dậy, chạy xuống bậc thang
 
 Người nọ vung tay áo, nhặt lên một chút hoa chỉ, che mặt lại, "Xin lỗi, thầy ta hay nói đùa ấy mà."
 
-Chu Mễ Lạp khó chịu ở khóe miệng, quay đầu nhìn về phía Bùi Tiễn.
+Chu Mễ Lạp khó chịu ở khóe miệng, quay đầu nhìn về phía Bùi Tiền.
 
-Bùi Tiễn dùng chân đá vào chân Thôi Đông Sơn, "Đứng đắn chút, đừng làm mất mặt sư phụ ta."
+Bùi Tiền dùng chân đá vào chân Thôi Đông Sơn, "Đứng đắn chút, đừng làm mất mặt sư phụ ta."
 
 Thôi Đông Sơn ho khan hai tiếng, ngồi xổm xuống, mỉm cười nói: "Đứng im thế này là tốt rồi."
 
@@ -544,7 +544,7 @@ Không biết đã qua bao lâu, Chu Mễ Lạp thấy chỗ trán đau đớn, 
 
 Người nọ đã đứng dậy, vỗ nhẹ vào đầu nàng, cười nói: "Không sao. Đi thôi, cùng nhau về cửa hàng."
 
-Bùi Tiễn nhíu mày nói: "Cũng phải cẩn thận một chút, đây là chuyện sư phụ ta giao phó cho ngươi đấy!"
+Bùi Tiền nhíu mày nói: "Cũng phải cẩn thận một chút, đây là chuyện sư phụ ta giao phó cho ngươi đấy!"
 
 Thôi Đông Sơn vỗ nhẹ lên lưng, cùng hai cô bé đi bên cạnh, thần sắc bất đắc dĩ nói: "Biết rồi. Đi thôi đi thôi."
 
@@ -552,7 +552,7 @@ Trước hẻm Kỵ Long, hai cô bé không chần chừ, đi giữa phố vớ
 
 Cái này gọi là đi đường kiêu ngạo, yêu ma bối rối.
 
-Bùi Tiễn đối với Chu Mễ Lạp thật sự rất tốt, còn lấy từ trong túi ra một lá bùa chú, nhổ nước bọt, rồi một cái tát dán vào trán của Chu Mễ Lạp.
+Bùi Tiền đối với Chu Mễ Lạp thật sự rất tốt, còn lấy từ trong túi ra một lá bùa chú, nhổ nước bọt, rồi một cái tát dán vào trán của Chu Mễ Lạp.
 
 Thôi Đông Sơn chậm rãi đi sau hai cô bé, nhìn về phía các nàng và mỉm cười.
 

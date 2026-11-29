@@ -32,7 +32,7 @@ Lần này mở cửa không phải là Triệu Thụ Hạ mà là Triệu Loan.
 
 Ngư Ông tiên sinh ngô Thạc Văn và Triệu Thụ Hạ đang đứng trong nội viện, bên cạnh những bức tranh chạm khắc trên tường.
 
-Trần Bình An cùng Bùi Tiễn và những cô bé váy phấn ở chung lâu rồi, định xoa đầu Triệu Loan cho qua, bỗng nhớ tới việc cô bé cũng là thiếu nữ, đành phải mỉm cười nói: "Không sao đâu, bên Mông Lông sơn, các tu sĩ biết cách phân định rõ ràng. Loan Loan, sau này hãy cùng ở bên sư phụ an tâm tu đạo."
+Trần Bình An cùng Bùi Tiền và những cô bé váy phấn ở chung lâu rồi, định xoa đầu Triệu Loan cho qua, bỗng nhớ tới việc cô bé cũng là thiếu nữ, đành phải mỉm cười nói: "Không sao đâu, bên Mông Lông sơn, các tu sĩ biết cách phân định rõ ràng. Loan Loan, sau này hãy cùng ở bên sư phụ an tâm tu đạo."
 
 Triệu Thụ Hạ vụng trộm nắm chặt tay, trông có vẻ vui mừng.
 

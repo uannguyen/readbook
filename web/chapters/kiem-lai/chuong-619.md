@@ -12,11 +12,11 @@ Nguyên Bảo thích sư môn thật sự của mình hơn. Nơi ấy náo nhi�
 
 Nguyên Lai thích Lạc Phách sơn.
 
-Bởi trên núi có một cô nương tên Sầm Uyên Cơ.
+Bởi trên núi có một cô nương tên Sầm Uyên Ky.
 
 Nàng luyện quyền cần cù như tỷ tỷ Nguyên Bảo, nhưng xinh hơn, cũng dịu dàng hơn.
 
-Hắn biết mỗi ngày Sầm Uyên Cơ sớm tối đều có hai lượt lên bậc đá Lạc Phách sơn, bèn canh giờ, đi dạo một vòng quanh miếu sơn thần trên đỉnh rồi ngồi xuống bậc thềm lật sách.
+Hắn biết mỗi ngày Sầm Uyên Ky sớm tối đều có hai lượt lên bậc đá Lạc Phách sơn, bèn canh giờ, đi dạo một vòng quanh miếu sơn thần trên đỉnh rồi ngồi xuống bậc thềm lật sách.
 
 Tối nay, Nguyên Lai lại ngồi đọc sách dưới trăng. Chừng nửa canh giờ nữa, Sầm cô nương sẽ vừa luyện quyền vừa lên tới đỉnh núi. Nàng thường nghỉ một nén nhang mới xuống. Đôi khi nàng hỏi hắn đọc sách gì, hắn liền kể theo lời đã soạn sẵn, sách tên gì, mua ở đâu, trong đó nói những gì. Sầm cô nương chưa từng thấy phiền, còn chăm chú nhìn hắn nghe kể. Nguyên Lai chỉ liếc đôi mắt ấy một cái đã chẳng dám nhìn lâu, vậy mà vẫn không nhịn được, phải nhìn thêm một lần.
 
@@ -30,7 +30,7 @@ Chẳng hiểu vì sao tối nay Sầm cô nương lại có tỷ tỷ hắn đi
 
 Nguyên Lai hơi ngượng, đứng ngồi không yên. Hắn sợ tỷ tỷ thẳng tính, trước mặt Sầm cô nương lại mắng hắn không lo việc đàng hoàng. Sau này nàng còn muốn hỏi hắn đang đọc gì nữa không?
 
-Nguyên Bảo và Sầm Uyên Cơ lên đến đỉnh, thu quyền thung. Hai cô nương mỗi người một vẻ, vừa đi vừa nói cười. Nhưng nếu thật sự so đo, đương nhiên Sầm Uyên Cơ vẫn đẹp hơn.
+Nguyên Bảo và Sầm Uyên Ky lên đến đỉnh, thu quyền thung. Hai cô nương mỗi người một vẻ, vừa đi vừa nói cười. Nhưng nếu thật sự so đo, đương nhiên Sầm Uyên Ky vẫn đẹp hơn.
 
 Hai người từng lén luận bàn, có thắng có thua. Cả hai luyện quyền chưa lâu, bèn hẹn mai sau cùng bước vào Kim Thân cảnh trong truyền thuyết.
 
@@ -38,13 +38,13 @@ Nguyên Lai ngồi cách đó không xa, đọc sách cũng chẳng vào, bỏ �
 
 Hai cô nương ngồi sóng vai. Nguyên Bảo kể sư phụ mình võ học thông huyền, tài hoa xuất chúng, cầm kỳ thư họa thứ gì cũng biết.
 
-Sầm Uyên Cơ khen Chu lão tiên sinh hiền hòa, dễ gần, còn làm được cả một bàn thức ăn ngon.
+Sầm Uyên Ky khen Chu lão tiên sinh hiền hòa, dễ gần, còn làm được cả một bàn thức ăn ngon.
 
 Nguyên Lai nhìn xuống, thấy ba tiểu nha đầu. Đứa đi đầu cao nhất, tên Bùi Tiền, tính tình rất lạ, lại hay ầm ĩ. Ngay trước mặt sư phụ hắn và tiền bối Chu Liễm, nàng cũng chẳng kiêng dè lời nào, gan lớn vô cùng. Về sau hỏi sư phụ, Nguyên Lai mới biết nàng là khai sơn đại đệ tử của vị sơn chủ trẻ tuổi. Năm ấy nàng cùng sư phụ hắn và ba người kia rời quê, đi một quãng đường rất xa từ Đồng Diệp châu tới Lạc Phách sơn ở Bảo Bình châu.
 
 Nữ đồng mặc váy hồng lúc nào cũng biến ra được một vốc hạt dưa. Lạc Phách sơn chưa có tòa tổ sư đường ra dáng, nhưng đã có gia phả riêng, trên ấy ghi tên nàng là Trần Như Sơ. Nàng bảo gọi mình là Noãn Thụ cũng được, rồi giảng tên lấy từ hai chữ trong câu từ “Noãn luật tiềm thôi, u cốc huyên hòa, hoàng oanh nhẹ nhàng dời sang cây thơm” [?]. Còn tiểu cô nương hắc y vác hành sơn trượng trông thật thà. Lần đầu gặp, nàng đã hỏi Nguyên Lai có từng nghe về hồ Ba Chẩn ở Bắc Câu Lô Châu, trong hồ có một con thủy quái lớn hay không.
 
-Sầm Uyên Cơ nhìn thấy Bùi Tiền, cũng có chút sợ hãi.
+Sầm Uyên Ky nhìn thấy Bùi Tiền, cũng có chút sợ hãi.
 
 Nguyên Bảo chẳng mấy muốn để ý đến nhóm nhỏ trên Lạc Phách sơn ấy. Trần Như Sơ còn được, là đứa nhỏ ngoan ngoãn. Hai người kia nàng thật sự chẳng ưa, cứ thấy như bị ván cửa kẹp đầu, lúc nào cũng làm chuyện khó hiểu. Lạc Phách sơn và ngõ Kỵ Long cộng lại chẳng có bao nhiêu người mà đã chia thành ba nhóm. Đại quản gia Chu Liễm, Bắc Nhạc chính thần Ngụy Bách và người trông cửa Trịnh Đại Phong thuộc một nhóm. Tiếp xúc lâu ngày, Nguyên Bảo thấy cả ba đều không đơn giản.
 
@@ -54,9 +54,9 @@ Thạch Nhu, chưởng quầy cửa hàng Áp Tuế ở ngõ Kỵ Long, có vẻ
 
 Trần Linh Quân thích mặc thanh y, thường đi về một mình, chẳng thuộc nhóm nào.
 
-Nguyên Bảo hỏi Sầm Uyên Cơ về vị sơn chủ trẻ tuổi. Nàng cũng chẳng kể được bao nhiêu, chỉ nói hắn không xấu, chẳng làm bộ làm tịch ra dáng sơn chủ, thích phủi tay giao việc. Quanh năm hắn đi xa, để Chu lão tiên sinh vất vả lo hết chuyện lớn nhỏ.
+Nguyên Bảo hỏi Sầm Uyên Ky về vị sơn chủ trẻ tuổi. Nàng cũng chẳng kể được bao nhiêu, chỉ nói hắn không xấu, chẳng làm bộ làm tịch ra dáng sơn chủ, thích phủi tay giao việc. Quanh năm hắn đi xa, để Chu lão tiên sinh vất vả lo hết chuyện lớn nhỏ.
 
-Bùi Tiền chẳng có mấy chuyện để nói với tỷ đệ Nguyên Lai, bèn dẫn Trần Như Sơ và Chu Mễ Lạp ra ngoài miếu sơn thần chơi. Nếu không có người ngoài như Nguyên Bảo và Sầm Uyên Cơ, Tống Dục Chương, người bị đồng liêu sơn thủy trêu là “Kim Đầu Sơn Thần”, cũng sẽ hiện thân. Hắn nghe Bùi Tiền kể chuyện sơn thủy thú vị nhặt được từ lão đầu bếp và bên Phi Vân sơn, rồi kể lại vài việc vặt thuở còn sống, khi làm quan trông coi lò rồng. Bùi Tiền thích nghe những chuyện lông gà vỏ tỏi ấy.
+Bùi Tiền chẳng có mấy chuyện để nói với tỷ đệ Nguyên Lai, bèn dẫn Trần Như Sơ và Chu Mễ Lạp ra ngoài miếu sơn thần chơi. Nếu không có người ngoài như Nguyên Bảo và Sầm Uyên Ky, Tống Dục Chương, người bị đồng liêu sơn thủy trêu là “Kim Đầu Sơn Thần”, cũng sẽ hiện thân. Hắn nghe Bùi Tiền kể chuyện sơn thủy thú vị nhặt được từ lão đầu bếp và bên Phi Vân sơn, rồi kể lại vài việc vặt thuở còn sống, khi làm quan trông coi lò rồng. Bùi Tiền thích nghe những chuyện lông gà vỏ tỏi ấy.
 
 Đi cách ba người Nguyên Bảo một quãng, Chu Mễ Lạp bỗng kiễng chân, ghé tai Bùi Tiền thì thầm: “Ta thấy tiểu cô nương tên Nguyên Bảo kia hơi khờ.”
 
@@ -152,7 +152,7 @@ Lô Bạch Tượng cười hỏi: “Bùi Tiền chủ động lên trúc lâu 
 
 Chu Liễm nâng chén đến nửa chừng rồi đặt xuống, nghiêm mặt nói: “Ngươi tưởng Thôi Thành ra quyền chỉ để rèn thể phách võ phu sao? Nắm đấm không đánh tới trong lòng Bùi Tiền thì có ích gì?”
 
-Chu Liễm cười lạnh: “Thiên tài võ học như Bùi nha đầu thì ai chẳng dạy được? Ai chẳng dạy tốt được? Chu Liễm ta dạy được, Lô Bạch Tượng ngươi cũng dạy được, có khi cả Sầm Uyên Cơ cũng dạy được. Chỉ cần Bùi Tiền muốn luyện, nàng học nhanh đến mức sư phụ cũng chẳng dám tin. Nhưng bảo dạy ra người đứng đầu đương thời, ngươi và ta đều không làm được, ngay thiếu gia cũng không!”
+Chu Liễm cười lạnh: “Thiên tài võ học như Bùi nha đầu thì ai chẳng dạy được? Ai chẳng dạy tốt được? Chu Liễm ta dạy được, Lô Bạch Tượng ngươi cũng dạy được, có khi cả Sầm Uyên Ky cũng dạy được. Chỉ cần Bùi Tiền muốn luyện, nàng học nhanh đến mức sư phụ cũng chẳng dám tin. Nhưng bảo dạy ra người đứng đầu đương thời, ngươi và ta đều không làm được, ngay thiếu gia cũng không!”
 
 Chu Liễm khẽ nâng tay, nắm lại thành quyền: “Một quyền ấy phải đánh cả thể phách lẫn tâm trí của nha đầu, đánh đến mức chỉ chừa một tia sinh khí, còn lại đều chết, buộc nàng nhận mệnh chịu thua. Vậy mà phải dựa vào đúng một hơi ấy đứng dậy. Lại thua, lại ăn thêm một quyền. Đó là thắng chính mình. Đạo lý ấy, Bùi Tiền chưa hiểu. Từng lời, từng việc thiếu gia nhà ta dạy nàng ở bên ngoài đã thật sự vào lòng nàng, đơm hoa kết quả. Thôi Thành vừa hay hiểu, cũng làm được. Lô Bạch Tượng ngươi làm được sao? Nói khó nghe một chút, Bùi Tiền chẳng nghĩ ngươi đủ tư cách truyền quyền pháp cho nàng. Nha đầu ấy sẽ giả ngốc, cười tủm tỉm hỏi, ngươi là ai, cảnh giới cao đến đâu, có phải võ phu mười một cảnh không? Nếu phải, sao không đi một quyền mở trời, tới chỗ Bùi Tiền ta khoe làm gì?”
 
@@ -184,7 +184,7 @@ Chu Liễm nhấp rượu: “Quyết rồi?”
 
 Lô Bạch Tượng gật đầu.
 
-Chu Liễm bấy giờ mới đáp: “Mai sau cứ để Bùi nha đầu đánh một quyền khiến Sầm Uyên Cơ gần chết ngay trước mặt Nguyên Lai, chẳng phải xong rồi sao?”
+Chu Liễm bấy giờ mới đáp: “Mai sau cứ để Bùi nha đầu đánh một quyền khiến Sầm Uyên Ky gần chết ngay trước mặt Nguyên Lai, chẳng phải xong rồi sao?”
 
 Lô Bạch Tượng cười to sang sảng.
 

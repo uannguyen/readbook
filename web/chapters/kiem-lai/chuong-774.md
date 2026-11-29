@@ -4,9 +4,9 @@ Trong tổ sư đường của Kỳ Sắc phong, Lưu Thập Lục ngẩng đầ
 
 Trần Noãn Thụ hai tay nâng một ống hương bằng trúc đưa tới. Lưu Thập Lục nói tiếng cảm ơn, xoay người cúi đầu, rút ra ba nén hương.
 
-Chu Mễ Hạt nói với tráng hán rằng nếu lát nữa mệt mỏi, muốn nghỉ chân thì có thể ngồi lên chiếc ghế kia.
+Chu Mễ Lạp nói với tráng hán rằng nếu lát nữa mệt mỏi, muốn nghỉ chân thì có thể ngồi lên chiếc ghế kia.
 
-Tiểu cô nương áo đen chỉ vào một chiếc ghế, trên lưng ghế dán tờ giấy lớn bằng bàn tay, viết: “Hữu hộ pháp Chu Mễ Hạt”.
+Tiểu cô nương áo đen chỉ vào một chiếc ghế, trên lưng ghế dán tờ giấy lớn bằng bàn tay, viết: “Hữu hộ pháp Chu Mễ Lạp”.
 
 Lưu Thập Lục gật đầu.
 
@@ -82,7 +82,7 @@ Mễ Dụ chợt cảm khái:
 
 Chẳng biết vì sao, có lẽ do quá hợp thủy thổ Lạc Phách sơn, hắn cảm thấy mình đã ứng với câu nói trong sách, cả người trở nên lười nhác[?].
 
-Nhất là mỗi ngày sáng tối hai lần theo Chu Mễ Hạt tuần núi, đó là chuyện thú vị nhất.
+Nhất là mỗi ngày sáng tối hai lần theo Chu Mễ Lạp tuần núi, đó là chuyện thú vị nhất.
 
 Ngụy Bách do dự một lát rồi hỏi:
 
@@ -98,7 +98,7 @@ Ngụy Bách gật đầu:
 
 Trong tổ sư đường, Lưu Thập Lục dâng hương xong lại nhắm mắt lẩm bẩm.
 
-Chu Mễ Hạt vai vác đòn gánh vàng, tay cầm gậy trúc xanh, nghiêm trang nói với Noãn Thụ tỷ tỷ:
+Chu Mễ Lạp vai vác đòn gánh vàng, tay cầm gậy trúc xanh, nghiêm trang nói với Noãn Thụ tỷ tỷ:
 
 - Nửa sư huynh của sơn chủ đại nhân cao thật, trông cũng khỏe nữa. Mới chỉ là một nửa thôi đấy! Nếu là cả một người thì còn đến mức nào?!
 
@@ -114,7 +114,7 @@ Trần Noãn Thụ nheo mắt cười, xoa đầu hạt gạo nhỏ thấp hơn 
 
 - Hôm nay hạt gạo lại thông minh hơn hôm qua một chút, ngày mai tiếp tục cố gắng nhé.
 
-Chu Mễ Hạt gật đầu thật mạnh:
+Chu Mễ Lạp gật đầu thật mạnh:
 
 - Đúng đúng đúng, Bùi Tiền từng nói, có chí không ở tuổi cao, thông minh không ở vóc lớn.
 
@@ -206,7 +206,7 @@ Bạch Dã biết rõ mấy vị tổ sư khai sinh thư gia đều có quan h�
 
 “Ta viết văn, ngươi viết chữ, hai chúng ta đúng là tuyệt phối. Chỉ thiếu một lão đại thương gia giúp khắc sách bán sách, bằng không ba người chúng ta hợp sức, chắc chắn vô địch thiên hạ.”
 
-Về tám vị khai sơn mà Thanh Đồng thiên quân nói, Bạch Dã đại khái biết đó là Đại Ly Thái Sử, Tiểu Lệ Lý Thông Cổ, lệ thư Nguyên Sầm, Chương Thảo Sử Cấp, kim thảo Dương Thuần Hóa, cuồng thảo Trương Hoài, chính giai Vương Trọng và tiểu giai Chung Quỳ[?].
+Về tám vị khai sơn mà Thanh Đồng thiên quân nói, Bạch Dã đại khái biết đó là Đại Ly Thải Sử, Tiểu Lệ Lý Thông Cổ, lệ thư Nguyên Sầm, Chương Thảo Sử Cấp, kim thảo Dương Thuần Hóa, cuồng thảo Trương Hoài, chính giai Vương Trọng và tiểu giai Chung Quỳ[?].
 
 Trong đó Thôi Sàm là kẻ “không làm việc đàng hoàng”, chỉ tiện tay viết chữ. Thảo thư của hắn nổi danh nhất, nhưng thực ra chữ nhỏ còn tuyệt diệu hơn, kinh thư hắn sao chép là bảo vật trấn điện của nhiều ngôi chùa lớn ở Trung Thổ.
 

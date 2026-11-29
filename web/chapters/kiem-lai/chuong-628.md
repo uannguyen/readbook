@@ -510,7 +510,7 @@ Trần Bình An bực mình nói: "Không liên quan đến việc ấy. Oan có
 
 Thôi Đông Sơn lập tức cười tươi như hoa. "Tiên sinh muốn dạy dỗ ba người họ thì học sinh có thể góp sức."
 
-Trần Bình An bỏ qua lời ấy, chỉ viên gạch xanh lấy ở đạo quán trên núi, chưa luyện hóa xong. "Loại gạch này, ta thu cả thảy ba mươi sáu viên. Sau này định lát dưới đất ở Lạc Phách sơn để sáu người luyện quyền thung. Ta, Bùi Tiền, Chu Liễm, Trịnh Đại Phong, Lô Bạch Tượng và Sầm Uyên Cơ."
+Trần Bình An bỏ qua lời ấy, chỉ viên gạch xanh lấy ở đạo quán trên núi, chưa luyện hóa xong. "Loại gạch này, ta thu cả thảy ba mươi sáu viên. Sau này định lát dưới đất ở Lạc Phách sơn để sáu người luyện quyền thung. Ta, Bùi Tiền, Chu Liễm, Trịnh Đại Phong, Lô Bạch Tượng và Sầm Uyên Ky."
 
 Thôi Đông Sơn làm bộ đau đớn như mất cha mẹ, giơ tay phải rồi thêm một ngón tay trái, rên rỉ: "Tiên sinh, còn ta đâu? Ta là đệ tử đắc ý của tiên sinh mà!"
 

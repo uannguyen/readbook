@@ -676,23 +676,23 @@ Chu Liễm, Trịnh Đại Phong và Ngụy Bách cũng đã có mặt.
 
 Ngụy Bách cầm chiếc dù lá ngô đồng bằng đồng mà Trần Bình An mang về từ Ngẫu Hoa phúc địa năm xưa [?].
 
-Thôi Thành gật đầu, nói: "Đưa Bùi Tiễn tới, cùng vào trong. Ngẫu Hoa phúc địa đã chia làm bốn phần, chúng ta chiếm phần thứ nhất, cứ để Chu Liễm và Bùi Tiễn vào xem trước [?]."
+Thôi Thành gật đầu, nói: "Đưa Bùi Tiền tới, cùng vào trong. Ngẫu Hoa phúc địa đã chia làm bốn phần, chúng ta chiếm phần thứ nhất, cứ để Chu Liễm và Bùi Tiền vào xem trước [?]."
 
 Ngụy Bách thi triển thần thông bản mệnh. Tiểu nha đầu đang vừa luyện kiếm vừa lải nhải ở ngõ Kỵ Long bỗng thấy mình bị nhấc lên rồi hạ xuống, đã đứng ngoài lầu trúc. Nó nói: "Đi thôi! Ta luyện kiếm xong còn phải chép sách!"
 
 Ngụy Bách nghiêm mặt: "Ngươi cùng Chu Liễm tới Nam Uyển quốc trong Ngẫu Hoa phúc địa một chuyến."
 
-Bùi Tiễn kinh ngạc mở to mắt.
+Bùi Tiền kinh ngạc mở to mắt.
 
 Ngụy Bách mở dù, buông tay. Bảo quang rực rỡ từ chiếc dù chiếu xuống.
 
-Chu Liễm kéo Bùi Tiễn bước vào.
+Chu Liễm kéo Bùi Tiền bước vào.
 
-Chẳng bao lâu, hai người đã tới kinh thành Nam Uyển quốc. Bùi Tiễn dụi mắt, nhận ra con đường quen thuộc, con hẻm nhỏ vẫn còn ở cách đó không xa.
+Chẳng bao lâu, hai người đã tới kinh thành Nam Uyển quốc. Bùi Tiền dụi mắt, nhận ra con đường quen thuộc, con hẻm nhỏ vẫn còn ở cách đó không xa.
 
 Trời lất phất mưa.
 
-Bùi Tiễn vung vẩy gậy leo núi, cười ha hả.
+Bùi Tiền vung vẩy gậy leo núi, cười ha hả.
 
 Một lão nho sĩ mặc thanh sam lướt tới gần.
 
@@ -702,9 +702,9 @@ Chu Liễm vừa thấy đã kêu: "Ồ! Cao thủ."
 
 Chủng Thu dường như đã biết hai vị "trích tiên nhân" tới Nam Uyển quốc, không hề ngạc nhiên, chỉ cười hỏi: "Trần Bình An tới rồi sao?"
 
-Bùi Tiễn nhảy lên, ưỡn ngực, ra vẻ oai phong: "Sư phụ ta vẫn khỏe [?]! Người để khai sơn đại đệ tử là ta tới thăm các ngươi trước!"
+Bùi Tiền nhảy lên, ưỡn ngực, ra vẻ oai phong: "Sư phụ ta vẫn khỏe [?]! Người để khai sơn đại đệ tử là ta tới thăm các ngươi trước!"
 
-Nhưng ngay sau đó, Bùi Tiễn như bị sét đánh, vẻ đắc ý biến mất sạch.
+Nhưng ngay sau đó, Bùi Tiền như bị sét đánh, vẻ đắc ý biến mất sạch.
 
 Tay chân nó lạnh ngắt.
 
@@ -714,7 +714,7 @@ Ngụy Bách và Trịnh Đại Phong đều thấy lạ.
 
 Chu Liễm lắc đầu, ra hiệu đừng hỏi thêm.
 
-Hôm nay, lần đầu tiên trong đời Bùi Tiễn chủ động lên lầu trúc. Nó lên tiếng chào, được cho phép mới cởi giày để ngoài cửa, ngay cả gậy leo núi cũng dựa bên tường, không mang theo nữa. Nó khép cửa, ngồi xếp bằng đối diện lão nhân chân trần.
+Hôm nay, lần đầu tiên trong đời Bùi Tiền chủ động lên lầu trúc. Nó lên tiếng chào, được cho phép mới cởi giày để ngoài cửa, ngay cả gậy leo núi cũng dựa bên tường, không mang theo nữa. Nó khép cửa, ngồi xếp bằng đối diện lão nhân chân trần.
 
 Lão nhân hỏi: "Tìm ta có việc gì? Chẳng lẽ muốn học quyền với ta?"
 
@@ -722,30 +722,30 @@ Tiểu nha đầu chẳng hiểu vì sao mấy năm nay vẫn không lớn, gậ
 
 Lão nhân lại hỏi: "Không sợ khổ sao?"
 
-Ánh mắt Bùi Tiễn kiên quyết: "Chết cũng không sợ!"
+Ánh mắt Bùi Tiền kiên quyết: "Chết cũng không sợ!"
 
 Lão nhân cười khẩy: "Khẩu khí lớn lắm, tới lúc đó lại khóc oa oa! Bây giờ trên núi Lạc Phách không có Trần Bình An che chở ngươi. Đã quyết học quyền với ta thì không còn đường lui."
 
-Bùi Tiễn trầm giọng: "Ta nghĩ kỹ rồi. Dù đến lúc đó có khóc, có đổi ý, ngươi cũng phải đánh cho ta không dám khóc, không dám đổi ý!"
+Bùi Tiền trầm giọng: "Ta nghĩ kỹ rồi. Dù đến lúc đó có khóc, có đổi ý, ngươi cũng phải đánh cho ta không dám khóc, không dám đổi ý!"
 
 Lão nhân dường như bất ngờ trước câu đáp ấy, há miệng cười lớn. Cuối cùng, lão nhìn vào mắt tiểu nha đầu: "Câu hỏi cuối cùng. Vì sao muốn học quyền?"
 
-Bùi Tiễn siết chặt nắm tay, im lặng hồi lâu mới nói: "Ta, Bùi Tiễn, có thể thua bất kỳ ai. Nhưng chỉ có một người, ta không thể thua hắn! Tuyệt đối không thể!"
+Bùi Tiền siết chặt nắm tay, im lặng hồi lâu mới nói: "Ta, Bùi Tiền, có thể thua bất kỳ ai. Nhưng chỉ có một người, ta không thể thua hắn! Tuyệt đối không thể!"
 
 Lão nhân ồ một tiếng: "Được. Từ hôm nay, ngươi là quan môn đệ tử của Thôi Thành ta. Yên tâm, không cần dây dưa danh phận thầy trò."
 
-Bùi Tiễn lau nước mắt, gật đầu thật chắc, đứng dậy cúi người tạ ơn lão nhân.
+Bùi Tiền lau nước mắt, gật đầu thật chắc, đứng dậy cúi người tạ ơn lão nhân.
 
 Lão nhân chân trần đứng lên, chắp tay sau lưng, trịnh trọng nhận lễ. Trần Bình An chưa từng được lão đối đãi như thế.
 
-Bùi Tiễn chợt dồn hết sức, một chân đá ra trước, một chân lùi ra sau, bày quyền thế: "Đến đi!"
+Bùi Tiền chợt dồn hết sức, một chân đá ra trước, một chân lùi ra sau, bày quyền thế: "Đến đi!"
 
-Thân hình Thôi Thành thoắt biến mất. Một tay lão ấn đầu tiểu cô nương lên vách, khiến toàn thân Bùi Tiễn mềm nhũn, thất khiếu chảy máu.
+Thân hình Thôi Thành thoắt biến mất. Một tay lão ấn đầu tiểu cô nương lên vách, khiến toàn thân Bùi Tiền mềm nhũn, thất khiếu chảy máu.
 
 Lão nhân mỉm cười: "Còn muốn học không?!"
 
-Bùi Tiễn giận dữ hét: "Chết cũng muốn học!"
+Bùi Tiền giận dữ hét: "Chết cũng muốn học!"
 
 Lão nhân gật đầu: "Tốt lắm."
 
-Ở con hẻm bên kia kinh thành Nam Uyển quốc, một thiếu niên thanh y xuất hiện. Hắn cầm dù giấy dầu, nụ cười ấm áp, nhìn về phía Bùi Tiễn có chút ngạc nhiên, ôn hòa nói: "Bùi Tiễn, lâu rồi không gặp."
+Ở con hẻm bên kia kinh thành Nam Uyển quốc, một thiếu niên thanh y xuất hiện. Hắn cầm dù giấy dầu, nụ cười ấm áp, nhìn về phía Bùi Tiền có chút ngạc nhiên, ôn hòa nói: "Bùi Tiền, lâu rồi không gặp."

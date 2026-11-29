@@ -118,7 +118,7 @@ Mạch Ẩn Quan bây giờ lại có quyền lớn hơn mọi đời trước, 
 
 Cuối cùng, còn có Bàng Nguyên Tế.
 
-Tiêu Tiển, sư phụ hắn và cũng là Ẩn Quan tiền nhiệm, đã chọn cách mất mặt nhất để rời Kiếm Khí Trường Thành. Nàng còn dẫn theo hai kiếm tiên Lạc Sam và Trúc Am, bỏ lại Bàng Nguyên Tế lẻ loi, chẳng khác nào bỏ lại tấm ngọc bài Ẩn Quan.
+Tiêu Tiêu, sư phụ hắn và cũng là Ẩn Quan tiền nhiệm, đã chọn cách mất mặt nhất để rời Kiếm Khí Trường Thành. Nàng còn dẫn theo hai kiếm tiên Lạc Sam và Trúc Am, bỏ lại Bàng Nguyên Tế lẻ loi, chẳng khác nào bỏ lại tấm ngọc bài Ẩn Quan.
 
 Bàng Nguyên Tế nhiều lần ra ngoài thành chém giết, gặp hiểm mà lần nào cũng bình an trở về. Một thiên tài bậc nhất như hắn lại chẳng có đại yêu nào cố ý nhắm vào. Bảo người ta đừng nghĩ ngợi, e cũng khó.
 
@@ -312,9 +312,9 @@ Trần Bình An làm theo, quả nhiên chỉ mấy chớp mắt đã đứng tr
 
 Lão điếc hơi ngạc nhiên, không khỏi đem Trần Bình An so với hai đời Ẩn Quan trước. Tiểu cô nương tóc tết sừng dê, tính nết chẳng tốt lắm kia vốn không tin chuyện quái lạ, nhất định phải lao một hơi tới tấm bia. Vừa lao đi, nàng đã cách nó trăm ngàn dặm.
 
-Chuyện ấy còn chưa hết. Tiêu Tiển cứ thế lao vút đi, lấy làm vui thích. Suốt một tuần [?], ngày nào nàng cũng chạy như điên, uống cạn không ít hồ lô rượu tiên gia. Tính theo sức chân người phàm phố chợ, nàng đã đi được một quãng đủ vượt châu, vậy mà càng đi càng xa bia. Lão điếc từng gặp kiếm tu rỗi hơi, chưa từng gặp ai rỗi hơi đến thế.
+Chuyện ấy còn chưa hết. Tiêu Tiêu cứ thế lao vút đi, lấy làm vui thích. Suốt một tuần [?], ngày nào nàng cũng chạy như điên, uống cạn không ít hồ lô rượu tiên gia. Tính theo sức chân người phàm phố chợ, nàng đã đi được một quãng đủ vượt châu, vậy mà càng đi càng xa bia. Lão điếc từng gặp kiếm tu rỗi hơi, chưa từng gặp ai rỗi hơi đến thế.
 
-Vị Ẩn Quan trước Tiêu Tiển thì chẳng bày trò, nhưng cũng chẳng thú vị. Công lao âm thầm của hắn quả thật không nhỏ. Cảnh thành trì hư ảo ấy là do hắn bỏ tiền tìm người dựng nên. Chỉ tiếc tư chất tu hành quá kém, tuổi thọ chẳng dài. Nếu không, Ẩn Quan của Kiếm Khí Trường Thành đã chẳng đến lượt Tiêu Tiển, càng chẳng đến lượt người trẻ tuổi bên cạnh lão.
+Vị Ẩn Quan trước Tiêu Tiêu thì chẳng bày trò, nhưng cũng chẳng thú vị. Công lao âm thầm của hắn quả thật không nhỏ. Cảnh thành trì hư ảo ấy là do hắn bỏ tiền tìm người dựng nên. Chỉ tiếc tư chất tu hành quá kém, tuổi thọ chẳng dài. Nếu không, Ẩn Quan của Kiếm Khí Trường Thành đã chẳng đến lượt Tiêu Tiêu, càng chẳng đến lượt người trẻ tuổi bên cạnh lão.
 
 Hai người cùng ngẩng nhìn tấm bia đá.
 

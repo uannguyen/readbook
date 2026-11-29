@@ -358,7 +358,7 @@ Sau bữa yến, Chu Liễm và Lô Bạch Tượng xuống núi làm việc. L�
 
 Hai đệ tử của Lô Bạch Tượng, tỷ đệ Nguyên Bảo và Nguyên Lai, ở lại Lạc Phách sơn.
 
-Hai tỷ đệ nói chuyện rất vui với Sầm Uyên Cơ, người được Chu Liễm đưa lên núi.
+Hai tỷ đệ nói chuyện rất vui với Sầm Uyên Ky, người được Chu Liễm đưa lên núi.
 
 Ba ngày chơi đùa ngoài trúc lâu,
 
@@ -408,7 +408,7 @@ Hiển nhiên ngay từ đầu nàng đã nghĩ, ngươi đánh ta một quyền
 
 Tiếc là Thôi Thành chộp lấy cổ chân nàng, vung lên cao rồi đập mạnh xuống sàn. Bùi Tiền lại cuộn người, hơi thở lúc gấp lúc chậm, chuyển đổi trong chớp mắt mà vẫn tự nhiên.
 
-Thôi Thành cười nhạo: “Ngươi, tên tiểu phế vật còn chẳng bằng Trần Bình An. Đổi lại lão phu là tên đại phế vật kia, cho ngươi ăn thêm một miếng cơm cũng thấy phí của Lạc Phách sơn! Chỉ bằng ngươi mà muốn chạm được góc áo lão phu? Ngươi tưởng lão phu là Sầm Uyên Cơ, luyện quyền như ngủ gật đấy à? Còn đánh tiếp không? Đừng giả chết. Ngươi chạm được một góc áo thôi, từ nay lão phu theo họ ngươi.”
+Thôi Thành cười nhạo: “Ngươi, tên tiểu phế vật còn chẳng bằng Trần Bình An. Đổi lại lão phu là tên đại phế vật kia, cho ngươi ăn thêm một miếng cơm cũng thấy phí của Lạc Phách sơn! Chỉ bằng ngươi mà muốn chạm được góc áo lão phu? Ngươi tưởng lão phu là Sầm Uyên Ky, luyện quyền như ngủ gật đấy à? Còn đánh tiếp không? Đừng giả chết. Ngươi chạm được một góc áo thôi, từ nay lão phu theo họ ngươi.”
 
 Bùi Tiền nện khuỷu tay xuống sàn, bật người đứng dậy. Nàng nói đứt quãng, giọng mơ hồ: “Không cần theo họ ta… Theo họ sư phụ ta là được… Còn phải xem sư phụ có chịu không.”
 

@@ -410,7 +410,7 @@ Thôi Sàm ngẩng đầu, nhìn theo vệt kiếm quang rộng lớn vừa lóe
 
 Vương triều Đại Ly đang hừng hực khí thế mở mang Đại Độc.
 
-Quan Sán Nhiên[?], vị công tử thế gia, và Lưu Chẩn Mỹ[?], người đệ tử có triển vọng ấy, thoắt cái đã thành hai nhân vật quyền quý mới nổi của Đại Ly, thanh thế nóng đến bỏng tay.
+Quan Ế Nhiên[?], vị công tử thế gia, và Lưu Chẩn Mỹ[?], người đệ tử có triển vọng ấy, thoắt cái đã thành hai nhân vật quyền quý mới nổi của Đại Ly, thanh thế nóng đến bỏng tay.
 
 Còn Liễu Thanh Phong, vị quận thủ Thanh Loan quốc đột nhiên nổi lên trước đó, sau một phen xôn xao ở quan trường kinh thành Đại Ly, lại nhờ có người âm thầm thu xếp sau màn, chẳng mấy chốc đã không còn khiến ai muốn đào sâu lai lịch.
 

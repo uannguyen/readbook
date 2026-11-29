@@ -100,7 +100,7 @@ Trần Bình An hỏi:
 
 Ân Trầm cười nhạo:
 
-- Ẩn Quan đời sau không bằng đời trước. Đứa nhóc ngoại hương ngươi cảnh giới đã không cao, dựa vào chút quan hệ mà tu hú chiếm tổ chim khách, có được hành cung tránh nóng của Tiêu Ngọc tiền bối cùng vô số hồ sơ bí lục, kết quả ngay cả chuyện này cũng không biết? Không nhận ra thì chẳng lẽ không đoán được?
+- Ẩn Quan đời sau không bằng đời trước. Đứa nhóc ngoại hương ngươi cảnh giới đã không cao, dựa vào chút quan hệ mà tu hú chiếm tổ chim khách, có được hành cung tránh nóng của Tiêu Tiêu tiền bối cùng vô số hồ sơ bí lục, kết quả ngay cả chuyện này cũng không biết? Không nhận ra thì chẳng lẽ không đoán được?
 
 Trần Bình An chẳng để ý, lão cứ mắng, hắn cứ hỏi:
 
@@ -108,7 +108,7 @@ Trần Bình An chẳng để ý, lão cứ mắng, hắn cứ hỏi:
 
 Ân Trầm cũng mặc hắn hỏi, lão cứ mắng:
 
-- Bây giờ cả Kiếm Khí Trường Thành nói về Tiêu Ngọc tiền bối, lời khó nghe nào cũng có. Đúng là một đám có mẹ sinh không có cha dạy. Nếu ta là Tiêu Ngọc tiền bối, sau khi phá thành sẽ lôi từng kiếm tu từng mắng mình ra, kẻ dám mắng trước mặt thì được sống, kẻ không dám thì đi chết. Như thế mới thống khoái.
+- Bây giờ cả Kiếm Khí Trường Thành nói về Tiêu Tiêu tiền bối, lời khó nghe nào cũng có. Đúng là một đám có mẹ sinh không có cha dạy. Nếu ta là Tiêu Tiêu tiền bối, sau khi phá thành sẽ lôi từng kiếm tu từng mắng mình ra, kẻ dám mắng trước mặt thì được sống, kẻ không dám thì đi chết. Như thế mới thống khoái.
 
 - Phải rồi, khi trước đại yêu đứng trên trận xem kiếm tiên Nam Du bị hành hạ đến chết, tiểu tử ngươi vì đại cục mà cũng bị mắng không ít. Tư vị thế nào? Nếu có thêm một lần nữa, ngươi có mặc cho đám kiếm tu muốn chết ấy đi chết không?
 

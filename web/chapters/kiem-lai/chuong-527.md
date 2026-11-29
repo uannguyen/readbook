@@ -120,9 +120,9 @@ Trần Bình An vừa muốn bước vào trong phòng, bỗng nói: "Ta cùng v
 
 Chân trần lão nhân không thèm để ý, ngồi xếp bằng, nhắm mắt tập trung tư tưởng.
 
-Trần Bình An nhảy xuống lầu hai, không mang giày, động tác nhanh nhẹn, rất nhanh đã đến vài tòa dinh thự tiếp giáp. Chu Liễm và Bùi Tiễn vẫn chưa trở về, chỉ còn lại Thạch Nhu đang ru rú trong nhà, cùng với Sầm Uyên Ky vừa mới lên núi. Không thấy Thạch Nhu, mà lại thấy trước Sầm Uyên Ky, thiếu nữ cao gầy dường như vừa mới ngắm cảnh trở về, gặp Trần Bình An, nhăn nhó, muốn nói lại thôi. Trần Bình An gật đầu chào hỏi, đi gõ cửa tòa nhà bên Thạch Nhu. Khi Thạch Nhu mở cửa, nàng hỏi: "Công tử có việc gì không?"
+Trần Bình An nhảy xuống lầu hai, không mang giày, động tác nhanh nhẹn, rất nhanh đã đến vài tòa dinh thự tiếp giáp. Chu Liễm và Bùi Tiền vẫn chưa trở về, chỉ còn lại Thạch Nhu đang ru rú trong nhà, cùng với Sầm Uyên Ky vừa mới lên núi. Không thấy Thạch Nhu, mà lại thấy trước Sầm Uyên Ky, thiếu nữ cao gầy dường như vừa mới ngắm cảnh trở về, gặp Trần Bình An, nhăn nhó, muốn nói lại thôi. Trần Bình An gật đầu chào hỏi, đi gõ cửa tòa nhà bên Thạch Nhu. Khi Thạch Nhu mở cửa, nàng hỏi: "Công tử có việc gì không?"
 
-Trần Bình An gật đầu nói: "Sau khi Bùi Tiễn trở về, đã nói ta muốn nàng đi hẻm Kỵ Long xem cửa hàng, ngươi cùng đi một lúc. Nhắc giúp ta một câu, không cho phép nàng nắm Cừ Hoàng đi trấn nhỏ, bởi cái bệnh hay quên của nàng, khi chơi đùa có thể quên hết mọi thứ. Về việc nàng sao chép sách, ngươi hãy chú ý một chút. Nếu như Bùi Tiễn muốn đến trường thục, chính là tòa nhà xây dựng ở Long Vĩ Khê, nếu Bùi Tiễn đồng ý, ngươi hãy khiến Chu Liễm đi huyện nha kêu gọi, xem có điều kiện gì cần thiết hay không. Nếu như cái gì cũng không cần, thì rất tốt."
+Trần Bình An gật đầu nói: "Sau khi Bùi Tiền trở về, đã nói ta muốn nàng đi hẻm Kỵ Long xem cửa hàng, ngươi cùng đi một lúc. Nhắc giúp ta một câu, không cho phép nàng nắm Cừ Hoàng đi trấn nhỏ, bởi cái bệnh hay quên của nàng, khi chơi đùa có thể quên hết mọi thứ. Về việc nàng sao chép sách, ngươi hãy chú ý một chút. Nếu như Bùi Tiền muốn đến trường thục, chính là tòa nhà xây dựng ở Long Vĩ Khê, nếu Bùi Tiền đồng ý, ngươi hãy khiến Chu Liễm đi huyện nha kêu gọi, xem có điều kiện gì cần thiết hay không. Nếu như cái gì cũng không cần, thì rất tốt."
 
 Thạch Nhu đáp ứng, nhưng do dự một chút, "Công tử, ta có thể ở lại trên núi không?"
 
@@ -142,7 +142,7 @@ Trần Bình An trong lòng thở dài, quay về lầu trúc bên kia.
 
 Vì tòa nhà cách đó không xa, một cái nhìn như tản bộ thực ra là ngầm dò xét, Sầm Uyên Ky đã dậy đầy người nổi da gà, rón rén đi, cảm thấy nhìn thấy điều gì không được chân tướng, đóng cửa lại sau, nàng vỗ nhẹ b* ng*c, lẩm bẩm nói: "Đừng sợ đừng sợ, khen người như vậy không đúng, hầu như sẽ không để lòng mang ý xấu với ngươi."
 
-Thiếu nữ trong lòng đau khổ, vốn tưởng rằng chuyển nhà chạy trốn khỏi kinh đô và vùng lân cận quê hương, không còn phải giao tiếp với những người quý tộc đáng sợ. Chưa từng nghĩ đến khi còn bé đầy mơ ước về tiên gia phủ đệ, lại gặp phải người trẻ tuổi không học giỏi như sơn chủ. Đến núi Lạc Phách, về chuyện của trẻ tuổi sơn chủ, Chu lão thần tiên không thích nhắc tới, chỉ cho nàng tí chút thông tin, đều là những lời hữu ích bị mây che sương mù. Nàng nào dám thực sự nhắc đến, còn về cái tên Bùi Tiễn, thì muốn nói với nàng câu gì cũng khó khăn.
+Thiếu nữ trong lòng đau khổ, vốn tưởng rằng chuyển nhà chạy trốn khỏi kinh đô và vùng lân cận quê hương, không còn phải giao tiếp với những người quý tộc đáng sợ. Chưa từng nghĩ đến khi còn bé đầy mơ ước về tiên gia phủ đệ, lại gặp phải người trẻ tuổi không học giỏi như sơn chủ. Đến núi Lạc Phách, về chuyện của trẻ tuổi sơn chủ, Chu lão thần tiên không thích nhắc tới, chỉ cho nàng tí chút thông tin, đều là những lời hữu ích bị mây che sương mù. Nàng nào dám thực sự nhắc đến, còn về cái tên Bùi Tiền, thì muốn nói với nàng câu gì cũng khó khăn.
 
 Ở lầu hai.
 
@@ -200,9 +200,9 @@ Trước đây, ngài thường trực tiếp ra tay, từng quyền đánh th�
 
 Hôm nay lại bắt đầu bằng việc trò chuyện, và không thiếu những cuộc trò chuyện.
 
-Thôi Thành không phải loại người không tự nhiên, dù rằng không phù hợp với tính cách của mình, nhưng vẫn là lần thứ hai chủ động đề cập đến chuyện Bùi Tiễn tập võ, hỏi: "Có muốn cho Bùi Tiễn một đoạn thời gian vô ưu vô lự sao?"
+Thôi Thành không phải loại người không tự nhiên, dù rằng không phù hợp với tính cách của mình, nhưng vẫn là lần thứ hai chủ động đề cập đến chuyện Bùi Tiền tập võ, hỏi: "Có muốn cho Bùi Tiền một đoạn thời gian vô ưu vô lự sao?"
 
-Thực chất là vì Bùi Tiễn chất lượng quá tốt, bị bỏ lỡ sẽ rất đáng tiếc.
+Thực chất là vì Bùi Tiền chất lượng quá tốt, bị bỏ lỡ sẽ rất đáng tiếc.
 
 Trần Bình An do dự một chút, "Đại nhân nào đó hẳn là đã quên câu nói vô tâm trước đây, có thể đứa nhỏ sẽ để trong lòng mãi, huống chi vị tiền bối cố tình nói như vậy."
 
@@ -210,9 +210,9 @@ Thôi Thành nhướng mày.
 
 Câu nói này có hàm ý sâu xa.
 
-Tự nhiên là trách cứ hắn trước đây cố ý làm tổn thương Bùi Tiễn. Điều này tuy không đáng kể. Nhưng mà thái độ của Trần Bình An mới là điều đáng để nghiền ngẫm.
+Tự nhiên là trách cứ hắn trước đây cố ý làm tổn thương Bùi Tiền. Điều này tuy không đáng kể. Nhưng mà thái độ của Trần Bình An mới là điều đáng để nghiền ngẫm.
 
-Trần Bình An dường như đang tận lực lảng tránh chuyện tu hành võ đạo của Bùi Tiễn. Lời nói dễ nghe thì tỏ ra thuận theo tự nhiên, còn lời nói khó nghe lại cảm giác như sợ trò giỏi hơn thầy. Dĩ nhiên, Thôi Thành quen thuộc tính cách của Trần Bình An, không lo lắng gì việc Bùi Tiễn trong võ đạo đuổi kịp hay vượt qua hắn, mà ngược lại mới lo lắng rằng chuyện tốt có thể biến thành xấu.
+Trần Bình An dường như đang tận lực lảng tránh chuyện tu hành võ đạo của Bùi Tiền. Lời nói dễ nghe thì tỏ ra thuận theo tự nhiên, còn lời nói khó nghe lại cảm giác như sợ trò giỏi hơn thầy. Dĩ nhiên, Thôi Thành quen thuộc tính cách của Trần Bình An, không lo lắng gì việc Bùi Tiền trong võ đạo đuổi kịp hay vượt qua hắn, mà ngược lại mới lo lắng rằng chuyện tốt có thể biến thành xấu.
 
 Thôi Thành không vui nói: "Có chuyện gì thì cứ nói thẳng."
 
@@ -258,7 +258,7 @@ Thôi Thành khoanh tay trước ngực, đứng trong phòng, mỉm cười nó
 
 Trần Bình An đứng dậy, phun ra một búng máu.
 
-Thôi Thành hỏi: "Nếu trong bóng tối đều có định số, Bùi Tiễn tập võ lười biếng, thì có thể trốn được không? Chỉ có vũ phu mạnh nhất mới có thể tách rời cổ tay của ông trời! Ngươi, người đã dạo chơi ở Ngẫu Hoa phúc địa bao lâu, được gọi là nhìn khắp ba trăm năm quang âm nước chảy, thì rốt cuộc học được chút ít đạo lý nào? Có hiểu không?!"
+Thôi Thành hỏi: "Nếu trong bóng tối đều có định số, Bùi Tiền tập võ lười biếng, thì có thể trốn được không? Chỉ có vũ phu mạnh nhất mới có thể tách rời cổ tay của ông trời! Ngươi, người đã dạo chơi ở Ngẫu Hoa phúc địa bao lâu, được gọi là nhìn khắp ba trăm năm quang âm nước chảy, thì rốt cuộc học được chút ít đạo lý nào? Có hiểu không?!"
 
 Trần Bình An hoàn toàn không cần nhìn lão nhân, trong tích tắc, tâm trí hắn đã lâm vào trạng thái "Trước người không có ai, chỉ lo chính mình", một cú đá trùng trùng điệp điệp chếch lên, một quyền nhằm về chỗ không có ai.
 
@@ -296,52 +296,52 @@ Trần Bình An nhân dịp chuyển đổi một chút chân khí tinh khiết,
 
 Lão nhân ra đòn: "Không có khác biệt, đều là bị đánh."
 
-Bùi Tiễn cùng Chu Liễm đi núi Ngưu Giác để trao đổi tin tức. Sau khi làm xong, nàng vừa lăn lộn với con Cừ Hoàng quen thuộc, vừa thương lượng với nó. Sau khi bàn bạc, hai bên trở thành bạn hữu. Tương lai không biết có thể nào ban ngày cùng nhau tung hoành giang hồ, còn tối về nhà ăn cơm hay không. Nàng cũng muốn xem thử sức mạnh chân cước của nó có đạt yêu cầu hay không. Nếu chân của nó lực lưỡng hơn, nàng lại có thêm nhiều cơ hội, nói không chừng có thể đi một chuyến từ núi Lạc Phách đến trấn nhỏ. Về phần cái gọi là thương lượng, thực ra Bùi Tiễn chỉ là dẫn ngựa đi, đứng bên cạnh con Cừ Hoàng nói liên miên không dứt. Mỗi lần hỏi, đều có câu "Ngươi không nói lời nào, ta coi như ngươi đã đồng ý". Thỉnh thoảng, nàng lại giơ ngón tay cái khen ngợi, "Không hổ là bạn của ta Bùi Tiễn, có cầu ắt ứng, không cự tuyệt, rất tốt, cần phải duy trì thói quen này".
+Bùi Tiền cùng Chu Liễm đi núi Ngưu Giác để trao đổi tin tức. Sau khi làm xong, nàng vừa lăn lộn với con Cừ Hoàng quen thuộc, vừa thương lượng với nó. Sau khi bàn bạc, hai bên trở thành bạn hữu. Tương lai không biết có thể nào ban ngày cùng nhau tung hoành giang hồ, còn tối về nhà ăn cơm hay không. Nàng cũng muốn xem thử sức mạnh chân cước của nó có đạt yêu cầu hay không. Nếu chân của nó lực lưỡng hơn, nàng lại có thêm nhiều cơ hội, nói không chừng có thể đi một chuyến từ núi Lạc Phách đến trấn nhỏ. Về phần cái gọi là thương lượng, thực ra Bùi Tiền chỉ là dẫn ngựa đi, đứng bên cạnh con Cừ Hoàng nói liên miên không dứt. Mỗi lần hỏi, đều có câu "Ngươi không nói lời nào, ta coi như ngươi đã đồng ý". Thỉnh thoảng, nàng lại giơ ngón tay cái khen ngợi, "Không hổ là bạn của ta Bùi Tiền, có cầu ắt ứng, không cự tuyệt, rất tốt, cần phải duy trì thói quen này".
 
 Thấy vẻ mặt của Chu Liễm khi nàng vớt một con ruồi trong bát.
 
 Kết quả, sau một hồi ở núi Lạc Phách, Thạch Nhu đã dặn dò cho Trần Bình An một lần.
 
-Bùi Tiễn đành phải lưu luyến chia tay Cừ Hoàng, đi theo Thạch Nhu xuống núi về trấn nhỏ.
+Bùi Tiền đành phải lưu luyến chia tay Cừ Hoàng, đi theo Thạch Nhu xuống núi về trấn nhỏ.
 
 Tại hẻm Kỵ Long, cửa hàng Áp Tuế hôm nay vẫn như thường lệ, ngoài việc có thêm bánh ngọt của sư phụ kỳ cựu, vẫn không có gì thay đổi, giá cả lại không dễ chịu, không thể giữ chân người lâu. Ngoài ra, trong tiệm đã đổi một nhóm tiểu nhị mới, một thiếu nữ đã gả, một thiếu nữ khác thì tìm tới công việc tốt hơn, trở thành nha hoàn cho một gia đình giàu có ở hẻm Đào Diệp. Cô ta sống rất nhàn hạ, thường xuyên trở về cửa hàng ngồi chơi. Dù sao gia đình cô ta tốt ở góc rẽ hẻm Đào Diệp, đối đãi hạ nhân như bậc thân thích, qua bên đó làm tỳ nữ thật sự là một cuộc sống sung sướng.
 
 Còn có một vị phụ nhân, trong nhà có hai kiệt tác di sản không làm gì trọng đại, đã dọn nhà sang quận thành chỉ sau một đêm. Bà ta đã đến cửa hàng hai lần, nhưng lại thường khoe khoang về cô gái Nguyễn Tú, con gái duy nhất của một danh gia, một vị danh bất chính, ngôn bất thuận. Bà thường cảm thấy cô gái này rất lạnh lùng, không dễ chịu, nhất là một lần mờ ám, khi Nguyễn Tú cầm được một vật, khiến b bà cảm thấy rất khó xử. Bà buồn bực không thôi, "Ngươi chẳng qua chỉ là một cô gái, sao lại có thể so sánh với Trần chưởng quỹ chứ? Chẳng có danh phận gì mà suốt ngày ở đây đợi, giả vờ mình là bà chủ quán thì là như thế nào?".
 
-So với mùi thơm nồng nàn từ cửa hàng Áp Tuế, Bùi Tiễn thật sự còn thích tiệm Thảo Đầu bên cạnh hơn, nơi đây có hàng ngàn hộp đồ cổ của Tôn gia.
+So với mùi thơm nồng nàn từ cửa hàng Áp Tuế, Bùi Tiền thật sự còn thích tiệm Thảo Đầu bên cạnh hơn, nơi đây có hàng ngàn hộp đồ cổ của Tôn gia.
 
-Chỉ có điều vào năm đó, dưới sự quản lý của Nguyễn Tú tỷ tỷ, một số món hàng bán được cho các tu sĩ trên núi, tuy nhiên sau đó không bán gì được nữa. Chủ yếu vẫn là có mấy thứ đồ, mà Nguyễn Tú tỷ tỷ đã lén lút niêm phong cất vào kho. Một lần, cô mang Bùi Tiễn đến góc sau nhà kho bảo, "Những thứ này đều là hàng hiếm dành cho trấn khách đ**m, chỉ có những khách hàng lớn coi tiền như rác mới có thể bán được, còn không thì cũng không đáng giá".
+Chỉ có điều vào năm đó, dưới sự quản lý của Nguyễn Tú tỷ tỷ, một số món hàng bán được cho các tu sĩ trên núi, tuy nhiên sau đó không bán gì được nữa. Chủ yếu vẫn là có mấy thứ đồ, mà Nguyễn Tú tỷ tỷ đã lén lút niêm phong cất vào kho. Một lần, cô mang Bùi Tiền đến góc sau nhà kho bảo, "Những thứ này đều là hàng hiếm dành cho trấn khách đ**m, chỉ có những khách hàng lớn coi tiền như rác mới có thể bán được, còn không thì cũng không đáng giá".
 
-Khi ấy, Bùi Tiễn rất vui, đây quả là một điều bất ngờ, lập tức cười đến không ngậm miệng lại được. Nguyễn Tú lúc đó nhìn thấy vẻ mặt nàng, có lẽ cảm thấy thú vị nên đã đưa cho nàng một miếng bánh ngọt. Đây là lần đầu tiên Nguyễn Tú chia bánh ngọt cho nàng, sau đó mỗi khi Bùi Tiễn muốn mở miệng đòi hỏi, Nguyễn Tú đều không từ chối.
+Khi ấy, Bùi Tiền rất vui, đây quả là một điều bất ngờ, lập tức cười đến không ngậm miệng lại được. Nguyễn Tú lúc đó nhìn thấy vẻ mặt nàng, có lẽ cảm thấy thú vị nên đã đưa cho nàng một miếng bánh ngọt. Đây là lần đầu tiên Nguyễn Tú chia bánh ngọt cho nàng, sau đó mỗi khi Bùi Tiền muốn mở miệng đòi hỏi, Nguyễn Tú đều không từ chối.
 
-Hôm nay, Bùi Tiễn ngồi ở ghế đẩu bên quầy, tình cờ tạo thành với nàng một cái đầu "trồi lên mặt nước", như thể... là một cái đầu lâu đặt trên quầy.
+Hôm nay, Bùi Tiền ngồi ở ghế đẩu bên quầy, tình cờ tạo thành với nàng một cái đầu "trồi lên mặt nước", như thể... là một cái đầu lâu đặt trên quầy.
 
-Về phần Bùi Tiễn, nàng cảm thấy mình giống như một vị vua ở núi, đang dò xét lãnh địa nhỏ bé của mình.
+Về phần Bùi Tiền, nàng cảm thấy mình giống như một vị vua ở núi, đang dò xét lãnh địa nhỏ bé của mình.
 
-Thạch Nhu đứng bên cạnh Bùi Tiễn, quả thực quầy hàng có chút cao, nàng chỉ cao hơn một chút khi đứng trên ghế đẩu so với Bùi Tiễn.
+Thạch Nhu đứng bên cạnh Bùi Tiền, quả thực quầy hàng có chút cao, nàng chỉ cao hơn một chút khi đứng trên ghế đẩu so với Bùi Tiền.
 
-Thạch Nhu hơi kỳ quái, Bùi Tiễn rõ ràng rất ỷ lại sư phụ, nhưng vẫn ngoan ngoãn đi xuống núi, đến đây chịu đựng sự im lặng.
+Thạch Nhu hơi kỳ quái, Bùi Tiền rõ ràng rất ỷ lại sư phụ, nhưng vẫn ngoan ngoãn đi xuống núi, đến đây chịu đựng sự im lặng.
 
-Không nhịn được, Thạch Nhu hỏi: "Bùi Tiễn, ngươi không lo lắng sư phụ ngươi luyện quyền có sơ suất sao?"
+Không nhịn được, Thạch Nhu hỏi: "Bùi Tiền, ngươi không lo lắng sư phụ ngươi luyện quyền có sơ suất sao?"
 
-Bùi Tiễn vẫn đứng ở đó, nhìn chằm chằm phía trước như đang chơi trò người gỗ, chẳng qua nàng chỉ khẽ nhúc nhích môi, "Lo lắng chứ, nhưng ta không thể làm gì cả, chỉ còn cách giả vờ không lo lắng, để sư phụ không lo cho ta".
+Bùi Tiền vẫn đứng ở đó, nhìn chằm chằm phía trước như đang chơi trò người gỗ, chẳng qua nàng chỉ khẽ nhúc nhích môi, "Lo lắng chứ, nhưng ta không thể làm gì cả, chỉ còn cách giả vờ không lo lắng, để sư phụ không lo cho ta".
 
 Thạch Nhu dùng ngón tay day day mi tâm, theo cách mà Trịnh Đại Phong thường nói, “thật đau đầu”.
 
-Bùi Tiễn thở dài, vẫn nhìn về phía trước, "Thạch Nhu tỷ tỷ, ngươi nghĩ sao về một người ở trong nhà người khác, người đó không phải bạn của ngươi, ngươi có cần phải trả thù lao không?".
+Bùi Tiền thở dài, vẫn nhìn về phía trước, "Thạch Nhu tỷ tỷ, ngươi nghĩ sao về một người ở trong nhà người khác, người đó không phải bạn của ngươi, ngươi có cần phải trả thù lao không?".
 
 Nói ra thật khó hiểu, có vẻ như xoay quanh vấn đề.
 
 Thạch Nhu ngạc nhiên hỏi: "Ngươi đang nói gì vậy?".
 
-Bùi Tiễn thở dài, "Thạch Nhu tỷ tỷ, sau này ngươi cùng ta sao chép sách nhé, chúng ta là một đôi bạn".
+Bùi Tiền thở dài, "Thạch Nhu tỷ tỷ, sau này ngươi cùng ta sao chép sách nhé, chúng ta là một đôi bạn".
 
 Thạch Nhu dở khóc dở cười, "Tại sao ta lại phải sao chép sách chứ?".
 
-Bùi Tiễn nghiêm túc đáp: "Sao chép sách làm người thông minh hơn".
+Bùi Tiền nghiêm túc đáp: "Sao chép sách làm người thông minh hơn".
 
-Thạch Nhu chợt nhận ra, cuối cùng cũng đã hiểu rõ ý nghĩa lời nói của Bùi Tiễn về "ở trong nhà người khác", là đang châm biếm chính mình vì sống nhờ vào sự giúp đỡ của sư phụ.
+Thạch Nhu chợt nhận ra, cuối cùng cũng đã hiểu rõ ý nghĩa lời nói của Bùi Tiền về "ở trong nhà người khác", là đang châm biếm chính mình vì sống nhờ vào sự giúp đỡ của sư phụ.
 
 Thạch Nhu đưa ngón tay, định học theo Trần Bình An mà gõ nhẹ vào trán nàng.
 
-Kết quả, Bùi Tiễn như đang giả bộ người gỗ nhìn về phía trước, rồi lại khôi phục nguyên dạng, từ đầu đến cuối không lườm Thạch Nhu lấy một cái. Bùi Tiễn oán trách nói: "Đừng làm bừa, ta đang nghĩ đến sư phụ đấy!".
+Kết quả, Bùi Tiền như đang giả bộ người gỗ nhìn về phía trước, rồi lại khôi phục nguyên dạng, từ đầu đến cuối không lườm Thạch Nhu lấy một cái. Bùi Tiền oán trách nói: "Đừng làm bừa, ta đang nghĩ đến sư phụ đấy!".

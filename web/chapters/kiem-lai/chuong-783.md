@@ -44,7 +44,7 @@ Thôi Đông Sơn bừng tỉnh, lại nói:
 
 - Nhưng khách qua đường vội vã không tính là bằng hữu. Nếu ngay cả bằng hữu cũng không để ý đến ngươi, cảm giác sẽ khác.
 
-Chu Mễ Hạt nhíu chặt đôi mày nhỏ hơi ngả vàng, nghiêm túc suy nghĩ hồi lâu, đếm hết bằng hữu trong lòng rồi hỏi:
+Chu Mễ Lạp nhíu chặt đôi mày nhỏ hơi ngả vàng, nghiêm túc suy nghĩ hồi lâu, đếm hết bằng hữu trong lòng rồi hỏi:
 
 - Một năm có thể nói với ta một câu không?
 
@@ -126,7 +126,7 @@ Dù sao hai người gửi thư, bây giờ ngay cả tông môn ở Bắc Câu 
 
 Trầm Lâm xuất thân Nam Huân Thủy điện, hiện giữ thần vị mấy ngàn năm sau mới lại xuất hiện: Tế Độc Linh Nguyên công. Người còn lại kém phẩm chất hơn một chút, từng là thủy chính Đại Độc Lý Nguyên, nay là Tế Độc Long Đình hầu. Quan phẩm của hắn cao hơn Linh Nguyên công, nhưng hai người đại khái mỗi người quản một phía đông tây.
 
-Chu Mễ Hạt chăm chú lắng nghe, tán thưởng không thôi:
+Chu Mễ Lạp chăm chú lắng nghe, tán thưởng không thôi:
 
 - Trần Linh Quân quen biết thật rộng, ra ngoài được người ta quý mến. Ta không quen được bằng hữu oai phong như vậy.
 
@@ -396,7 +396,7 @@ Noãn Thụ bất đắc dĩ:
 
 - Vậy ta đi làm việc trước nhé.
 
-Chu Mễ Hạt làm tư thế dồn khí xuống đan điền, vội vàng hỏi:
+Chu Mễ Lạp làm tư thế dồn khí xuống đan điền, vội vàng hỏi:
 
 - Cái gì nghẹn thì tốt, không nghẹn thì không tốt?!
 
@@ -406,7 +406,7 @@ Noãn Thụ xoa đầu, nàng biết đáp án nhưng vẫn nói phải suy ngh�
 
 Những năm trước Bùi Tiền luyện quyền, hiếm lắm mới được nghỉ hai ngày, không cần lên lầu hai.
 
-Có một lần Chu Mễ Hạt không dậy sớm làm môn thần cho Bùi Tiền. Bùi Tiền thấy lạ, chạy đi xem hữu hộ pháp núi Lạc Phách lười biếng thế nào. Noãn Thụ mở cửa, hai người phát hiện trên giường, Hạt Gạo Nhỏ dùng đầu và hai tay chống chăn lên thành một ngọn núi nhỏ, các góc chăn cuộn lại kín mít. Bùi Tiền hỏi hữu hộ pháp đang làm gì, nàng buồn bực bảo mở cửa trước đã. Bùi Tiền xốc chăn lên, kết quả cả nàng lẫn Noãn Thụ bị hun không chịu nổi, vội chạy ra khỏi phòng. Chỉ còn Hạt Gạo Nhỏ đã bịt mũi từ trước nằm trên giường cười lăn lộn.
+Có một lần Chu Mễ Lạp không dậy sớm làm môn thần cho Bùi Tiền. Bùi Tiền thấy lạ, chạy đi xem hữu hộ pháp núi Lạc Phách lười biếng thế nào. Noãn Thụ mở cửa, hai người phát hiện trên giường, Hạt Gạo Nhỏ dùng đầu và hai tay chống chăn lên thành một ngọn núi nhỏ, các góc chăn cuộn lại kín mít. Bùi Tiền hỏi hữu hộ pháp đang làm gì, nàng buồn bực bảo mở cửa trước đã. Bùi Tiền xốc chăn lên, kết quả cả nàng lẫn Noãn Thụ bị hun không chịu nổi, vội chạy ra khỏi phòng. Chỉ còn Hạt Gạo Nhỏ đã bịt mũi từ trước nằm trên giường cười lăn lộn.
 
 Bên bàn đá cạnh vách núi, hai người im lặng.
 
@@ -492,7 +492,7 @@ Sau đó hắn quay đầu gọi tiểu cô nương áo đen trên lầu hai:
 
 - Hạt Gạo Nhỏ, ta xuống núi một chuyến, bảo lão đầu bếp làm trước một bàn thức ăn ngon nhé.
 
-Chu Mễ Hạt vội hỏi:
+Chu Mễ Lạp vội hỏi:
 
 - Ngon đến mức nào?!
 

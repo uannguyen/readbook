@@ -176,7 +176,7 @@ Cô người may vá này, trên đường tu hành đời này, chưa bao giờ
 
 Một hàng ba người, đi trên một con đường vắng vẻ, Trử Thải mặc trường bào trắng như tuyết, bên hông buộc bội kiếm "Sương Giao" vỏ kiếm tinh tế trắng như tuyết, trường kiếm trong vỏ đã gãy làm đôi.
 
-Trừ vị nữ tử tông chủ Phù Bình Kiếm Tông này, còn có thiếu niên Trần Lý, thiếu nữ Cao Ấu Thanh, đều sẽ đi theo Ly Thải đi Bắc Câu Lô Châu, trở thành đích truyền của Ly Thái.
+Trừ vị nữ tử tông chủ Phù Bình Kiếm Tông này, còn có thiếu niên Trần Lý, thiếu nữ Cao Ấu Thanh, đều sẽ đi theo Ly Thải đi Bắc Câu Lô Châu, trở thành đích truyền của Ly Thải.
 
 Lương Thái tự nhận không thể so với Lục Chi hào kiệt khí khái, dung mạo đã khôi phục như lúc ban đầu, vết thương trên mặt cũng không rõ ràng, chỉ là sắc mặt trắng bệch, hiển nhiên đại thương chưa lành. Tai họa ngầm chân chính là do thanh phi kiếm bản mạng của Lương Thái bị hao tổn rất nhiều. Đoán chừng đời này không thể trông cậy vào Tiên Nhân Cảnh. Lương Thái cũng không sao cả, nữ tử cảnh giới cao, dễ dàng không gả ra ngoài, tính tình có tốt cũng vô dụng.
 
@@ -262,7 +262,7 @@ Ly Thải cười nói: "Sư phụ mặc kệ những thứ này, chỉ để ý
 
 Trần Lý Thực thành khẩn nói: "Trong vòng sáu mươi năm tễ thân kiếm tiên, vẫn là có chút khó khăn."
 
-Ly Thái vỗ đầu vai thiếu niên, lau đi vết máu trong lòng bàn tay mình, "Một đại lão gia, xuất ra chút khí phách! Ta đích truyền của Ly Thái, cho dù chỉ là kiếm tu trong ngũ cảnh, ngôn ngữ với người ta, nhất là hô đánh hô giết, cũng phải có khẩu khí kiếm tiên thượng ngũ cảnh!"
+Ly Thải vỗ đầu vai thiếu niên, lau đi vết máu trong lòng bàn tay mình, "Một đại lão gia, xuất ra chút khí phách! Ta đích truyền của Ly Thải, cho dù chỉ là kiếm tu trong ngũ cảnh, ngôn ngữ với người ta, nhất là hô đánh hô giết, cũng phải có khẩu khí kiếm tiên thượng ngũ cảnh!"
 
 Nghe được hai cách nói "Bách Tuế Kiếm Tiên" cùng "Giáp Tử Kiếm Tiên", nam tử chưởng quầy phân quản cửa hàng khách sạn kia nghe mà mí mắt run lên, hối hận xanh cả ruột, vội vàng nghĩ cách bổ cứu.
 
@@ -666,7 +666,7 @@ Ngày hôm nay, Đại Thiên Quân ở đỉnh núi, ném ra đạo pháp chỉ
 
 Đảo Huyền sơn ban đầu, không trung chỉ để lại một cánh cửa cũ Man Hoang Thiên Hạ cùng Hạo Nhiên Thiên Hạ, cùng với vị đại kiếm tiên, Trương Lộc phản bội Kiếm Khí Trường Thành kia.
 
-Trần Thanh đều hiện ra pháp tướng, nhất kiếm khai thiên.
+Trần Thanh Đô hiện ra pháp tướng, nhất kiếm khai thiên.
 
 Hắn ta phi thăng lên thành.
 
@@ -676,11 +676,11 @@ Tất cả kiếm tu Yêu tộc trong Man Hoang thiên hạ, bất kể là Ki�
 
 Đại bộ phận vương tọa đại yêu trong Man Hoang thiên hạ cộng thêm số lượng đông đảo thượng ngũ cảnh, phần nhiều lựa chọn ra tay đối với pháp tướng của vị lão đại kiếm tiên kia.
 
-Thác Nguyệt Sơn Đại Tổ, vị lão giả áo xám kia cười nhạo một tiếng: "Đáng thương, đây chính là một kiếm cuối cùng của ngươi. Lần đại chiến này, luận giết Yêu tộc ta, Trần Thanh ngươi ngay cả kiếm tu dưới ngũ cảnh cũng không bằng."
+Thác Nguyệt Sơn Đại Tổ, vị lão giả áo xám kia cười nhạo một tiếng: "Đáng thương, đây chính là một kiếm cuối cùng của ngươi. Lần đại chiến này, luận giết Yêu tộc ta, Trần Thanh Đô ngươi ngay cả kiếm tu dưới ngũ cảnh cũng không bằng."
 
 Lão giả áo xám bước ra một bước, pháp tướng nguy nga, thân hình so với Kiếm Khí Trường Thành kia càng cao hơn, hai tay nắm lại, mượn dùng uy thế đại đạo của cả tòa Man Hoang thiên hạ, hướng tới chỗ trung tâm Kiếm Khí Trường Thành, nặng nề nện xuống.
 
-Trực tiếp xuất kiếm chặn Trần Thanh lại, Kiếm Khí Trường Thành không thể toàn lực che chở, đánh ra một lỗ hổng thật lớn.
+Trực tiếp xuất kiếm chặn Trần Thanh Đô lại, Kiếm Khí Trường Thành không thể toàn lực che chở, đánh ra một lỗ hổng thật lớn.
 
 Pháp tướng của lão giả áo xám đứng giữa lỗ hổng, hai nắm đấm nện ở trên đầu tường hai bên, mỗi một quyền hạ xuống, dù là bị đại yêu vương tọa lấy bản mạng thần thông nện ở trên người, Trần Thanh Đô pháp tướng vẫn như cũ không gì không phá, liền càng thêm mơ hồ một phần.
 

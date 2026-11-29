@@ -4,7 +4,7 @@ Trần Bình An đã rời khỏi Dương Tràng cung, rất nhanh chóng thu ki
 
 Học cách ngự kiếm như tiên nhân là một việc rất thú vị. Thế gian này biến hóa muôn hình muôn vẻ, trăm xem không chán, còn có thể giúp giải khuây. Khi rời Dương Tràng cung, Trần Bình An đã cố ý chọn một chỗ thẳng tắp như dao gọt qua biển mây tầng dưới. Hắn chui vào đám mây, từ từ du ngoạn trên kiếm. Nếu là những ma quỷ ngẫu nhiên ở chân núi nhìn thấy cảnh tượng này, chắc hẳn sẽ cảm thấy... Hắn là một luyện khí sĩ kỳ quặc? Ngoài việc ngây thơ và buồn cười, Trần Bình An còn thích cảm giác mình chui vào trong mây, chỉ để lộ ra một cái đầu, rồi vung tay lên xuống, giống như một phù thủy.
 
-Cảnh tượng này và việc Bùi Tiễn đặt đầu lên quầy trong hẻm Kỵ Long, tuy cách làm có khác nhau nhưng kết quả lại giống nhau đến kỳ diệu, không hổ là một đôi thầy trò.
+Cảnh tượng này và việc Bùi Tiền đặt đầu lên quầy trong hẻm Kỵ Long, tuy cách làm có khác nhau nhưng kết quả lại giống nhau đến kỳ diệu, không hổ là một đôi thầy trò.
 
 Chốn sơn lĩnh vắng vẻ, hoang vu, trong rừng có nhiều cây cối mọc lên bất thường. Trần Bình An đứng cách một vách đá, ngửa đầu nhìn thấy một gốc cây nhỏ xíu sinh trưởng tại khe hở của vách đá, mây khói lượn lờ quanh đó. Phía dưới vách đá là một vũng lớn, xung quanh là những mảnh cốt bạch vỡ nát, ở đó có một gốc cây mà hắn hy vọng sẽ tu thành tinh mị. Cây ấy đã bắt đầu học được cách săn mồi, chim bay và thú con.
 
@@ -150,7 +150,7 @@ Sau đó, hắn phất tay áo, “Hơn nữa, các ngươi cũng không phải 
 
 Hơn nữa, từ Dương Ngưng Tính, hắn thu được một chiếc pháp bào với hàng trăm con ngươi, bên trong còn cất giấu ba tấm bùa chú trông như đồ đánh cắp.
 
-Trần Bình An nhảy xuống từ cành cây cao, bước chân vui vẻ, học theo cách đi của Thôi Đông Sơn và Bùi Tiễn, cảm thấy thật thú vị.
+Trần Bình An nhảy xuống từ cành cây cao, bước chân vui vẻ, học theo cách đi của Thôi Đông Sơn và Bùi Tiền, cảm thấy thật thú vị.
 
 Hắn cảm thấy mình có chút đắc ý mà quên đi hình tượng.
 

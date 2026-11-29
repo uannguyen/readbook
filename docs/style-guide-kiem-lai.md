@@ -122,12 +122,11 @@ Script chỉ bắt lỗi từ vựng, trật tự từ và xưng hô đã biết
 
 ## 11. Tên riêng chuẩn (từ ch.1–200)
 
-Nhân vật: Trần Bình An (3072), Tống Tập Tân (565), Lý Hòe (471), Lưu Tiện Dương (448), Tề Tĩnh Xuân (443), Lý Bảo Bình (437), Lâm Thủ Nhất (401), Ninh Diêu (380), Chu Hà (275), Nê Bình (254), Nguyễn Cung (253), Thôi Sàm (244), Thôi Đông Sơn (243), Tống Trường Kính (227), Phù Nam Hoa (214), Lưu Bá Kiều (192), Chu Lộc (187), Trĩ Khuê (177), Nguyễn Tú (173), Ngô Diên (167), Mã Khổ Huyền (152), Thái Kim Giản (142), Trần Tùng Phong (141), Cố Sán (116), Hàn Thực (95), Ngụy Bách (92), Trần Đối (86), Vu Lộc (82), Hồng Chúc (80), Triệu Diêu (77), Thôi Minh Hoàng (77), Tạ Tạ (73), Lô Chính Thuần (63), Ngụy Tấn (55), Lý Nhị (51), Trịnh Đại Phong (41), Thạch Xuân Gia (40).
+Tên nhân vật: xem [danh sách dùng chung](./nhan-vat-kiem-lai.md), gồm tên chuẩn, biến thể sai, căn cứ và ngoại lệ. Cập nhật tên nhân vật tại file đó.
 
 Địa danh / thế lực: Đại Ly (825), Chính Dương (175), Đông Bảo Bình Châu (150), Sơn Nhai (98), Kỳ Đôn (95), Ly Châu (91), Đại Tùy (87), Phúc Lộc (86), Phong Tuyết (75), Phong Lôi (73), Bàn Sơn (71), Long Tuyền (64), Vân Hà (62), Chân Vũ (62), Hoàng Đình (58), Hạnh Hoa (50).
 
-Tên đã đối chiếu bản chữ Hán: **Tùy Cảnh Trừng (隋景澄)**; gọi rút gọn là Cảnh Trừng. Không dùng “Cảnh Rừng” hoặc “Cảnh Lâm”.
 
-Giới tính chủ dự án đã xác nhận: Liễu Chất Thanh là **nam**, luôn dùng "hắn", dù bản dịch máy có chỗ viết "nàng".
+Tên nhân vật bổ sung và các trường hợp chưa xác minh đã được chuyển sang [danh sách dùng chung](./nhan-vat-kiem-lai.md).
 
-Tên chỉ có ở ch.578+ (chưa xác minh): Hồ Tân Phong, Tào Phú, Liễu Chất Thanh, Dương Nguyên, Đại Triện, Kim Phi, Tùy Tân Vũ, Kim Lân, Lâm Thù, Ngũ Lăng, Đỗ Huỳnh, Tiêu Thúc Dạ, Tranh Vanh, Trịnh Thủy Châu, Ngọc Oánh, Xuân Lộ, Lan Phòng, Bắc Câu Lô Châu, Trà Mã, Vương Độn, Phó Trăn, Kê Nhạc, Thanh Từ, Tùy Văn Pháp, Tống Lan Tiều, Hoành Độ.
+Các tên/cụm từ cũ chưa phân loại rõ nhân vật hay địa danh vẫn chờ đối chiếu: Đại Triện, Ngũ Lăng, Tranh Vanh, Ngọc Oánh, Xuân Lộ, Lan Phòng, Bắc Câu Lô Châu, Trà Mã, Hoành Độ.

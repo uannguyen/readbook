@@ -44,7 +44,7 @@ Trần Bình An lên tiếng: “Chu tiên sinh được Man Hoang Thiên Hạ c
 
 Phỉ Nhiên dở khóc dở cười, lắc đầu. “Xem ra Ly Chân nói đúng. Ngươi rảnh rỗi thật.”
 
-Một vị sơn chủ thư viện Nho gia mà đòi đánh chết Văn Hải tiên sinh, đại yêu có vương tọa xếp thứ hai ư? Dĩ nhiên bây giờ là thứ ba. Tiêu Tiển tự ý đem chiếc ghế luyện từ thi hài một đại yêu Phi Thăng cảnh dưới đáy giếng đặt vào chỗ thứ hai trong giếng cổ. Chu tiên sinh và Lưu Xoa đều chẳng để bụng.
+Một vị sơn chủ thư viện Nho gia mà đòi đánh chết Văn Hải tiên sinh, đại yêu có vương tọa xếp thứ hai ư? Dĩ nhiên bây giờ là thứ ba. Tiêu Tiêu tự ý đem chiếc ghế luyện từ thi hài một đại yêu Phi Thăng cảnh dưới đáy giếng đặt vào chỗ thứ hai trong giếng cổ. Chu tiên sinh và Lưu Xoa đều chẳng để bụng.
 
 Trần Bình An chậm rãi cất bước, cũng thôi vừa đi quyền thung vừa ra quyền. Phỉ Nhiên ngự kiếm theo bên ngoài. Hai người đi cùng hướng, mỗi người trên một lối.
 

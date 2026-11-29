@@ -2,9 +2,9 @@
 
 Năm nay, Vân Lâu thành và Trì Thủy thành ở Thư Giản hồ lần lượt tổ chức thủy lục đại hội cùng đại lễ Chu Thiên [?]. Hai trận pháp sự tiêu tốn vô số tiền của, bởi những vị thần tiên Phật Đạo được mời xuống núi đều có chân tài thực học, chẳng phải hạng mua danh chuộc tiếng.
 
-Ấy còn là nhờ hai người đứng ra tổ chức đều có thân phận không tầm thường. Một người là Tiệt Giang chân quân Lưu Chí Mậu, từ tù nhân ở Cung Liễu đảo trở thành cung phụng Chân Cảnh tông; người kia là Quan Diệp Nhiên, tướng quân trú đóng Thư Giản hồ. Nếu không có hai người, e rằng giá tiền ít nhất còn phải tăng thêm. Muốn mời tu sĩ xuống núi còn phải dùng đến tình hương khói, đó cũng là một khoản bỏ ra không nhỏ. Đương nhiên, vừa tích góp được công đức, vừa kết giao với Lưu Chí Mậu và Quan Diệp Nhiên, đối với những vị thần tiên Đạo môn cùng cao tăng đại đức ấy cũng là chuyện may mắn. Bởi vậy, ai nấy đều hết lòng với hai trận pháp sự.
+Ấy còn là nhờ hai người đứng ra tổ chức đều có thân phận không tầm thường. Một người là Tiệt Giang chân quân Lưu Chí Mậu, từ tù nhân ở Cung Liễu đảo trở thành cung phụng Chân Cảnh tông; người kia là Quan Ế Nhiên, tướng quân trú đóng Thư Giản hồ. Nếu không có hai người, e rằng giá tiền ít nhất còn phải tăng thêm. Muốn mời tu sĩ xuống núi còn phải dùng đến tình hương khói, đó cũng là một khoản bỏ ra không nhỏ. Đương nhiên, vừa tích góp được công đức, vừa kết giao với Lưu Chí Mậu và Quan Ế Nhiên, đối với những vị thần tiên Đạo môn cùng cao tăng đại đức ấy cũng là chuyện may mắn. Bởi vậy, ai nấy đều hết lòng với hai trận pháp sự.
 
-Trong suốt thời gian đó, có ba người lặng lẽ đứng sau lo liệu, chẳng mấy ai chú ý. Nhưng đám quan lại đi theo Quan Diệp Nhiên đều có phần khâm phục bản lĩnh tính toán sổ sách của họ.
+Trong suốt thời gian đó, có ba người lặng lẽ đứng sau lo liệu, chẳng mấy ai chú ý. Nhưng đám quan lại đi theo Quan Ế Nhiên đều có phần khâm phục bản lĩnh tính toán sổ sách của họ.
 
 Ba người ấy là Cố Xán, Tằng Dịch và Mã Đốc Nghi.
 
@@ -82,59 +82,59 @@ Cố Xán càng ngày càng giống vị tiên sinh phòng thu chi ấy. Nhưng 
 
 Cho nên thật ra, Mã Đốc Nghi cũng sợ Cố Xán.
 
-Phủ tướng quân đặt trong tòa nhà Phạm gia ở Trì Thủy thành. Chủ tướng Quan Diệp Nhiên vẫn chong đèn xử lý công vụ trong thư phòng. Nghe tiếng gõ cửa, hắn khép một bản mật chiết lại, nói: "Vào đi."
+Phủ tướng quân đặt trong tòa nhà Phạm gia ở Trì Thủy thành. Chủ tướng Quan Ế Nhiên vẫn chong đèn xử lý công vụ trong thư phòng. Nghe tiếng gõ cửa, hắn khép một bản mật chiết lại, nói: "Vào đi."
 
 Tu sĩ tùy quân Ngu Sơn Phòng thong thả bước qua ngưỡng cửa, chọn ghế ngồi xuống, ngả lưng rồi ợ một tiếng, cười nói: "Bữa rượu này thật đã! Thằng nhãi họ Cố tuổi chẳng lớn, uống rượu lại đúng là hán tử, công phu mời rượu còn cao hơn. Con mẹ nó, ta với hai huynh đệ cùng chuốc hắn, trước đó nói chắc như đinh đóng cột, phải khiến tiểu tử ấy bò quay dưới gầm bàn. Ai ngờ uống một hồi, ba chúng ta lại quay ra đánh nhau. Hai bàn lớn gần hai mươi người, cuối cùng còn đứng mà bước ra được chỉ có lão tử với hắn. Tiểu tử kia còn cõng mấy người về chỗ ở."
 
-Quan Diệp Nhiên hỏi: "Ngươi thấy thiếu niên ấy là người thế nào?"
+Quan Ế Nhiên hỏi: "Ngươi thấy thiếu niên ấy là người thế nào?"
 
 Ngu Sơn Phòng đáp: "Chuyện đồn về Thanh Hạp đảo và tiểu tử ấy, ta nghe đến chai cả tai. Nhưng ở chung suốt một năm nay, hoàn toàn chẳng giống lời đồn!"
 
-Quan Diệp Nhiên gật đầu, không nói thêm.
+Quan Ế Nhiên gật đầu, không nói thêm.
 
 Ngu Sơn Phòng cũng lười nghĩ nhiều. Hán tử thô kệch ấy sống chẳng có bao nhiêu tâm địa vòng vo. Dù sao đối diện cũng là đồng đội cùng vào sinh ra tử nhiều năm, sợ cái quái gì.
 
-Quan Diệp Nhiên nói: "Ngu Sơn Phòng, ta định gần gũi hơn với người trẻ tuổi tên Đổng Thủy Tỉnh ở quận Long Tuyền. Ta muốn giúp hắn kết nối với nhà ta, mở rộng vài việc làm ăn nhỏ."
+Quan Ế Nhiên nói: "Ngu Sơn Phòng, ta định gần gũi hơn với người trẻ tuổi tên Đổng Thủy Tỉnh ở quận Long Tuyền. Ta muốn giúp hắn kết nối với nhà ta, mở rộng vài việc làm ăn nhỏ."
 
 Ngu Sơn Phòng khó hiểu: "Ngươi nói với ta làm gì? Ta chẳng làm tiên sinh phòng thu chi được, cũng không làm nổi chó giữ nhà hộ viện. Nói trước, đừng bắt ta đi theo hầu Đổng Thủy Tỉnh. Lão tử đường đường chính chính là tu sĩ tùy quân Đại Ly, bộ giáp phù lục sứt sẹo kia chính là vợ ta. Dám bắt ta cởi giáp đi cầu phú quý chó má thì khác nào cướp vợ? Coi chừng lão tử đạp chết ngươi!"
 
-Quan Diệp Nhiên thản nhiên nói: "Đường kiếm tiền dưới núi, từ xưa thủy vận đã là dòng bạc chảy trong nước. Lên trên núi thì là đò ngang tiên gia. Vương triều thế tục nào có thủy vận trong nước, quan viên trông coi việc ấy đều có phẩm trật cao, người nào cũng là đại quan một phương nắm thực quyền, dù danh tiếng không vang. Nay triều đình Đại Ly sắp mở một nha môn mới, quản các tuyến đò ngang cùng nhiều bến bãi trên cả châu. Chủ quan chỉ thấp hơn Hộ bộ thượng thư một phẩm. Bên triều đình đã bắt đầu tranh ghế. Quan gia ta giành được ba chỗ, ta có thể lấy chỗ thấp nhất. Đó là phần ta đáng được hưởng, trong nhà chẳng ai bắt bẻ được."
+Quan Ế Nhiên thản nhiên nói: "Đường kiếm tiền dưới núi, từ xưa thủy vận đã là dòng bạc chảy trong nước. Lên trên núi thì là đò ngang tiên gia. Vương triều thế tục nào có thủy vận trong nước, quan viên trông coi việc ấy đều có phẩm trật cao, người nào cũng là đại quan một phương nắm thực quyền, dù danh tiếng không vang. Nay triều đình Đại Ly sắp mở một nha môn mới, quản các tuyến đò ngang cùng nhiều bến bãi trên cả châu. Chủ quan chỉ thấp hơn Hộ bộ thượng thư một phẩm. Bên triều đình đã bắt đầu tranh ghế. Quan gia ta giành được ba chỗ, ta có thể lấy chỗ thấp nhất. Đó là phần ta đáng được hưởng, trong nhà chẳng ai bắt bẻ được."
 
 Nói đến đây, hắn tiếp: "Ngu Sơn Phòng, ta đâu cần ngươi cởi giáp về quê. Làm thế ngươi chẳng uất ức đến chết sao, ta còn không hiểu ngươi ư? Ta chỉ muốn nhân dịp này đưa ngươi sang nha môn mới ấy. Sau này ngươi ở ngoài sáng, Đổng Thủy Tỉnh trong tối, hai người giúp đỡ lẫn nhau, ngươi thăng quan, hắn phát tài. Yên tâm, đều sạch sẽ. Cứ coi như giúp ta làm việc, thế nào?"
 
 Ngu Sơn Phòng buồn bực đáp: "Ta chẳng cần quan với chẳng chức. Thôi đi, ngươi cho người khác cơ hội này đi."
 
-Quan Diệp Nhiên hỏi: "Ngươi thật sự muốn chết trận ngoài sa trường?"
+Quan Ế Nhiên hỏi: "Ngươi thật sự muốn chết trận ngoài sa trường?"
 
 Ngu Sơn Phòng nhếch miệng cười: "Bây giờ kiếm đâu ra trận tử chiến?"
 
-Quan Diệp Nhiên do dự một thoáng, rồi nói kín đáo: "Sa trường sắp tới cũng hung hiểm chẳng kém, chỉ là không ở trên lưng ngựa. Ta nói với ngươi một chuyện, chẳng liên quan đến cơ mật, chỉ do ta tự cân nhắc ra. Tất cả tu sĩ đóng quân ngoài bản thổ Đại Ly, kể cả Quan Diệp Nhiên ta, đều có thể chết bất đắc kỳ tử bất cứ lúc nào, ở bất cứ đâu, không rõ duyên cớ. Nhất là tại những nước phiên thuộc gần vùng biên từng trải qua thảm cảnh diệt quốc. Càng gần kinh đô cũ, hoặc càng gần đỉnh núi tiên gia đã bị diệt, tu sĩ tùy quân càng dễ mất mạng. Ta dám khẳng định, sẽ có rất nhiều vụ ám sát hiểm độc, nhiều vô kể."
+Quan Ế Nhiên do dự một thoáng, rồi nói kín đáo: "Sa trường sắp tới cũng hung hiểm chẳng kém, chỉ là không ở trên lưng ngựa. Ta nói với ngươi một chuyện, chẳng liên quan đến cơ mật, chỉ do ta tự cân nhắc ra. Tất cả tu sĩ đóng quân ngoài bản thổ Đại Ly, kể cả Quan Ế Nhiên ta, đều có thể chết bất đắc kỳ tử bất cứ lúc nào, ở bất cứ đâu, không rõ duyên cớ. Nhất là tại những nước phiên thuộc gần vùng biên từng trải qua thảm cảnh diệt quốc. Càng gần kinh đô cũ, hoặc càng gần đỉnh núi tiên gia đã bị diệt, tu sĩ tùy quân càng dễ mất mạng. Ta dám khẳng định, sẽ có rất nhiều vụ ám sát hiểm độc, nhiều vô kể."
 
 Ngu Sơn Phòng ồ một tiếng: "Thế thì đúng rồi còn gì. Ta không chạy đi làm quan mới là phải. Với chút công phu mèo cào của ngươi, thiếu ta thì ngay cả đi nhà xí cũng phải lo có kẻ đâm mấy đao vào mông chứ?"
 
-Quan Diệp Nhiên tức giận chộp chiếc trấn giấy đồng xanh ném sang.
+Quan Ế Nhiên tức giận chộp chiếc trấn giấy đồng xanh ném sang.
 
 Ngu Sơn Phòng bắt lấy, cười hì hì: "Ây da, tạ tướng quân ban thưởng."
 
 Hắn đứng dậy, chạy vội ra cửa.
 
-Quan Diệp Nhiên vẫn ngồi tại chỗ, bực bội nói: "Chỉ đáng hai ba lượng bạc, ngươi cũng có mặt mũi cuỗm đi?"
+Quan Ế Nhiên vẫn ngồi tại chỗ, bực bội nói: "Chỉ đáng hai ba lượng bạc, ngươi cũng có mặt mũi cuỗm đi?"
 
 Ngu Sơn Phòng dừng bước, ngoảnh đầu, chê bai ném trả chiếc trấn giấy: "Đường đường đệ tử Quan thị quận Vân Châu, lại bày thứ đồ rách này trên bàn? Ta cũng thấy đỏ mặt thay Quan lão gia tử!"
 
-Ai ngờ Quan Diệp Nhiên vội đưa cả hai tay đón lấy, khẽ hà hơi, cẩn thận đặt lại trên bàn rồi cười tủm tỉm: "Thứ này lấy từ ngự thư phòng của hoàng đế vương triều Chu Huỳnh, do chính tay Tô tướng quân thưởng cho ta đấy. Thật ra đáng tiền lắm."
+Ai ngờ Quan Ế Nhiên vội đưa cả hai tay đón lấy, khẽ hà hơi, cẩn thận đặt lại trên bàn rồi cười tủm tỉm: "Thứ này lấy từ ngự thư phòng của hoàng đế vương triều Chu Huỳnh, do chính tay Tô tướng quân thưởng cho ta đấy. Thật ra đáng tiền lắm."
 
 Ngu Sơn Phòng vừa mở cửa, quay lưng về phía vị gia chủ tương lai của Thượng Trụ Quốc Quan thị, giơ cao cánh tay, dựng ngón giữa. Hắn đóng sầm cửa rồi nhanh chân bỏ đi.
 
-Quan Diệp Nhiên cười lắc đầu. Ánh mắt vừa hạ xuống bàn, ý cười đã tắt.
+Quan Ế Nhiên cười lắc đầu. Ánh mắt vừa hạ xuống bàn, ý cười đã tắt.
 
 Hắn tiếp tục lật một bản mật báo của Lục Ba Đình Đại Ly. Bản mật báo dài đến hiếm thấy trong công văn triều đình.
 
 Từ khi quốc sư Thôi Sàm thúc đẩy cải cách, tất cả công văn đều gắng viết ngắn gọn.
 
-Quan Diệp Nhiên được xem bản tình báo cơ mật này không phải vì mang họ Quan, mà bởi hắn vừa hay là tướng quân Đại Ly trú đóng Thư Giản hồ, cần đích thân viết lời hồi đáp.
+Quan Ế Nhiên được xem bản tình báo cơ mật này không phải vì mang họ Quan, mà bởi hắn vừa hay là tướng quân Đại Ly trú đóng Thư Giản hồ, cần đích thân viết lời hồi đáp.
 
-Bản tình báo do một tiểu quan văn họ Liễu ở Thanh Loan quốc viết. Nội dung liên quan đến chuyện quá lớn, lớn đến mức Quan Diệp Nhiên đọc mấy lần vẫn thấy hàn khí phả vào mặt.
+Bản tình báo do một tiểu quan văn họ Liễu ở Thanh Loan quốc viết. Nội dung liên quan đến chuyện quá lớn, lớn đến mức Quan Ế Nhiên đọc mấy lần vẫn thấy hàn khí phả vào mặt.
 
 Đó là sách lược cụ thể dành cho đại cục Thư Giản hồ trong tương lai.
 
@@ -238,7 +238,7 @@ Hương vị phố phường trong đêm trăng sáng này vẫn có thể là b
 
 Lưu Chí Mậu cười nói: "Năm đó ngươi bày ra Thư Giản hồ thập hùng kiệt, người ngoài biết đến thật ra chỉ có chín người các ngươi. E rằng đến bây giờ vẫn chẳng mấy ai đoán được người cuối cùng chính là vị tiên sinh phòng thu chi ở sơn môn Thanh Hạp đảo. Đáng tiếc, tương lai vốn có cơ hội trở thành một giai thoại còn hay hơn nữa."
 
-Lưu Chí Mậu gác một chân lên ghế dài, nheo mắt nhấp rượu, ném mấy hạt lạc vào miệng, rồi giơ tay đếm: "Hỗn Thế Ma Vương Cố Xán của Thanh Hạp đảo, Điền Hồ Quân của Tố Lân đảo, tứ sư huynh Tần Cố Huyên, lục sư huynh Kỳ Triệt, thiếu thành chủ Phạm Ngạn của Trì Thủy thành, Lữ Thái Tang ở Hoàng Ly đảo, Nguyên Viên ở Cổ Minh đảo, hoàng tử gặp nạn Hàn Tĩnh Linh, con trai đại tướng quân Hoàng Hạc."
+Lưu Chí Mậu gác một chân lên ghế dài, nheo mắt nhấp rượu, ném mấy hạt lạc vào miệng, rồi giơ tay đếm: "Hỗn Thế Ma Vương Cố Xán của Thanh Hạp đảo, Điền Hồ Quân của Tố Lân đảo, tứ sư huynh Tần Cố Huyên, lục sư huynh Kỳ Triệt, thiếu thành chủ Phạm Ngạn của Trì Thủy thành, Lữ Thải Tang ở Hoàng Ly đảo, Nguyên Viên ở Cổ Minh đảo, hoàng tử gặp nạn Hàn Tĩnh Linh, con trai đại tướng quân Hoàng Hạc."
 
 Lưu Chí Mậu cười nói: "Điền sư tỷ của ngươi đến Cung Liễu đảo hai lần, ta đều không gặp. Lần đầu nàng quanh quẩn ở ranh giới bên kia suốt một ngày một đêm, rồi thất vọng trở về. Lần sau càng sợ chết, nàng định xông vào Cung Liễu đảo, tạm bỏ nửa cái mạng để đổi lấy trọn một mạng về sau. Tiếc rằng sư phụ lòng dạ sắt đá, vẫn lười nhìn nàng. Nửa cái mạng ấy coi như bỏ uổng. Ngươi định xử trí nàng thế nào? Đánh hay giết?"
 
@@ -270,7 +270,7 @@ Lưu Chí Mậu thuận miệng hỏi: "Phạm Ngạn từ lâu đã là ngườ
 
 Cố Xán cười khổ: "Sư phụ, đệ tử đâu có mù."
 
-Lưu Chí Mậu cười: "Vậy ngươi có nhìn ra trong triều đã có người chống lưng cho Phạm Ngạn chưa? Chẳng phải Quan Diệp Nhiên, cháu của lão thượng thư Lại bộ Đại Ly, cũng chẳng phải Tô Cao Sơn, người dẫn quân đánh vào kinh thành vương triều Chu Huỳnh đầu tiên."
+Lưu Chí Mậu cười: "Vậy ngươi có nhìn ra trong triều đã có người chống lưng cho Phạm Ngạn chưa? Chẳng phải Quan Ế Nhiên, cháu của lão thượng thư Lại bộ Đại Ly, cũng chẳng phải Tô Cao Sơn, người dẫn quân đánh vào kinh thành vương triều Chu Huỳnh đầu tiên."
 
 Cố Xán nghĩ một lát: "Sau này đệ tử sẽ nhường nhịn hắn một chút."
 
@@ -486,7 +486,7 @@ Cố Xán thở dài. Tu hành ở Thư Giản hồ năm xưa, dù có chút c�
 
 Qua những tiệc rượu lớn nhỏ bên phủ tướng quân, Cố Xán đã nhận ra chút manh mối.
 
-Quy củ Thư Giản hồ được định lại, vị tướng quân trẻ tuổi Quan Diệp Nhiên chắc chắn xuất thân hào phiệt ấy, nhất định đã nhận được một quyển sổ từ trước. Bởi những việc làm ấy khiến Cố Xán thấy quen thuộc.
+Quy củ Thư Giản hồ được định lại, vị tướng quân trẻ tuổi Quan Ế Nhiên chắc chắn xuất thân hào phiệt ấy, nhất định đã nhận được một quyển sổ từ trước. Bởi những việc làm ấy khiến Cố Xán thấy quen thuộc.
 
 Cho nên, Thư Giản hồ bây giờ đâu đâu cũng có dấu vết của vị tiên sinh phòng thu chi Thanh Hạp đảo.
 

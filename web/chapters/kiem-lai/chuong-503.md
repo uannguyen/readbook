@@ -230,7 +230,7 @@ Bởi vì Tằng Dịch... thật sự là quá không ra nhẽ!
 
 Trần Bình An trước đây vẫn cảm thấy mình có tư chất thường thường, chỉ vì dạy hắn biết chữ 《 Hám Sơn quyền phổ 》, là Ninh Diêu, luận về học hành, đi xa Đại Tùy, bên cạnh có tiểu cô nương áo hồng Lý Bảo Bình, suy luận, từ một thành ba. Luận về tu hành, lúc đó Lâm Thủ Nhất, còn về tập võ, người dạy quyền là "Trước người vô địch" Thôi lão nhân, từ đó càng gặt hái thêm nhiều kẻ cùng lứa tuổi tại Kiếm Khí.
 
-Cuối cùng, bên cạnh hắn cũng có một người tu hành cùng hợp sức Bùi Tiễn, mấu chốt là cái than đen này coi như là hắn khai sơn đại đệ tử. Luận về phong lưu khí khái, lại càng có Lục Thai và Liễu Thanh Sơn...
+Cuối cùng, bên cạnh hắn cũng có một người tu hành cùng hợp sức Bùi Tiền, mấu chốt là cái than đen này coi như là hắn khai sơn đại đệ tử. Luận về phong lưu khí khái, lại càng có Lục Thai và Liễu Thanh Sơn...
 
 Dù là Trần Bình An đã bắt đầu tự xem lại, trải qua Ngẫu Hoa phúc địa cảnh ngộ, không còn tự coi nhẹ mình, nhưng có thể kỳ thật, giang sơn dễ đổi bản tính khó dời khó tránh khỏi vẫn còn có chút di chứng.
 

@@ -4,13 +4,13 @@
 
 Đến bến núi Ngưu Giác, độ thuyền chậm rãi cập bờ, thân thuyền khẽ rung.
 
-Trần Bình An và Thôi Đông Sơn xuống thuyền. Ngụy Bách đã lặng lẽ chờ ở đó từ lâu. Chu Liễm hiện ở tận thành Lão Long. Trịnh Đại Phong thì nói mình trẹo chân, ít nhất gần nửa năm không xuống giường được, nên nhờ Sầm Uyên Cơ trông sơn môn giúp.
+Trần Bình An và Thôi Đông Sơn xuống thuyền. Ngụy Bách đã lặng lẽ chờ ở đó từ lâu. Chu Liễm hiện ở tận thành Lão Long. Trịnh Đại Phong thì nói mình trẹo chân, ít nhất gần nửa năm không xuống giường được, nên nhờ Sầm Uyên Ky trông sơn môn giúp.
 
 Trần Bình An cười nói: "Đưa chúng ta đến chân Lạc Phách sơn một đoạn."
 
 Ngụy Bách như trút được gánh nặng, khẽ gật đầu. Cả ba biến mất trong hư không rồi xuất hiện trước sơn môn.
 
-Sầm Uyên Cơ trông thấy ba người, vừa định đứng lên thì họ đã bắt đầu lên núi. Vị sơn chủ trẻ tuổi gật đầu chào nàng, đưa tay ra hiệu cứ tiếp tục luyện quyền. Sầm Uyên Cơ không thạo chuyện hàn huyên, vốn cũng chẳng có ấn tượng gì đặc biệt về hắn, bèn ngồi lại trên ghế đẩu, nhắm mắt dẫn luồng chân khí thuần túy chạy khắp xương cốt.
+Sầm Uyên Ky trông thấy ba người, vừa định đứng lên thì họ đã bắt đầu lên núi. Vị sơn chủ trẻ tuổi gật đầu chào nàng, đưa tay ra hiệu cứ tiếp tục luyện quyền. Sầm Uyên Ky không thạo chuyện hàn huyên, vốn cũng chẳng có ấn tượng gì đặc biệt về hắn, bèn ngồi lại trên ghế đẩu, nhắm mắt dẫn luồng chân khí thuần túy chạy khắp xương cốt.
 
 Ngụy Bách hỏi: "Đều biết rồi?"
 
@@ -192,7 +192,7 @@ Trần Bình An hỏi: "Chủng tiên sinh nghĩ thế nào?"
 
 Năm ấy Trần Bình An từng gặp hoàng đế Nam Uyển quốc trong một tửu lâu gần đây. Bữa tiệc hôm ấy, ngoài hắn còn có sáu người. Hoàng Đình cũng có mặt. Từ khi Phàn Hoàn Nhĩ và Đồng Thanh Thanh soi gương [?], nàng đã trở thành nữ quan Hoàng Đình của Thái Bình sơn. Phúc duyên của vị nữ tu thiên tài Đồng Diệp châu ấy sâu đến mức ngay cả Hạ Tiểu Lương cũng thuộc hàng vãn bối của nàng. Khi du lịch Bắc Câu Lô Châu, Trần Bình An không có dịp gặp vị nữ quan từng quyết đấu với Tề Cảnh Long ở Để Lệ sơn và thua sít sao. Theo lời Tề Cảnh Long, chiến lực hai bên thực ra ngang nhau. Đánh tới cuối, cả hai đều chẳng còn ý phân sinh tử. Hoàng Đình rốt cuộc là nữ tử, vì giữ cho đạo bào trên người còn nguyên mà thua một đường, rời Để Lệ sơn muộn hơn Tề Cảnh Long.
 
-Trong tửu lâu hôm ấy, ngoài hoàng đế Ngụy Lương đang tuổi tráng niên, còn có hoàng hậu Chu Thù Chân, thái tử Ngụy Diễn, nhị hoàng tử Ngụy Uẩn đầy dã tâm nhưng thất bại trong gang tấc, và công chúa Ngụy Chân nhỏ tuổi nhất.
+Trong tửu lâu hôm ấy, ngoài hoàng đế Ngụy Lương đang tuổi tráng niên, còn có hoàng hậu Chu Xu Chân, thái tử Ngụy Diễn, nhị hoàng tử Ngụy Uẩn đầy dã tâm nhưng thất bại trong gang tấc, và công chúa Ngụy Chân nhỏ tuổi nhất.
 
 Trí nhớ của Trần Bình An rất tốt.
 

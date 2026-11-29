@@ -352,9 +352,9 @@ Yêu tộc kia nhíu nhíu mày, vứt bỏ cánh tay mới nhai được non n�
 
 Ngoài cửa Giáp trướng, lão giả áo xám thần sắc lạnh nhạt, nhìn về phía chiến trường.
 
-Hán tử râu quai nón Lưu Xoa đứng ở bên cạnh lão giả, hỏi: "Cứ tùy ý để Kiếm Khí Trường Thành kéo dài như vậy? Nếu đối phương không lựa chọn thối lui đến Hạo Nhiên Thiên Hạ, Trần Thanh đều rõ ràng là muốn bỏ qua Kiếm Khí Trường Thành không cần, cũng muốn lưu lại một nhóm lớn hạt giống kiếm đạo."
+Hán tử râu quai nón Lưu Xoa đứng ở bên cạnh lão giả, hỏi: "Cứ tùy ý để Kiếm Khí Trường Thành kéo dài như vậy? Nếu đối phương không lựa chọn thối lui đến Hạo Nhiên Thiên Hạ, Trần Thanh Đô rõ ràng là muốn bỏ qua Kiếm Khí Trường Thành không cần, cũng muốn lưu lại một nhóm lớn hạt giống kiếm đạo."
 
-Lão giả áo xám cười nói: "Lui Hạo Nhiên Thiên Hạ? Thật ra ta rất thích ý, chỉ cần để lại cho ta tòa Kiếm Khí Trường Thành này, tùy tiện những kiếm tu này đi nơi nào, chỉ cần bọn họ rút khỏi nơi đây, đi hướng Đảo Huyền sơn, sẽ có đức tính của Luyện khí sĩ Hạo Nhiên Thiên Hạ, ở ba châu Nam Bà Sa, Phù Diêu, Đồng Diệp, nói không chừng căn bản không cần chúng ta ra tay, hai bên bọn họ đã đánh nhau trước. Đáng tiếc Trần Thanh đều không ngốc. Bằng không hôm nay kiếm tu Kiếm Khí Trường Thành vừa lui, ngày mai Nam Bà Sa châu vừa lui, ngày kia Đồng Diệp Châu, Phù Diêu châu lại lui, dứt khoát tu sĩ tám châu đều lui đến Trung Thổ Thần Châu là được rồi, ta không ngăn cản."
+Lão giả áo xám cười nói: "Lui Hạo Nhiên Thiên Hạ? Thật ra ta rất thích ý, chỉ cần để lại cho ta tòa Kiếm Khí Trường Thành này, tùy tiện những kiếm tu này đi nơi nào, chỉ cần bọn họ rút khỏi nơi đây, đi hướng Đảo Huyền sơn, sẽ có đức tính của Luyện khí sĩ Hạo Nhiên Thiên Hạ, ở ba châu Nam Bà Sa, Phù Diêu, Đồng Diệp, nói không chừng căn bản không cần chúng ta ra tay, hai bên bọn họ đã đánh nhau trước. Đáng tiếc Trần Thanh Đô không ngốc. Bằng không hôm nay kiếm tu Kiếm Khí Trường Thành vừa lui, ngày mai Nam Bà Sa châu vừa lui, ngày kia Đồng Diệp Châu, Phù Diêu châu lại lui, dứt khoát tu sĩ tám châu đều lui đến Trung Thổ Thần Châu là được rồi, ta không ngăn cản."
 
 Lưu Xoa nói: "Căn cứ tử sĩ đi qua đầu tường truyền tin, Kiếm Khí Trường Thành vận dụng một nhóm lớn Âm Dương gia cùng Mặc gia cơ quan sư, dự định cả thành phi thăng."
 

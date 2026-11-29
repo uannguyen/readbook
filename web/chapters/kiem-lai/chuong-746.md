@@ -82,9 +82,9 @@ Ngưỡng Chỉ vừa mới rút về từ chiến trường, ngạnh sinh sinh 
 
 Chuyện Yêu tộc tu hành, biến ảo hình người, lên núi nhanh hơn, nhưng mà chuyện dưỡng thương, vẫn là khôi phục chân thân, khỏi hẳn nhanh hơn.
 
-Ánh mắt Ngưỡng Chỉ âm trầm, gắt gao nhìn thẳng một người một kiếm xa xa, Tề Đình Tể chiếm cứ một chiến trường rộng lớn, vị lão kiếm tiên khắc chữ Kiếm Khí Trường Thành kia, lại là nam tử trẻ tuổi tuấn mỹ. Nếu dựa theo Thôi Diễn sớm nhất của Nguyệt Sơn, Tề Đình Tể tâm cao ngất, tuyệt đối không muốn thân tử đạo tiêu, sẽ đi theo Ẩn Quan Tiêu Tầm phản bội Kiếm Khí Trường Thành, ở thời khắc mấu chốt, một kích phản bội đối với vị đại kiếm tiên nào đó, tựa như Tiêu Tầm một quyền nện ở sau lưng trái phải.
+Ánh mắt Ngưỡng Chỉ âm trầm, gắt gao nhìn thẳng một người một kiếm xa xa, Tề Đình Tể chiếm cứ một chiến trường rộng lớn, vị lão kiếm tiên khắc chữ Kiếm Khí Trường Thành kia, lại là nam tử trẻ tuổi tuấn mỹ. Nếu dựa theo Thôi Diễn sớm nhất của Nguyệt Sơn, Tề Đình Tể tâm cao ngất, tuyệt đối không muốn thân tử đạo tiêu, sẽ đi theo Ẩn Quan Tiêu Tiêu phản bội Kiếm Khí Trường Thành, ở thời khắc mấu chốt, một kích phản bội đối với vị đại kiếm tiên nào đó, tựa như Tiêu Tiêu một quyền nện ở sau lưng trái phải.
 
-Không ngờ Tề Đình Tể lại thay đổi chủ ý, theo lý thuyết không nên như thế, chỉ cần Tề Đình Tể nguyện ý rời khỏi Kiếm Khí Trường Thành, người có thể giết hắn, chỉ có Trần Thanh Đô, chỉ khi nào Trần Thanh đều lựa chọn xuất kiếm, ở Giáp Lý Trướng vẫn khoanh tay đứng nhìn Man hoang đại tổ của Thác Nguyệt Sơn, sẽ ra tay như vậy. Giải thích duy nhất, chính là Trần Thanh đều cho Tề Đình Tể một tiền đồ đại đạo tốt hơn.
+Không ngờ Tề Đình Tể lại thay đổi chủ ý, theo lý thuyết không nên như thế, chỉ cần Tề Đình Tể nguyện ý rời khỏi Kiếm Khí Trường Thành, người có thể giết hắn, chỉ có Trần Thanh Đô, chỉ khi nào Trần Thanh Đô lựa chọn xuất kiếm, ở Giáp Lý Trướng vẫn khoanh tay đứng nhìn Man hoang đại tổ của Thác Nguyệt Sơn, sẽ ra tay như vậy. Giải thích duy nhất, chính là Trần Thanh Đô cho Tề Đình Tể một tiền đồ đại đạo tốt hơn.
 
 Phi Phi lơ lửng ở một bên long ỷ, so với đại yêu đầu người thân giao ngửa đứng, Phi Phi có vẻ cực kỳ nhỏ bé, nàng liếc mắt nhìn hai người trẻ tuổi đang đứng trên long ỷ, mỉm cười với một người trong đó, sau đó nàng lấy tiếng lòng cùng ngôn ngữ ngưỡng mộ nói: "Ngươi đốc chiến bất lực, là mang tội trên người, không tỏ vẻ? Ngươi xem Hoàng Loan cũng rất thức thời."
 
@@ -286,7 +286,7 @@ Bởi vậy có thể thấy được, kiếm thuật của lão nương rất t
 
 Hoàng Loan nói: "Cuối cùng cho ngươi một cơ hội có thể sống sót."
 
-Ly Thái đưa ra một kiếm.
+Ly Thải đưa ra một kiếm.
 
 Hoàng Loan thò tay bắt lấy đạo kiếm quang kia, ngạnh sinh bẻ gẫy, trong lòng bàn tay kiếm quang bắn tung toé, không thương tổn mảy may Hoàng Loan.
 
@@ -362,7 +362,7 @@ Hoàng Loan thần sắc tự nhiên, thanh phi kiếm bản mạng của Diêu 
 
 Hoàng Loan nhẹ nhàng thổi ra một hơi sương năm màu, lóe lên một cái rồi biến mất, không có khí tượng gì quá lớn.
 
-Nhưng lại khiến cho Ly Thái cách chiến trường của hai người khá xa cảm thấy sợ hãi.
+Nhưng lại khiến cho Ly Thải cách chiến trường của hai người khá xa cảm thấy sợ hãi.
 
 Bất kỳ một con đại yêu Vương Tọa nào, đều là quái vật năm tháng.
 

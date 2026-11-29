@@ -36,57 +36,57 @@ Thôi Đông Sơn đáp: “Lần này, ta sẽ nghe lời ông nội.”
 
 Thôi Thành nói: “Đi đi, nếu không muốn bị nhắc nhở, ngươi sẽ phải chịu trách nhiệm.”
 
-Thôi Đông Sơn tươi cười, thuần thục leo lên lan can, rồi nhảy xuống đất ở lầu một, ngang nhiên đi về phía mấy tòa nhà bên Chu Liễm. Chàng đi qua sân nhỏ của Bùi Tiễn, phát ra một tiếng kêu lạ, mắt trợn trừng, lè lưỡi, giương nanh múa vuốt, khiến Bùi Tiễn đang mơ màng hoảng sợ tỉnh dậy. Nàng vội vàng lấy giấy vàng bùa chú dán lên trán, rồi không mang giày, chỉ cầm gậy leo núi chạy như điên về phía cửa sổ, nhắm mắt lại khua khoắng như đang thi triển kiếm pháp, hét lớn: “Đi mau đi mau! Tha cho ngươi khỏi chết!”
+Thôi Đông Sơn tươi cười, thuần thục leo lên lan can, rồi nhảy xuống đất ở lầu một, ngang nhiên đi về phía mấy tòa nhà bên Chu Liễm. Chàng đi qua sân nhỏ của Bùi Tiền, phát ra một tiếng kêu lạ, mắt trợn trừng, lè lưỡi, giương nanh múa vuốt, khiến Bùi Tiền đang mơ màng hoảng sợ tỉnh dậy. Nàng vội vàng lấy giấy vàng bùa chú dán lên trán, rồi không mang giày, chỉ cầm gậy leo núi chạy như điên về phía cửa sổ, nhắm mắt lại khua khoắng như đang thi triển kiếm pháp, hét lớn: “Đi mau đi mau! Tha cho ngươi khỏi chết!”
 
 Thôi Đông Sơn quát: “Đừng làm hỏng cửa sổ thầy ta, ngươi phải bồi thường tiền!”
 
-Bùi Tiễn đứng sững tại chỗ, đưa tay chạm vào bùa chú trên trán, phòng ngừa không cho nó rơi xuống. Nàng lo sợ có yêu ma quỷ quái hóa trang thành Thôi Đông Sơn, không thể không nghi ngờ: “Ta là ai vậy?”
+Bùi Tiền đứng sững tại chỗ, đưa tay chạm vào bùa chú trên trán, phòng ngừa không cho nó rơi xuống. Nàng lo sợ có yêu ma quỷ quái hóa trang thành Thôi Đông Sơn, không thể không nghi ngờ: “Ta là ai vậy?”
 
 Thôi Đông Sơn cười tủm tỉm: “Đại sư tỷ chứ sao.”
 
-Bùi Tiễn nhẹ nhõm, cảm giác như trút được gánh nặng. Nàng vội chạy đến cửa sổ, kiễng gót chân, tò mò hỏi: “Ngươi sao lại đến đây nữa?”
+Bùi Tiền nhẹ nhõm, cảm giác như trút được gánh nặng. Nàng vội chạy đến cửa sổ, kiễng gót chân, tò mò hỏi: “Ngươi sao lại đến đây nữa?”
 
 Thôi Đông Sơn đáp ngược lại: “Ngươi có quyền quản ta không?”
 
-Bùi Tiễn tháo bùa chú ra, và chạy ra mở cửa. Tuy nhiên, khi nhìn qua, Thôi Đông Sơn đã không thấy đâu. Nàng đi một vòng mà vẫn không tìm được, bỗng ngẩng đầu lên, thấy một bộ áo trắng vội vã lướt qua dưới mái hiên, khiến Bùi Tiễn hoảng sợ ngã ngồi xuống đất. Nước mắt nàng đã rưng rưng, vừa định khóc thì Thôi Đông Sơn như một trận tuyết rơi ào ạt từ mái hiên, lăn vòng xuống đất với một tiếng “đùng”, ngã mạnh xuống nền. Bùi Tiễn thấy cảnh ấy, bỗng chốc cười rạng rỡ, mọi ấm ức như tan biến.
+Bùi Tiền tháo bùa chú ra, và chạy ra mở cửa. Tuy nhiên, khi nhìn qua, Thôi Đông Sơn đã không thấy đâu. Nàng đi một vòng mà vẫn không tìm được, bỗng ngẩng đầu lên, thấy một bộ áo trắng vội vã lướt qua dưới mái hiên, khiến Bùi Tiền hoảng sợ ngã ngồi xuống đất. Nước mắt nàng đã rưng rưng, vừa định khóc thì Thôi Đông Sơn như một trận tuyết rơi ào ạt từ mái hiên, lăn vòng xuống đất với một tiếng “đùng”, ngã mạnh xuống nền. Bùi Tiền thấy cảnh ấy, bỗng chốc cười rạng rỡ, mọi ấm ức như tan biến.
 
 Thôi Đông Sơn bò dậy, tay áo trắng như tuyết, hỏi: “Cô bé ngốc này đâu rồi?”
 
-Bùi Tiễn cẩn thận nói: “Thạch Nhu tỷ tỷ hôm nay ở cửa hàng Áp Tuế bận bịu, giúp ta kiếm tiền. Mặc dù không có thu nhập nhưng cũng phải bỏ sức, ngươi đừng bắt nạt nàng, nếu không ta sẽ mách thầy!”
+Bùi Tiền cẩn thận nói: “Thạch Nhu tỷ tỷ hôm nay ở cửa hàng Áp Tuế bận bịu, giúp ta kiếm tiền. Mặc dù không có thu nhập nhưng cũng phải bỏ sức, ngươi đừng bắt nạt nàng, nếu không ta sẽ mách thầy!”
 
 Thôi Đông Sơn cười nhạo: “Mách tội? Thầy của ngươi là thầy ta, rõ ràng ngươi gần gũi với thầy hơn, hồi đó ta biết thầy, ngươi vẫn còn chơi đất sét đấy.”
 
-Bùi Tiễn không muốn thua trong chuyện này, suy nghĩ một chút: “Thầy lần này đi Sơ Thủy Quốc du lịch giang hồ, mang theo rất nhiều lễ vật, ta đếm mà còn không hết. Còn ngươi, nếu có thì cũng chẳng đáng so với ta đâu.”
+Bùi Tiền không muốn thua trong chuyện này, suy nghĩ một chút: “Thầy lần này đi Sơ Thủy Quốc du lịch giang hồ, mang theo rất nhiều lễ vật, ta đếm mà còn không hết. Còn ngươi, nếu có thì cũng chẳng đáng so với ta đâu.”
 
 Thôi Đông Sơn cười: “Ngươi và những người giang hồ có thể so được với ta sao?”
 
-Bùi Tiễn thành thật đáp: “Không so với bản thân đâu, chỉ so với các vị sư phụ và thầy đã đưa chúng ta đi thôi.”
+Bùi Tiền thành thật đáp: “Không so với bản thân đâu, chỉ so với các vị sư phụ và thầy đã đưa chúng ta đi thôi.”
 
 Thôi Đông Sơn giang tay: “Thua Đại sư tỷ thì cũng không xấu hổ.”
 
-Bùi Tiễn gật đầu: “Kẻ thức thời mới là tuấn kiệt.”
+Bùi Tiền gật đầu: “Kẻ thức thời mới là tuấn kiệt.”
 
-Thôi Đông Sơn đưa tay chọc vào trán Bùi Tiễn: “Ngươi có thể châm biếm tuôn ra những câu văn, làm tức chết từng lão nhân thánh hiền.”
+Thôi Đông Sơn đưa tay chọc vào trán Bùi Tiền: “Ngươi có thể châm biếm tuôn ra những câu văn, làm tức chết từng lão nhân thánh hiền.”
 
-Bùi Tiễn đánh nhẹ vào tay Thôi Đông Sơn, ngượng ngùng nói: “Ngươi thật quá đáng.”
+Bùi Tiền đánh nhẹ vào tay Thôi Đông Sơn, ngượng ngùng nói: “Ngươi thật quá đáng.”
 
 Thôi Đông Sơn cười vui vẻ, từ ngữ đẹp đẽ như vậy khiến nàng cũng không thể từ chối.
 
 Chàng bắt đầu hướng ra sân nhỏ, “Đi thôi, tìm heo con để đùa nghịch.”
 
-Bùi Tiễn vui vẻ theo sát sau lưng Thôi Đông Sơn, kể cho chàng nghe câu chuyện về việc nàng và Bảo Bình tỷ tỷ đã cùng nhau gây rắc rối với lũ ong vò vẽ. Thôi Đông Sơn hỏi: “Chỉ có ngươi gây rối thì không sao, nhưng nếu liên lụy đến tiểu Bảo Bình thì thầy sẽ không tha cho ngươi đâu?”
+Bùi Tiền vui vẻ theo sát sau lưng Thôi Đông Sơn, kể cho chàng nghe câu chuyện về việc nàng và Bảo Bình tỷ tỷ đã cùng nhau gây rắc rối với lũ ong vò vẽ. Thôi Đông Sơn hỏi: “Chỉ có ngươi gây rối thì không sao, nhưng nếu liên lụy đến tiểu Bảo Bình thì thầy sẽ không tha cho ngươi đâu?”
 
-Bùi Tiễn hất mặt: “Ngươi nói ngốc nghếch.”
+Bùi Tiền hất mặt: “Ngươi nói ngốc nghếch.”
 
 Thôi Đông Sơn thở dài: “Thầy ta thật sự nuôi ngươi như con gái của mình.”
 
-Bùi Tiễn cười tươi, thú vị hơn là chú ngỗng trắng lớn mà nàng đã bí mật đặt tên cho Thôi Đông Sơn. Chuyện này chỉ có Bảo Bình tỷ tỷ biết.
+Bùi Tiền cười tươi, thú vị hơn là chú ngỗng trắng lớn mà nàng đã bí mật đặt tên cho Thôi Đông Sơn. Chuyện này chỉ có Bảo Bình tỷ tỷ biết.
 
 Đi ngang qua một tòa nhà, bên trong có tiếng gõ cửa rào rạt.
 
-Thôi Đông Sơn bỗng cảm thấy hứng thú, từng bước leo lên tường, nhìn thấy một cô gái trẻ xinh đẹp đang luyện tập bộ môn tẩu thung, chính là sở trường của thầy chàng. Bùi Tiễn để gậy lên tường, lùi lại vài bước, rồi nhảy thật cao lên, nắm lấy đầu tường, dùng sức một chút, thành công thò đầu ra ngó vào. Thôi Đông Sơn ở bên cạnh chỉ biết lắc đầu, thầm nghĩ: “Chiêu thức này nhìn mà thật sự chói mắt!”
+Thôi Đông Sơn bỗng cảm thấy hứng thú, từng bước leo lên tường, nhìn thấy một cô gái trẻ xinh đẹp đang luyện tập bộ môn tẩu thung, chính là sở trường của thầy chàng. Bùi Tiền để gậy lên tường, lùi lại vài bước, rồi nhảy thật cao lên, nắm lấy đầu tường, dùng sức một chút, thành công thò đầu ra ngó vào. Thôi Đông Sơn ở bên cạnh chỉ biết lắc đầu, thầm nghĩ: “Chiêu thức này nhìn mà thật sự chói mắt!”
 
-Bùi Tiễn hạ thấp giọng nói: "Sầm Uyên Ky này, tâm tư không xấu, nhưng có chút choáng váng."
+Bùi Tiền hạ thấp giọng nói: "Sầm Uyên Ky này, tâm tư không xấu, nhưng có chút choáng váng."
 
 Thôi Đông Sơn gật đầu đáp: "Ta nhìn ra được."
 
@@ -94,13 +94,13 @@ Sầm Uyên Ky cuối cùng là sự chọn lựa của Chu Liễm, một võ ph
 
 Chỉ là, Sầm Uyên Ky vừa mới tập quyền, lúc luyện tập, tâm tư nàng hoàn toàn chìm đắm trong đó, hoàn toàn không cần động tay. Chính vì vậy, đến khi nàng nghỉ ngơi một chút, dừng tay lại, mới nghe thấy những tiếng xì xào bàn tán ở bên tường. Trong khoảnh khắc, nàng nghiêng người, bước lùi lại, hai tay kéo ra một động tác quyền, ngẩng đầu quát lớn: "Ai đó?!"
 
-Khi nàng nhìn thấy "Thiếu niên lang" có vẻ đẹp tuấn mỹ với mái tóc dài, nàng nhíu mày, không hiểu sao lại thấy hắn có vẻ như một người xa lạ, giống như Trích tiên nhân. Nhưng khi nhìn sang Bùi Tiễn đang tươi cười, Sầm Uyên Ky mới nhẹ nhõm.
+Khi nàng nhìn thấy "Thiếu niên lang" có vẻ đẹp tuấn mỹ với mái tóc dài, nàng nhíu mày, không hiểu sao lại thấy hắn có vẻ như một người xa lạ, giống như Trích tiên nhân. Nhưng khi nhìn sang Bùi Tiền đang tươi cười, Sầm Uyên Ky mới nhẹ nhõm.
 
 Thôi Đông Sơn đặt hai khuỷu tay lên đầu tường, hỏi: "Ngươi là... không, là người được Chu Liễm chọn để lên núi Lạc Phách, phải không?"
 
-Sầm Uyên Ky không trả lời, mà nhìn về phía Bùi Tiễn.
+Sầm Uyên Ky không trả lời, mà nhìn về phía Bùi Tiền.
 
-Bùi Tiễn vui vẻ giới thiệu: "Hắn tên là Thôi Đông Sơn, là học trò của sư phụ ta. Chúng ta có bối phận giống nhau."
+Bùi Tiền vui vẻ giới thiệu: "Hắn tên là Thôi Đông Sơn, là học trò của sư phụ ta. Chúng ta có bối phận giống nhau."
 
 Sầm Uyên Ky bắt đầu lẩm bẩm.
 
@@ -112,19 +112,19 @@ Sầm Uyên Ky thở dài trong lòng, nhìn về phía chàng trai áo trắng 
 
 Thôi Đông Sơn khẽ nói: "Hắn thật sự là ngốc, không phải giả vờ đâu."
 
-Bùi Tiễn gật đầu: "Ta không lừa ngươi đâu."
+Bùi Tiền gật đầu: "Ta không lừa ngươi đâu."
 
 Cả hai cùng lúc biến khỏi đầu tường, rất ăn ý.
 
 Sầm Uyên Ky không hiểu rõ tình hình, cũng không muốn so đo, dù sao trên núi Lạc Phách cũng có rất nhiều người quái dị.
 
-Thôi Đông Sơn không tìm Chu Liễm mà dẫn Bùi Tiễn l*n đ*nh núi Lạc Phách. Đột nhiên, hắn dậm chân, nổi giận nói: "Còn chưa cút ra ngoài."
+Thôi Đông Sơn không tìm Chu Liễm mà dẫn Bùi Tiền l*n đ*nh núi Lạc Phách. Đột nhiên, hắn dậm chân, nổi giận nói: "Còn chưa cút ra ngoài."
 
 Sơn thần Tống Dục Chương trên núi Lạc Phách tranh thủ hiện thân, gặp lại vị "Thiếu niên" mà hắn đã từng biết. Tống Dục Chương đứng dưới bậc thang của miếu, chắp tay lễ nghĩa nhưng không gọi tên ai.
 
 Thôi Đông Sơn sắc mặt âm trầm, sát khí tỏa ra, bước đi nhanh về phía trước, còn Tống Dục Chương đứng yên tại chỗ.
 
-Bùi Tiễn thấy tình hình không ổn, lo lắng Thôi Đông Sơn có thể lại gây r trouble. Nàng đuổi theo Thôi Đông Sơn, nhỏ giọng khuyên: "Hãy dễ nói chuyện một chút, bà con xa không bằng láng giềng gần, rốt cuộc cũng khó làm người lắm, lúc đó còn có sư phụ à."
+Bùi Tiền thấy tình hình không ổn, lo lắng Thôi Đông Sơn có thể lại gây r trouble. Nàng đuổi theo Thôi Đông Sơn, nhỏ giọng khuyên: "Hãy dễ nói chuyện một chút, bà con xa không bằng láng giềng gần, rốt cuộc cũng khó làm người lắm, lúc đó còn có sư phụ à."
 
 Thôi Đông Sơn thở dài, nhìn vị thần sắc tự nhiên của sơn thần Tống Dục Chương, hỏi: "Làm quan làm chết rồi, khổ tâm trở thành sơn thần, vẫn không thông suốt sao?"
 
@@ -138,33 +138,33 @@ Thôi Đông Sơn phất tay áo, không nhịn được: "Ta không muốn nói
 
 Tống Dục Chương chắp tay thi lễ từ biệt, cẩn thận rời đi, để lại một bức tượng thần bằng đất sét, chủ động "đóng cửa", tạm thời tạm tha cho việc dò xét núi Lạc Phách.
 
-Thôi Đông Sơn dẫn theo Bùi Tiễn đi dạo tại đỉnh núi, Bùi Tiễn tò mò hỏi: "Tại sao lại tức giận?"
+Thôi Đông Sơn dẫn theo Bùi Tiền đi dạo tại đỉnh núi, Bùi Tiền tò mò hỏi: "Tại sao lại tức giận?"
 
 "Không có tức giận, ta chỉ thấy mình chưa đủ thông minh thôi," Thôi Đông Sơn lắc đầu, tay chân dang ra, động tác tự nhiên một chút: "Mỗi người đều có cách sống của riêng mình, học thức, đạo lý, châm ngôn, kinh nghiệm... Khi chúng tụ lại, thực chất là tự xây dựng cho mình một ngôi nhà. Có nhà thì lớn, như hẻm Nê Bình, hay nhỏ như ngôi nhà ở hẻm Hạnh Hoa. Một số người lại như bậc thầy ở động phủ trên đại núi hay ngay cả thế gian Cao Tông ở Trung Thổ, cũng có sự phân chia khác biệt. Nhà lớn dễ bị đổ vỡ hơn, mà những ngôi nhỏ thì lại bền bỉ. Chỉ cần chịu đựng được gió bão, không để cho rối loạn bên ngoài tác động vào mình."
 
-Bùi Tiễn gật đầu: "Ta cũng thích nhìn ngắm tất cả mọi thứ, chính vì vậy những lời này của ngươi, ta đều hiểu. Ngươi đừng sợ sơn thần, thật ra những người đóng chặt như vậy thật ra là những kẻ rất khó sống."
+Bùi Tiền gật đầu: "Ta cũng thích nhìn ngắm tất cả mọi thứ, chính vì vậy những lời này của ngươi, ta đều hiểu. Ngươi đừng sợ sơn thần, thật ra những người đóng chặt như vậy thật ra là những kẻ rất khó sống."
 
-Thôi Đông Sơn liếc nhìn Bùi Tiễn một cái, cười nói: "Thật là lanh lợi."
+Thôi Đông Sơn liếc nhìn Bùi Tiền một cái, cười nói: "Thật là lanh lợi."
 
-Bùi Tiễn khoanh tay trước ngực, bưng cây gậy leo núi, "Ta chính là chuẩn bị đi học."
+Bùi Tiền khoanh tay trước ngực, bưng cây gậy leo núi, "Ta chính là chuẩn bị đi học."
 
 Thôi Đông Sơn cười bảo: "Ta cần nhắc nhở ngươi điều này, một không gian chỉ có hạn, chứa cái này thì không thể chứa cái kia. Nhiều người đọc sách, tại sao lại thường choáng váng? Bởi vì có quá nhiều mạch lạc trong việc đọc, cứ đọc nhiều như vậy, gần cuối cùng lại không hiểu rõ được thế giới này. Thời gian trôi qua, tóc đã bạc, mà vẫn không hiểu được vì sao họ đọc nhiều đến vậy mà sống còn không bằng một con heo hay chó. Cuối cùng tự an ủi bản thân rằng, phong cảnh bên ngoài tốt đẹp, không phải là do mình tạo ra."
 
-Bùi Tiễn nhìn quanh quất, không thấy ai, bèn nhỏ giọng nói: "Ta đi học trong trường tư, thật là để cho sư phụ đi xa nhà an tâm hơn chút nữa, cũng không phải học bài gì cả, chỉ là đọc sách thôi, thật sự mệt não."
+Bùi Tiền nhìn quanh quất, không thấy ai, bèn nhỏ giọng nói: "Ta đi học trong trường tư, thật là để cho sư phụ đi xa nhà an tâm hơn chút nữa, cũng không phải học bài gì cả, chỉ là đọc sách thôi, thật sự mệt não."
 
 Thôi Đông Sơn mở to mắt, rồi cười ha hả, chạy vội xuống núi, "Ta phải cáo trạng đây!"
 
-Bùi Tiễn ngây người, sau đó bắt đầu lùi lại, vội vàng chạy theo hắn.
+Bùi Tiền ngây người, sau đó bắt đầu lùi lại, vội vàng chạy theo hắn.
 
 Thôi Đông Sơn chợt dừng lại, đứng dưới bậc thang, quay người nhìn lại, phát hiện một cô gái tóc đen, vì muốn đuổi theo hắn, bất chấp nguy hiểm. Cô ấy tại đỉnh núi một bước nhảy lên, giống như một con chim ưng lao vào không trung, cực kỳ đẹp mắt.
 
 Thôi Đông Sơn mỉm cười nói: "Tiên sinh, học sinh, đệ tử. Thì ra ba người chúng ta đều giống nhau, đều có nỗi sợ tuổi trưởng thành, nhưng vẫn phải lớn lên."
 
-Đột nhiên, có một người vỗ vào ót của Thôi Đông Sơn, đó là một người không mời mà đến, cười tươi: "Lại bắt nạt Bùi Tiễn."
+Đột nhiên, có một người vỗ vào ót của Thôi Đông Sơn, đó là một người không mời mà đến, cười tươi: "Lại bắt nạt Bùi Tiền."
 
-Lời còn chưa dứt, từ bên kia lầu trúc dưới núi Lạc Phách, một thiếu niên mặc áo thanh sam ào ào chạy tới, điểm một cái chân, lao về phía Bùi Tiễn, đưa nàng ra khỏi đất và đặt nàng xuống đất một cách an toàn. Thôi Đông Sơn cười, quay người chắp tay thi lễ: "Học sinh sai rồi."
+Lời còn chưa dứt, từ bên kia lầu trúc dưới núi Lạc Phách, một thiếu niên mặc áo thanh sam ào ào chạy tới, điểm một cái chân, lao về phía Bùi Tiền, đưa nàng ra khỏi đất và đặt nàng xuống đất một cách an toàn. Thôi Đông Sơn cười, quay người chắp tay thi lễ: "Học sinh sai rồi."
 
-Bùi Tiễn lau mồ hôi trên mặt, chuyển ánh mắt về phía Thôi Đông Sơn, bắt đầu giúp hắn giải thích: "Sư phụ, ta và hắn chỉ đang đùa giỡn thôi, thật ra chúng ta chẳng nói gì cả."
+Bùi Tiền lau mồ hôi trên mặt, chuyển ánh mắt về phía Thôi Đông Sơn, bắt đầu giúp hắn giải thích: "Sư phụ, ta và hắn chỉ đang đùa giỡn thôi, thật ra chúng ta chẳng nói gì cả."
 
 Thôi Đông Sơn như gà con mổ thóc: "Đúng đúng đúng."
 

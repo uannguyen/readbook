@@ -342,7 +342,7 @@ Hạt Gạo Nhỏ rất tinh ranh. Trước đó bị Noãn Thụ thầm trách 
 
 Nguyên Lai từng qua lại với Trương Gia Trinh và Tưởng Đi, quan hệ không tệ, bèn cùng bọn họ lên núi.
 
-Còn thỏi bạc ngốc nghếch kia, đoán chừng lại đang luận bàn quyền pháp với Sầm Uyên Cơ ngốc nghếch trên đỉnh núi.
+Còn thỏi bạc ngốc nghếch kia, đoán chừng lại đang luận bàn quyền pháp với Sầm Uyên Ky ngốc nghếch trên đỉnh núi.
 
 Lý Bảo Bình đến núi Lạc Phách để mượn con ngựa kia. Tiểu sư thúc của nàng đã mang nó từ Thư Giản hồ về quê nhà, mấy năm nay vẫn nuôi ở địa giới núi Lạc Phách.
 
@@ -362,7 +362,7 @@ Thấy Bùi Tiền nhanh chóng nhảy đến, Lý Bảo Bình xoa xoa hai má t
 
 Nguyên Lai dẫn Trương Gia Trinh và Tưởng Đi đến từ đường sơn thần một chuyến. Ngôi từ miếu này hầu như không có hương khói.
 
-Đúng như Bùi Tiền đoán, Sầm Uyên Cơ và Nguyên Bảo đang hỏi quyền trên quảng trường.
+Đúng như Bùi Tiền đoán, Sầm Uyên Ky và Nguyên Bảo đang hỏi quyền trên quảng trường.
 
 Ba thiếu niên ngồi sóng vai bên lan can phía xa.
 

@@ -630,7 +630,7 @@ Nay tại Tử Dương phủ, gặp lại người đàn ông dũng cảm nọ, 
 
 Tuy nhiên, Trần Bình An đã cố gắng kiềm chế sự phấn khích.
 
-Bùi Tiễn lại đang nhìn chằm chằm với đôi mắt mở lớn.
+Bùi Tiền lại đang nhìn chằm chằm với đôi mắt mở lớn.
 
 Cái người không biết từ nơi nào đến, thuộc tầng thứ sáu của Hoàng Đình quốc, chỉ cần một cái tát xuống đã khiến mọi người chú ý.
 

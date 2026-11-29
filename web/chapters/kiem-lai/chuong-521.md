@@ -98,7 +98,7 @@ Cổng vào núi được xây dựng bằng đá, chỉ là chưa treo biển. 
 
 Ngụy Bách chậm rãi đi xuống núi, phía sau có Thạch Nhu lặng lẽ theo sau.
 
-Trần Bình An xuống ngựa, mỉm cười hỏi: "Bùi Tiễn và bọn họ đâu rồi?"
+Trần Bình An xuống ngựa, mỉm cười hỏi: "Bùi Tiền và bọn họ đâu rồi?"
 
 Ngụy Bách nhìn hắn với vẻ hả hê nói: "Ta cố ý không nói cho bọn họ biết hành tung của ngươi. Ba tiểu gia hỏa còn nghĩ rằng ngươi cùng sư phụ muốn từ trấn Hồng Chúc quay về Long Tuyền quận, hôm nay hẳn đang mong chờ đó. Còn về phần Chu Liễm, mấy hôm nay đang ở quận thành, nói là tình cờ chọn được một vị luyện võ tốt, có thể sẽ thành công đạt đến Kim thân cảnh, hắn dự định tặng cho thiếu gia nhà mình khi về quê."
 
@@ -110,7 +110,7 @@ Ngụy Bách trong bộ áo trắng thong thả đi giữa núi, như một vị
 
 Trần Bình An cười khổ nói: "Cũng không thuận lợi chút nào."
 
-Ngụy Bách quay đầu nhìn Trần Bình An, mỉm cười nói: "Hôm nay nhìn ra ngoài, chỉ so với tục tử khi vào thần đạo mà cần trải qua "Còn da bọc xương", có phần khổ sở hơn rất nhiều. Bùi Tiễn bọn họ thấy ngươi, hẳn sẽ gặp khó khăn trong việc nhận ra."
+Ngụy Bách quay đầu nhìn Trần Bình An, mỉm cười nói: "Hôm nay nhìn ra ngoài, chỉ so với tục tử khi vào thần đạo mà cần trải qua "Còn da bọc xương", có phần khổ sở hơn rất nhiều. Bùi Tiền bọn họ thấy ngươi, hẳn sẽ gặp khó khăn trong việc nhận ra."
 
 Trần Bình An gãi đầu, thở dài một tiếng, "Mặc dù việc đàm phán mua núi đã xong, nhưng bên Thư Giản hồ, ta vẫn còn một khoản nợ."
 
@@ -130,43 +130,43 @@ Vài năm không gặp, thay đổi thật sự quá lớn.
 
 Chẳng lẽ là vì không còn Tùy Hữu Biên, Lô Bạch Tượng, Ngụy Tiện hay Chu Liễm bên cạnh, chỉ có thể độc hành lưu lạc nơi Thư Giản hồ, rồi trở thành một kẻ lang thang thê thảm? Có thể sống sót rời khỏi cái danh chấn Bảo Bình châu nơi thị phi, đã là điều đáng mừng. Thạch Nhu không vì vậy mà xem thường Trần Bình An, dù sao Thư Giản hồ không nơi nào là không có. Mấy năm này, thông qua Chu Liễm và Ngụy Bách, nàng đã hiểu được nhiều điều, rõ rằng Trần Bình An, mặc dù bên cạnh có Chu Liễm, cũng đã không có cách nào dựa vào nắm đấm mà mở đường ở Thư Giản hồ. Một Tiệt Giang chân quân như Lưu Chí Mậu đã đủ để tất cả những người khác phải kiêng dè, huống chi còn có Lưu Lão Thành trở về Thư Giản hồ, ông ta chính là nhân vật duy nhất năm cảnh dã tu ở Bảo Bình châu.
 
-Trần Bình An nói: "Cùng Bùi Tiễn nói một tiếng, đừng để cho bọn họ ngây ngốc ngồi ở trấn Hồng Chúc."
+Trần Bình An nói: "Cùng Bùi Tiền nói một tiếng, đừng để cho bọn họ ngây ngốc ngồi ở trấn Hồng Chúc."
 
 Ngụy Bách hiểu ý, cười cười, gật đầu, thổi một tiếng huýt sáo, rồi nói: "Nhanh chóng trở về đi, Trần Bình An đã ở núi Lạc Phách rồi."
 
 Giống như có một lá lục bình, ở giữa dòng nước cuồn cuộn hiện ra rồi biến mất.
 
-Sau đó tại trấn Hồng Chúc, trên nóc một ngôi nhà, có tiếng nói quen thuộc của Ngụy Bách vang lên, bên cạnh Bùi Tiễn ba người.
+Sau đó tại trấn Hồng Chúc, trên nóc một ngôi nhà, có tiếng nói quen thuộc của Ngụy Bách vang lên, bên cạnh Bùi Tiền ba người.
 
-Bùi Tiễn nâng quai hàm, trừng to mắt: "Thiệt hay giả vậy?"
+Bùi Tiền nâng quai hàm, trừng to mắt: "Thiệt hay giả vậy?"
 
 Ngồi trên nóc nhà, phơi nắng, một tiểu đồng áo xanh vuốt cằm, "Ta cảm thấy Ngụy Bách đang dọa người, làm màu với chúng ta thôi."
 
-Ngồi bên Bùi Tiễn, tiểu đồng nữ váy phấn nhẹ nhàng nói: "Ngụy tiên sinh chắc chắn không phải loại người này đâu."
+Ngồi bên Bùi Tiền, tiểu đồng nữ váy phấn nhẹ nhàng nói: "Ngụy tiên sinh chắc chắn không phải loại người này đâu."
 
-Bùi Tiễn đột nhiên đứng dậy, hai tay nắm lại, nhẹ nhàng va chạm, "Sư phụ ta thật sự là người xuất quỷ nhập thần, vô thanh vô tức đã khiến chúng ta bất ngờ, các ngươi nghĩ có lợi hại không?"
+Bùi Tiền đột nhiên đứng dậy, hai tay nắm lại, nhẹ nhàng va chạm, "Sư phụ ta thật sự là người xuất quỷ nhập thần, vô thanh vô tức đã khiến chúng ta bất ngờ, các ngươi nghĩ có lợi hại không?"
 
 Tiểu đồng nữ váy phấn che miệng, cười.
 
 Tiểu đồng áo xanh tức giận nói: "Lợi hại gì chứ! Chúng ta ở đây đợi mòn mỏi bao ngày, xem ta không đòi ngay tiền lì xì từ hắn, thiếu một đồng ta cũng sẽ tức giận với Trần Bình An."
 
-Bùi Tiễn quay đầu nhìn tiểu đồng áo xanh, một tay đồng thời đè lại bên hông để chuẩn bị chiến đấu, nghiêm túc nói: "Bằng hữu thì bằng hữu, nhưng trời đất bao la, sư phụ quan trọng nhất. Ngươi như vậy không tuân thủ quy tắc, suốt ngày nghĩ đến chiếm sư phụ ta một chút lợi nhỏ, ta cũng sẽ không đơn giản tha cho ngươi."
+Bùi Tiền quay đầu nhìn tiểu đồng áo xanh, một tay đồng thời đè lại bên hông để chuẩn bị chiến đấu, nghiêm túc nói: "Bằng hữu thì bằng hữu, nhưng trời đất bao la, sư phụ quan trọng nhất. Ngươi như vậy không tuân thủ quy tắc, suốt ngày nghĩ đến chiếm sư phụ ta một chút lợi nhỏ, ta cũng sẽ không đơn giản tha cho ngươi."
 
-Nói ra rất có vẻ, đúng là phong cách của Bùi Tiễn.
+Nói ra rất có vẻ, đúng là phong cách của Bùi Tiền.
 
 Có lẽ do tuổi còn nhỏ, nên lời nói có hơi ngây ngô, khiến cho người khác khó mà phân biệt được đâu là thật, đâu là giả.
 
 Tiểu đồng áo xanh lườm hắn: "Chỉ bằng cái công phu mèo ba chân của ngươi?"
 
-Bùi Tiễn lắc đầu: "Ta quen biết lão đầu bếp, để hắn ra tay đánh ngươi, rồi ta sẽ lấy đầu chó của ngươi. Nói cũng không sai."
+Bùi Tiền lắc đầu: "Ta quen biết lão đầu bếp, để hắn ra tay đánh ngươi, rồi ta sẽ lấy đầu chó của ngươi. Nói cũng không sai."
 
 Tiểu đồng nữ váy phấn cảm thấy hơi lo lắng, sợ hai người này lại cãi nhau.
 
 Hai người thường xuyên cãi vã, nhưng chưa bao giờ thật sự động thủ, họ thường thích "đấu lý", bàn về thần tiên thuật pháp, so tài nhau.
 
-Tiểu đồng áo xanh nghĩ đến Viễn Du cảnh, thấy mối quan hệ giữa hắn với lão đầu bếp và Bùi Tiễn, cộng với dáng vẻ Ngụy Bách, hình như rất xem trọng Bùi Tiễn, trong lòng hắn cảm thấy băn khoăn, bèn nhảy lên, gương mặt nịnh nọt nói: "Bùi nữ hiệp, sao lại không thể đùa giỡn nữa? Trần Bình An là sư phụ ngươi, cũng là lão gia của ta. Người trong một nhà hòa khí sinh tài, không cần phải nói kiểu "đầu chó", mà ta cũng không phải chó. Ta là đạo gia, từng đập vào vai một cái giao long lớn. Ai dám? Với phần dũng khí của ta, ngươi nên tôn trọng ta hơn, sau này đừng nói những lời tổn thương hòa khí nữa, thật sự không tốt."
+Tiểu đồng áo xanh nghĩ đến Viễn Du cảnh, thấy mối quan hệ giữa hắn với lão đầu bếp và Bùi Tiền, cộng với dáng vẻ Ngụy Bách, hình như rất xem trọng Bùi Tiền, trong lòng hắn cảm thấy băn khoăn, bèn nhảy lên, gương mặt nịnh nọt nói: "Bùi nữ hiệp, sao lại không thể đùa giỡn nữa? Trần Bình An là sư phụ ngươi, cũng là lão gia của ta. Người trong một nhà hòa khí sinh tài, không cần phải nói kiểu "đầu chó", mà ta cũng không phải chó. Ta là đạo gia, từng đập vào vai một cái giao long lớn. Ai dám? Với phần dũng khí của ta, ngươi nên tôn trọng ta hơn, sau này đừng nói những lời tổn thương hòa khí nữa, thật sự không tốt."
 
-Bùi Tiễn nghiêm túc nói: "Ta không đùa với ngươi, chúng ta là người giang hồ, một miếng nước bọt một viên đinh!"
+Bùi Tiền nghiêm túc nói: "Ta không đùa với ngươi, chúng ta là người giang hồ, một miếng nước bọt một viên đinh!"
 
 Tiểu đồng áo xanh cười hề hề, nói: "Biết rồi biết rồi."
 
@@ -174,7 +174,7 @@ Tiểu đồng nữ váy phấn nhẹ nhõm thở ra.
 
 Thật tốt là hai người họ không trở mặt, nếu không nàng không biết làm cách nào để hòa giải.
 
-Ba người tại trấn Hồng Chúc, từng nhảy lên các nóc nhà, rất nhanh rời khỏi trấn nhỏ, tiến vào trong núi. Một con đại xà màu đen chiếm giữ nơi không người, phần bụng tạo ra một vết hằn sâu, thanh thế kinh người. Bùi Tiễn trước tiên nhảy lên đầu rắn đen của núi Lạc Phách, ngồi xếp bằng, đặt đao trúc và kiếm trúc lên đầu gối.
+Ba người tại trấn Hồng Chúc, từng nhảy lên các nóc nhà, rất nhanh rời khỏi trấn nhỏ, tiến vào trong núi. Một con đại xà màu đen chiếm giữ nơi không người, phần bụng tạo ra một vết hằn sâu, thanh thế kinh người. Bùi Tiền trước tiên nhảy lên đầu rắn đen của núi Lạc Phách, ngồi xếp bằng, đặt đao trúc và kiếm trúc lên đầu gối.
 
 Tiểu đồng nữ váy phấn ngồi giữa lưng rắn đen.
 
@@ -182,17 +182,17 @@ Tiểu đồng áo xanh đứng trên đuôi rắn, chợt nhìn về phía ti�
 
 Cảm giác này khiến người ta không được thoải mái, nhưng vẫn khiến hắn rất không thích ứng.
 
-Lần đầu tiên phát hiện ra Bùi Tiễn có điều khác thường là khi bọn họ ở trong dãy núi, cùng nhau bao vây chặn đánh con chó thổ đã thành tinh. Bùi Tiễn toàn thân đầy cỏ cây, trên mặt còn có vài vết thương do cành cây cào rách, máu chảy ra ngoài. Cuối cùng, nàng phải vất vả ngăn chặn con "Chó hoang" này tiến lên. Nàng không để ý đến thương tích trên người mình, chỉ tập trung vào con chó hoang đang ở trước mắt. Hai mắt của nàng sáng rực, ngón cái nắm chặt chuôi đao, từ từ kéo đao ra khỏi vỏ. Nàng khom lưng lại như một con mèo, tập trung nhìn chằm chằm vào con chó hoang kia, lưỡi đao đã ra khỏi vỏ một tấc, ánh mắt liền nóng bỏng hơn.
+Lần đầu tiên phát hiện ra Bùi Tiền có điều khác thường là khi bọn họ ở trong dãy núi, cùng nhau bao vây chặn đánh con chó thổ đã thành tinh. Bùi Tiền toàn thân đầy cỏ cây, trên mặt còn có vài vết thương do cành cây cào rách, máu chảy ra ngoài. Cuối cùng, nàng phải vất vả ngăn chặn con "Chó hoang" này tiến lên. Nàng không để ý đến thương tích trên người mình, chỉ tập trung vào con chó hoang đang ở trước mắt. Hai mắt của nàng sáng rực, ngón cái nắm chặt chuôi đao, từ từ kéo đao ra khỏi vỏ. Nàng khom lưng lại như một con mèo, tập trung nhìn chằm chằm vào con chó hoang kia, lưỡi đao đã ra khỏi vỏ một tấc, ánh mắt liền nóng bỏng hơn.
 
-Từ lúc đó trở đi, tiểu đồng áo xanh không còn coi Bùi Tiễn là một cô bé ngây thơ nữa.
+Từ lúc đó trở đi, tiểu đồng áo xanh không còn coi Bùi Tiền là một cô bé ngây thơ nữa.
 
-Hắn thậm chí còn cảm thấy nghi ngờ, không hiểu tại sao người chính nhân quân tử Trần Bình An lại chọn một tiểu quái thai như Bùi Tiễn làm đệ tử, lại còn là khai sơn đại đệ tử nữa.
+Hắn thậm chí còn cảm thấy nghi ngờ, không hiểu tại sao người chính nhân quân tử Trần Bình An lại chọn một tiểu quái thai như Bùi Tiền làm đệ tử, lại còn là khai sơn đại đệ tử nữa.
 
 Kỳ Đôn sơn, xuất thân từ rắn đen, rất quen thuộc với con đường ở núi.
 
-Bùi Tiễn, cùng tiểu đồng áo xanh trong trang phục nữ, ba người đều có tâm tư riêng.
+Bùi Tiền, cùng tiểu đồng áo xanh trong trang phục nữ, ba người đều có tâm tư riêng.
 
-Bùi Tiễn dùng vỏ đao nhẹ nhàng gõ đầu con rắn đen, cau mày nói: "Đừng có mà lười biếng, mau chạy đi, nếu không thì một ngày nào đó ta học thành kiếm pháp điên cuồng, sẽ lấy ngươi để luyện tập."
+Bùi Tiền dùng vỏ đao nhẹ nhàng gõ đầu con rắn đen, cau mày nói: "Đừng có mà lười biếng, mau chạy đi, nếu không thì một ngày nào đó ta học thành kiếm pháp điên cuồng, sẽ lấy ngươi để luyện tập."
 
 Rắn đen đành phải gia tăng tốc độ.
 
@@ -206,7 +206,7 @@ Thạch Nhu nhìn Trần Bình An leo lên lầu hai, do dự một chút, rồi
 
 Lão nhân không giống như người thuần túy vũ phu, mà càng giống một lão nho sĩ ẩn cư trong núi rừng. Ngụy Bách và Chu Liễm có vẻ rất ăn ý, họ không nói thêm điều gì trước mặt nàng, khiến lão nhân dường như không tồn tại.
 
-Lão nhân từ đầu muốn phát triển Bùi Tiễn, nhưng khi vừa nhẹ nhàng sờ vào, Bùi Tiễn đã lăn lộn, nước mũi nước mắt chảy đầy mặt, nhìn lão nhân với vẻ đáng thương. Khi đó, lão nhân có phần không tự nhiên, giống như bị đạp phải một đống phân chó. Bùi Tiễn lợi dụng lúc lão nhân đang ngẩn người, lén lút trốn khỏi đó. Những ngày sau đó, nàng không dám lại gần lầu trúc, chỉ quanh quẩn trong dãy núi. Cuối cùng, nàng quyết định rời khỏi phía tây núi lớn, đến hẻm Kỵ Long bánh ngọt, làm cho tiểu chưởng quầy điên đảo, bởi vì nàng không muốn gặp lão nhân kia. Ở bên đó, lão nhân họ Thôi cũng hoàn toàn hết hy vọng với Bùi Tiễn, thỉnh thoảng đứng ở lầu hai, nhìn phong cảnh, vô tình thấy Bùi Tiễn, tựa như nhìn thấy một con phượng hoàng con thường xuyên ở trong ổ gà, tiểu cô nương đó còn đặc biệt vui vẻ, khiến cho lão nhân trong bộ nho sam có phần bất đắc dĩ.
+Lão nhân từ đầu muốn phát triển Bùi Tiền, nhưng khi vừa nhẹ nhàng sờ vào, Bùi Tiền đã lăn lộn, nước mũi nước mắt chảy đầy mặt, nhìn lão nhân với vẻ đáng thương. Khi đó, lão nhân có phần không tự nhiên, giống như bị đạp phải một đống phân chó. Bùi Tiền lợi dụng lúc lão nhân đang ngẩn người, lén lút trốn khỏi đó. Những ngày sau đó, nàng không dám lại gần lầu trúc, chỉ quanh quẩn trong dãy núi. Cuối cùng, nàng quyết định rời khỏi phía tây núi lớn, đến hẻm Kỵ Long bánh ngọt, làm cho tiểu chưởng quầy điên đảo, bởi vì nàng không muốn gặp lão nhân kia. Ở bên đó, lão nhân họ Thôi cũng hoàn toàn hết hy vọng với Bùi Tiền, thỉnh thoảng đứng ở lầu hai, nhìn phong cảnh, vô tình thấy Bùi Tiền, tựa như nhìn thấy một con phượng hoàng con thường xuyên ở trong ổ gà, tiểu cô nương đó còn đặc biệt vui vẻ, khiến cho lão nhân trong bộ nho sam có phần bất đắc dĩ.
 
 Trần Bình An gõ cửa bước vào.
 

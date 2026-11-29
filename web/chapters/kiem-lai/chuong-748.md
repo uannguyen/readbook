@@ -30,7 +30,7 @@ Ly Chân nhẹ nhàng giậm chân, "Lão tổ chỉ có thể luyện hóa nó,
 
 Nghe đồn năm đó Đạo Tổ còn từng cưỡi trâu qua cửa, đi tới Man Hoang thiên hạ du lịch tứ phương.
 
-Lão giả áo xám cười lắc đầu, "Trần Thanh cũng không làm được, ta cũng không làm được, Kiếm Khí Trường Thành có thể đoạn khả, duy chỉ không thể thu vào tay áo, tựa như kiếm tiên có thể chết, duy chỉ có không thể nhục. Đương nhiên bên cạnh nơi này còn có rất nhiều chuyện xưa. Tóm lại nếu không phải Trần Thanh đều phải lấy kiếm khai thiên, nâng thành phi thăng, đưa đi kiếm tu, cho dù là ta dốc sức ra tay, toàn lực nhằm vào Trần Thanh Đô cùng Kiếm Khí Trường Thành, cũng phải phế bỏ rất nhiều núi sông cùng khí vận của Man Hoang Thiên Hạ. Vậy rất được không bù mất, không phải mong muốn của ta."
+Lão giả áo xám cười lắc đầu, "Trần Thanh Đô cũng không làm được, ta cũng không làm được, Kiếm Khí Trường Thành có thể đoạn khả, duy chỉ không thể thu vào tay áo, tựa như kiếm tiên có thể chết, duy chỉ có không thể nhục. Đương nhiên bên cạnh nơi này còn có rất nhiều chuyện xưa. Tóm lại nếu không phải Trần Thanh Đô phải lấy kiếm khai thiên, nâng thành phi thăng, đưa đi kiếm tu, cho dù là ta dốc sức ra tay, toàn lực nhằm vào Trần Thanh Đô cùng Kiếm Khí Trường Thành, cũng phải phế bỏ rất nhiều núi sông cùng khí vận của Man Hoang Thiên Hạ. Vậy rất được không bù mất, không phải mong muốn của ta."
 
 Ly Chân hai tay ôm lấy cái ót, nhìn đầu tường phía đối diện, chỉ là tên kia đã đi xa, bằng không hắn phải đánh tiếng chào hỏi Ẩn Quan đại nhân thật tốt, trèo cao giao tình, "Không sao, chúng ta ở đây luyện kiếm, một đám phá cảnh, rồi đi Hạo Nhiên Thiên Hạ hỏi kiếm."
 
@@ -90,7 +90,7 @@ Tiêu Tiêu thì đánh ra một quyền, đánh cho bóng đen kia nát bấy t
 
 Sau một khắc, bóng đen ngưng tụ tại chỗ, mặc dù hoàn toàn không thấy rõ khuôn mặt, nhưng mơ hồ toát ra một loại thần ý mỉa mai.
 
-Uy thế mỗi một quyền của Tiêu Việt đều vượt xa một kích toàn lực của phi kiếm tiên bình thường.
+Uy thế mỗi một quyền của Tiêu Tiêu đều vượt xa một kích toàn lực của phi kiếm tiên bình thường.
 
 Phôi thai Kiếm Tiên Giáp Thân Trướng đều không thể không tự lui về phía sau, rời xa tên điên nổi tiếng khí thế kinh người kia, nhất là khí lực còn yếu đuối trắng trẻo, còn cần được sư huynh thụ thần bảo hộ ở phía sau.
 
@@ -122,7 +122,7 @@ Một đường đi về phía trước, tòa thành trì kia đã đột ngột
 
 Cái gì cũng không còn.
 
-Nơi Tiêu Tiển đi qua, đại quân Yêu tộc như thủy triều mãnh liệt tự động lui nhường.
+Nơi Tiêu Tiêu đi qua, đại quân Yêu tộc như thủy triều mãnh liệt tự động lui nhường.
 
 Nếu không sẽ chết.
 
@@ -140,7 +140,7 @@ Có tu sĩ Yêu tộc nhổ ngụm nước miếng xuống đất, nhếch miệ
 
 Đại Kiếm Tiên Trương Lộc làm như không thấy chuyện này.
 
-Kết quả con yêu tộc này bị Tiêu Tiển đang nghênh ngang bước qua cửa lớn, tùy tiện một quyền đánh nát đầu, Kim Đan cùng Nguyên Anh cùng nhau nổ tung, tai bay một mảng lớn yêu tộc, một trận tai bay vạ gió.
+Kết quả con yêu tộc này bị Tiêu Tiêu đang nghênh ngang bước qua cửa lớn, tùy tiện một quyền đánh nát đầu, Kim Đan cùng Nguyên Anh cùng nhau nổ tung, tai bay một mảng lớn yêu tộc, một trận tai bay vạ gió.
 
 Nơi xa một vị quân trướng đốc chiến quan thoáng nhìn vị đầu sỏ kia xong, làm bộ cái gì cũng chưa xảy ra.
 
@@ -620,7 +620,7 @@ Tiểu Mễ hạt đầu tiên muốn theo Bùi Tiền lên lầu hai, chặn l�
 
 Bùi Tiền đi xuống lầu hai, ở giữa lầu trúc cùng bàn đá, trên mặt đất có trải hai con đường nhỏ ngoài định mức, lộ trình không dài.
 
-Sư phụ năm đó đi xa bắc Câu Lô châu, tổng cộng được ba mươi sáu viên gạch xanh, trước khi đi hướng Kiếm Khí Trường Thành, đã trải ra sáu con đường nhỏ, mỗi con đường nhỏ khảm sáu viên gạch, dùng để giúp võ phu thuần túy luyện tập lục bộ tẩu thung. Ý tứ ngay từ đầu của sư phụ, là bản thân sư phụ, lão đầu bếp này, Trịnh Đại Phong, Lô Bạch Tượng, Sầm Uyên Cơ, mỗi người một con đường nhỏ.
+Sư phụ năm đó đi xa bắc Câu Lô châu, tổng cộng được ba mươi sáu viên gạch xanh, trước khi đi hướng Kiếm Khí Trường Thành, đã trải ra sáu con đường nhỏ, mỗi con đường nhỏ khảm sáu viên gạch, dùng để giúp võ phu thuần túy luyện tập lục bộ tẩu thung. Ý tứ ngay từ đầu của sư phụ, là bản thân sư phụ, lão đầu bếp này, Trịnh Đại Phong, Lô Bạch Tượng, Sầm Uyên Ky, mỗi người một con đường nhỏ.
 
 Về sau con ngỗng trắng cảm thấy ủy khuất, sư phụ liền đưa con đường nhỏ kia cho con ngỗng trắng.
 
@@ -632,7 +632,7 @@ Trịnh Đại Phong cũng không nhận gạch xanh, đưa cho thiếu niên Ng
 
 Lô Bạch Tượng đưa cho đại đệ tử Nguyên Bảo.
 
-Mặc dù Sầm Uyên Cơ ở trong tiểu viện trải một con đường gạch xanh nhỏ, nhưng vẫn thích lên núi luyện tập lục bộ tẩu thung.
+Mặc dù Sầm Uyên Ky ở trong tiểu viện trải một con đường gạch xanh nhỏ, nhưng vẫn thích lên núi luyện tập lục bộ tẩu thung.
 
 Phía bắc là ngọn núi xám xịt thuộc về phiên thuộc Lạc Phách Sơn, cao hơn Lạc Phách Sơn, nhưng lớn hơn địa bàn Lạc Phách Sơn, thổ địa cũng khác hẳn với Lạc Phách Sơn.
 
@@ -708,11 +708,11 @@ Ngụy Bách cười gật đầu.
 
 Chu Mễ Lạp cúi đầu móc vào trong tay áo nửa ngày, mới chỉ có thể đưa cho Ngụy Sơn Quân một nắm hạt dưa nhỏ, liền có chút thẹn thùng. Đãi khách không chu toàn, đãi khách không chu toàn.
 
-Nàng chính là hộ pháp bên phải Lạc Phách Sơn, phó đà chủ, quái vật nước hồ Câm Ba, hộ pháp ngõ Kỵ Long năm đó kiêm tự phong cửa hàng Áp Tuế Ngũ chưởng quỹ, cũng là Chu Mễ Hạt!
+Nàng chính là hộ pháp bên phải Lạc Phách Sơn, phó đà chủ, quái vật nước hồ Câm Ba, hộ pháp ngõ Kỵ Long năm đó kiêm tự phong cửa hàng Áp Tuế Ngũ chưởng quỹ, cũng là Chu Mễ Lạp!
 
 Ngụy Bách nhịn cười, khoát khoát tay, nói cho xong.
 
-Trần Noãn Thụ cáo từ rời đi, tiếp tục bận rộn, trên Lạc Phách Sơn, chuyện vụn vặt vẫn còn rất nhiều. Chu Mễ Hạt gánh đòn gánh vàng nho nhỏ, một đường cắn hạt dưa, tuy lo lắng đà chủ hành tẩu giang hồ, nhưng nàng phó đà chủ này cũng không có biện pháp gì.
+Trần Noãn Thụ cáo từ rời đi, tiếp tục bận rộn, trên Lạc Phách Sơn, chuyện vụn vặt vẫn còn rất nhiều. Chu Mễ Lạp gánh đòn gánh vàng nho nhỏ, một đường cắn hạt dưa, tuy lo lắng đà chủ hành tẩu giang hồ, nhưng nàng phó đà chủ này cũng không có biện pháp gì.
 
 Sau khi hai tiểu nha đầu đi xa, Ngụy Bách tiếp tục đề tài lúc trước: "Có Lý Hòe ở đây, vấn đề không lớn. Huống chi cứ đi rồi đi, Bùi Tiền có thể đã chen thân Kim Thân cảnh. Chúng ta vẫn là lo lắng những giang hồ võ phu không có mắt kia, Toánh Mị Võ Mōryō chứ? Dù sao Bùi Tiền học võ luyện quyền, ta là nhìn không hiểu, hoàn toàn không giảng đạo lý."
 
@@ -748,7 +748,7 @@ Lô Bạch Tượng, Tùy Hữu Biên, Ngụy Tiện, ba vị võ phu thuần t�
 
 Huynh đệ Đại Phong không ở đỉnh núi nữa rồi.
 
-Sầm Uyên Cơ, Nguyên Bảo Nguyên tới tỷ đệ, ba võ phu này quá trẻ tuổi, còn phải đi một quãng đường rất dài.
+Sầm Uyên Ky, Nguyên Bảo Nguyên tới tỷ đệ, ba võ phu này quá trẻ tuổi, còn phải đi một quãng đường rất dài.
 
 Huống chi so với ba người Lô, Tùy, Ngụy cao hơn một bối phận, bất kể là tư chất hay tính tình, chênh lệch vẫn không nhỏ.
 

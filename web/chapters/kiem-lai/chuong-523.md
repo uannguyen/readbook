@@ -18,29 +18,29 @@ Nếu đã biết nàng lên núi viếng thăm, thân là chủ núi Lạc Phá
 
 Ngụy Bách không đi theo, ở lại tại chỗ, tự nhủ: "Thật không có chút gì sao? Gia hỏa này nhìn rất giống trời quang trăng sáng."
 
-Khi nghe tin vị cô nương áo xanh, đối với mình đặc biệt hòa khí dịu dàng đến thăm, Bùi Tiễn vui mừng hơn bất cứ ai khác, nàng nhảy lên phía trước, lòng bàn chân như bôi mỡ, vội vàng chạy đi, kết quả lại đụng phải một bức tường sương mù, lảo đảo một cái, nàng nhận ra mình lại đứng bên cạnh chiếc bàn đá. Bùi Tiễn nhìn trái nhìn phải, phát hiện xung quanh nổi lên một ít rung động vi diệu, bỗng chốc biến hóa bất định, nàng tức giận nói: "Ngụy tiên sinh, ngươi là một vị thần núi cao, sao lại dùng mấy trò ti tiện như vậy để trêu đùa, không thấy ngại sao?"
+Khi nghe tin vị cô nương áo xanh, đối với mình đặc biệt hòa khí dịu dàng đến thăm, Bùi Tiền vui mừng hơn bất cứ ai khác, nàng nhảy lên phía trước, lòng bàn chân như bôi mỡ, vội vàng chạy đi, kết quả lại đụng phải một bức tường sương mù, lảo đảo một cái, nàng nhận ra mình lại đứng bên cạnh chiếc bàn đá. Bùi Tiền nhìn trái nhìn phải, phát hiện xung quanh nổi lên một ít rung động vi diệu, bỗng chốc biến hóa bất định, nàng tức giận nói: "Ngụy tiên sinh, ngươi là một vị thần núi cao, sao lại dùng mấy trò ti tiện như vậy để trêu đùa, không thấy ngại sao?"
 
 Ngụy Bách bất đắc dĩ đáp: "Ngươi đang lẩn vào cái gì vậy? Đánh cho cách khác, sư phụ ngươi mệt nhọc, đang muốn ngủ, ngươi đem cái đèn lồng lớn trong phòng bên cạnh dạo chơi, có thích hợp không?"
 
-Bùi Tiễn khoanh tay trước ngực, duỗi hai ngón tay nắn cằm, trầm tư một lát, rồi chăm chú hỏi: "Còn chưa có cưới hỏi đàng hoàng, tám gánh kiệu lớn, đi nằm ngủ có phải không quá phù hợp? Ta nghe nói Nguyễn sư phó hôm nay lớn tuổi, ánh mắt không tốt lắm, vì vậy không thích ta sư phụ và Nguyễn tỷ tỷ ở chung một chỗ. Nếu không, Ngụy tiên sinh ngươi có đi dạo một vòng Long Tuyền Kiếm Tông với ta, kéo Nguyễn sư phó nói chuyện chăng? Sáng mai vừa sáng, gạo nấu thành cơm, không phải là nhị sư nương cũng là nhị sư nương rồi, hắc hắc, sư mẫu và tiền, thật sự là càng nhiều càng tốt..."
+Bùi Tiền khoanh tay trước ngực, duỗi hai ngón tay nắn cằm, trầm tư một lát, rồi chăm chú hỏi: "Còn chưa có cưới hỏi đàng hoàng, tám gánh kiệu lớn, đi nằm ngủ có phải không quá phù hợp? Ta nghe nói Nguyễn sư phó hôm nay lớn tuổi, ánh mắt không tốt lắm, vì vậy không thích ta sư phụ và Nguyễn tỷ tỷ ở chung một chỗ. Nếu không, Ngụy tiên sinh ngươi có đi dạo một vòng Long Tuyền Kiếm Tông với ta, kéo Nguyễn sư phó nói chuyện chăng? Sáng mai vừa sáng, gạo nấu thành cơm, không phải là nhị sư nương cũng là nhị sư nương rồi, hắc hắc, sư mẫu và tiền, thật sự là càng nhiều càng tốt..."
 
-Tất cả những thứ này đều là Bùi Tiễn đùa giỡn. Dù sao sư phụ không có ở đây, Ngụy Bách cũng không phải người thích báo cáo chuyện tầm phào, vì vậy mà Bùi Tiễn có thể thoải mái nói năng.
+Tất cả những thứ này đều là Bùi Tiền đùa giỡn. Dù sao sư phụ không có ở đây, Ngụy Bách cũng không phải người thích báo cáo chuyện tầm phào, vì vậy mà Bùi Tiền có thể thoải mái nói năng.
 
-Chỉ có điều, Bùi Tiễn tại Long Tuyền quận, thật lòng thích Nguyễn Tú. Nàng từ sâu trong lòng vì sự gần gũi với Nguyễn Tú, không chỉ đơn giản là nhìn vào bức tranh sông nước của Thôi Đông Sơn, mà khi lần đầu tiên nhìn thấy vị cô nương áo xanh tay dài đuôi ngựa, nàng đã vui vẻ. Và khi Bùi Tiễn nhìn Nguyễn Tú, tựa như chứng kiến một bức tranh "Ấm áp" không thể nào quên, không phải là như Thôi Đông Sơn – nơi mang lại cảm giác lạnh lẽo, mà lại như là biển cả sôi sục, thiên địa cuồng nộ, lửa thiêng ngập trời, đỏ chót một mảnh.
+Chỉ có điều, Bùi Tiền tại Long Tuyền quận, thật lòng thích Nguyễn Tú. Nàng từ sâu trong lòng vì sự gần gũi với Nguyễn Tú, không chỉ đơn giản là nhìn vào bức tranh sông nước của Thôi Đông Sơn, mà khi lần đầu tiên nhìn thấy vị cô nương áo xanh tay dài đuôi ngựa, nàng đã vui vẻ. Và khi Bùi Tiền nhìn Nguyễn Tú, tựa như chứng kiến một bức tranh "Ấm áp" không thể nào quên, không phải là như Thôi Đông Sơn – nơi mang lại cảm giác lạnh lẽo, mà lại như là biển cả sôi sục, thiên địa cuồng nộ, lửa thiêng ngập trời, đỏ chót một mảnh.
 
 Có vị nữ tử ngồi cao trên vương tọa, một tay chống cằm, quan sát mặt đất, khuôn mặt mơ hồ của Nguyễn Tú, tay còn lại như thể nắm một vòng mặt trời được tháo xuống từ trên màn trắng, nhẹ nhàng vặn chuyển, dường như đã khai thác ra những tinh hoa của thế gian, tỏa sáng vô số tia sáng, rọi chiếu bốn phương.
 
-Tuy nhiên, Bùi Tiễn không hề nói ra bí mật này, chỉ nguyện ý sau này cùng sư phụ một mình nói chuyện về nó.
+Tuy nhiên, Bùi Tiền không hề nói ra bí mật này, chỉ nguyện ý sau này cùng sư phụ một mình nói chuyện về nó.
 
 Ngụy Bách cảm thấy thật đau đầu.
 
-May mắn thay, lão nhân Thôi đã xuất hiện từ lầu trúc, Bùi Tiễn lập tức ngồi trở lại ghế đá, quay đầu hỏi nữ đồng có phấn váy có hay không hạt dưa. Người sau tranh thủ thời gian móc ra một thanh, đưa cho ngài tiên sinh khai sơn đại đệ tử của nàng. Hai người họ có một mối quan hệ tốt đẹp.
+May mắn thay, lão nhân Thôi đã xuất hiện từ lầu trúc, Bùi Tiền lập tức ngồi trở lại ghế đá, quay đầu hỏi nữ đồng có phấn váy có hay không hạt dưa. Người sau tranh thủ thời gian móc ra một thanh, đưa cho ngài tiên sinh khai sơn đại đệ tử của nàng. Hai người họ có một mối quan hệ tốt đẹp.
 
-Bùi Tiễn cúi đầu gặm lấy hạt dưa, đối với lão gia tử chân trần, nàng vẫn có chút sợ hãi, nhất là khi nghe phấn váy nữ đồng nói về quá trình luyện quyền của sư phụ năm xưa. Gần như Bùi Tiễn đã có một cơn ác mộng, vì vậy nàng thà rằng suốt ngày lang thang bên ngoài, chỉ sợ lão gia tử liếc mắt qua nàng, phát hiện nàng là một kỳ tài luyện võ hiếm có.
+Bùi Tiền cúi đầu gặm lấy hạt dưa, đối với lão gia tử chân trần, nàng vẫn có chút sợ hãi, nhất là khi nghe phấn váy nữ đồng nói về quá trình luyện quyền của sư phụ năm xưa. Gần như Bùi Tiền đã có một cơn ác mộng, vì vậy nàng thà rằng suốt ngày lang thang bên ngoài, chỉ sợ lão gia tử liếc mắt qua nàng, phát hiện nàng là một kỳ tài luyện võ hiếm có.
 
-Lão nhân nhìn Bùi Tiễn cùng phấn váy nữ đồng và nói: "Chưa trở về ngủ sao?"
+Lão nhân nhìn Bùi Tiền cùng phấn váy nữ đồng và nói: "Chưa trở về ngủ sao?"
 
-Bùi Tiễn đành lôi kéo phấn váy nữ đồng cùng nhau rời đi, lầu trúc không xa, có vài toà phủ đệ nhỏ, Bùi Tiễn và phấn váy nữ đồng ở cùng một cái sân, làm hàng xóm.
+Bùi Tiền đành lôi kéo phấn váy nữ đồng cùng nhau rời đi, lầu trúc không xa, có vài toà phủ đệ nhỏ, Bùi Tiền và phấn váy nữ đồng ở cùng một cái sân, làm hàng xóm.
 
 Lão nhân nhìn về phía sơn môn bên kia, cười lạnh nói: "Dám cõng một thanh kiếm tới gặp ta, nói rõ tâm tính ngươi vẫn chưa thay đổi nhiều."
 
@@ -118,7 +118,7 @@ Không có ấn tượng gì về Xuân Hoa sông lớn.
 
 Nàng chưa bao giờ ghi nhớ những thứ đó; ngay cả lần này xuôi nam, ly khai tiên gia thuyền về sau, cưỡi xe ngựa xuyên qua Thạch Hào quốc, dù đã gặp không ít người và sự tình, nàng cũng không nhớ gì nhiều. Tại Phù Dong sơn, nàng đã tự ý chủ động để khống chế rồng lửa, đã làm thiệt hại một thiếu niên võ vận cường thịnh, như một cách bồi thường tổn thất, trong hành trình về bắc, nàng cũng đã tìm ra ba vị hậu tuyển cho Đại Ly niêm can lang nhưng lại không có quan hệ tốt đẹp, cuối cùng thậm chí tên ba đứa trẻ đó cũng không nhớ được. Ngược lại, nàng lại nhớ rõ nhiều đặc sản ẩm thực tại Lục Đồng thành.
 
-Nguyễn Tú đột nhiên nói: "Phía bắc không xa, cha ta vừa mua một tòa Kim Nhương sơn, cách núi Lạc Phách và Hôi Mông sơn không xa, cha ta có ý định ở bên đó chế tạo một tòa kiếm lô mới, trên đỉnh núi liền không nghỉ làm việc. Tối nay ta cũng sẽ đi bên đó dạo chơi, sau đó thấy được các ngươi bên này biển mây làm cho người ta ngạc nhiên, có chút lo lắng cho Bùi Tiễn, nên sẽ tới nhìn xem."
+Nguyễn Tú đột nhiên nói: "Phía bắc không xa, cha ta vừa mua một tòa Kim Nhương sơn, cách núi Lạc Phách và Hôi Mông sơn không xa, cha ta có ý định ở bên đó chế tạo một tòa kiếm lô mới, trên đỉnh núi liền không nghỉ làm việc. Tối nay ta cũng sẽ đi bên đó dạo chơi, sau đó thấy được các ngươi bên này biển mây làm cho người ta ngạc nhiên, có chút lo lắng cho Bùi Tiền, nên sẽ tới nhìn xem."
 
 Trần Bình An chịu đựng cười.
 

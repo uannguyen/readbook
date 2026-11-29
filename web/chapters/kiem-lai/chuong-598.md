@@ -26,7 +26,7 @@ Lưu Lão Thành không đáp.
 
 Khương Thượng Chân là một kiêu hùng rất kỳ lạ. Thủ đoạn đẫm máu, giỏi giấu đao trong nụ cười, nhưng lại rất coi trọng quy củ. Cảm giác ấy chẳng đến từ lời hắn nói. Ở hạ tông của Ngọc Khuê tông tại Thư Giản hồ này, mọi việc hắn làm đều nói rõ đạo lý ấy cho tu sĩ tông môn. Đương nhiên, quy củ do Khương Thượng Chân đặt ra cũng có rất nhiều chỗ chẳng nể tình người.
 
-Vì vậy, tướng quân Đại Ly trú đóng nơi đây là Quan Diệp Nhiên đã nhiều lần giao thiệp với Chân Cảnh tông. Cung phụng Nguyên Anh Lý Phù Quân thường phải đến phủ tướng quân cãi nhau. Hai bên tranh chấp không dứt, hết lần này đến lần khác đỏ mặt tía tai, đập bàn trừng mắt. May mà cãi thì cãi, chưa từng động thủ.
+Vì vậy, tướng quân Đại Ly trú đóng nơi đây là Quan Ế Nhiên đã nhiều lần giao thiệp với Chân Cảnh tông. Cung phụng Nguyên Anh Lý Phù Quân thường phải đến phủ tướng quân cãi nhau. Hai bên tranh chấp không dứt, hết lần này đến lần khác đỏ mặt tía tai, đập bàn trừng mắt. May mà cãi thì cãi, chưa từng động thủ.
 
 Chẳng phải tính tình Lý Phù Quân tốt đẹp gì, mà Khương Thượng Chân từng khuyên vị cung phụng gần như lo việc đối ngoại cho Chân Cảnh tông ấy: mạng của Lý Phù Quân ngươi không đáng tiền, mặt mũi Chân Cảnh tông... cũng chẳng đáng tiền. Trên đời, thứ thật sự đáng giá chỉ có tiền.
 
@@ -114,7 +114,7 @@ Không chỉ có vậy.
 
 Khương Thượng Chân cười hỏi: "Ngươi nghĩ chỗ dựa lớn nhất của Cố Xán là gì?"
 
-Lưu Lão Thành đáp: "Đương nhiên là Trần Bình An đã rời Thư Giản hồ, cùng quy củ người ấy dạy cho hắn. Quan Diệp Nhiên có giao tình không tệ với Trần Bình An, hoặc còn những người ta không biết, chắc chắn sẽ âm thầm quan sát từng cử chỉ của Cố Xán. Cũng có nghĩa Quan Diệp Nhiên tiện thể để mắt tới ta, Lưu Chí Mậu và Chân Cảnh tông. Những chuyện ấy, hẳn Cố Xán đã nghĩ đến."
+Lưu Lão Thành đáp: "Đương nhiên là Trần Bình An đã rời Thư Giản hồ, cùng quy củ người ấy dạy cho hắn. Quan Ế Nhiên có giao tình không tệ với Trần Bình An, hoặc còn những người ta không biết, chắc chắn sẽ âm thầm quan sát từng cử chỉ của Cố Xán. Cũng có nghĩa Quan Ế Nhiên tiện thể để mắt tới ta, Lưu Chí Mậu và Chân Cảnh tông. Những chuyện ấy, hẳn Cố Xán đã nghĩ đến."
 
 Với chuyện gọi là nuôi hổ gây họa.
 

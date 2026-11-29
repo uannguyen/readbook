@@ -250,7 +250,7 @@ Lão tú tài nghiêm mặt nói:
 
 - Mai danh ẩn tích ở đây nhiều năm như vậy, quả thật làm khó ngươi rồi.
 
-Sáu con súc sinh đang vây giết một người; Phù Lục Vu Huyền muốn cứu Bạch Dã. Tiêu Tiển đang chặn đường, Lục Chi đang đuổi theo Lưu Xoa.
+Sáu con súc sinh đang vây giết một người; Phù Lục Vu Huyền muốn cứu Bạch Dã. Tiêu Tiêu đang chặn đường, Lục Chi đang đuổi theo Lưu Xoa.
 
 Thiên hạ đại loạn, chẳng qua cũng chỉ đến thế mà thôi.
 
@@ -258,7 +258,7 @@ Thiên hạ đại loạn, chẳng qua cũng chỉ đến thế mà thôi.
 
 Hứa Quân gật đầu:
 
-- Nếu sau khi Man Hoang thiên hạ công phá Kiếm Khí Trường Thành, đám đại yêu Phi Thăng cảnh kia không hành sự quá cẩn thận, ta đã có thể giành được công đầu[?]. Có bức Sưu Sơn Đồ ngươi trộm được, nắm chắc càng lớn hơn. Không dám nói đánh chết vị Vương Tọa thứ mười bốn kia, nhưng khiến hắn kiêng kỵ vài phần thì vẫn làm được. Đáng tiếc kẻ đến đây ra tay không phải Lưu Xoa thì là Tiêu Tiển, Cổ Sinh kia hẳn đã sớm đoán được ta ở đây.
+- Nếu sau khi Man Hoang thiên hạ công phá Kiếm Khí Trường Thành, đám đại yêu Phi Thăng cảnh kia không hành sự quá cẩn thận, ta đã có thể giành được công đầu[?]. Có bức Sưu Sơn Đồ ngươi trộm được, nắm chắc càng lớn hơn. Không dám nói đánh chết vị Vương Tọa thứ mười bốn kia, nhưng khiến hắn kiêng kỵ vài phần thì vẫn làm được. Đáng tiếc kẻ đến đây ra tay không phải Lưu Xoa thì là Tiêu Tiêu, Cổ Sinh kia hẳn đã sớm đoán được ta ở đây.
 
 Cái gọi là giành công đầu[?], chính là cầm tên thật ghi trong Sưu Sơn Đồ, dùng thần thông bản mạng “Thuyết Văn Giải Tự” của Hứa Quân mà chém rụng đầu đại yêu cho Hạo Nhiên Thiên Hạ. Dùng cách này giết một đại yêu Phi Thăng cảnh, Hứa Quân phải trả giá không nhỏ. Cho dù có Sưu Sơn Đồ trong tay, lại liều cả tính mạng đại đạo, hủy đi hai trang đồ, ông cũng chỉ có thể miệng ngậm thiên hiến, giết hai đại yêu Phi Thăng cảnh ngoài hàng Vương Tọa.
 
@@ -456,7 +456,7 @@ Nhưng nếu bàn về số lượng thần thông thuật pháp nắm giữ, c�
 
 Lão tú tài chịu hỏi, Chí Thánh tiên sư cũng bằng lòng nói với lão, cho nên lão mới biết: Từ khoảnh khắc mỗi người chứng đạo thiên địa, tổ sư tam giáo Nho, Thích, Đạo, kể cả Chí Thánh tiên sư, chưa từng thật sự dốc hết sức ra tay.
 
-Lúc nghị sự bên sông, Trần Thanh kiếm thuật từng rất cao, tính tình cũng rất tốt, đã thẳng thừng nói một câu “Đánh thì đánh”. Cuối cùng không đánh nhau, nguyên nhân quan trọng nhất vẫn là thái độ của tổ sư tam giáo.
+Lúc nghị sự bên sông, Trần Thanh Đô kiếm thuật từng rất cao, tính tình cũng rất tốt, đã thẳng thừng nói một câu “Đánh thì đánh”. Cuối cùng không đánh nhau, nguyên nhân quan trọng nhất vẫn là thái độ của tổ sư tam giáo.
 
 Thật ra một câu của Đạo Tổ khi ấy đã nói toạc huyền cơ: Kẻ địch của đại đạo ở ngay trong ta. Ở Nhân tộc, ở bản tâm, ở chính chúng sinh, căn bản không ở đạo pháp hay thần thông.
 

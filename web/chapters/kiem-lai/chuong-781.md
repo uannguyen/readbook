@@ -76,7 +76,7 @@ Chẳng hạn gặp một mầm kiếm tiên ỷ vào sức mình làm bậy, c�
 
 Chỉ cần Tả Hữu còn ở Đồng Diệp tông, kiếm khí còn ở Đồng Diệp châu, đối với Man Hoang thiên hạ hắn chính là cái gai trong cổ họng, không nhổ ra không được.
 
-Sau khi Tiêu Tiển phá vỡ Phi Thăng cảnh của Tuân Uyên[?], hắn đến Nam Bà Sa châu tương đối yên ổn trong cuộc chiến, nói muốn đánh rơi mặt trăng trên vai Trần Thuần An, đồng thời tiện đường gặp Lục Chi.
+Sau khi Tiêu Tiêu phá vỡ Phi Thăng cảnh của Tuân Uyên[?], hắn đến Nam Bà Sa châu tương đối yên ổn trong cuộc chiến, nói muốn đánh rơi mặt trăng trên vai Trần Thuần An, đồng thời tiện đường gặp Lục Chi.
 
 Vì vậy kẻ đi guốc gỗ ở Giáp Thân trướng hiến kế, kiếm tiên Thụ Thần phụ trách thực hiện, cuối cùng dùng một phúc địa hạ đẳng chưa đến ngàn vạn dân để giam giữ Tả Hữu.
 

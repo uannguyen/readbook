@@ -326,7 +326,7 @@ Như chuyện của Chu Mễ Lạp, thư chỉ mơ hồ viết một câu: "Họ
 
 Trần Bình An đã đọc đi đọc lại nhiều lần.
 
-Ừm, chữ viết của Bùi Tiễn giờ đã trở nên tinh tế hơn rất nhiều, rõ ràng không phải là bản sao của sách vở.
+Ừm, chữ viết của Bùi Tiền giờ đã trở nên tinh tế hơn rất nhiều, rõ ràng không phải là bản sao của sách vở.
 
 Về phần câu chuyện, "Sư phụ, ta đã dày công luyện tập cái điên kiếm pháp kia, nhưng sư phụ lại không chịu về nhà nhìn ngó chút nào, thật là đáng tiếc," "Ta đã cho cửa hàng bán kiếm tiêu chuẩn bình thường một chút bạc, sư phụ hãy nhanh chóng về nhà nhìn xem, nếu không may bạc trốn đi, ta khó mà ngăn cản được," "Dù ta có bỏ ra hơn mười vị tướng sĩ dưới trướng, song ta vẫn thu nhận hai đại hộ pháp trái phải, trong hẻm Kỵ Long này chẳng ai có thể nhặt đồ rơi trên đường," "Sư phụ cứ hãy yên tâm, vạn phần tâm của người đặt vào ta, quả bí lùn bên kia ở cửa hàng rất ngoan ngoãn, chỉ cần là thùng cơm, kiếm tiền cũng không dễ dàng, ta nhiều khi phải móc tiền riêng ra để lo cho phí nấu ăn, hôm nay ta học được tuyệt thế kiếm thuật, cả đao pháp và quyền pháp, nếu có ai muốn bắt nạt ta, ta nhất định không với bọn họ so đo, nhưng riêng với quả bí lùn, ta nhất định sẽ bảo vệ thật tốt, bởi vì đó là người mà sư phụ nói là kẻ yếu, mà ta đã không còn là như vậy nữa..."
 
@@ -338,13 +338,13 @@ Hắn đứng dậy đi vào hành lang, nhìn ra bức tường cao của việ
 
 Tại hẻm Kỵ Long, Thôi Đông Sơn mệt mỏi trở về từ Long Tuyền quận.
 
-Sau khi ăn tối tại cửa hàng bên kia, trên bàn ăn vẫn chủ yếu là trống không, Thôi Đông Sơn dự định ngồi xuống. Hắn và Bùi Tiễn đã đùa giỡn cả buổi, nhưng cuối cùng chỉ có thể ngồi đối diện Bùi Tiễn. Tiểu thủy quái Chu Mễ Lạp thì ngồi bên cạnh Bùi Tiễn, còn Thạch Nhu thì chỉ ngồi trên ghế dài lưng quay về phía cửa chính. Hơn nữa, nàng cũng không cần ăn uống gì, trước đây là phụng bồi Bùi Tiễn nói chuyện, hôm nay nàng không dám lơ là.
+Sau khi ăn tối tại cửa hàng bên kia, trên bàn ăn vẫn chủ yếu là trống không, Thôi Đông Sơn dự định ngồi xuống. Hắn và Bùi Tiền đã đùa giỡn cả buổi, nhưng cuối cùng chỉ có thể ngồi đối diện Bùi Tiền. Tiểu thủy quái Chu Mễ Lạp thì ngồi bên cạnh Bùi Tiền, còn Thạch Nhu thì chỉ ngồi trên ghế dài lưng quay về phía cửa chính. Hơn nữa, nàng cũng không cần ăn uống gì, trước đây là phụng bồi Bùi Tiền nói chuyện, hôm nay nàng không dám lơ là.
 
 Trong bữa cơm, Thạch Nhu chỉ chăm chăm đếm, gần như chỉ là một vài chiếc đũa, còn lại ba chiếc, ăn như hổ đói, gió cuốn mây bay, đặc biệt là Chu Mễ Lạp, xuống đũa như bay.
 
 Sau đó, Thôi Đông Sơn rời khỏi cửa hàng hẻm Kỵ Long, nói rằng sẽ đến núi Lạc Phách để tìm chút rượu uống.
 
-Bùi Tiễn cũng không quan tâm hắn, trong sân cạnh đó luyện tập một bộ điên kiếm pháp, Chu Mễ Lạp đứng ở bên dùng sức vỗ tay.
+Bùi Tiền cũng không quan tâm hắn, trong sân cạnh đó luyện tập một bộ điên kiếm pháp, Chu Mễ Lạp đứng ở bên dùng sức vỗ tay.
 
 Thôi Đông Sơn không trực tiếp đi về hướng núi Lạc Phách, mà lại xuất hiện ở chân núi bên kia, ngày hôm nay đã có tòa nhà giống như dinh thự. Trong sân bên cạnh, Ngụy Bách, Chu Liễm và gã hán tử râu quai nón đang đánh cờ. Ngụy Bách với Chu Liễm đang chơi cờ, Trịnh Đại Phong thì ngồi bên cạnh ăn hạt dưa, chỉ trích quân cờ.
 
@@ -410,49 +410,49 @@ Thôi Đông Sơn trong màn đêm thăm dò vào núi Lão Từ, mang theo mộ
 
 Sau đó hắn quay trở lại tòa tổ trạch nơi từng dừng lại năm đó, ở đó vài ngày, mỗi ngày không biết chọc cái gì.
 
-Cho dù là Bùi Tiễn, Thôi Đông Sơn cũng không mở cửa.
+Cho dù là Bùi Tiền, Thôi Đông Sơn cũng không mở cửa.
 
-Bùi Tiễn mang theo Chu Mễ Lạp ý định lên phòng vạch ngói, leo lên sau đó phát hiện ra rằng thực ra có một cái sân vườn, chỉ tiếc khi cúi đầu nhìn lại, sương mù mịt mờ, cái gì cũng không thấy.
+Bùi Tiền mang theo Chu Mễ Lạp ý định lên phòng vạch ngói, leo lên sau đó phát hiện ra rằng thực ra có một cái sân vườn, chỉ tiếc khi cúi đầu nhìn lại, sương mù mịt mờ, cái gì cũng không thấy.
 
-Bùi Tiễn đành phải mang theo Chu Mễ Lạp trở về hẻm Kỵ Long.
+Bùi Tiền đành phải mang theo Chu Mễ Lạp trở về hẻm Kỵ Long.
 
-Hôm nay Thôi Đông Sơn hiên ngang bước vào cửa hàng bên kia, vừa lúc gặp phải Bùi Tiễn và Chu Mễ Lạp đang vội vàng chạy xuống bậc thang.
+Hôm nay Thôi Đông Sơn hiên ngang bước vào cửa hàng bên kia, vừa lúc gặp phải Bùi Tiền và Chu Mễ Lạp đang vội vàng chạy xuống bậc thang.
 
-Tới sân nhỏ, Bùi Tiễn một bên luyện tập điên kiếm pháp, vừa nói: "Hôm nay lại có người định bắt nạt quả bí lùn, phải làm sao bây giờ?"
+Tới sân nhỏ, Bùi Tiền một bên luyện tập điên kiếm pháp, vừa nói: "Hôm nay lại có người định bắt nạt quả bí lùn, phải làm sao bây giờ?"
 
 Thôi Đông Sơn cười nói: "Có thể trốn thì cứ trốn, còn có thể làm gì nữa, không nói cũng không được, chẳng lẽ lại đánh bọn hắn một đòn sao?"
 
-Bùi Tiễn dừng lại, tay cầm gậy leo núi, Chu Mễ Lạp tranh thủ thời gian mang ghế đẩu đến, Bùi Tiễn ngồi xuống, Chu Mễ Lạp liền ngồi bên cạnh, hai người nín thở, nhẹ nhàng đùa giỡn.
+Bùi Tiền dừng lại, tay cầm gậy leo núi, Chu Mễ Lạp tranh thủ thời gian mang ghế đẩu đến, Bùi Tiền ngồi xuống, Chu Mễ Lạp liền ngồi bên cạnh, hai người nín thở, nhẹ nhàng đùa giỡn.
 
-Bùi Tiễn thả gậy leo núi, cau mày nói: "Thầy đồ dạy học lạ gì vậy, chỉ dạy từng chữ từng chữ thôi sao? Đọc sách ai chẳng biết..."
+Bùi Tiền thả gậy leo núi, cau mày nói: "Thầy đồ dạy học lạ gì vậy, chỉ dạy từng chữ từng chữ thôi sao? Đọc sách ai chẳng biết..."
 
-Nói đến đây, Bùi Tiễn vừa nhướn cằm lên, "Hữu hộ pháp! Đến phiên ngươi ra tay."
+Nói đến đây, Bùi Tiền vừa nhướn cằm lên, "Hữu hộ pháp! Đến phiên ngươi ra tay."
 
 Chu Mễ Lạp tâm ý tương thông, tiếp lời Đại sư tỷ: "Có thể dùng được!"
 
 Thôi Đông Sơn cười nói: "Gặp người khắp nơi không vừa mắt, tự nhiên là chính mình làm việc không như ý, làm gì cũng không vừa lòng, tự nhiên gặp người khắp nơi không vừa mắt."
 
-Bùi Tiễn giận dữ, "Nói ta sao?"
+Bùi Tiền giận dữ, "Nói ta sao?"
 
 Thôi Đông Sơn ôm đầu, ngả người ra sau, chân nâng lên, nhẹ nhàng bắt đầu đung đưa, cũng không ngã xuống, "Sao lại có thể là nói ngươi, ta chỉ đang giải thích tại sao trước đây các ngươi phải né tránh những người này, ngàn vạn lần đừng lại gần bọn họ, như quỷ nước, sẽ kéo người xuống nước đó."
 
 Ở phía đó, Thôi Đông Sơn nhảy dây, giơ một tay lên, giả bộ cầm quạt, nhẹ nhàng lắc lư cổ tay.
 
-Bùi Tiễn hỏi: "Thích quạt, làm gì vậy đưa cho ta sư phụ?"
+Bùi Tiền hỏi: "Thích quạt, làm gì vậy đưa cho ta sư phụ?"
 
 Thôi Đông Sơn động tác liên tục, "Ta có một đống quạt, nhưng thích nhất cái thanh đó, chỉ định tặng cho tiên sinh mà thôi."
 
-Bùi Tiễn nhỏ giọng hỏi: "Ngươi đang làm gì trong căn nhà đó? Chẳng lẽ là trộm đồ à?"
+Bùi Tiền nhỏ giọng hỏi: "Ngươi đang làm gì trong căn nhà đó? Chẳng lẽ là trộm đồ à?"
 
 Thôi Đông Sơn nhắm mắt ngủ.
 
-Bùi Tiễn làm thủ hiệu, mang theo Chu Mễ Lạp một trái một phải, rón rén đi vào, nằm ngang ngồi bên cạnh Thôi Đông Sơn.
+Bùi Tiền làm thủ hiệu, mang theo Chu Mễ Lạp một trái một phải, rón rén đi vào, nằm ngang ngồi bên cạnh Thôi Đông Sơn.
 
 Chu Mễ Lạp giơ một bàn tay che miệng, "Đại sư tỷ, thật sự ngủ à."
 
-Bùi Tiễn liếc mắt, nghĩ một chút, vung tay lên, ý bảo cùng nàng về phòng sao chép sách.
+Bùi Tiền liếc mắt, nghĩ một chút, vung tay lên, ý bảo cùng nàng về phòng sao chép sách.
 
-Sau đó, Thôi Đông Sơn lặng yên ra khỏi hẻm Kỵ Long, đi về Long Tuyền quận, nhưng Bùi Tiễn lại cảm thấy kỳ quái, Long Vĩ khê Trần thị mở trường tư ở Long Tuyền quận, từ trước tới nay chỉ ru rú trong nhà thầy đồ, giờ bỗng nhiên lại bắt đầu ra ngoài thăm viếng mọi người trong nhà, ngõ phố lớn nhỏ, nhà nhà đều không để sót, như thể nàng ở cửa hàng hẻm Kỵ Long đã đến vị thầy đồ, nói chuyện cả buổi với Thạch Nhu, cuối cùng còn ăn bữa cơm đó nữa, không chỉ vậy, trường tư vốn chỉ truyền thụ đạo đức học vấn, giảng giải sách thánh nhân của tiên sinh dạy học, bây giờ còn có thể giúp đỡ việc vặt, lên núi đốn củi, mang theo học sinh đi du sơn ngoạn thủy. Có vẻ như phu tử đang ủng hộ những hành vi này đến nỗi có phần thô lỗ, nhưng thực tế chỉ oán thán vài câu mà thôi.
+Sau đó, Thôi Đông Sơn lặng yên ra khỏi hẻm Kỵ Long, đi về Long Tuyền quận, nhưng Bùi Tiền lại cảm thấy kỳ quái, Long Vĩ khê Trần thị mở trường tư ở Long Tuyền quận, từ trước tới nay chỉ ru rú trong nhà thầy đồ, giờ bỗng nhiên lại bắt đầu ra ngoài thăm viếng mọi người trong nhà, ngõ phố lớn nhỏ, nhà nhà đều không để sót, như thể nàng ở cửa hàng hẻm Kỵ Long đã đến vị thầy đồ, nói chuyện cả buổi với Thạch Nhu, cuối cùng còn ăn bữa cơm đó nữa, không chỉ vậy, trường tư vốn chỉ truyền thụ đạo đức học vấn, giảng giải sách thánh nhân của tiên sinh dạy học, bây giờ còn có thể giúp đỡ việc vặt, lên núi đốn củi, mang theo học sinh đi du sơn ngoạn thủy. Có vẻ như phu tử đang ủng hộ những hành vi này đến nỗi có phần thô lỗ, nhưng thực tế chỉ oán thán vài câu mà thôi.
 
 Không lâu sau, trường tư này lặng lẽ mất đi vài vị phu tử, lại đón thêm mấy vị tiên sinh mới.
 

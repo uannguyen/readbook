@@ -114,7 +114,7 @@ Khi ấy, “Lục Pháp Ngôn”, âm thần hợp đạo của Chu Mật, từ
 
 Như vậy đủ thấy Tú Hổ thật sự chẳng coi tính mạng tiểu sư đệ ra gì. Chỉ cần một khâu sai lệch, Trần Bình An đã không còn là Trần Bình An. Hay ván hỏi lòng ở “Trần bằng án” và “Quang trúc hồ” trong cuốn du ký [?] cũng là một cách hộ đạo khó tưởng tượng của Thôi Sàm? Hắn sớm đẩy một thiếu niên vào cảnh lòng người hiểm trở, bất cứ lúc nào cũng có thể khiến bản ngã và đạo tâm sụp đổ?
 
-Pháp bào trên người Tiêu Ngọc do khí vận ba châu luyện thành [?]. Tả Hữu xuất kiếm chém xuống, chẳng khác nào chém lên người tiên sinh, vậy mà vẫn không chút do dự. Tề Tĩnh Xuân lại dùng cảnh giới thứ mười bốn theo cách này. Còn có Ẩn Quan trẻ tuổi của Kiếm Khí Trường Thành và Tú Hổ Thôi Sàm ở Bảo Bình Châu. Đệ tử đích truyền của Văn Thánh nhất mạch, chẳng cần nói tới tu vi cảnh giới, chỉ riêng tâm tính và đầu óc cũng đã đáng sợ đến thế.
+Pháp bào trên người Tiêu Tiêu do khí vận ba châu luyện thành [?]. Tả Hữu xuất kiếm chém xuống, chẳng khác nào chém lên người tiên sinh, vậy mà vẫn không chút do dự. Tề Tĩnh Xuân lại dùng cảnh giới thứ mười bốn theo cách này. Còn có Ẩn Quan trẻ tuổi của Kiếm Khí Trường Thành và Tú Hổ Thôi Sàm ở Bảo Bình Châu. Đệ tử đích truyền của Văn Thánh nhất mạch, chẳng cần nói tới tu vi cảnh giới, chỉ riêng tâm tính và đầu óc cũng đã đáng sợ đến thế.
 
 Chu Mật thầm bội phục, thôi thử ba tâm tướng vô ích kia. Hắn chắp tay sau lưng:
 
@@ -138,7 +138,7 @@ Hắn tiếp lời:
 
 - Mười người thuộc thời viễn cổ, trong đó Trần Thanh Đô, Quan Chiếu và Long Quân sống lâu nhất, ta may mắn từng thấy cả ba xuất kiếm. Mười kiếm khách đời sau chẳng phân cao thấp, ai cũng có phần thuần túy và phong lưu. Có Dư Đấu ở Bạch Ngọc Kinh, Triệu Huyền Tố của Long Hổ sơn dám đến thiên ngoại và dám chết, đại thiên sư đương thời Triệu Thiên Lại dám tới Đồng Diệp Châu [?], Tôn Hoài Trung của Đại Huyền Đô sẵn lòng cho người mượn kiếm, Đổng Tam Canh trẻ tuổi từng một mình du lịch Man Hoang, suýt phân sinh tử với lão mù, hào hiệp Đại Ly Lưu Xoa [?], A Lương, kẻ chẳng giống người đọc sách của nhất mạch Á Thánh, cùng người xuất thân từ Văn Thánh nhất mạch các ngươi [?].
 
-- Ngoài ra, Tiêu Sưởng tự do, chẳng thiện chẳng ác [?]; Trữ Diêu có hy vọng phi thăng; Lưu Tài của tương lai và Trần Bình An mà ngươi gửi gắm kỳ vọng đều có thể xem là người dự khuyết.
+- Ngoài ra, Tiêu Tiêu tự do, chẳng thiện chẳng ác [?]; Trữ Diêu có hy vọng phi thăng; Lưu Tài của tương lai và Trần Bình An mà ngươi gửi gắm kỳ vọng đều có thể xem là người dự khuyết.
 
 Tề Tĩnh Xuân hiếm khi chịu nghe Chu Mật nói lâu đến thế, nhưng vẫn chẳng ngừng lật sách. Chu Mật nhìn lên Giả Sinh trẻ tuổi ở tầng cao nhất. Trước mặt người ấy có một lư hương đặt trên sách, mà sách lại đặt trên tấm bồ đoàn cỏ.
 

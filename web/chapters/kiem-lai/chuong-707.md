@@ -178,7 +178,7 @@ Nhưng tuyệt đối không có trận đại chiến nào giống lần này, 
 
 Dường như không ai có thể một tay định đoạt. Đại yêu thi triển đủ loại thần thông, kiếm tiên xuất kiếm sắc bén, nhưng chẳng ai giải quyết được tất cả trong một lần. Sống chết, thắng thua, cuối cùng đều bị chiến trường nuốt mất.
 
-Trận giao tranh lớn nhất, kinh tâm động phách nhất, là lần đại yêu Trọng Quang dời Ngũ Nhạc tới chiến trường, chỉ để lại một ngọn núi [?]. Ba vị kiếm tiên, trong đó có Lý Thối Mật, lần lượt liều chết phá cục. Tả Hữu tiếp đó tham chiến, những đại yêu ẩn nấp các phía hiện thân vây giết, lão kiếm tiên Đổng Tam Canh rời đầu tường tiếp viện Tả Hữu. Cuối cùng, trận ấy kết thúc bằng việc Tả Hữu bị Ẩn Quan Tiêu Dực đánh lén một quyền, trọng thương.
+Trận giao tranh lớn nhất, kinh tâm động phách nhất, là lần đại yêu Trọng Quang dời Ngũ Nhạc tới chiến trường, chỉ để lại một ngọn núi [?]. Ba vị kiếm tiên, trong đó có Lý Thối Mật, lần lượt liều chết phá cục. Tả Hữu tiếp đó tham chiến, những đại yêu ẩn nấp các phía hiện thân vây giết, lão kiếm tiên Đổng Tam Canh rời đầu tường tiếp viện Tả Hữu. Cuối cùng, trận ấy kết thúc bằng việc Tả Hữu bị Ẩn Quan Tiêu Tiêu đánh lén một quyền, trọng thương.
 
 Sáu mươi quân trướng của thiên hạ Man Hoang không ngừng bổ sung binh lực, từng đợt công thành nối tiếp kín kẽ, không để lộ chút sơ hở. Rõ ràng, thiên hạ Man Hoang không định cho Kiếm Khí Trường Thành cơ hội nghỉ ngơi, càng không muốn để kiếm tiên năm cảnh giới cao có lấy một hơi thở.
 

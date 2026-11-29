@@ -26,7 +26,7 @@ Quả là thi hài thần linh viễn cổ, có chỗ khác thường.
 
 Rõ ràng lão điếc coi trọng thiếu niên kia nhất, bỏ vốn vào đó cũng nhiều nhất. Dĩ nhiên chưa thể loại trừ chuyện lão cố tình đánh lạc hướng. Có điều, Yêu tộc cuối cùng chỉ có ba người được sống sót, lão còn che mắt được đến đâu?
 
-Trần Bình An đã xem kỹ mật thư lưu ở hành cung tránh nóng. Cả ba người lão điếc chọn đều có nhiều chỗ khó hiểu. Hắn có thể chắc rằng Ẩn Quan tiền nhiệm Tiêu Tiển từng thỏa thuận gì đó với lão, cho nên nhất mạch Ẩn Quan mới giúp giấu đi một số tin tức mấu chốt.
+Trần Bình An đã xem kỹ mật thư lưu ở hành cung tránh nóng. Cả ba người lão điếc chọn đều có nhiều chỗ khó hiểu. Hắn có thể chắc rằng Ẩn Quan tiền nhiệm Tiêu Tiêu từng thỏa thuận gì đó với lão, cho nên nhất mạch Ẩn Quan mới giúp giấu đi một số tin tức mấu chốt.
 
 Chuyện cũ đã phủ bụi bao năm, Trần Bình An chẳng định lật sổ tính lại. Có muốn lật cũng chưa chắc làm được. Lão điếc đứng bên cạnh là một tu sĩ Phi Thăng cảnh. Chọc giận lão, lão cứ theo đúng lời hẹn với lão đại kiếm tiên là đủ. Nói cho cùng, lão chịu nể mặt hắn hết lần này đến lần khác cũng là vì lão đại kiếm tiên. Một kiếm tiên như hắn cầm tấm ngọc bài Ẩn Quan trong tay, chưa hẳn đã là chuyện tốt [?].
 
@@ -214,7 +214,7 @@ Trần Bình An im lặng.
 
 Đồng tử tóc trắng xuất hiện trên vai vị thần, cười nhạo: “Lão điếc, ngươi khéo khen người quá, thế nào cũng bị người ta chém làm tám khúc rồi băm thành thịt vụn.”
 
-Nó lại cười khẩy với Trần Bình An: “Đầu óc ngươi cũng chẳng sáng sủa gì. Lão điếc cố tình chọn mấy giọt có linh khí mỏng, đã đoán trước ngươi thế nào cũng mở miệng xin chia. Trên biển mây, giọt nước vẫn hiện ra không ngừng, mấy giọt dồi dào nhất đã bị lão cố tình bỏ qua hết lần này đến lần khác. Ngốc thế mà cũng làm được Ẩn Quan, thua Tiêu Tiển cả vạn dặm. Thảo nào Kiếm Khí Trường Thành chẳng giữ nổi.”
+Nó lại cười khẩy với Trần Bình An: “Đầu óc ngươi cũng chẳng sáng sủa gì. Lão điếc cố tình chọn mấy giọt có linh khí mỏng, đã đoán trước ngươi thế nào cũng mở miệng xin chia. Trên biển mây, giọt nước vẫn hiện ra không ngừng, mấy giọt dồi dào nhất đã bị lão cố tình bỏ qua hết lần này đến lần khác. Ngốc thế mà cũng làm được Ẩn Quan, thua Tiêu Tiêu cả vạn dặm. Thảo nào Kiếm Khí Trường Thành chẳng giữ nổi.”
 
 Trần Bình An làm như không nghe. Lão điếc lại càng thờ ơ, chẳng buồn giải thích. Dù sao, hễ con Hóa Ngoại Thiên Ma kia tìm được kẽ hở, định động vào tâm phách vị Ẩn Quan trẻ tuổi, lão sẽ chẳng đứng nhìn.
 

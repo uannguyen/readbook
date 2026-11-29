@@ -620,7 +620,7 @@ Thứ hai, Ninh Diêu phá cảnh quá nhanh. Dù Tề Đình Tế có dã tâm 
 
 Nhưng Trần Tập không cảm thấy suy nghĩ mà sau này chứng minh là lo thừa ấy không cần thiết. Hoàn toàn ngược lại, đó là điều cần thiết nhất.
 
-Dù sao năm đó Tề Đình Tế suýt trở thành Tiêu Tiển thứ hai. Một người như vậy, nếu nói chưa từng nghĩ làm đệ nhất thiên hạ mới, chiếm khí vận đại đạo, cuối cùng nhờ đó chen thân cảnh giới thứ mười bốn, không ai tin.
+Dù sao năm đó Tề Đình Tế suýt trở thành Tiêu Tiêu thứ hai. Một người như vậy, nếu nói chưa từng nghĩ làm đệ nhất thiên hạ mới, chiếm khí vận đại đạo, cuối cùng nhờ đó chen thân cảnh giới thứ mười bốn, không ai tin.
 
 Ẩn Quan trẻ tuổi là người đầu tiên không tin, Trần Tập hắn là người thứ hai.
 
@@ -728,7 +728,7 @@ Hắn rất bất đắc dĩ. Con mẹ nó, nếu lão tử có gương mặt nh
 
 Chỉ là từ khi nào bản thân ngay cả Trần Bình An cũng không bằng?
 
-Trịnh Đại Phong xoa cằm. So với vị sơn chủ kia, mình vẫn dư sức nhỉ? Chỉ nói Sầm Uyên Cơ, mỗi lần đi qua sơn môn núi Lạc Phách còn thẹn thùng nói chuyện với hắn. Nhưng nàng thấy sơn chủ trẻ tuổi lại không nói, càng không dám nhìn.
+Trịnh Đại Phong xoa cằm. So với vị sơn chủ kia, mình vẫn dư sức nhỉ? Chỉ nói Sầm Uyên Ky, mỗi lần đi qua sơn môn núi Lạc Phách còn thẹn thùng nói chuyện với hắn. Nhưng nàng thấy sơn chủ trẻ tuổi lại không nói, càng không dám nhìn.
 
 Phùng Khang Nhạc và Đào Bản ngồi một bên, mỗi người ăn một bát mì Dương Xuân. Phùng Khang Nhạc tò mò hỏi:
 

@@ -44,7 +44,7 @@ Thật chẳng dễ dàng.
 
 Từng nhận thức ấy phải được cân nhắc cho rõ, gỡ ra đường nét của học vấn bên trong, cuối cùng mới thật sự trở thành đạo lý thuộc về Trần Bình An.
 
-Hắn lại ngồi bên khe nước, nhìn về phương nam. Không biết nghĩ tới điều gì, hắn mỉm cười, đưa tay làm động tác gõ đầu. Chẳng biết bây giờ Bùi Tiễn đọc sách ở tư thục ra sao rồi.
+Hắn lại ngồi bên khe nước, nhìn về phương nam. Không biết nghĩ tới điều gì, hắn mỉm cười, đưa tay làm động tác gõ đầu. Chẳng biết bây giờ Bùi Tiền đọc sách ở tư thục ra sao rồi.
 
 Một chiếc đò của Phi Ma tông, từ bãi Hài Cốt vượt biển tới, chậm rãi ghé bến núi Ngưu Giác ở quận Long Tuyền.
 
@@ -238,15 +238,15 @@ Còn có núi Lạc Phách cùng núi Chân Châu.
 
 Về sau lại mua Hôi Mông Sơn, một vùng núi rộng lớn gần Lạc Phách. Bao Phục Trai rời núi Ngưu Giác, nơi ấy cũng được mua lại, cùng núi Chu Sa, Ngao Ngư bối, đỉnh Úy Hà và Bái Kiếm Đài trong dãy núi phía tây. Sáu nơi này giờ đều thuộc nhà mình.[?] Ngoại trừ Tú Tú tỷ tỷ, ở quận Long Tuyền chẳng ai có nhiều đỉnh núi quý như lão gia.
 
-Trịnh Đại Phong nghĩ rồi nói: “Hắn không chịu nổi khi thấy Bùi Tiễn luyện quyền đấy. Đem ra so, lại thấy mình chẳng làm nên chuyện gì, trong lòng khó chịu, nên quyết định mắt không thấy tai không nghe, ra ngoài trốn cho nhẹ.”
+Trịnh Đại Phong nghĩ rồi nói: “Hắn không chịu nổi khi thấy Bùi Tiền luyện quyền đấy. Đem ra so, lại thấy mình chẳng làm nên chuyện gì, trong lòng khó chịu, nên quyết định mắt không thấy tai không nghe, ra ngoài trốn cho nhẹ.”
 
 Sắc mặt Trần Như Sơ buồn hẳn.
 
-Bùi Tiễn luyện quyền khổ lắm.
+Bùi Tiền luyện quyền khổ lắm.
 
 So với lão gia năm xưa, cũng chẳng kém chút nào.[?]
 
-Mỗi lần chuẩn bị nước thuốc xong, đợi Bùi Tiễn rời tầng hai lầu trúc, nàng đều phải xách thùng nước lên lau vết máu.
+Mỗi lần chuẩn bị nước thuốc xong, đợi Bùi Tiền rời tầng hai lầu trúc, nàng đều phải xách thùng nước lên lau vết máu.
 
 Trên sàn, trên tường, chỗ nào cũng có.
 
@@ -316,7 +316,7 @@ Tùy Cảnh Trừng nhẹ nhõm hẳn.
 
 Nhưng nàng vẫn muốn ở lại núi Lạc Phách và quận Long Tuyền một thời gian.
 
-Lý do có rất nhiều. Chẳng hạn gặp Bùi Tiễn, đại đệ tử khai sơn của tiền bối; dạo cửa hàng tiên gia ở bến núi Ngưu Giác; hoặc tới núi Phi Vân thăm Ngụy sơn thần. Nơi này vốn là động thiên Ly Châu, một trong ba mươi sáu tiểu động thiên, sao không thong thả thưởng ngoạn? Thậm chí nàng có thể lên phía bắc thăm kinh thành Đại Ly trước, rồi quay lại bến Ngưu Giác, ở đây nghỉ thêm ít lâu.
+Lý do có rất nhiều. Chẳng hạn gặp Bùi Tiền, đại đệ tử khai sơn của tiền bối; dạo cửa hàng tiên gia ở bến núi Ngưu Giác; hoặc tới núi Phi Vân thăm Ngụy sơn thần. Nơi này vốn là động thiên Ly Châu, một trong ba mươi sáu tiểu động thiên, sao không thong thả thưởng ngoạn? Thậm chí nàng có thể lên phía bắc thăm kinh thành Đại Ly trước, rồi quay lại bến Ngưu Giác, ở đây nghỉ thêm ít lâu.
 
 Sau đó, một tiểu nha đầu mặt mày xinh xắn như ngọc tạc dẫn Tùy Cảnh Trừng tới chỗ ở.
 
@@ -438,21 +438,21 @@ Chu Liễm đứng dậy mở cửa.
 
 Bên ngoài, một bàn tay nhỏ đang gõ nhè nhẹ, dường như không muốn đánh thức Kỵ Long Hữu hộ pháp.[?]
 
-Cửa vừa mở, Bùi Tiễn đã lảo đảo bước vào, giọng run run: “Lão đầu bếp, ta không ngủ được. Nói chuyện với ngươi một lát được không?”
+Cửa vừa mở, Bùi Tiền đã lảo đảo bước vào, giọng run run: “Lão đầu bếp, ta không ngủ được. Nói chuyện với ngươi một lát được không?”
 
 Chu Liễm đóng cửa, cười: “Có gì mà không được.”
 
-Bùi Tiễn ngồi xuống ghế, cười rạng rỡ như hoa.
+Bùi Tiền ngồi xuống ghế, cười rạng rỡ như hoa.
 
 Đêm nay chẳng phải nàng không buồn ngủ, mà đau đến không sao ngủ nổi. Nàng chỉ hận không tự tát mình một cái. Trước kia còn nói chăn đệm mới là cửa ải sinh tử, bây giờ thì sao? Chỉ mặc quần áo trên người thôi cũng đã là giày vò.
 
 Chu Liễm hỏi: “Có đói không? Ăn chút gì nhé, ta làm nhanh lắm.”
 
-Bùi Tiễn lắc đầu, yếu ớt đáp: “Chẳng muốn ăn.”
+Bùi Tiền lắc đầu, yếu ớt đáp: “Chẳng muốn ăn.”
 
 “Có tâm sự à?”
 
-Bùi Tiễn gật đầu mà không chịu nói.
+Bùi Tiền gật đầu mà không chịu nói.
 
 Chu Liễm hỏi: “Nợ ngày một nhiều nên phiền lòng?”
 
@@ -460,39 +460,39 @@ Nàng gật đầu, ủ rũ: “Lão đầu bảo còn mấy ngày nữa ta mớ
 
 Chu Liễm chỉ lắng nghe, không xen lời.
 
-Bùi Tiễn ngẩng đầu, nhìn vầng trăng như mâm ngọc trên trời: “Hồi ở ngõ Kỵ Long, ta từng mong có ngày sư phụ vèo một cái đã về tới nhà. Bây giờ ta vừa muốn người về, lại vừa sợ. Sư phụ biết bao ngày qua ta chẳng chép sách, nổi giận đuổi ta khỏi sư môn, vậy phải làm sao?”
+Bùi Tiền ngẩng đầu, nhìn vầng trăng như mâm ngọc trên trời: “Hồi ở ngõ Kỵ Long, ta từng mong có ngày sư phụ vèo một cái đã về tới nhà. Bây giờ ta vừa muốn người về, lại vừa sợ. Sư phụ biết bao ngày qua ta chẳng chép sách, nổi giận đuổi ta khỏi sư môn, vậy phải làm sao?”
 
 Tiểu nha đầu nhíu mày, mím môi, khóe mắt ngấn lệ, tủi thân nói: “Người đâu phải chưa từng làm vậy. Vừa ra khỏi Ngẫu Hoa phúc địa, tới vương triều Đại Tuyền ở Đồng Diệp châu, có lần người chẳng ngó ngàng tới ta. Không lo cho ta, chẳng thèm để ý ta nữa. Khi ấy ta chưa hiểu chuyện, nhưng người vẫn có thể đổi ý mà nhận ta lại. Bây giờ ta đã hiểu rồi, nếu người lại bỏ ta, vậy là thật sự không cần ta nữa.”[?]
 
 Chu Liễm khẽ hỏi: “Có phải sợ vậy nên ngươi cứ mãi không dám lớn lên?”
 
-Bùi Tiễn khó nhọc giơ tay lau mặt: “Sao không sợ được? Lớn lên có gì tốt đâu.”
+Bùi Tiền khó nhọc giơ tay lau mặt: “Sao không sợ được? Lớn lên có gì tốt đâu.”
 
 Chuyện chép sách, thật ra Chu Liễm từng giải thích, nàng hẳn cũng nghe lọt tai.
 
-Cho nên nguyên do thật sự, Bùi Tiễn chẳng nói ra, chỉ giấu tận đáy lòng.
+Cho nên nguyên do thật sự, Bùi Tiền chẳng nói ra, chỉ giấu tận đáy lòng.
 
 Chu Liễm đoán được, nhưng không vạch trần.
 
 Năm xưa Trần Bình An từng nói với nàng, người hắn thật sự muốn đưa khỏi Ngẫu Hoa phúc địa là Tào Tình Lãng.
 
-Bấy giờ, đối với tính tình cực đoan của Bùi Tiễn, hắn chẳng hề che giấu sự yêu ghét.
+Bấy giờ, đối với tính tình cực đoan của Bùi Tiền, hắn chẳng hề che giấu sự yêu ghét.
 
 Trong mắt Chu Liễm, cái gọi là “lớn lên” chẳng qua là bắt đầu biết tính toán lợi hại.
 
-Bùi Tiễn đang mắc kẹt ở một chỗ rất khó xử.
+Bùi Tiền đang mắc kẹt ở một chỗ rất khó xử.
 
 Nàng không phải không hiểu những tính toán ấy. Trái lại, từ nhỏ làm cô nhi, chịu bao khốn khó, nàng rất giỏi nhìn sắc mặt và cân nhắc được mất.
 
 Nhưng theo Trần Bình An rồi, nàng lại nhận ra, chính những việc mình giỏi nhất ấy khiến nàng cách hắn ngày một xa.
 
-Cho nên nàng cứ sợ lớn lên, lặng lẽ bắt chước Trần Bình An, muốn trở thành một Bùi Tiễn được hắn công nhận.
+Cho nên nàng cứ sợ lớn lên, lặng lẽ bắt chước Trần Bình An, muốn trở thành một Bùi Tiền được hắn công nhận.
 
 Thật ra chuyện ấy chẳng xấu.
 
 Bởi Trần Bình An đủ kiên nhẫn đợi nàng chậm rãi trưởng thành, rồi ở mỗi giai đoạn lại dạy nàng những quy củ, lễ nghi cùng cách đối nhân xử thế khác nhau.
 
-Nhưng chẳng ai ngờ Ngẫu Hoa phúc địa chia làm bốn, Chu Liễm và Bùi Tiễn vừa bước vào đã gặp một cảnh như vậy.
+Nhưng chẳng ai ngờ Ngẫu Hoa phúc địa chia làm bốn, Chu Liễm và Bùi Tiền vừa bước vào đã gặp một cảnh như vậy.
 
 Nếu nàng chỉ thấy một thiếu niên thanh y ở Ngẫu Hoa phúc địa dường như lớn lên sau một đêm, có lẽ vẫn dễ chấp nhận hơn.
 
@@ -500,7 +500,7 @@ Mấu chốt là, ngay lúc đầu đứng ở đầu ngõ, nàng đã thấy Tr
 
 Đến Hạo Nhiên thiên hạ, trong bức tẩu mã đồ ở chỗ Thôi Đông Sơn, nàng lại thấy một cảnh rất giống: thiếu niên giày cỏ cùng vị tiên sinh hắn kính trọng sóng vai đi dưới màn mưa.
 
-Bởi vậy Bùi Tiễn mới nói, thua ai cũng được, riêng Tào Tình Lãng thì tuyệt đối không.
+Bởi vậy Bùi Tiền mới nói, thua ai cũng được, riêng Tào Tình Lãng thì tuyệt đối không.
 
 Nàng sợ Tào Tình Lãng đã lớn lên, lại tài giỏi xuất chúng, sẽ lấy mất tất cả những gì đáng lẽ thuộc về mình.
 
@@ -512,7 +512,7 @@ Hai bàn tay trắng.
 
 Khoảnh khắc gặp lại Tào Tình Lãng trong Ngẫu Hoa phúc địa.
 
-Bùi Tiễn như rơi xuống hầm băng, tay chân lạnh buốt, trong lòng lại đầy sát cơ!
+Bùi Tiền như rơi xuống hầm băng, tay chân lạnh buốt, trong lòng lại đầy sát cơ!
 
 Nhưng tìm cơ hội giết Tào Tình Lãng thì đồng nghĩa mất sư phụ. Hoặc nàng phải tự lớn lên, vượt qua Tào Tình Lãng, để được đứng bên Trần Bình An giữa cơn mưa như trút, rồi vẫn có thể trở lại núi Lạc Phách như trước.[?]
 
@@ -520,17 +520,17 @@ Nàng chọn cách thứ hai.
 
 Chu Liễm cân nhắc lời lẽ, dè dặt hỏi: “Nếu sư phụ về núi Lạc Phách, gặp Tào Tình Lãng rồi rất thích hắn, ngươi sẽ buồn lắm sao?”
 
-Bùi Tiễn nghĩ một lát: “Chỉ cần sư phụ thích ta nhất thì ta vẫn rất vui. Nếu người thích ta với Tào Tình Lãng như nhau, ta sẽ hơi không vui. Còn nếu người thích hắn hơn ta thì... buồn lắm.”
+Bùi Tiền nghĩ một lát: “Chỉ cần sư phụ thích ta nhất thì ta vẫn rất vui. Nếu người thích ta với Tào Tình Lãng như nhau, ta sẽ hơi không vui. Còn nếu người thích hắn hơn ta thì... buồn lắm.”
 
 Chu Liễm mỉm cười: “Vậy cứ yên tâm. Ba tình huống, một, hai, ba, ta không dám nói nhiều, nhưng ít nhất ngươi giữ chắc được thứ hai, tranh lấy thứ nhất.”
 
-Bùi Tiễn đảo mắt: “Ngươi có phải sư phụ ta đâu, nói gì cũng nên nghĩ kỹ chút.”
+Bùi Tiền đảo mắt: “Ngươi có phải sư phụ ta đâu, nói gì cũng nên nghĩ kỹ chút.”
 
 Miệng nói vậy, trong lòng nàng vẫn vui hơn một ít.
 
 Chu Liễm thu nụ cười: “Tin hay không tùy ngươi. Có điều luyện quyền lâu vậy rồi, nợ chồng nợ mà chưa phá tam cảnh, thế cũng hơi không ổn.”
 
-Bùi Tiễn thở dài, mặt mày ủ dột: “Còn phải nói. Lão đầu cũng chê tư chất ta kém, ngay sư phụ ta cũng chẳng bằng. Nói thế chẳng phải thừa sao, ta làm sao so được với sư phụ? Buồn chết mất!”
+Bùi Tiền thở dài, mặt mày ủ dột: “Còn phải nói. Lão đầu cũng chê tư chất ta kém, ngay sư phụ ta cũng chẳng bằng. Nói thế chẳng phải thừa sao, ta làm sao so được với sư phụ? Buồn chết mất!”
 
 Chu Liễm cảm khái.
 
@@ -548,7 +548,7 @@ Nhưng ở trong tay vị kia, có thể như vậy sao?[?]
 
 Trong tay hắn, căn cơ dường như chẳng có chắc nhất, chỉ có ngày một chắc hơn.
 
-Bùi Tiễn chợt ngẩng đầu: “Lão đầu bếp, ngươi mấy cảnh rồi?”
+Bùi Tiền chợt ngẩng đầu: “Lão đầu bếp, ngươi mấy cảnh rồi?”
 
 Chu Liễm cười: “Bát cảnh, Viễn Du cảnh.”
 
@@ -558,21 +558,21 @@ Nụ cười Chu Liễm hơi cứng lại: “Hình như đúng vậy...”
 
 Rồi hắn nghi hoặc: “Ngươi không biết sư phụ mình mấy cảnh sao?”
 
-Bùi Tiễn nhìn hắn như nhìn kẻ ngốc: “Sư phụ ta giờ ở lục cảnh.”
+Bùi Tiền nhìn hắn như nhìn kẻ ngốc: “Sư phụ ta giờ ở lục cảnh.”
 
 Chu Liễm càng khó hiểu: “Thiếu gia chẳng phải thấp hơn ta hai cảnh sao? Sao ngươi lại không sợ không đuổi kịp cảnh giới của sư phụ?”[?]
 
-Mặt Bùi Tiễn ngơ ngác, như đang hỏi sao hắn ngốc thế. Nàng lắc đầu: “Lão đầu bếp, đêm hôm khuya khoắt ngươi nói mớ à? Cảnh giới sư phụ ta đâu thể tính kiểu ấy.”
+Mặt Bùi Tiền ngơ ngác, như đang hỏi sao hắn ngốc thế. Nàng lắc đầu: “Lão đầu bếp, đêm hôm khuya khoắt ngươi nói mớ à? Cảnh giới sư phụ ta đâu thể tính kiểu ấy.”
 
 Chu Liễm thật lòng khâm phục.
 
-Bùi Tiễn vui vẻ nhón chân đứng dậy, nhẹ nhàng nhảy lên đầu tường, lặng lẽ lướt tới nóc nhà, rồi bước ra mái hiên, nhìn về phương bắc.
+Bùi Tiền vui vẻ nhón chân đứng dậy, nhẹ nhàng nhảy lên đầu tường, lặng lẽ lướt tới nóc nhà, rồi bước ra mái hiên, nhìn về phương bắc.
 
 Có lẽ chính nàng còn chưa biết thế nào là ra quyền, cất bước đều khiến người ta kinh hãi.[?]
 
 Xem chừng chẳng bao lâu nữa nàng không cần dán lá bùa lên trán.
 
-Chu Liễm bỗng nhớ một chuyện, sắc mặt đổi hẳn. Nghĩ một lúc, hắn nghiêm túc hỏi: “Bùi Tiễn, hai lần trước ngươi cứ nấc mãi không thôi, lão tiền bối nói gì với ngươi?”
+Chu Liễm bỗng nhớ một chuyện, sắc mặt đổi hẳn. Nghĩ một lúc, hắn nghiêm túc hỏi: “Bùi Tiền, hai lần trước ngươi cứ nấc mãi không thôi, lão tiền bối nói gì với ngươi?”
 
 Nàng chỉ nhìn phương bắc, giọng đầy chán ghét: “Bảo ta thiếu đòn.”
 
@@ -582,13 +582,13 @@ Chu Liễm vỗ trán.
 
 Hắn thật sự hối hận vì để nàng học võ sớm quá.
 
-Có thể đoán được, đợi Trần Bình An về núi, phát hiện chỗ khác thường của Bùi Tiễn, hắn, Trịnh Đại Phong cùng Ngụy Bách chẳng ai tránh nổi cơn giận ấy.
+Có thể đoán được, đợi Trần Bình An về núi, phát hiện chỗ khác thường của Bùi Tiền, hắn, Trịnh Đại Phong cùng Ngụy Bách chẳng ai tránh nổi cơn giận ấy.
 
-Trong mắt người ngoài, núi Lạc Phách có bao kỳ nhân dị sĩ. Nhưng trong mắt người nhà, có lẽ Bùi Tiễn mới kỳ quái nhất.
+Trong mắt người ngoài, núi Lạc Phách có bao kỳ nhân dị sĩ. Nhưng trong mắt người nhà, có lẽ Bùi Tiền mới kỳ quái nhất.
 
 Dĩ nhiên, Trần Bình An còn kỳ quái hơn.
 
-Sư phụ trên đời, ai có một đệ tử như Bùi Tiễn mà chẳng mừng rỡ?
+Sư phụ trên đời, ai có một đệ tử như Bùi Tiền mà chẳng mừng rỡ?
 
 Chỉ Trần Bình An là khác.
 
@@ -598,7 +598,7 @@ Chỉ là hắn rất mong bên cạnh có một người, dẫu chỉ một ng�
 
 Ở nơi ấy mới có trời cao đất rộng, đại đạo xa dài.
 
-Bùi Tiễn cúi đầu nói: “Lão đầu bếp, ta đi đây.”
+Bùi Tiền cúi đầu nói: “Lão đầu bếp, ta đi đây.”
 
 Chu Liễm gật đầu.
 

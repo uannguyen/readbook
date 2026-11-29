@@ -358,7 +358,7 @@ Nhìn vẻ mặt của Chu Liễm, Trần Bình An cảm thấy như bị sét �
 
 Im lặng một lúc.
 
-Trần Bình An hỏi: "Ta nhận ra, Bùi Tiễn cùng hai tiểu gia hỏa kia rất hợp nhau, chỉ có điều ta đã vài năm không ở nhà, có một số chuyện ta đã không thấy, bị bỏ sót, nhưng ngươi lại cảm thấy không thích hợp để nói? Nếu thật sự có, Chu Liễm, có thể nói một chút không?"
+Trần Bình An hỏi: "Ta nhận ra, Bùi Tiền cùng hai tiểu gia hỏa kia rất hợp nhau, chỉ có điều ta đã vài năm không ở nhà, có một số chuyện ta đã không thấy, bị bỏ sót, nhưng ngươi lại cảm thấy không thích hợp để nói? Nếu thật sự có, Chu Liễm, có thể nói một chút không?"
 
 Chu Liễm lắc đầu cười: "Tại thiếu gia bên này, không nói chuyện không thể nói."
 
@@ -602,7 +602,7 @@ Chỉ là những ngày này, dàn xếp, chung quy cũng chỉ là như vậy m
 
 Trần Bình An lo lắng về những chuyện dường như không liên quan đến mình, chính vì tòa Kiếm Khí trường thành này. Ngụy Bách cũng lo lắng, bởi hắn là một chính thần tương lai của châu Bắc Nhạc, không lo xa thì sẽ gặp phải điều không hay ngay gần bên.
 
-Trần Bình An cười nói: "Ta về trước, tuy không phải là núi Lạc Phách, mà là một trấn nhỏ bên kia, ta đi xem Bùi Tiễn, chỉ cần nàng đưa ta đến núi Chân Châu là được."
+Trần Bình An cười nói: "Ta về trước, tuy không phải là núi Lạc Phách, mà là một trấn nhỏ bên kia, ta đi xem Bùi Tiền, chỉ cần nàng đưa ta đến núi Chân Châu là được."
 
 Ngụy Bách gật đầu, nhẹ nhàng phất tay áo, đưa Trần Bình An đến núi Chân Châu.
 
@@ -664,7 +664,7 @@ Nơi an thân, có thể nhỏ. Nhưng nơi an tâm thì cần phải lớn.
 
 Tìm kiếm tự do trong nơi nhỏ bé.
 
-Ngụy Bách hai tay chống trên lan can, nhẹ nhàng ngâm nga một câu từ dân ca mà hắn học được từ Bùi Tiễn, thật là "ăn đậu hũ thối ôi!!!".
+Ngụy Bách hai tay chống trên lan can, nhẹ nhàng ngâm nga một câu từ dân ca mà hắn học được từ Bùi Tiền, thật là "ăn đậu hũ thối ôi!!!".
 
 Đột nhiên, Ngụy Bách cảm thấy thèm ăn hơn cả, không biết Trần Bình An có thể đợi đến lúc mùa đông, khi trong rừng trúc có măng mùa đông, để đào vài khối mang về bên kia không. Nghe Chu Liễm nói, thực ra Trần Bình An nấu ăn rất có tay nghề, coi như là không tệ.
 
@@ -674,41 +674,41 @@ Tay nghề tự nhiên đã tốt như thế rồi.
 
 Tại trấn nhỏ bên kia.
 
-Trần Bình An vừa bước qua cánh cửa, kết quả là thấy trên quầy có một chiếc đầu, điều khiến hắn chú ý là đôi mắt của Bùi Tiễn vẫn không nhúc nhích, giữa ban ngày mà nhìn như người điếc. Trần Bình An dở khóc dở cười, bước nhanh lại gõ vào đầu nàng.
+Trần Bình An vừa bước qua cánh cửa, kết quả là thấy trên quầy có một chiếc đầu, điều khiến hắn chú ý là đôi mắt của Bùi Tiền vẫn không nhúc nhích, giữa ban ngày mà nhìn như người điếc. Trần Bình An dở khóc dở cười, bước nhanh lại gõ vào đầu nàng.
 
-Bùi Tiễn hai tay ôm đầu, oán trách nói: "Sư phụ, ta không có lười biếng, cũng không ham chơi đâu."
+Bùi Tiền hai tay ôm đầu, oán trách nói: "Sư phụ, ta không có lười biếng, cũng không ham chơi đâu."
 
 Trần Bình An thò tay kéo lỗ tai nàng.
 
-Bùi Tiễn lập tức nghiêm mặt lại nói: "Sư phụ, ta đã sai rồi!"
+Bùi Tiền lập tức nghiêm mặt lại nói: "Sư phụ, ta đã sai rồi!"
 
 Trần Bình An gật đầu, lúc này mới thu tay lại.
 
-Bùi Tiễn lúc này mới cười hì hì nói: "Sư phụ, bây giờ có thể nói cho ta biết ta sai chỗ nào không?"
+Bùi Tiền lúc này mới cười hì hì nói: "Sư phụ, bây giờ có thể nói cho ta biết ta sai chỗ nào không?"
 
 Trần Bình An mỉm cười nói: "Không có gì cả, chỉ là sư phụ ngứa tay thôi."
 
 Thạch Nhu không kìm được cười.
 
-Bùi Tiễn quay đầu trợn mắt: "Thạch Nhu tỷ tỷ, xảy ra chuyện gì vậy? Sao còn cười vụng trộm? Ngươi có biết không, loại người như ngươi đi lăn lộn giang hồ, sẽ là người đầu tiên bị đánh chết đấy."
+Bùi Tiền quay đầu trợn mắt: "Thạch Nhu tỷ tỷ, xảy ra chuyện gì vậy? Sao còn cười vụng trộm? Ngươi có biết không, loại người như ngươi đi lăn lộn giang hồ, sẽ là người đầu tiên bị đánh chết đấy."
 
 Thạch Nhu cười tủm tỉm nói: "Ta vốn đã chết rồi."
 
-Bùi Tiễn thở phì phì: "Vậy ta sẽ cho ngươi một đấm để sống lại!"
+Bùi Tiền thở phì phì: "Vậy ta sẽ cho ngươi một đấm để sống lại!"
 
-Thạch Nhu giơ cằm lên, ý bảo Bùi Tiễn sư phụ còn ở đây nữa nhé.
+Thạch Nhu giơ cằm lên, ý bảo Bùi Tiền sư phụ còn ở đây nữa nhé.
 
-Bùi Tiễn lập tức nhăn mày, đối diện với Thạch Nhu mà cười ha hả nói: "Trên giang hồ không thể tùy tiện đánh đập giết chóc, ta không phải là người như vậy, giữ gìn danh tiếng của sư phụ."
+Bùi Tiền lập tức nhăn mày, đối diện với Thạch Nhu mà cười ha hả nói: "Trên giang hồ không thể tùy tiện đánh đập giết chóc, ta không phải là người như vậy, giữ gìn danh tiếng của sư phụ."
 
-Trần Bình An cầm một viên bánh ngọt cho vào miệng, hàm hồ nhai, cũng đưa cho Bùi Tiễn và Thạch Nhu mỗi người một viên, rồi đi vào quầy hàng, đưa cho nàng một đám.
+Trần Bình An cầm một viên bánh ngọt cho vào miệng, hàm hồ nhai, cũng đưa cho Bùi Tiền và Thạch Nhu mỗi người một viên, rồi đi vào quầy hàng, đưa cho nàng một đám.
 
-Bùi Tiễn cắn một miếng, tươi cười rạng rỡ: "Oa, hôm nay bánh ngọt đặc biệt ngon nhỉ."
+Bùi Tiền cắn một miếng, tươi cười rạng rỡ: "Oa, hôm nay bánh ngọt đặc biệt ngon nhỉ."
 
-Thạch Nhu cũng cắn bánh ngọt, rất thục nữ, nhưng nàng lại lấy dáng vẻ của Đỗ Mậu, tạo nên những động tác mềm mại, không thể so với Bùi Tiễn đang đặt đầu lên quầy khiến người ta cảm thấy thoải mái.
+Thạch Nhu cũng cắn bánh ngọt, rất thục nữ, nhưng nàng lại lấy dáng vẻ của Đỗ Mậu, tạo nên những động tác mềm mại, không thể so với Bùi Tiền đang đặt đầu lên quầy khiến người ta cảm thấy thoải mái.
 
 Trần Bình An vỗ đầu một cái, bừng tỉnh đại ngộ: "Khó trách cửa hàng buôn bán như vậy mà quạnh quẽ, hai người không nhận tiền công hay sao? Nếu có nhận, thì khấu trừ một nửa."
 
-Bùi Tiễn ánh mắt ra hiệu cho Thạch Nhu tỷ tỷ rằng nên vào cuộc.
+Bùi Tiền ánh mắt ra hiệu cho Thạch Nhu tỷ tỷ rằng nên vào cuộc.
 
 Đối phó với sư phụ, nàng rõ ràng không phải là am hiểu.
 
@@ -716,11 +716,11 @@ Thạch Nhu cũng chỉ cười nói.
 
 Trần Bình An nổi da gà, sửa lời: "Được rồi, không khấu trừ nữa."
 
-Bùi Tiễn giơ tay lên, Thạch Nhu do dự một chút, rất nhanh vỗ tay chúc mừng.
+Bùi Tiền giơ tay lên, Thạch Nhu do dự một chút, rất nhanh vỗ tay chúc mừng.
 
 Trần Bình An bất đắc dĩ nói: "Ta đi xem cửa hàng bên kia một chút."
 
-Bùi Tiễn nhanh chóng nhảy xuống ghế đẩu, chạy vòng qua quầy hàng, la hét dẫn đường cho sư phụ.
+Bùi Tiền nhanh chóng nhảy xuống ghế đẩu, chạy vòng qua quầy hàng, la hét dẫn đường cho sư phụ.
 
 Thực ra đều ở trong hẻm Kỵ Long, chỉ cách vài bước.
 

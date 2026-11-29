@@ -172,11 +172,11 @@ Còn chiến công của Ngọc Khuê tông gần như đều đến từ Tuân 
 
 Tống Thăng Đường nghi hoặc:
 
-- Tiêu Tiển[?] kia sao từ Ẩn Quan Kiếm Khí Trường Thành lại biến thành vương tọa Man Hoang thiên hạ?
+- Tiêu Tiêu[?] kia sao từ Ẩn Quan Kiếm Khí Trường Thành lại biến thành vương tọa Man Hoang thiên hạ?
 
 Chưởng luật lão tổ cười nhạt:
 
-- Nguyên do quan trọng sao? Quan trọng là nàng có dấu hiệu hợp đạo với Man Hoang thiên hạ, bản thân lại là kiếm tu Phi Thăng cảnh. Đồng Diệp châu của chúng ta hôm nay đã là đất của Man Hoang thiên hạ. Lần sau Tiêu Tiển ra tay, bất kể xuất kiếm hay lại dùng hai quyền đánh loạn một trận, còn ai ngăn được nàng vấn kiếm?!
+- Nguyên do quan trọng sao? Quan trọng là nàng có dấu hiệu hợp đạo với Man Hoang thiên hạ, bản thân lại là kiếm tu Phi Thăng cảnh. Đồng Diệp châu của chúng ta hôm nay đã là đất của Man Hoang thiên hạ. Lần sau Tiêu Tiêu ra tay, bất kể xuất kiếm hay lại dùng hai quyền đánh loạn một trận, còn ai ngăn được nàng vấn kiếm?!
 
 Một cung phụng tư lịch còn nông ngồi gần cửa khẽ nói:
 
@@ -398,7 +398,7 @@ Người đọc sách liếc nhìn màn trời. Lão tú tài nói:
 
 - Bạch huynh đệ, đi ngang qua đừng bỏ lỡ, chẳng bằng thuận tay chém mấy kiếm? Kiếm tiên phong lưu là gì, chẳng phải đứng trước gió cảm khái muốn chém giao long sao? Đám thần linh viễn cổ đến nhà làm khách mà không chào hỏi kia chẳng mạnh hơn giao long ư? Càng nên xuất kiếm!
 
-- Trước kia Tiêu Tiển xuất kiếm ở Đồng Diệp châu kinh thế hãi tục biết bao, nha đầu thối ấy còn có kiếm ý như vậy. Bạch huynh đệ cao tám thước, tay cầm tiên kiếm, nhịn được sao? Cứ việc buông tay buông chân! Ngươi khách khí với ta là ta giận đấy... Nói thật không biết xấu hổ, thu dọn tàn cuộc thì ta làm được, nhưng nói trước, ba năm kiếm là vừa, nhiều hơn ta cũng không chống nổi. Nếu ngươi thật sự chưa hả giận, nhiều nhất, nhiều nhất bảy tám kiếm...
+- Trước kia Tiêu Tiêu xuất kiếm ở Đồng Diệp châu kinh thế hãi tục biết bao, nha đầu thối ấy còn có kiếm ý như vậy. Bạch huynh đệ cao tám thước, tay cầm tiên kiếm, nhịn được sao? Cứ việc buông tay buông chân! Ngươi khách khí với ta là ta giận đấy... Nói thật không biết xấu hổ, thu dọn tàn cuộc thì ta làm được, nhưng nói trước, ba năm kiếm là vừa, nhiều hơn ta cũng không chống nổi. Nếu ngươi thật sự chưa hả giận, nhiều nhất, nhiều nhất bảy tám kiếm...
 
 Người đọc sách chẳng buồn để ý lão, chợt lóe rồi biến mất.
 

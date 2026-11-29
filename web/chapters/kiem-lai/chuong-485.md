@@ -38,11 +38,11 @@ Sau khi Tôn Đăng Tiên ngồi xuống cùng Trần Bình An, hắn ngồi đ�
 
 Trần Bình An chỉ có thể nói một tiếng cảm ơn, uống cạn chén rượu.
 
-Trước mặt Bùi Tiễn, hai bình rượu "lão giao long thèm thuồng" đang được bày sẵn, bên cạnh đó Tử Dương phủ cũng chuẩn bị sẵn một bình nước hoa quả mát lạnh rất chu đáo, khiến cho Bùi Tiễn thấy hết sức thoải mái.
+Trước mặt Bùi Tiền, hai bình rượu "lão giao long thèm thuồng" đang được bày sẵn, bên cạnh đó Tử Dương phủ cũng chuẩn bị sẵn một bình nước hoa quả mát lạnh rất chu đáo, khiến cho Bùi Tiền thấy hết sức thoải mái.
 
 Tử Dương phủ, thật sự là một nơi tốt đẹp!
 
-Bùi Tiễn quyết tâm, quay đầu sẽ phải thì thầm cùng sư phụ, tha thiết mong cùng sư phụ thường xuyên đến Tử Dương phủ làm khách. Ngô Ý mặc dù không xuất sắc như Hoàng Đình hay Diêu Cận Chi, nhưng lại rất chào đón và hiếu khách, thật sự không tìm được điều kiện nào đáng chê! Dù sao thì cũng không phải muốn sư phụ lấy về làm vợ, về ngoại hình hay gì đó cũng không quan trọng.
+Bùi Tiền quyết tâm, quay đầu sẽ phải thì thầm cùng sư phụ, tha thiết mong cùng sư phụ thường xuyên đến Tử Dương phủ làm khách. Ngô Ý mặc dù không xuất sắc như Hoàng Đình hay Diêu Cận Chi, nhưng lại rất chào đón và hiếu khách, thật sự không tìm được điều kiện nào đáng chê! Dù sao thì cũng không phải muốn sư phụ lấy về làm vợ, về ngoại hình hay gì đó cũng không quan trọng.
 
 Sau đó, Ngô Ý không nhìn chằm chằm vào Trần Bình An, mà chỉ bình thản thưởng thức bữa tiệc thịnh soạn trên núi tiên gia.
 
@@ -68,7 +68,7 @@ Cái dáng vẻ này rõ ràng cho thấy Ngô Ý không hề muốn cho Bạch 
 
 Tôn Đăng Tiên suýt nữa thì tức điên, hai tay nắm chặt lại, đặt lên bàn, toàn thân run rẩy.
 
-Ngô Ý vô tình lướt qua Trần Bình An bằng khóe mắt, người này đã quay đầu lại, cùng Bùi Tiễn thì thầm bàn bạc, hình như đang khuyên bảo cô gái này rằng khi khách đến nhà người ta, thì phải có cách ứng xử phù hợp, không nên tự mãn mà quên đi phép tắc. Rượu và hoa quả không phải là rượu mạnh, nên không thể uống say rồi nhân lúc đó làm bừa. Bùi Tiễn thì chỉ thấy thỏa mãn, chỉ thích ngồi thõng chân, cười hì hì nói rằng đã hiểu rồi, nhưng ngay lập tức bị Trần Bình An gõ đầu.
+Ngô Ý vô tình lướt qua Trần Bình An bằng khóe mắt, người này đã quay đầu lại, cùng Bùi Tiền thì thầm bàn bạc, hình như đang khuyên bảo cô gái này rằng khi khách đến nhà người ta, thì phải có cách ứng xử phù hợp, không nên tự mãn mà quên đi phép tắc. Rượu và hoa quả không phải là rượu mạnh, nên không thể uống say rồi nhân lúc đó làm bừa. Bùi Tiền thì chỉ thấy thỏa mãn, chỉ thích ngồi thõng chân, cười hì hì nói rằng đã hiểu rồi, nhưng ngay lập tức bị Trần Bình An gõ đầu.
 
 Ngô Ý thấy Trần Bình An không chú ý nên nhanh chóng rời mắt, ngáp một cái, một tay nắm chặt bình rượu lão giao ngon lành, nhẹ nhàng đi lang thang, một tay chống cằm, lười biếng hỏi: "Bạch Hộc giang ở đâu vậy?"
 
@@ -96,11 +96,11 @@ Sau đó, Tiêu Loan đã cố gắng kiềm chế Kim Thân vận chuyển, tư
 
 Tiêu Loan mặt đỏ bừng, ba lần nâng vò rượu lên, ngửa đầu uống, rượu dễ dàng vương vãi, trang phục hoa mỹ của cô, trước ngực vạt áo hơi ướt, cô quay đầu đi, thò tay che miệng lại.
 
-Bùi Tiễn há miệng nhìn dõi theo hình ảnh nữ trung hào kiệt dũng mãnh từ xa, tự nhủ với bản thân rằng, đừng nói chỉ là ba hũ rượu, cho dù là vài hũ rượu hoa quả, mình cũng không thể uống nổi.
+Bùi Tiền há miệng nhìn dõi theo hình ảnh nữ trung hào kiệt dũng mãnh từ xa, tự nhủ với bản thân rằng, đừng nói chỉ là ba hũ rượu, cho dù là vài hũ rượu hoa quả, mình cũng không thể uống nổi.
 
 Cô nhanh chóng tìm chén rượu, tự rót cho mình một chén rượu hoa quả, chuẩn bị lấy lại bình tĩnh.
 
-Trần Bình An nhẹ nhàng cười với Bùi Tiễn, "Cứ như vậy là được rồi."
+Trần Bình An nhẹ nhàng cười với Bùi Tiền, "Cứ như vậy là được rồi."
 
 Lại một lần nữa, Trần Bình An nhìn Ngô Ý với ánh mắt nheo lại, rồi chuyển sang phía vị thần sông Bạch Hộc Giang còn chưa dám ngồi xuống, gật đầu, "Mời rượu uống, phạt rượu thì không thiếu uống, rất tốt, không phải là người một nhà không tiến vào nhà nhau, sau này các ngươi thủy thần phủ với chúng ta Tử Dương phủ, coi như là nửa thân thích, ngày lễ ngày Tết, nhớ nhiều gõ cửa. Nhưng ta nhắc lại một lần nữa, Tiêu Loan phu nhân, hôm nay ngươi có cơ hội như vậy, muốn nhờ cậy Trần công tử, liệu có ý nghĩa gì không?"
 
@@ -186,25 +186,25 @@ So với kiểu uống rượu phạt đáng sợ này, thì việc bạn muốn
 
 Tỳ nữ nhìn người trẻ tuổi đang rời xa, hứng thú suy tư, trong lòng có chút cảm kích.
 
-Bùi Tiễn ngẩng đầu lên, tò mò hỏi: "Lão đầu nhi kia, có phải sẽ có ánh mắt suy xét kém, sư phụ ngươi cũng không tức giận sao?"
+Bùi Tiền ngẩng đầu lên, tò mò hỏi: "Lão đầu nhi kia, có phải sẽ có ánh mắt suy xét kém, sư phụ ngươi cũng không tức giận sao?"
 
 Trần Bình An cười nói: "Cái đó có gì đáng lo."
 
-Bùi Tiễn nhỏ giọng hỏi: "Sư phụ có phải là muốn lấy Tôn đại hiệp cùng bọn họ hay không?"
+Bùi Tiền nhỏ giọng hỏi: "Sư phụ có phải là muốn lấy Tôn đại hiệp cùng bọn họ hay không?"
 
 Trần Bình An vỗ đầu nàng, "Ngươi thật thông minh."
 
-Cách chỗ ngồi không còn mấy bước, Bùi Tiễn một lần nữa nắm lấy tay Trần Bình An, Trần Bình An hiếu kỳ hỏi: "Có chuyện gì vậy?"
+Cách chỗ ngồi không còn mấy bước, Bùi Tiền một lần nữa nắm lấy tay Trần Bình An, Trần Bình An hiếu kỳ hỏi: "Có chuyện gì vậy?"
 
-Bùi Tiễn cười hì hì nói: "Đi từ từ, người tốt sư phụ, tiên khí khác với giang hồ khí."
+Bùi Tiền cười hì hì nói: "Đi từ từ, người tốt sư phụ, tiên khí khác với giang hồ khí."
 
 Trần Bình An cười đáp: "Đúng, có thể đi theo một con đường ăn chực uống chực, tìm không được như sư phụ đi."
 
-Bùi Tiễn hãnh diện hỏi: "Sư phụ, ta có thể hơi chút thèm rượu không? Ta cũng thèm muốn, sắp chết rồi."
+Bùi Tiền hãnh diện hỏi: "Sư phụ, ta có thể hơi chút thèm rượu không? Ta cũng thèm muốn, sắp chết rồi."
 
 Trần Bình An hỏi: "Ngươi cứ nói đi."
 
-Bùi Tiễn gật đầu nói: "Ta cảm thấy có thể uống một chút, ta cũng muốn nhân gian đường hẹp mà chén rượu rộng."
+Bùi Tiền gật đầu nói: "Ta cảm thấy có thể uống một chút, ta cũng muốn nhân gian đường hẹp mà chén rượu rộng."
 
 Trần Bình An kéo tay nàng, dẫn nàng đến chỗ ngồi chỉ có thể ngồi vào chiếc bàn nhỏ, "Uống rượu hoa quả đi."
 
@@ -232,19 +232,19 @@ Trên đời không có bữa tiệc nào không tàn.
 
 Ngô Ý rời đi trước.
 
-Trần Bình An cũng nhanh chóng dẫn theo Bùi Tiễn và những người khác rời khỏi chỗ đó, theo con đường cũ mà về.
+Trần Bình An cũng nhanh chóng dẫn theo Bùi Tiền và những người khác rời khỏi chỗ đó, theo con đường cũ mà về.
 
-Bùi Tiễn vẫn rất hưng phấn, không quên cầm theo chiếc gậy leo núi. Trên đường đi, nàng ngâm nga những câu thơ tự sáng tác, đều là những câu tục ngữ từ quê hương Long Tuyền mà nàng nghe được từ sư phụ, "Hôm nay Lôi công hát khúc nào, sáng mai có mưa cũng chẳng nhiều. Chim yến bay thấp, rắn bò trên đường nhỏ, con kiến dọn nhà núi đeo chiếc mũ... Ánh trăng mọc, mưa to dồn dập. Bầu trời đầy cá chép lốm đốm, ngày mai phơi nắng không cần lật...”
+Bùi Tiền vẫn rất hưng phấn, không quên cầm theo chiếc gậy leo núi. Trên đường đi, nàng ngâm nga những câu thơ tự sáng tác, đều là những câu tục ngữ từ quê hương Long Tuyền mà nàng nghe được từ sư phụ, "Hôm nay Lôi công hát khúc nào, sáng mai có mưa cũng chẳng nhiều. Chim yến bay thấp, rắn bò trên đường nhỏ, con kiến dọn nhà núi đeo chiếc mũ... Ánh trăng mọc, mưa to dồn dập. Bầu trời đầy cá chép lốm đốm, ngày mai phơi nắng không cần lật...”
 
 Âm thanh dường như không có gì ngăn cản.
 
 Chu Liễm sớm đã nghe thấy bài hát này, ngứa tai quá nên khuyên: "Bùi nữ hiệp, xin hãy thương xót, buông tha cho tai của ta đi nhé?"
 
-Bùi Tiễn thở dài một tiếng, tối nay tâm trạng rất tốt, nàng liếc nhìn lão đầu bếp một hồi lâu, sau đó lao xuống đường, vung gậy leo núi, "Trong đời này, chó hoang tán loạn, sài lang giữa đường, mới khiến giang hồ đầy hiểm ác, ai cũng cảm thấy bất an. Có thể ta còn chưa luyện thành tuyệt thế kiếm thuật và đao pháp, đều là lỗi của ta thôi."
+Bùi Tiền thở dài một tiếng, tối nay tâm trạng rất tốt, nàng liếc nhìn lão đầu bếp một hồi lâu, sau đó lao xuống đường, vung gậy leo núi, "Trong đời này, chó hoang tán loạn, sài lang giữa đường, mới khiến giang hồ đầy hiểm ác, ai cũng cảm thấy bất an. Có thể ta còn chưa luyện thành tuyệt thế kiếm thuật và đao pháp, đều là lỗi của ta thôi."
 
 Chu Liễm đá nhẹ vào mông nàng.
 
-Bùi Tiễn lảo đảo vài bước, nhưng vẫn đứng vững, quay đầu tức giận nói: "Làm gì vậy?"
+Bùi Tiền lảo đảo vài bước, nhưng vẫn đứng vững, quay đầu tức giận nói: "Làm gì vậy?"
 
 Chu Liễm đang định trêu chọc nàng thêm vài câu, thì bỗng nhiên kêu lên một tiếng, ngẩng đầu nhìn lên, đưa tay ra, "Trời mưa rồi sao?"
 
@@ -256,7 +256,7 @@ Một nhóm người mau chóng bước về phía Tàng Bảo Các.
 
 Thạch Nhu là *m v*t, không cần ngủ, chỉ cần canh giữ ở lầu một.
 
-Chu Liễm và Bùi Tiễn lần lượt ở hai lầu ba.
+Chu Liễm và Bùi Tiền lần lượt ở hai lầu ba.
 
 Trần Bình An một mình đứng ở lầu bốn, tối nay mưa không lớn.
 

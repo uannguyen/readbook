@@ -558,7 +558,7 @@ Nhưng kiếm tiên cũng như phi kiếm Mùng Một Mười Lăm, đối với
 
 Trần Bình An thở dài một hơi.
 
-Hắn hy vọng rằng sau này nếu thật sự có môn phái ở núi Lạc Phách, các đệ tử đi ra ngoài thám hiểm, như Bùi Tiễn hay Sầm Uyên Ky, hoặc là những người có bối phận thấp hơn, khi gặp những bảo bối thiên sinh, địa bảo sẽ không bối rối như mình, mà có thể chiếm lấy nhiều cơ duyên, bên trong núi Lạc Phách có rất nhiều đỉnh núi tàng thư, truyền thừa, dễ dàng biết được chuyện thiên hạ, để tận dụng cơ hội.
+Hắn hy vọng rằng sau này nếu thật sự có môn phái ở núi Lạc Phách, các đệ tử đi ra ngoài thám hiểm, như Bùi Tiền hay Sầm Uyên Ky, hoặc là những người có bối phận thấp hơn, khi gặp những bảo bối thiên sinh, địa bảo sẽ không bối rối như mình, mà có thể chiếm lấy nhiều cơ duyên, bên trong núi Lạc Phách có rất nhiều đỉnh núi tàng thư, truyền thừa, dễ dàng biết được chuyện thiên hạ, để tận dụng cơ hội.
 
 Trần Bình An quan sát xung quanh, nhận thấy dưới lôi trì ở Tích Tiêu sơn, ngoài những cây cỏ không sinh trưởng, còn rải rác vài mỏ đá, dưới ánh điện rọi xuống, ánh sáng lấp lánh.
 

@@ -172,7 +172,7 @@ Bạch Oánh, Ngũ Nhạc, Ngưỡng Chỉ, Viên Thủ, Ngưu Đao, Thiết V�
 
 Từ các chiến trường khác nhau, sáu đại yêu cùng đến Phù Diêu châu trong chớp mắt. Cả sáu vây giết Bạch Dã đều là đại yêu vương tọa hàng thật giá thật.
 
-Hà Hoa am chủ, Hoàng Loan, Diệu Giáp đã trở thành chuyện cũ. Nay có thêm Tiêu Tiển với thứ bậc vương tọa khá cao, lại bổ sung hai đại yêu Phi Thăng cảnh không khiến người khác tâm phục. Các vương tọa cũ vốn không coi hai kẻ mới vào mắt, chỉ xem là góp đủ số. Trong cuộc vây giết chưa từng có này, Chu Mật căn bản không để bọn họ lộ diện[?].
+Hà Hoa am chủ, Hoàng Loan, Diệu Giáp đã trở thành chuyện cũ. Nay có thêm Tiêu Tiêu với thứ bậc vương tọa khá cao, lại bổ sung hai đại yêu Phi Thăng cảnh không khiến người khác tâm phục. Các vương tọa cũ vốn không coi hai kẻ mới vào mắt, chỉ xem là góp đủ số. Trong cuộc vây giết chưa từng có này, Chu Mật căn bản không để bọn họ lộ diện[?].
 
 Bạch Dã mỉm cười:
 
@@ -596,7 +596,7 @@ Lão tú tài đứng dậy, vừa mắng vừa bỏ đi. Bước chân lảo đ
 
 Dù sao luyện khí sĩ Hạo Nhiên Thiên Hạ hôm nay ai nấy đều khẳng khái căm phẫn, mắng không ít thánh nhân là người tốt chỉ biết đi chịu chết, cũng chẳng thiếu mấy câu của lão.
 
-Thánh nhân thở dài. Tiêu Ngọc xuất kiếm, tranh phong với Tả Hữu, lão tú tài đâu chỉ cần uống mấy ngụm rượu là xong. Đổi thành đại tu sĩ Phi Thăng cảnh bình thường, đã sớm phải nuốt khí núi sông để bù đắp căn bản đại đạo.
+Thánh nhân thở dài. Tiêu Tiêu xuất kiếm, tranh phong với Tả Hữu, lão tú tài đâu chỉ cần uống mấy ngụm rượu là xong. Đổi thành đại tu sĩ Phi Thăng cảnh bình thường, đã sớm phải nuốt khí núi sông để bù đắp căn bản đại đạo.
 
 Vị thánh nhân cúi đầu nhìn xuống. Nơi thuần nho Trần thị và các thư viện tụ hội, tập hợp những người đọc sách khắp thiên hạ[?], lại đang ầm ĩ.
 
@@ -648,7 +648,7 @@ Lão tú tài than thở:
 
 Trần Thuần An cười hỏi:
 
-— Ngươi thật sự không ghi hận hành vi của Tiêu Ngọc?
+— Ngươi thật sự không ghi hận hành vi của Tiêu Tiêu?
 
 — Cũng phải để người khác được sống theo ý mình. Còn chuyện khác, nên làm thế nào thì làm thế ấy. Người sai trước phải nhận sai trước, sau đó mới có thể nói đến sai lầm của người khác.
 

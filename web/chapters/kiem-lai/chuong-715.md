@@ -120,23 +120,23 @@ Mã Đốc Nghi nghe xong, ngoài mặt vẫn bình thường, trong lòng lại
 
 Đến sơn môn, Trịnh Đại Phong đã không còn ở đó. Bây giờ thiếu niên Nguyên Lai tạm thời ở đây, phụ trách canh cửa.
 
-Sầm Uyên Cơ vừa khéo luyện quyền từ đỉnh núi xuống. Hiện nay nàng đã là võ phu tứ cảnh, chỉ là lúc phá bình cảnh tam cảnh có phần chật vật, chưa thể nói là thuận lợi. Lão đầu bếp bảo như vậy rất tốt, nhưng nàng không hài lòng lắm.
+Sầm Uyên Ky vừa khéo luyện quyền từ đỉnh núi xuống. Hiện nay nàng đã là võ phu tứ cảnh, chỉ là lúc phá bình cảnh tam cảnh có phần chật vật, chưa thể nói là thuận lợi. Lão đầu bếp bảo như vậy rất tốt, nhưng nàng không hài lòng lắm.
 
 Nàng và Nguyên Bảo cùng lứa tuổi, quan hệ tuy tốt, song đều là võ phu thuần túy, khó tránh khỏi âm thầm so tài. Nữ tử thường như vậy, dù thân thiết đến đâu vẫn có chút tranh hơn thua giấu giữa đôi mày. Đó cũng là chuyện thường tình, chỉ uyển chuyển hơn nam nhân mà thôi.
 
-Huống chi sư phụ của tỷ đệ Nguyên Bảo, Nguyên Lai là Lô Bạch Tượng, còn Sầm Uyên Cơ luôn coi Chu lão tiên sinh là ân sư truyền đạo. Hai vị tiền bối ở núi Lạc Phách hình như cùng vai vế, bọn họ không tranh, làm đệ tử như nàng và Nguyên Bảo vẫn phải tranh một chút.
+Huống chi sư phụ của tỷ đệ Nguyên Bảo, Nguyên Lai là Lô Bạch Tượng, còn Sầm Uyên Ky luôn coi Chu lão tiên sinh là ân sư truyền đạo. Hai vị tiền bối ở núi Lạc Phách hình như cùng vai vế, bọn họ không tranh, làm đệ tử như nàng và Nguyên Bảo vẫn phải tranh một chút.
 
-Thiếu niên áo xanh Nguyên Lai thừa lúc tỷ tỷ vắng mặt, ngồi dưới chân tường đọc sách. Đợi Sầm Uyên Cơ đi cọc xuống chân núi, hắn không còn lòng dạ đọc sách nữa, chỉ nhìn Sầm cô nương.
+Thiếu niên áo xanh Nguyên Lai thừa lúc tỷ tỷ vắng mặt, ngồi dưới chân tường đọc sách. Đợi Sầm Uyên Ky đi cọc xuống chân núi, hắn không còn lòng dạ đọc sách nữa, chỉ nhìn Sầm cô nương.
 
 Trước khi đi xa, Trịnh thúc thúc để lại cho Nguyên Lai không ít sách trong thư phòng, còn nói với hắn nhiều lời tâm huyết. Đợi lớn thêm chút nữa, hắn có thể đến tàng thư lâu riêng của lão đầu bếp, sách ở đó mới có học vấn lớn. Thiếu niên nghe mà lòng đầy mong đợi.
 
 Thấy đoàn người Bùi Tiền, Nguyên Lai đành rút tâm thần khỏi đôi mắt xinh đẹp của Sầm cô nương, nhanh chóng đi đến sơn môn. Nghe Bùi Tiền giới thiệu hai vị khách phương xa là bạn cũ của sơn chủ trẻ tuổi, hắn chắp tay hành lễ. Chợt nhận ra đó là lễ của người đọc sách, để tỷ tỷ biết lại bị mắng, thiếu niên vội đổi sang ôm quyền cười.
 
-Sầm Uyên Cơ trò chuyện với mọi người một lát, rồi tiếp tục một mình luyện quyền lên núi.
+Sầm Uyên Ky trò chuyện với mọi người một lát, rồi tiếp tục một mình luyện quyền lên núi.
 
 Chu lão tiên sinh từng dặn nàng: đường dưới chân đã đi đúng, cần cù có thể bù đắp thiếu sót. Nhưng luyện quyền không thể luyện đến cứng nhắc; muốn quyền ý nhập thân, phải tìm được một nguồn nước sống trong quyền pháp. Đó chính là võ phu muốn luyện quyền lên cao, trước hết phải lập một ý trong lòng.
 
-Cuối cùng, Chu lão tiên sinh bảo Sầm Uyên Cơ suy nghĩ cẩn thận xem mình luyện quyền rốt cuộc cầu điều gì. Nghĩ thông rồi, luyện quyền sẽ không còn là chuyện vất vả nữa.
+Cuối cùng, Chu lão tiên sinh bảo Sầm Uyên Ky suy nghĩ cẩn thận xem mình luyện quyền rốt cuộc cầu điều gì. Nghĩ thông rồi, luyện quyền sẽ không còn là chuyện vất vả nữa.
 
 Lên núi, Bùi Tiền phát hiện lão đầu bếp không có nhà. May mà còn Trần Noãn Thụ, không sợ chậm trễ hai vị khách. Chỉ cần là khách của núi Lạc Phách, nàng sẽ không phân biệt thân phận cao thấp.
 
@@ -466,7 +466,7 @@ Lý Hòe cũng mừng rỡ. Phân đà vốn chỉ có ba người, bây giờ c
 
 Mọi người chậm rãi đi đến núi Lạc Phách. Đến sơn môn, Vu Lộc dừng bước, nói sẽ lên núi sau, ở lại cùng thiếu niên Nguyên Lai xem sách trò chuyện.
 
-Tạ Tạ cũng đi dạo một mình, gặp Sầm Uyên Cơ đi cọc luyện quyền gần thần từ trên đỉnh núi, bên cạnh là thiếu nữ Nguyên Bảo đang đứng tấn. Nàng hơi hoảng hốt, tựa như nhìn thấy mình năm xưa vô ưu vô lo tu đạo trên núi.
+Tạ Tạ cũng đi dạo một mình, gặp Sầm Uyên Ky đi cọc luyện quyền gần thần từ trên đỉnh núi, bên cạnh là thiếu nữ Nguyên Bảo đang đứng tấn. Nàng hơi hoảng hốt, tựa như nhìn thấy mình năm xưa vô ưu vô lo tu đạo trên núi.
 
 Sau đó, được lão đầu bếp và Ngụy Bách gật đầu, Bùi Tiền mang Hạt Gạo Nhỏ đến Ngẫu Hoa phúc địa. Hai người men theo con đường từng đi qua, trèo non lội suối đến kinh thành Nam Uyển quốc.
 
@@ -490,9 +490,9 @@ Chỉ là nghe nói thư viện Quan Hồ, vị Trung Nhạc mới có thanh dan
 
 Chẳng lẽ về sau cả Bảo Bình Châu thật sự phải mang họ Tống, trở thành đất riêng của một nhà một họ?
 
-Triều đình Đại Ly điều ba người từ địa phương đến phụ trách đào Đại Độc: cháu chắt dòng chính của Thượng Trụ quốc Quan thị là Quan Sán Nhiên[?], con cháu nhà tướng ở kinh thành Lưu Chẩn Mỹ[?], và quan văn Thanh Loan quốc Liễu Thanh Phong.
+Triều đình Đại Ly điều ba người từ địa phương đến phụ trách đào Đại Độc: cháu chắt dòng chính của Thượng Trụ quốc Quan thị là Quan Ế Nhiên[?], con cháu nhà tướng ở kinh thành Lưu Chẩn Mỹ[?], và quan văn Thanh Loan quốc Liễu Thanh Phong.
 
-Ngoại trừ người cuối cùng chưa từng nghe nói, quan trường kinh thành Đại Ly không xa lạ với hai vãn bối trẻ tuổi Quan Sán Nhiên và Lưu Chẩn Mỹ. Một là vì hai người đều xuất thân cao môn, hai là vì đều nổi bật trong thế hệ trẻ. Nhất là Quan Sán Nhiên, đã sớm theo quân ra cửa ải, lấy thân phận tu sĩ tùy quân, trưởng thành từ trong đống người chết. Lưu Chẩn Mỹ cũng không kém, một đường đi về phía nam, thật sự liều mạng giành lấy quan thân.
+Ngoại trừ người cuối cùng chưa từng nghe nói, quan trường kinh thành Đại Ly không xa lạ với hai vãn bối trẻ tuổi Quan Ế Nhiên và Lưu Chẩn Mỹ. Một là vì hai người đều xuất thân cao môn, hai là vì đều nổi bật trong thế hệ trẻ. Nhất là Quan Ế Nhiên, đã sớm theo quân ra cửa ải, lấy thân phận tu sĩ tùy quân, trưởng thành từ trong đống người chết. Lưu Chẩn Mỹ cũng không kém, một đường đi về phía nam, thật sự liều mạng giành lấy quan thân.
 
 Quan gia nắm Lại bộ Đại Ly quá nhiều năm, đến mức có câu thượng thư vững như núi, thị lang và lang trung thay nhau như nước chảy.
 
@@ -502,7 +502,7 @@ Nhưng triều đình Đại Ly lại hết sức xa lạ với Liễu Thanh Pho
 
 Về chuyện khơi thông lại đường thủy Thanh Loan quốc, đánh giá của Lại bộ đối với hắn chỉ bình thường. Dù không có công lao cũng có khổ lao, hắn mới được giao cai quản một phương, điều đến làm quận thủ ở một quận biên giới. Không ngờ ghế còn chưa ngồi nóng đã phải lập tức lên phía bắc, giao tiếp với một đám thần linh sơn thủy cao không thể với và thần tiên trên núi.
 
-Hắn từ chính tứ phẩm lên tòng tam phẩm, được triều đình Đại Ly trao chức đốc tạo quan Đại Độc tạm thời thiết lập. Phẩm cấp của Quan Sán Nhiên và Lưu Chẩn Mỹ không thay đổi, thành ra hai người giống như phụ tá của một quan văn nước phiên thuộc nhỏ bé.
+Hắn từ chính tứ phẩm lên tòng tam phẩm, được triều đình Đại Ly trao chức đốc tạo quan Đại Độc tạm thời thiết lập. Phẩm cấp của Quan Ế Nhiên và Lưu Chẩn Mỹ không thay đổi, thành ra hai người giống như phụ tá của một quan văn nước phiên thuộc nhỏ bé.
 
 Tuy vậy, từ quan lại phiên thuộc đột nhiên được đề bạt làm quan lớn Đại Ly, Liễu Thanh Phong không phải người đầu tiên. Ngụy Lễ, thái thú một quận thuộc Hoàng Đình quốc, nước phiên thuộc cũ của Đại Tùy, nhảy liền mấy cấp, được đặc biệt đề bạt làm thứ sử Long Châu. Trong hàng thần linh sơn thủy, một vị thổ địa công nơi ba sông hợp dòng ở địa phận trấn Hồng Chúc cũng được thăng làm thành hoàng gia của một châu. Đều là chuyện lạ trên quan trường.
 
@@ -518,13 +518,13 @@ Chỉ là biên quân Đại Ly chết nhanh, đề bạt cũng nhanh, dân chú
 
 Hôm nay là lần đầu ba vị quan viên phụ trách đào Đại Độc tụ họp. Không có tiệc tẩy trần, bọn họ chỉ gặp nhau bên bờ một con sông lớn.
 
-Đi theo Liễu Thanh Phong là Vương Nghị Phủ. Quan Sán Nhiên thì chẳng hiểu đầu đuôi: theo lời thái gia gia, vốn nên giao cho hắn phụ trách một tuyến đường đò ngang trên núi theo hướng nam bắc, ngay cả bằng hữu cũng đã sắp xếp. Kết quả hắn lại chạy tới đây, khiến đối phương mắng cho một trận.[?]
+Đi theo Liễu Thanh Phong là Vương Nghị Phủ. Quan Ế Nhiên thì chẳng hiểu đầu đuôi: theo lời thái gia gia, vốn nên giao cho hắn phụ trách một tuyến đường đò ngang trên núi theo hướng nam bắc, ngay cả bằng hữu cũng đã sắp xếp. Kết quả hắn lại chạy tới đây, khiến đối phương mắng cho một trận.[?]
 
 Bên cạnh Lưu Chẩn Mỹ có hai hộ vệ là Tào Tuấn và Ngụy Tiện. Ngụy Tiện theo Tào Tuấn, một phôi tử kiếm tiên có tổ trạch ở ngõ Nê Bình, rồi đi theo Lưu Chẩn Mỹ, người chẳng giống con cháu huân quý chút nào, cuộc sống cũng rất vui vẻ.
 
 Ngụy Tiện lấy thân phận tu sĩ tùy quân, dựa vào từng chiến công thật sự mà được phong võ huân. Hôm nay hắn đã nắm thực quyền, cùng Tào Tuấn làm phụ tá đắc lực cho Lưu Chẩn Mỹ. Nghe đồn vị tuần thú sứ thứ hai của Đại Ly là Tào Bình cũng có ấn tượng với Ngụy Tiện. Còn Tào Tuấn càng có danh tiếng trong quân ngũ Đại Ly.
 
-Ba người tự giới thiệu một lượt. Thật ra Quan Sán Nhiên và Lưu Chẩn Mỹ là bạn thân, nên người cần làm quen chỉ có Liễu Thanh Phong đột nhiên xuất hiện kia.
+Ba người tự giới thiệu một lượt. Thật ra Quan Ế Nhiên và Lưu Chẩn Mỹ là bạn thân, nên người cần làm quen chỉ có Liễu Thanh Phong đột nhiên xuất hiện kia.
 
 Bấy giờ, từ cách đó không xa có một thiếu niên áo trắng cưỡi trên lưng một đứa trẻ đi đến, tay cầm cành cây, luôn miệng hô “giá, giá”. Đến gần mọi người, thiếu niên cười lớn:
 

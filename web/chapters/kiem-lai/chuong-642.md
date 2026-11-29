@@ -218,7 +218,7 @@ Vị thánh nhân nho gia biện luận thua liền thay đổi địa vị mỉ
 
 Một câu nói nhẹ nhàng, thế mà lại rước lấy thiên địa Kiếm Khí Trường Thành biến sắc, chỉ là rất nhanh đã bị kiếm khí đầu tường đánh tan dị tượng.
 
-Lão tú tài rung đùi đắc ý, than thở, chợt lóe rồi biến mất, đi vào nhà tranh bên kia, Trần Thanh đều đưa tay cười nói: "Văn Thánh mời ngồi."
+Lão tú tài rung đùi đắc ý, than thở, chợt lóe rồi biến mất, đi vào nhà tranh bên kia, Trần Thanh Đô đưa tay cười nói: "Văn Thánh mời ngồi."
 
 Lão tú tài thu liễm thần sắc, "Văn miếu cần mượn ngươi ba người."
 

@@ -10,9 +10,9 @@ Tại núi Lạc Phách thuộc quận Long Tuyền, Bảo Bình châu, đang v�
 
 Ba nha đầu cùng nằm ở hành lang tầng hai lầu trúc ngắm mưa.
 
-Hai bên người tiểu cô nương áo đen đặt một cây gậy leo núi xanh biếc và một chiếc đòn gánh nhỏ. Là hữu hộ pháp đường đường chính chính của tổ sư đường núi Lạc Phách, Chu Mễ Hạt lén đặt biệt hiệu cho cây gậy leo núi và chiếc đòn gánh là “tiểu hữu hộ pháp” và “tiểu tả hộ pháp”, chỉ không dám nói cho Bùi Tiền biết. Bùi Tiền nhiều quy củ, đáng ghét lắm, mấy lần không chịu làm bằng hữu với nàng nữa.
+Hai bên người tiểu cô nương áo đen đặt một cây gậy leo núi xanh biếc và một chiếc đòn gánh nhỏ. Là hữu hộ pháp đường đường chính chính của tổ sư đường núi Lạc Phách, Chu Mễ Lạp lén đặt biệt hiệu cho cây gậy leo núi và chiếc đòn gánh là “tiểu hữu hộ pháp” và “tiểu tả hộ pháp”, chỉ không dám nói cho Bùi Tiền biết. Bùi Tiền nhiều quy củ, đáng ghét lắm, mấy lần không chịu làm bằng hữu với nàng nữa.
 
-Nhưng mỗi khi hai người giận dỗi, vừa mới bắt đầu, Chu Mễ Hạt đã đếm ngón tay chờ Bùi Tiền đến tìm mình chơi.
+Nhưng mỗi khi hai người giận dỗi, vừa mới bắt đầu, Chu Mễ Lạp đã đếm ngón tay chờ Bùi Tiền đến tìm mình chơi.
 
 Trần Noãn Thụ có chút lo lắng. Hình như cách đây không lâu, Trần Linh Quân đã hạ quyết tâm, chỉ cần bước vào Kim Đan sẽ lập tức đến Tế Độc ở Bắc Câu Lô Châu hành tẩu giang.
 
@@ -56,19 +56,19 @@ Ngụy Bách cười nói:
 
 - Ta có một phong thư ở đây, ai muốn xem?
 
-Bùi Tiền lập tức thu gậy, nhảy khỏi lan can. Nàng vung tay, cùng Noãn Thụ đã đứng dậy đón Bắc Nhạc sơn quân và Chu Mễ Hạt chậm chạp bò lên, cúi đầu khom lưng, đồng thanh nói:
+Bùi Tiền lập tức thu gậy, nhảy khỏi lan can. Nàng vung tay, cùng Noãn Thụ đã đứng dậy đón Bắc Nhạc sơn quân và Chu Mễ Lạp chậm chạp bò lên, cúi đầu khom lưng, đồng thanh nói:
 
 - Sơn quân lão gia đại giá quang lâm hàn xá, khiến nơi này vẻ vang, tài nguyên cuồn cuộn đến!
 
-Ngụy Bách cười tủm tỉm gật đầu, sau đó đưa phong thư cho Noãn Thụ. Trên đó có hàng chữ nhỏ: “Noãn Thụ tự tay mở, Bùi Tiền đọc thư, Chu Mễ Hạt cất phong thư.”[?]
+Ngụy Bách cười tủm tỉm gật đầu, sau đó đưa phong thư cho Noãn Thụ. Trên đó có hàng chữ nhỏ: “Noãn Thụ tự tay mở, Bùi Tiền đọc thư, Chu Mễ Lạp cất phong thư.”[?]
 
-Trần Noãn Thụ vội lau tay vào tay áo, hai tay nhận thư, cẩn thận mở ra rồi giao phong thư cho Chu Mễ Hạt. Bùi Tiền nhận lấy giấy viết thư, ngồi xếp bằng ngay ngắn. Hai tiểu cô nương còn lại cũng ngồi xuống, ba cái đầu gần như chụm vào nhau.
+Trần Noãn Thụ vội lau tay vào tay áo, hai tay nhận thư, cẩn thận mở ra rồi giao phong thư cho Chu Mễ Lạp. Bùi Tiền nhận lấy giấy viết thư, ngồi xếp bằng ngay ngắn. Hai tiểu cô nương còn lại cũng ngồi xuống, ba cái đầu gần như chụm vào nhau.
 
 Bùi Tiền quay đầu trách nhỏ:
 
 - Hạt gạo nhà ngươi nhẹ tay một chút, bóp méo phong thư rồi thì làm sao? Tay chân vụng về như vậy, sau này ta sao yên tâm giao việc lớn cho ngươi?
 
-Tiểu cô nương áo đen lập tức xị mặt, chực rơi nước mắt. Bùi Tiền vội cười xoa cái đầu to của nàng, an ủi mấy câu. Chu Mễ Hạt rất nhanh lại vui vẻ.
+Tiểu cô nương áo đen lập tức xị mặt, chực rơi nước mắt. Bùi Tiền vội cười xoa cái đầu to của nàng, an ủi mấy câu. Chu Mễ Lạp rất nhanh lại vui vẻ.
 
 Ngụy Bách tựa người trên lan can nhìn ra xa. Mưa lớn rơi mau, trời đất mờ mịt, chỉ có phong cảnh nơi hành lang này là sáng sủa.
 
@@ -92,7 +92,7 @@ Trần Noãn Thụ cười nói:
 
 Nàng thật sự đã quen ở yên một chỗ. Trước kia là lầu Tàng Thư Chi Lan của Tào thị ở Hoàng Đình quốc, nay là quận Long Tuyền rộng lớn hơn. Huống hồ trước kia nàng còn phải tránh người, giống như làm trộm; bây giờ không chỉ ở núi Lạc Phách, đến ngõ Kỵ Long trong trấn nhỏ hay quận thành Long Tuyền đều có thể quang minh chính đại. Cho nên Trần Noãn Thụ thích nơi này, càng thích mỗi ngày được bận rộn như thế.
 
-Chu Mễ Hạt khoanh tay trước ngực, cố gắng giữ vẻ nghiêm nghị, nhưng vẫn không che được sự đắc ý:
+Chu Mễ Lạp khoanh tay trước ngực, cố gắng giữ vẻ nghiêm nghị, nhưng vẫn không che được sự đắc ý:
 
 - Sơn chủ nói, hữu hộ pháp như ta phải trông chừng cái ao nhỏ kia, chức trách rất trọng đại. Cho nên xuống lầu trúc rồi ta sẽ chuyển chăn đệm đến bên ao.
 
@@ -116,11 +116,11 @@ Bùi Tiền nghiêm trang đáp:
 
 - Đương nhiên không dám. Ta đã nói rồi còn gì, chỉ là một câu chuyện thôi.
 
-Chu Mễ Hạt gật đầu thật mạnh. Nàng cảm thấy có đôi khi đầu óc Noãn Thụ tỷ tỷ không được thông minh cho lắm, vẫn kém mình rất nhiều.
+Chu Mễ Lạp gật đầu thật mạnh. Nàng cảm thấy có đôi khi đầu óc Noãn Thụ tỷ tỷ không được thông minh cho lắm, vẫn kém mình rất nhiều.
 
-Trần Noãn Thụ lấy ra một nắm hạt dưa. Bùi Tiền và Chu Mễ Hạt đều thành thạo bốc một vốc. Thấy Chu Mễ Hạt tưởng mình lén lút bốc một nắm thật lớn, Bùi Tiền liền trừng mắt. Tiểu cô nương áo đen lập tức cứng người, sắc mặt không đổi, tựa như bị thi triển định thân pháp. Nàng nhích từng chút mở nắm tay, trả lại mấy hạt vào lòng bàn tay Trần Noãn Thụ.
+Trần Noãn Thụ lấy ra một nắm hạt dưa. Bùi Tiền và Chu Mễ Lạp đều thành thạo bốc một vốc. Thấy Chu Mễ Lạp tưởng mình lén lút bốc một nắm thật lớn, Bùi Tiền liền trừng mắt. Tiểu cô nương áo đen lập tức cứng người, sắc mặt không đổi, tựa như bị thi triển định thân pháp. Nàng nhích từng chút mở nắm tay, trả lại mấy hạt vào lòng bàn tay Trần Noãn Thụ.
 
-Bùi Tiền lại trừng mắt, Chu Mễ Hạt đành trả hơn phân nửa. Xòe tay nhìn thấy vẫn còn không ít, nàng mới âm thầm vui vẻ.
+Bùi Tiền lại trừng mắt, Chu Mễ Lạp đành trả hơn phân nửa. Xòe tay nhìn thấy vẫn còn không ít, nàng mới âm thầm vui vẻ.
 
 Trần Noãn Thụ lấy một chiếc khăn trải trên đất. Ở nơi khác trên núi Lạc Phách thì không sao, nhưng trong lầu trúc, bất kể tầng một hay tầng hai đều không thể vứt vỏ hạt dưa lung tung.
 
@@ -150,7 +150,7 @@ Ngụy Bách giơ ngón cái, tán thưởng:
 
 - Trần Bình An chắc chắn sẽ tin.
 
-Chu Mễ Hạt giơ tay che miệng, nghiêng người ghé sát tai Bùi Tiền, nhỏ giọng tranh công:
+Chu Mễ Lạp giơ tay che miệng, nghiêng người ghé sát tai Bùi Tiền, nhỏ giọng tranh công:
 
 - Thấy chưa, ta đã nói cách này hữu dụng nhất, ai cũng tin. Người không đến nỗi quá ngốc như Ngụy sơn quân cũng tin rồi, đúng không?
 
@@ -158,7 +158,7 @@ Bùi Tiền gật đầu:
 
 - Ghi công cho ngươi! Nhưng chúng ta đã nói rõ, công tư phân minh, chỉ ghi vào sổ của ta, không liên quan đến tổ sư đường núi Lạc Phách.
 
-Hôm nay Chu Mễ Hạt tâm tình rất tốt, lắc đầu gật gù, cười tủm tỉm:
+Hôm nay Chu Mễ Lạp tâm tình rất tốt, lắc đầu gật gù, cười tủm tỉm:
 
 - Ghi công cái gì chứ, chúng ta là bằng hữu tốt nhất!
 
@@ -166,7 +166,7 @@ Ngụy Bách cảm khái:
 
 - Từng có một bài thơ mở đầu bằng câu “Hạo Nhiên Ly Cố Quan”, hô ứng với câu “Hạo Nhiên Hữu Quy Chí” của vị thánh nhân kia, cho nên được văn nhân đời sau khen là “khởi điệu cao nhất”.[?]
 
-Chu Mễ Hạt nhíu chặt đôi mày nhạt màu:
+Chu Mễ Lạp nhíu chặt đôi mày nhạt màu:
 
 - Có ý gì?
 

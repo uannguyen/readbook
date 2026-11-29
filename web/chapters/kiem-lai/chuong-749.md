@@ -164,7 +164,7 @@ Nói chuyện phiếm ra, Hoàng chưởng quỹ lại có một vấn đề ngh
 
 Lời hảo hữu là nói như vậy, đạo lý thật ra cũng đều biết. Nhưng chuyện bị từ chối, Hoàng chưởng quầy khó tránh khỏi trong lòng buồn bực, chỉ nói hôm nay Lạc Phách Sơn lúc ấy cùng chúng ta quen biết Trần Bình An, nhưng mà càng thêm gia đại nghiệp lớn, người trẻ tuổi kia lại lâu không ở đỉnh núi nhà mình, về sau như thế nào, có thể biến thành những đỉnh núi tiên gia chợt giàu sang liền quên hết tất cả hay không, khó mà nói.
 
-Từ Xuân Lộ Phố bắc Câu Lô châu, mãi cho đến Lão Long thành Bảo Bình châu, trên tuyến đường tài nguyên cuồn cuộn vô hình này, trừ Phi Ma tông, Xuân Lộ Phố, Phi Vân Sơn cùng Lạc Phách Sơn sớm nhất kết minh, dần dần bắt đầu có Phạm gia Lão Long thành, Tôn gia gia nhập trong đó, ngoài ra còn có một người trẻ tuổi tên là Đổng Thủy Tỉnh, sau đó ba vị tướng hạt giống đệ dòng họ Đại Ly Thượng Trụ quốc, Quan Diệp Nhiên một trong những Giám tạo quan Đại Ly Long Châu Tào Đốc tạo, Viên quận thủ, tạm thời cũng chỉ lấy danh nghĩa cá nhân, làm mua bán trên núi chỉ chiếm phần nhỏ.
+Từ Xuân Lộ Phố bắc Câu Lô châu, mãi cho đến Lão Long thành Bảo Bình châu, trên tuyến đường tài nguyên cuồn cuộn vô hình này, trừ Phi Ma tông, Xuân Lộ Phố, Phi Vân Sơn cùng Lạc Phách Sơn sớm nhất kết minh, dần dần bắt đầu có Phạm gia Lão Long thành, Tôn gia gia nhập trong đó, ngoài ra còn có một người trẻ tuổi tên là Đổng Thủy Tỉnh, sau đó ba vị tướng hạt giống đệ dòng họ Đại Ly Thượng Trụ quốc, Quan Ế Nhiên một trong những Giám tạo quan Đại Ly Long Châu Tào Đốc tạo, Viên quận thủ, tạm thời cũng chỉ lấy danh nghĩa cá nhân, làm mua bán trên núi chỉ chiếm phần nhỏ.
 
 Trên thực tế, Phi Vân sơn vốn có thể thu lợi càng nhiều, chỉ là Ngụy Đại Sơn Quân chia đều cho Lạc Phách sơn.
 

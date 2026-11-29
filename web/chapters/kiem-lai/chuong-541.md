@@ -2,13 +2,13 @@
 
 Năm đó, ở khu vực phía tây núi lớn, người qua lại hiếm hoi, chỉ có những người đốn củi, nhóm thợ đào đất làm gốm. Nhưng giờ đây, từng tòa tiên gia, phủ đệ đã chiếm lĩnh đỉnh núi. Núi Ngưu Giác lập tức xuất hiện bên bến đò của tiên gia. Trần Bình An đã không ít lần chứng kiến cảnh một đứa trẻ ở trấn nhỏ địa phương, bưng bát cơm ngồi xổm trên đầu tường, ngửa đầu chờ thuyền lướt qua. Mỗi lần tình cờ nhìn thấy cảnh ấy, hắn đều không kìm được mà hô to, gọi nhỏ, vui vẻ không thôi.
 
-Lần này, khi phản hồi về núi Lạc Phách trên sơn đạo, Trần Bình An cùng Bùi Tiễn đã gặp một đoàn xe của Y Đái phong tiên sư.
+Lần này, khi phản hồi về núi Lạc Phách trên sơn đạo, Trần Bình An cùng Bùi Tiền đã gặp một đoàn xe của Y Đái phong tiên sư.
 
 Đoàn xe dừng lại bên cạnh, có nhiều điều không tốt. Nguyễn Cung đã đặt ra khá nhiều quy tắc, không cho phép bất kỳ tu sĩ nào tùy ý cưỡi gió đi xa. Nhưng theo thời gian, sau khi Nguyễn Cung thành lập Long Tuyền Kiếm Tông, quy định này đã không còn nghiêm ngặt như xưa. Ông không chỉ giữ vai trò như một thánh nhân, mà còn cần phải mở rộng mối quan hệ, giao tiếp qua lại với các tông phái. Theo đó, Kim Đan địa tiên Đổng Cốc chịu trách nhiệm sàng lọc và tuyển chọn ra một số con đường ngự phong lộ tuyến. Sau đó, Long Tuyền Kiếm Tông đã yêu cầu vài miếng bỏ túi thiết kiếm kiểu dáng "Quan điệp" thẻ bài, để tại Ly Châu phúc địa có thể thoáng tự do xuất nhập. Tuy vậy, cho đến giờ, vẫn còn hơn mười cổ tiên gia thế lực ở Long Tuyền quận, và không phải ai cũng có thể sở hữu thanh thiết kiếm ấy. Thực tế, người đúc kiếm không phải là Nguyễn Cung hay những vị đệ tử đích truyền, mà là cô gái duy nhất của ông, Tú Tú cô nương. Tốc độ đúc kiếm của nàng thật chậm, một năm chỉ chế tạo được một thanh. Dù ai cũng biết điều đó, nhưng liệu có ai dám đến thúc giục nàng? Mặc dù có chút liều lĩnh, nhưng không phải ai cũng đủ gan dạ để làm điều ấy. Hôm nay, có một tin tức nhỏ truyền lại trên núi: vài năm trước, Lễ bộ thanh lại ty lang trung đã dẫn đoàn tinh nhuệ Đại Ly xuống phía nam Thư Giản hồ để "Phân rõ phải trái", Tú Tú cô nương đã gần như giải quyết mọi việc chỉ với sức lực của mình.
 
 Trước đó, khi chọn kim tinh đồng tiền cho Y Đái phong, sơn môn tổ sư đường nằm trong vùng Vân Hà, thuộc về nhị lưu thế lực cuối cùng trên Bảo Bình châu. Khi Đại Ly thiết kỵ gặp khó khăn, không phải vì phái này không muốn chuyển mình, mà họ không nỡ từ bỏ những thứ mà cha ông đã xây dựng. Hơn nữa, tổ sư đường có một lão tổ sư, với tư cách là một trong số ít Kim Đan địa tiên sống trên núi, hiện đang dựng lều tu hành tại Y Đái phong, bên cạnh chỉ có hơn mười đồ đệ và vài nô bộc, tỳ nữ. Vị lão tu sĩ này có mối quan hệ không hòa hợp với sơn chủ, và đợt cử động của môn phái lần này vốn có ý định đưa ông ra ngoài để tránh gây khó dễ cho những người trẻ tuổi.
 
-Trần Bình An không vội vàng, chiếc xe ngựa cũng không nhanh, hắn cùng Bùi Tiễn nhường đường, không ngờ đoàn xe cũng dừng lại theo.
+Trần Bình An không vội vàng, chiếc xe ngựa cũng không nhanh, hắn cùng Bùi Tiền nhường đường, không ngờ đoàn xe cũng dừng lại theo.
 
 Đoàn xe có hai chiếc, với hơn hai mươi người. Trong số đó, chỉ có ba người là tiên sư của Y Đái phong, còn lại là tạp dịch, tùy tùng.
 
@@ -50,11 +50,11 @@ Thanh Mai Quan tiên tử với dáng vẻ thướt tha, nghiêng người chào
 
 Trần Bình An cười đáp: "Tốt, nếu có cơ hội đi ngang qua, ta nhất định sẽ quấy rầy Thanh Mai Quan."
 
-Chu Quỳnh Lâm nhìn thấy Bùi Tiễn, người cầm gậy leo núi với khuôn mặt sưng đỏ, mỉm cười nói: "Tiểu cô nương, ngươi khỏe chứ?"
+Chu Quỳnh Lâm nhìn thấy Bùi Tiền, người cầm gậy leo núi với khuôn mặt sưng đỏ, mỉm cười nói: "Tiểu cô nương, ngươi khỏe chứ?"
 
-Bùi Tiễn chỉ vào khuôn mặt mình còn sưng đỏ, ngây ngô nói: "Ta không tốt lắm đâu."
+Bùi Tiền chỉ vào khuôn mặt mình còn sưng đỏ, ngây ngô nói: "Ta không tốt lắm đâu."
 
-Chu Quỳnh Lâm định nói thêm, nhưng Trần Bình An đã dắt tay Bùi Tiễn rời đi.
+Chu Quỳnh Lâm định nói thêm, nhưng Trần Bình An đã dắt tay Bùi Tiền rời đi.
 
 Lưu Nhuận Vân có vẻ thương xót cho Chu tỷ tỷ, nhưng Tống Viên không những không buông tay, còn nắm chặt cổ tay của nàng, khiến Nhuận Vân hơi đau, bất ngờ không nói nên lời.
 
@@ -68,37 +68,37 @@ Tống Viên ngồi một mình phía trước xe, thở dài.
 
 "Chu tiên tử thực ra không phải loại dễ chinh phục," nàng nghĩ, rồi quay đầu lại nói nhỏ với Y Đái phong, có lẽ phải bí mật trao đổi với sư phụ để tránh cho Nhuận Vân bị dẫn dắt.
 
-Trên đường đi, Bùi Tiễn vui vẻ giả vờ múa kiếm, rồi cười hỏi: "Sư phụ, ngươi đoán trong ba người kia, ta thích ai nhất?"
+Trên đường đi, Bùi Tiền vui vẻ giả vờ múa kiếm, rồi cười hỏi: "Sư phụ, ngươi đoán trong ba người kia, ta thích ai nhất?"
 
 Trần Bình An đáp ngay: "Y Đái phong lưu Nhuận Vân?"
 
-Bùi Tiễn lắc đầu: "Một lần nữa, cho sư phụ hai cơ hội nữa."
+Bùi Tiền lắc đầu: "Một lần nữa, cho sư phụ hai cơ hội nữa."
 
 Trần Bình An cười nói: "Chắc là Tống Viên?"
 
-Không ngờ Bùi Tiễn lại lắc đầu như cái trống: "Lần này đoán sai nữa rồi!"
+Không ngờ Bùi Tiền lại lắc đầu như cái trống: "Lần này đoán sai nữa rồi!"
 
 Trần Bình An ngạc nhiên: "Vậy là Chu Quỳnh Lâm à?"
 
 Dù Trần Bình An không có cảm giác phản cảm với Chu Quỳnh Lâm, cũng không phải là một sự ưa thích. Chính là kiểu quan hệ mà nàng kéo dài, thật khó để tạo ra sự thân mật, và dễ dàng đưa Tống Viên vào rắc rối. Nếu như rước lấy sự hiểu lầm, Chu Quỳnh Lâm có thể quay lại Nam Đường hồ Thanh Mai Quan và tiếp tục làm tiên tử, nhưng với tư cách bạn bè của Tống Viên, những mối quan hệ đó đều không ổn. Chính điều này đã khiến Trần Bình An không muốn Chu Quỳnh Lâm giữ thể diện.
 
-Bùi Tiễn giơ bàn tay lên, nhẹ nhàng lắc lắc hai cái, ý bảo muốn nói chút gì đó riêng tư với sư phụ.
+Bùi Tiền giơ bàn tay lên, nhẹ nhàng lắc lắc hai cái, ý bảo muốn nói chút gì đó riêng tư với sư phụ.
 
-Trần Bình An cúi người, trong khi Bùi Tiễn che miệng, nhỏ giọng nói: "Chu tiên tử tuy rằng nhìn quyến rũ, nhưng không thể so với các tỷ tỷ khác như Diêu Cận Chi. Tuy nàng thật sự rất quyến rũ, nhưng trong nội tâm nàng lại có nhiều điều đau thương. Giống như năm xưa ta, nghèo khổ gần chết, lại không dám nhìn người khác."
+Trần Bình An cúi người, trong khi Bùi Tiền che miệng, nhỏ giọng nói: "Chu tiên tử tuy rằng nhìn quyến rũ, nhưng không thể so với các tỷ tỷ khác như Diêu Cận Chi. Tuy nàng thật sự rất quyến rũ, nhưng trong nội tâm nàng lại có nhiều điều đau thương. Giống như năm xưa ta, nghèo khổ gần chết, lại không dám nhìn người khác."
 
 Trần Bình An chấn động, thoáng ngẩng đầu nhìn lại, đoàn xe đã đi xa, hắn thì thầm câu mà nàng tiên tử từng nói: "Là như thế này à."
 
 Trần Bình An chậm rãi bước đi.
 
-Bùi Tiễn ngẩng đầu, có chút nghi hoặc, hỏi: "Sư phụ, không vui sao? Có phải ta đã nói sai gì không?"
+Bùi Tiền ngẩng đầu, có chút nghi hoặc, hỏi: "Sư phụ, không vui sao? Có phải ta đã nói sai gì không?"
 
-Nghĩ một chút, Bùi Tiễn liền nghĩ ra cách cứu vãn, nàng mở miệng, lay đầu như một chú hổ đói: "Tốt rồi, sư phụ, ta đã nuốt lững lời rồi..., sư phụ hãy cố gắng vui vẻ lên nào!"
+Nghĩ một chút, Bùi Tiền liền nghĩ ra cách cứu vãn, nàng mở miệng, lay đầu như một chú hổ đói: "Tốt rồi, sư phụ, ta đã nuốt lững lời rồi..., sư phụ hãy cố gắng vui vẻ lên nào!"
 
-Trần Bình An cười tươi, nhẹ nhàng đặt tay lên đầu Bùi Tiễn, thấy nàng toàn thân đều tả tơi, liền nói: "Đợi sư phụ rời khỏi núi Lạc Phách, ngươi đi tìm Chu tỷ tỷ, đã nói mời nàng đến núi Lạc Phách làm khách. Nhưng nếu như Chu tỷ tỷ muốn ngươi giúp bái phỏng Long Tuyền Kiếm Tông hay các loại khác, thì đừng có nghe theo. Ngươi nói mình chỉ là một đứa trẻ, chưa thể làm chủ. Tùy ý đi lại trong núi của mình cũng được. Nếu có điều gì thực sự khó xác định, hãy đi hỏi Chu Liễm."
+Trần Bình An cười tươi, nhẹ nhàng đặt tay lên đầu Bùi Tiền, thấy nàng toàn thân đều tả tơi, liền nói: "Đợi sư phụ rời khỏi núi Lạc Phách, ngươi đi tìm Chu tỷ tỷ, đã nói mời nàng đến núi Lạc Phách làm khách. Nhưng nếu như Chu tỷ tỷ muốn ngươi giúp bái phỏng Long Tuyền Kiếm Tông hay các loại khác, thì đừng có nghe theo. Ngươi nói mình chỉ là một đứa trẻ, chưa thể làm chủ. Tùy ý đi lại trong núi của mình cũng được. Nếu có điều gì thực sự khó xác định, hãy đi hỏi Chu Liễm."
 
-Bùi Tiễn thốt lên một tiếng: "Yên tâm đi, sư phụ. Hôm nay ta rất cẩn thận trong cách đối nhân xử thế. Cửa hàng Áp Tuế bên kia, tháng này ngặt nghèo không, kiếm được tổng cộng mười bốn lượng ba tiền! Ở Nam Uyển quốc, số tiền đó có thể mua được bao nhiêu cái sọt trắng như tuyết chứ? Đúng không? Sư phụ, cho ngươi nói thêm đi. Kiếm được nhiều tiền như vậy, ta không sợ Thạch Nhu tỷ tỷ thấy tiền mà nảy lòng tham đâu. Ta còn cố ý cùng nàng thảo luận một chút, nói rằng số tiền đó ta và nàng đã lén lút giấu đi, dù sao thì trời không biết đất không hay, coi như là tiền riêng của một cô nương vậy... Không ngờ Thạch Nhu tỷ tỷ lại cân nhắc rất kỹ, cuối cùng nàng đã suy nghĩ thật nhiều ngày, ta thì đã bắt đầu lo lắng đến phát điên. Mãi cho đến hai ngày trước khi sư phụ về nhà, nàng mới thốt ra một câu: "Thôi đi!". Aigh, may mà Thạch Nhu không gật đầu đồng ý, nếu không thì chắc ta sẽ phải chịu đựng một bộ "Điên kiếm pháp" nữa. Dù sao, nàng cũng có chút lương tâm, nên ta tự bỏ tiền túi ra mua một cái gương đồng tặng nàng. Hy vọng Thạch Nhu tỷ tỷ nhớ được bản thân, mỗi ngày soi gương một lần. Ha ha, sư phụ, muốn xem cái gương đó nhé? Thạch Nhu tỷ tỷ thấy được hình ảnh phản chiếu sẽ không phải là Thạch Nhu lão già hầm hầm đâu..."
+Bùi Tiền thốt lên một tiếng: "Yên tâm đi, sư phụ. Hôm nay ta rất cẩn thận trong cách đối nhân xử thế. Cửa hàng Áp Tuế bên kia, tháng này ngặt nghèo không, kiếm được tổng cộng mười bốn lượng ba tiền! Ở Nam Uyển quốc, số tiền đó có thể mua được bao nhiêu cái sọt trắng như tuyết chứ? Đúng không? Sư phụ, cho ngươi nói thêm đi. Kiếm được nhiều tiền như vậy, ta không sợ Thạch Nhu tỷ tỷ thấy tiền mà nảy lòng tham đâu. Ta còn cố ý cùng nàng thảo luận một chút, nói rằng số tiền đó ta và nàng đã lén lút giấu đi, dù sao thì trời không biết đất không hay, coi như là tiền riêng của một cô nương vậy... Không ngờ Thạch Nhu tỷ tỷ lại cân nhắc rất kỹ, cuối cùng nàng đã suy nghĩ thật nhiều ngày, ta thì đã bắt đầu lo lắng đến phát điên. Mãi cho đến hai ngày trước khi sư phụ về nhà, nàng mới thốt ra một câu: "Thôi đi!". Aigh, may mà Thạch Nhu không gật đầu đồng ý, nếu không thì chắc ta sẽ phải chịu đựng một bộ "Điên kiếm pháp" nữa. Dù sao, nàng cũng có chút lương tâm, nên ta tự bỏ tiền túi ra mua một cái gương đồng tặng nàng. Hy vọng Thạch Nhu tỷ tỷ nhớ được bản thân, mỗi ngày soi gương một lần. Ha ha, sư phụ, muốn xem cái gương đó nhé? Thạch Nhu tỷ tỷ thấy được hình ảnh phản chiếu sẽ không phải là Thạch Nhu lão già hầm hầm đâu..."
 
-Bùi Tiễn giống như một chú chim sẻ nhỏ bay lượn quanh Trần Bình An, líu ríu mãi không ngừng.
+Bùi Tiền giống như một chú chim sẻ nhỏ bay lượn quanh Trần Bình An, líu ríu mãi không ngừng.
 
 Trần Bình An sờ trán, không muốn nói chuyện.
 
@@ -148,18 +148,18 @@ Trần Bình An thì không hiểu lắm.
 
 Chu Liễm nói rồi đi thu thập Sầm Uyên Ky luyện quyền, rồi rời đi.
 
-Trần Bình An thì đến lầu trúc bên kia, không vội vàng lên lầu, ngồi dựa bên ghế đá ở sườn dốc. Bùi Tiễn cũng rất nhanh đã mang theo Trần Sơ Kiến, một cô bé đồng trang phục phấn váy, chạy vội đến.
+Trần Bình An thì đến lầu trúc bên kia, không vội vàng lên lầu, ngồi dựa bên ghế đá ở sườn dốc. Bùi Tiền cũng rất nhanh đã mang theo Trần Sơ Kiến, một cô bé đồng trang phục phấn váy, chạy vội đến.
 
 Trần Bình An thuận tay lấy một hạt dưa.
 
 Trần Sơ Kiến là một đứa trẻ yêu thích văn thơ, thật ra cô bé đọc sách rất nhiều. Vì vậy Trần Bình An không thể không hỏi: "Thơ cổ và văn nhân về gà gô (đa đa), có đúng là có câu thơ nào nhắc đến không?"
 
-Trần Sơ Kiến mau chóng dừng ăn hạt dưa, ngồi xuống, rồi nói rất lớn về những bài thi từ cổ xưa sáng bóng, làm Bùi Tiễn ngáp ngắn ngáp dài, tranh thủ thời gian ăn thêm hạt dưa để giữ tinh thần.
+Trần Sơ Kiến mau chóng dừng ăn hạt dưa, ngồi xuống, rồi nói rất lớn về những bài thi từ cổ xưa sáng bóng, làm Bùi Tiền ngáp ngắn ngáp dài, tranh thủ thời gian ăn thêm hạt dưa để giữ tinh thần.
 
 Trần Bình An cảm thấy không thể suy nghĩ sâu về đề nghị của Chu Liễm. Phần lớn là vẫn là giống như câu chuyện trong núi sâu về tiếng gà gô (đa đa), để thể hiện nỗi khổ của sự ly biệt, chỉ có điều Trần Bình An không muốn suy nghĩ nhiều, sau đó còn phải lên lầu.
 
 Tiểu nha đầu đột nhiên cười nói: "Còn có một câu, dòng suối chảy xiết, biết không được cũng gọi ca ca!"
 
-Bùi Tiễn chợt nhớ ra: "A, lão đầu bếp nói là Tú Tú tỷ tỷ đó."
+Bùi Tiền chợt nhớ ra: "A, lão đầu bếp nói là Tú Tú tỷ tỷ đó."
 
 Trần Bình An thả tay xuống, còn hơn nửa hạt dưa trong tay, đứng dậy, đi lên tầng hai, rất có khí thế.

@@ -1,4 +1,4 @@
-# Chương 664: Bùi Tiễn túi tiền nhỏ
+# Chương 664: Bùi Tiền túi tiền nhỏ
 
 Đã thấp thoáng nhìn thấy hình dáng Đảo Huyền sơn.
 

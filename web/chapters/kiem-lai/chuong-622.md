@@ -176,7 +176,7 @@ Hắn xuất thân từ một tướng môn hàng đầu Đại Ly, sinh ra trê
 
 Tổ tông hắn đã dùng từng quyền, từng đao mà gây dựng giang sơn cho Đại Ly và gia nghiệp cho họ mình.
 
-Đến lượt hắn cũng thế. Lưu Khám Mỹ và bằng hữu thân thiết Quan Huy Nhiên giống hệt nhau, khinh nhất đám sâu mọt ở ngõ Trì chỉ biết dựa vào công lao tổ tông mà hưởng phúc. Cái tên Lưu Khám Mỹ còn do chính Quan lão gia đặt.
+Đến lượt hắn cũng thế. Lưu Khám Mỹ và bằng hữu thân thiết Quan Ế Nhiên giống hệt nhau, khinh nhất đám sâu mọt ở ngõ Trì chỉ biết dựa vào công lao tổ tông mà hưởng phúc. Cái tên Lưu Khám Mỹ còn do chính Quan lão gia đặt.
 
 Lắm công tử ăn chơi ở ngõ Trì và phố Trì Nhi quả thật chẳng làm nổi việc gì. Cha chú sắp cho một chỗ trong nha môn để kiếm chút lợi, chúng liền làm mối cho hào phiệt địa phương, hoặc tiến cử tiên sư trên núi làm cung phụng cho các thế gia quen biết. Quanh năm tiệc rượu, xã giao chẳng dứt. Ở tiệc rượu quan trường kinh thành, ai nấy đều ra vẻ đại gia, tỳ nữ phải là nữ tu tiên gia, tùy tùng phải là thần tiên trên núi. Thử để họ tới phố Trì Nhi xem, ai mà chẳng rụt cổ, hạ giọng?
 

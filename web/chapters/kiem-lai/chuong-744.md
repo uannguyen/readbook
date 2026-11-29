@@ -414,7 +414,7 @@ Cho nên Hạo Nhiên Thiên Hạ đối với Kiếm Khí Trường Thành cả
 
 Bài ngoại kiếm khí Trường Thành, kiếm khí từ thiên địa kiếm khí, viễn cổ kiếm tiên ý chí ngưng tụ mà thành kiếm đạo khí vận, đều cực không hữu hảo đối với Hạo Nhiên Thiên Hạ, về phần cảm nhận của kiếm tu đối với Hạo Nhiên Thiên Hạ, càng tệ đến cực điểm.
 
-Ẩn quan Tiêu Ngọc, Lạc Sam, Trúc Am hai vị kiếm tiên nắm quyền nhất mạch, hán tử ôm kiếm trông coi cửa lớn Trương Lộc, lại đến những thiên tài trẻ tuổi như Bàng Nguyên Tề Tề, Tề Thú, người nào không có địch ý đối với Hạo Nhiên Thiên Hạ, đều đã không phải là có hảo cảm đơn giản như vậy. Kiếm tiên như Tôn Cự Nguyên, chung quy là ít càng thêm ít. Kết quả đến nơi, gặp gỡ đám kiếm phôi trẻ tuổi của Trung Thổ vương triều Thiệu Nguyên do Khổ Hạ kiếm tiên dẫn dắt, rất nhanh lại trở nên ấn tượng đại ác.
+Ẩn quan Tiêu Tiêu, Lạc Sam, Trúc Am hai vị kiếm tiên nắm quyền nhất mạch, hán tử ôm kiếm trông coi cửa lớn Trương Lộc, lại đến những thiên tài trẻ tuổi như Bàng Nguyên Tề Tề, Tề Thú, người nào không có địch ý đối với Hạo Nhiên Thiên Hạ, đều đã không phải là có hảo cảm đơn giản như vậy. Kiếm tiên như Tôn Cự Nguyên, chung quy là ít càng thêm ít. Kết quả đến nơi, gặp gỡ đám kiếm phôi trẻ tuổi của Trung Thổ vương triều Thiệu Nguyên do Khổ Hạ kiếm tiên dẫn dắt, rất nhanh lại trở nên ấn tượng đại ác.
 
 Trong đệ tử học sinh của Trần Bình An, Bùi Tiền không thể giảng đạo lý, đến Kiếm Khí Trường Thành, như cá gặp nước, hồn nhiên chưa phát giác.
 

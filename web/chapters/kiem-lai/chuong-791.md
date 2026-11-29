@@ -316,7 +316,7 @@ Triệu Thiên Lại hỏi thẳng:
 
 Lão tú tài không giấu giếm. Trước mặt Đại Thiên Sư Long Hổ sơn, tính toán lòng vòng chỉ tổ khéo quá hóa vụng, cho nên lão nói ngay:
 
-- Hành động của lão nhân ở Tuệ Sơn, chắc ngươi đã nhìn ra. Đệ tử Tả Hữu của ta bị Tiêu Tiển cản tay quá nhiều, còn Lục Chi rời Nam Bà Sa châu thì khó lòng địch nổi Lưu Xoa. Nói đi nói lại, cuối cùng trên chiến trường Phù Diêu châu chỉ có Bạch Dã và Vu Huyền đối mặt với bảy vương tọa của Man Hoang Thiên Hạ. Một khi Lưu Xoa dốc sức xuất kiếm, sơn hà một châu chắc chắn biến sắc.
+- Hành động của lão nhân ở Tuệ Sơn, chắc ngươi đã nhìn ra. Đệ tử Tả Hữu của ta bị Tiêu Tiêu cản tay quá nhiều, còn Lục Chi rời Nam Bà Sa châu thì khó lòng địch nổi Lưu Xoa. Nói đi nói lại, cuối cùng trên chiến trường Phù Diêu châu chỉ có Bạch Dã và Vu Huyền đối mặt với bảy vương tọa của Man Hoang Thiên Hạ. Một khi Lưu Xoa dốc sức xuất kiếm, sơn hà một châu chắc chắn biến sắc.
 
 Luyện Chân theo sau hai người, muốn nói lại thôi.
 

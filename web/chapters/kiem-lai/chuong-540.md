@@ -28,7 +28,7 @@ Dương Hoa cuối cùng cũng lộ ra một tia tức giận, nàng đã từng
 
 Ngụy Bách dường như có chút kinh ngạc, nhưng nhanh chóng bình tĩnh lại, hắn cười nói: "Chỉ cần ta ở đây, các ngươi không thể đánh nhau được, nếu các ngươi muốn đánh đến mức thê thảm, thì cứ tự nhiên."
 
-Trần Bình An cười đáp lại Ngụy Bách: "Ta vốn không muốn nói chuyện với nàng, nếu vậy, ta đi trước, đưa ta đến bên Bùi Tiễn."
+Trần Bình An cười đáp lại Ngụy Bách: "Ta vốn không muốn nói chuyện với nàng, nếu vậy, ta đi trước, đưa ta đến bên Bùi Tiền."
 
 Ngụy Bách gật đầu.
 
@@ -116,21 +116,21 @@ Chưa kịp nghĩ thêm, thì nhân vật mặc áo trắng đã quay lại, m�
 
 Trần Bình An nhẹ nhàng gõ cửa hàng Áp Tuế ở hẻm Kỵ Long.
 
-Nếu Ngụy Bách đưa mình đến nơi đây, thì rõ ràng Bùi Tiễn sẽ nghỉ lại không sai.
+Nếu Ngụy Bách đưa mình đến nơi đây, thì rõ ràng Bùi Tiền sẽ nghỉ lại không sai.
 
-Cũng không ngạc nhiên, Bùi Tiễn không thích giao tiếp với Thôi Thành. Trong khung cảnh rải rác của núi Lạc Phách, nơi nào có trấn nhỏ náo nhiệt, cửa hàng của mình có bánh ngọt mà thèm ăn thì chẳng phải muốn mua chuỗi đường hồ lô gần đó sao? Trần Bình An chưa từng phàn nàn điều gì, chỉ cần sao chép sách như thường lệ, không quá tệ là được. Hơn nữa, Bùi Tiễn rất để tâm đến việc buôn bán cửa hàng. Còn về việc đi học, Bùi Tiễn nghĩ sao thì không ai biết.
+Cũng không ngạc nhiên, Bùi Tiền không thích giao tiếp với Thôi Thành. Trong khung cảnh rải rác của núi Lạc Phách, nơi nào có trấn nhỏ náo nhiệt, cửa hàng của mình có bánh ngọt mà thèm ăn thì chẳng phải muốn mua chuỗi đường hồ lô gần đó sao? Trần Bình An chưa từng phàn nàn điều gì, chỉ cần sao chép sách như thường lệ, không quá tệ là được. Hơn nữa, Bùi Tiền rất để tâm đến việc buôn bán cửa hàng. Còn về việc đi học, Bùi Tiền nghĩ sao thì không ai biết.
 
 Khi mở cửa, thấy Thạch Nhu, nàng là *m v*t ma quỷ, không phải lúc nào cũng cần giấc ngủ. Chỉ có điều, so với người sống, nàng lại có thói quen ban ngày ngủ ban đêm hoạt động. Nghe nói, hồn phách của *m v*t thường chỉ cần ba hai canh giờ là đủ, hiếm khi nhìn thấy ánh mặt trời, đó cũng là một hình thức tu hành vô hình.
 
 Thạch Nhu cười nói: "Công tử, đã trở về rồi à."
 
-Trần Bình An gật đầu, "Bùi Tiễn đang ngủ bên cạnh à?"
+Trần Bình An gật đầu, "Bùi Tiền đang ngủ bên cạnh à?"
 
-Thạch Nhu khẽ nói: "Sau khi cùng Lý cô nương chép sách, tắt đèn, họ còn hàn huyên rất lâu mới ngủ được. Vài ngày trước, Bùi Tiễn đã đi Kỳ Đôn sơn, bị ong vò vẽ đốt, nên giờ rất khó ngủ."
+Thạch Nhu khẽ nói: "Sau khi cùng Lý cô nương chép sách, tắt đèn, họ còn hàn huyên rất lâu mới ngủ được. Vài ngày trước, Bùi Tiền đã đi Kỳ Đôn sơn, bị ong vò vẽ đốt, nên giờ rất khó ngủ."
 
 Khi đóng cửa lại, Thạch Nhu hỏi: "Vậy ta có đi đánh thức họ không?"
 
-Cô có chút khó xử, tuy rằng cửa hàng Áp Tuế có ba gian phòng, riêng phòng chính cho Bùi Tiễn và Lý Bảo Bình, còn lại một gian vẫn của nàng. Nhìn thì như vậy, nhưng nơi đó chứa đầy hình nhân và hàng hóa, báo hiệu rằng nàng sống tạm mà không thoải mái. Bùi Tiễn thật không tốt bụng khi tặng nàng một chiếc gương đồng làm quà.
+Cô có chút khó xử, tuy rằng cửa hàng Áp Tuế có ba gian phòng, riêng phòng chính cho Bùi Tiền và Lý Bảo Bình, còn lại một gian vẫn của nàng. Nhìn thì như vậy, nhưng nơi đó chứa đầy hình nhân và hàng hóa, báo hiệu rằng nàng sống tạm mà không thoải mái. Bùi Tiền thật không tốt bụng khi tặng nàng một chiếc gương đồng làm quà.
 
 Trần Bình An nhẹ giọng nói: "Không cần đâu, ta sẽ nghỉ tạm trong sân, như là luyện tập lập thung. Một chút nữa, ngươi kể cho ta tình hình gần đây ở Long Tuyền quận nhé."
 
@@ -152,7 +152,7 @@ Ngoài ra, còn có một số việc quan trọng khác. Thạch Nhu nói khôn
 
 Một việc nữa là Thư Giản hồ Châu Sai đảo Lưu Trọng Nhuận không đến trực tiếp, mà phái một vị đệ tử thân tín cùng lễ vật tìm thăm núi Lạc Phách. Lúc đó, Ngụy Bách còn chủ động lộ diện trước mặt, khiến cho vị nữ đệ tử trẻ tuổi đó sợ hãi không nhẹ, sau khi đó nói chuyện đều có chút không lưu loát.
 
-Trần Bình An ừ một tiếng, cổ tay khẽ cuốn lại, lấy ra ba món đồ nhỏ từ Địa Long núi bến đò mà hắn mới mua được, đưa cho Thạch Nhu cái bát làm bằng gốm đỏ cùng một cây nghiên mực tiền cổ. Bản thân hắn cầm lấy một món đồ từ một nước nào đó ở phía đông nam, bên cạnh có triện khắc đối chương, đặt bên tai, nhẹ nhàng gõ, nghe âm thanh trong trẻo, nghiêng đầu cười nói: "Ba món đồ này rất tốt, ta đã bỏ ra mười hai đồng Tuyết Hoa tiền. Nếu ngươi thích, có thể chọn một món, rồi ta sẽ cùng Bùi Tiễn nói rằng ta chỉ mua hai món."
+Trần Bình An ừ một tiếng, cổ tay khẽ cuốn lại, lấy ra ba món đồ nhỏ từ Địa Long núi bến đò mà hắn mới mua được, đưa cho Thạch Nhu cái bát làm bằng gốm đỏ cùng một cây nghiên mực tiền cổ. Bản thân hắn cầm lấy một món đồ từ một nước nào đó ở phía đông nam, bên cạnh có triện khắc đối chương, đặt bên tai, nhẹ nhàng gõ, nghe âm thanh trong trẻo, nghiêng đầu cười nói: "Ba món đồ này rất tốt, ta đã bỏ ra mười hai đồng Tuyết Hoa tiền. Nếu ngươi thích, có thể chọn một món, rồi ta sẽ cùng Bùi Tiền nói rằng ta chỉ mua hai món."
 
 Thạch Nhu nhìn kỹ cái bát gốm đỏ dễ thương vài lần, nhưng vẫn lắc đầu nói: "Xem như hết đi."
 
@@ -276,31 +276,31 @@ Uyên thâm cá tụ họp, lâm mậu chim tê. Non xanh nước biếc, địa
 
 Trời đã sáng dần.
 
-Bùi Tiễn còn ngái ngủ, đẩy cửa ra, cầm gậy leo núi, ngẩng đầu nhìn trời, tự nhiên nói: "Ông trời, ta cược với ngươi, nếu hôm nay ta không luyện được tuyệt thế kiếm thuật, thì sư phụ sẽ xuất hiện ngay trước mặt ta. Có dám cược không?"
+Bùi Tiền còn ngái ngủ, đẩy cửa ra, cầm gậy leo núi, ngẩng đầu nhìn trời, tự nhiên nói: "Ông trời, ta cược với ngươi, nếu hôm nay ta không luyện được tuyệt thế kiếm thuật, thì sư phụ sẽ xuất hiện ngay trước mặt ta. Có dám cược không?"
 
-Bùi Tiễn gật đầu hòa nhã, "Không nói gì? Vậy là ngươi đã đồng ý! Nếu như thua thì đừng quỵt nợ nhé, không phải là một ông trời tốt đâu!"
+Bùi Tiền gật đầu hòa nhã, "Không nói gì? Vậy là ngươi đã đồng ý! Nếu như thua thì đừng quỵt nợ nhé, không phải là một ông trời tốt đâu!"
 
-Bùi Tiễn nhảy vào trong nội viện, nhưng lập tức sững sờ tại chỗ.
+Bùi Tiền nhảy vào trong nội viện, nhưng lập tức sững sờ tại chỗ.
 
 Dưới mái hiên bên Thạch Nhu thiên ốc, sư phụ như đang ngồi đó nhìn mình?
 
 Trần Bình An nhìn khuôn mặt ngăm đen, quả đúng còn sưng lên như bánh bao, chắc hẳn là do rịt thuốc cho đỡ sưng một chút. Có thể tưởng tượng ra cảnh mình vừa từ Kỳ Đôn sơn trở về Long Tuyền quận thì đáng thương biết bao.
 
-Bùi Tiễn dụi dụi mắt, "Sư phụ? Ta không phải nằm mơ đấy chứ?"
+Bùi Tiền dụi dụi mắt, "Sư phụ? Ta không phải nằm mơ đấy chứ?"
 
 Trần Bình An cười nói: "Vậy thì tự đánh mình một cái."
 
-Bùi Tiễn mở to mắt, hắc một tiếng, "Ta không ngốc như vậy."
+Bùi Tiền mở to mắt, hắc một tiếng, "Ta không ngốc như vậy."
 
 Nàng quay đầu hô to về phía phòng bên: "Bảo Bình tỷ tỷ, sư phụ của ta đến rồi nè!"
 
-Một cô gái duyên dáng yêu kiều trong bộ áo hồng nhanh chóng chạy ra khỏi phòng, trên mặt cũng sưng đỏ không kém, thậm chí còn hơn cả Bùi Tiễn. Nhìn có chút kém xinh hơn.
+Một cô gái duyên dáng yêu kiều trong bộ áo hồng nhanh chóng chạy ra khỏi phòng, trên mặt cũng sưng đỏ không kém, thậm chí còn hơn cả Bùi Tiền. Nhìn có chút kém xinh hơn.
 
 Hơn nữa nàng cũng không có vẻ bi thương vì khuôn mặt của mình, mà vội vàng chạy về phía Trần Bình An, chợt dừng lại, ánh mắt tươi cười sáng rỡ, "Tiểu sư thúc!"
 
 Trần Bình An mở rộng hai tay, vui vẻ chào đón hai cô gái cùng lứa tuổi trước mặt mình.
 
-Bùi Tiễn vẻ mặt buồn bã.
+Bùi Tiền vẻ mặt buồn bã.
 
 Làm sao Bảo Bình tỷ tỷ cũng như vậy? Sư phụ cũng vậy ư?
 
@@ -308,7 +308,7 @@ Trần Bình An thực sự lần đầu tiên nhìn thấy tiểu Bảo Bình, 
 
 Năm đó cô bé áo hồng, giờ bỗng chốc lớn nhanh như vậy, thật khó mà tin được!
 
-Thạch Nhu di chuyển hai chiếc ghế ra, Bùi Tiễn muốn ngồi cạnh sư phụ trên ghế dài. Khi ngồi cạnh Lý Bảo Bình, nhìn thoáng qua, Bùi Tiễn lập tức đứng dậy, ngồi bên cạnh Lý Bảo Bình.
+Thạch Nhu di chuyển hai chiếc ghế ra, Bùi Tiền muốn ngồi cạnh sư phụ trên ghế dài. Khi ngồi cạnh Lý Bảo Bình, nhìn thoáng qua, Bùi Tiền lập tức đứng dậy, ngồi bên cạnh Lý Bảo Bình.
 
 Trần Bình An nhìn hai người bạn mặt đỏ bừng, chưa kịp nhịn cười đã hỏi: "Lý Hòe và bọn họ đã theo Mao sơn chủ đi phương bắc rồi phải không?"
 
@@ -316,9 +316,9 @@ Lý Bảo Bình gật đầu, "Quay về, gia gia ta sẽ tự thân dẫn ta h�
 
 Trần Bình An hỏi: "Đổng Thủy Tỉnh đã đến thăm chưa?"
 
-Lý Bảo Bình cười đáp: "Ta và Bùi Tiễn đã qua Phong Lương sơn, trong một cửa hàng có bán mì hoành thánh, hương vị cũng tạm được, không bằng tay nghề của Tiểu sư thúc."
+Lý Bảo Bình cười đáp: "Ta và Bùi Tiền đã qua Phong Lương sơn, trong một cửa hàng có bán mì hoành thánh, hương vị cũng tạm được, không bằng tay nghề của Tiểu sư thúc."
 
-Bùi Tiễn vẫn giữ vẻ mặt nghiêm túc, không hề nhúc nhích.
+Bùi Tiền vẫn giữ vẻ mặt nghiêm túc, không hề nhúc nhích.
 
 Trong lòng cô bé dù nói miệng Bảo Bình ăn hai bát mì hoành thánh ở Đổng Thủy Tỉnh cũng không thể nhắc đến, sợ làm Bảo Bình ghét bỏ, không dám chơi cùng.
 
@@ -326,23 +326,23 @@ Trần Bình An căn dặn: "Khi đi ngang qua kinh thành, nhất định phả
 
 Lý Bảo Bình đáp: "Ta đã gửi thư, sừng dê nha đầu đang đợi ta đây."
 
-Sau đó, Trần Bình An quay sang Bùi Tiễn, "Suy nghĩ kỹ chưa, có muốn đi trường tư học bài không?"
+Sau đó, Trần Bình An quay sang Bùi Tiền, "Suy nghĩ kỹ chưa, có muốn đi trường tư học bài không?"
 
-Bùi Tiễn cúi đầu, "Đã nghĩ kỹ rồi, Bảo Bình tỷ tỷ muốn ta đi học, còn dẫn ta đi trường tư bên đó, đi vài ngày để tìm hiểu hư thực, cần nắm rõ tính cách của từng thầy giáo, để sau này ít bị phạt phải chép sách. Bảo Bình tỷ tỷ còn cấm ta không được khoe mẽ cái rương sách của mình, không cho dán lá bùa lên trán đi học, còn rất nhiều quy tắc mà Bảo Bình tỷ tỷ đã ghi lại, ta phải xem hàng ngày."
+Bùi Tiền cúi đầu, "Đã nghĩ kỹ rồi, Bảo Bình tỷ tỷ muốn ta đi học, còn dẫn ta đi trường tư bên đó, đi vài ngày để tìm hiểu hư thực, cần nắm rõ tính cách của từng thầy giáo, để sau này ít bị phạt phải chép sách. Bảo Bình tỷ tỷ còn cấm ta không được khoe mẽ cái rương sách của mình, không cho dán lá bùa lên trán đi học, còn rất nhiều quy tắc mà Bảo Bình tỷ tỷ đã ghi lại, ta phải xem hàng ngày."
 
-Lý Bảo Bình vỗ đầu Bùi Tiễn, "Đó gọi là trước khó sau dễ. Khi đến trường tư, không cần sợ hãi thầy giáo, nếu có vấn đề thì hỏi, còn nếu bị bạn học khi dễ, cũng không cần chỉ biết khóc với Thạch Nhu tỷ tỷ, mà phải dựa vào khả năng của mình mà giải quyết. Khi vào trường tư, cái quan trọng nhất là gì?"
+Lý Bảo Bình vỗ đầu Bùi Tiền, "Đó gọi là trước khó sau dễ. Khi đến trường tư, không cần sợ hãi thầy giáo, nếu có vấn đề thì hỏi, còn nếu bị bạn học khi dễ, cũng không cần chỉ biết khóc với Thạch Nhu tỷ tỷ, mà phải dựa vào khả năng của mình mà giải quyết. Khi vào trường tư, cái quan trọng nhất là gì?"
 
-Bùi Tiễn ốm yếu đáp: "Là học điều hay lẽ phải từ thầy, nội dung sách chỉ là thuật, nếu không học được cái đạo, sẽ phải chọn con đường khác, không thể lấy hạt đậu ném bỏ dưa hấu."
+Bùi Tiền ốm yếu đáp: "Là học điều hay lẽ phải từ thầy, nội dung sách chỉ là thuật, nếu không học được cái đạo, sẽ phải chọn con đường khác, không thể lấy hạt đậu ném bỏ dưa hấu."
 
 Lý Bảo Bình khi đó mới thỏa mãn gật đầu.
 
-Bùi Tiễn ngẩng đầu, nhíu mày nhìn Trần Bình An, vẻ mặt yếu đuối, nói: "Sư phụ."
+Bùi Tiền ngẩng đầu, nhíu mày nhìn Trần Bình An, vẻ mặt yếu đuối, nói: "Sư phụ."
 
-Lý Bảo Bình nhẹ nhàng giữ đầu Bùi Tiễn lại, Bùi Tiễn nghe vậy lập tức tươi cười, "Bảo Bình tỷ tỷ, ta hiểu rồi, ta nhớ rất tốt!"
+Lý Bảo Bình nhẹ nhàng giữ đầu Bùi Tiền lại, Bùi Tiền nghe vậy lập tức tươi cười, "Bảo Bình tỷ tỷ, ta hiểu rồi, ta nhớ rất tốt!"
 
-Trần Bình An lấy ra một cái nghiên mực và một cuốn đối chương, đưa cho Bùi Tiễn và cười nói: "Để mua cho ngươi một món quà. Còn Bảo Bình, nếu không tìm được món phù hợp thì để Tiểu sư thúc thiếu trước đã."
+Trần Bình An lấy ra một cái nghiên mực và một cuốn đối chương, đưa cho Bùi Tiền và cười nói: "Để mua cho ngươi một món quà. Còn Bảo Bình, nếu không tìm được món phù hợp thì để Tiểu sư thúc thiếu trước đã."
 
-Bùi Tiễn vui mừng, chần chừ một chút, tay cầm nghiên mực, tay nắm đối chương, quay sang Lý Bảo Bình hỏi: "Bảo Bình tỷ tỷ, ngươi chọn một cái không? Ta tiễn ngươi!"
+Bùi Tiền vui mừng, chần chừ một chút, tay cầm nghiên mực, tay nắm đối chương, quay sang Lý Bảo Bình hỏi: "Bảo Bình tỷ tỷ, ngươi chọn một cái không? Ta tiễn ngươi!"
 
 Lý Bảo Bình lắc đầu: "Không cần, ta chỉ thích xem một vài cuốn sách về sơn thủy."
 
@@ -356,7 +356,7 @@ Trần Bình An bắt đầu bày sư phụ và Tiểu sư thúc ra, "Về sau k
 
 Lý Bảo Bình khoanh tay trước ngực, gật đầu chắc chắn.
 
-Bùi Tiễn thở dài, dùng gậy leo núi chỉ chỉ, "Đều tại ta, kiếm thuật vẫn còn yếu kém."
+Bùi Tiền thở dài, dùng gậy leo núi chỉ chỉ, "Đều tại ta, kiếm thuật vẫn còn yếu kém."
 
 Thạch Nhu đã mở cửa đón khách ở cửa hàng, tiến vào hậu viện, thấy Trần Bình An gật đầu, biểu thị đã hiểu.
 
@@ -372,7 +372,7 @@ Trần Bình An đứng dậy nói: "Bảo Bình, gia gia của ngươi đã đ�
 
 Lý Bảo Bình nhảy lên, "Tiểu sư thúc, lần sau gặp, ta chắc chắn sẽ cao hơn nhiều!"
 
-Bùi Tiễn há hốc miệng, chủ đề này, nàng chen vào không lọt, nên không tự làm xấu mặt bản thân.
+Bùi Tiền há hốc miệng, chủ đề này, nàng chen vào không lọt, nên không tự làm xấu mặt bản thân.
 
 Trần Bình An lấy ra một bức tượng đá, cười nói: "Cái này giao cho Lý Hòe."
 
@@ -392,15 +392,15 @@ Lý Bảo Bình cùng ông nội rời đi, nhưng nàng đi lùi lại, vẫy t
 
 Trần Bình An cười nhẹ nhàng vẫy tay đáp lại.
 
-Bùi Tiễn không khỏi thốt lên một câu đầy cảm khái: "Trăng có khuyết có tròn, người có tụ họp và biệt ly, thật sự buồn đến mức làm người ta không nỡ."
+Bùi Tiền không khỏi thốt lên một câu đầy cảm khái: "Trăng có khuyết có tròn, người có tụ họp và biệt ly, thật sự buồn đến mức làm người ta không nỡ."
 
 Trần Bình An gõ nhẹ đầu nàng.
 
-Chuyện này không liên quan đến việc buồn hay không, Bùi Tiễn chỉ cười đau đớn.
+Chuyện này không liên quan đến việc buồn hay không, Bùi Tiền chỉ cười đau đớn.
 
-Khi Trần Bình An dẫn Bùi Tiễn lên núi Lạc Phách.
+Khi Trần Bình An dẫn Bùi Tiền lên núi Lạc Phách.
 
-Bùi Tiễn treo kiếm đao xong, cầm gậy leo núi, chạy đi chạy lại bên sư phụ, khoe khoang những công lao gần đây của mình, đương nhiên việc chọc tổ ong vò vẽ không tính là gì, đó là nàng chê bai.
+Bùi Tiền treo kiếm đao xong, cầm gậy leo núi, chạy đi chạy lại bên sư phụ, khoe khoang những công lao gần đây của mình, đương nhiên việc chọc tổ ong vò vẽ không tính là gì, đó là nàng chê bai.
 
 Bên kia núi Lạc Phách, Chu Liễm đang vẽ một bức tranh mỹ nhân, trong tranh là một cô gái mà hắn từng lướt qua tại bữa tiệc đêm.
 

@@ -162,7 +162,7 @@ Bởi Ẩn Quan trẻ tuổi từng một mình chém giết với Ly Chân, đ�
 
 Năm này qua năm khác, chuyện ấy sẽ như cỏ trên đồng, khô rồi lại mọc. Có lẽ trăm năm sau vẫn có người nhớ rõ mà say sưa kể lại.
 
-Càng bởi bao năm qua, nhắc đến Ẩn Quan đại nhân của Kiếm Khí Trường Thành, người ta đều nghĩ ngay đến “cô bé” búi tóc sừng dê tên Tiêu Thiến kia.
+Càng bởi bao năm qua, nhắc đến Ẩn Quan đại nhân của Kiếm Khí Trường Thành, người ta đều nghĩ ngay đến “cô bé” búi tóc sừng dê tên Tiêu Tiêu kia.
 
 Đến khi đại quân Yêu tộc nhớ ra Ẩn Quan này không phải người kia, lại thấy Trần Bình An một thân một mình xâm nhập quá sâu, Ninh Diêu dường như cũng chẳng có ý tiếp viện, bọn chúng bắt đầu xông lên.
 

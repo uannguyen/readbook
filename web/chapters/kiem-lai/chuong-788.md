@@ -56,7 +56,7 @@ Chen thân Phi Thăng cảnh, địa vị siêu nhiên, mặt trời mặt trăn
 
 Càng lên cao, đường càng ít. Tu sĩ cuối cùng đã tới đỉnh núi chỉ còn một con đường, chính là phá thêm một cảnh giới, hợp đạo với một phần thiên địa để bước vào cảnh giới mười bốn. Nhưng người ở cảnh giới này trong mấy tòa thiên hạ cộng lại vẫn đếm được trên đầu ngón tay. Hơn nữa, một khi thật sự bước vào cảnh giới ấy, ai nấy đều giữ kín chuyện hợp đạo. Đây là căn bản đại đạo, nói ra chẳng khác nào giao nửa cái mạng của mình cho người khác.
 
-Lão tú tài hợp đạo với ba châu của Hạo Nhiên thiên hạ. Kết quả ra sao? Văn Hải Chu chuẩn xác chém lấy khí vận núi sông ba châu, luyện thành một món pháp bào khoác lên người Tiêu Tiển.
+Lão tú tài hợp đạo với ba châu của Hạo Nhiên thiên hạ. Kết quả ra sao? Văn Hải Chu chuẩn xác chém lấy khí vận núi sông ba châu, luyện thành một món pháp bào khoác lên người Tiêu Tiêu.
 
 Bạch Dã nhẹ nhàng cầm tiên kiếm Thái Bạch, giơ lên trước mặt rồi cong ngón tay búng vào thân kiếm.
 
@@ -432,7 +432,7 @@ Còn Bạch Trạch, lão đạo sĩ Quan Đạo quán cùng hòa thượng canh
 
 Đại tu sĩ cảnh giới mười bốn ở Man Hoang thiên hạ, chẳng lẽ chỉ có một lão mù đến từ nơi khác?
 
-Một tòa thiên hạ khổ sở chờ đợi vạn năm, cuối cùng chỉ có thêm Tiêu Ngọc phản bội chạy khỏi Kiếm Khí Trường Thành?
+Một tòa thiên hạ khổ sở chờ đợi vạn năm, cuối cùng chỉ có thêm Tiêu Tiêu phản bội chạy khỏi Kiếm Khí Trường Thành?
 
 Kiếm tu Vũ Tứ của Giáp Thân Trướng vì sao được Phi Phi tôn xưng là công tử? Vậy lão gia là ai?
 

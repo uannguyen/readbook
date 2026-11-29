@@ -226,15 +226,15 @@ Hắn bảo là cái tên “Lớn Lên” kia.
 
 Lão nhếch môi, đưa ngón cái lên khẽ chạm vào một chiếc răng rồi thở dài mãi.
 
-Huyền tôn dòng đích của lão là Quan Dật Nhiên vừa phong trần mệt mỏi trở về kinh. Hắn chính thức thôi chức đốc tạo ở Tề Độc, sắp vào Hộ bộ bổ khuyết. Lần này hắn chẳng được thăng lên làm thị lang một bộ như Liễu Thanh Phong. Nói thật, dù đem so với Lưu Hoàn Mỹ, người xuất thân dòng dõi tướng môn [?], thì chức hoàng đế ban cho Quan Dật Nhiên lần này cũng có phần keo kiệt.
+Huyền tôn dòng đích của lão là Quan Ế Nhiên vừa phong trần mệt mỏi trở về kinh. Hắn chính thức thôi chức đốc tạo ở Tề Độc, sắp vào Hộ bộ bổ khuyết. Lần này hắn chẳng được thăng lên làm thị lang một bộ như Liễu Thanh Phong. Nói thật, dù đem so với Lưu Hoàn Mỹ, người xuất thân dòng dõi tướng môn [?], thì chức hoàng đế ban cho Quan Ế Nhiên lần này cũng có phần keo kiệt.
 
-Quan Dật Nhiên vốn là tu sĩ theo quân nơi biên ải, quả thật chẳng mấy muốn về kinh. Hắn không chê chức quan nhỏ, chỉ vì trong xương cốt đã quen với nếp sống thô ráp nơi sa trường. Rốt cuộc hắn vẫn nghe lời thái gia gia dặn, về kinh nhậm chức. Vừa về tới nhà, hắn đã chạy ngay đến bên lão nhân.
+Quan Ế Nhiên vốn là tu sĩ theo quân nơi biên ải, quả thật chẳng mấy muốn về kinh. Hắn không chê chức quan nhỏ, chỉ vì trong xương cốt đã quen với nếp sống thô ráp nơi sa trường. Rốt cuộc hắn vẫn nghe lời thái gia gia dặn, về kinh nhậm chức. Vừa về tới nhà, hắn đã chạy ngay đến bên lão nhân.
 
-Quan Dật Nhiên ngồi xổm dưới chân lão, đưa tay áp vào lò sưởi.
+Quan Ế Nhiên ngồi xổm dưới chân lão, đưa tay áp vào lò sưởi.
 
 Lão nhân cười nói: “Hộ bộ là một nha môn chẳng được người ta ưa, lại lắm lề thói. Còn Lại bộ thì thôi, đời này ngươi cũng đừng mong sang đó làm quan. Người ngoài đều bảo Hộ bộ Đại Ly mang họ Quan. Con cháu Quan gia mà thật sự nghĩ như thế thì đúng là tự tìm đường chết. Làm người phải chừa cho người khác một con đường. Chiếm hố xí mà chẳng chịu đi, hoặc cứ ngồi xổm trong đó quá lâu, người ta sẽ ném đá xuống hố. Đến lúc bị bắn trúng thì đừng trách ai.”
 
-Quan Dật Nhiên cười. Mấy vị trọng thần thuở đầu của triều đình Đại Ly thật ra chẳng mấy văn nhã. Ngay cả những người xuất thân đọc sách cũng vậy.
+Quan Ế Nhiên cười. Mấy vị trọng thần thuở đầu của triều đình Đại Ly thật ra chẳng mấy văn nhã. Ngay cả những người xuất thân đọc sách cũng vậy.
 
 Lão nhân ngẩng đầu nhìn ráng chiều phía chân trời, thổn thức: “Răng rụng, tóc rụng, đường cũng đi chẳng nổi. Phiền thật. Trông thấy cô nương trẻ đẹp thì bụng chẳng còn nghĩ đến, thân cũng chẳng còn sức. Cùng lắm chỉ nhớ chuyện xa xưa, nhớ năm nào mình cũng từng oai phong. Còn trẻ thật tốt, làm quan còn có thể thăng. Thần tiên bay tới bay lui trên trời cũng khiến người ta hâm mộ thật lòng.”
 
@@ -246,17 +246,17 @@ Lão nhân cứ nói, người trẻ tuổi ngồi nghe.
 
 “Đi, trộm cho thái gia gia một bầu rượu. Mấy bầu trước kia ta giấu kỹ trong thư phòng đều bị cha ngươi trộm qua phòng hắn cả, cái đồ khốn kiếp. Đặt rượu xuống rồi để thái gia gia ngồi một mình một lát. Ha ha, rượu ngon phải uống một mình mới nhấm nháp được, đừng để con cháu hay.”
 
-Quan Dật Nhiên vâng một tiếng, đứng dậy đi.
+Quan Ế Nhiên vâng một tiếng, đứng dậy đi.
 
 Lão nhân đột nhiên gọi: “Sâm Nhiên.”
 
-Quan Dật Nhiên quay người lại. Lão chỉ cười, chẳng nói thêm.
+Quan Ế Nhiên quay người lại. Lão chỉ cười, chẳng nói thêm.
 
 Hắn hiểu ý, đáp: “Con hiểu rồi, lấy hai bầu.”
 
 Lão nhân gật đầu: “Làm quan thì làm cho tốt, chỉ đừng quên trước hết phải biết làm người. Chớ học mấy viên phụ quan đốc tạo Đại Độc kia. Ngày thường chẳng buồn bước ra khỏi cửa, hễ có dịp theo quan trên đi tuần Đại Độc thì trước tiên phải mượn ai đó một đôi giày đã mòn vẹt. Mấy trò khôn lỏi ấy, ngươi đừng làm. Bằng không sau này thái gia gia thật sự ngủ chẳng yên.”
 
-Quan Dật Nhiên đỏ hoe mắt, gật mạnh đầu: “Con hiểu rồi!”
+Quan Ế Nhiên đỏ hoe mắt, gật mạnh đầu: “Con hiểu rồi!”
 
 Người trẻ tuổi ra khỏi sân. Quan lão gia tử khẽ vỗ tay vịn ghế mây, cất giọng gọi: “Quốc sư đại nhân, có bận không? Nếu rảnh thì nói với ta vài câu.”
 
@@ -292,7 +292,7 @@ Lão nhân cũng bật cười, lắc đầu: “Vậy thì thôi.”
 
 Giữa hai lão nhân, nhiều lời tâm sự như thế đã sớm ngã ngũ [?].
 
-Khi Quan Dật Nhiên đem hai bầu rượu trở lại, chỉ còn một mình quốc sư uống được rượu.
+Khi Quan Ế Nhiên đem hai bầu rượu trở lại, chỉ còn một mình quốc sư uống được rượu.
 
 Năm Gia Xuân thứ năm của tòa thiên hạ thứ năm.
 

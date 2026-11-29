@@ -6,7 +6,7 @@ Pháp bào tên Trầm Thải. Sau khi phụ trách trù tính chiến sự cho 
 
 Trọng Quang định dùng pháp bào này tái tạo hợp đạo chi vật “Ánh sáng u minh”, làm cơ hội căn bản để tương lai trở lại cảnh giới đại đạo thứ mười bốn.
 
-Bây giờ những nơi khác ở Đồng Diệp châu không còn chiến sự, hắn chuyên tâm nhắm vào Ngọc Khuê tông. Giáp Tử trướng đã hứa, chỉ cần hắn giết được Khương Thượng Chân, chiến công sẽ tương đương giết một vị Phi Thăng cảnh, giống như tông chủ tiền nhiệm Tiêu Nghiễn chém giết Tuân Uyên Phi Thăng cảnh của Ngọc Khuê tông.
+Bây giờ những nơi khác ở Đồng Diệp châu không còn chiến sự, hắn chuyên tâm nhắm vào Ngọc Khuê tông. Giáp Tử trướng đã hứa, chỉ cần hắn giết được Khương Thượng Chân, chiến công sẽ tương đương giết một vị Phi Thăng cảnh, giống như tông chủ tiền nhiệm Tiêu Tiêu chém giết Tuân Uyên Phi Thăng cảnh của Ngọc Khuê tông.
 
 Lại bởi vị Ẩn Quan trẻ tuổi của Kiếm Khí Trường Thành mặc pháp bào có màu tương tự, Trọng Quang có biệt hiệu “Lão Ẩn Quan”, hắn còn rất đắc ý về chuyện này.
 
@@ -272,7 +272,7 @@ Sao lại không phải hán tử chứ.
 
 Ngoại trừ tên Yêu tộc qua đường đầu tiên vận khí không tốt bị Trần Bình An kéo xuống, dùng cảnh giới ngụy Ngọc Phác đánh chết tại chỗ, những người từng ra tay sau đó đều không tầm thường.
 
-Người ra quyền là Ẩn Quan tiền nhiệm Tiêu Dực. Người xuất kiếm là Vương Tọa Long Quân. Người so đấu thuật pháp thần thông là Xa Nguyệt, một trong mười người trẻ tuổi.
+Người ra quyền là Ẩn Quan tiền nhiệm Tiêu Tiêu. Người xuất kiếm là Vương Tọa Long Quân. Người so đấu thuật pháp thần thông là Xa Nguyệt, một trong mười người trẻ tuổi.
 
 Chẳng lẽ ai cũng có thể giết Ẩn Quan đại nhân một lần sao?
 

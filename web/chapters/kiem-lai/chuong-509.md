@@ -10,7 +10,7 @@ Chỉ có điều những biến cố lớn này dường như không ảnh hư�
 
 Tại chủ điện của Linh Quan miếu, Tằng Dịch đi quanh nhặt củi lửa, đốt lên một đống lửa.
 
-Trần Bình An mặc một bộ bào dày dạn bông, theo chân Thanh Hạp đảo, không khác nhiều lắm, chỉ có điều không mang theo kiếm, mà chỉ có Bùi Tiễn "Khai sáng" đã được tết lại, đem một thanh đao trúc tự chế, và một thanh Hoàng kiếm to lớn từ phố Viên Khốc tại Trì Thủy thành, treo bên hông.
+Trần Bình An mặc một bộ bào dày dạn bông, theo chân Thanh Hạp đảo, không khác nhiều lắm, chỉ có điều không mang theo kiếm, mà chỉ có Bùi Tiền "Khai sáng" đã được tết lại, đem một thanh đao trúc tự chế, và một thanh Hoàng kiếm to lớn từ phố Viên Khốc tại Trì Thủy thành, treo bên hông.
 
 Hai người ăn lương khô. Đây là lần đầu tiên Tằng Dịch rời nhà đi xa, vì vậy so với Trần Bình An ít nói trầm mặc, tâm tính thiếu niên của Tằng Dịch khó tránh khỏi có chút nhộn nhịp. Qua cái quan ải, hướng đến Thạch Hào quốc vùng biên giới, tìm kiếm tổ tiên truyền thừa, đều làm cho Tằng Dịch cảm thấy mới lạ, nhưng không dám bộc lộ nhiều. Trần tiên sinh dường như tâm sự nặng nề, điều này không thể che giấu, mà Tằng Dịch cũng không phải là người không hiểu chuyện, điểm này về cách đối nhân xử thế, Tằng Dịch vẫn tồn tại sự thấu hiểu cần thiết.
 

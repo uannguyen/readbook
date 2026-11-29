@@ -282,7 +282,7 @@ Hắn khẽ động tâm niệm, Khụ Lôi và Tùng Châm nhanh như chớp la
 
 Thể phách Viễn Du cảnh lúc trước không chịu nổi một đòn, bây giờ ngươi đổi sang thể phách Sơn Điên cảnh, muốn thử xem nắm đấm Sơn Điên cảnh của mình nặng bao nhiêu sao?
 
-Thật sự coi mình là Tiêu Ngọc ra quyền sao?!
+Thật sự coi mình là Tiêu Tiêu ra quyền sao?!
 
 Chỉ nhìn quyền đầu tiên của Xa Nguyệt, ngay cả một người luôn coi trọng đối thủ như Trần Bình An cũng nhận ra quyền pháp của nàng quá thô, thần ý quá giả, nội tình quá kém.
 

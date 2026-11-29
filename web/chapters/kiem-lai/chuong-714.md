@@ -144,7 +144,7 @@ Trần Linh Quân không phải không thích chuyện này, hắn rất thích 
 
 Phong khí Lạc Phách sơn dù tốt đến đâu cũng khó tránh khỏi có xa gần thân sơ, có trước có sau. Hắn và cây Noãn Thụ ngốc nghếch kia dù sao cũng là hai “lão nhân” đầu tiên của Lạc Phách sơn.
 
-Sau đó mới có lão đầu bếp, Bùi Tiền, Thạch Nhu, Sầm Uyên Cơ, rồi Nguyên Bảo ngốc nghếch, Nguyên Anh ngốc nghếch thứ hai, bởi vì kẻ ngốc thứ nhất là Tào Tình Lãng. Sau nữa Trần Bình An lại lừa được một hạt gạo nhỏ từ Bắc Câu Lô Châu tới.
+Sau đó mới có lão đầu bếp, Bùi Tiền, Thạch Nhu, Sầm Uyên Ky, rồi Nguyên Bảo ngốc nghếch, Nguyên Anh ngốc nghếch thứ hai, bởi vì kẻ ngốc thứ nhất là Tào Tình Lãng. Sau nữa Trần Bình An lại lừa được một hạt gạo nhỏ từ Bắc Câu Lô Châu tới.
 
 Có lúc Trần Linh Quân cũng cảm thấy lão đầu bếp và Ngụy Bách xem thường mình, không thể trách bọn họ mắt cao, thật sự phải trách hắn không chịu cố gắng, thích ngồi chờ chết, chỉ giỏi khoác lác.
 

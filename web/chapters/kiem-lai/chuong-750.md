@@ -342,7 +342,7 @@ Thì ra là bởi vì tiểu cô nương này.
 
 Mễ Dụ thật sự không cảm thấy cuộc sống trên núi quá khô khan, rất thú vị, mỗi ngày bên cạnh hắn đều có một hạt gạo, không hề có chút buồn bực nào.
 
-Hôm nay Mễ Dụ cùng Chu Mễ Hạt ở bàn đá bên vách đá cắn hạt dưa, nghe Tiểu Mễ Hạt kể chuyện xưa nàng lang bạt giang hồ, một vị kiếm tiên, nghe say sưa ngon lành.
+Hôm nay Mễ Dụ cùng Chu Mễ Lạp ở bàn đá bên vách đá cắn hạt dưa, nghe Tiểu Mễ Hạt kể chuyện xưa nàng lang bạt giang hồ, một vị kiếm tiên, nghe say sưa ngon lành.
 
 Người tí hon hương khói kia lại lên núi điểm danh, rất ân cần, chạy tới chạy lui ở trên bàn đá, quản lý quy nạp vỏ hạt dưa.
 
@@ -394,7 +394,7 @@ Có phải thừa dịp mình còn chưa phải gia phả tiên sư của Lạc 
 
 Không nói đến uy thế của một kiếm khuynh lực, chỉ nói đến chuyện ẩn nấp, phi kiếm tập sát, kỳ thật Mễ Dụ cũng tương đối am hiểu, tuy không thể đánh đồng với Ẩn Quan đại nhân và Thụ Thần, nhưng so với kiếm tiên bình thường thì Mễ Dụ tự nhận không thua kém chút nào.
 
-Mễ Dụ cúi đầu tươi cười nhìn lại, thì ra là Chu Mễ Hạt kéo ống tay áo của hắn, nàng kiễng gót chân, móc ra một nắm hạt dưa, giơ lên cao.
+Mễ Dụ cúi đầu tươi cười nhìn lại, thì ra là Chu Mễ Lạp kéo ống tay áo của hắn, nàng kiễng gót chân, móc ra một nắm hạt dưa, giơ lên cao.
 
 Mễ Dụ ngồi xổm xuống, nhận lấy hạt dưa, khẽ cười nói: "Hạt gạo nhỏ, ở quê hương ta, rất nhiều người nghe nói về câu chuyện về lũ lụt quái của hồ câm, chính là trong số rất nhiều người này, lại có rất nhiều người không còn nữa, tương đối đáng tiếc. Mà Thôi tiền bối kia ngay cả ta cũng không bằng, cho nên ta khá tức giận với hắn."
 
@@ -402,7 +402,7 @@ Chu Mễ Lạp ra sức cau mày, sau đó dùng sức gật đầu, tỏ vẻ m
 
 Tiểu cô nương cuối cùng cùng cùng vị kiếm tiên tự xưng "m ngô" kia ngồi ở bên vách núi, tiểu cô nương cảm thấy tên của hắn thật tốt, cùng mình đều có chữ Mễ, duyên phận a.
 
-Cho nên Chu Mễ Lạp đưa hạt dưa cho Mễ Dụ, đầu và vai nàng lắc lư, cười nói: "Nói cho ngươi một bí mật nhỏ, ta vẫn luôn chờ người tốt trở về. Ví dụ như ta ngồi ở bên kia sơn môn, nói là nhìn Sầm Uyên Cơ luyện quyền ngây ngô, đi lên lan can đỉnh núi đứng, nói đi nói chuyện phiếm với sơn thần lão gia, còn có ngồi ở bên này, nói là nhìn thấy chim biển mây đi ngang qua cửa nhà, cho nên Bùi Tiền và Noãn Thụ tỷ tỷ đến giờ vẫn chưa biết chuyện này."
+Cho nên Chu Mễ Lạp đưa hạt dưa cho Mễ Dụ, đầu và vai nàng lắc lư, cười nói: "Nói cho ngươi một bí mật nhỏ, ta vẫn luôn chờ người tốt trở về. Ví dụ như ta ngồi ở bên kia sơn môn, nói là nhìn Sầm Uyên Ky luyện quyền ngây ngô, đi lên lan can đỉnh núi đứng, nói đi nói chuyện phiếm với sơn thần lão gia, còn có ngồi ở bên này, nói là nhìn thấy chim biển mây đi ngang qua cửa nhà, cho nên Bùi Tiền và Noãn Thụ tỷ tỷ đến giờ vẫn chưa biết chuyện này."
 
 Mễ Dụ ừ một tiếng: "Thì ra là thế, nếu ngươi không nói thì ta cũng không biết."
 

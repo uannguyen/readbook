@@ -68,7 +68,7 @@ Vào thời khắc này.
 
 Cả hai già trẻ gần như đồng thời hô lên tên của nhau.
 
-Thôi Đông Sơn nhanh chóng lấy ra bức tranh đã từng cấp cho Bùi Tiễn xem qua về thời gian cưỡi ngựa, đặt trên mặt đất.
+Thôi Đông Sơn nhanh chóng lấy ra bức tranh đã từng cấp cho Bùi Tiền xem qua về thời gian cưỡi ngựa, đặt trên mặt đất.
 
 Thôi Sàm lập tức nhanh chóng tiến vào tòa lầu vàng biên giới của Thôi Đông Sơn, trầm giọng nói: "Chỉ lấy ra hình ảnh của người họ Diêu trong Long Diêu hầm lò! Tất cả!"
 
@@ -626,7 +626,7 @@ Trần Bình An yết hầu khẽ nhúc nhích, cưỡng ép nuốt xuống ng�
 
 "Động lòng người còn sống, không phải vì sống vui vẻ cùng thống khoái sao?"
 
-"Về cái này lại lượn quanh hồi nguyên điểm vấn đề, đáp án của ta, đương nhiên có thể cho ngươi, có thể ngươi chưa chắc nghe lọt, ta sẽ không đi nói. Vì vậy ta hy vọng tương lai ngươi có thể đi ra Thư Giản hồ, tự mình đi tận mắt xem giang hồ rộng lớn ra sao. Đúng rồi, ta thu khai sơn đại đệ tử, là một cô nương, gọi là Bùi Tiễn. Sau này ngươi nếu như rời khỏi Thư Giản hồ đi giang hồ, hoặc là hồi Long Tuyền quận thời điểm, ta lại không ở đây, có thể tìm nàng. Ta cảm thấy được hai người các ngươi, có thể sẽ rất hợp ý, ừ, cũng có thể sẽ có lúc không thuận mắt."
+"Về cái này lại lượn quanh hồi nguyên điểm vấn đề, đáp án của ta, đương nhiên có thể cho ngươi, có thể ngươi chưa chắc nghe lọt, ta sẽ không đi nói. Vì vậy ta hy vọng tương lai ngươi có thể đi ra Thư Giản hồ, tự mình đi tận mắt xem giang hồ rộng lớn ra sao. Đúng rồi, ta thu khai sơn đại đệ tử, là một cô nương, gọi là Bùi Tiền. Sau này ngươi nếu như rời khỏi Thư Giản hồ đi giang hồ, hoặc là hồi Long Tuyền quận thời điểm, ta lại không ở đây, có thể tìm nàng. Ta cảm thấy được hai người các ngươi, có thể sẽ rất hợp ý, ừ, cũng có thể sẽ có lúc không thuận mắt."
 
 Cố Xán có chút vui vẻ.
 

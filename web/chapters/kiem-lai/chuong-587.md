@@ -122,17 +122,17 @@ Trần Bình An ngẩng đầu nhìn vị tu sĩ tao nhã trước mắt. Trần
 
 Không ai cần phải trở thành một người khác, vì thực sự không thể làm được điều đó.
 
-Giống như Trần Bình An không hy vọng Bùi Tiễn trở thành chính mình.
+Giống như Trần Bình An không hy vọng Bùi Tiền trở thành chính mình.
 
-Bùi Tiễn bên kia quê hương, chỉ việc chăm chỉ học hành, từ từ trưởng thành, có gì không tốt chứ? Huống hồ Bùi Tiễn đã làm được tốt hơn những gì Trần Bình An tưởng tượng, về quy củ hai chữ, thực tế Bùi Tiễn đã học rất nhiều.
+Bùi Tiền bên kia quê hương, chỉ việc chăm chỉ học hành, từ từ trưởng thành, có gì không tốt chứ? Huống hồ Bùi Tiền đã làm được tốt hơn những gì Trần Bình An tưởng tượng, về quy củ hai chữ, thực tế Bùi Tiền đã học rất nhiều.
 
-Trần Bình An chưa bao giờ nghĩ rằng Bùi Tiễn đang sống lêu lổng, phung phí thời gian.
+Trần Bình An chưa bao giờ nghĩ rằng Bùi Tiền đang sống lêu lổng, phung phí thời gian.
 
 Sợ khổ, sợ đau khi luyện quyền? Không thành vấn đề.
 
 Hắn là sư phụ, đã từng dẫn dắt người mạnh nhất ở cảnh giới năm, bây giờ lại đi tranh đấu với kẻ mạnh nhất ở cảnh giới sáu!
 
-Võ vận tới tay, sư phụ truyền lại cho vị đại đệ tử khai sơn này, chính là Bùi Tiễn, có khác gì là vừa đọc sách vừa tập võ đâu?
+Võ vận tới tay, sư phụ truyền lại cho vị đại đệ tử khai sơn này, chính là Bùi Tiền, có khác gì là vừa đọc sách vừa tập võ đâu?
 
 Tùy Cảnh Trừng nhìn vị tiền bối hơi lạ lẫm.
 

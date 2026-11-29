@@ -66,7 +66,7 @@ Có điều chỉ cần làm dáng là được, cất mãi trong tay áo thì p
 
 Núi Lạc Phách hôm nay, trừ Bùi Tiền còn đi xa chưa về, Chủng lão phu tử dẫn Tào Tình Lãng tới Nam Bà Sa Châu du lịch, thật ra vẫn rất náo nhiệt. Gần đây, Nguyên Lai và Nguyên Bảo đều ở lại trên núi tu hành.
 
-Trịnh Đại Phong vốn thật lòng muốn chỉ điểm quyền pháp cho tiểu cô nương Nguyên Bảo. Đáng tiếc nàng quá thẹn thùng, da mặt mỏng, cũng như Sầm Uyên Cơ, chỉ chịu đi theo một lão già thối học quyền. Nguyên Lai thì học với Trịnh Đại Phong, nhưng Trịnh Đại Phong lại chẳng thích dạy quyền cho thiếu niên này lắm, chỉ dạy chút học vấn trong sách và những chuyện linh tinh. Vì thế thiếu niên đã bị tỷ tỷ lén trách không biết bao nhiêu lần.
+Trịnh Đại Phong vốn thật lòng muốn chỉ điểm quyền pháp cho tiểu cô nương Nguyên Bảo. Đáng tiếc nàng quá thẹn thùng, da mặt mỏng, cũng như Sầm Uyên Ky, chỉ chịu đi theo một lão già thối học quyền. Nguyên Lai thì học với Trịnh Đại Phong, nhưng Trịnh Đại Phong lại chẳng thích dạy quyền cho thiếu niên này lắm, chỉ dạy chút học vấn trong sách và những chuyện linh tinh. Vì thế thiếu niên đã bị tỷ tỷ lén trách không biết bao nhiêu lần.
 
 Ngoài ra, bên đài Bái Kiếm lại có thêm ba đệ tử chưa chính thức ghi danh, lặng lẽ ở lại nơi đó.
 
@@ -156,11 +156,11 @@ Bị Bùi Tiền đá một cước, lập tức nằm co giật trên mặt đ�
 
 Mà quan trọng nhất là Bùi Tiền thù dai.
 
-Sầm Uyên Cơ và tỷ đệ Nguyên Bảo, Nguyên Lai tranh thủ lúc nghỉ luyện quyền, cùng vào sân giải sầu.
+Sầm Uyên Ky và tỷ đệ Nguyên Bảo, Nguyên Lai tranh thủ lúc nghỉ luyện quyền, cùng vào sân giải sầu.
 
 Vừa đến, ba người đã thấy Trần Linh Quân vừa bóp vai đấm lưng cho Ngụy Bách, vừa khen huynh đệ Đại Phong thật có nhã hứng. Cây quạt kia nếu có linh tính, mở được trí khôn, chắc cũng phải cảm động đến nước mắt nước mũi giàn giụa, mừng mình kiếp trước tích đức, đời này mới có thể rơi vào tay huynh đệ Đại Phong.
 
-Trần Noãn Thụ nhường chỗ. Sầm Uyên Cơ và thiếu niên Nguyên Lai đều không ngồi, chỉ có Nguyên Bảo nói tiếng cảm ơn rồi ngồi xuống.
+Trần Noãn Thụ nhường chỗ. Sầm Uyên Ky và thiếu niên Nguyên Lai đều không ngồi, chỉ có Nguyên Bảo nói tiếng cảm ơn rồi ngồi xuống.
 
 Trần Linh Quân đảo mắt.
 
@@ -316,11 +316,11 @@ Nguyên Bảo hít sâu một hơi, ánh mắt kiên quyết, liếc qua Trịnh
 
 - Nếu các ngươi thấy có kẻ nào không vừa mắt, được thôi, sau này cứ để ta ra quyền đánh giết, thanh lý môn hộ. Coi như nuôi phải thứ phế vật không nên thân.
 
-Sầm Uyên Cơ mong người tỷ muội tốt này bớt nói vài câu, đã nháy mắt nhắc nhở nàng nửa ngày. Đến lúc này, mắt mỏi đến mức chẳng nháy nổi nữa, đành đưa tay dụi mắt.
+Sầm Uyên Ky mong người tỷ muội tốt này bớt nói vài câu, đã nháy mắt nhắc nhở nàng nửa ngày. Đến lúc này, mắt mỏi đến mức chẳng nháy nổi nữa, đành đưa tay dụi mắt.
 
-Nguyên Bảo khẽ bóp cánh tay Sầm Uyên Cơ, ra hiệu mình đã hiểu tấm lòng ấy.
+Nguyên Bảo khẽ bóp cánh tay Sầm Uyên Ky, ra hiệu mình đã hiểu tấm lòng ấy.
 
-Cả núi Lạc Phách, nàng thấy thuận mắt nhất vẫn là Sầm Uyên Cơ, coi là bằng hữu.
+Cả núi Lạc Phách, nàng thấy thuận mắt nhất vẫn là Sầm Uyên Ky, coi là bằng hữu.
 
 Những người còn lại, không ăn bám thì cũng lừa người, bằng không lại cợt nhả chẳng đứng đắn, hoặc đầu óc không rõ ràng, cả ngày chẳng biết nghĩ những gì.
 
@@ -358,7 +358,7 @@ Bao nhiêu sách thần tiên kia đều do lão đầu bếp mua về giấu tr
 
 Người so với người, thật tức chết người.
 
-Nguyên Bảo dẫn bằng hữu tốt Sầm Uyên Cơ cùng đệ đệ đầu gỗ, vui vẻ rời khỏi sân.
+Nguyên Bảo dẫn bằng hữu tốt Sầm Uyên Ky cùng đệ đệ đầu gỗ, vui vẻ rời khỏi sân.
 
 Trần Linh Quân lẩm bẩm:
 
@@ -584,7 +584,7 @@ Hai vị chính thần sông lớn, hiện có phẩm trật ngang với Dương
 
 Dù cuộc nghị sự hôm nay chưa quyết định cuối cùng ai sẽ giữ chức thủy thần Đại Độc, chỉ riêng được mời tham dự đã là một vinh dự rất lớn.
 
-Ngoài ra, triều đình Đại Ly khâm định ba người: quan văn Liễu Thanh Phong, võ tướng Quan Thương Nhiên và Lưu Khám Mỹ.
+Ngoài ra, triều đình Đại Ly khâm định ba người: quan văn Liễu Thanh Phong, võ tướng Quan Ế Nhiên và Lưu Khám Mỹ.
 
 Những người phụ tá còn lại đều là tu sĩ trên núi. Các thế lực gần con sông lớn trong tương lai đều có quyền lên tiếng.
 

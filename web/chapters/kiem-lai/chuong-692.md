@@ -52,7 +52,7 @@ Cho nên khi lão đại kiếm tiên giam âm thần, không cho hắn mật b�
 
 Về sau hắn đến nhà tranh thăm sư huynh, vẫn không tức giận, càng không ghi hận lão đại kiếm tiên.
 
-Thế sự ít khi có chữ “nếu”. Nếu không, nói không chừng hắn đã bị Ẩn Quan tiền nhiệm Tiêu Quýnh đánh chết bằng một quyền.[?]
+Thế sự ít khi có chữ “nếu”. Nếu không, nói không chừng hắn đã bị Ẩn Quan tiền nhiệm Tiêu Tiêu đánh chết bằng một quyền.[?]
 
 Trần Bình An kết thúc chuyện này:
 
@@ -358,7 +358,7 @@ Thiệu Vân Nham nói:
 
 Lão nhân nhíu mày:
 
-- Tiểu cô nương Tiêu Quýnh kia oán hận Hạo Nhiên thiên hạ đến vậy sao?
+- Tiểu cô nương Tiêu Tiêu kia oán hận Hạo Nhiên thiên hạ đến vậy sao?
 
 Thiệu Vân Nham cười:
 

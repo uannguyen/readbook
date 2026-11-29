@@ -4,7 +4,7 @@ Chu Liễm phát hiện Trần Bình An đang dùng kiếm phản hồi về đ�
 
 Chu Liễm ở bên Trần Bình An hàng ngày, vì vậy mới có thể nhận thấy sự biến đổi kỳ diệu này, giống như gió xuân thổi qua mặt nước ao, tạo ra những gợn sóng.
 
-Trần Bình An để cho Bùi Tiễn chờ đợi nửa ngày, cuối cùng cũng hô Chu Liễm cùng uống rượu. Hai người ngồi xếp bằng bên ngoài vách núi. Chu Liễm cười hỏi: “Nhìn có vẻ như thiếu gia vui vẻ? Có phải vì cảm giác tuyệt vời khi ngự kiếm bay xa không?”
+Trần Bình An để cho Bùi Tiền chờ đợi nửa ngày, cuối cùng cũng hô Chu Liễm cùng uống rượu. Hai người ngồi xếp bằng bên ngoài vách núi. Chu Liễm cười hỏi: “Nhìn có vẻ như thiếu gia vui vẻ? Có phải vì cảm giác tuyệt vời khi ngự kiếm bay xa không?”
 
 Trần Bình An hỏi ngược lại: “Còn nhớ Tào Từ không?”
 
@@ -94,7 +94,7 @@ Sau đó, các quốc gia hỗn chiến, núi sông tan nát, Chu Liễm đã r�
 
 Theo như lời Chu Liễm, ở tuổi bốn mươi, hắn vẫn phong lưu phóng khoáng, một lão nam nhân, mùi rượu nguyên chất, vẫn là "Chu Lang" trong suy nghĩ của vô số thiếu nữ.
 
-Trần Bình An nói: "Kế tiếp, chúng ta sẽ đi qua một tòa trấn phụ nữ có ma quái, treo biển "Sơn cao thủy tú". Ta dự định chỉ trọng điểm vào ngươi, lại để Thạch Nhu dẫn theo Bùi Tiễn, vượt qua vùng đỉnh núi đó, trực tiếp đến một nơi gọi là trấn Hồng Chúc đợi chúng ta."
+Trần Bình An nói: "Kế tiếp, chúng ta sẽ đi qua một tòa trấn phụ nữ có ma quái, treo biển "Sơn cao thủy tú". Ta dự định chỉ trọng điểm vào ngươi, lại để Thạch Nhu dẫn theo Bùi Tiền, vượt qua vùng đỉnh núi đó, trực tiếp đến một nơi gọi là trấn Hồng Chúc đợi chúng ta."
 
 Chu Liễm kích động, cười hỏi: "Ừ, trước đây thiếu gia đã nhắc đến chuyện này một lần, nhưng không nói rõ ràng, hiện tại xem ra, chắc chắn là có liên quan đến nguy hiểm, nhưng không phải là loại nguy hiểm lớn đó, đúng không?"
 
@@ -116,7 +116,7 @@ Trần Bình An cầm lấy hồ lô dưỡng kiếm, "Đi thôi."
 
 Chu Liễm liếc mắt nhìn bầu rượu dưới chân, vẻ mặt đau khổ nói: "Thiếu gia, bầu rượu của ta nhưng đã trống rỗng rồi."
 
-Chu Liễm l**m môi, xoa xoa tay, "Thiếu gia, không cần lo lắng lão nô về rượu, nói một cách Bùi Tiễn, thì không có vấn đề gì! Một bình thì vừa giải khát, hai bình thì say rượu, ba bình thì vui vẻ."
+Chu Liễm l**m môi, xoa xoa tay, "Thiếu gia, không cần lo lắng lão nô về rượu, nói một cách Bùi Tiền, thì không có vấn đề gì! Một bình thì vừa giải khát, hai bình thì say rượu, ba bình thì vui vẻ."
 
 Trần Bình An cười ha hả, há miệng rộng, hơi lắc đầu, làm động tác hít vào, sau đó quay đầu lại, với vẻ mặt có chút đắc ý nói: "Uống gió tây bắc đi nhé."
 
@@ -202,7 +202,7 @@ Từ xa, Chu Liễm chậc chậc nói: "Thú vị ghê."
 
 Đi đến đường núi, đi qua biên giới giữa Nam Uyển quốc và Đại Ly vương triều, giữa những dãy núi hùng vĩ, Trần Bình An và Chu Liễm hai người đi trên con đường núi.
 
-Thạch Nhu đã cùng Bùi Tiễn đi vòng qua, sẽ xuôi theo dòng sông Tú Hoa, hướng tới trấn Hồng Chúc, đến lúc đó hai bên sẽ hội tụ. Chỉ có điều, Trần Bình An đã để Thạch Nhu cõng Bùi Tiễn, vì có thể thi triển thần thông, cho nên không có gì bất ngờ xảy ra, chắc chắn là Thạch Nhu và Bùi Tiễn sẽ đến trấn Hồng Chúc sớm hơn.
+Thạch Nhu đã cùng Bùi Tiền đi vòng qua, sẽ xuôi theo dòng sông Tú Hoa, hướng tới trấn Hồng Chúc, đến lúc đó hai bên sẽ hội tụ. Chỉ có điều, Trần Bình An đã để Thạch Nhu cõng Bùi Tiền, vì có thể thi triển thần thông, cho nên không có gì bất ngờ xảy ra, chắc chắn là Thạch Nhu và Bùi Tiền sẽ đến trấn Hồng Chúc sớm hơn.
 
 Trần Bình An cười nói về một câu chuyện cũ năm xưa, năm đó cũng chính tại đây trên con đường núi này, họ gặp được thầy trò ba người, từ một tên thiếu niên què quặt, khiêng tấm phướn "Trừ ma diệt quỷ", kết quả lại trở thành những người cùng hoàn cảnh, đều bị nữ quỷ mặc áo cưới chộp lấy, treo lên những chiếc đèn lồng đỏ thẫm. Cũng may cuối cùng cả hai bên đều bình an, vào lúc đó, lão đạo sĩ còn tặng họ một bức sưu sơn đồ truyền đời, nhưng cả ba người đã không dừng chân lại ở trấn nhỏ mà tiếp tục lên phía bắc, đến kinh thành Đại Ly, nghe nói là muốn thử vận may.
 

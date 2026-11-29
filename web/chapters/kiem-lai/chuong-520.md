@@ -168,7 +168,7 @@ Trần Bình An vốn dự định một tuần sau mới đến trấn nhỏ, n
 
 Mới nhập quan, thông qua vùng biên giới và trạm dịch gửi một bức thư đến núi Lạc Phách, theo chân bọn họ, anh nói rằng mình sẽ về quê khoảng thời gian nào.
 
-Trần Bình An không rẽ vào hẻm Nê Bình, dẫn ngựa qua cầu đá, đến thăm mộ cha mẹ. Anh vẫn như trước mang theo từng túi vải bông chứa đầy đất, thêm cho mộ phần. Thanh minh qua không lâu, mộ phần còn treo vài mảnh giấy đỏ, đè dưới tảng đá lớn; xem ra cô gái Bùi Tiễn vẫn không quên những lời dặn dò của mình.
+Trần Bình An không rẽ vào hẻm Nê Bình, dẫn ngựa qua cầu đá, đến thăm mộ cha mẹ. Anh vẫn như trước mang theo từng túi vải bông chứa đầy đất, thêm cho mộ phần. Thanh minh qua không lâu, mộ phần còn treo vài mảnh giấy đỏ, đè dưới tảng đá lớn; xem ra cô gái Bùi Tiền vẫn không quên những lời dặn dò của mình.
 
 Trên con đường này, phần lớn là những khuôn mặt xa lạ, điều này cũng không có gì kỳ lạ, bởi người dân ở trấn nhỏ đã nhiều người dọn về phía tây ngay gần tòa Long Tuyền mới. Hầu như ai nấy đều đã vào những ngôi nhà mới khang trang, tại mỗi nhà cửa ra vào đều có một cặp sư tử đá lớn, không thì cũng là những ôm trống đá quý giá, điều này không thể so sánh với năm xưa ở phố Phúc Lộc hay hẻm Đào Diệp. Những người còn ở lại trấn nhỏ phần lớn đều là những người già không muốn rời đi, còn lại những kỷ niệm xưa trong những ngõ hẻm, trong khi nhiều người khác đã mua nhà nhưng quanh năm suốt tháng không hề thấy hàng xóm mới, nếu có gặp, cũng chỉ là tranh luận như gà với vịt, chẳng ai hiểu được nhau.
 
@@ -192,7 +192,7 @@ Sau khi cha mẹ mất, Lưu Tiện Dương thường hay nằm trên giường 
 
 Cha mẹ còn sống thì không nên đi xa, nếu đi xa nhất định có lý do. Cha mẹ không còn nữa, thì càng nên có lý do để đi.
 
-Khoảng cách từ Long Tuyền quận không phải là gần đến trấn Hồng Chúc bên kia. Bùi Tiễn dẫn theo một cậu bé trong áo xanh và một cô gái trong bộ đồ phấn, ngồi trên nóc nhà cao, trông mong ai sẽ nhìn thấy thân ảnh đầu tiên.
+Khoảng cách từ Long Tuyền quận không phải là gần đến trấn Hồng Chúc bên kia. Bùi Tiền dẫn theo một cậu bé trong áo xanh và một cô gái trong bộ đồ phấn, ngồi trên nóc nhà cao, trông mong ai sẽ nhìn thấy thân ảnh đầu tiên.
 
 Ở núi Lạc Phách, cụ già ngồi trong lầu hai, nhắm mắt thư giãn.
 

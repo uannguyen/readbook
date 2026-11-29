@@ -10,7 +10,7 @@ Khi thuyền lướt đến bờ Đại Ly kinh đô và các vùng lân cận, 
 
 Sau khi tiên đế qua đời, nàng rõ ràng không bị "Vòng cấm" loại bỏ, dường như không làm gì mà mọi chuyện lại có kết quả tốt nhất. Rõ ràng, dân chúng vẫn thường nhắc đến nàng như một người tốt, nhưng thực tế trong lòng họ thường không dễ dàng tin tưởng.
 
-Trần Bình An không giống Cố Xán hay Bùi Tiễn, hắn sẽ không ghi lại mọi việc lớn nhỏ trên giấy, vì quá nhiều chuyện sẽ chỉ khiến hắn nhớ mãi. Vị nương nương Đại Ly năm đó đã phái một nhóm thích khách theo đuôi hắn, nếu không có A Lương xuất hiện đúng lúc, Trần Bình An chắc chắn đã không sống sót trở về.
+Trần Bình An không giống Cố Xán hay Bùi Tiền, hắn sẽ không ghi lại mọi việc lớn nhỏ trên giấy, vì quá nhiều chuyện sẽ chỉ khiến hắn nhớ mãi. Vị nương nương Đại Ly năm đó đã phái một nhóm thích khách theo đuôi hắn, nếu không có A Lương xuất hiện đúng lúc, Trần Bình An chắc chắn đã không sống sót trở về.
 
 Tất nhiên, vị phụ nhân này có lý do của riêng mình. Con trai Tống Tập Tân đã từng phải chịu đựng tổn thất lớn từ Trần Bình An, suýt chút nữa đã bị hắn như một học trò thợ gốm b*p ch*t trong trận bão lớn.
 
@@ -50,15 +50,15 @@ Không phải mọi người thân đều có thể giao cảm với nhau.
 
 Đến quá sớm, không hẳn là chuyện tốt.
 
-Trước khi chuẩn bị rời đi, đêm hôm đó tại gác tổ trạch, Bùi Tiễn mơ mơ màng màng, bỗng rơi đầu xuống, tỉnh dậy và thấy sư phụ đang lén lút rơi lệ.
+Trước khi chuẩn bị rời đi, đêm hôm đó tại gác tổ trạch, Bùi Tiền mơ mơ màng màng, bỗng rơi đầu xuống, tỉnh dậy và thấy sư phụ đang lén lút rơi lệ.
 
-Bùi Tiễn im lặng nhìn sư phụ của mình. Lờ mờ, hắn thấy một hình bóng nhỏ xíu ngồi xổm ở góc tường, bên cạnh là ấm sắc thuốc.
+Bùi Tiền im lặng nhìn sư phụ của mình. Lờ mờ, hắn thấy một hình bóng nhỏ xíu ngồi xổm ở góc tường, bên cạnh là ấm sắc thuốc.
 
 Đó vẫn là hình ảnh của sư phụ ngày còn nhỏ, phải chịu sợ hãi, lo lắng cho ngày mai, tựa như muốn thời gian trở lại, tìm về những kỷ niệm gia đình hạnh phúc.
 
-Cuối cùng, Trần Bình An nhẹ nhàng lấy lại tinh thần, vuốt đầu Bùi Tiễn, nói khẽ: "Sư phụ không sao đâu, nếu có tiếc nuối thì chỉ là mẫu thân không nhìn thấy ngày hôm nay. Ngươi không biết đó, mẫu thân của sư phụ cười rất đẹp. Ngày đó ở hẻm Nê Bình cùng hẻm Hạnh Hoa, tất cả hàng xóm láng giềng đều bảo rằng cha ta thật có phúc khí, có thể cưới được một người phụ nữ tốt như vậy."
+Cuối cùng, Trần Bình An nhẹ nhàng lấy lại tinh thần, vuốt đầu Bùi Tiền, nói khẽ: "Sư phụ không sao đâu, nếu có tiếc nuối thì chỉ là mẫu thân không nhìn thấy ngày hôm nay. Ngươi không biết đó, mẫu thân của sư phụ cười rất đẹp. Ngày đó ở hẻm Nê Bình cùng hẻm Hạnh Hoa, tất cả hàng xóm láng giềng đều bảo rằng cha ta thật có phúc khí, có thể cưới được một người phụ nữ tốt như vậy."
 
-Đêm hôm đó, sau nửa đêm, Bùi Tiễn đã đặt đầu lên đùi sư phụ và từ từ thiếp đi.
+Đêm hôm đó, sau nửa đêm, Bùi Tiền đã đặt đầu lên đùi sư phụ và từ từ thiếp đi.
 
 Hừng đông hôm sau, Trần Bình An lại lần nữa rời quê hương.
 
@@ -76,23 +76,23 @@ Vì vậy, tiểu cô nương có bộ váy phấn đang ở trên núi Lạc Ph
 
 Trần Linh Quân vẫn quanh quẩn không ngừng, đi dạo khắp nơi, lần trước dự tiệc đã tạo danh tiếng, vì vậy có thêm nhiều bằng hữu "giang hồ". Từ lớn đến nhỏ các đỉnh núi, đều tỏ ra ân cần với vị ấy, một người ngồi ở vị trí cao ngất trong áo xanh. Ví dụ như Y Đái phong, lão tổ tông Kim Đan địa tiên, rất thích Trần Linh Quân đến làm khách. Một già một trẻ, uống rượu tâm tình, và nói khoác về những vĩ đại sự tích năm xưa của mình, thập phần hợp ý. Về chuyện này, Trần Bình An đã từng bí mật nói với Trần Linh Quân, rằng Y Đái phong có thể thường xuyên ghé thăm, vì vậy Trần Linh Quân có rất nhiều lực lượng, thật sự là tốt đẹp.
 
-Bùi Tiễn sau khi tiễn Tú Tú tỷ bằng hai túi bánh quai chèo, nhớ đến việc sư phụ giao cho, theo Trần Linh Quân đến Y Đái phong, mang theo vị tiên tử Thanh Mai Quan là Chu Quỳnh Lâm cùng xuống núi. Cô nàng Lưu Vân Nhuận, một con chồn bạc thích tham gia náo nhiệt, cũng hưởng ứng theo núi Lạc Phách. Chỉ có điều, con nha đầu đen thui này lúc nào cũng muốn kiểm tra tiểu gia hỏa, khiến cho Bùi Tiễn cảm thấy rất khó chịu. Trong lòng nàng uất ức mong mỏi, vật nhỏ sợ hãi cái gì, gan rất nhỏ, trên sách không phải có một thuyết pháp gọi là "góp ít thành nhiều" hay sao? Nàng cũng chỉ muốn làm mật y trang đương nhiên sẽ không hại đến hắn.
+Bùi Tiền sau khi tiễn Tú Tú tỷ bằng hai túi bánh quai chèo, nhớ đến việc sư phụ giao cho, theo Trần Linh Quân đến Y Đái phong, mang theo vị tiên tử Thanh Mai Quan là Chu Quỳnh Lâm cùng xuống núi. Cô nàng Lưu Vân Nhuận, một con chồn bạc thích tham gia náo nhiệt, cũng hưởng ứng theo núi Lạc Phách. Chỉ có điều, con nha đầu đen thui này lúc nào cũng muốn kiểm tra tiểu gia hỏa, khiến cho Bùi Tiền cảm thấy rất khó chịu. Trong lòng nàng uất ức mong mỏi, vật nhỏ sợ hãi cái gì, gan rất nhỏ, trên sách không phải có một thuyết pháp gọi là "góp ít thành nhiều" hay sao? Nàng cũng chỉ muốn làm mật y trang đương nhiên sẽ không hại đến hắn.
 
-Lúc Chu Liễm đang đãi khách, đã nhắc nhở Bùi Tiễn rằng có thể đi trường tư học bài. Nhưng Bùi Tiễn lẽ thẳng khí hùng, không thèm nhìn, đáp lại rằng vẫn muốn dẫn theo Chu Quỳnh Lâm đến Tú Tú tỷ ở Long Tuyền Kiếm Tông để giỡn chơi.
+Lúc Chu Liễm đang đãi khách, đã nhắc nhở Bùi Tiền rằng có thể đi trường tư học bài. Nhưng Bùi Tiền lẽ thẳng khí hùng, không thèm nhìn, đáp lại rằng vẫn muốn dẫn theo Chu Quỳnh Lâm đến Tú Tú tỷ ở Long Tuyền Kiếm Tông để giỡn chơi.
 
 Chu Liễm cười tủm tỉm, bảo rằng nàng đã vòi vĩnh đùa giỡn công phu năm ngày, như thế nào cũng nên đi dạo một vòng quanh nhà mình cùng các đỉnh núi của Nguyễn cô nương.
 
-Bùi Tiễn bắt đầu cò kè mặc cả cùng Chu Liễm, cuối cùng Chu Liễm đã "cố mà làm" nhượng thêm hai ngày, khiến Bùi Tiễn vui sướng không thôi, cảm giác mình đã thương lượng thành công.
+Bùi Tiền bắt đầu cò kè mặc cả cùng Chu Liễm, cuối cùng Chu Liễm đã "cố mà làm" nhượng thêm hai ngày, khiến Bùi Tiền vui sướng không thôi, cảm giác mình đã thương lượng thành công.
 
-Thực ra lúc đó, Trần Bình An và Chu Liễm đã nói rằng Bùi Tiễn chắc chắn sẽ lề mề. Nếu vậy hãy để cho nàng kéo dài thêm mười ngày nữa, qua đó, về sau chính là phải mang nàng đi trường tư rồi.
+Thực ra lúc đó, Trần Bình An và Chu Liễm đã nói rằng Bùi Tiền chắc chắn sẽ lề mề. Nếu vậy hãy để cho nàng kéo dài thêm mười ngày nữa, qua đó, về sau chính là phải mang nàng đi trường tư rồi.
 
 Cho nên nói, tiểu hồ ly chạm phải lão hồ ly, vẫn còn kém hơn rất nhiều.
 
-Hai ngày trước, Bùi Tiễn vui vẻ chạy nhảy, cười không ngừng, xem mọi thứ thật đẹp mắt, cầm tay gậy leo núi, dẫn đường cho Chu Quỳnh Lâm và Lưu Vân Nhuận, chẳng hề lạ lẫm gì với đỉnh núi lớn phía tây.
+Hai ngày trước, Bùi Tiền vui vẻ chạy nhảy, cười không ngừng, xem mọi thứ thật đẹp mắt, cầm tay gậy leo núi, dẫn đường cho Chu Quỳnh Lâm và Lưu Vân Nhuận, chẳng hề lạ lẫm gì với đỉnh núi lớn phía tây.
 
 Trước đây, đuổi theo con chó, bao nhiêu công sức mồ hôi cũng không phải uổng phí.
 
-Ở bên Long Tuyền Kiếm Tông, không chỉ có sự xuất hiện của một cô tiên tử Thanh Mai Quan nhanh nhẹn, mà cả Lưu Vân Nhuận cũng trở nên tự tin hơn. Nhất là khi họ nhìn thấy nữ tử mặc áo xanh mà nghe đồn là con gái duy nhất của thánh nhân Nguyễn Cung, Bùi Tiễn cách mấy lần suýt ôm bụng cười to, cố nén lại. Lúc ấy, Nguyễn Tú chỉ liếc mắt hai cái vào hai cô gái xa lạ, rồi cười nhìn về phía Bùi Tiễn. Bùi Tiễn chạy chậm đến gần, tự nhiên Nguyễn Tú quay xuống nhẹ cúi đầu, Bùi Tiễn kiễng gót chân, bên cạnh Tú Tú tỷ thì thầm, nói rằng sư phụ không thích các nàng, quyết không muốn họ đến núi Lạc Phách làm khách, nhưng mà sư phụ lại rất ưng ý tên Tống Viên, một tu sĩ trẻ tuổi của Y Đái phong, vì vậy khiến cho một đệ tử khai sơn như ta phải dẫn các nàng đến Tú Tú tỷ dạo chơi.
+Ở bên Long Tuyền Kiếm Tông, không chỉ có sự xuất hiện của một cô tiên tử Thanh Mai Quan nhanh nhẹn, mà cả Lưu Vân Nhuận cũng trở nên tự tin hơn. Nhất là khi họ nhìn thấy nữ tử mặc áo xanh mà nghe đồn là con gái duy nhất của thánh nhân Nguyễn Cung, Bùi Tiền cách mấy lần suýt ôm bụng cười to, cố nén lại. Lúc ấy, Nguyễn Tú chỉ liếc mắt hai cái vào hai cô gái xa lạ, rồi cười nhìn về phía Bùi Tiền. Bùi Tiền chạy chậm đến gần, tự nhiên Nguyễn Tú quay xuống nhẹ cúi đầu, Bùi Tiền kiễng gót chân, bên cạnh Tú Tú tỷ thì thầm, nói rằng sư phụ không thích các nàng, quyết không muốn họ đến núi Lạc Phách làm khách, nhưng mà sư phụ lại rất ưng ý tên Tống Viên, một tu sĩ trẻ tuổi của Y Đái phong, vì vậy khiến cho một đệ tử khai sơn như ta phải dẫn các nàng đến Tú Tú tỷ dạo chơi.
 
 Nguyễn Tú nở nụ cười.
 
@@ -102,27 +102,27 @@ Lưu Vân Nhuận lại đơn giản hơn, có địa tiên lão tổ làm ông 
 
 Hôm nay đã trở thành nơi mọi người biết đến, địa tiên Đổng Cốc của Đại Ly vương triều, chuyện của Nguyễn sư tỷ, chính là sự phụ, nhưng không có gì đáng kể.
 
-Trong khoảng thời gian này, Bùi Tiễn đã đi chơi ba ngày, trôi qua thời gian thần tiên, đến ngày thứ tư thì tiểu hắc than bắt đầu cảm thấy ưu sầu, đến ngày thứ năm thì đã mệt mỏi, ngày thứ sáu, cảm giác như trời long đất lở, đến ngày cuối cùng, từ Y Đái phong trở về, chỉ còn biết rũ đầu, kéo theo gậy leo núi. Trịnh Đại Phong khó khăn lắm mới chủ động bắt chuyện, nhưng Bùi Tiễn cũng chỉ đáp lại, lặng lẽ lên núi.
+Trong khoảng thời gian này, Bùi Tiền đã đi chơi ba ngày, trôi qua thời gian thần tiên, đến ngày thứ tư thì tiểu hắc than bắt đầu cảm thấy ưu sầu, đến ngày thứ năm thì đã mệt mỏi, ngày thứ sáu, cảm giác như trời long đất lở, đến ngày cuối cùng, từ Y Đái phong trở về, chỉ còn biết rũ đầu, kéo theo gậy leo núi. Trịnh Đại Phong khó khăn lắm mới chủ động bắt chuyện, nhưng Bùi Tiền cũng chỉ đáp lại, lặng lẽ lên núi.
 
-Ngày hôm sau, Bùi Tiễn sáng sớm đã chủ động tìm Chu lão đầu bếp, nói nàng đã xuống núi tốt rồi, sẽ không lạc đường.
+Ngày hôm sau, Bùi Tiền sáng sớm đã chủ động tìm Chu lão đầu bếp, nói nàng đã xuống núi tốt rồi, sẽ không lạc đường.
 
 Chu Liễm cũng đã đồng ý.
 
-Bùi Tiễn, để thể hiện lòng thành ý của mình, nhanh chóng chạy xuống núi. Khi đã ra xa khu vực núi Lạc Phách, nàng bắt đầu đi một cách ung dung, thảnh thơi, ghé qua khe nước bên cạnh để xem có cá hay không, rồi leo lên cây để thưởng ngoạn phong cảnh. Khi đến được trấn nhỏ bên kia, nàng cũng không vội vã đi vào hẻm Kỵ Long mà đi dọc bờ sông Long Tu, nhặt những viên đá nhỏ ném xuống mặt nước. Khi đã mệt, Bùi Tiễn ngồi nghỉ trên một viên đá lớn màu xanh bên bờ núi và ăn hạt dưa. Đến khi màn đêm buông xuống, nàng mới vui vẻ trở lại hẻm Kỵ Long. Nhưng khi nàng thấy Chu Liễm đang ngồi trên ghế đẩu ở cửa ra vào, cảm giác như có một cú sét đánh xuống mình.
+Bùi Tiền, để thể hiện lòng thành ý của mình, nhanh chóng chạy xuống núi. Khi đã ra xa khu vực núi Lạc Phách, nàng bắt đầu đi một cách ung dung, thảnh thơi, ghé qua khe nước bên cạnh để xem có cá hay không, rồi leo lên cây để thưởng ngoạn phong cảnh. Khi đến được trấn nhỏ bên kia, nàng cũng không vội vã đi vào hẻm Kỵ Long mà đi dọc bờ sông Long Tu, nhặt những viên đá nhỏ ném xuống mặt nước. Khi đã mệt, Bùi Tiền ngồi nghỉ trên một viên đá lớn màu xanh bên bờ núi và ăn hạt dưa. Đến khi màn đêm buông xuống, nàng mới vui vẻ trở lại hẻm Kỵ Long. Nhưng khi nàng thấy Chu Liễm đang ngồi trên ghế đẩu ở cửa ra vào, cảm giác như có một cú sét đánh xuống mình.
 
-Bùi Tiễn lập tức giả vờ khập khiễng, chống cây gậy leo núi, gương mặt tỏ ra đau khổ nói: "Chu lão đầu bếp, khi xuống núi, giữa đường, ta chạy vội quá nhanh, suýt chút nữa bị chó cắn, giờ mới đến đây."
+Bùi Tiền lập tức giả vờ khập khiễng, chống cây gậy leo núi, gương mặt tỏ ra đau khổ nói: "Chu lão đầu bếp, khi xuống núi, giữa đường, ta chạy vội quá nhanh, suýt chút nữa bị chó cắn, giờ mới đến đây."
 
 Chu Liễm chỉ "ồ" lên một tiếng, rồi nói: "Không sao không sao, dưỡng thương là quan trọng hơn. Ta sẽ quay về và viết thư cho sư phụ ngươi, nói rằng ngươi bị thương, tạm thời không cần đi học."
 
-Bùi Tiễn nhíu mày, ngồi xuống ngưỡng cửa. Trong cửa hàng, Thạch Nhu đang miệt mài đập bàn tính, âm thanh nghe rất khó chịu. Bùi Tiễn buồn bực nói: "Sáng mai ta vẫn sẽ đi học, đừng nói gió mưa hay bão tuyết, ngay cả nếu trời có rơi dao găm, cũng không thể ngăn ta."
+Bùi Tiền nhíu mày, ngồi xuống ngưỡng cửa. Trong cửa hàng, Thạch Nhu đang miệt mài đập bàn tính, âm thanh nghe rất khó chịu. Bùi Tiền buồn bực nói: "Sáng mai ta vẫn sẽ đi học, đừng nói gió mưa hay bão tuyết, ngay cả nếu trời có rơi dao găm, cũng không thể ngăn ta."
 
 Chu Liễm cười hỏi: "Vậy để ta tiễn ngươi đi học, hay để Thạch Nhu tỷ tỷ tiễn?"
 
-Bùi Tiễn suy nghĩ một chút, gạt đi nụ cười, đáp: "Để Thạch Nhu tỷ tỷ đi, còn ngươi, Chu lão đầu bếp, có việc trên núi nhiều lắm."
+Bùi Tiền suy nghĩ một chút, gạt đi nụ cười, đáp: "Để Thạch Nhu tỷ tỷ đi, còn ngươi, Chu lão đầu bếp, có việc trên núi nhiều lắm."
 
 Không ngờ Thạch Nhu nhẹ nhàng lên tiếng: "Ta sẽ không đi. Để cho hắn tiễn ngươi đi học đi."
 
-Bùi Tiễn liếc nhìn, không nói gì về nhân tình, nhưng sau đó chỉ nghĩ đến việc ăn hạt dưa của mình.
+Bùi Tiền liếc nhìn, không nói gì về nhân tình, nhưng sau đó chỉ nghĩ đến việc ăn hạt dưa của mình.
 
 Thạch Nhu thở dài.
 
@@ -136,11 +136,11 @@ Khi mặc một bộ y phục tiên nhân, Thạch Nhu không thể không tự 
 
 Sầm Uyên Ky cũng như vậy, không nhận ra chỗ đáng ngưỡng mộ của chính mình. Sau khi lên núi, biết rõ rằng mình là một phần linh hồn của Chu lão tiên sinh, nhưng chỉ xem Trần Bình An như một lão bộc tệ. Tuy nhiên, Sầm Uyên Ky vẫn luôn đón nhận và đối đãi với Chu Liễm, cảm ơn lòng tốt của lão nhân.
 
-Tất cả những điều thiện ý này rất dễ bị xem nhẹ. Trần Bình An hy vọng Bùi Tiễn có thể tự phát hiện ra những điều đáng ngưỡng mộ ở người khác.
+Tất cả những điều thiện ý này rất dễ bị xem nhẹ. Trần Bình An hy vọng Bùi Tiền có thể tự phát hiện ra những điều đáng ngưỡng mộ ở người khác.
 
-Trần Bình An không ép Bùi Tiễn phải như vậy, nhưng rất cần phải hiểu rõ về điều này.
+Trần Bình An không ép Bùi Tiền phải như vậy, nhưng rất cần phải hiểu rõ về điều này.
 
-Trần Bình An luôn ăn cơm mà không để lại một hạt cơm thừa, nhưng Bùi Tiễn cũng như Trịnh Đại Phong hay Chu Liễm thì không chú ý đến điều đó. Họ ăn nhiều hơn, trên bàn thức ăn cũng phong phú hơn, có khi không ăn hết, và khi "dư lấy" thì Trần Bình An cũng không bắt buộc họ phải sửa đổi.
+Trần Bình An luôn ăn cơm mà không để lại một hạt cơm thừa, nhưng Bùi Tiền cũng như Trịnh Đại Phong hay Chu Liễm thì không chú ý đến điều đó. Họ ăn nhiều hơn, trên bàn thức ăn cũng phong phú hơn, có khi không ăn hết, và khi "dư lấy" thì Trần Bình An cũng không bắt buộc họ phải sửa đổi.
 
 Đó là một việc nhỏ.
 
@@ -152,127 +152,127 @@ Có lẽ, năm đó Cố Xán và Lưu Tiện Dương chỉ cảm thấy việc 
 
 Nhưng trong ánh mắt của những "tiền bối" như Chu Liễm và Trịnh Đại Phong, những điều ấy trở nên rõ nét, tuy rằng họ không nói ra.
 
-Tương tự, Trần Bình An khi đối diện với các lựa chọn quan trọng trong cuộc sống, dù có thể là những điều như trả giá và thiện ý đối với người khác, nhưng ông vẫn phải hỏi Thùy Hữu Biên, hỏi Thạch Nhu, hỏi Bùi Tiễn.
+Tương tự, Trần Bình An khi đối diện với các lựa chọn quan trọng trong cuộc sống, dù có thể là những điều như trả giá và thiện ý đối với người khác, nhưng ông vẫn phải hỏi Thùy Hữu Biên, hỏi Thạch Nhu, hỏi Bùi Tiền.
 
 Sự bình thản này không phải là điều sách vở giảng dạy, thậm chí không phải Trần Bình An có ý học hỏi từ đó mà là truyền thống gia đình cho phép, qua những năm tháng khó khăn, từng chút một vượt qua.
 
-Cuối cùng, Chu Liễm vẫn là người dẫn Bùi Tiễn đến trường tư.
+Cuối cùng, Chu Liễm vẫn là người dẫn Bùi Tiền đến trường tư.
 
-Sáng hôm sau, Bùi Tiễn khoanh tay trước ngực, vẻ mặt nghiêm túc nhìn về phía bàn ăn gia đình.
+Sáng hôm sau, Bùi Tiền khoanh tay trước ngực, vẻ mặt nghiêm túc nhìn về phía bàn ăn gia đình.
 
 Ngoài rương trúc nàng vác trên người, trên bàn còn có một cây gậy leo núi, giấy vàng bùa chú, và một thanh đao trúc, mà những thứ đó thì không thể mang theo! Thực sự là phải đến trường tư, nhìn xem thầy giáo ra sao!
 
-Bùi Tiễn thở dài chán nản, đứng dậy, mở cửa, ngẩng đầu lên, vào lúc này nàng cuối cùng cảm thấy một chút thông suốt, rốt cuộc hiểu rõ câu nói "Mặc dù ngàn vạn người ta quyết rồi" trên sách có ý nghĩa gì.
+Bùi Tiền thở dài chán nản, đứng dậy, mở cửa, ngẩng đầu lên, vào lúc này nàng cuối cùng cảm thấy một chút thông suốt, rốt cuộc hiểu rõ câu nói "Mặc dù ngàn vạn người ta quyết rồi" trên sách có ý nghĩa gì.
 
-Chỉ có điều nàng lén giấu một túi hạt dưa, trong giờ học, nàng dĩ nhiên không dám ăn, một khi đến trường tư mà chạy đến núi Lạc Phách để cáo trạng, Bùi Tiễn cũng biết nàng không có lý do gì để làm vậy, đến cuối cùng sư phụ chắc chắn sẽ không bênh vực nàng, có dư thời gian thì không thể bạc đãi chính mình sao? Còn không tìm một chỗ vắng người để ăn hạt dưa?
+Chỉ có điều nàng lén giấu một túi hạt dưa, trong giờ học, nàng dĩ nhiên không dám ăn, một khi đến trường tư mà chạy đến núi Lạc Phách để cáo trạng, Bùi Tiền cũng biết nàng không có lý do gì để làm vậy, đến cuối cùng sư phụ chắc chắn sẽ không bênh vực nàng, có dư thời gian thì không thể bạc đãi chính mình sao? Còn không tìm một chỗ vắng người để ăn hạt dưa?
 
-Trên đường đi, Bùi Tiễn giữ im lặng, lén lén lút lút đi qua từng ngõ ngách, tình cờ gặp một con ngỗng trắng lớn, nhưng chưa kịp làm gì, con ngỗng trắng đã hoảng sợ chạy trốn.
+Trên đường đi, Bùi Tiền giữ im lặng, lén lén lút lút đi qua từng ngõ ngách, tình cờ gặp một con ngỗng trắng lớn, nhưng chưa kịp làm gì, con ngỗng trắng đã hoảng sợ chạy trốn.
 
-Tâm trạng của Bùi Tiễn cuối cùng đã tốt lên phần nào, khi nàng cưỡi ngựa ra khỏi giang hồ, có thể vẫn cảm thấy có một chút không yên, hiểu rõ sự khó khăn của mình.
+Tâm trạng của Bùi Tiền cuối cùng đã tốt lên phần nào, khi nàng cưỡi ngựa ra khỏi giang hồ, có thể vẫn cảm thấy có một chút không yên, hiểu rõ sự khó khăn của mình.
 
-Chu Liễm đưa Bùi Tiễn đến cửa trường tư, dặn dò: "Cãi nhau thì nhiều, đánh nhau thì ít."
+Chu Liễm đưa Bùi Tiền đến cửa trường tư, dặn dò: "Cãi nhau thì nhiều, đánh nhau thì ít."
 
-Bùi Tiễn lộ vẻ mặt bướng bỉnh: "Nói nhảm gì mà nhảm, ta xem như mình là người câm vậy."
+Bùi Tiền lộ vẻ mặt bướng bỉnh: "Nói nhảm gì mà nhảm, ta xem như mình là người câm vậy."
 
 Chu Liễm chỉ phất tay.
 
-Bùi Tiễn cảm thấy hơi không tự nhiên, hai chân như không nghe theo sự điều khiển, nếu không thì sáng mai lại phải học bài? Trễ một ngày cũng không quan trọng. Nàng lén quay đầu, và thấy Chu Liễm vẫn đứng ở đó, Bùi Tiễn có chút thất vọng, lão đầu bếp này thật sự rảnh rỗi đến mức sợ, hay là nhanh chóng quay về núi Lạc Phách mà nấu ăn đi?
+Bùi Tiền cảm thấy hơi không tự nhiên, hai chân như không nghe theo sự điều khiển, nếu không thì sáng mai lại phải học bài? Trễ một ngày cũng không quan trọng. Nàng lén quay đầu, và thấy Chu Liễm vẫn đứng ở đó, Bùi Tiền có chút thất vọng, lão đầu bếp này thật sự rảnh rỗi đến mức sợ, hay là nhanh chóng quay về núi Lạc Phách mà nấu ăn đi?
 
 Trường tư bên này có một vị thầy trẻ đang chờ sẵn, mặt mỉm cười.
 
 Vị thầy trẻ tuổi này đã từng nói chuyện với Trần Bình An, vì vậy hai vị thầy giáo từ Trần thị quận Long Vĩ đã có sự bàn bạc và gửi thư trực tiếp về gia tộc. Đại công tử Trần Tùng Phong tự thân hồi âm, dặn trường tư bên này tiếp đãi đúng mực, không cần coi như kẻ thù, cũng không cần phải nịnh bợ quá đà, rất nhiều quy tắc cần tuân thủ, nhưng một số việc có thể xử lý linh hoạt.
 
-Thực ra, Bùi Tiễn không phải sợ người lạ, nếu không thì trước đây, khi còn là đứa trẻ ở vùng biên giới Hồ Nhi thuộc Đại Tuyền vương triều, nàng có thể đã lừa gạt được một số lão đạo, làm cho họ kiêng dè mà không dám nói nặng lời, mà lễ phép đưa nàng trở về khách sạn.
+Thực ra, Bùi Tiền không phải sợ người lạ, nếu không thì trước đây, khi còn là đứa trẻ ở vùng biên giới Hồ Nhi thuộc Đại Tuyền vương triều, nàng có thể đã lừa gạt được một số lão đạo, làm cho họ kiêng dè mà không dám nói nặng lời, mà lễ phép đưa nàng trở về khách sạn.
 
-Bùi Tiễn chỉ đơn thuần không thích học thôi.
+Bùi Tiền chỉ đơn thuần không thích học thôi.
 
-Vị thầy trẻ tuổi đã giới thiệu Bùi Tiễn, chỉ rằng nàng là Bùi Tiễn, đến từ hẻm Kỵ Long.
+Vị thầy trẻ tuổi đã giới thiệu Bùi Tiền, chỉ rằng nàng là Bùi Tiền, đến từ hẻm Kỵ Long.
 
-Khi nhắc đến cái tên "Bùi Tiễn" rất thú vị này, trong lớp học lập tức vang lên không ít tiếng cười. Vị thầy trẻ nhíu mày, để trách một vị lão thầy dạy ban hành và giải thích, lập tức lên tiếng quở trách một phen, khiến cả phòng học trở nên im lặng.
+Khi nhắc đến cái tên "Bùi Tiền" rất thú vị này, trong lớp học lập tức vang lên không ít tiếng cười. Vị thầy trẻ nhíu mày, để trách một vị lão thầy dạy ban hành và giải thích, lập tức lên tiếng quở trách một phen, khiến cả phòng học trở nên im lặng.
 
-Bùi Tiễn không để ý, chỉ liếc mắt nhìn quanh, rồi khẽ nở nụ cười, thầm nghĩ rằng các ngươi hãy chờ xem đi.
+Bùi Tiền không để ý, chỉ liếc mắt nhìn quanh, rồi khẽ nở nụ cười, thầm nghĩ rằng các ngươi hãy chờ xem đi.
 
 Nàng tìm một chỗ trống để ngồi xuống, đặt rương trúc bên cạnh bàn học, bắt đầu giả vờ như mình đang chăm chú lắng nghe giảng bài.
 
-Sau hai tiết học, Bùi Tiễn bắt đầu buồn ngủ, thật sự là rất khó khăn. Sau khi hết giờ, nàng đã tìm được một cơ hội, không đi ra cửa chính mà lén lút đi ra cửa bên.
+Sau hai tiết học, Bùi Tiền bắt đầu buồn ngủ, thật sự là rất khó khăn. Sau khi hết giờ, nàng đã tìm được một cơ hội, không đi ra cửa chính mà lén lút đi ra cửa bên.
 
-Khi ra ngoài, Bùi Tiễn nhìn thấy Chu Liễm đang ngồi ven đường ăn hạt dưa.
+Khi ra ngoài, Bùi Tiền nhìn thấy Chu Liễm đang ngồi ven đường ăn hạt dưa.
 
-Bùi Tiễn bước ra với khuôn mặt tươi cười, đảo mắt nhìn xung quanh rồi hỏi: "Chu lão đầu bếp, ngươi đang làm gì vậy?"
+Bùi Tiền bước ra với khuôn mặt tươi cười, đảo mắt nhìn xung quanh rồi hỏi: "Chu lão đầu bếp, ngươi đang làm gì vậy?"
 
 Chu Liễm đang gặm hạt dưa, cười đáp: "Ôm cây đợi thỏ."
 
-Bùi Tiễn cười lớn: "Nơi đây đâu phải rừng sâu núi thẳm, tiểu lão đệ nào ở đây chứ!"
+Bùi Tiền cười lớn: "Nơi đây đâu phải rừng sâu núi thẳm, tiểu lão đệ nào ở đây chứ!"
 
-Bùi Tiễn quay người rời đi.
+Bùi Tiền quay người rời đi.
 
 Chu lão đầu bếp này quả thật kiên trì, có vẻ như hôm nay không thích hợp để cúp học.
 
-Vài ngày trôi qua, mỗi khi Bùi Tiễn muốn ra ngoài, hắn lại thấy Chu Liễm. Cuối cùng, Bùi Tiễn đành phải chấp nhận số phận. Mặc dù tuổi hắn không nhỏ, nhưng ở trường tư, hắn trông không khác gì những đứa trẻ mười mấy tuổi khác. Vì vậy, các bạn học cùng lớp đều nhỏ tuổi hơn hắn nhiều.
+Vài ngày trôi qua, mỗi khi Bùi Tiền muốn ra ngoài, hắn lại thấy Chu Liễm. Cuối cùng, Bùi Tiền đành phải chấp nhận số phận. Mặc dù tuổi hắn không nhỏ, nhưng ở trường tư, hắn trông không khác gì những đứa trẻ mười mấy tuổi khác. Vì vậy, các bạn học cùng lớp đều nhỏ tuổi hơn hắn nhiều.
 
-Bùi Tiễn bắt đầu làm quen với cuộc sống học tập tại trường tư. Khi thầy giáo giảng bài, nàng chỉ lắng nghe cho qua, giờ học kết thúc thì khoanh tay trước ngực, nhắm mắt dưỡng thần. Ai cũng không để ý, mà nàng thì thầm vui mừng, thỏa mãn với việc lừa gạt những người xung quanh.
+Bùi Tiền bắt đầu làm quen với cuộc sống học tập tại trường tư. Khi thầy giáo giảng bài, nàng chỉ lắng nghe cho qua, giờ học kết thúc thì khoanh tay trước ngực, nhắm mắt dưỡng thần. Ai cũng không để ý, mà nàng thì thầm vui mừng, thỏa mãn với việc lừa gạt những người xung quanh.
 
-Hôm nay, Bùi Tiễn lại bắt đầu du thần trong lớp học.
+Hôm nay, Bùi Tiền lại bắt đầu du thần trong lớp học.
 
-Đột nhiên, nàng quay đầu nhìn lại và nhận thấy có một vị công tử trẻ tuổi mặc nho sam, bên cạnh có mấy vị quản sự và thầy đồ đi cùng. Họ không dừng lại, nhưng Bùi Tiễn lại cảm thấy người đó liếc nhìn nàng.
+Đột nhiên, nàng quay đầu nhìn lại và nhận thấy có một vị công tử trẻ tuổi mặc nho sam, bên cạnh có mấy vị quản sự và thầy đồ đi cùng. Họ không dừng lại, nhưng Bùi Tiền lại cảm thấy người đó liếc nhìn nàng.
 
-Chiều hôm đó, Bùi Tiễn từ chối sự mời gọi của hai tiểu nha đầu, một mình với chiếc rương trúc nhỏ, vội vã chạy về hẻm Kỵ Long.
+Chiều hôm đó, Bùi Tiền từ chối sự mời gọi của hai tiểu nha đầu, một mình với chiếc rương trúc nhỏ, vội vã chạy về hẻm Kỵ Long.
 
 Khi đến nơi, nàng phát hiện Chu Liễm đã từ núi Lạc Phách chạy tới hậu viện của cửa hàng. Không chỉ vậy, người mà lúc trước nàng thấy ở trường tư đang ngồi bên cạnh Chu lão đầu bếp, nói cười vui vẻ.
 
-Bùi Tiễn cúi người chào: "Tiên sinh tốt."
+Bùi Tiền cúi người chào: "Tiên sinh tốt."
 
 Không còn cách nào khác, sư phụ của nàng rất coi trọng lễ nghi, nàng là khai sơn đại đệ tử, không thể để người khác nghĩ sư phụ mình không dạy dỗ đồ đệ.
 
-Trẻ tuổi thư sinh cười nói: "Ngươi chính là Bùi Tiễn phải không? Ở trường tư có quen không?"
+Trẻ tuổi thư sinh cười nói: "Ngươi chính là Bùi Tiền phải không? Ở trường tư có quen không?"
 
-Bùi Tiễn như gà con mổ thóc, mắt sáng rực, cất cao giọng: "Rất tốt ạ, các tiên sinh học vấn lớn quá, thực nên đi thư viện làm quân tử hiền nhân, các bạn cùng học siêng năng đọc sách, về sau chắc chắn sẽ trở thành các tiến sĩ lão gia."
+Bùi Tiền như gà con mổ thóc, mắt sáng rực, cất cao giọng: "Rất tốt ạ, các tiên sinh học vấn lớn quá, thực nên đi thư viện làm quân tử hiền nhân, các bạn cùng học siêng năng đọc sách, về sau chắc chắn sẽ trở thành các tiến sĩ lão gia."
 
 Thạch Nhu ở quầy bên cạnh không thể nhịn cười.
 
-Chu Liễm không làm lộ rõ cái tài năng tâng bốc của Bùi Tiễn.
+Chu Liễm không làm lộ rõ cái tài năng tâng bốc của Bùi Tiền.
 
-Trẻ tuổi thư sinh dường như có chút không thoải mái. Lời tâng bốc của Bùi Tiễn có phần khiêm tốn, khiến cho vị cháu đích tôn họ Trần này chẳng biết nói gì cho phải. Dù sao, trẻ nhỏ cũng nên chân thành, không thể lạnh nhạt với sự thiện ý của tiểu cô nương. Đến Trần Tùng Phong không dễ, hắn đành phải mỉm cười gật đầu với nàng.
+Trẻ tuổi thư sinh dường như có chút không thoải mái. Lời tâng bốc của Bùi Tiền có phần khiêm tốn, khiến cho vị cháu đích tôn họ Trần này chẳng biết nói gì cho phải. Dù sao, trẻ nhỏ cũng nên chân thành, không thể lạnh nhạt với sự thiện ý của tiểu cô nương. Đến Trần Tùng Phong không dễ, hắn đành phải mỉm cười gật đầu với nàng.
 
-Bùi Tiễn lại cúi đầu, sau đó nhanh chóng chạy vào phòng mình, nhẹ nhàng đóng cửa và bắt đầu sao chép sách. Chuyện bên ngoài trường tư lại trở thành điều duy nhất nàng chú tâm.
+Bùi Tiền lại cúi đầu, sau đó nhanh chóng chạy vào phòng mình, nhẹ nhàng đóng cửa và bắt đầu sao chép sách. Chuyện bên ngoài trường tư lại trở thành điều duy nhất nàng chú tâm.
 
-Sau khi chép xong sách, Bùi Tiễn phát hiện vị khách đã ra về, còn Chu Liễm vẫn ngồi bên cạnh, trong lòng ôm nhiều món đồ.
+Sau khi chép xong sách, Bùi Tiền phát hiện vị khách đã ra về, còn Chu Liễm vẫn ngồi bên cạnh, trong lòng ôm nhiều món đồ.
 
-Bùi Tiễn cầm gậy leo núi, tập luyện một tràng kiếm pháp. Dừng lại một chút, nàng hỏi: "Ngươi tìm ta có chuyện gì không?"
+Bùi Tiền cầm gậy leo núi, tập luyện một tràng kiếm pháp. Dừng lại một chút, nàng hỏi: "Ngươi tìm ta có chuyện gì không?"
 
 Chu Liễm đáp: "Có chuyện tốt."
 
-Bùi Tiễn mở to mắt: "Thế nào, có tiền gửi tới rồi sao?"
+Bùi Tiền mở to mắt: "Thế nào, có tiền gửi tới rồi sao?"
 
 Chu Liễm cười nói: "Ôi! Ngươi ăn nói khéo thật, đúng là bị ngươi nói trúng rồi."
 
-Bùi Tiễn hỏi: "Có thể chia tiền không?"
+Bùi Tiền hỏi: "Có thể chia tiền không?"
 
 "Không có phần của ngươi."
 
 Chu Liễm một cách trân trọng nâng niu ba cái hộp, nâng tay áo lên, nhẹ nhàng lắc đầu nói: "Là sư phụ của ngươi - người bạn của ông, Lưu Tiện Dương, ở Bà Sa châu đã gửi cho chúng ta một phong thư cùng ba món quà. Trong thư nói rằng, trong đó có gửi tới thiếu gia một quyển sách, bên trong cất giấu một tấm "Gió lật sách" khó mua với giá một vạn kim; còn có một cây quạt nan pháp bảo Thần Tiêu, nói là nó có thể trấn áp tất cả ác quỷ trong cuộc sống. Cuối cùng là á cá Cật Mặc, Lưu Tiện Dương nghe nói thiếu gia đã về nhà, nên đem theo một con có phẩm cấp rất cao, giao cho thiếu gia nuôi."
 
-Bùi Tiễn tươi cười rạng rỡ, giơ ngón tay cái tán dương: "Lưu Tiện Dương, thật biết cách! Không hổ là bạn tốt nhất của sư phụ ta, ra tay hào phóng, lại chân thật!"
+Bùi Tiền tươi cười rạng rỡ, giơ ngón tay cái tán dương: "Lưu Tiện Dương, thật biết cách! Không hổ là bạn tốt nhất của sư phụ ta, ra tay hào phóng, lại chân thật!"
 
 Chu Liễm mỉm cười nói: "Bạn bè bên ngoài cũng là người thông minh, có vẻ như lần này đi học không có uổng phí. Nếu không, từ biệt lâu ngày, hoàn cảnh khác nhau, chẳng lẽ đến lúc gặp lại, không biết gì nhau?"
 
-Bùi Tiễn hỏi: "Cái "Gió lật sách" và cá Cật Mặc, ta có thể xem qua không?"
+Bùi Tiền hỏi: "Cái "Gió lật sách" và cá Cật Mặc, ta có thể xem qua không?"
 
 Chu Liễm đứng dậy nói: "Gió lật sách thì không thể động vào, phải đợi thiếu gia về núi Lạc Phách mới được. Còn cá Cật Mặc, ta sẽ nuôi trước, đợi ngươi về rồi có thể tới xem."
 
-Bùi Tiễn chợt hỏi: "Số tiền đó, có phải trong nhà chúng ta hay ai đó rút ra không?"
+Bùi Tiền chợt hỏi: "Số tiền đó, có phải trong nhà chúng ta hay ai đó rút ra không?"
 
 Chu Liễm cười đáp: "Trong thư ghi rõ, bảo cho thiếu gia bỏ tiền ra, hôm nay đã trở thành đại địa chủ rồi, đừng có tiếc, nếu đau đầu thì tự chịu."
 
-Bùi Tiễn bực bội nói: "Nói thì nhẹ nhàng quá, trả cá Cật Mặc lại đi! Ta và Thạch Nhu tỷ tỷ trong hẻm Kỵ Long trông coi hai gian cửa hàng, một tháng chỉ kiếm được mười mấy lượng bạc!"
+Bùi Tiền bực bội nói: "Nói thì nhẹ nhàng quá, trả cá Cật Mặc lại đi! Ta và Thạch Nhu tỷ tỷ trong hẻm Kỵ Long trông coi hai gian cửa hàng, một tháng chỉ kiếm được mười mấy lượng bạc!"
 
 Chu Liễm liếc mắt: "Có bản lĩnh thì đi nói với sư phụ thử xem?"
 
-Bùi Tiễn lập tức xua tan nụ cười, "Phái người đưa tin, lại tốn tiền, nói cái gì thì nói, cứ như vậy đi. Lưu Tiện Dương, có thể sư phụ không tiện mở lời, nhưng sau này ta sẽ nói với hắn."
+Bùi Tiền lập tức xua tan nụ cười, "Phái người đưa tin, lại tốn tiền, nói cái gì thì nói, cứ như vậy đi. Lưu Tiện Dương, có thể sư phụ không tiện mở lời, nhưng sau này ta sẽ nói với hắn."
 
 Chu Liễm cười nhạo: "Ngươi á? Đến lúc đó cả núi Lạc Phách đều nghe ngươi tâng bốc đấy."
 
-Bùi Tiễn ngồi trên bậc thang, không nói tiếng nào, cảm thấy chán nản.
+Bùi Tiền ngồi trên bậc thang, không nói tiếng nào, cảm thấy chán nản.
 
 Chu Liễm cũng chẳng bận tâm, trẻ nhỏ mà, vui vẻ cũng một ngày, buồn bã cũng một ngày.
 
@@ -350,7 +350,7 @@ Sau đó, lại có ba thầy trò đến thăm núi Lạc Phách.
 
 Đó là một lão đạo nhân mù, đang mang biểu ngữ, gọi một chàng thanh niên chân thọt, cùng một cô gái tròn mặt tên là Tửu Nhi.
 
-Họ ba người đầu tiên đi đến cửa hàng Kỵ Long, Bùi Tiễn dẫn đường, cùng nhau trở về núi Lạc Phách.
+Họ ba người đầu tiên đi đến cửa hàng Kỵ Long, Bùi Tiền dẫn đường, cùng nhau trở về núi Lạc Phách.
 
 Lão đạo nhân mù vẫn cảm thấy bất an trong lòng, nghe nói Trần Bình An không có trên núi, cảm giác như mình đã bước vào một cái gì đó không đáng tin cậy, nhưng sau khi cùng với Chu quản sự ở núi Lạc Phách hợp tác về, thì yên tâm hơn rất nhiều. Sau khi nói chuyện xong, lão đạo nhân tự giật mình khi nhận ra mình, dường như trong áo hay bên trong chăn đều đã có mặt mũi. Hôm nay lão còn không coi là cửa thừa, mà chỉ lấy thân phận môn khách lĩnh một phần lương bổng tiên gia tu sĩ, tại tiệm Thảo Đầu bên hẻm Kỵ Long đặt chân. Còn về đôi đồ đệ của lão, phải chờ đến khi họ đạt được cấp độ Ngũ Cảnh mới có thể được công nhận là môn khách. Tuy nhiên trước đó, núi Lạc Phách sẽ giúp đỡ về tài chính, cho cả hai đều có thể chi một khoản tiền thần tiên, những điều này đều không có gì khó nói.
 
@@ -364,11 +364,11 @@ Khi xuống núi Lạc Phách, đi đường lão cảm thấy như đang bay b�
 
 Dù sao, quản sự Chu Liễm ở núi Lạc Phách đã không nghe theo lời mời, không muốn tự mình tiễn bọn họ đến sơn môn mà bỏ qua.
 
-Bùi Tiễn vẫn đồng hành cùng ba thầy trò rời khỏi núi Lạc Phách. Cùng nhau đi lại, hắn không cảm thấy vất vả, chưa kể có thể gặp lại tiểu bạch xa xa cách từ lâu, thật là vui vẻ.
+Bùi Tiền vẫn đồng hành cùng ba thầy trò rời khỏi núi Lạc Phách. Cùng nhau đi lại, hắn không cảm thấy vất vả, chưa kể có thể gặp lại tiểu bạch xa xa cách từ lâu, thật là vui vẻ.
 
-Lúc này, Bùi Tiễn quay đầu lại, nhìn thấy lão đầu bếp đang chắp tay sau lưng, chậm rãi bước lên núi.
+Lúc này, Bùi Tiền quay đầu lại, nhìn thấy lão đầu bếp đang chắp tay sau lưng, chậm rãi bước lên núi.
 
-Bùi Tiễn gãi gãi đầu, dừng lại bên lão đầu bếp. Lão ngồi như một mặt hồ yên ả giữa tòa nhà cao tầng, như thể có thêm một gương mặt mơ hồ của một chàng trai trẻ, trên sách có câu nói nào đó, "dây thắt lưng làm gió", chỉ có thể diễn đạt ý tứ như vậy.
+Bùi Tiền gãi gãi đầu, dừng lại bên lão đầu bếp. Lão ngồi như một mặt hồ yên ả giữa tòa nhà cao tầng, như thể có thêm một gương mặt mơ hồ của một chàng trai trẻ, trên sách có câu nói nào đó, "dây thắt lưng làm gió", chỉ có thể diễn đạt ý tứ như vậy.
 
 Ngẫu Hoa phúc địa, kinh thành Nam Uyển quốc.
 

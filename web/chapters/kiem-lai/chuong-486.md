@@ -126,7 +126,7 @@ Trần Bình An lần lượt đi chậm rãi trên lan can, đến cuối cùng
 
 Bây giờ Trần Bình An không biết rằng sâu trong nội tâm mình, từng ý nghĩ đã khắc sâu vào đầu, chúng giống như những hạt giống trong lòng, sẽ nảy mầm, có thể nhiều cái sẽ chết non trên đường, nhưng có thể sẽ có ngày nào đó nở hoa kết trái.
 
-Trần Bình An càng không hay biết rằng, những câu chữ được khắc sâu trên các thẻ trúc, đã nhiều lần bị hắn miệt mài nuốt lấy và lẩm bẩm, thậm chí dưới ánh mặt trời cùng khí trời trong xanh, khiến cho Bùi Tiễn đi phơi nắng những ghi chép mà từ tận đáy lòng hắn nhận thức, coi đó là những câu chữ đẹp đẽ trên thẻ tre.
+Trần Bình An càng không hay biết rằng, những câu chữ được khắc sâu trên các thẻ trúc, đã nhiều lần bị hắn miệt mài nuốt lấy và lẩm bẩm, thậm chí dưới ánh mặt trời cùng khí trời trong xanh, khiến cho Bùi Tiền đi phơi nắng những ghi chép mà từ tận đáy lòng hắn nhận thức, coi đó là những câu chữ đẹp đẽ trên thẻ tre.
 
 Dù là những câu chữ rất xấu xí, đúng sai ra sao, tất cả đều là những hạt giống mà hắn đã gieo vào lòng.
 
@@ -294,7 +294,7 @@ Chỉ duy nhất một sự kiện, liên quan đến một người.
 
 Trong đời này, không có sự phân biệt giữa gần gũi và xa lạ, đây là lời tự nhủ của Trần Bình An.
 
-Bùi Tiễn bỗng nhiên tỉnh dậy, như vừa trải qua một cơn ác mộng.
+Bùi Tiền bỗng nhiên tỉnh dậy, như vừa trải qua một cơn ác mộng.
 
 Nàng suy nghĩ một chút, nhưng đã quên nội dung của cơn ác mộng, lau mồ hôi trên trán, trong trạng thái mơ màng, liền tìm một lá bùa chú dán lên trán và tiếp tục ngủ.
 
@@ -310,7 +310,7 @@ Trong lòng nàng, giếng nước này đang tràn đầy.
 
 Có lẽ một ngày nào đó, ánh trăng trong nước sẽ gặp lại ngọn đèn trên miệng giếng.
 
-Bùi Tiễn trong giấc ngủ say vô thức đưa tay đặt lên ngực, nơi đó nàng cất giấu một chiếc túi gấm nhỏ do Thôi Đông Sơn dạy cho, nói rằng ngày nào đó nếu sư phụ tổn thương đến tâm, nàng sẽ phải lấy ra để đưa cho sư phụ.
+Bùi Tiền trong giấc ngủ say vô thức đưa tay đặt lên ngực, nơi đó nàng cất giấu một chiếc túi gấm nhỏ do Thôi Đông Sơn dạy cho, nói rằng ngày nào đó nếu sư phụ tổn thương đến tâm, nàng sẽ phải lấy ra để đưa cho sư phụ.
 
 Trần Bình An không ngủ suốt đêm.
 

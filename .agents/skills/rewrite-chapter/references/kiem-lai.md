@@ -53,4 +53,4 @@ Tên kèm hậu tố Hán-Việt được giữ: Chính Dương sơn, Kim Ô cun
 
 Mùng Một và Mười Lăm (hai phi kiếm), Tiểu Phong Đô, hồ lô dưỡng kiếm, trường sinh kiều, trảm long đài, tẩy kiếm, phù chu, thần nữ đồ, thanh sam, Bao Phục trai, núi Lạc Phách, biệt danh "người tốt huynh" của Trần Bình An.
 
-Danh sách tên riêng chuẩn: xem mục 11 của `docs/style-guide-kiem-lai.md`. Các mục khác của file đó thuộc cách làm cũ. Tên chỉ có ở ch.578+ chưa được xác minh; "Tùy Cảnh Rừng" có thể là "Cảnh Trừng", nên giữ nguyên và báo người dùng thay vì tự đổi.
+Danh sách tên nhân vật dùng chung: [docs/nhan-vat-kiem-lai.md](../../../../docs/nhan-vat-kiem-lai.md). Bắt buộc đọc trước khi dịch, tra tên chuẩn, biến thể sai và ngoại lệ tại đó. Khi người dùng chốt hoặc sửa tên, cập nhật file chung thay vì tạo thêm bảng tên trong hồ sơ này. Thuật ngữ và địa danh tham khảo mục 11 của `docs/style-guide-kiem-lai.md`.

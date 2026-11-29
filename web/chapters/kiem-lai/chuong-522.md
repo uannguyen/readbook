@@ -16,11 +16,11 @@ Từ khoảnh khắc này, Thạch Nhu đã rõ ràng cách giao tiếp với l�
 
 Lão nhân dừng chân nhìn về phía xa.
 
-Một con rắn đen lớn có bụng lấp lánh, sinh ra bốn móng vuốt, từ sơn môn bên kia dọc theo con đường núi rộng lớn, mạnh mẽ chạy lên núi. Khi đến gần lầu trúc, con rắn đen không dám tới gần, Bùi Tiễn biết rõ nó tuân thủ quy củ, cũng không khó để bắt được nó, bay xuống mặt đất, khom người chạy, phấn váy nữ đồng theo đuổi phía sau, như bướm trắng bay tán loạn, cực kỳ đáng yêu. Áo xanh nữ đồng lộ ra dễ thương, trượt xuống đuôi con rắn đen, chậm rãi dán sát vào hai người phía sau, chuẩn bị gặp Trần Bình An, áo xanh nữ đồng chẳng biết vì sao vẫn cảm thấy có chút chột dạ.
+Một con rắn đen lớn có bụng lấp lánh, sinh ra bốn móng vuốt, từ sơn môn bên kia dọc theo con đường núi rộng lớn, mạnh mẽ chạy lên núi. Khi đến gần lầu trúc, con rắn đen không dám tới gần, Bùi Tiền biết rõ nó tuân thủ quy củ, cũng không khó để bắt được nó, bay xuống mặt đất, khom người chạy, phấn váy nữ đồng theo đuổi phía sau, như bướm trắng bay tán loạn, cực kỳ đáng yêu. Áo xanh nữ đồng lộ ra dễ thương, trượt xuống đuôi con rắn đen, chậm rãi dán sát vào hai người phía sau, chuẩn bị gặp Trần Bình An, áo xanh nữ đồng chẳng biết vì sao vẫn cảm thấy có chút chột dạ.
 
-Bùi Tiễn đến lầu trúc, Thạch Nhu lập tức kể lại lời lão nhân một lần nữa. Bùi Tiễn vừa thất vọng vừa lo lắng, nhẹ nhàng đi dạo quanh cửa ra vào lầu trúc, muốn nhìn thấy cảnh tượng bên trong, nhưng không thu được gì. Nàng vẫn chưa từ bỏ ý định, vòng quanh lầu trúc một vòng, cuối cùng ngồi xuống ghế trúc của Thạch Nhu, khoanh tay trước ngực, hờn dỗi. Sư phụ hồi hương mà không phải là người đầu tiên nhìn thấy nàng, làm cho nàng cảm thấy rất nặng nề.
+Bùi Tiền đến lầu trúc, Thạch Nhu lập tức kể lại lời lão nhân một lần nữa. Bùi Tiền vừa thất vọng vừa lo lắng, nhẹ nhàng đi dạo quanh cửa ra vào lầu trúc, muốn nhìn thấy cảnh tượng bên trong, nhưng không thu được gì. Nàng vẫn chưa từ bỏ ý định, vòng quanh lầu trúc một vòng, cuối cùng ngồi xuống ghế trúc của Thạch Nhu, khoanh tay trước ngực, hờn dỗi. Sư phụ hồi hương mà không phải là người đầu tiên nhìn thấy nàng, làm cho nàng cảm thấy rất nặng nề.
 
-Bùi Tiễn lén lút ném ánh mắt cho phấn váy nữ đồng.
+Bùi Tiền lén lút ném ánh mắt cho phấn váy nữ đồng.
 
 Phấn váy nữ đồng ngay lập tức hiểu ý, chạy đến bên lão nhân, nhẹ giọng hỏi: "Thôi gia gia, lão gia nhà ta còn tốt chứ?"
 
@@ -34,11 +34,11 @@ Nàng cũng biết tình cảnh của lão gia năm xưa, thật là một thả
 
 Một mực vểnh tai nghe lén cuộc đối thoại của áo xanh nữ đồng, cũng lộ rõ thần sắc ưu tư. Đáng thương lão gia, mới về nhà đã nhảy vào một cái hố lửa. Khó trách lần này ra ngoài muốn lang thang năm năm mới trở về, đổi lại là hắn, năm mươi năm cũng chưa chắc dám trở về.
 
-Trần Bình An ngủ liền hai ngày một đêm mới tỉnh dậy. Mở mắt ra, như một con cá chép quẫy đuôi, hắn ra khỏi phòng, phát hiện Bùi Tiễn và Chu Liễm đang gác đêm bên ngoài cửa. Một người một cái ghế trúc, Bùi Tiễn dựa vào lưng ghế, hai chân đã ngủ say, còn ch** n**c miếng. Đối với cái nha đầu thầm lặng này, đó chính là một tình cảnh không đủ lực, cuộc sống đành vậy. Trần Bình An nhẹ nhàng bước tới, ngồi xổm xuống nhìn Bùi Tiễn, sau một lát, hắn giơ cánh tay lên, vô tình lau nước miếng, tiếp tục ngủ, nhỏ giọng nói mê, nghe không rõ ràng.
+Trần Bình An ngủ liền hai ngày một đêm mới tỉnh dậy. Mở mắt ra, như một con cá chép quẫy đuôi, hắn ra khỏi phòng, phát hiện Bùi Tiền và Chu Liễm đang gác đêm bên ngoài cửa. Một người một cái ghế trúc, Bùi Tiền dựa vào lưng ghế, hai chân đã ngủ say, còn ch** n**c miếng. Đối với cái nha đầu thầm lặng này, đó chính là một tình cảnh không đủ lực, cuộc sống đành vậy. Trần Bình An nhẹ nhàng bước tới, ngồi xổm xuống nhìn Bùi Tiền, sau một lát, hắn giơ cánh tay lên, vô tình lau nước miếng, tiếp tục ngủ, nhỏ giọng nói mê, nghe không rõ ràng.
 
 Trần Bình An đứng dậy, ý bảo Chu Liễm đi theo hắn, hai người cùng nhau đi đến sườn dốc bờ. Bên kia có một bàn cờ đá và bốn ghế đá chạm khắc kiểu cổ.
 
-Chu Liễm hạ thấp giọng, nhẹ nhàng cười nói: "Nếu Bùi Tiễn thấy thiếu gia bộ dạng này, chắc chắn sẽ đau lòng lắm."
+Chu Liễm hạ thấp giọng, nhẹ nhàng cười nói: "Nếu Bùi Tiền thấy thiếu gia bộ dạng này, chắc chắn sẽ đau lòng lắm."
 
 Trần Bình An thở dài: "Đã rất khá, lúc trước ta nghĩ xấu nhất, cho rằng bảy tám năm bên trong không thể thoát khỏi Thư Giản hồ."
 
@@ -106,57 +106,57 @@ Chu Liễm làm việc, vẫn là bền chắc đấy.
 
 Chu Liễm đột nhiên quay đầu và rống lên: "Bồi thường tiền hàng! Sư phụ của ngươi lại muốn đi xa nhà rồi, còn ngủ được hay sao?!"
 
-Bùi Tiễn liền mang theo ghế trúc, cả người ngã sấp xuống. Trong lúc mơ mơ màng màng, nàng nhìn thấy thân ảnh quen thuộc, vội vàng chạy tới. Kết quả, vừa thấy Trần Bình An trong bộ dạng này, nước mắt nàng lập tức như mưa, từng giọt cứ thế rơi. Mặt nàng nhíu lại, đen sì như khuôn mặt mang vẻ bi thương, bên khóe miệng ấp úng không nói nên lời. "Sư phụ sao lại biến thành như vậy? Đen thui, gầy gò như thế, làm sao mà học theo ta được?"
+Bùi Tiền liền mang theo ghế trúc, cả người ngã sấp xuống. Trong lúc mơ mơ màng màng, nàng nhìn thấy thân ảnh quen thuộc, vội vàng chạy tới. Kết quả, vừa thấy Trần Bình An trong bộ dạng này, nước mắt nàng lập tức như mưa, từng giọt cứ thế rơi. Mặt nàng nhíu lại, đen sì như khuôn mặt mang vẻ bi thương, bên khóe miệng ấp úng không nói nên lời. "Sư phụ sao lại biến thành như vậy? Đen thui, gầy gò như thế, làm sao mà học theo ta được?"
 
 Trần Bình An ngồi thẳng dậy, mỉm cười hỏi: "Sao ngươi chờ đợi ba năm trên núi Lạc Phách mà không thấy ngươi lớn lên chút nào? Có phải ăn không đủ no nên chỉ biết chơi đùa? Có quên việc sao chép sách không?"
 
-Bùi Tiễn ôm cổ Trần Bình An, khóc rống lên, thương tâm vô cùng.
+Bùi Tiền ôm cổ Trần Bình An, khóc rống lên, thương tâm vô cùng.
 
 Năm đó, nàng đã mặt dày theo chân sư phụ, chăm sóc cho sư phụ từng bữa ăn, bắt đầu cuộc sống hàng ngày. Dù tay chân vụng về, nhưng nhờ vậy mà tại Thư Giản Hồ, vẫn có thể trò chuyện với sư phụ, giải tỏa nỗi buồn.
 
 Trần Bình An nhìn sang phía Chu Liễm, thấy hắn có vẻ hả hê.
 
-Chu Liễm rót rượu vào bầu, một hơi uống cạn, rồi nhân lúc Trần Bình An đang nhẹ nhàng an ủi Bùi Tiễn, hắn mang theo nửa bình rượu, đứng dậy rời đi.
+Chu Liễm rót rượu vào bầu, một hơi uống cạn, rồi nhân lúc Trần Bình An đang nhẹ nhàng an ủi Bùi Tiền, hắn mang theo nửa bình rượu, đứng dậy rời đi.
 
 Giống như muốn để lại ánh trăng và thời gian cho đôi thầy trò lâu ngày gặp lại.
 
-Bùi Tiễn mãi mới thôi khóc, ngồi một bên, trên mặt ghế đá.
+Bùi Tiền mãi mới thôi khóc, ngồi một bên, trên mặt ghế đá.
 
 Đầu nàng hơi dài, nhưng không rõ ràng lắm. Cô thiếu nữ khoảng mười ba, mười bốn tuổi, lúc này dáng vẻ cũng như dương liễu vươn ra, khuôn mặt đã bắt đầu nảy nở.
 
-Có lẽ Bùi Tiễn vẫn giống như cô nhóc đen thui tại trấn Hồng Chúc ngày nào.
+Có lẽ Bùi Tiền vẫn giống như cô nhóc đen thui tại trấn Hồng Chúc ngày nào.
 
 Nàng líu ríu chia sẻ với sư phụ về những năm tháng tại Long Tuyền Quận, những "công lao to lớn" của mình. Thường thì phải xuống núi để quản lý hẻm Nê Bình, chăm sóc hai gian cửa hàng trong hẻm Kỵ Long vào dịp tết và tháng giêng, mỗi ngày ngoài việc sao chép sách còn phải cầm gậy leo núi, cẩn thận dò xét khu vực núi Lạc Phách, đề phòng giặc lẻn vào lầu trúc. Nàng còn luyện tập các chiêu thức Sư phụ truyền thụ, như lục bộ tẩu thung, kiếm khí thập bát đình, cùng với việc học hỏi từ nữ quan tỷ tỷ về kiếm thuật và kéo đao pháp. Nàng vẫn luôn cảm thấy bản thân bận rộn, không hề lười biếng, mọi việc đều chân chính, trời đất chứng giám!
 
 Còn chuyện đuổi chó hay đá cầu, nàng cảm thấy không cần phải kể với sư phụ, với tư cách là đại đệ tử khai sơn của sư phụ, những điều như vậy chỉ là chuyện nhỏ, không đáng tự hào.
 
-Trần Bình An kiên nhẫn lắng nghe Bùi Tiễn kể lể, rồi cười hỏi: "Thôi, lão tiền bối không dạy ngươi điều gì sao?"
+Trần Bình An kiên nhẫn lắng nghe Bùi Tiền kể lể, rồi cười hỏi: "Thôi, lão tiền bối không dạy ngươi điều gì sao?"
 
-Bùi Tiễn lắc đầu, đáng thương nói: "Lão gia tử có tầm nhìn cao, không nhìn trúng ta. Sư phụ của ngươi không hiểu đâu, lão gia tử thực sự là một người tài giỏi, với tư cách tiền bối giang hồ, so với những tu sĩ trên núi còn đáng nể hơn. Thật đáng tiếc, ta không thể vào tầm nhìn của lão gia tử, không có cách nào học được một chút nào về điên kiếm pháp. Chỉ có chuyện này là điều duy nhất khiến ta cảm thấy xin lỗi sư phụ thôi."
+Bùi Tiền lắc đầu, đáng thương nói: "Lão gia tử có tầm nhìn cao, không nhìn trúng ta. Sư phụ của ngươi không hiểu đâu, lão gia tử thực sự là một người tài giỏi, với tư cách tiền bối giang hồ, so với những tu sĩ trên núi còn đáng nể hơn. Thật đáng tiếc, ta không thể vào tầm nhìn của lão gia tử, không có cách nào học được một chút nào về điên kiếm pháp. Chỉ có chuyện này là điều duy nhất khiến ta cảm thấy xin lỗi sư phụ thôi."
 
 Có lẽ sợ Trần Bình An không tin, nàng thêm mắm thêm muối vào câu chuyện, đánh mạnh vào tay mình, với giọng nói căm tức: "Là ta làm sư phụ mất mặt!"
 
-Trần Bình An quay người, dùng ngón tay búng vào trán Bùi Tiễn, khiến nàng đau rát, phải che đầu lại.
+Trần Bình An quay người, dùng ngón tay búng vào trán Bùi Tiền, khiến nàng đau rát, phải che đầu lại.
 
 Trần Bình An cười nói: "Nếu không chịu đựng được đau khổ thì nói thật đi, cái gì tầm nhìn cao, ngươi dọa ai vậy?"
 
-Bùi Tiễn xoa xoa trán, mắt mở to, mặt đầy vẻ kinh ngạc, nói: "Sư phụ ngươi lần này ra ngoài, không phải đã học xong thần tiên thuật đọc tâm sao? Sư phụ ngươi sao chuyện quan trọng như vậy, lại như thế nào ở đâu cũng có thể học được bổn sự lợi hại? Điều này còn để ta, đại đệ tử, phải đuổi theo sư phụ? Chẳng lẽ cả đời đều phải bám theo mông sư phụ, ăn bụi bặm hay sao…"
+Bùi Tiền xoa xoa trán, mắt mở to, mặt đầy vẻ kinh ngạc, nói: "Sư phụ ngươi lần này ra ngoài, không phải đã học xong thần tiên thuật đọc tâm sao? Sư phụ ngươi sao chuyện quan trọng như vậy, lại như thế nào ở đâu cũng có thể học được bổn sự lợi hại? Điều này còn để ta, đại đệ tử, phải đuổi theo sư phụ? Chẳng lẽ cả đời đều phải bám theo mông sư phụ, ăn bụi bặm hay sao…"
 
 Trần Bình An nhấn mạnh vào cái mồm nịnh hót của nàng: "Ôi!!!, cứ tiếp tục bốc phét đi, ta sẽ xem ngươi có thể bốc phét đến khi nào."
 
-Bùi Tiễn nhếch miệng cười, nhưng vừa nhìn thấy bộ mặt của sư phụ, nước mắt đã lại rơi; lúc này, lòng nàng chỉ còn lại nỗi buồn, cúi đầu xuống.
+Bùi Tiền nhếch miệng cười, nhưng vừa nhìn thấy bộ mặt của sư phụ, nước mắt đã lại rơi; lúc này, lòng nàng chỉ còn lại nỗi buồn, cúi đầu xuống.
 
 Trần Bình An thở dài, vỗ đầu nàng, cười nói: "Ta có một tin tốt, rất nhanh Hôi Mông Sơn, Chu Sa Sơn và Ngao Ngư Bối, tất cả đều thuộc về sư phụ ngươi. Còn có ngọn núi Ngưu Giác này, nơi bến đò tiên gia, sư phụ cũng chiếm một nửa. Về sau, ngươi có thể lui tới với các nhân vật lớn, lẽ thẳng khí hùng sẽ thu được nhiều cơ hội."
 
-Bùi Tiễn vui mừng không tả xiết, chỉ ồ lên một tiếng.
+Bùi Tiền vui mừng không tả xiết, chỉ ồ lên một tiếng.
 
 Trần Bình An lồng tay áo, tiếp tục nhìn về phía xa, nơi núi Lạc Phách phía nam dưới cảnh đêm. Nghe nói thời tiết hôm nay nắng ráo và sáng sủa, chỉ cần nhãn lực thật tốt là có thể nhìn thấy trấn Hồng Chúc cùng dòng sông Tú Hoa.
 
-Bùi Tiễn dựa vào bàn đá, ngón tay dọc theo bàn cờ khắc nhẹ nhàng, mắt không rời nhìn sư phụ.
+Bùi Tiền dựa vào bàn đá, ngón tay dọc theo bàn cờ khắc nhẹ nhàng, mắt không rời nhìn sư phụ.
 
 Im lặng trôi qua.
 
-Nghe tin Chu Liễm, áo xanh tiểu đồng cùng phấn váy nữ đồng lại một lần nữa chạy tới phủ đệ bên kia, Trần Bình An quay đầu cười vẫy tay, bảo họ ngồi xuống, thêm Bùi Tiễn, tạo thành một bàn.
+Nghe tin Chu Liễm, áo xanh tiểu đồng cùng phấn váy nữ đồng lại một lần nữa chạy tới phủ đệ bên kia, Trần Bình An quay đầu cười vẫy tay, bảo họ ngồi xuống, thêm Bùi Tiền, tạo thành một bàn.
 
 Phấn váy nữ đồng nhanh chóng tới gần, chắp tay hành lễ, cung kính nói: "Lão gia."
 
@@ -164,7 +164,7 @@ Phấn váy nữ đồng nhanh chóng tới gần, chắp tay hành lễ, cung k
 
 Phấn váy nữ đồng trợn mắt nhìn, "Không được nói hưu nói vượn!"
 
-Áo xanh tiểu đồng đào mũi, ngồi xuống chiếc ghế đá đối diện Trần Bình An, học theo Bùi Tiễn gục xuống bàn, nghi ngờ hỏi: "Lão gia, ngươi có phải đang đeo mặt nạ da người hành tẩu giang hồ không? Đêm khuya rồi, ta gan hơi nhỏ, nhìn thấy lão sấm nhân rồi, tranh thủ thời gian tháo xuống đi."
+Áo xanh tiểu đồng đào mũi, ngồi xuống chiếc ghế đá đối diện Trần Bình An, học theo Bùi Tiền gục xuống bàn, nghi ngờ hỏi: "Lão gia, ngươi có phải đang đeo mặt nạ da người hành tẩu giang hồ không? Đêm khuya rồi, ta gan hơi nhỏ, nhìn thấy lão sấm nhân rồi, tranh thủ thời gian tháo xuống đi."
 
 Trần Bình An cười nói: "Có phải không muốn nhận tiền lì xì không?"
 
@@ -172,9 +172,9 @@ Trần Bình An cười nói: "Có phải không muốn nhận tiền lì xì kh
 
 Trần Bình An gãi đầu, núi Lạc Phách sao? Đổi tên là tâng bốc núi cũng được.
 
-Sau đó, Trần Bình An từ trong chỉ xích vật lấy ra ba món đồ: một cái cửu cung bảo hộp do lão tu sĩ ở bến đò Thiên Hác Quốc tặng, một khối Lão Long bố vũ ngọc bội do Lão Long thành Phù gia bồi thường, và một tấm da cáo mỹ nhân bùa mà hắn giữ bên người, lần lượt đưa cho Bùi Tiễn, áo xanh tiểu đồng cùng phấn váy nữ đồng.
+Sau đó, Trần Bình An từ trong chỉ xích vật lấy ra ba món đồ: một cái cửu cung bảo hộp do lão tu sĩ ở bến đò Thiên Hác Quốc tặng, một khối Lão Long bố vũ ngọc bội do Lão Long thành Phù gia bồi thường, và một tấm da cáo mỹ nhân bùa mà hắn giữ bên người, lần lượt đưa cho Bùi Tiền, áo xanh tiểu đồng cùng phấn váy nữ đồng.
 
-Bùi Tiễn mở ra thấy những món đồ rực rỡ muôn màu, nhanh chóng rất khác biệt, mấu chốt là số lượng nhiều.
+Bùi Tiền mở ra thấy những món đồ rực rỡ muôn màu, nhanh chóng rất khác biệt, mấu chốt là số lượng nhiều.
 
 Áo xanh tiểu đồng do dự một lúc, cuối cùng nhận lấy khối Lão Long bố vũ bội giá trị liên thành.
 
@@ -198,7 +198,7 @@ Trần Bình An thấy ánh mắt hắn kiên định, không cố ý muốn h�
 
 Áo xanh tiểu đồng cúi đầu, "Cũng không phải."
 
-Trần Bình An nói: "Đừng cảm thấy mình ngu ngốc, là ngươi thủy thần huynh đệ chưa đủ thông minh. Nếu sau này hắn lại đến, nên làm gì thì làm, nếu không muốn gặp, sẽ nói với hắn chỗ bế quan, để Bùi Tiễn giúp ngươi ngăn lại, nếu như thật sự muốn gặp, thì cứ tiếp tục mời rượu, nếu không có tiền mua rượu, tiền cũng đứng, rượu cũng được, có thể mượn ta."
+Trần Bình An nói: "Đừng cảm thấy mình ngu ngốc, là ngươi thủy thần huynh đệ chưa đủ thông minh. Nếu sau này hắn lại đến, nên làm gì thì làm, nếu không muốn gặp, sẽ nói với hắn chỗ bế quan, để Bùi Tiền giúp ngươi ngăn lại, nếu như thật sự muốn gặp, thì cứ tiếp tục mời rượu, nếu không có tiền mua rượu, tiền cũng đứng, rượu cũng được, có thể mượn ta."
 
 Áo xanh tiểu đồng có chút cổ quái, "Ta tưởng rằng ngươi sẽ khuyên ta không gặp người đó."
 
@@ -216,7 +216,7 @@ Trần Bình An im lặng ngồi đó, hai tay lồng trong tay áo, gió mát q
 
 Áo xanh tiểu đồng cầm khối Lão Long bố vũ bội lên, lau mặt, không nói gì mà chạy đi.
 
-Bùi Tiễn và phấn váy nữ đồng nhìn nhau.
+Bùi Tiền và phấn váy nữ đồng nhìn nhau.
 
 Trần Bình An thực ra còn nhiều lời chưa nói ra với áo xanh tiểu đồng.
 

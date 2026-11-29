@@ -70,7 +70,7 @@ Sầm Uyên Ky im lặng rời đi, tiếp tục luyện quyền.
 
 Trong ban ngày, nàng lựa chọn núi Lạc Phách xanh tươi, một mình tập luyện, còn vào ban đêm thì trở về sân, ít nhất gần gũi với Chu lão thần tiên hơn, không phải quá lo lắng làm người khác bận tâm.
 
-Áo xanh tiểu đồng nhìn trời, định đi xuống thị trấn tìm Bùi Tiễn chơi, phấn váy nữ đồng đi cùng Chu Liễm chào tạm biệt, muốn tiểu đồng áo xanh chờ một chút, nàng trong túi quần hạt dưa không đủ.
+Áo xanh tiểu đồng nhìn trời, định đi xuống thị trấn tìm Bùi Tiền chơi, phấn váy nữ đồng đi cùng Chu Liễm chào tạm biệt, muốn tiểu đồng áo xanh chờ một chút, nàng trong túi quần hạt dưa không đủ.
 
 Khi Sầm Uyên Ky và hai nhỏ gia hỏa rời đi, Trịnh Đại Phong nói: "Mới nãy vỡ cảnh, lại nên xuống núi rồi. Trẻ tuổi thật tốt, sao lại bận rộn mà không thấy mệt mỏi nhỉ?"
 
@@ -166,7 +166,7 @@ Thỉnh thoảng, lầu trúc lại âm âm chấn động.
 
 Trần Bình An ngồi ở bàn đá bên kia, chỉ còn mơ tưởng tới việc gặm hạt dưa.
 
-Đang lúc hoàng hôn, Bùi Tiễn cùng với hai tiểu gia hỏa được đặt tên là "Trần Linh Quân" và "Trần Như Sơ" cùng nhau trở lại núi Lạc Phách.
+Đang lúc hoàng hôn, Bùi Tiền cùng với hai tiểu gia hỏa được đặt tên là "Trần Linh Quân" và "Trần Như Sơ" cùng nhau trở lại núi Lạc Phách.
 
 Thạch Nhu nói rằng nàng đang giúp đỡ xem cửa hàng tốt, nên chưa cùng về.
 
@@ -182,7 +182,7 @@ Lúc này, nữ đồng váy phấn mới ngẩng đầu, thẹn thùng cười.
 
 Nàng lựa chọn cái tên này, tựa như hy vọng quan hệ giữa nàng và lão gia sẽ mãi tốt đẹp, lâu dài, như lần đầu gặp gỡ.
 
-Bùi Tiễn lại không hài lòng với cái tên của hai tiểu gia hỏa tự đặt, oán trách nói: "Sư phụ, nhà có gia quy, núi có quy tắc, ta cảm thấy bọn hắn rõ ràng thiếu nợ một sự chỉnh đốn. Được rồi, Trần Như Sơ thì không nói, ngốc nghếch, có tình dễ được thông cảm, nhưng Trần Linh Quân gia hỏa này, sư phụ không biết, tới trấn nhỏ, trong cửa hàng Áp Tuế bên kia, hận không thể khắc tên hắn lên bàn ghế."
+Bùi Tiền lại không hài lòng với cái tên của hai tiểu gia hỏa tự đặt, oán trách nói: "Sư phụ, nhà có gia quy, núi có quy tắc, ta cảm thấy bọn hắn rõ ràng thiếu nợ một sự chỉnh đốn. Được rồi, Trần Như Sơ thì không nói, ngốc nghếch, có tình dễ được thông cảm, nhưng Trần Linh Quân gia hỏa này, sư phụ không biết, tới trấn nhỏ, trong cửa hàng Áp Tuế bên kia, hận không thể khắc tên hắn lên bàn ghế."
 
 Tiểu đồng áo xanh khoanh tay trước ngực, nói: "Như vậy còn rộng rãi hơn tên, nếu không phải ngươi ngăn cản, ta chỉ cần để cho cửa hàng đông khách, bảo đảm sinh ý thịnh vượng, tài nguyên dồi dào tiến tới!"
 
@@ -194,7 +194,7 @@ Trần Bình An suy nghĩ một chút, "Có phải vì một ít sơn thần th�
 
 Tiểu đồng áo xanh ừ một tiếng, mở hai tay, gục xuống bàn.
 
-Nữ đồng váy phấn muốn nói lại thôi, cuối cùng vẫn lựa chọn phụng bồi Bùi Tiễn cùng nhau gặm hạt dưa.
+Nữ đồng váy phấn muốn nói lại thôi, cuối cùng vẫn lựa chọn phụng bồi Bùi Tiền cùng nhau gặm hạt dưa.
 
 Trần Bình An nói: "Ta sẽ quay lại với Ngụy Bách, cho ngươi lên núi Phi Vân, dừng lại bên cạnh hắn, cùng tham gia yến hội này."
 
@@ -212,9 +212,9 @@ Trần Bình An đáp: "Bả vai không mỏi, nhưng đầu thì đau."
 
 Tiểu đồng áo xanh hậm hực thu tay lại, hiếm có lúc lại xấu hổ, tùy tiện tìm lý do, đi tìm đầu rắn đen vui vẻ, việc làm danh giúp lão gia tuần thú các đại đỉnh núi.
 
-Bùi Tiễn quay đầu nhìn bóng lưng tiểu đồng áo xanh, thở dài, "Đúng là một đứa trẻ chưa trưởng thành."
+Bùi Tiền quay đầu nhìn bóng lưng tiểu đồng áo xanh, thở dài, "Đúng là một đứa trẻ chưa trưởng thành."
 
-Nữ đồng váy phấn vừa mới nhếch miệng cười, đã bị Bùi Tiễn trừng mắt, sợ hãi tranh thủ thời gian kéo khuôn mặt nhỏ nhắn lại.
+Nữ đồng váy phấn vừa mới nhếch miệng cười, đã bị Bùi Tiền trừng mắt, sợ hãi tranh thủ thời gian kéo khuôn mặt nhỏ nhắn lại.
 
 Trần Bình An cười nói: "Tại sao mọi người đều họ Trần, là ý tưởng của ai vậy?"
 
@@ -224,11 +224,11 @@ Trần Bình An có chút bất ngờ.
 
 Nữ đồng váy phấn cười hỏi: "Lão gia, ban đầu ý định cho chúng ta gọi là tên gì? Có thể cho ta biết không?"
 
-Bùi Tiễn chen vào: "Ngươi gọi là nhỏ mơ hồ trứng, hắn gọi là lớn đầu đất, chính là như vậy thôi!"
+Bùi Tiền chen vào: "Ngươi gọi là nhỏ mơ hồ trứng, hắn gọi là lớn đầu đất, chính là như vậy thôi!"
 
-Trần Bình An ném một viên hạt dưa, trúng vào trán Bùi Tiễn.
+Trần Bình An ném một viên hạt dưa, trúng vào trán Bùi Tiền.
 
-Khi Bùi Tiễn bóp trán, Trần Bình An cười nheo mắt, chậm rãi nói: "Ban đầu ý định cho hắn gọi là "Cảnh thanh", thanh tịnh thanh, hài âm màu xanh, hắn thích mặc quần áo xanh, lại thân nước, mà nước coi thanh tịnh là quý, ta đã chọn một câu thi từ, mới có cái tên như vậy. Câu đó nói rằng "Cảnh mưa ban đầu qua sảng khoái thanh", ta cảm thấy những lời này là điềm báo tốt, cũng miễn cưỡng có chút văn vẻ. Còn ngươi, gọi là "Ấm cây", đến từ câu "Ấm luật tiềm thúc, u cốc huyên cùng, chim hoàng oanh nhẹ nhàng, chợt dời Phương Thụ." ta cảm thấy nó rất đẹp. Hai người, hai câu đều hoàn hảo."
+Khi Bùi Tiền bóp trán, Trần Bình An cười nheo mắt, chậm rãi nói: "Ban đầu ý định cho hắn gọi là "Cảnh thanh", thanh tịnh thanh, hài âm màu xanh, hắn thích mặc quần áo xanh, lại thân nước, mà nước coi thanh tịnh là quý, ta đã chọn một câu thi từ, mới có cái tên như vậy. Câu đó nói rằng "Cảnh mưa ban đầu qua sảng khoái thanh", ta cảm thấy những lời này là điềm báo tốt, cũng miễn cưỡng có chút văn vẻ. Còn ngươi, gọi là "Ấm cây", đến từ câu "Ấm luật tiềm thúc, u cốc huyên cùng, chim hoàng oanh nhẹ nhàng, chợt dời Phương Thụ." ta cảm thấy nó rất đẹp. Hai người, hai câu đều hoàn hảo."
 
 Nữ đồng váy phấn nước mắt lưng tròng.
 
@@ -240,9 +240,9 @@ Nữ đồng váy phấn không nói lời nào, đứng dậy, cùng Trần Bì
 
 Trần Bình An giơ tay lên, định gọi lại, nhưng thật sự không thể giữ lại cô gái ngây thơ đó.
 
-Trần Bình An liếc nhìn về phía Bùi Tiễn, người vẫn đang điên cuồng gặm hạt dưa mà không có chút suy nghĩ gì, "Còn không đi theo sao?!"
+Trần Bình An liếc nhìn về phía Bùi Tiền, người vẫn đang điên cuồng gặm hạt dưa mà không có chút suy nghĩ gì, "Còn không đi theo sao?!"
 
-Bùi Tiễn ồ lên một tiếng, đuổi theo, còn mong muốn cái tên Trần Noãn Thụ của nữ đồng váy phấn.
+Bùi Tiền ồ lên một tiếng, đuổi theo, còn mong muốn cái tên Trần Noãn Thụ của nữ đồng váy phấn.
 
 Trần Bình An thở dài.
 
@@ -324,7 +324,7 @@ Từ Đại Ly kinh thành đến, có một nhóm ba người thầy trò.
 
 Họ đã tìm được cửa hàng Áp Tuế, vừa lúc Thạch Nhu ở bên đó, kết quả là hai bên đều mang tâm lý đề phòng, lẫn nhau thăm dò một phen. Cuối cùng, Thạch Nhu quay về núi Lạc Phách để bẩm báo tin tức cho Trần Bình An.
 
-Trần Bình An lập tức dẫn Thạch Nhu xuống núi, hướng về phía một trấn nhỏ, bên cạnh đó có Bùi Tiễn đi theo.
+Trần Bình An lập tức dẫn Thạch Nhu xuống núi, hướng về phía một trấn nhỏ, bên cạnh đó có Bùi Tiền đi theo.
 
 Khi họ đến bên hẻm Kỵ Long, thầy trò bên kia suýt nữa không nhận ra Trần Bình An.
 
@@ -356,9 +356,9 @@ Người ta nói nhân tâm như nước, giữa họ vốn một cuộc gặp g
 
 Chỉ tiếc rằng, suốt thời gian trò chuyện và uống rượu, Trần Bình An vẫn không mở lời hỏi thăm việc lão đạo nhân có ý định ở lại Long Tuyền quận hay không.
 
-Bùi Tiễn và Trần Bình An ngồi ở một đầu dài trên ghế đẩu, hầu như không nói gì.
+Bùi Tiền và Trần Bình An ngồi ở một đầu dài trên ghế đẩu, hầu như không nói gì.
 
-Khi Trần Bình An giới thiệu thân phận của nàng, nói là đệ tử của Bùi Tiễn, Bùi Tiễn đã suýt nữa không kiềm chế được mà nói rằng sư phụ nàng đã thiếu từ "Khai sơn đại" này.
+Khi Trần Bình An giới thiệu thân phận của nàng, nói là đệ tử của Bùi Tiền, Bùi Tiền đã suýt nữa không kiềm chế được mà nói rằng sư phụ nàng đã thiếu từ "Khai sơn đại" này.
 
 Thạch Nhu không cùng bọn họ đi phòng rượu.
 
@@ -374,69 +374,69 @@ Nhóc què gật đầu.
 
 Tửu Nhi mỉm cười gật đầu.
 
-Bùi Tiễn chắp tay, nói: "Núi xanh còn đó, nước biếc chảy dài, hy vọng sẽ gặp lại!"
+Bùi Tiền chắp tay, nói: "Núi xanh còn đó, nước biếc chảy dài, hy vọng sẽ gặp lại!"
 
 Sau đó, họ cáo biệt, lão đạo nhân dẫn theo hai đệ tử rời khỏi trấn nhỏ, chậm rãi hướng về phía trấn Hồng Chúc.
 
 Trần Bình An đứng tại chỗ.
 
-Bùi Tiễn nhẹ giọng hỏi: "Sư phụ?"
+Bùi Tiền nhẹ giọng hỏi: "Sư phụ?"
 
 Trần Bình An vuốt đầu nàng, nói: "Sư phụ trong lòng đương nhiên muốn giữ lại ba người họ, nhưng kiếm sống chẳng dễ dàng gì, bánh không tự dưng rơi xuống, thường thì không quý trọng. Nếu như mặt mũi cũng không giữ được, rõ ràng không phải là thật sự muốn ở lại Long Tuyền quận mưu sinh. Hơn nữa một khi ở lại, nghĩa là một điều gì đó lâu dài, sáng sớm tối tối ở chung, càng ngẩng đầu lên lại càng khó, chi bằng ngay từ đầu giữ vững tâm lý, bằng không đến cuối cùng ta cảm thấy thiện tâm nhưng phía đối phương lại thấy không tốt, thì cả hai bên đều có lý do, tại sao có thể giữ được tình bạn trong cảnh ngộ như vậy?"
 
 Trần Bình An thở dài, "Dĩ nhiên, cũng có thể sư phụ đã nghĩ lầm, vì vậy sư phụ sẽ để Ngụy Bách xem chừng, nếu là đúng phương có khó khăn không thể nói ra, thực gặp phải vấn đề, lúc khó khăn, lại không muốn liên lụy ta, đến lúc đó sư phụ sẽ phái ngươi giúp đưa bọn họ trở về."
 
-Bùi Tiễn gật đầu, dù có thể hiểu hay không cũng không quan trọng, dẫu sao sư phụ cũng chính là lo lắng cho điều đó. Nhưng nàng lại có chút nghi hoặc, hỏi: "Sư phụ cố ý nhắc đến Tú Tú tỷ tỷ với bọn họ, là vì lý do gì?"
+Bùi Tiền gật đầu, dù có thể hiểu hay không cũng không quan trọng, dẫu sao sư phụ cũng chính là lo lắng cho điều đó. Nhưng nàng lại có chút nghi hoặc, hỏi: "Sư phụ cố ý nhắc đến Tú Tú tỷ tỷ với bọn họ, là vì lý do gì?"
 
 Trần Bình An mỉm cười đáp: "Sư phụ cũng hy vọng họ có thể lưu lại mà thôi."
 
-Bùi Tiễn không hiểu ra sao, dù có nghĩ mãi về việc lão Phí đã mất bao sức lực cho công việc mà vẫn không thể chỉnh sửa những điều bên trong phức tạp, cuối cùng thở dài một tiếng, không muốn nghĩ ngợi gì thêm. Hôm nay lật ra lịch hoàng, không thích hợp để động não.
+Bùi Tiền không hiểu ra sao, dù có nghĩ mãi về việc lão Phí đã mất bao sức lực cho công việc mà vẫn không thể chỉnh sửa những điều bên trong phức tạp, cuối cùng thở dài một tiếng, không muốn nghĩ ngợi gì thêm. Hôm nay lật ra lịch hoàng, không thích hợp để động não.
 
-Bùi Tiễn đột nhiên hạ thấp giọng nói: "Cái lão đạo trưởng kia, hai mắt hình như là vì trong bụng chạy loạn chút lôi quang mà nổ mù rồi."
+Bùi Tiền đột nhiên hạ thấp giọng nói: "Cái lão đạo trưởng kia, hai mắt hình như là vì trong bụng chạy loạn chút lôi quang mà nổ mù rồi."
 
 Trần Bình An gật đầu, "Lôi pháp được coi là đứng đầu trong vạn pháp, nhưng trên Bảo Bình châu, ngoài Thần Cáo tông và mấy đại tiên nhà bên ngoài, cái gọi là ngũ lôi hành quyết cũng chỉ là bàng môn tà đạo, phần lớn truyền thừa đều rất nhỏ vụn. Vì vậy, việc tu luyện phương pháp này sẽ có cắn trả, lâu dần hoặc là sinh cơ suy kiệt, đại đạo tan vỡ, hoặc là kiếm tẩu thiên phong, có thể bị mù mắt, cũng có thể nát bụng, hay là ăn mòn vật phẩm bổn mạng của người nào đó, rất nhiều đủ loại. Những người tu hành bàng môn lôi pháp thường có kết cục không tốt.”
 
-Bùi Tiễn ngạc nhiên.
+Bùi Tiền ngạc nhiên.
 
 Trần Bình An tiếp tục: “Việc tu hành không phải lúc nào cũng là hưởng phúc.”
 
-Bùi Tiễn gật đầu mạnh, “Vì vậy ta không tu hành, chỉ tập võ!”
+Bùi Tiền gật đầu mạnh, “Vì vậy ta không tu hành, chỉ tập võ!”
 
 Trần Bình An xé nhẹ lỗ tai của nàng.
 
-Bùi Tiễn kêu lên: “Sư phụ, ta sẽ càng phải cố gắng tẩu thung! Mặc kệ ăn bao nhiêu đau khổ!”
+Bùi Tiền kêu lên: “Sư phụ, ta sẽ càng phải cố gắng tẩu thung! Mặc kệ ăn bao nhiêu đau khổ!”
 
-Trần Bình An sau đó dẫn Bùi Tiễn đến một trường tư cổ kính.
+Trần Bình An sau đó dẫn Bùi Tiền đến một trường tư cổ kính.
 
-Trần Bình An đứng ở ngoài cửa sổ, Bùi Tiễn kiễng gót chân, đặt đầu lên bệ cửa sổ, nhìn vào trong.
+Trần Bình An đứng ở ngoài cửa sổ, Bùi Tiền kiễng gót chân, đặt đầu lên bệ cửa sổ, nhìn vào trong.
 
 Trần Bình An hỏi: “Nghĩ thế nào, ngươi có muốn đi Long Vĩ Khê Trần Thị xây dựng trường tư hay không?”
 
-Bùi Tiễn vẫn không nhúc nhích, rầu rĩ nói: “Nếu như sư phụ muốn ta đi, ta sẽ đi, dù sao ta cũng không muốn bị người khác ôm đoàn bắt nạt, không có ai mắng ta là đen thui, ghét bỏ ta vóc thấp…”
+Bùi Tiền vẫn không nhúc nhích, rầu rĩ nói: “Nếu như sư phụ muốn ta đi, ta sẽ đi, dù sao ta cũng không muốn bị người khác ôm đoàn bắt nạt, không có ai mắng ta là đen thui, ghét bỏ ta vóc thấp…”
 
 Trần Bình An vừa cười vừa nói: “Nếu ngươi thật sự không muốn đi, sau này có thể theo Chu Liễm trên núi đọc sách, cùng Trịnh Đại Phong cũng được. Thực ra Trịnh Đại Phong học vấn rất cao. Nhưng mà ta vẫn khuyên ngươi, dù hiện tại có thích hay không, vẫn nên qua bên đó học một thời gian ngắn, không chừng đến lúc đó lại thích, nhưng nếu đến lúc đó vẫn cảm thấy không thích ứng, thì trở về núi Lạc Phách cũng tốt.”
 
-Bùi Tiễn hỏi: “Nếu ta đi trường tư thì có thể cầm đao kiếm không?”
+Bùi Tiền hỏi: “Nếu ta đi trường tư thì có thể cầm đao kiếm không?”
 
 Trần Bình An lắc đầu: “Không được, đọc sách phải có phong thái của người đọc sách.”
 
 Vấn đề này không thể thương lượng.
 
-Người làm sư phụ như hắn, tuy cưng chiều Bùi Tiễn nhưng vẫn phải giữ quy củ, tuyệt đối không thể thiếu.
+Người làm sư phụ như hắn, tuy cưng chiều Bùi Tiền nhưng vẫn phải giữ quy củ, tuyệt đối không thể thiếu.
 
 Một đứa trẻ ngây thơ, tính tình trẻ con, trong lòng trưởng bối lại rất thích nhưng cũng không thể để đứa trẻ đó thoải mái trong quy củ.
 
-Bùi Tiễn im lặng.
+Bùi Tiền im lặng.
 
 Trần Bình An nói: “Việc này không gấp, sư phụ sẽ xuống núi suy nghĩ kỹ càng đã.”
 
-Bùi Tiễn vẫn không nhúc nhích, “Nếu như ta đi trường tư, sư phụ có thể không rời xa sao?”
+Bùi Tiền vẫn không nhúc nhích, “Nếu như ta đi trường tư, sư phụ có thể không rời xa sao?”
 
-Trần Bình An thò tay đè lên đầu Bùi Tiễn, nhìn về phía bên trong trường cũ, giữ im lặng.
+Trần Bình An thò tay đè lên đầu Bùi Tiền, nhìn về phía bên trong trường cũ, giữ im lặng.
 
 Đứa trẻ nhỏ bé có chút ưu tư, thường giống như gió thổi qua sương mù.
 
-Đợi đến khi Trần Bình An mua cho Bùi Tiễn một chuỗi đường hồ lô, sau đó hai người cùng đi về núi Lạc Phách, trên đường Bùi Tiễn đã cười nói hỏi han lung tung.
+Đợi đến khi Trần Bình An mua cho Bùi Tiền một chuỗi đường hồ lô, sau đó hai người cùng đi về núi Lạc Phách, trên đường Bùi Tiền đã cười nói hỏi han lung tung.
 
 Mắt đui mù lão nhân trong lòng rất tốt, lén lút cùng Nhóc què và Tửu nhi bàn bạc, chỉ cần ở bên ngoài dạo một năm, nửa năm là có thể hồi Long Tuyền quận trở nên nổi bật.
 
@@ -492,7 +492,7 @@ Trần Bình An bỗng dưng cảm khái, phải xuống núi, đặc biệt là
 
 Trần Bình An vào một đêm khuya lặng lẽ đi đến bến đò của tiên gia núi Ngưu Giác.
 
-Bùi Tiễn kỳ thật đã biết rõ, nhưng chỉ giả vờ không biết, hơn nữa so với lần đầu tiên, ngày hôm nay Bùi Tiễn cảm thấy rất tốt, chỉ là trong lòng nàng cảm thấy trống trải khi sư phụ đi.
+Bùi Tiền kỳ thật đã biết rõ, nhưng chỉ giả vờ không biết, hơn nữa so với lần đầu tiên, ngày hôm nay Bùi Tiền cảm thấy rất tốt, chỉ là trong lòng nàng cảm thấy trống trải khi sư phụ đi.
 
 Nàng lần đầu tiên chính thức xem lịch, phát hiện sư phụ rời núi Lạc Phách đã đúng lúc để đi xa.
 

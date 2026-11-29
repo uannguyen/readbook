@@ -6,7 +6,7 @@ Phủ chủ Hoàng Chử cùng hai vị lão thần tiên của Long Môn cảnh
 
 Trần Bình An bày tỏ lòng biết ơn với Hoàng Chử, thì Hoàng Chử đưa ra một chiếc rương nhỏ có chứa mùi gỗ tử đàn tươi mát - đó là món quà nổi tiếng "Cam Lộ Thai" của Hoàng Đình quốc, và cho biết đó là tâm ý của lão tổ tông.
 
-Bùi Tiễn đứng bên cạnh với vẻ mặt nghiêm nghị, giả vờ như không quan tâm chút nào.
+Bùi Tiền đứng bên cạnh với vẻ mặt nghiêm nghị, giả vờ như không quan tâm chút nào.
 
 Trần Bình An do dự một chút, nhưng cuối cùng vẫn nhận lấy bốn kiện bảo tàng được chứa trong những chiếc rương nhỏ và nói: "Về sau nếu phủ chủ có đi qua Long Tuyền quận, nhất định phải ghé thăm núi Lạc Phách làm khách."
 
@@ -156,7 +156,7 @@ Trần Bình An liền không muốn nói gì thêm.
 
 Chu Liễm đột nhiên ngượng ngùng nói: "Thiếu gia, lần sau gặp lại giang hồ hiểm ác, có thể không để cho lão nô làm thay việc khó không? Lão nô coi như là người từng trải, không sợ trong gió mưa đến, Tiêu Loan phu nhân như vậy sơn thần thủy thần, lão nô không dám hy vọng xa vời dễ dàng, nhưng chỉ cần buông tay ra, xuất ra khả năng giữ nhà, từ móng tay gảy ra một chút phong lưu năm đó, các tỳ nữ bên cạnh Tiêu Loan phu nhân, cũng như những nữ tu trẻ tuổi ở Tử Dương phủ, tối đa ba ngày..."
 
-Trần Bình An nhanh chóng cắt ngang lời Chu Liễm, dù sao Bùi Tiễn còn đang bên người, cô bé này tuổi không lớn lắm, đối với những thứ này rất dễ nhớ, còn hơn em đọc sách để tâm nhiều.
+Trần Bình An nhanh chóng cắt ngang lời Chu Liễm, dù sao Bùi Tiền còn đang bên người, cô bé này tuổi không lớn lắm, đối với những thứ này rất dễ nhớ, còn hơn em đọc sách để tâm nhiều.
 
 Chu Liễm vẫn không từ bỏ hi vọng, lẩm bẩm nói: "Thiếu gia, khí hậu nơi nào dưỡng dục người ra sao, Long Tuyền quận quê hương khẳng định mỹ nữ như mây chứ?"
 
@@ -176,9 +176,9 @@ Chu Liễm nghiêm túc nói: "Thiếu gia, ta Chu Liễm không phải hái hoa
 
 Trần Bình An đuổi đi rằng, "Ngươi thì thôi."
 
-Bùi Tiễn rung đùi đắc ý, học theo Trần Bình An nói thêm dầu vào lửa, "Ngươi thì thôi."
+Bùi Tiền rung đùi đắc ý, học theo Trần Bình An nói thêm dầu vào lửa, "Ngươi thì thôi."
 
-Chu Liễm làm động tác nhấc chân, sợ tới mức Bùi Tiễn tranh thủ thời gian chạy xa.
+Chu Liễm làm động tác nhấc chân, sợ tới mức Bùi Tiền tranh thủ thời gian chạy xa.
 
 Trần Bình An cùng lần đầu trở về quê hương Đại Tùy, không chọn Dã Phu quan làm tuyến nhập cảnh.
 
@@ -190,29 +190,29 @@ Trần Bình An càng suy nghĩ càng cảm thấy rằng người kia có vẻ 
 
 Qua phong nhã huyện, giữa chiều tà, một đoàn người tiến vào con đường quen thuộc đó.
 
-Trần Bình An chọn một vị trí rộng rãi, định nghỉ qua đêm ở đây. Anh nhắc nhở Bùi Tiễn trong lúc luyện kiếm pháp, không nên lại gần giới hạn của sạn đạo.
+Trần Bình An chọn một vị trí rộng rãi, định nghỉ qua đêm ở đây. Anh nhắc nhở Bùi Tiền trong lúc luyện kiếm pháp, không nên lại gần giới hạn của sạn đạo.
 
-Bùi Tiễn tò mò hỏi: "Lão đầu bếp có thực sự biết bay không? Nếu ta không cẩn thận ngã xuống, người có thể cứu ta không?"
+Bùi Tiền tò mò hỏi: "Lão đầu bếp có thực sự biết bay không? Nếu ta không cẩn thận ngã xuống, người có thể cứu ta không?"
 
 Trần Bình An đáp: "Ai cũng muốn cưỡi gió bay cao, có thể bảo Chu Liễm giúp ngươi, nhưng lúc luyện kiếm vẫn phải cẩn thận, đó là hai việc khác nhau."
 
-Bùi Tiễn gật đầu.
+Bùi Tiền gật đầu.
 
 Cô cầm gậy leo núi trong tay và bắt đầu đánh đuổi những yêu ma quái vật.
 
 Cô nhiều lần thấy Chu Liễm lườm mình.
 
-Thạch Nhu thì lại thích xem Bùi Tiễn mải mê trong lúc tập luyện, cô ngồi trên một tảng đá, thưởng thức kỹ thuật kiếm thuật của Bùi Tiễn.
+Thạch Nhu thì lại thích xem Bùi Tiền mải mê trong lúc tập luyện, cô ngồi trên một tảng đá, thưởng thức kỹ thuật kiếm thuật của Bùi Tiền.
 
-Sau một hồi chăm chỉ luyện tập, mồ hôi vã đầy người, Bùi Tiễn bỏ gậy leo núi xuống, đặt chiếc rương trúc của sư phụ bên cạnh, cho rằng càng lúc càng giống như một cái bàn đọc sách. Cô lấy ra tài liệu của mình, nhân lúc ánh hoàng hôn cuối ngày chiếu rọi, ngồi xuống bên cạnh và bắt đầu sao chép.
+Sau một hồi chăm chỉ luyện tập, mồ hôi vã đầy người, Bùi Tiền bỏ gậy leo núi xuống, đặt chiếc rương trúc của sư phụ bên cạnh, cho rằng càng lúc càng giống như một cái bàn đọc sách. Cô lấy ra tài liệu của mình, nhân lúc ánh hoàng hôn cuối ngày chiếu rọi, ngồi xuống bên cạnh và bắt đầu sao chép.
 
-Khi Bùi Tiễn sao chép xong, Chu Liễm cũng đã nấu xong cơm. Thạch Nhu và Bùi Tiễn nhanh chóng đem bát đĩa ra, Chu Liễm ngay lập tức lấy ra hai chén rượu. Trần Bình An từ hồ lô dưỡng kiếm đổ ra loại rượu mà lâu nay ông thèm thuồng, cả hai người thỉnh thoảng lại cùng nhau uống một chút.
+Khi Bùi Tiền sao chép xong, Chu Liễm cũng đã nấu xong cơm. Thạch Nhu và Bùi Tiền nhanh chóng đem bát đĩa ra, Chu Liễm ngay lập tức lấy ra hai chén rượu. Trần Bình An từ hồ lô dưỡng kiếm đổ ra loại rượu mà lâu nay ông thèm thuồng, cả hai người thỉnh thoảng lại cùng nhau uống một chút.
 
-Bùi Tiễn uống xong một bát cơm lớn, trong khi Trần Bình An và Chu Liễm mới bắt đầu rót chén rượu thứ hai, cô cười hỏi Trần Bình An: "Sư phụ, có thể thu thập cái rương gỗ tử đàn đó không? Vạn nhất bên trong có đồ vật quan trọng, thì chúng ta có thể trở lại tìm một chút."
+Bùi Tiền uống xong một bát cơm lớn, trong khi Trần Bình An và Chu Liễm mới bắt đầu rót chén rượu thứ hai, cô cười hỏi Trần Bình An: "Sư phụ, có thể thu thập cái rương gỗ tử đàn đó không? Vạn nhất bên trong có đồ vật quan trọng, thì chúng ta có thể trở lại tìm một chút."
 
 Trần Bình An nói: "Tùy ngươi."
 
-Bùi Tiễn liền từ rương trúc lấy ra một chiếc rương gỗ nhỏ rất đẹp, ôm nó ngồi xếp bằng bên cạnh Trần Bình An. Sau khi mở ra, từng món đồ bên trong được cô kiểm tra, có một khối sắt lớn cỡ ngón tay, một cái áo màu xanh nặng gần hai lượng, và một tờ giấy vẽ hình mỹ nhân. Cô lật qua lật lại, lo lắng chúng có thể chạy đi, đột nhiên bật kêu lên: "Sư phụ, sư phụ, viên mơ hạch kia đâu rồi? Bây giờ phải làm sao? Có nên ngay lập tức đi tìm không?"
+Bùi Tiền liền từ rương trúc lấy ra một chiếc rương gỗ nhỏ rất đẹp, ôm nó ngồi xếp bằng bên cạnh Trần Bình An. Sau khi mở ra, từng món đồ bên trong được cô kiểm tra, có một khối sắt lớn cỡ ngón tay, một cái áo màu xanh nặng gần hai lượng, và một tờ giấy vẽ hình mỹ nhân. Cô lật qua lật lại, lo lắng chúng có thể chạy đi, đột nhiên bật kêu lên: "Sư phụ, sư phụ, viên mơ hạch kia đâu rồi? Bây giờ phải làm sao? Có nên ngay lập tức đi tìm không?"
 
 Chu Liễm liếc mắt nhìn cô.
 
@@ -220,41 +220,41 @@ Thạch Nhu thì cười không ngớt, chắc hẳn cô bé đang đùa giỡn 
 
 Trần Bình An chỉ "ồ" một tiếng, "Không sao, hôm nay sư phụ có tiền, nếu bỏ đi thì bỏ đi."
 
-Bùi Tiễn cười khúc khích, xoay tay lại, "Sư phụ, vui không? Chúng ta vừa nghĩ rằng nó nên bị ném đi, vậy hiện giờ chúng ta lại có thêm một viên mơ hạch."
+Bùi Tiền cười khúc khích, xoay tay lại, "Sư phụ, vui không? Chúng ta vừa nghĩ rằng nó nên bị ném đi, vậy hiện giờ chúng ta lại có thêm một viên mơ hạch."
 
 Trần Bình An cười gật đầu.
 
-Bùi Tiễn cười to: "Sư phụ, ngươi thật ngu ngốc, nó vốn không bị ném đi, mà ngươi cũng không nhận ra điều đó."
+Bùi Tiền cười to: "Sư phụ, ngươi thật ngu ngốc, nó vốn không bị ném đi, mà ngươi cũng không nhận ra điều đó."
 
-Trần Bình An đột nhiên búng nhẹ vào trán của Bùi Tiễn.
+Trần Bình An đột nhiên búng nhẹ vào trán của Bùi Tiền.
 
-Bùi Tiễn không cảm thấy đau, làm động tác nén hơi, "Chả đau gì cả!"
+Bùi Tiền không cảm thấy đau, làm động tác nén hơi, "Chả đau gì cả!"
 
 Chu Liễm không thể nhịn cười được nữa, chỉ chỉ vào cô.
 
-Vì đau, Bùi Tiễn nhanh chóng bỏ viên mơ hạch lại vào rương nhỏ, xoay người nhanh chóng chạy qua một bên, hai tay ôm trán và khóc oa oa.
+Vì đau, Bùi Tiền nhanh chóng bỏ viên mơ hạch lại vào rương nhỏ, xoay người nhanh chóng chạy qua một bên, hai tay ôm trán và khóc oa oa.
 
 Trần Bình An cười không kiềm chế được.
 
-Nhìn thấy, sư phụ cũng không yêu thương cô, từ khe hở ngón tay nhìn lén Bùi Tiễn, khóc lóc thật thảm thương.
+Nhìn thấy, sư phụ cũng không yêu thương cô, từ khe hở ngón tay nhìn lén Bùi Tiền, khóc lóc thật thảm thương.
 
 Trần Bình An phải thu lại nụ cười, hỏi: "Có muốn xem sư phụ ngự kiếm bay xa không?"
 
-Bùi Tiễn nũng nịu: "Không muốn."
+Bùi Tiền nũng nịu: "Không muốn."
 
 Trần Bình An chỉ mỉm cười.
 
-Bùi Tiễn bỗng dưng vui vẻ cười lớn, "Thực ra thì rất muốn."
+Bùi Tiền bỗng dưng vui vẻ cười lớn, "Thực ra thì rất muốn."
 
 Trần Bình An tháo thanh kiếm bán tiên ra sau lưng, nhưng không rút kiếm ra khỏi vỏ. Sau đó, anh đứng dậy, hướng về phía vách núi bên ngoài, rồi ném bốp một cái.
 
 Trần Bình An bước nhanh lên trước, vỗ nhẹ vào hồ lô dưỡng kiếm, sau đó nhảy lên đạp lên thanh kiếm, bay xa.
 
-Bùi Tiễn há hốc miệng, vội vàng đứng dậy chạy tới vách núi, nhìn theo bóng lưng anh ngự kiếm tiêu sái.
+Bùi Tiền há hốc miệng, vội vàng đứng dậy chạy tới vách núi, nhìn theo bóng lưng anh ngự kiếm tiêu sái.
 
 Chu Liễm và Thạch Nhu tự nhiên biết rõ đáp án, rằng hai thanh phi kiếm Mùng Một và Mười Lăm đã được giấu bên dưới thanh kiếm tiên kia.
 
-Bùi Tiễn hét lớn: "Sư phụ, đừng bay quá xa nhé."
+Bùi Tiền hét lớn: "Sư phụ, đừng bay quá xa nhé."
 
 Gió núi thổi lạnh, Trần Bình An hơi quỳ xuống, đạp lên thanh kiếm tiên, cùng với hai thanh phi kiếm kết nối tâm linh, ngọn kiếm từ vỏ bỗng nhiên vút lên cao. Trần Bình An cùng thanh trường kiếm dưới chân phá vỡ tầng mây, không tự chủ được lơ lửng giữa không trung, dưới chân là ánh hoàng hôn màu vàng tươi giữa biển mây bao la.
 

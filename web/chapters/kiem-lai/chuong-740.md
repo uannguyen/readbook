@@ -30,7 +30,7 @@ Lão điếc khẽ vê chòm râu bằng hai ngón tay, cười ha hả: “Tr�
 
 Nói rồi lão lại tự giễu: “Chuyện tốt đến thế, nghĩ một lát là đủ rồi.”
 
-Thiếu niên U Úc nghe mà kinh hồn táng đảm. Hắn chẳng dám tưởng tượng, nếu vị Ẩn Quan trẻ tuổi kia thật sự đầu quân cho Yêu tộc, Kiếm Khí Trường Thành và Hạo Nhiên Thiên Hạ xa lạ kia sẽ ra sao. Trong thâm tâm, thiếu niên thậm chí cảm thấy hậu quả còn nặng nề hơn cả khi Ẩn Quan tiền nhiệm Tiêu Ngọc phản bội Kiếm Khí Trường Thành.
+Thiếu niên U Úc nghe mà kinh hồn táng đảm. Hắn chẳng dám tưởng tượng, nếu vị Ẩn Quan trẻ tuổi kia thật sự đầu quân cho Yêu tộc, Kiếm Khí Trường Thành và Hạo Nhiên Thiên Hạ xa lạ kia sẽ ra sao. Trong thâm tâm, thiếu niên thậm chí cảm thấy hậu quả còn nặng nề hơn cả khi Ẩn Quan tiền nhiệm Tiêu Tiêu phản bội Kiếm Khí Trường Thành.
 
 Niệp Tâm tò mò hỏi: “Ngươi đem hết lời trong lòng ra nói như vậy, chẳng sợ lão đại kiếm tiên trách tội ư?”
 

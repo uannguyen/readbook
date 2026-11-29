@@ -600,7 +600,7 @@ Chép sách nghiêm túc, chẳng nợ một lần nào.
 
 Bộ Phong Ma kiếm pháp nàng tự nghĩ ra tiến bộ ngày đi ngàn dặm, quả là đỉnh cao trong các đỉnh cao.
 
-Nàng và Chu Mễ Hạt rất thân. Tiểu thủy quái bây giờ đã là Hữu hộ pháp của cửa hàng Áp Tuế ở ngõ Kỵ Long. Nàng hỏi sư phụ về quê rồi có thăng Chu Mễ Hạt lên làm Hữu hộ pháp núi Lạc Phách hay không. Trong thư lại có mấy lời nghe như "ở đây không có ba trăm lạng bạc". Bùi Tiền nói nàng chẳng tùy tiện hứa với Chu Mễ Hạt một chức quan to đến thế. Công tư phân minh, hai người thân đến đâu, nàng cũng tuyệt đối công bằng. Chuyện này vẫn phải đợi sư phụ về tự định.
+Nàng và Chu Mễ Lạp rất thân. Tiểu thủy quái bây giờ đã là Hữu hộ pháp của cửa hàng Áp Tuế ở ngõ Kỵ Long. Nàng hỏi sư phụ về quê rồi có thăng Chu Mễ Lạp lên làm Hữu hộ pháp núi Lạc Phách hay không. Trong thư lại có mấy lời nghe như "ở đây không có ba trăm lạng bạc". Bùi Tiền nói nàng chẳng tùy tiện hứa với Chu Mễ Lạp một chức quan to đến thế. Công tư phân minh, hai người thân đến đâu, nàng cũng tuyệt đối công bằng. Chuyện này vẫn phải đợi sư phụ về tự định.
 
 Nàng còn kể Sầm Uyên luyện quyền rất nghiêm túc, quả là hạt giống võ học lão đầu bếp tự mình dẫn lên núi. Chỉ có lần Sầm tỷ tỷ luyện quá chuyên chú, chẳng để ý bậc thang nên trẹo chân. Nàng tình cờ đi qua mà không đỡ kịp, tới lúc viết thư trong lòng vẫn còn áy náy.
 

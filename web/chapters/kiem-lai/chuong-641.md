@@ -246,7 +246,7 @@ Lão nhân vung tay lên, bên thành trì Trữ phủ kia, thanh kiếm tiên �
 
 Trần Bình An trợn mắt há hốc mồm.
 
-Trần Thanh cũng đã xoay người, hai tay chắp sau lưng nói: "Ngươi đi làm việc của mình đi. Lá gan lớn một chút."
+Trần Thanh Đô cũng đã xoay người, hai tay chắp sau lưng nói: "Ngươi đi làm việc của mình đi. Lá gan lớn một chút."
 
 Trên đầu tường thiên địa tịch liêu, Trữ Diêu cùng Trần Bình An sóng vai mà đi.
 

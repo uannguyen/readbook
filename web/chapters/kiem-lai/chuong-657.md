@@ -150,13 +150,13 @@ Kiếm Khí Trường Thành đang giữa mùa nóng, còn Long Tuyền quận �
 
 Tổ sư đường núi Lạc Phách không nằm trên chủ phong, cách chỗ ở một quãng. Cứ nửa tháng một lần[?], Trần Noãn Thụ lại đến tổ sư đường trên Kỳ Sắc phong, mở cửa chính, cẩn thận lau dọn.
 
-Hôm nay Bùi Tiền và Chu Mễ Hạt đi theo, nói muốn giúp đỡ. Trên đường, Bùi Tiền khẽ vươn tay, Hữu hộ pháp núi Lạc Phách liền cung kính dùng hai tay dâng gậy leo núi. Bùi Tiền múa kiếm điên cuồng suốt đường đi, đánh nát vô số bông tuyết.
+Hôm nay Bùi Tiền và Chu Mễ Lạp đi theo, nói muốn giúp đỡ. Trên đường, Bùi Tiền khẽ vươn tay, Hữu hộ pháp núi Lạc Phách liền cung kính dùng hai tay dâng gậy leo núi. Bùi Tiền múa kiếm điên cuồng suốt đường đi, đánh nát vô số bông tuyết.
 
 Đến cửa ngoài phủ đệ tổ sư đường, Bùi Tiền hai tay chống kiếm đứng trên bậc thềm, nhìn quanh tuyết lớn mịt mù. Sư phụ không ở núi Lạc Phách, khai sơn đại đệ tử như nàng bèn cảm thấy nỗi tịch mịch của kẻ vô địch thiên hạ.
 
 Trần Noãn Thụ xách thùng nước nhỏ, lấy chìa khóa mở cửa. Sau cửa là một sân rộng, phía sau nữa mới đến tổ sư đường không đóng cửa.
 
-Chu Mễ Hạt nhận lấy thùng nước, hít sâu một hơi, thi triển thần thông bản mạng. Nàng chạy như bay trong sân tuyết đọng dày, hai tay ra sức lắc thùng, chẳng mấy chốc đã biến ra một thùng nước sạch, giơ cao đưa cho Trần Noãn Thụ đứng trên bậc thềm.
+Chu Mễ Lạp nhận lấy thùng nước, hít sâu một hơi, thi triển thần thông bản mạng. Nàng chạy như bay trong sân tuyết đọng dày, hai tay ra sức lắc thùng, chẳng mấy chốc đã biến ra một thùng nước sạch, giơ cao đưa cho Trần Noãn Thụ đứng trên bậc thềm.
 
 Trần Noãn Thụ sắp bước qua cửa vào lau chùi chỗ ngồi trong tổ sư đường, Bùi Tiền đột nhiên kéo nàng ra sau lưng. Bùi Tiền hơi khom người, cầm gậy leo núi, nhìn chằm chằm về phía chiếc ghế ở vị trí trước nhất.
 
@@ -200,7 +200,7 @@ Bùi Tiền nhìn bức họa treo ở vị trí cao nhất, thu hồi tầm m�
 
 Trần Noãn Thụ chớp mắt, không nói gì.
 
-Chu Mễ Hạt nghiêng đầu, cau mày nhìn qua nhìn lại giữa bức họa và lão tú tài. Nàng thật sự không nhìn ra được.
+Chu Mễ Lạp nghiêng đầu, cau mày nhìn qua nhìn lại giữa bức họa và lão tú tài. Nàng thật sự không nhìn ra được.
 
 Lão tú tài ho khan mấy tiếng, kéo cổ áo, ưỡn thẳng lưng, hỏi:
 
@@ -222,15 +222,15 @@ Trần Noãn Thụ lập tức gật đầu:
 
 - Được.
 
-Chu Mễ Hạt đang khiêng gậy leo núi “ngự tứ” của Bùi Tiền, ưỡn ngực, ngậm chặt miệng.
+Chu Mễ Lạp đang khiêng gậy leo núi “ngự tứ” của Bùi Tiền, ưỡn ngực, ngậm chặt miệng.
 
 Từ giờ trở đi, nàng phải làm người câm. Hơn nữa, nàng vốn là đại thủy quái đến từ hồ Ách Ba.
 
-Lão tú tài chậm rãi đi lại trong tổ sư đường. Trần Noãn Thụ thành thạo lau từng chiếc ghế, Bùi Tiền đứng bên ghế của mình. Chu Mễ Hạt định ngồi lên chiếc ghế có dán mảnh giấy ghi Hữu hộ pháp, kết quả bị Bùi Tiền trừng mắt.
+Lão tú tài chậm rãi đi lại trong tổ sư đường. Trần Noãn Thụ thành thạo lau từng chiếc ghế, Bùi Tiền đứng bên ghế của mình. Chu Mễ Lạp định ngồi lên chiếc ghế có dán mảnh giấy ghi Hữu hộ pháp, kết quả bị Bùi Tiền trừng mắt.
 
 Không có chút lễ nghĩa nào! Trưởng bối của sư phụ giá lâm, lão tiên sinh còn chưa ngồi, ngươi ngồi cái búa gì?
 
-Chu Mễ Hạt lập tức đứng thẳng, trong lòng hơi tủi thân. Nàng chỉ muốn để lão tiên sinh biết mình là ai mà thôi.
+Chu Mễ Lạp lập tức đứng thẳng, trong lòng hơi tủi thân. Nàng chỉ muốn để lão tiên sinh biết mình là ai mà thôi.
 
 Lão tú tài nhìn thấy, mỉm cười, không nói gì.
 

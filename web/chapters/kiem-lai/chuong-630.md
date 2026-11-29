@@ -24,7 +24,7 @@ Từ núi Lạc Phách đến quận thành Long Tuyền vẫn còn một quãng
 
 Hôm nay cũng vậy. Trần Như Sơ nghỉ lại nhà ở quận thành, đợi sáng mai gom đủ hàng rồi mới về núi Lạc Phách.
 
-Những lần như vậy, trước khi rời núi, Trần Như Sơ thường giao từng chùm chìa khóa cho Chu Mễ Lạp hoặc Sầm Uyên Cơ.
+Những lần như vậy, trước khi rời núi, Trần Như Sơ thường giao từng chùm chìa khóa cho Chu Mễ Lạp hoặc Sầm Uyên Ky.
 
 Thôi Đông Sơn nói: “Tiên sinh cứ yên tâm. Tử sĩ Đại Ly đi theo nàng giỏi nhất là kiên nhẫn chờ đợi. Ngụy Bách cũng đã ngầm dặn vị sơn thần tận phía bắc để mắt tới quận thành. Huống chi pháp bào có thuật che mắt Noãn Thụ đang mặc là đồ học sinh cất giữ từ trước. Dù gặp chuyện bất ngờ, tử sĩ và sơn thần đều không kịp ngăn, chỉ riêng pháp bào cũng đủ giúp nàng đỡ một hai kiếm của kiếm tu Nguyên Anh. Hễ đối phương xuất kiếm, Ngụy Bách sẽ biết. Đến lúc đó, kẻ ấy muốn chết cũng khó.”
 
@@ -234,17 +234,17 @@ Trần Bình An đáp: “Bùi Tiền có kiếm phù do Long Tuyền Kiếm tô
 
 Thôi Đông Sơn nói: “Vậy học sinh đi cùng tiên sinh.”
 
-Hai người xuống núi, vừa hay gặp Sầm Uyên Cơ đang luyện quyền đi lên.
+Hai người xuống núi, vừa hay gặp Sầm Uyên Ky đang luyện quyền đi lên.
 
 Trần Bình An và Thôi Đông Sơn đứng nép sang bên, nhường đường.
 
-Sầm Uyên Cơ chẳng nói lời nào. Quyền ý lưu chuyển, tâm không tạp niệm, nàng cứ thế tẩu thung lên núi.
+Sầm Uyên Ky chẳng nói lời nào. Quyền ý lưu chuyển, tâm không tạp niệm, nàng cứ thế tẩu thung lên núi.
 
 Hai người tiếp tục xuống núi.
 
 Thôi Đông Sơn cười: “Tiểu cô nương này cũng cứng đầu. Chỉ riêng với Chu Liễm là nàng nhìn bằng con mắt khác.”
 
-Trần Bình An gật đầu: “Thế mới biết Chu Liễm có mắt chọn đệ tử. Cái phong thủy núi Lạc Phách bị ngươi làm hỏng, còn phải trông vào Sầm Uyên Cơ kéo lại đôi chút. Phải quý trọng nàng mới được.”
+Trần Bình An gật đầu: “Thế mới biết Chu Liễm có mắt chọn đệ tử. Cái phong thủy núi Lạc Phách bị ngươi làm hỏng, còn phải trông vào Sầm Uyên Ky kéo lại đôi chút. Phải quý trọng nàng mới được.”
 
 Thôi Đông Sơn bất đắc dĩ nói: “Nếu nghĩ vậy khiến tiên sinh yên lòng hơn, học sinh đành nhận.”
 

@@ -50,7 +50,7 @@ Sau này nếu còn cơ hội gặp lại Lục Chi, câu đầu tiên Trần B�
 
 Lưu Xoa nói:
 
-- Chưa chết. Lục Chi đang chém giết với Ngưỡng Chỉ và Viên Thủ, nhưng sư huynh ngươi ở gần chiến trường. Hơn nữa khi Tiêu Ngọc làm Ẩn Quan, quan hệ với Lục Chi không tệ. Nàng trở về Nam Bà Sa châu hẳn không có vấn đề lớn.
+- Chưa chết. Lục Chi đang chém giết với Ngưỡng Chỉ và Viên Thủ, nhưng sư huynh ngươi ở gần chiến trường. Hơn nữa khi Tiêu Tiêu làm Ẩn Quan, quan hệ với Lục Chi không tệ. Nàng trở về Nam Bà Sa châu hẳn không có vấn đề lớn.
 
 Trần Bình An lập tức hỏi tiếp:
 
@@ -62,7 +62,7 @@ Lưu Xoa đáp:
 
 Sau trận chiến này, trong mười bốn Vương Tọa của Man Hoang Thiên Hạ, gương mặt mới sẽ ngày càng nhiều.
 
-Ở Hạo Nhiên Thiên Hạ, Tiêu Nghiễn một kiếm chém giết Tuân Uyên của Đồng Diệp châu, Diệu Giáp giết Chu Thần Chi ở Trung Thổ, Bạch Oánh luyện hóa Hoàn Nhan Lão Cảnh của Kim Giáp châu. Một vị Phi Thăng cảnh bản thổ của Phù Diêu châu trọng thương bỏ chạy, suýt nữa rơi hai cảnh, vất vả lắm mới giữ được tu vi Tiên Nhân cảnh. Nếu không có Tề Đình Tề tế xuất kiếm cứu giúp, người ấy đã bị khắc tên lên tường thành. Hôm nay vị đó trốn vào tiểu động thiên Sứ Trắng của một hạ tông ở Lưu Hà châu, bế quan dưỡng thương.[?]
+Ở Hạo Nhiên Thiên Hạ, Tiêu Tiêu một kiếm chém giết Tuân Uyên của Đồng Diệp châu, Diệu Giáp giết Chu Thần Chi ở Trung Thổ, Bạch Oánh luyện hóa Hoàn Nhan Lão Cảnh của Kim Giáp châu. Một vị Phi Thăng cảnh bản thổ của Phù Diêu châu trọng thương bỏ chạy, suýt nữa rơi hai cảnh, vất vả lắm mới giữ được tu vi Tiên Nhân cảnh. Nếu không có Tề Đình Tề tế xuất kiếm cứu giúp, người ấy đã bị khắc tên lên tường thành. Hôm nay vị đó trốn vào tiểu động thiên Sứ Trắng của một hạ tông ở Lưu Hà châu, bế quan dưỡng thương.[?]
 
 Trần Bình An rơi vào trầm ngâm.
 
@@ -86,7 +86,7 @@ Lưu Xoa đột nhiên tung một quyền, đánh nát thân thể cùng hồn p
 
 Hắn chưa xuất kiếm, chỉ dựa vào thể phách kiếm tu ra quyền, hơn nữa một tay còn xách bầu rượu.
 
-Trần Bình An có thể ngăn cản nhưng lại không làm, cứng rắn đỡ một quyền, sau đó ngưng tụ thân hình ở cách đó không xa. Hắn rất nghi hoặc, không biết dụng ý của Lưu Xoa là gì. Một quyền này cũng như lần Long Quân xuất kiếm năm xưa, căn bản không giết được hắn đã hợp đạo với nửa tòa Kiếm Khí Trường Thành. Thậm chí có thể nói giống như Ẩn Quan tiền nhiệm Tiêu Ngọc ra quyền, bởi thứ hắn thiếu nhất lúc này chính là sự rèn luyện thể phách khi võ phu vấn quyền.
+Trần Bình An có thể ngăn cản nhưng lại không làm, cứng rắn đỡ một quyền, sau đó ngưng tụ thân hình ở cách đó không xa. Hắn rất nghi hoặc, không biết dụng ý của Lưu Xoa là gì. Một quyền này cũng như lần Long Quân xuất kiếm năm xưa, căn bản không giết được hắn đã hợp đạo với nửa tòa Kiếm Khí Trường Thành. Thậm chí có thể nói giống như Ẩn Quan tiền nhiệm Tiêu Tiêu ra quyền, bởi thứ hắn thiếu nhất lúc này chính là sự rèn luyện thể phách khi võ phu vấn quyền.
 
 Nhưng Trần Bình An không ôm lòng cầu may, càng không dám mong Lưu Xoa lại ra thêm một quyền.
 
@@ -1026,7 +1026,7 @@ Tào Tình Lãng lắc đầu:
 
 - Chưa từng có.
 
-Trần Linh Quân hơi thất vọng, nhưng rất nhanh đã bước nhanh lên núi. Không thấy Sầm Uyên Cơ đi cọc, thật không chịu khó.
+Trần Linh Quân hơi thất vọng, nhưng rất nhanh đã bước nhanh lên núi. Không thấy Sầm Uyên Ky đi cọc, thật không chịu khó.
 
 Nhưng hắn nhanh chóng thấy tiểu cô nương áo đen đang tuần núi. Hắn nghiêm mặt nhịn cười, chống gậy leo núi đứng tại chỗ.
 
@@ -1040,7 +1040,7 @@ Trần Linh Quân ho khan một tiếng:
 
 - Tiểu Mễ.
 
-Chu Mễ Hạt ngây người, sau đó ôm đòn gánh vàng và gậy leo núi, nhanh chân chạy đến bên hắn, hô:
+Chu Mễ Lạp ngây người, sau đó ôm đòn gánh vàng và gậy leo núi, nhanh chân chạy đến bên hắn, hô:
 
 - Cảnh Thanh, Cảnh Thanh Thanh!
 
@@ -1052,7 +1052,7 @@ Trần Linh Quân bật cười, sờ đầu nàng, khom lưng hỏi:
 
 - Lão gia còn chưa về nhà sao?
 
-Chu Mễ Hạt gật đầu:
+Chu Mễ Lạp gật đầu:
 
 - Đường xa như vậy, sơn chủ người tốt chắc chắn phải đi chậm một chút.
 
@@ -1068,7 +1068,7 @@ Tiểu cô nương không phát hiện Trần đại gia đang hăng hái đã r
 
 - Tả... Hữu?
 
-Chu Mễ Hạt khẽ gật đầu, kể công:
+Chu Mễ Lạp khẽ gật đầu, kể công:
 
 - Yên tâm đi, ta giúp ngươi làm sáng tỏ rồi, đại kiếm tiên Tả Hữu còn cười nữa.
 
@@ -1110,7 +1110,7 @@ Hạt gạo nhỏ trừng to mắt, ngơ ngác nhìn hồi lâu, vội chạy đ
 
 Tiểu cô nương áo đen bé nhỏ nhìn Bùi Tiền trước mắt, lại hỏi Bùi Tiền quen thuộc kia ở nơi nào.
 
-Bây giờ Bùi Tiền quá cao, khiến Chu Mễ Hạt trước kia luôn kiễng chân nói chuyện cũng quên cả kiễng chân.
+Bây giờ Bùi Tiền quá cao, khiến Chu Mễ Lạp trước kia luôn kiễng chân nói chuyện cũng quên cả kiễng chân.
 
 Vừa hỏi xong, hạt gạo nhỏ đã biết mình sai, cúi đầu gãi đầu.
 
@@ -1118,7 +1118,7 @@ Bùi Tiền đưa tay đè đầu nàng, cũng hỏi:
 
 - Hạt dưa đâu?
 
-Chu Mễ Hạt ôm chặt Bùi Tiền, òa khóc, nghẹn ngào trách nhỏ sao nàng cao đến vậy mới chịu về nhà.
+Chu Mễ Lạp ôm chặt Bùi Tiền, òa khóc, nghẹn ngào trách nhỏ sao nàng cao đến vậy mới chịu về nhà.
 
 Sau khi Bùi Tiền trở về, núi Lạc Phách còn có thêm một đứa trẻ câm tên A Man, nhưng nó không thân cận với ai. Cuối cùng Bùi Tiền bảo nó đến cửa hàng Áp Tuế ở ngõ Kỵ Long giúp làm tiểu nhị.
 
@@ -1342,19 +1342,19 @@ Bùi Tiền nhìn hạt gạo nhỏ, cười hắc hắc, chớp mắt. Sau đó
 
 - Từ giờ trở đi, ngươi chính thức là Hữu hộ pháp ngõ Kỵ Long được ghi vào gia phả nhỏ của trúc lâu chúng ta. Không kiêu ngạo nóng nảy, tiếp tục cố gắng.
 
-Nàng nói với Chu Mễ Hạt:
+Nàng nói với Chu Mễ Lạp:
 
 - Mau đi mời bản gia phả nhỏ kia, nhớ mang giấy bút.
 
-Chu Mễ Hạt nhảy dựng lên:
+Chu Mễ Lạp nhảy dựng lên:
 
 - Được lệnh!
 
 Tiểu nhân hương khói cười toe toét. Đại gia ta có thể tính là thăng chức rất nhanh. Hơn nữa nghe ý Hữu hộ pháp núi Lạc Phách mấy năm trước, nói không chừng sau này Bùi Tiền còn đặt chức tổng hộ pháp ngõ Kỵ Long.
 
-Đêm ấy Bùi Tiền một mình xuống núi, giữa đường gặp Sầm Uyên Cơ đang đi cọc lên núi.
+Đêm ấy Bùi Tiền một mình xuống núi, giữa đường gặp Sầm Uyên Ky đang đi cọc lên núi.
 
-Nàng nghiêng người đứng sang bên, đợi Sầm Uyên Cơ đi qua mới tiếp tục xuống.
+Nàng nghiêng người đứng sang bên, đợi Sầm Uyên Ky đi qua mới tiếp tục xuống.
 
 Tào Tình Lãng mang một chiếc ghế trúc cho Bùi Tiền.
 

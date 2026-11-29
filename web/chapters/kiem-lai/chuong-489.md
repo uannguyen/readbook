@@ -76,7 +76,7 @@ Chu Liễm mỉm cười nói: "Mặc dù không thấy vị nữ quỷ mặc á
 
 Trần Bình An hít sâu một hơi, "Đi thôi, đến trấn Hồng Chúc."
 
-Hai người nhanh chóng di chuyển về phía Bùi Tiễn Thạch Nhu ở trấn Hồng Chúc.
+Hai người nhanh chóng di chuyển về phía Bùi Tiền Thạch Nhu ở trấn Hồng Chúc.
 
 Khi đi ra khỏi ngọn núi hơn mười dặm, hai người trong khi trò chuyện, Chu Liễm chậm lại bước chân, cẩn thận sử dụng khả năng tụ âm thành tuyến, đột nhiên hỏi: "Thiếu gia, kế tiếp ta nên làm thế nào?"
 
@@ -132,19 +132,19 @@ Dọc theo dòng sông Nhu, thanh tú sông Tú Hoa, đi vào tiếng động l�
 
 Từng ở nơi đây một tiệm sách, Trần Bình An đã mua cho Lý Hòe một quyển "Sườn dốc lớn chặn nước".
 
-Bùi Tiễn cùng Thạch Nhu từng ở trong khách sạn nơi Trần Bình An đã ở trước đó.
+Bùi Tiền cùng Thạch Nhu từng ở trong khách sạn nơi Trần Bình An đã ở trước đó.
 
 Vào phòng, khi Trần Bình An đang muốn nói về điều thú vị ở trấn Hồng Chúc với sư phụ, vừa nhìn thấy Trần Bình An đã lập tức im lặng.
 
 Chu Liễm đóng cửa lại, đứng cạnh cửa sổ, Trần Bình An bắt đầu trầm mặc không nói.
 
-Trần Bình An là người đầu tiên đi thẳng vào vấn đề, "Ta dự định trước không trở về Long Tuyền quận, Chu Liễm, ngươi che chở Bùi Tiễn và Thạch Nhu đi núi Lạc Phách. Hoàng Đình quốc có một bến đò của tiên gia, ta sẽ thử đi bên đó xem có chuyến thuyền nào đi về hướng Thư Giản hồ không, nếu không thì ta sẽ đi đường bộ đến Thư Giản hồ. Đến Long Tuyền quận, ta còn cần tiếp tục đi, chỉ sợ càng khó khăn."
+Trần Bình An là người đầu tiên đi thẳng vào vấn đề, "Ta dự định trước không trở về Long Tuyền quận, Chu Liễm, ngươi che chở Bùi Tiền và Thạch Nhu đi núi Lạc Phách. Hoàng Đình quốc có một bến đò của tiên gia, ta sẽ thử đi bên đó xem có chuyến thuyền nào đi về hướng Thư Giản hồ không, nếu không thì ta sẽ đi đường bộ đến Thư Giản hồ. Đến Long Tuyền quận, ta còn cần tiếp tục đi, chỉ sợ càng khó khăn."
 
 Chu Liễm suy nghĩ một chút rồi chậm rãi nói: "Lão nô có thể xem như lấy được phép dịch dung, không bằng để lão nô giả trang thành thiếu gia, còn thiếu gia tùy tiện giả trang người khác, sau đó tìm cơ hội phù hợp, thiếu gia sẽ rời khỏi trấn Hồng Chúc trước, chúng ta ở lại đây vài ngày. Như vậy có vẻ ổn thoả hơn, chưa chắc không thể lừa gạt, ít nhất còn tốt hơn không có cơ hội."
 
 Thạch Nhu không hiểu.
 
-Bùi Tiễn thì càng mờ mịt.
+Bùi Tiền thì càng mờ mịt.
 
 Chu Liễm nhẹ giọng nói: "Thiếu gia, như ngươi đã nói, mọi việc không nên gấp, từ từ sẽ đến."
 
@@ -176,7 +176,7 @@ Tiếp theo, Chu Liễm bắt đầu hỗ trợ xem xét chi tiết, chẳng h�
 
 Chu Liễm và Trần Bình An cứ như vậy mà bù đắp cho nhau.
 
-Bùi Tiễn ngoan ngoãn ngồi bên cạnh, không dám chen vào lúc này để châm chọc cười đùa.
+Bùi Tiền ngoan ngoãn ngồi bên cạnh, không dám chen vào lúc này để châm chọc cười đùa.
 
 Thạch Nhu đứng canh cửa sổ.
 
@@ -184,7 +184,7 @@ Cô không hề cảm thấy rằng việc Chu Liễm đề xuất uống rượ
 
 Tối nay, Trần Bình An và Chu Liễm rời khách sạn, uống rượu hoa, Trần Bình An ngồi nghiêm chỉnh, còn Chu Liễm thì như cá gặp nước, nói chuyện với cô gái nhà đò tới mức khiến nàng thiếu nữ trẻ tuổi đó có cảm giác mơ hồ về tình cảm quân sinh.
 
-Ngày hôm sau, Trần Bình An dẫn theo Bùi Tiễn dạo chơi trấn Hồng Chúc, mua sắm những món đồ đủ màu sắc, cứ như chuẩn bị cho Tết khi mùa đông đã gần kề.
+Ngày hôm sau, Trần Bình An dẫn theo Bùi Tiền dạo chơi trấn Hồng Chúc, mua sắm những món đồ đủ màu sắc, cứ như chuẩn bị cho Tết khi mùa đông đã gần kề.
 
 Một người đàn ông trung niên bình thường, lặng lẽ rời khỏi trấn Hồng Chúc.
 

@@ -198,7 +198,7 @@ Gần căn nhà tranh, chung quanh hắn toàn là các vị lão kiếm tiên v
 
 Nguyên Tạo Hóa, tiểu cô nương vẫn giả trai, cùng đám trẻ kia từng kể ra mười vị đại kiếm tiên trong lòng chúng: lão đại kiếm tiên, Đổng Tam Canh, A Lương, Ẩn Quan đại nhân, Trần Hi, Tề Đình Tể, Tả Hữu, Nạp Lan Thiêu Vi, lão điếc và Lục Chi.
 
-Bây giờ hai vị sư huynh của Trần Bình An đều đã đến Đồng Diệp Châu, còn A Lương đã trở về Kiếm Khí Trường Thành. Ẩn Quan đại nhân thì vẫn có mặt, chỉ là từ Tiêu Ngọc đổi thành Trần Bình An.
+Bây giờ hai vị sư huynh của Trần Bình An đều đã đến Đồng Diệp Châu, còn A Lương đã trở về Kiếm Khí Trường Thành. Ẩn Quan đại nhân thì vẫn có mặt, chỉ là từ Tiêu Tiêu đổi thành Trần Bình An.
 
 Hôm nay chẳng rõ vì sao lại cần tụ đủ mười người trên đầu tường.
 

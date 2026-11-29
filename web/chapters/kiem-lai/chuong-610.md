@@ -22,7 +22,7 @@ Long Vương lâu, còn là một đôi, lần lượt khắc hai chữ "Đấu 
 
 Trần Bình An định tặng tượng thần bằng gỗ cho Lý Hòe.
 
-Quạt tròn thì tặng nữ đồng váy hồng. Trên Lạc Phách sơn, người bận nhất mỗi ngày thật ra không phải đại quản gia Chu Liễm, không phải Sầm Uyên Cơ chăm chỉ luyện quyền, càng chẳng phải Trịnh Đại Phong ngày ngày phơi nắng phơi trăng, mà chỉ có thể là tiểu nha đầu Trần Như Sơ. Trần Bình An thậm chí tin rằng, Lạc Phách sơn còn ngày nào, Trần Như Sơ sẽ bận rộn như thế ngày ấy. Tay xách thùng nước, cầm khăn lau, từng chùm chìa khóa bên hông khẽ leng keng. Ngày nào cũng vậy, nàng hỏi thăm Thôi Thành ở trúc lâu một câu bình an, đưa Bùi Tiền một nắm hạt dưa, tưới cho hoa cỏ cây cối một gáo nước, lau trúc lâu sáng sạch, định kỳ xuống trấn nhỏ và quận thành mua những thứ trên núi cần dùng.
+Quạt tròn thì tặng nữ đồng váy hồng. Trên Lạc Phách sơn, người bận nhất mỗi ngày thật ra không phải đại quản gia Chu Liễm, không phải Sầm Uyên Ky chăm chỉ luyện quyền, càng chẳng phải Trịnh Đại Phong ngày ngày phơi nắng phơi trăng, mà chỉ có thể là tiểu nha đầu Trần Như Sơ. Trần Bình An thậm chí tin rằng, Lạc Phách sơn còn ngày nào, Trần Như Sơ sẽ bận rộn như thế ngày ấy. Tay xách thùng nước, cầm khăn lau, từng chùm chìa khóa bên hông khẽ leng keng. Ngày nào cũng vậy, nàng hỏi thăm Thôi Thành ở trúc lâu một câu bình an, đưa Bùi Tiền một nắm hạt dưa, tưới cho hoa cỏ cây cối một gáo nước, lau trúc lâu sáng sạch, định kỳ xuống trấn nhỏ và quận thành mua những thứ trên núi cần dùng.
 
 Theo Trần Bình An, sao những việc ấy lại không phải chuyện lớn?
 
@@ -88,7 +88,7 @@ Dù mất hết thủy vận, bản thân chất liệu của những viên gạ
 
 Lúc đầu hắn tính sau này mang ba mươi sáu viên gạch đã bị hút sạch thủy vận về Lạc Phách sơn, vừa đủ lát sáu lối nhỏ để luyện lục bộ tẩu thung của Hám Sơn quyền.
 
-Hắn, Bùi Tiền, Chu Liễm, Trịnh Đại Phong, Sầm Uyên Cơ.
+Hắn, Bùi Tiền, Chu Liễm, Trịnh Đại Phong, Sầm Uyên Ky.
 
 Đương nhiên còn có Lô Bạch Tượng hết sức hợp ý.
 
@@ -718,7 +718,7 @@ Không hổ là Hữu hộ pháp của cửa hàng Áp Tuế ngõ Kỵ Long, tru
 
 Còn Tả hộ pháp cả ngày chỉ biết nhảy nhót kia thì rất đáng ăn đòn.
 
-Thôi Thành nói: "Còn không mau cút đi bồi quyền cho Sầm Uyên Cơ?"
+Thôi Thành nói: "Còn không mau cút đi bồi quyền cho Sầm Uyên Ky?"
 
 Bùi Tiền "ồ" một tiếng, ra chỗ đất trống, ngẩng đầu hỏi: "Vậy ta dùng mấy phần sức?"
 
@@ -726,7 +726,7 @@ Thôi Thành nói: "Tùy tâm tình ngươi."
 
 Bùi Tiền nghĩ ngợi, nhíu chặt mày, bắt đầu cân nhắc hết sức nghiêm túc.
 
-Lão nhân này thật xấu bụng. Bồi quyền cái quái gì, chẳng phải muốn Sầm Uyên Cơ đánh mình sao?
+Lão nhân này thật xấu bụng. Bồi quyền cái quái gì, chẳng phải muốn Sầm Uyên Ky đánh mình sao?
 
 Thôi Thành nói: "Tâm tình ngươi thế nào mặc ngươi, nhưng còn không cút xa một chút thì tâm tình ta sẽ chẳng tốt đâu."
 
@@ -736,23 +736,23 @@ Chỉ thấy nàng chắp một tay sau lưng, tay kia khẽ nắm quyền. Cổ
 
 Thân hình đi như làn khói xanh.
 
-Sầm Uyên Cơ đang tẩu thung luyện quyền trên bậc thang Lạc Phách sơn.
+Sầm Uyên Ky đang tẩu thung luyện quyền trên bậc thang Lạc Phách sơn.
 
 Đột nhiên, lòng nàng căng thẳng, quay đầu nhìn.
 
 Có người khẽ chạm một quyền lên trán nàng, rồi lướt sát qua vai, thoắt đã biến mất.
 
-Sầm Uyên Cơ mồ hôi đầm đìa, nhìn theo hướng bóng người biến mất, thấy một thân hình mảnh khảnh quen thuộc.
+Sầm Uyên Ky mồ hôi đầm đìa, nhìn theo hướng bóng người biến mất, thấy một thân hình mảnh khảnh quen thuộc.
 
 Nàng ta đứng một chân trên đầu cành mảnh của nhánh tùng cao, chân còn lại giẫm lên mu bàn chân ấy.
 
-Sầm Uyên Cơ biết gần đây Bùi Tiền vẫn luyện quyền ở tầng hai.
+Sầm Uyên Ky biết gần đây Bùi Tiền vẫn luyện quyền ở tầng hai.
 
 Nhưng tiểu nha đầu đen như than này mới luyện được mấy ngày?
 
 Bùi Tiền nghiêm trang nói: "Sầm tỷ tỷ, vừa rồi là chào tỷ. Tiếp theo ta sẽ giúp tỷ bồi quyền, tỷ không được xuống tay nặng với ta đâu. Tỷ lớn tuổi hơn, luyện quyền lâu hơn, người lại cao, phải nhường ta chút."
 
-Sầm Uyên Cơ hít sâu, bày quyền giá, trầm giọng: "Mời!"
+Sầm Uyên Ky hít sâu, bày quyền giá, trầm giọng: "Mời!"
 
 Như gặp đại địch.
 
@@ -762,7 +762,7 @@ Nàng do dự, vội lấy một lá phù dán lên trán.
 
 Trước tiên phải tự thêm can đảm.
 
-Xem ra phải nghiêm túc mới được. Không thì bị Sầm Uyên Cơ đánh một quyền gần chết, biết làm sao?
+Xem ra phải nghiêm túc mới được. Không thì bị Sầm Uyên Ky đánh một quyền gần chết, biết làm sao?
 
 Bùi Tiền hiểu rất rõ, Sầm tỷ tỷ ngày nào cũng dụng tâm luyện quyền, ngày đêm không nghỉ, đi đi lại lại trên núi dưới núi. Lão đầu bếp vẫn nói đó mới là tâm tính kiên cường người luyện quyền nên có.
 
@@ -770,7 +770,7 @@ Mũi chân Bùi Tiền khẽ điểm.
 
 Nhánh cây dưới chân cong thành một vòng cung lớn mà không gãy. Đến khi mũi chân nàng thu hết lực, nhánh cây bật mạnh, bóng Bùi Tiền lập tức biến mất.
 
-Sầm Uyên Cơ chỉ ngẩn ra một thoáng, ngay sau đó đã bị một quyền đánh trúng lưng, rơi xuống núi.
+Sầm Uyên Ky chỉ ngẩn ra một thoáng, ngay sau đó đã bị một quyền đánh trúng lưng, rơi xuống núi.
 
 Giữa không trung, nàng lại chịu một khuỷu tay vào sống lưng, ngã mạnh xuống bậc thang. Thân thể nảy lên nặng nề, rồi hai mắt trợn ngược, ngất lịm.
 
@@ -778,7 +778,7 @@ Bùi Tiền nhẹ đáp xuống đất, ngồi xổm bên cạnh, mồ hôi đ�
 
 Chu Liễm và Trịnh Đại Phong đứng trên bậc thang, nhìn nhau.
 
-Bùi Tiền vội chỉnh lá phù trên trán, một tay lén đẩy Sầm Uyên Cơ, vừa quay đầu nói lớn: "Trời đất chứng giám! Thật sự không liên quan đến ta, Sầm Uyên Cơ tự ngã ngất đấy! Ta đỡ không nổi!"
+Bùi Tiền vội chỉnh lá phù trên trán, một tay lén đẩy Sầm Uyên Ky, vừa quay đầu nói lớn: "Trời đất chứng giám! Thật sự không liên quan đến ta, Sầm Uyên Ky tự ngã ngất đấy! Ta đỡ không nổi!"
 
 ---
 

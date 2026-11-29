@@ -246,7 +246,7 @@ Phỉ Nhiên nói: “Trước kia trên chiến trường ta trúng một kiế
 
 Xem qua Tạo Hóa Quật, hai người cùng rời đi, lên đỉnh núi cao trên đảo. Phỉ Nhiên đã thu nơi này vào tay, nhờ đó người trên đảo tránh được một kiếp. Dĩ nhiên, ai tự tìm chết thì Thiết Vận cũng xử lý sạch sẽ. Phỉ Nhiên chẳng ngăn cản.
 
-Dù vậy, so với Vũ Long tông, hòn đảo Lô Hoa nhỏ bé vẫn may mắn hơn nhiều. Người của Vũ Long tông bị Thiết Vận và Tiêu Tiển đánh giết, rồi bị đại yêu khô cốt Bạch Oánh thu về dưới trướng [?]. Còn những nữ tu bị Thiết Vận lột da mặt thì bị đại yêu Ngưỡng Chỉ luyện hóa khi hãy còn sống, biến thành thị nữ hầu vương tọa.
+Dù vậy, so với Vũ Long tông, hòn đảo Lô Hoa nhỏ bé vẫn may mắn hơn nhiều. Người của Vũ Long tông bị Thiết Vận và Tiêu Tiêu đánh giết, rồi bị đại yêu khô cốt Bạch Oánh thu về dưới trướng [?]. Còn những nữ tu bị Thiết Vận lột da mặt thì bị đại yêu Ngưỡng Chỉ luyện hóa khi hãy còn sống, biến thành thị nữ hầu vương tọa.
 
 Phỉ Nhiên nhìn về hướng đông, cười hỏi: “Sư huynh, hết Thanh Hoa rồi đến Tửu Yếp. Huynh đã nghĩ ra tên mới chưa?”
 

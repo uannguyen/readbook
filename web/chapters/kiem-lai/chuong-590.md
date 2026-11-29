@@ -264,9 +264,9 @@ Sau một lúc trầm ngâm, lão chân nhân cười cười, nhẹ nhàng nói
 
 Trước khi vào mùa hè, thời gian trôi qua chậm chạp.
 
-Tại hẻm Kỵ Long, cửa hàng bên kia chỉ còn lại một mình Thạch Nhu trông coi. Bùi Tiễn đã rời khỏi trường tư, Chu Liễm gật đầu đồng ý, vì vậy Thạch Nhu không nói gì thêm.
+Tại hẻm Kỵ Long, cửa hàng bên kia chỉ còn lại một mình Thạch Nhu trông coi. Bùi Tiền đã rời khỏi trường tư, Chu Liễm gật đầu đồng ý, vì vậy Thạch Nhu không nói gì thêm.
 
-Bùi Tiễn vừa đi, Chu Mễ Lạp liền theo hướng núi Lạc Phách.
+Bùi Tiền vừa đi, Chu Mễ Lạp liền theo hướng núi Lạc Phách.
 
 Từ không khí nhộn nhịp, bỗng chốc trở nên vắng lặng, Thạch Nhu cảm thấy có chút chưa quen.
 
@@ -350,7 +350,7 @@ Chu Liễm và Trịnh Đại Phong nhìn nhau, cùng nhau cười.
 
 Sau đó, ba người bắt đầu tính toán từng chi tiết để tăng cường trung đẳng phúc địa.
 
-Chu Liễm trước đây cùng Bùi Tiễn vào Ngẫu Hoa phúc địa ở Nam Uyển quốc, sau đó lại tự mình đi một lượt. Việc mở cửa phúc địa không phải là chuyện tùy tiện, linh khí tràn qua sẽ rất lớn, dễ dàng khiến cho Liên Ngẫu phúc địa tổn thương gân động xương. Chính vì vậy, mỗi lần tiến vào một phúc địa mới, đều cần cực kỳ thận trọng. Chu Liễm tìm quốc sư Chủng Thu, và dưới sự dẫn dắt của Chủng Thu, ông đã gặp được hoàng đế Nam Uyển quốc. Cuộc nói chuyện không quá vui vẻ, cũng không quá chặt chẽ. Sau đó, Chủng Thu còn nói một câu như hỏi thăm thân phận của Chu Liễm, khiến cho sắc mặt hoàng đế thay đổi.
+Chu Liễm trước đây cùng Bùi Tiền vào Ngẫu Hoa phúc địa ở Nam Uyển quốc, sau đó lại tự mình đi một lượt. Việc mở cửa phúc địa không phải là chuyện tùy tiện, linh khí tràn qua sẽ rất lớn, dễ dàng khiến cho Liên Ngẫu phúc địa tổn thương gân động xương. Chính vì vậy, mỗi lần tiến vào một phúc địa mới, đều cần cực kỳ thận trọng. Chu Liễm tìm quốc sư Chủng Thu, và dưới sự dẫn dắt của Chủng Thu, ông đã gặp được hoàng đế Nam Uyển quốc. Cuộc nói chuyện không quá vui vẻ, cũng không quá chặt chẽ. Sau đó, Chủng Thu còn nói một câu như hỏi thăm thân phận của Chu Liễm, khiến cho sắc mặt hoàng đế thay đổi.
 
 Chu Liễm hôm nay là "Trích tiên nhân", hoàng đế Nam Uyển quốc đương nhiên kiêng dè không thôi.
 
@@ -368,13 +368,13 @@ Quốc sư Chủng Thu tuy lo lắng, nhưng lúc đó lại không nói thêm g
 
 Trong tiểu viện, ba người đã thảo luận về chuyện lớn này, và tiếp theo lại có một chuyện lớn khác.
 
-Đó là việc Bùi Tiễn luyện võ.
+Đó là việc Bùi Tiền luyện võ.
 
 Tiếng khóc vang lên, gào thét như trẻ con.
 
 Tầng hai bên kia, gần như mỗi ngày đều như vậy.
 
-Ngụy Bách có chút lo lắng rằng Bùi Tiễn sẽ thay đổi tâm tính, tới lúc Trần Bình An trở lại núi Lạc Phách, ai sẽ gánh trách nhiệm này?
+Ngụy Bách có chút lo lắng rằng Bùi Tiền sẽ thay đổi tâm tính, tới lúc Trần Bình An trở lại núi Lạc Phách, ai sẽ gánh trách nhiệm này?
 
 Trịnh Đại Phong nói mình chính là người trông coi cửa lớn đó, dĩ nhiên là trách nhiệm của Chu Liễm. Nhưng Chu Liễm đã nói rằng mình không gánh nổi, hãy để cho lão tiền bối Thôi Thành đến đây. Ngụy Bách cũng cảm thấy không phản bác được.
 
@@ -418,15 +418,15 @@ Hơn nữa nàng hiểu rằng, nếu đi muộn lên lầu trúc, chỉ biết 
 
 Đợi đến khi nàng từ từ đứng dậy, ý định lên núi, nàng phát hiện lão đầu bếp đã đứng ở đó chờ sẵn.
 
-Bùi Tiễn cầm trong tay gậy leo núi, tức giận nói: "Lão đầu bếp, ngươi có phải không sợ ta lén chạy về hẻm Kỵ Long không? Ta không phải người nhát gan đâu!"
+Bùi Tiền cầm trong tay gậy leo núi, tức giận nói: "Lão đầu bếp, ngươi có phải không sợ ta lén chạy về hẻm Kỵ Long không? Ta không phải người nhát gan đâu!"
 
 Chu Liễm lắc đầu đáp: "Ta không thấy ngươi chạy về hẻm Kỵ Long có gì không tốt."
 
-Bùi Tiễn lại ngồi xuống, đặt gậy leo núi xuống, rồi ôm chặt ngực, tức giận.
+Bùi Tiền lại ngồi xuống, đặt gậy leo núi xuống, rồi ôm chặt ngực, tức giận.
 
 Chu Liễm ngồi phía sau trên bậc thang, cười nói: "Nếu sợ thiếu gia thất vọng, thì ta cảm thấy không cần phải như vậy. Sư phụ của ngươi sẽ không vì ngươi luyện một nửa quyền pháp mà bỏ qua, cũng không sẽ cảm thấy thất vọng, càng không nổi giận. Yên tâm, ta sẽ không lừa ngươi. Chỉ cần ngươi lười biếng, chậm trễ không sao chép sách, thì mới có thể khiến người khác thất vọng."
 
-Bùi Tiễn lập tức nước mắt trào ra.
+Bùi Tiền lập tức nước mắt trào ra.
 
 Mỗi lần bị Trần Như Sơ cõng trở ra từ lầu trúc, tỉnh lại từ nước thuốc, nàng vẫn phải đi sao chép sách, nhưng lúc ấy lại cảm thấy như hồn phách bị rút ra, thân thể run rẩy, làm sao có thể viết được một chữ thẳng thắn?
 
@@ -434,7 +434,7 @@ Khoảng thời gian này, mặc kệ nàng có cố gắng kiên trì thế nà
 
 Chu Liễm nhìn bóng lưng gầy gò đó, nói: "Nhưng lười biếng cũng có hai loại, trên tâm cảnh thì thư giãn đáng sợ hơn. Nếu ngươi có thể luyện quyền, rồi một ngày bổ sung thiếu nợ, sẽ không tính là lười biếng thực thụ. Sư phụ ngươi sẽ cảm thấy việc ngươi làm là rất đúng đắn, bởi vì sư phụ vẫn luôn thực lòng nghĩ rằng mọi người đều có lúc không làm tốt, chỉ tạm thời hữu tâm vô lực, không thể xem đó là sai lầm. Đợi đến khi có sự chăm chỉ và hữu lực, còn có thể từng cái hồi phục, càng đáng quý hơn."
 
-Bùi Tiễn lau mặt một cái, đứng dậy yên lặng, rồi chạy vội lên núi.
+Bùi Tiền lau mặt một cái, đứng dậy yên lặng, rồi chạy vội lên núi.
 
 Chu Liễm ngồi tại chỗ, quay đầu lại nhìn.
 
@@ -448,31 +448,31 @@ Sau đó, Sầm Uyên Ky thông báo có khách từ Lão Long thành đến th�
 
 Lúc ấy, Chu Liễm buộc tạp dề, kêu lên một tiếng, chỉ bảo trước hết để cho Tôn gia chủ chờ, nếu thực sự không được, nàng sẽ hô một vài tiếng Ngụy Bách đại danh, để cho người này tiếp đãi đối phương trước.
 
-Bùi Tiễn lúc đó nói: "Lão đầu bếp, ngươi đi làm việc đi, đã xào được vài món ăn, đủ cho mọi người. Khi trở lại, ta sẽ bảo Mễ Lạp mang lên bàn."
+Bùi Tiền lúc đó nói: "Lão đầu bếp, ngươi đi làm việc đi, đã xào được vài món ăn, đủ cho mọi người. Khi trở lại, ta sẽ bảo Mễ Lạp mang lên bàn."
 
-Giữa sân, Bùi Tiễn sai Chu Mễ Lạp giúp đỡ mang cái gậy leo núi tiểu thủy quái cùng mình. Cô ấy lập tức thẳng người dậy, cao giọng nói: "Tạm thời hẻm Kỵ Long cửa hàng Áp Tuế Hữu hộ pháp Chu Mễ Lạp, tuân lệnh!"
+Giữa sân, Bùi Tiền sai Chu Mễ Lạp giúp đỡ mang cái gậy leo núi tiểu thủy quái cùng mình. Cô ấy lập tức thẳng người dậy, cao giọng nói: "Tạm thời hẻm Kỵ Long cửa hàng Áp Tuế Hữu hộ pháp Chu Mễ Lạp, tuân lệnh!"
 
-Bùi Tiễn gật đầu, nghiêm mặt nói: "Làm việc có hiệu quả thì về sau, khi ta về nhà, ta sẽ nói tốt cho ngươi với sư phụ, có thể sẽ cho ngươi thăng chức làm Hữu hộ pháp của núi Lạc Phách."
+Bùi Tiền gật đầu, nghiêm mặt nói: "Làm việc có hiệu quả thì về sau, khi ta về nhà, ta sẽ nói tốt cho ngươi với sư phụ, có thể sẽ cho ngươi thăng chức làm Hữu hộ pháp của núi Lạc Phách."
 
 Nghe vậy, Chu Mễ Lạp càng tự hào, ngẩng cao đầu cười, song rất nhanh lại im lặng.
 
 Tuy nhiên, trong bếp, Chu Liễm không quay đầu lại, nói: "Ta cảm thấy hiện tại công việc trong tay chính là đại sự."
 
-Bùi Tiễn do dự một chút, rồi nói: "Lão đầu bếp, ngươi hãy đi gặp vị khách đó đi. Xào nhiều món như vậy, ăn không hết thì sao?"
+Bùi Tiền do dự một chút, rồi nói: "Lão đầu bếp, ngươi hãy đi gặp vị khách đó đi. Xào nhiều món như vậy, ăn không hết thì sao?"
 
-Chu Mễ Lạp đã định nói gì đó một cách hùng hồn nhưng bị Bùi Tiễn quay lại trừng mắt, cô đành phải lớn tiếng nói: "Hôm nay ta không đói bụng!"
+Chu Mễ Lạp đã định nói gì đó một cách hùng hồn nhưng bị Bùi Tiền quay lại trừng mắt, cô đành phải lớn tiếng nói: "Hôm nay ta không đói bụng!"
 
 Lúc này, Chu Liễm mới bỏ cái xẻng xuống, cởi tạp dề và rời khỏi bếp cùng sân nhỏ.
 
-Ở phòng chính bên kia, Bùi Tiễn lại bảo Chu Mễ Lạp mang các đĩa thức ăn ra bàn chính. Tuy nhiên, điều khiến Chu Mễ Lạp ngạc nhiên là Bùi Tiễn còn bảo nàng lấy thêm một bộ bát đũa, đặt ở vị trí chính giữa bàn.
+Ở phòng chính bên kia, Bùi Tiền lại bảo Chu Mễ Lạp mang các đĩa thức ăn ra bàn chính. Tuy nhiên, điều khiến Chu Mễ Lạp ngạc nhiên là Bùi Tiền còn bảo nàng lấy thêm một bộ bát đũa, đặt ở vị trí chính giữa bàn.
 
-Chu Mễ Lạp cầm một cái chén lớn, đầy cơm, cùng Bùi Tiễn ngồi ở đầu bàn. Vì Chu Mễ Lạp thường xuyên cần giúp đỡ Bùi Tiễn gắp thức ăn, nên đây đã trở thành việc thường thấy. Bùi Tiễn còn nói, việc mà tiểu Mễ Lạp làm đều được nàng ghi chép lại, để đến khi sư phụ về nhà thì sẽ có thời gian khen thưởng.
+Chu Mễ Lạp cầm một cái chén lớn, đầy cơm, cùng Bùi Tiền ngồi ở đầu bàn. Vì Chu Mễ Lạp thường xuyên cần giúp đỡ Bùi Tiền gắp thức ăn, nên đây đã trở thành việc thường thấy. Bùi Tiền còn nói, việc mà tiểu Mễ Lạp làm đều được nàng ghi chép lại, để đến khi sư phụ về nhà thì sẽ có thời gian khen thưởng.
 
-Mỗi khi Chu Mễ Lạp đưa Bùi Tiễn một miếng ăn, chính nàng cũng ăn như hổ đói. Sau đó, khi ngẩng đầu lên, nàng thấy Bùi Tiễn đang nhìn cái bát cơm và đũa trống rỗng, rồi chú ấy thu hồi ánh mắt, có vẻ hài lòng, rồi lắc đầu và nói với Chu Mễ Lạp lấy thêm một bát cơm, hôm nay muốn ăn nhiều một chút. Ăn no rồi, ngày mai nàng mới có thể ăn thêm vài phần.
+Mỗi khi Chu Mễ Lạp đưa Bùi Tiền một miếng ăn, chính nàng cũng ăn như hổ đói. Sau đó, khi ngẩng đầu lên, nàng thấy Bùi Tiền đang nhìn cái bát cơm và đũa trống rỗng, rồi chú ấy thu hồi ánh mắt, có vẻ hài lòng, rồi lắc đầu và nói với Chu Mễ Lạp lấy thêm một bát cơm, hôm nay muốn ăn nhiều một chút. Ăn no rồi, ngày mai nàng mới có thể ăn thêm vài phần.
 
 Chu Mễ Lạp đứng dậy, hấp tấp mang cái chén không cơm đi đặt bên kia rồi đi xới cơm.
 
-Khi quay lưng về phía Bùi Tiễn, tiểu thủy quái lén lút lau mặt một cái, kéo cái mũi. Nàng không phải ngốc, cũng hiểu rằng hôm nay mỗi miếng cơm Bùi Tiễn ăn vào sẽ khiến toàn thân đau nhức.
+Khi quay lưng về phía Bùi Tiền, tiểu thủy quái lén lút lau mặt một cái, kéo cái mũi. Nàng không phải ngốc, cũng hiểu rằng hôm nay mỗi miếng cơm Bùi Tiền ăn vào sẽ khiến toàn thân đau nhức.
 
 Hôm nay là ngày 5 tháng 5.
 
@@ -516,9 +516,9 @@ Trần Bình An kiên nhẫn nghe xong trẻ tuổi thư sinh trình bày, trong
 
 Lục Oanh Quốc đã mua một bộ hai mươi tư chiếc cốc vũ thiếp, số lượng nhiều nhưng giá cả không đắt đỏ, mười hai khối Tuyết Hoa tiền. Đắt giá là chiếc cốc vũ bài, giá tới bốn mươi tám khối Tuyết Hoa tiền, và Trần Bình An đã phải tốn rất nhiều sức lực để thương lượng giá cả.
 
-Trong thời điểm đua con dế mèn đang trở thành phong trào ở Kinh Nam Quốc, Trần Bình An đã mua ba chiếc lồng dế bằng trúc, dự định tặng cho Bùi Tiễn và Chu Mễ Lạp, và tất nhiên không quên phấn váy của nữ đồng Trần Như Sơ.
+Trong thời điểm đua con dế mèn đang trở thành phong trào ở Kinh Nam Quốc, Trần Bình An đã mua ba chiếc lồng dế bằng trúc, dự định tặng cho Bùi Tiền và Chu Mễ Lạp, và tất nhiên không quên phấn váy của nữ đồng Trần Như Sơ.
 
-Ở Lan Phòng Quốc, ba chiếc chậu nhỏ bằng gốm sứ có thể trồng cây thanh tùng và hoa lan, cùng với đó là một bồn cây cảnh độc nhất vô nhị, có bản đồ của mười nước. Cả ba chiếc đều do ba người chia nhau. Tuy nhiên, khi chỉ là trồng hoa cỏ, Bùi Tiễn và Chu Mễ Lạp cũng sẽ để Trần Như Sơ chăm sóc, nhưng rất nhanh sau đó sẽ không còn kiên nhẫn để tưới nước thường xuyên.
+Ở Lan Phòng Quốc, ba chiếc chậu nhỏ bằng gốm sứ có thể trồng cây thanh tùng và hoa lan, cùng với đó là một bồn cây cảnh độc nhất vô nhị, có bản đồ của mười nước. Cả ba chiếc đều do ba người chia nhau. Tuy nhiên, khi chỉ là trồng hoa cỏ, Bùi Tiền và Chu Mễ Lạp cũng sẽ để Trần Như Sơ chăm sóc, nhưng rất nhanh sau đó sẽ không còn kiên nhẫn để tưới nước thường xuyên.
 
 Tại Kim Phi Quốc, có một chiếc hương huân lô được chế tạo tại triều đình, cùng với một bộ cầu tròn bằng vàng chạm rỗng, được khảm từ lớn đến nhỏ, với tổng cộng chín chiếc.
 

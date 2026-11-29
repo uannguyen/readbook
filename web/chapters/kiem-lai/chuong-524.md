@@ -6,7 +6,7 @@ Ban đầu, khi trở thành thần chích của Thần Thủy quốc trên núi
 
 Trần Bình An tháo hồ lô dưỡng kiếm xuống, uống rượu, nghĩ rằng mình muốn giấu kín những vật trân quý cùng với rượu trong một chỗ sâu tại núi Lạc Phách, nơi có địa hình thâm hậu và thủy vận nồng đậm, vùi sâu vào dưới mặt đất. Kế hoạch phía dưới, rượu chủng loại thật không ít.
 
-Lão Long thợ làm rượu tự tay sản xuất quế hoa nhưỡng, Phong Vĩ lấy nước giếng tiên nhân, Thư Giản thì có ô đề rượu, còn có Mai Hà thần nương nương tặng nước Bích Du hoa tửu, hiện giờ còn dư hơn phân nửa hũ, hiện nay có lẽ đã thuộc về Bích Du thần cung rồi. Ngô Ý ở Tử Dương phủ tặng cho lão giao long thích rượu, Thanh Hạp đảo Hồng Tô quê hương sản xuất rượu Hoàng Đằng, thực sự là danh tiếng đồ ăn và rượu, Trần Bình An đã uống qua, rất dễ chịu, rất dễ nuốt. Năm đó, nghĩ tới quê hương còn có Bùi Tiễn cùng với những cô gái váy phấn, vào ngày lễ, các nàng có thể uống vài chén, trong khi đi du lịch lại chuyên mua không ít rượu lão cất vào hầm, dù sao cũng là phố phường rượu, giá cả không đắt.
+Lão Long thợ làm rượu tự tay sản xuất quế hoa nhưỡng, Phong Vĩ lấy nước giếng tiên nhân, Thư Giản thì có ô đề rượu, còn có Mai Hà thần nương nương tặng nước Bích Du hoa tửu, hiện giờ còn dư hơn phân nửa hũ, hiện nay có lẽ đã thuộc về Bích Du thần cung rồi. Ngô Ý ở Tử Dương phủ tặng cho lão giao long thích rượu, Thanh Hạp đảo Hồng Tô quê hương sản xuất rượu Hoàng Đằng, thực sự là danh tiếng đồ ăn và rượu, Trần Bình An đã uống qua, rất dễ chịu, rất dễ nuốt. Năm đó, nghĩ tới quê hương còn có Bùi Tiền cùng với những cô gái váy phấn, vào ngày lễ, các nàng có thể uống vài chén, trong khi đi du lịch lại chuyên mua không ít rượu lão cất vào hầm, dù sao cũng là phố phường rượu, giá cả không đắt.
 
 Hành tẩu giang hồ, bên cạnh có rương sách, kiếm, rượu ngựa, sẽ không cảm thấy cô đơn lạnh lẽo.
 
@@ -54,7 +54,7 @@ Ngụy Bách thưởng thức lá ngô đồng một lát, rồi đưa trả l�
 
 Trần Bình An gật đầu cười.
 
-Đương nhiên là nhớ, hôm nay Trần Bình An còn nghĩ đến việc cùng Ngụy Bách xin một cành cây trúc, để chế tạo cho mình và Bùi Tiễn một thanh đao trúc, thầy trò một lớn một nhỏ. Nếu cây trúc đủ lớn, còn có thể chế tạo thêm một thanh kiếm trúc cho Bùi Tiễn.
+Đương nhiên là nhớ, hôm nay Trần Bình An còn nghĩ đến việc cùng Ngụy Bách xin một cành cây trúc, để chế tạo cho mình và Bùi Tiền một thanh đao trúc, thầy trò một lớn một nhỏ. Nếu cây trúc đủ lớn, còn có thể chế tạo thêm một thanh kiếm trúc cho Bùi Tiền.
 
 Với Ngụy Bách, Trần Bình An không cảm thấy có gì phải xin lỗi cả.
 
@@ -112,7 +112,7 @@ Trần Bình An bất đắc dĩ nói: "Thành thật mà nói, ta quả thật 
 
 Ngụy Bách cười hỏi: "Như vậy có coi như là lừa đảo không?"
 
-Trần Bình An bực bội nói: "Có lẽ chỉ là một chút thần tiên tiền thôi, vì theo giá thị trường, thiệt thòi cho ngươi quá. Ta chỉ đang nghĩ đến việc mình không thể ở lại Long Tuyền quận lâu, rất nhanh sẽ phải rời đi, cảm thấy có chút áy náy với Bùi Tiễn, nên muốn làm hai thanh đao trúc kiếm mỏng để làm quà chia tay, tránh cho nàng khóc lóc."
+Trần Bình An bực bội nói: "Có lẽ chỉ là một chút thần tiên tiền thôi, vì theo giá thị trường, thiệt thòi cho ngươi quá. Ta chỉ đang nghĩ đến việc mình không thể ở lại Long Tuyền quận lâu, rất nhanh sẽ phải rời đi, cảm thấy có chút áy náy với Bùi Tiền, nên muốn làm hai thanh đao trúc kiếm mỏng để làm quà chia tay, tránh cho nàng khóc lóc."
 
 Ngụy Bách giơ ngón cái lên: "Giúp ngươi liên lạc với Hứa Nhược thì được."
 
@@ -128,7 +128,7 @@ Ngụy Bách tươi cười rạng rỡ, hỏi: "Xin hỏi Trần thiếu hiệp
 
 Trần Bình An mặt đầy nghiêm túc nói: "Ngươi đừng nói như vậy. Nếu làm tổn thương tình cảm, thì sẽ không tốt chút nào. Không được làm như vậy."
 
-Ngụy Bách nhăn mặt, "Trần Bình An, ngươi thật sự là đi tâng bốc Chu tiên sinh và Bùi Tiễn không?"
+Ngụy Bách nhăn mặt, "Trần Bình An, ngươi thật sự là đi tâng bốc Chu tiên sinh và Bùi Tiền không?"
 
 Trần Bình An im lặng chờ đợi.
 
@@ -208,7 +208,7 @@ Ngụy Bách nói: "Có thể nhân tiện dạo chơi thư viện Lâm Lộc, n
 
 Trần Bình An không có ấn tượng xấu về người này.
 
-Ngụy Bách cảm khái: "Tích đất thành núi, mưa gió hưng yên. Trần Bình An, ngươi thực sự có thể mong đợi một tương lai, đỉnh núi ở trong, núi Lạc Phách, Hôi Mông sơn, Bái Kiếm đài, chờ đợi rất nhiều địa bàn, sẽ có Thôi lão tiên sinh, Thôi Đông Sơn, Bùi Tiễn, Chu Liễm, còn đợi nhiều tu sĩ khác. Trong Đại Ly, ta là Ngụy Bách, còn có Hứa Nhược, Trịnh Đại Phong, Cao Huyên, rất nhiều bạn hữu."
+Ngụy Bách cảm khái: "Tích đất thành núi, mưa gió hưng yên. Trần Bình An, ngươi thực sự có thể mong đợi một tương lai, đỉnh núi ở trong, núi Lạc Phách, Hôi Mông sơn, Bái Kiếm đài, chờ đợi rất nhiều địa bàn, sẽ có Thôi lão tiên sinh, Thôi Đông Sơn, Bùi Tiền, Chu Liễm, còn đợi nhiều tu sĩ khác. Trong Đại Ly, ta là Ngụy Bách, còn có Hứa Nhược, Trịnh Đại Phong, Cao Huyên, rất nhiều bạn hữu."
 
 Trần Bình An hiểu ý mà mỉm cười.
 
@@ -398,7 +398,7 @@ Lão nhân quay lại hành lang, cảm thấy tinh thần phấn chấn, dườ
 
 Lão nhân đối với Trần Bình An ra sao?
 
-Bùi Tiễn chưa hẳn đã rõ ràng, áo xanh tiểu đồng cùng phấn váy nữ đồng cũng chưa chắc có thể hiểu rõ, chỉ có Chu Liễm là người biết rõ.
+Bùi Tiền chưa hẳn đã rõ ràng, áo xanh tiểu đồng cùng phấn váy nữ đồng cũng chưa chắc có thể hiểu rõ, chỉ có Chu Liễm là người biết rõ.
 
 Vì vậy, Chu Liễm quyết định không hướng lão nhân thỉnh giáo về quyền pháp và ý niệm trong đầu.
 

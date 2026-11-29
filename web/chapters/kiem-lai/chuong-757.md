@@ -226,9 +226,9 @@ Mễ Dụ mỉm cười. “Ngụy sơn quân, xem ra ngươi vẫn chưa hiểu
 
 Mễ Dụ quay sang tiểu cô nương hắc y đang lặng lẽ cắn hạt dưa bên cạnh, cười hỏi: “Mễ Hạt, câu đối ở quán rượu bên hồ Câm viết thế nào nhỉ?”
 
-Chu Mễ Hạt vội đặt hạt dưa xuống, cầm chiếc đòn gánh nhỏ màu vàng trên bàn rồi đứng dậy, cất giọng sang sảng: “Kiếm tiên ba thước kiếm, nhìn quanh bốn phía mịt mờ. Địch thủ nơi đâu, hào kiệt quạnh hiu!”
+Chu Mễ Lạp vội đặt hạt dưa xuống, cầm chiếc đòn gánh nhỏ màu vàng trên bàn rồi đứng dậy, cất giọng sang sảng: “Kiếm tiên ba thước kiếm, nhìn quanh bốn phía mịt mờ. Địch thủ nơi đâu, hào kiệt quạnh hiu!”
 
-Chu Mễ Hạt hắng giọng, lại hô lớn: “Hai lạng rượu trong chén, cùng ngươi tiêu vạn cổ sầu. Say hay chẳng say, tiền có đáng gì?”
+Chu Mễ Lạp hắng giọng, lại hô lớn: “Hai lạng rượu trong chén, cùng ngươi tiêu vạn cổ sầu. Say hay chẳng say, tiền có đáng gì?”
 
 Tiểu cô nương giơ cao đòn gánh. Nhìn đi, ta có đòn gánh vàng, tiền có đáng gì chứ.
 

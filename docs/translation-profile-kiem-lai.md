@@ -41,6 +41,8 @@ Tập mẫu có nhiều cách xưng hô và hai kiểu trình bày lời thoại
 
 ## Giữ nghĩa khi chuyển văn phong
 
+Tên nhân vật phải theo [danh sách dùng chung](./nhan-vat-kiem-lai.md), gồm tên chuẩn, biến thể sai và ngoại lệ. Cập nhật góp ý về tên tại file đó.
+
 - Khi có bản Trung, dịch trực tiếp và đối chiếu với bản Trung; bản Việt mẫu chỉ hướng dẫn cách diễn đạt. Khi chỉ có bản Việt cần dịch lại, dùng bản đó làm nguồn nội dung, viết lại câu và đoạn theo hồ sơ cùng style guide, không chỉ thay vài từ máy móc. Giữ đủ tình tiết và ý nghĩa của nguồn; chỗ chưa rõ thì đánh dấu `[?]`, không tự suy đoán nguyên tác.
 - Đối chiếu đủ từng đoạn nguồn, nhất là phủ định, số tiền, vai vế, tuổi, thứ tự hành động và ý còn bỏ lửng. Không biết tên thì tra trong các chương hiện có; chưa xác minh được thì đánh dấu `[?]`, không đoán thành một cái tên mới.
 - Thành ngữ có thể diễn đạt bằng tiếng Việt tương đương. Giữ hình ảnh khi nó liên quan đến tình tiết, thế giới truyện hoặc lối chơi chữ.

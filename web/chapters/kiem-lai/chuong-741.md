@@ -164,9 +164,9 @@ Mỗi lần thấy Trần Thanh Đô hóa ngoại thiên ma như chuột gặp m
 
 Lão điếc trái lại không bất ngờ.
 
-Trần Thanh còn chẳng nhàn hạ thoải mái như vậy, chỉ lo nuôi dưỡng một con Hóa Ngoại Thiên Ma đùa giỡn.
+Trần Thanh Đô còn chẳng nhàn hạ thoải mái như vậy, chỉ lo nuôi dưỡng một con Hóa Ngoại Thiên Ma đùa giỡn.
 
-Quả nhiên, Trần Thanh đều nói: "Ngươi có thể đổi cảnh giới cao hơn, ví dụ như Hầu Trường Quân, hoặc là dứt khoát tìm người trời sinh có túi da xuất chúng, ví dụ như đệ tử lão điếc chọn trúng. Về phần có thể còn sống rời đi hay không? Đừng hỏi ta."
+Quả nhiên, Trần Thanh Đô nói: "Ngươi có thể đổi cảnh giới cao hơn, ví dụ như Hầu Trường Quân, hoặc là dứt khoát tìm người trời sinh có túi da xuất chúng, ví dụ như đệ tử lão điếc chọn trúng. Về phần có thể còn sống rời đi hay không? Đừng hỏi ta."
 
 Niệp Tâm nhịn không được cười lên. Ba chữ cuối cùng, tìm từ rất quen thuộc.
 
@@ -184,9 +184,9 @@ Trần Bình An nói: "Ta là một tu sĩ hạ ngũ cảnh, đã phải may vá
 
 Niệp Tâm cảm thấy lần này Ẩn Quan trẻ tuổi lại gặp nạn rồi.
 
-Nào ngờ Trần Thanh đều cười gật đầu nói: "Cuối cùng cũng hiểu được chủ động đưa tay đòi hỏi một lần, khó được."
+Nào ngờ Trần Thanh Đô cười gật đầu nói: "Cuối cùng cũng hiểu được chủ động đưa tay đòi hỏi một lần, khó được."
 
-Trần Bình An của Hạo Nhiên Thiên Hạ, chuyện gì cầu mình không cầu người ngoài, Trần Thanh cũng lười quản.
+Trần Bình An của Hạo Nhiên Thiên Hạ, chuyện gì cầu mình không cầu người ngoài, Trần Thanh Đô cũng lười quản.
 
 Nhưng nếu làm ẩn quan Kiếm Khí Trường Thành, không cầu Trần Thanh Đô hắn nhiều chuyện, coi vị lão đại kiếm tiên này là bài trí sao?
 
@@ -302,9 +302,9 @@ Hai má lão nhân lõm xuống, da bọc xương.
 
 Lão cẩu kia xa xa mở miệng nói, "Kiếm khí Trường Thành cùng kiếm đạo khí vận, rất khó cắt sạch sẽ, một khi bị Thác Nguyệt sơn thu vào trong túi, tiến có thể công lui có thể thủ, về sau vạn năm, bên tăng bên giảm, sẽ đến phiên Hạo Nhiên Thiên Hạ đau đầu."
 
-Lão già mù chậm rãi nói: "Chuyện một con chó cũng biết, Trần Thanh còn không rõ sao?"
+Lão già mù chậm rãi nói: "Chuyện một con chó cũng biết, Trần Thanh Đô còn không rõ sao?"
 
-Trần Thanh cũng sẽ không để cho Man Hoang thiên hạ kiếm được quá nhiều, chỉ cần có thể làm được điểm ấy, đã cực kỳ không dễ.
+Trần Thanh Đô cũng sẽ không để cho Man Hoang thiên hạ kiếm được quá nhiều, chỉ cần có thể làm được điểm ấy, đã cực kỳ không dễ.
 
 Muốn không thừa lại chút nào cho Man Hoang Thiên Hạ, đó là người si nói mộng. Chỉ nói tường thành sừng sững vạn năm kia, làm sao dời? Ai có thể dọn đi? Những người mang khí vận, kiếm tiên phôi thai to to nhỏ nhỏ, lại nên an trí như thế nào? Không phải tùy tiện ném đến một chỗ liền có thể một lần vất vả suốt đời nhàn nhã.
 

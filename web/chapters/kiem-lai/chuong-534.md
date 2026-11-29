@@ -76,91 +76,91 @@ Lý lão nhân không đi hướng phố Phúc Lộc, mà dự định theo châ
 
 Khi học sinh Đại Tùy vừa mới rời khỏi thị trấn nhỏ, đi ngang qua núi Chân Châu, bất ngờ có một cô bé thấp bé, cầm gậy leo núi, bên hông treo dao kiếm, cùng một con chó vàng bên cạnh. Nàng vui vẻ chạy về phía thầy mình trên đỉnh núi, khi nhìn thấy một bóng hình quen thuộc, liền tha thiết vẫy tay: "Bảo Bình tỷ tỷ! Ta ở đây, ở đây!"
 
-Lý Bảo Bình bất ngờ quay đầu lại, thấy được hình ảnh vui vẻ của Bùi Tiễn, nàng lập tức rời đội ngũ, chạy về phía ngọn núi nhỏ.
+Lý Bảo Bình bất ngờ quay đầu lại, thấy được hình ảnh vui vẻ của Bùi Tiền, nàng lập tức rời đội ngũ, chạy về phía ngọn núi nhỏ.
 
-Lý Hòe vui mừng, dừng chân lại và nói lớn: "Bùi Tiễn! Ta đây, ta đây!"
+Lý Hòe vui mừng, dừng chân lại và nói lớn: "Bùi Tiền! Ta đây, ta đây!"
 
-Bùi Tiễn liếc nhìn, nhưng không phản ứng với hắn.
+Bùi Tiền liếc nhìn, nhưng không phản ứng với hắn.
 
 Lưu Quan và Mã Liêm nhìn nhau cười vui vẻ.
 
-Những năm qua, Bùi Tiễn thỉnh thoảng viết thư gửi đến thư viện Đại Tùy. Trong thư, nàng thường nhắc đến Mã Liêm và Lưu Quan, hai người đã trở thành bạn tâm giao của nàng. Dù sao nàng cũng đã hẹn với Lý Hòe rằng sau này sẽ cùng nhau đi phiêu bạt giang hồ, tìm kiếm bảo vật và chia đôi phần thưởng. Tuy nhiên, nếu bên cạnh nàng không có những người giúp đỡ kích lệ, thì việc giữ kín thân phận của nàng sẽ trở nên khó khăn. Mã Liêm thì có vẻ ngây ngô nhưng rất trung thành tận tâm, trong khi Lưu Quan lại thông minh, có thể đảm nhận vai trò quân sư.
+Những năm qua, Bùi Tiền thỉnh thoảng viết thư gửi đến thư viện Đại Tùy. Trong thư, nàng thường nhắc đến Mã Liêm và Lưu Quan, hai người đã trở thành bạn tâm giao của nàng. Dù sao nàng cũng đã hẹn với Lý Hòe rằng sau này sẽ cùng nhau đi phiêu bạt giang hồ, tìm kiếm bảo vật và chia đôi phần thưởng. Tuy nhiên, nếu bên cạnh nàng không có những người giúp đỡ kích lệ, thì việc giữ kín thân phận của nàng sẽ trở nên khó khăn. Mã Liêm thì có vẻ ngây ngô nhưng rất trung thành tận tâm, trong khi Lưu Quan lại thông minh, có thể đảm nhận vai trò quân sư.
 
-Lý Bảo Bình đi từ hướng núi Chân Châu, trong khi Bùi Tiễn thì xuống núi. Hai người gặp nhau ở chân núi.
+Lý Bảo Bình đi từ hướng núi Chân Châu, trong khi Bùi Tiền thì xuống núi. Hai người gặp nhau ở chân núi.
 
-Lý Bảo Bình đưa tay ấn đầu Bùi Tiễn, nhảy múa một chút rồi hỏi: "Bùi Tiễn, sao ngươi không cao lớn lên nhỉ?"
+Lý Bảo Bình đưa tay ấn đầu Bùi Tiền, nhảy múa một chút rồi hỏi: "Bùi Tiền, sao ngươi không cao lớn lên nhỉ?"
 
-Bùi Tiễn như bị sét đánh, cảm thấy buồn bã.
+Bùi Tiền như bị sét đánh, cảm thấy buồn bã.
 
 "Chị Bảo Bình, sao chị lại nói như vậy? Mới mở miệng đã đâm vào lòng người."
 
 Lý Bảo Bình chợt lên tiếng: "Không sao đâu, có chí mà không có chiều cao thì thế nào?"
 
-Bùi Tiễn tâm trạng đã tốt hơn, "Đúng rồi, ta có chí hướng cao xa, ai cũng biết tại núi Lạc Phách cả, ngay cả sư phụ cũng biết."
+Bùi Tiền tâm trạng đã tốt hơn, "Đúng rồi, ta có chí hướng cao xa, ai cũng biết tại núi Lạc Phách cả, ngay cả sư phụ cũng biết."
 
-Nói đến đây, Bùi Tiễn liếc nhìn về phía một chú chó lông xù đang đứng gần đó.
+Nói đến đây, Bùi Tiền liếc nhìn về phía một chú chó lông xù đang đứng gần đó.
 
 Chú chó cúi gằm mặt, không dám nhìn vào gậy mà người kia đang cầm.
 
-Nói về sư phụ, Bùi Tiễn an ủi: "Bảo Bình tỷ tỷ, đừng quá thương tâm, sư phụ ta không hiểu được các ngươi mong chờ điều gì. Hiện giờ, bản thân ta mới chạy vào giang hồ, ngàn vạn đừng buồn bã. Quay đầu lại ta sẽ gặp sư phụ, ta sẽ giúp ngươi mắng hắn... Ừ, chỉ cần nói vài câu với hắn thôi."
+Nói về sư phụ, Bùi Tiền an ủi: "Bảo Bình tỷ tỷ, đừng quá thương tâm, sư phụ ta không hiểu được các ngươi mong chờ điều gì. Hiện giờ, bản thân ta mới chạy vào giang hồ, ngàn vạn đừng buồn bã. Quay đầu lại ta sẽ gặp sư phụ, ta sẽ giúp ngươi mắng hắn... Ừ, chỉ cần nói vài câu với hắn thôi."
 
-Đã cao hơn Bùi Tiễn một cái đầu, Lý Bảo Bình cười hỏi: "Ngươi sao lại ở trấn nhỏ này, không ở núi Lạc Phách luyện tập bộ điên kiếm pháp của ngươi?"
+Đã cao hơn Bùi Tiền một cái đầu, Lý Bảo Bình cười hỏi: "Ngươi sao lại ở trấn nhỏ này, không ở núi Lạc Phách luyện tập bộ điên kiếm pháp của ngươi?"
 
-Bùi Tiễn ưỡn ngực, kiễng gót chân đáp: "Bảo Bình tỷ tỷ, ngươi không biết đâu, hôm nay ta đã cho sư phụ xem hai gian cửa hàng mà ta quản lý, hai gian thật lớn thật to!"
+Bùi Tiền ưỡn ngực, kiễng gót chân đáp: "Bảo Bình tỷ tỷ, ngươi không biết đâu, hôm nay ta đã cho sư phụ xem hai gian cửa hàng mà ta quản lý, hai gian thật lớn thật to!"
 
 Lý Bảo Bình ngạc nhiên hỏi: "Ngươi cũng đã giỏi như vậy sao?"
 
-Bùi Tiễn gật đầu mạnh: "Nếu Bảo Bình tỷ tỷ không tin, ta có thể dẫn ngươi đi hẻm Kỵ Long ngay bây giờ! Ở đó có câu đối xuân, môn thần, còn có chữ phúc, đều là ta tự tay dán lên."
+Bùi Tiền gật đầu mạnh: "Nếu Bảo Bình tỷ tỷ không tin, ta có thể dẫn ngươi đi hẻm Kỵ Long ngay bây giờ! Ở đó có câu đối xuân, môn thần, còn có chữ phúc, đều là ta tự tay dán lên."
 
 Lý Bảo Bình gật đầu, khen ngợi: "Đúng vậy, vóc không cao, nhưng đã có thể giúp Tiểu sư thúc phân ưu."
 
-Bùi Tiễn cười tươi rói, không thể ngừng được, Bảo Bình tỷ tỷ không phải là người đơn giản gì.
+Bùi Tiền cười tươi rói, không thể ngừng được, Bảo Bình tỷ tỷ không phải là người đơn giản gì.
 
-Lý Bảo Bình quay đầu nhìn về đội ngũ, nói với Bùi Tiễn: "Ta muốn đi trước đến núi Phi Vân, đến khi an trí xong, ta sẽ xuống núi tìm ngươi chơi."
+Lý Bảo Bình quay đầu nhìn về đội ngũ, nói với Bùi Tiền: "Ta muốn đi trước đến núi Phi Vân, đến khi an trí xong, ta sẽ xuống núi tìm ngươi chơi."
 
-Bùi Tiễn nhìn thấy Bảo Bình khuôn mặt cao và gầy, như đột nhiên nhớ ra điều gì, tâm trạng vui vẻ của tiểu nha đầu vừa rồi bỗng chốc thay đổi. Nàng cúi đầu, dùng tay lau nước mắt, nghẹn ngào nói: "Bảo Bình tỷ tỷ, lần này sư phụ về nhà có thể đã gầy đi! So với ngươi còn gầy, đến nỗi ta cũng khó mà nhận ra được. Sư phụ không nói gì thêm, nhưng ta hiểu rõ, sư phụ ở Thư Giản hồ năm năm qua không hề dễ dàng. Bảo Bình tỷ tỷ, ngươi đọc sách nhiều, có tài năng lớn, gan dạ cũng lớn, sư phụ rất thích ngươi, nhưng ngươi lại không tới thăm sư phụ một lần nào, chắc chắn khi sư phụ gặp được ngươi sẽ vui hơn khi gặp ta... Nói không chừng, sư phụ sẽ cảm thấy bớt mệt mỏi hơn."
+Bùi Tiền nhìn thấy Bảo Bình khuôn mặt cao và gầy, như đột nhiên nhớ ra điều gì, tâm trạng vui vẻ của tiểu nha đầu vừa rồi bỗng chốc thay đổi. Nàng cúi đầu, dùng tay lau nước mắt, nghẹn ngào nói: "Bảo Bình tỷ tỷ, lần này sư phụ về nhà có thể đã gầy đi! So với ngươi còn gầy, đến nỗi ta cũng khó mà nhận ra được. Sư phụ không nói gì thêm, nhưng ta hiểu rõ, sư phụ ở Thư Giản hồ năm năm qua không hề dễ dàng. Bảo Bình tỷ tỷ, ngươi đọc sách nhiều, có tài năng lớn, gan dạ cũng lớn, sư phụ rất thích ngươi, nhưng ngươi lại không tới thăm sư phụ một lần nào, chắc chắn khi sư phụ gặp được ngươi sẽ vui hơn khi gặp ta... Nói không chừng, sư phụ sẽ cảm thấy bớt mệt mỏi hơn."
 
 Lý Bảo Bình nở nụ cười, quay đầu nhìn về phía xa xôi, khẽ nheo lại đôi mắt. Hai má nàng giờ không còn tròn trịa như trước mà đã có chút nhỏ nhọn.
 
-Nàng cúi người giúp Bùi Tiễn lau nước mắt, nhẹ nhàng nói: "Được rồi, đừng buồn nữa."
+Nàng cúi người giúp Bùi Tiền lau nước mắt, nhẹ nhàng nói: "Được rồi, đừng buồn nữa."
 
-Bùi Tiễn khóc xong, có chút chột dạ, "Thực xin lỗi, Bảo Bình tỷ tỷ, ta nói hưu nói vượn."
+Bùi Tiền khóc xong, có chút chột dạ, "Thực xin lỗi, Bảo Bình tỷ tỷ, ta nói hưu nói vượn."
 
 Lý Bảo Bình vỗ nhẹ vai nàng, cười nói: "Hẹn gặp lại."
 
-Bùi Tiễn gật đầu, nhìn theo Lý Bảo Bình rời đi.
+Bùi Tiền gật đầu, nhìn theo Lý Bảo Bình rời đi.
 
-Bảo Bình tỷ tỷ, lưng đeo chiếc rương trúc nhỏ, mặc bộ áo đỏ quen thuộc, nhưng khi Bùi Tiễn nhìn bóng dáng dần khuất xa, không biết tại sao, nàng cảm thấy lo lắng khi gặp lại Bảo Bình tỷ tỷ vào ngày mai hay ngày kia, không biết nàng ấy sẽ còn cao hơn, không giống như trước. Không biết năm đó sư phụ vào Sơn Nhai thư viện có cảm giác này không? Năm đó, nàng nhất định phải kéo bọn họ lại, làm những việc ở thư viện trên hồ mà lúc đó nàng thấy rất thú vị, phải chăng cũng là vì sư phụ đã nghĩ đến ngày hôm nay? Mặc dù nhìn có vẻ thú vị, nhưng thực ra lại là một công việc khó khăn.
+Bảo Bình tỷ tỷ, lưng đeo chiếc rương trúc nhỏ, mặc bộ áo đỏ quen thuộc, nhưng khi Bùi Tiền nhìn bóng dáng dần khuất xa, không biết tại sao, nàng cảm thấy lo lắng khi gặp lại Bảo Bình tỷ tỷ vào ngày mai hay ngày kia, không biết nàng ấy sẽ còn cao hơn, không giống như trước. Không biết năm đó sư phụ vào Sơn Nhai thư viện có cảm giác này không? Năm đó, nàng nhất định phải kéo bọn họ lại, làm những việc ở thư viện trên hồ mà lúc đó nàng thấy rất thú vị, phải chăng cũng là vì sư phụ đã nghĩ đến ngày hôm nay? Mặc dù nhìn có vẻ thú vị, nhưng thực ra lại là một công việc khó khăn.
 
-Bùi Tiễn gãi gãi đầu, một vẻ ảo não, hôm nay nàng là quản lý hai gian cửa hàng, sao lại quên ghi nhớ mọi việc vậy? Nàng từ trong tay áo móc ra hai chuỗi mứt quả được bọc kỹ trong giấy dầu, mà quên không đưa cho Bảo Bình tỷ tỷ!
+Bùi Tiền gãi gãi đầu, một vẻ ảo não, hôm nay nàng là quản lý hai gian cửa hàng, sao lại quên ghi nhớ mọi việc vậy? Nàng từ trong tay áo móc ra hai chuỗi mứt quả được bọc kỹ trong giấy dầu, mà quên không đưa cho Bảo Bình tỷ tỷ!
 
-Nàng than thở, để lại một chuỗi mứt trong tay áo, chỉ để lại một chuỗi, vừa miếng mà ăn, vị cũng tạm ổn, về phần tiền mua mứt quả, là Thạch Nhu đưa. Nàng cũng thật lạ, chỉ là ở cửa hàng Áp Tuế nói vài câu về mứt quả, hỏi Thạch Nhu vài điều, mà nghe tiếng rao hàng của người bán rong khắp nơi, Thạch Nhu đã tự nguyện đút một đồng tiền cho nàng, nói mời nàng ăn, không cần trả tiền. Cô thật ngượng, nàng Bùi Tiễn không phải loại người tham ăn, nên chỉ nhìn đồng tiền trong tay Thạch Nhu rồi lắc đầu từ chối. Cuối cùng, nàng vẫn nhận, bởi thịnh tình không thể chối từ.
+Nàng than thở, để lại một chuỗi mứt trong tay áo, chỉ để lại một chuỗi, vừa miếng mà ăn, vị cũng tạm ổn, về phần tiền mua mứt quả, là Thạch Nhu đưa. Nàng cũng thật lạ, chỉ là ở cửa hàng Áp Tuế nói vài câu về mứt quả, hỏi Thạch Nhu vài điều, mà nghe tiếng rao hàng của người bán rong khắp nơi, Thạch Nhu đã tự nguyện đút một đồng tiền cho nàng, nói mời nàng ăn, không cần trả tiền. Cô thật ngượng, nàng Bùi Tiền không phải loại người tham ăn, nên chỉ nhìn đồng tiền trong tay Thạch Nhu rồi lắc đầu từ chối. Cuối cùng, nàng vẫn nhận, bởi thịnh tình không thể chối từ.
 
 Mừng mứt quả đã ăn xong, chuỗi trong tay áo vẫn được giữ lại, dù sao tiền cũng là Thạch Nhu đưa, còn về phần phần của Bảo Bình tỷ tỷ, sáng mai nhất định tự nàng sẽ xuất tiền.
 
 Người giang hồ làm việc, chính là sống rất hào sảng.
 
-Bùi Tiễn vung một cái gậy leo núi, thoáng nhìn thấy một con chó thổ ở xa. Nàng liền trừng mắt, con chó thổ lập tức kẹp đuôi chạy đến nằm sấp bên cạnh nàng.
+Bùi Tiền vung một cái gậy leo núi, thoáng nhìn thấy một con chó thổ ở xa. Nàng liền trừng mắt, con chó thổ lập tức kẹp đuôi chạy đến nằm sấp bên cạnh nàng.
 
-Bùi Tiễn ngồi xổm xuống, nắm miệng nó lại, tức giận nói: "Tiểu lão đệ, ngươi làm gì vậy? Vóc dáng thấp như vậy, có phải ngươi là quả bí lùn không? Không biết xấu hổ à? Hả? Nói đi!"
+Bùi Tiền ngồi xổm xuống, nắm miệng nó lại, tức giận nói: "Tiểu lão đệ, ngươi làm gì vậy? Vóc dáng thấp như vậy, có phải ngươi là quả bí lùn không? Không biết xấu hổ à? Hả? Nói đi!"
 
 Nó không dám nhúc nhích.
 
-Bùi Tiễn nghiến răng, đầu chó bị nàng kéo lên, con chó thổ nức nở đứng dậy. Bùi Tiễn vẫn hổn hển nói: "Nói đi, có phải lại sau lưng ta bắt nạt ngỗng trong trấn nhỏ không hả? Tại sao mỗi lần mang theo ngươi, chúng nó luôn chạy mất? Ngươi có biết cái gì gọi là quyền cao chớ ra không? Tức chết ta, đi theo ta lăn lộn bao lâu nay mà không học được gì."
+Bùi Tiền nghiến răng, đầu chó bị nàng kéo lên, con chó thổ nức nở đứng dậy. Bùi Tiền vẫn hổn hển nói: "Nói đi, có phải lại sau lưng ta bắt nạt ngỗng trong trấn nhỏ không hả? Tại sao mỗi lần mang theo ngươi, chúng nó luôn chạy mất? Ngươi có biết cái gì gọi là quyền cao chớ ra không? Tức chết ta, đi theo ta lăn lộn bao lâu nay mà không học được gì."
 
 Chó thổ dường như đã muốn bỏ cuộc.
 
 Ai là người đã cưỡi một con ngỗng trắng lớn trong hẻm nhỏ năm đó?
 
-Cuối cùng, Bùi Tiễn cũng buông chó thổ ra, đứng lên, lau tay. Đột nhiên, nàng mở to mắt, thò tay ra như kiểu muốn múc vào không khí.
+Cuối cùng, Bùi Tiền cũng buông chó thổ ra, đứng lên, lau tay. Đột nhiên, nàng mở to mắt, thò tay ra như kiểu muốn múc vào không khí.
 
 Lần trước, tại hẻm Kỵ Long, khi nếm viên hạt châu từ sư phụ, đã làm nàng nhớ mãi. Hai mắt nàng cay cay, không phải vì đau, mà là một cảm giác khó chịu, khiến mỗi lần sao chép sách, bút vê liền nghiêng lệch, không viết được mượt mà, phải viết lại từ đầu. Đây là một trong những quy củ mà sư phụ đặt ra, nàng vẫn luôn tuân thủ, dù hôm nay không ai quản nàng sao chép sách nữa.
 
 Hơn nữa, thỉnh thoảng nàng nhìn vào trang giấy đầy chữ, có cảm giác như những chữ này đang di chuyển, nhưng khi nàng tập trung nhìn, tất cả lại trở về trạng thái yên bình, những chữ nằm ngay ngắn trên giấy.
 
-Bùi Tiễn mong mượn cơ hội sau khi đưa Bảo Bình tỷ tỷ đi núi Lạc Phách, hỏi Chu lão đầu bếp, vốn dĩ hắn rất hiểu biết. Nếu không, nàng có thể hỏi sơn thần lão gia Ngụy Bách, nhưng không muốn đi. A, nàng chỉ có thể đến lầu trúc tầng hai này, nhờ một lão tiên sinh dạy nàng quyền pháp, nhưng lão tiên sinh chỉ dựa vào tuổi tác, hơn nữa hắn cũng chẳng thể hiểu quyền pháp của sư phụ nàng.
+Bùi Tiền mong mượn cơ hội sau khi đưa Bảo Bình tỷ tỷ đi núi Lạc Phách, hỏi Chu lão đầu bếp, vốn dĩ hắn rất hiểu biết. Nếu không, nàng có thể hỏi sơn thần lão gia Ngụy Bách, nhưng không muốn đi. A, nàng chỉ có thể đến lầu trúc tầng hai này, nhờ một lão tiên sinh dạy nàng quyền pháp, nhưng lão tiên sinh chỉ dựa vào tuổi tác, hơn nữa hắn cũng chẳng thể hiểu quyền pháp của sư phụ nàng.
 
-Bùi Tiễn hùng hồn bước đi về phía trấn nhỏ, ngẩng cao đầu không nhìn đường, lớn tiếng nói: "Đi đường kiêu ngạo, kẻ thù hoảng hốt! Nếu là bằng hữu, ta sẽ làm thịt chó thổ, cho ngươi thưởng thức nước canh!"
+Bùi Tiền hùng hồn bước đi về phía trấn nhỏ, ngẩng cao đầu không nhìn đường, lớn tiếng nói: "Đi đường kiêu ngạo, kẻ thù hoảng hốt! Nếu là bằng hữu, ta sẽ làm thịt chó thổ, cho ngươi thưởng thức nước canh!"
 
 Chó thổ lầm lũi theo sau Bùi đại nữ hiệp, ngoan ngoãn.
 
@@ -172,11 +172,11 @@ Lưu Quan thì là một người rất lười biếng, không muốn động t
 
 Lý Bảo Bình khi đến thị trấn, vừa về đến nhà, đã thấy mẹ mình mắt ngấn lệ, làm cô không khỏi cảm động.
 
-Lý Bảo Bình đi dạo phố Phúc Lộc, nhớ lại những nơi quen thuộc, hôm nay là nhà hàng của Tiểu sư thúc, nơi đã từng là sản nghiệp truyền thống của gia đình. Lý Bảo Bình đã từng không ít lần đến đây, đặc biệt là khi còn nhỏ, cô đã quen thuộc từng góc phố ngõ nhỏ đến mức nhắm mắt cũng có thể đi lại. Nhưng hôm nay, cô đi chậm lại, không còn vội vàng như trước. Quả nhiên, ở cửa hàng Áp Tuế, cô thấy Bùi Tiễn đang ngồi chờ trên ghế đẩu. Lý Bảo Bình vội vàng tăng tốc và cùng Bùi Tiễn đi vào hẻm Nê Bình. Tiểu sư thúc dọn dẹp nhà cửa rất sạch sẽ, không cần phải quét dọn, nên Lý Bảo Bình dẫn Bùi Tiễn trở về phố Phúc Lộc.
+Lý Bảo Bình đi dạo phố Phúc Lộc, nhớ lại những nơi quen thuộc, hôm nay là nhà hàng của Tiểu sư thúc, nơi đã từng là sản nghiệp truyền thống của gia đình. Lý Bảo Bình đã từng không ít lần đến đây, đặc biệt là khi còn nhỏ, cô đã quen thuộc từng góc phố ngõ nhỏ đến mức nhắm mắt cũng có thể đi lại. Nhưng hôm nay, cô đi chậm lại, không còn vội vàng như trước. Quả nhiên, ở cửa hàng Áp Tuế, cô thấy Bùi Tiền đang ngồi chờ trên ghế đẩu. Lý Bảo Bình vội vàng tăng tốc và cùng Bùi Tiền đi vào hẻm Nê Bình. Tiểu sư thúc dọn dẹp nhà cửa rất sạch sẽ, không cần phải quét dọn, nên Lý Bảo Bình dẫn Bùi Tiền trở về phố Phúc Lộc.
 
-Bùi Tiễn ngồi bên cạnh cái ao nước nhỏ, chăm chú nhìn một viên đá trong nước. Nàng nhớ lại viên đá màu vàng mà Tiểu sư thúc đã đưa cho mình nhiều năm trước, cùng với một con cua nhỏ vàng, là do Bảo Bình tỷ tỷ bắt được. Thực ra, chân tướng câu chuyện là năm đó, nàng đã đưa ngón tay vào gắp con cua, rồi khóc chạy về nhà, để lại cho đại ca Lý Hi Thánh.
+Bùi Tiền ngồi bên cạnh cái ao nước nhỏ, chăm chú nhìn một viên đá trong nước. Nàng nhớ lại viên đá màu vàng mà Tiểu sư thúc đã đưa cho mình nhiều năm trước, cùng với một con cua nhỏ vàng, là do Bảo Bình tỷ tỷ bắt được. Thực ra, chân tướng câu chuyện là năm đó, nàng đã đưa ngón tay vào gắp con cua, rồi khóc chạy về nhà, để lại cho đại ca Lý Hi Thánh.
 
-Bùi Tiễn ngồi nhìn hồi lâu, chú cua và viên đá dường như không muốn xuất hiện.
+Bùi Tiền ngồi nhìn hồi lâu, chú cua và viên đá dường như không muốn xuất hiện.
 
 Ao nước nhỏ là do Lý Bảo Bình xây dựng khi còn rất nhỏ, còn viên đá đều do chính tay nàng nhặt từ suối. Nàng đã tốn rất nhiều công sức để chọn lọc những viên đá màu sắc rực rỡ, rồi sắp xếp chúng thành một đống đẹp mắt. Dù phần lớn những viên đá đó đã phai màu, không còn rực rỡ như trước, nhưng vẫn còn một vài viên nhỏ phát sáng lung linh dưới ánh nắng.
 

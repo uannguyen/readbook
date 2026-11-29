@@ -248,7 +248,7 @@ Dù là Cố Xán đã thay đổi nhiều như vậy, Trần Bình An vẫn là
 
 Lúc này Trần Bình An không vội vã nói chuyện.
 
-Khi trước, tại bàn đọc sách bên kia, chuẩn bị viết chữ, hắn đã nhớ đến một câu chuyện mà Bùi Tiễn từng kể về sự khác biệt giữa ba tháng đói và ba tháng ấm no. Lúc ấy, Trần Bình An đã được Bùi Tiễn giải thích rằng đó là về những người no đủ và ấm áp, rất đáng quí, nhưng không thể cùng nói chuyện với những kẻ đang đói, mà phải nói những điều tốt đẹp này mà không chiếm lấy sự chú ý. Con người vì sao lại không cảm thông cho những cái chết của người khác, lại nhảy qua để thương hại chim và ếch, theo học thuyết mà Văn thánh lão tiên sinh đã dạy cho Trần Bình An là không đúng.
+Khi trước, tại bàn đọc sách bên kia, chuẩn bị viết chữ, hắn đã nhớ đến một câu chuyện mà Bùi Tiền từng kể về sự khác biệt giữa ba tháng đói và ba tháng ấm no. Lúc ấy, Trần Bình An đã được Bùi Tiền giải thích rằng đó là về những người no đủ và ấm áp, rất đáng quí, nhưng không thể cùng nói chuyện với những kẻ đang đói, mà phải nói những điều tốt đẹp này mà không chiếm lấy sự chú ý. Con người vì sao lại không cảm thông cho những cái chết của người khác, lại nhảy qua để thương hại chim và ếch, theo học thuyết mà Văn thánh lão tiên sinh đã dạy cho Trần Bình An là không đúng.
 
 Do đó, khi Trần Bình An nhắc đến những điều này trong bối cảnh Thư Giản hồ và Thanh Hạp đảo, chính là như vậy.
 
@@ -266,7 +266,7 @@ Một bước cũng không thể tùy tiện nhảy vào, nói với Cố Xán l
 
 Nếu như bản thân chưa suy nghĩ cẩn thận, không rõ ràng, bất kể nói gì đều là sai, dù có đúng đi nữa, lý lẽ đúng, thì đó cũng chỉ là ngôi nhà hư hỏng giữa không trung.
 
-Nghĩ đến điều mình đã nói với Bùi Tiễn, hắn lại tự nhiên nhớ đến quê hương của Bùi Tiễn, Ngẫu Hoa phúc địa. Nghĩ đến đó, khó tránh khỏi hồi tưởng về năm đó khi tâm trạng không ổn định, đi qua khu phố trò chuyện với hòa thượng hiền lành nọ, và cuối cùng nhớ về hòa thượng lầm bầm niệm phật trước khi qua đời, người đã nói với hắn rằng, "Mọi việc chớ nên đi tới cực đoan, cãi lý với người khác, điều đáng sợ nhất là khi "ta yếu nhưng lại chiếm lấy toàn bộ" sợ nhất là khi đã trở mặt với nhau, thì hoàn toàn không còn thấy điều thiện."
+Nghĩ đến điều mình đã nói với Bùi Tiền, hắn lại tự nhiên nhớ đến quê hương của Bùi Tiền, Ngẫu Hoa phúc địa. Nghĩ đến đó, khó tránh khỏi hồi tưởng về năm đó khi tâm trạng không ổn định, đi qua khu phố trò chuyện với hòa thượng hiền lành nọ, và cuối cùng nhớ về hòa thượng lầm bầm niệm phật trước khi qua đời, người đã nói với hắn rằng, "Mọi việc chớ nên đi tới cực đoan, cãi lý với người khác, điều đáng sợ nhất là khi "ta yếu nhưng lại chiếm lấy toàn bộ" sợ nhất là khi đã trở mặt với nhau, thì hoàn toàn không còn thấy điều thiện."
 
 Cuối cùng, Trần Bình An nhớ tới vị say rượu sau Văn thánh lão tiên sinh đã nói "Đã đọc bao nhiêu sách, mà còn dám nói rằng thế đạo chính là như vậy, đã gặp qua bao nhiêu người, mà dám chắc rằng nam nữ đều có đức hạnh như vậy? Ngươi đã thấy quá nhiều thái bình và cực khổ, mà còn dám chắc rằng người khác thiện ác?"
 
@@ -554,7 +554,7 @@ Tại miếu nhỏ quốc gia Nam Uyển, lão hòa thượng đã từng nói, 
 
 Thế nhưng, Cố Xán không cảm thấy mình sai, trong lòng lưỡi đao giết người đó, vẫn đang nắm chặt trong tay Cố Xán, hắn căn bản không có ý định buông lỏng.
 
-Điều này giống như những gì hắn đã nói với Bùi Tiễn về cái chết hôm qua, về sinh mệnh hôm nay, chỉ là những câu nói suông.
+Điều này giống như những gì hắn đã nói với Bùi Tiền về cái chết hôm qua, về sinh mệnh hôm nay, chỉ là những câu nói suông.
 
 Phá kẻ trộm trong núi dễ dàng, nhưng phá kẻ trộm trong lòng lại khó khăn.
 
@@ -602,7 +602,7 @@ Thôi Đông Sơn ngẩn ngơ: "Không phải là học thuyết của tam giáo
 
 Thôi Sàm nhíu mày.
 
-Trần Bình An run rẩy đưa tay lấy cái túi gấm từ trong tay áo ra, đó là quà Bùi Tiễn đưa cho hắn trước khi rời khỏi trấn Hồng Chúc, nói rằng trong lúc tức giận, nhất định phải mở nó ra xem.
+Trần Bình An run rẩy đưa tay lấy cái túi gấm từ trong tay áo ra, đó là quà Bùi Tiền đưa cho hắn trước khi rời khỏi trấn Hồng Chúc, nói rằng trong lúc tức giận, nhất định phải mở nó ra xem.
 
 Trần Bình An mở túi gấm và lấy ra một tờ giấy.
 

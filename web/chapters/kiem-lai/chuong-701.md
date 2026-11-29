@@ -122,7 +122,7 @@ Bàng Nguyên Tế ngẩn ngơ, lẩm bẩm:
 
 - Hai tòa nhà ấy có món đồ thừa nào sao? Có thứ trang trí vụn vặt nào sao? Chẳng có gì cả. Khi sư phụ rời Kiếm Khí Trường Thành, ngọc bài “Ẩn Quan” để lại, toàn bộ hồ sơ bí lục cũng để lại. Sau đó ta ở đây một mình, chỉ có một cảm giác: tựa như sư phụ cả đời chưa từng tới hành cung tránh nóng này. Dạo này ta vẫn nghĩ, lúc một mình, sư phụ sẽ nghĩ gì, làm gì? Liệu nàng cũng có những nỗi đau lòng, thất vọng không thể nói với người khác hay không? Mọi người đều cảm thấy sư phụ ta phải mạnh mẽ vô địch, cứ hết lần này tới lần khác giết yêu. Ta chưa bao giờ nghĩ như vậy.
 
-Nói tới đây, Bàng Nguyên Tế nhìn về phía đầu tường. Nhắc đến sư phụ Tiêu Tiển[?], hắn lại bất giác nhớ tới lão đại kiếm tiên.
+Nói tới đây, Bàng Nguyên Tế nhìn về phía đầu tường. Nhắc đến sư phụ Tiêu Tiêu[?], hắn lại bất giác nhớ tới lão đại kiếm tiên.
 
 Hai tòa hành cung Ẩn Quan đã quạnh quẽ như vậy, thế thì lão đại kiếm tiên chỉ có một gian nhà tranh, chẳng phải càng cô quạnh hơn sao?
 
@@ -130,7 +130,7 @@ Dường như ở Kiếm Khí Trường Thành cũng rất ít người chịu n
 
 Trần Bình An nhìn quanh, gật đầu:
 
-- Nghe ngươi nói, ta mới phát hiện tòa nhà quả thật trống trải. Chuyện này chứng tỏ sư phụ Tiêu Tiển của ngươi rất lợi hại. Chỉ người có nội tâm cực kỳ mạnh mẽ, tự mình đã đủ đầy[?], mới có thể hoàn toàn không để ý tới vật ngoài thân. Ngươi không làm được, đương nhiên ta cũng không.
+- Nghe ngươi nói, ta mới phát hiện tòa nhà quả thật trống trải. Chuyện này chứng tỏ sư phụ Tiêu Tiêu của ngươi rất lợi hại. Chỉ người có nội tâm cực kỳ mạnh mẽ, tự mình đã đủ đầy[?], mới có thể hoàn toàn không để ý tới vật ngoài thân. Ngươi không làm được, đương nhiên ta cũng không.
 
 Thật ra, đối với hoàn cảnh và con người xa lạ, Trần Bình An cảm nhận sớm hơn, cũng nhiều hơn.
 
@@ -152,7 +152,7 @@ Trần Bình An lắc đầu, uống rượu:
 
 Hắn nói tiếp:
 
-- Không tính chuyện cuối cùng Tiêu Tiển làm phản, nàng đã làm bao nhiêu việc cho Kiếm Khí Trường Thành, ngươi rõ, ta cũng rõ. Vì sao nàng làm phản, nói không chừng ta còn hiểu hơn ngươi, bởi ta là người đứng ngoài. Chỉ có điều sau này, rất nhiều kiếm tiên, kiếm tu Kiếm Khí Trường Thành đều chọn quên đi. Có người cố ý, có người vô tâm, rất ít người hiểu mà vẫn không chấp nhận. Cho nên ta đoán, đây mới là điều khiến ngươi ấm ức nhất?
+- Không tính chuyện cuối cùng Tiêu Tiêu làm phản, nàng đã làm bao nhiêu việc cho Kiếm Khí Trường Thành, ngươi rõ, ta cũng rõ. Vì sao nàng làm phản, nói không chừng ta còn hiểu hơn ngươi, bởi ta là người đứng ngoài. Chỉ có điều sau này, rất nhiều kiếm tiên, kiếm tu Kiếm Khí Trường Thành đều chọn quên đi. Có người cố ý, có người vô tâm, rất ít người hiểu mà vẫn không chấp nhận. Cho nên ta đoán, đây mới là điều khiến ngươi ấm ức nhất?
 
 Bàng Nguyên Tế im lặng.
 
@@ -174,7 +174,7 @@ Bàng Nguyên Tế chẳng muốn nghe câu hỏi này, chắc chắn nghe xong 
 
 Trần Bình An hỏi:
 
-- Giả sử ngay sau khi Tiêu Tiển đánh ra một quyền ấy, ngươi có thể lập tức giết nàng, vậy Bàng Nguyên Tế sẽ làm gì?
+- Giả sử ngay sau khi Tiêu Tiêu đánh ra một quyền ấy, ngươi có thể lập tức giết nàng, vậy Bàng Nguyên Tế sẽ làm gì?
 
 Bàng Nguyên Tế bất giác bắt chước đôi thầy trò kia, lồng hai tay vào tay áo. Vai hắn rũ xuống, tinh thần cũng suy sụp, không trả lời.
 
@@ -284,7 +284,7 @@ Sau cùng, Ngưỡng Chỉ chấn vỡ hồn phách còn sót lại của kiếm
 
 - Hay cho kiếm tiên Kiếm Khí Trường Thành! Hay cho những vị kiếm tiên sát lực thông thiên! Ai nấy thấy chết không cứu, trái lại một đám kiếm tu nhỏ bé chẳng tiếc mạng mình, đều chịu xuất kiếm cứu người. Kẻ trước tiếc mạng, ta hiểu; kẻ sau ngu xuẩn, ta kính trọng!
 
-Sau chuyện này, lòng người Kiếm Khí Trường Thành dường như còn phức tạp hơn cả khi Ẩn Quan tiền nhiệm Tiêu Tiển phản bội bỏ đi, ra quyền đánh trọng thương Tả Hữu[?].
+Sau chuyện này, lòng người Kiếm Khí Trường Thành dường như còn phức tạp hơn cả khi Ẩn Quan tiền nhiệm Tiêu Tiêu phản bội bỏ đi, ra quyền đánh trọng thương Tả Hữu[?].
 
 Việc điều động kiếm tu trên đầu tường của nhánh Ẩn Quan vốn ngày càng thuận lợi, nay dần xuất hiện những chỗ trì trệ, khi nơi này, lúc nơi khác.
 

@@ -788,9 +788,9 @@ Tâm tình nàng phức tạp, đêm không thể chợp mắt, dứt khoát r�
 
 Chính nàng cũng thấy tâm tình mình thật vô lý. Chưa đến núi Lạc Phách, nàng chỉ sợ gia sản nhà họ quá mỏng. Nào ngờ tới rồi, chuyện cổ quái hết việc này đến việc khác khiến nàng nhìn không xuể, lại khó tránh khỏi lo sợ.
 
-Sau đó Phái Tương thấy Chu Liễm hẳn đã bàn xong chuyện, đang cùng Sầm Uyên Cơ tẩu thung. Hắn phát hiện quyền pháp của nàng tiến bộ không ít, biết được nàng từng được Lưu Thập Lục chỉ điểm.
+Sau đó Phái Tương thấy Chu Liễm hẳn đã bàn xong chuyện, đang cùng Sầm Uyên Ky tẩu thung. Hắn phát hiện quyền pháp của nàng tiến bộ không ít, biết được nàng từng được Lưu Thập Lục chỉ điểm.
 
-Chu Liễm bảo Sầm Uyên Cơ tiếp tục tẩu thung lên núi, còn mình đi nhanh trước, đến ngồi bên cạnh Phái Tương.
+Chu Liễm bảo Sầm Uyên Ky tiếp tục tẩu thung lên núi, còn mình đi nhanh trước, đến ngồi bên cạnh Phái Tương.
 
 Hắn nhẹ giọng:
 
@@ -816,13 +816,13 @@ Nam tử có bằng lòng hay không thường mới là khúc mắc thật sự
 
 Nhưng Chu Liễm là ai chứ? Rất nhanh hắn đã khiến Phái Tương cười rạng rỡ.
 
-Sầm Uyên Cơ dừng bước giữa sườn núi, nhìn cảnh ấm áp trên bậc thang đỉnh núi, càng khâm phục Chu lão tiên sinh. Vừa về nhà hắn đã phải thay núi Lạc Phách chăm sóc khách nhân.
+Sầm Uyên Ky dừng bước giữa sườn núi, nhìn cảnh ấm áp trên bậc thang đỉnh núi, càng khâm phục Chu lão tiên sinh. Vừa về nhà hắn đã phải thay núi Lạc Phách chăm sóc khách nhân.
 
-Nếu đổi thành vị sơn chủ trẻ tuổi ngồi cạnh nàng, Sầm Uyên Cơ e rằng sẽ lo cho tình cảnh của Phái Tương tỷ tỷ.
+Nếu đổi thành vị sơn chủ trẻ tuổi ngồi cạnh nàng, Sầm Uyên Ky e rằng sẽ lo cho tình cảnh của Phái Tương tỷ tỷ.
 
 Sơn chủ kia thì sao? Ánh mắt không đứng đắn, còn thích say rượu đi đường đêm, mọi chuyện mặc kệ, chỉ lo một mình đi xa, để Chu lão tiên sinh vất vả vô cùng.
 
-Mà Sầm Uyên Cơ ngày ngày chăm chỉ luyện quyền, không ai có thể chê trách. Huống chi lần sau gặp lại, khoảng cách quyền pháp giữa hai người đã được nàng kéo gần hơn rất nhiều.
+Mà Sầm Uyên Ky ngày ngày chăm chỉ luyện quyền, không ai có thể chê trách. Huống chi lần sau gặp lại, khoảng cách quyền pháp giữa hai người đã được nàng kéo gần hơn rất nhiều.
 
 Trong màn đêm trĩu nặng của trấn nhỏ, tại tiệm thuốc Dương gia, đạo hữu Trường Mệnh rời ngõ Kỵ Long, đến nhẹ nhàng gõ cửa.
 

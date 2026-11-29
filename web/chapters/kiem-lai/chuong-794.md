@@ -4,7 +4,7 @@ Bùi Tiền lên núi, trong tay cầm một thanh đao rọc giấy màu vàng 
 
 Tuy chỉ là một món đồ dùng trên bàn sách, thanh đao này được làm từ tổ trúc của Thanh Thần sơn thuộc Trúc Hải động thiên. Nếu dùng để đối địch, nó cũng là một pháp bảo có thể khắc chế yêu ma quỷ mị.
 
-Sầm Uyên Cơ vừa đi cọc xuống núi. Bùi Tiền dừng bước, nghiêng người nhường đường cho nàng, đồng thời cất đao trúc vào tay áo.
+Sầm Uyên Ky vừa đi cọc xuống núi. Bùi Tiền dừng bước, nghiêng người nhường đường cho nàng, đồng thời cất đao trúc vào tay áo.
 
 Trên bậc thang gần đỉnh núi, Chu Liễm và Mễ Dụ đang ngồi uống rượu. Chu Liễm nhìn cảnh ấy, cảm khái nói:
 
@@ -12,11 +12,11 @@ Trên bậc thang gần đỉnh núi, Chu Liễm và Mễ Dụ đang ngồi uố
 
 Trong ấn tượng của Mễ Dụ, Bùi Tiền vẫn là tiểu cô nương cổ linh tinh quái, không kiêng nể gì gặp ở Kiếm Khí Trường Thành năm xưa. Khi gặp lại nàng ở núi Lạc Phách, hắn quả thật rất kinh ngạc, cũng giống như Tùy Hữu Biên.
 
-Sau khi lên núi, những chuyện Mễ Dụ biết về Bùi Tiền đều nghe Trần Noãn Thụ và Chu Mễ Hạt kể. Mỗi ngày hạt gạo nhỏ đều đi tuần núi với hắn, nên nói chuyện với hắn nhiều hơn. Sáng nào tiểu cô nương áo đen cũng đúng giờ đứng trước cửa làm môn thần, không thúc giục, chỉ chờ hắn đi ra. Mễ Dụ từng khuyên nàng không cần đứng chờ, nàng lại nói chờ người là chuyện rất vui, chờ xong còn có thể lập tức gặp mặt thì càng vui hơn.
+Sau khi lên núi, những chuyện Mễ Dụ biết về Bùi Tiền đều nghe Trần Noãn Thụ và Chu Mễ Lạp kể. Mỗi ngày hạt gạo nhỏ đều đi tuần núi với hắn, nên nói chuyện với hắn nhiều hơn. Sáng nào tiểu cô nương áo đen cũng đúng giờ đứng trước cửa làm môn thần, không thúc giục, chỉ chờ hắn đi ra. Mễ Dụ từng khuyên nàng không cần đứng chờ, nàng lại nói chờ người là chuyện rất vui, chờ xong còn có thể lập tức gặp mặt thì càng vui hơn.
 
 Một câu vô tâm của hạt gạo nhỏ suýt khiến kiếm tiên từng tiêu dao ở quê nhà, say nằm giữa mây tía hết trăm năm này đến trăm năm khác, bật khóc ngay tại chỗ.
 
-Sầm Uyên Cơ đi cọc đến cổng núi, lau mồ hôi trên trán, ngồi nghỉ bên cạnh Tào Tình Lãng, nhẹ giọng hỏi:
+Sầm Uyên Ky đi cọc đến cổng núi, lau mồ hôi trên trán, ngồi nghỉ bên cạnh Tào Tình Lãng, nhẹ giọng hỏi:
 
 - Bùi Tiền thay đổi lớn như vậy sao?
 
@@ -141,7 +141,7 @@ Chu Liễm an ủi:
 
 Hạt gạo nhỏ ngủ không yên, dứt khoát xách đòn gánh vàng và trượng trúc xanh đến đứng trước cửa nhà Bùi Tiền, vừa ngủ gật vừa chờ trời sáng.
 
-Lỗ tai khẽ nhúc nhích, Chu Mễ Hạt lập tức mở mắt, thấy trên đất có một đồng tiền tuyết hoa. Nàng lắc đầu, xác định mình không hoa mắt rồi vội nhìn quanh, nhíu chặt đôi mày nhỏ. Sau đó nàng nhanh như chớp nhặt đồng tiền lên, nhảy dựng dậy xoay người, nhẹ nhàng ném nó vào sân nhà Bùi Tiền.
+Lỗ tai khẽ nhúc nhích, Chu Mễ Lạp lập tức mở mắt, thấy trên đất có một đồng tiền tuyết hoa. Nàng lắc đầu, xác định mình không hoa mắt rồi vội nhìn quanh, nhíu chặt đôi mày nhỏ. Sau đó nàng nhanh như chớp nhặt đồng tiền lên, nhảy dựng dậy xoay người, nhẹ nhàng ném nó vào sân nhà Bùi Tiền.
 
 Hạt gạo nhỏ vỗ tay, đại công cáo thành. Nhưng khi quay lại, nàng phát hiện trên đất có thêm một đồng tiền tuyết hoa nữa. Tiểu cô nương nằm sấp xuống, chổng mông đi quanh một vòng, thật vất vả mới xác định đồng tiền thần tiên này hơn phân nửa đã đi lạc khỏi đồng anh chị em trước đó. Nàng chống cằm nhìn chằm chằm nó. Chuyện thật kỳ quái, Bùi Tiền vừa về nhà mà trên trời đã rơi tiền, phải suy nghĩ cho kỹ mới được.
 
@@ -151,11 +151,11 @@ Có người ở trên cao hỏi:
 
 - Ai vậy, trên đất có tiền nhặt sao?
 
-Chu Mễ Hạt lập tức như hổ đói vồ dê, nằm đè lên đồng tiền. Thấy Bùi Tiền ngồi trên đầu tường, nàng lại cười rộ lên, nắm đồng tiền nhảy dựng dậy, đang định tranh công thì thấy Bùi Tiền kẹp một đồng tiền tuyết hoa giữa hai ngón tay, khẽ lắc, nghiêm mặt hỏi:
+Chu Mễ Lạp lập tức như hổ đói vồ dê, nằm đè lên đồng tiền. Thấy Bùi Tiền ngồi trên đầu tường, nàng lại cười rộ lên, nắm đồng tiền nhảy dựng dậy, đang định tranh công thì thấy Bùi Tiền kẹp một đồng tiền tuyết hoa giữa hai ngón tay, khẽ lắc, nghiêm mặt hỏi:
 
 - Vừa rồi ai lấy tiền ném ta? Hạt gạo nhỏ, ngươi có thấy không?
 
-Chu Mễ Hạt ra sức lắc đầu:
+Chu Mễ Lạp ra sức lắc đầu:
 
 - Không có, không thấy! Trời đất chứng giám, biết đâu Noãn Thụ tỷ tỷ đi ngang qua nhặt được tiền, ai mà biết chứ. Ta vừa đứng ở cửa ngủ gật, có mộng du nằm xuống đất cũng không biết nữa.
 

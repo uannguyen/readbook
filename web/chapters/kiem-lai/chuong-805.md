@@ -130,7 +130,7 @@ Lục Trầm từng đi khắp Bảo Bình châu. Những mối duyên liên qua
 
 Tiểu chưởng quỹ Thạch Xuân Gia ở cửa hàng Áp Tuế, ngõ Kỵ Long, khi còn bé đã có đôi bím tóc sừng dê và rất biết buôn bán. Nàng đứng trên ghế sau quầy, gảy bàn tính nhanh đến hoa mắt. Chiếc bàn tính vàng nhỏ luôn mang theo người được nói là nàng bắt được hồi còn nhỏ. Thật ra, chính Lục Trầm lén đưa nó cho Thạch gia.
 
-Những việc tùy hứng như vậy không riêng hắn mới làm. Tiêu Tiển [?] sau khi lên cảnh giới mười bốn, đem món pháp bào luyện từ khí vận ba châu còn sót lại trên người ném xuống biển, mặc nó chìm dưới đáy chờ người hữu duyên hàng trăm hay hàng nghìn năm. Đào Diệp độ [?] cân nhắc thiệt hơn rồi cũng ném ấn tàng thư Chu Mật tặng xuống sông Đại Tuyền. Khác ở chỗ Lục Trầm buông ra rồi vẫn có thể thu về.
+Những việc tùy hứng như vậy không riêng hắn mới làm. Tiêu Tiêu [?] sau khi lên cảnh giới mười bốn, đem món pháp bào luyện từ khí vận ba châu còn sót lại trên người ném xuống biển, mặc nó chìm dưới đáy chờ người hữu duyên hàng trăm hay hàng nghìn năm. Đào Diệp độ [?] cân nhắc thiệt hơn rồi cũng ném ấn tàng thư Chu Mật tặng xuống sông Đại Tuyền. Khác ở chỗ Lục Trầm buông ra rồi vẫn có thể thu về.
 
 Những món đồ ấy lặng lẽ nằm trong sông biển, có thể trải qua rất lâu mới được người đời tìm thấy. Người ném đi chưa chắc biết người nhận sẽ là ai. Lục Trầm cũng gieo duyên như vậy ở khắp nơi. Hắn nhìn một người, một việc rồi thuận tay đặt vào đó một cơ hội, sau đó cứ để nhân gian tự biến đổi. Nhưng những gì đã từ tay hắn đi ra, hắn vẫn có cách lần theo và lấy lại. Lục Đài nghĩ đến những mối dây chằng chịt ấy, càng khó tin tổ tiên mình chỉ đơn thuần làm theo hứng thú.
 

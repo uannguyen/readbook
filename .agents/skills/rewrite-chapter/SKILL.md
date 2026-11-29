@@ -52,7 +52,7 @@ Gộp báo cáo của các subagent: chương đã xong, số `[?]`, những suy
 
 Chỉ đọc một nguồn là bản thô tiếng Việt. Không đọc bản Trung, không đọc bản hiện tại trong `web/chapters/` (trừ đoạn cuối chương trước để nối mạch).
 
-**1. Học giọng văn.** Đọc khoảng 60 dòng đầu của các chương mẫu trong hồ sơ. Chú ý cách câu nối nhau, cách dẫn lời thoại, cách gọi nhân vật. Chỉ lấy mẫu từ các chương hồ sơ đã chọn, vì cùng một bộ có nhiều dịch giả chất lượng khác nhau.
+**1. Học giọng văn.** Với Kiếm Lai, đọc `docs/nhan-vat-kiem-lai.md` trước khi viết; dùng tên chuẩn và kiểm tra ngoại lệ tại đó. Cập nhật tên mới hoặc tên được người dùng chốt vào file chung này. Đọc khoảng 60 dòng đầu của các chương mẫu trong hồ sơ. Chú ý cách câu nối nhau, cách dẫn lời thoại, cách gọi nhân vật. Chỉ lấy mẫu từ các chương hồ sơ đã chọn, vì cùng một bộ có nhiều dịch giả chất lượng khác nhau.
 
 **2. Đọc bản thô và ngữ cảnh.** Đọc toàn bộ `raw/<slug>-vi/chuong-<n>.md` trong **một** lần đọc (Claude: Read với `limit: 2000`; Codex: `cat`), đừng chia khúc, vì mỗi khúc là thêm một lượt gọi. Đọc thêm khoảng 30 dòng cuối của `web/chapters/<slug>/chuong-<n-1>.md`. Với nhân vật có xưng hô lẫn lộn, grep tên đó ở các chương khác (in số lần đếm, đừng in cả đoạn) trước khi kết luận giới tính.
 

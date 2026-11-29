@@ -188,7 +188,7 @@ Ngô Thừa Bái thoáng thất thần. "Lời người nhà nói mới khó ngh
 
 A Lương gật đầu. "Cũng đúng."
 
-Ngô Thừa Bái hỏi: "Chuyện Tiêu Ngọc, ngươi biết rồi chứ?"
+Ngô Thừa Bái hỏi: "Chuyện Tiêu Tiêu, ngươi biết rồi chứ?"
 
 A Lương ngả người nằm xuống, gối đầu lên mu bàn tay, vắt chân lên. "Mỗi người một chí."
 

@@ -538,9 +538,9 @@ Mỗi lần gặp Công bộ thượng thư cùng phẩm trật bàn việc, v�
 
 Kinh thành Đại Ly vốn chỉ có nha môn sáu bộ trên cùng một con phố. Nay triều đình đã tạm thời mở rộng một vùng đất lớn, gom toàn bộ nha môn nối liền thành một dãy. Quan viên các bộ có công vụ cứ qua lại, không bị ngăn trở.
 
-Liễu Thanh Phong và Quan Dực Nhiên[?] năm xưa đều là quan đốc tạo Đại Độc, nay lại thường xuyên gặp mặt. Quan Dực Nhiên là cháu trai Quan lão gia tử, chỉ được bổ khuyết ở Hộ bộ, chẳng những không thăng quan mà theo quy củ Đại Ly còn không tính là được ngầm thăng chức. Bởi vậy không ít quan văn võ bất bình thay Quan thị.
+Liễu Thanh Phong và Quan Ế Nhiên[?] năm xưa đều là quan đốc tạo Đại Độc, nay lại thường xuyên gặp mặt. Quan Ế Nhiên là cháu trai Quan lão gia tử, chỉ được bổ khuyết ở Hộ bộ, chẳng những không thăng quan mà theo quy củ Đại Ly còn không tính là được ngầm thăng chức. Bởi vậy không ít quan văn võ bất bình thay Quan thị.
 
-Liễu Thanh Phong xuất thân quan văn nước phiên thuộc đã thăng làm Công bộ hữu thị lang. Quan Dực Nhiên xuất thân Quan thị Đại Ly, lại từng là tu sĩ theo quân, thế mà chỉ bổ khuyết ở Hộ bộ. Không những vậy, sau khi Quan lão thượng thư rời đi, hắn dường như cố ý cắt sạch quan hệ với nha môn Lại bộ.
+Liễu Thanh Phong xuất thân quan văn nước phiên thuộc đã thăng làm Công bộ hữu thị lang. Quan Ế Nhiên xuất thân Quan thị Đại Ly, lại từng là tu sĩ theo quân, thế mà chỉ bổ khuyết ở Hộ bộ. Không những vậy, sau khi Quan lão thượng thư rời đi, hắn dường như cố ý cắt sạch quan hệ với nha môn Lại bộ.
 
 Mấy năm nay, ngày lễ tết hắn không chủ động đến thăm các thúc bá giữ chức quan trọng ở Lại bộ, thậm chí ngay cả ông nội cũng không tới hỏi han[?]. Một lão thị lang đã rời Lại bộ hơn hai mươi năm, trước khi từ chức còn sang bộ khác làm thượng thư ba năm, luôn xem hắn như cháu ruột. Lão nhàn cư ở kinh thành nhiều năm mà tiểu tử vô lương tâm ấy vẫn không tới thăm.
 

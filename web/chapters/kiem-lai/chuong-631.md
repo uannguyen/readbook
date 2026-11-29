@@ -244,13 +244,13 @@ Trần Bình An không tiếp lời, chỉ nói: "Nguyên Bảo, Nguyên Lai. T�
 
 Lô Bạch Tượng hỏi: "Gặp rồi à?"
 
-Trần Bình An ừ một tiếng: "Vừa gặp ta đã khen tên hai đứa hay. Kết quả là tiểu cô nương kia nhìn ta y hệt Sầm Uyên Cơ trước đây, như thể đang đề phòng kẻ trộm. Ta thật chẳng hiểu nổi, hành tẩu giang hồ bao nhiêu năm, cuối cùng chỉ về đến Lạc Phách sơn nhà mình mới bị người ta hiểu lầm."
+Trần Bình An ừ một tiếng: "Vừa gặp ta đã khen tên hai đứa hay. Kết quả là tiểu cô nương kia nhìn ta y hệt Sầm Uyên Ky trước đây, như thể đang đề phòng kẻ trộm. Ta thật chẳng hiểu nổi, hành tẩu giang hồ bao nhiêu năm, cuối cùng chỉ về đến Lạc Phách sơn nhà mình mới bị người ta hiểu lầm."
 
 Lô Bạch Tượng cười ha hả: "Giờ thì tâm tình ta tốt hẳn!"
 
 Bùi Tiền đi qua đi lại bên cạnh Ngụy Tiện, chụm hai ngón tay, hết lần này đến lần khác thi triển thuật định thân về phía hắn. Ngụy Tiện tựa nghiêng vào cửa, chẳng buồn để ý.
 
-Trần Bình An quay đầu hỏi: "Trong thư lần trước ngươi nói Sầm Uyên Cơ đang luyện quyền thì tự ngã. Chuyện là thế nào?"
+Trần Bình An quay đầu hỏi: "Trong thư lần trước ngươi nói Sầm Uyên Ky đang luyện quyền thì tự ngã. Chuyện là thế nào?"
 
 Bùi Tiền như trúng thuật định thân, cứng đờ tại chỗ, trán rịn mồ hôi. Nàng chỉ biết nháy mắt ra hiệu cho Chu Mễ Lạp.
 
@@ -520,7 +520,7 @@ Chu Liễm, Lô Bạch Tượng, Tùy Hữu Biên, Ngụy Tiện.
 
 Trần Linh Quân, Trần Như Sơ, Thạch Nhu.
 
-Sầm Uyên Cơ, Nguyên Bảo, Nguyên Lai.
+Sầm Uyên Ky, Nguyên Bảo, Nguyên Lai.
 
 Cung phụng hộ sơn của Lạc Phách sơn, Chu Mễ Lạp.
 

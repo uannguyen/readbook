@@ -92,7 +92,7 @@ Với Trần Bình An bây giờ, sống một ngày dài bằng một năm là 
 
 Chỉ khi dùng tu vi ngụy Ngọc Phác để liên tục thi triển súc địa sơn hà trên nửa tòa Trường Thành, nghĩ tới đâu thân hình theo tới đó, hắn mới trở lại như thường. Thoạt nhìn tựa tiên nhân ngự phong tiêu dao, nhưng càng đi như vậy, hồn phách càng xa rời thể xác, tâm cảnh càng tách khỏi cái động thiên phúc địa trong thân.
 
-Ngày trước, Đại tổ Thác Nguyệt sơn ngăn Tiêu Tiển ra quyền, hẳn vì đã sớm nhìn thấu cảnh ngộ của Trần Bình An. Chẳng có ngoại lực giúp rèn thể phách, đừng nói từng bước luyện quyền lên Sơn Điên cảnh, ngay cả giữ vững Viễn Du cảnh cũng đã khó.
+Ngày trước, Đại tổ Thác Nguyệt sơn ngăn Tiêu Tiêu ra quyền, hẳn vì đã sớm nhìn thấu cảnh ngộ của Trần Bình An. Chẳng có ngoại lực giúp rèn thể phách, đừng nói từng bước luyện quyền lên Sơn Điên cảnh, ngay cả giữ vững Viễn Du cảnh cũng đã khó.
 
 Cái khiến hắn bất đắc dĩ nhất là từ khi hợp đạo, hắn chẳng còn cách nào làm tâm thần yên lặng đến mức quên cả hình hài. Lão tăng thiền định, đạo nhân tọa vong, hắn đều đã thử. Ngay cả phép quán xương trắng mới học lõm bõm hắn cũng đem ra dùng, thảy đều vô ích. Hắn muốn lười biếng, bỏ luyện khí một buổi cũng khó. Bỏ luyện khí thì còn việc gì mà làm?
 

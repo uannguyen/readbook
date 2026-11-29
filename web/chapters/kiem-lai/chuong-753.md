@@ -136,7 +136,7 @@ Tiểu sư đệ không hổ là người duy nhất có vợ trong đám sư hu
 
 Tả Hữu chẳng hề mất vui vì chuyện ấy. Hắn rất mừng vì tiên sinh đã nhận cho hắn và Tiểu Tề một tiểu sư đệ như vậy.
 
-Việc đào Đại Độc ở Bảo Bình Châu, Thôi Đông Sơn thật ra chỉ đứng tên trông coi. Quan Sán Nhiên [?] và Lưu Chẩn Mỹ [?] lo công việc cụ thể, còn người bày tính phía sau là Liễu Thanh Phong.
+Việc đào Đại Độc ở Bảo Bình Châu, Thôi Đông Sơn thật ra chỉ đứng tên trông coi. Quan Ế Nhiên [?] và Lưu Chẩn Mỹ [?] lo công việc cụ thể, còn người bày tính phía sau là Liễu Thanh Phong.
 
 Một người là con cháu hào môn Đại Ly, một người là đệ tử hạt giống xuất thân từ phố Trì [?], một người từng làm quan văn ở phiên thuộc Thanh Loan quốc.
 
@@ -282,7 +282,7 @@ Lão quay sang nhìn màn đêm xám bên ngoài cửa sổ. “Chỉ chẳng bi
 
 Những cây hoa lâu đời nổi tiếng nhất kinh sư là cây thanh đồng ngoài thư phòng nhà họ Quan, giàn hoa nhà họ Hàn và mẫu đơn chùa Báo Quốc.
 
-Mấy năm nay Quan lão gia tử thường nhìn cái lỗ trên thân cây thanh đồng nhà mình mà thở dài. Một đứa con cháu thấy lão tổ tông quý cây đến thế, đề nghị mời thần tiên trên núi thi pháp, kết quả bị lão mắng xối xả, mở miệng đã quở con cháu bất tài. Chỉ có người cháu đích hệ Quan Diệp Nhiên cùng lão ngắm cây, nói một hồi mới làm lão khuây khỏa đôi phần.
+Mấy năm nay Quan lão gia tử thường nhìn cái lỗ trên thân cây thanh đồng nhà mình mà thở dài. Một đứa con cháu thấy lão tổ tông quý cây đến thế, đề nghị mời thần tiên trên núi thi pháp, kết quả bị lão mắng xối xả, mở miệng đã quở con cháu bất tài. Chỉ có người cháu đích hệ Quan Ế Nhiên cùng lão ngắm cây, nói một hồi mới làm lão khuây khỏa đôi phần.
 
 Lão nhân nhìn bóng đêm ngoài cửa sổ, thở dài. “Chỉ mong chẳng đến nỗi ấy. Người đọc sách vẫn phải giữ chút khí phách của văn nhân, chút khí khái của thư sinh.”
 
@@ -496,7 +496,7 @@ Bởi vậy trước đó Thác Nguyệt Sơn đã truyền lệnh cho các đ�
 
 Miễn là đừng để Hoàng Loan sống sót chạy tới trước mặt lão nhân áo xám mà kể khổ.
 
-Ẩn Quan tiền nhiệm của Kiếm Khí Trường Thành, Tiêu Quýnh, nay đã trở thành một trong những vương tọa mới nhất của Man Hoang Thiên Hạ.
+Ẩn Quan tiền nhiệm của Kiếm Khí Trường Thành, Tiêu Tiêu, nay đã trở thành một trong những vương tọa mới nhất của Man Hoang Thiên Hạ.
 
 Còn Ẩn Quan đương nhiệm, Kiếm Khí Trường Thành đã mất, có lẽ cũng có thể gọi là “Ẩn Quan tiền nhiệm”. Người chẳng ra người, quỷ chẳng ra quỷ, vậy mà vẫn xem như ở lại Kiếm Khí Trường Thành.
 
