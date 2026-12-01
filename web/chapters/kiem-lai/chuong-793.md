@@ -532,29 +532,29 @@ Lời đồn về vị lão kiếm tiên ngoại hương hôm nay ở Trung Th�
 
 Lão tú tài ở thư viện tức giận không nhẹ, đi tìm Úc lão nhân, cái sọt cờ thối kia, đòi chút rượu uống, tiện thể xem lão có vật gì không cần dùng nữa hay không.
 
-Bùi Tiền thì dẫn Bảo Bình tỷ tỷ đi gặp Úc Tử Phu, Khê tỷ tỷ của nàng.[?]
+Bùi Tiền thì dẫn Bảo Bình tỷ tỷ đi gặp Úc Dận Phu, Khê tỷ tỷ của nàng.[?]
 
-Hai kiếm tu Kim Chân Mộng và Chu Mai rời chiến trường Kim Giáp châu sớm nhất, rút về phía cánh cửa phương bắc. Hai võ phu thuần túy Úc Tử Phu và Bùi Tiền rời đi muộn hơn.
+Hai kiếm tu Kim Chân Mộng và Chu Mai rời chiến trường Kim Giáp châu sớm nhất, rút về phía cánh cửa phương bắc. Hai võ phu thuần túy Úc Dận Phu và Bùi Tiền rời đi muộn hơn.
 
 Cuối cùng chỉ còn Tào Từ vẫn ở lại phía bắc Kim Giáp châu.
 
 Bốn trận vấn quyền giữa Bùi Tiền và Tào Từ đành tạm gác lại. Chuyện có lớn nhỏ, có thể trì hoãn hay không, Bùi Tiền đã hiểu rất rõ.
 
-Cuối cùng bốn người cùng trở về Úc gia, không ngờ Lâm Quân Bích cũng ở gần đó. Lúc trước hắn từ vương triều Thiệu Nguyên du lịch đến vương triều Huyền Mật, ở lại kinh thành hơn nửa tháng. Lần ra ngoài này hắn không tiết lộ tin tức. Nếu ba người Úc Tử Phu không trở về Trung Thổ Thần Châu, đợi thêm nửa tháng nữa hắn sẽ phải quay về Thiệu Nguyên.
+Cuối cùng bốn người cùng trở về Úc gia, không ngờ Lâm Quân Bích cũng ở gần đó. Lúc trước hắn từ vương triều Thiệu Nguyên du lịch đến vương triều Huyền Mật, ở lại kinh thành hơn nửa tháng. Lần ra ngoài này hắn không tiết lộ tin tức. Nếu ba người Úc Dận Phu không trở về Trung Thổ Thần Châu, đợi thêm nửa tháng nữa hắn sẽ phải quay về Thiệu Nguyên.
 
-Úc thị là hào phiệt cự tộc hàng đầu Trung Thổ Thần Châu, cành lá sum suê, gia phả chất đầy từng rương. Úc Tử Phu là đích nữ được gửi gắm kỳ vọng cao, nếu không trước kia cũng sẽ không đính hôn với vị “Hoài thị kỳ lân” kia.
+Úc thị là hào phiệt cự tộc hàng đầu Trung Thổ Thần Châu, cành lá sum suê, gia phả chất đầy từng rương. Úc Dận Phu là đích nữ được gửi gắm kỳ vọng cao, nếu không trước kia cũng sẽ không đính hôn với vị “Hoài thị kỳ lân” kia.
 
 Lâm Quân Bích, Kim Chân Mộng và Chu Mai vừa là kiếm tu, vừa là người vương triều Thiệu Nguyên, bây giờ quan hệ rất tốt.
 
 Lúc này bọn họ đều ở phủ đệ thái thượng hoàng vương triều Huyền Mật.
 
-Úc Tử Phu làm bà mối, kéo nữ tử cùng tuổi trong gia tộc là Úc Thanh Khanh tới đánh một ván cờ với Lâm Quân Bích.
+Úc Dận Phu làm bà mối, kéo nữ tử cùng tuổi trong gia tộc là Úc Thanh Khanh tới đánh một ván cờ với Lâm Quân Bích.
 
 Nàng nhìn hai người, càng nhìn càng thấy xứng đôi. Một đôi bích nhân như vậy mà không có một đám trẻ phấn điêu ngọc trác thì thật đáng tiếc.
 
-Còn nữ tử áo đỏ nghe nói đến từ thư viện Sơn Nhai, Úc Tử Phu chỉ đối đãi lễ phép chu đáo. Nàng và Bùi Tiền là bằng hữu cùng trải qua hoạn nạn, Lý Bảo Bình chỉ là bằng hữu của bằng hữu, mà giao thiệp xưa nay chưa từng là sở trường của nàng.
+Còn nữ tử áo đỏ nghe nói đến từ thư viện Sơn Nhai, Úc Dận Phu chỉ đối đãi lễ phép chu đáo. Nàng và Bùi Tiền là bằng hữu cùng trải qua hoạn nạn, Lý Bảo Bình chỉ là bằng hữu của bằng hữu, mà giao thiệp xưa nay chưa từng là sở trường của nàng.
 
-Úc Tử Phu dẫn mọi người đến Bách đình, nơi nổi tiếng nhất trong phủ đệ Úc thị. Bàn ngọc trong đình là bàn cờ, bên trên có hai bình cờ, chỉ có hai ghế đá dành cho người ngồi đối dịch, những người còn lại đứng bên cạnh xem. Đương nhiên dọc lan can đình cũng có ghế để ngồi, chỉ là hơi xa bàn cờ.
+Úc Dận Phu dẫn mọi người đến Bách đình, nơi nổi tiếng nhất trong phủ đệ Úc thị. Bàn ngọc trong đình là bàn cờ, bên trên có hai bình cờ, chỉ có hai ghế đá dành cho người ngồi đối dịch, những người còn lại đứng bên cạnh xem. Đương nhiên dọc lan can đình cũng có ghế để ngồi, chỉ là hơi xa bàn cờ.
 
 Một vị lão tổ Úc thị là trụ cột của gia tộc, lúc trẻ được khen là thần đồng, “dung mạo phong nhã, tuổi nhỏ có chí lớn, hiếu học không biết mệt, đọc nhiều sách vở”. Bách đình này do lão tổ Úc Văn Đặc tự tay tạo dựng. Nhưng hơn một trăm năm trước nơi đây từng bị phong cấm chừng ba trăm năm, chỉ vì bày một ván tiên kỳ chưa từng có.[?]
 
@@ -572,9 +572,9 @@ Lý Bảo Bình đứng sau nữ tử kia, xem cờ không nói.
 
 Kim Chân Mộng và Chu Mai đứng sau Lâm Quân Bích. Người nhà đương nhiên phải ủng hộ người nhà.
 
-Nếu không phải Úc Tử Phu từng nói lão tổ nhà mình chơi cờ rất dở, chỉ thích học đòi văn vẻ, bày trò mèo, Bùi Tiền đã tưởng lão tổ Úc thị có thể đánh thắng tiểu sư huynh.
+Nếu không phải Úc Dận Phu từng nói lão tổ nhà mình chơi cờ rất dở, chỉ thích học đòi văn vẻ, bày trò mèo, Bùi Tiền đã tưởng lão tổ Úc thị có thể đánh thắng tiểu sư huynh.
 
-Nghe Úc Tử Phu nói riêng, ngay cả những lời như “thiếu niên thần đồng”, “phong thái đẹp đẽ, hiếu học không mệt” cũng do lão tổ sau khi làm gia chủ mời người nói bừa. Thật ra hồi nhỏ ông chỉ là một tên mập coi tiền như mạng, tuổi còn nhỏ đã học được rất nhiều cách kiếm tiền.
+Nghe Úc Dận Phu nói riêng, ngay cả những lời như “thiếu niên thần đồng”, “phong thái đẹp đẽ, hiếu học không mệt” cũng do lão tổ sau khi làm gia chủ mời người nói bừa. Thật ra hồi nhỏ ông chỉ là một tên mập coi tiền như mạng, tuổi còn nhỏ đã học được rất nhiều cách kiếm tiền.
 
 Úc Thanh Khanh cười nói:
 
@@ -590,11 +590,11 @@ Khi lấy quân cờ trong bình, nàng nhìn người trẻ tuổi tuấn mỹ 
 
 Cuối cùng sẽ có một ngày kỳ lý của hắn đạt đến cảnh giới “một khí thông suốt, thoát khỏi cao đạo”. Không phải ai tinh thông cờ vây cũng có thể thành tựu sự nghiệp ngoài bàn cờ, nhưng thiếu niên trước mắt dường như đại đạo tương thông với kỳ đạo, cành lá sinh sôi.[?]
 
-Úc Tử Phu và Bùi Tiền ngồi sóng vai. Úc Tử Phu cởi giày, ngồi xếp bằng, tháo bầu rượu bên hông đưa cho Bùi Tiền.
+Úc Dận Phu và Bùi Tiền ngồi sóng vai. Úc Dận Phu cởi giày, ngồi xếp bằng, tháo bầu rượu bên hông đưa cho Bùi Tiền.
 
 Bùi Tiền vội nháy mắt với nàng, lặng lẽ hất cằm về phía Bảo Bình tỷ tỷ đang nghiêm mặt.
 
-Úc Tử Phu cười cười, tự mình uống rượu. Nàng rất tò mò, ngoài sư phụ ra, Bùi Tiền vậy mà còn có người phải sợ?
+Úc Dận Phu cười cười, tự mình uống rượu. Nàng rất tò mò, ngoài sư phụ ra, Bùi Tiền vậy mà còn có người phải sợ?
 
 Nàng duỗi lưng, hai tay chống lên lan can phía sau, tụ âm thành tuyến nói với Bùi Tiền:
 
@@ -602,7 +602,7 @@ Nàng duỗi lưng, hai tay chống lên lan can phía sau, tụ âm thành tuy�
 
 Từ khi vào đình, Bùi Tiền luôn ngồi ngay ngắn, lưng thẳng, hai nắm tay đặt nhẹ trên đầu gối. Nàng khẽ gật đầu.
 
-Úc Tử Phu nói:
+Úc Dận Phu nói:
 
 - Bây giờ thư viện Sơn Nhai cũng không ít danh tiếng, đều nhờ vị Tú Hổ Đại Ly kia.
 
@@ -610,17 +610,17 @@ Bùi Tiền không muốn nói nhiều về Tú Hổ, chỉ cười:
 
 - Ta đã sớm quen Bảo Bình tỷ tỷ. Sư phụ nói tỷ ấy từ nhỏ đã mặc áo đỏ.
 
-Úc Tử Phu gật đầu.
+Úc Dận Phu gật đầu.
 
 Tuy vẫn không hiểu vì sao Bùi Tiền thân cận với nữ tử áo đỏ như vậy, nàng cũng không định hỏi đến cùng, giống như Bùi Tiền chưa từng nhắc tới bí mật kia trước mặt nàng.
 
-Úc Tử Phu uống rượu, thỉnh thoảng liếc nhìn ván cờ. Dù sao nhìn hay không nàng cũng không thấy rõ thế thắng bại. Nàng biết chơi cờ vây, nhưng thật sự chỉ là biết chơi mà thôi.
+Úc Dận Phu uống rượu, thỉnh thoảng liếc nhìn ván cờ. Dù sao nhìn hay không nàng cũng không thấy rõ thế thắng bại. Nàng biết chơi cờ vây, nhưng thật sự chỉ là biết chơi mà thôi.
 
 Nàng thích cờ tướng hơn. Trong tàng thư lâu của Úc thị có một bản thảo Tượng Kinh do chính tay một vị tổ sư Binh gia viết.
 
 Luyện khí sĩ trên núi so với người thế tục dưới núi càng suy nghĩ sâu xa, tính kế lâu dài, nhưng ngoại trừ tu sĩ Binh gia, tu sĩ thường tôn sùng cờ vây, xem nhẹ cờ tướng.
 
-Úc Tử Phu hỏi:
+Úc Dận Phu hỏi:
 
 - Ngươi biết đánh cờ tướng không?
 
@@ -634,7 +634,7 @@ Nghĩ đến đây, Bùi Tiền bỗng nhớ lại những lời ấy, không s�
 
 Một câu trong đó cay nghiệt nhất: “Trình độ cờ tướng của hai người cũng như tửu lượng của Ngụy Tiện, không thấy xấu hổ sao?”[?]
 
-Úc Tử Phu đương nhiên không biết chuyện này, thuận miệng nói:
+Úc Dận Phu đương nhiên không biết chuyện này, thuận miệng nói:
 
 - Trong mười người dự khuyết trẻ tuổi có một người tên Hứa Bạch tinh thông cờ tướng, danh hiệu “Hứa Tiên” của hắn một nửa là nhờ đó. Lúc thiếu niên Hứa Bạch từng mộng du tới Trực Câu đài, tổ đình Binh gia ở Trung Thổ, đánh mười ván với vị Khương lão tổ đã ẩn thế mấy ngàn năm, bốn thắng sáu thua. Cho nên trước khi trở thành một trong mười người dự khuyết, hắn đã rất nổi tiếng trong giới tu sĩ trên núi, trước danh hiệu Hứa Tiên còn có biệt hiệu “thiếu niên Khương Thái Công”.
 
@@ -654,19 +654,19 @@ Bùi Tiền bỗng nhếch miệng cười:
 
 - Khê tỷ tỷ, nếu ta là lão tổ Úc gia các ngươi, ta nói là nếu thôi nhé, ta đã lén cất hơn một trăm quân cờ đen trắng kia, khắc tên tu sĩ đánh cờ lên trên. Vừa có thể cất giữ, vừa rất đáng tiền.
 
-Ánh mắt Úc Tử Phu cổ quái.
+Ánh mắt Úc Dận Phu cổ quái.
 
 Bùi Tiền hỏi:
 
 - Đã làm vậy rồi sao?
 
-Úc Tử Phu thở dài:
+Úc Dận Phu thở dài:
 
 - Hai ta đổi thân phận cho nhau là được rồi.
 
 Bùi Tiền lắc đầu. Nàng không nỡ đổi.
 
-Lâm Quân Bích và Úc Thanh Khanh đánh xong một ván cờ mất gần nửa canh giờ, còn phải xem lại ván cờ. Trước đó Bùi Tiền đã hỏi Úc Tử Phu, được nàng cho phép, bèn dẫn Bảo Bình tỷ tỷ đi dạo.
+Lâm Quân Bích và Úc Thanh Khanh đánh xong một ván cờ mất gần nửa canh giờ, còn phải xem lại ván cờ. Trước đó Bùi Tiền đã hỏi Úc Dận Phu, được nàng cho phép, bèn dẫn Bảo Bình tỷ tỷ đi dạo.
 
 Đi được một đoạn, Lý Bảo Bình xoa đầu Bùi Tiền:
 
@@ -716,7 +716,7 @@ Bùi Tiền gãi đầu, rốt cuộc vẫn ngượng ngùng không làm động
 
 Nàng đứng trước cửa rất lâu mới xoay người trở vào phủ, nhờ một vị quản sự thông báo xem có thể đến cảm tạ và cáo từ lão tổ Úc gia hay không. Vị quản sự cười đáp ứng.
 
-Bùi Tiền gặp lão tổ Úc thị, rồi cáo từ Úc Tử Phu. Úc Tử Phu muốn đưa nàng đến bến đò tiên gia. Bùi Tiền dẫn theo đệ tử không ký danh tên A Man. Đến bến đò, Úc Tử Phu bỗng nảy ý, nói rằng Bùi Tiền muốn đi Lôi Công miếu, vừa lúc nàng cũng muốn đến đó xem có thể thỉnh giáo quyền pháp với vị tiền bối Bái A Hương hay không.
+Bùi Tiền gặp lão tổ Úc thị, rồi cáo từ Úc Dận Phu. Úc Dận Phu muốn đưa nàng đến bến đò tiên gia. Bùi Tiền dẫn theo đệ tử không ký danh tên A Man. Đến bến đò, Úc Dận Phu bỗng nảy ý, nói rằng Bùi Tiền muốn đi Lôi Công miếu, vừa lúc nàng cũng muốn đến đó xem có thể thỉnh giáo quyền pháp với vị tiền bối Bái A Hương hay không.
 
 Trong hoa viên riêng, lão tổ Úc thị đứng ở đình treo biển Mộc Dã Hồ, bên cạnh là một công tử áo trắng trẻ tuổi tuấn mỹ.
 
@@ -794,7 +794,7 @@ Thư phòng u ám vắng vẻ. Lão nhân không nói, Lâm Quân Bích cũng ch
 
 - Trong phạm vi quy củ, ta tự hỏi lòng mình, làm việc của mình.
 
-- Ngươi đến Kiếm Khí Trường Thành, dự tính ban đầu chẳng phải vì Úc Tử Phu sao? Là nản lòng thoái chí biết khó mà lui, hay chưa từ bỏ ý định, tính thả dây dài câu cá lớn? Câu này không dễ đáp nhỉ. Hoặc là tiểu tử ngươi thừa nhận mình bụng dạ khó lường, hoặc thừa nhận tiên sinh ngươi tâm địa quá bẩn, đặt quân cờ ngoài bàn cờ đều là hạ độc thủ. Hay là ta tìm giúp ngươi một lý do: yểu điệu thục nữ, quân tử hảo cầu? Có phải nhã nhặn hơn không?
+- Ngươi đến Kiếm Khí Trường Thành, dự tính ban đầu chẳng phải vì Úc Dận Phu sao? Là nản lòng thoái chí biết khó mà lui, hay chưa từ bỏ ý định, tính thả dây dài câu cá lớn? Câu này không dễ đáp nhỉ. Hoặc là tiểu tử ngươi thừa nhận mình bụng dạ khó lường, hoặc thừa nhận tiên sinh ngươi tâm địa quá bẩn, đặt quân cờ ngoài bàn cờ đều là hạ độc thủ. Hay là ta tìm giúp ngươi một lý do: yểu điệu thục nữ, quân tử hảo cầu? Có phải nhã nhặn hơn không?
 
 Lão nhân nắm một vật bằng ngọc mát lạnh như mỡ đông, chạm khắc tinh tế, vết đao rất nông, chỉ có hai chỗ khắc sâu theo kiểu ấn văn, một là “Ngọc liễn”, một là chữ “Li”.[?]
 
@@ -802,7 +802,7 @@ Lão hà một hơi, đổi sang hai tay nắm lấy, nhẹ nhàng xoay chuyển
 
 Lâm Quân Bích làm như không thấy, nói:
 
-- Úc Tử Phu không để mắt tới ta. Ta và Úc Thanh Khanh cũng không thích hợp.
+- Úc Dận Phu không để mắt tới ta. Ta và Úc Thanh Khanh cũng không thích hợp.
 
 Úc Phán Thủy cười khẩy:
 
@@ -810,7 +810,7 @@ Lâm Quân Bích làm như không thấy, nói:
 
 Lâm Quân Bích hỏi ngược:
 
-- Vì sao Úc Tử Phu không thể nhìn trúng Ẩn Quan?
+- Vì sao Úc Dận Phu không thể nhìn trúng Ẩn Quan?
 
 Úc Phán Thủy nheo mắt, nhấc cổ tay khẽ nắm, trong lòng bàn tay xuất hiện một con dấu, lão dùng hai ngón tay vê vê.
 
@@ -888,7 +888,7 @@ Lâm Quân Bích gật đầu:
 
 - Đi, đến Bách đình giết một ván. Khẩu khí tiểu tử lớn như vậy, cứ như có thể thắng ta.
 
-Ở bến đò kinh thành, Bùi Tiền và Úc Tử Phu cùng cưỡi thuyền tiên gia đi Ngai Ngai châu. A Man đứng bên lan can đài ngắm cảnh, ngây ngốc nhìn tòa kinh thành rộng lớn dần nhỏ bằng bàn tay, rồi bằng hạt cải, cuối cùng biến mất.
+Ở bến đò kinh thành, Bùi Tiền và Úc Dận Phu cùng cưỡi thuyền tiên gia đi Ngai Ngai châu. A Man đứng bên lan can đài ngắm cảnh, ngây ngốc nhìn tòa kinh thành rộng lớn dần nhỏ bằng bàn tay, rồi bằng hạt cải, cuối cùng biến mất.
 
 Bùi Tiền nói:
 
@@ -1058,7 +1058,7 @@ Chu Mễ Lạp gật đầu:
 
 Trần Linh Quân ừ một tiếng.
 
-Hắn để hạt gạo nhỏ dẫn đường đi tìm nha đầu ngốc Trần Noãn Thụ, còn mình đến tổ sư đường trên Cù Sắc phong dâng hương.
+Hắn để hạt gạo nhỏ dẫn đường đi tìm nha đầu ngốc Trần Noãn Thụ, còn mình đến tổ sư đường trên Tễ Sắc phong dâng hương.
 
 Dọc đường Tiểu Mễ kể chút chuyện trong nhà, cuối cùng nhỏ giọng:
 
@@ -1078,7 +1078,7 @@ Nghe đồn đại kiếm tiên xưa nay không cười, nụ cười ấy chắ
 
 Trần Linh Quân nhất thời bi thương, đấm ngực giậm chân, kêu rên không thôi. Đại gia ta vất vả lắm mới đi sông hóa giao thành công, kết quả chỉ đổi từ chịu một quyền thành chịu một kiếm?
 
-Gặp lại Trần Noãn Thụ xong, hắn vẫn ủ rũ. Đến tổ sư đường trên Cù Sắc phong, hắn hít sâu một hơi, đặt rương trúc và gậy leo núi ngoài cửa rồi bước vào.
+Gặp lại Trần Noãn Thụ xong, hắn vẫn ủ rũ. Đến tổ sư đường trên Tễ Sắc phong, hắn hít sâu một hơi, đặt rương trúc và gậy leo núi ngoài cửa rồi bước vào.
 
 Sau đó Trần Linh Quân nhanh chóng khôi phục phong thái, đến núi Hôi Mông tìm tiểu đệ Vân Tử, hoặc đến núi Hoàng Hồ tìm người dưới chân núi.
 
@@ -1096,7 +1096,7 @@ Trần Linh Quân ngay cả Phong Đô cũng từng mắng, hơn nữa còn ngay
 
 Đương nhiên Trần Linh Quân biết sai thì sửa, không ít lần dập đầu với Nguyễn thánh nhân. Nguyễn thợ rèn cũng không làm gì hắn, chỉ là khi ấy sắc mặt hơi khó coi.
 
-Hôm nay Trần Linh Quân cùng huynh đệ Dư Mễ và Tiểu Mễ chơi đùa bên bàn đá. Hắn bảo tiểu đệ duy nhất Vân Tử hiện nguyên hình, đặt đầu trên vách đá, thân thể treo bên ngoài. Tiểu Mễ Hạt nhắm mắt nghiêng người, không ngừng ra quyền, cuối cùng đánh đại mãng rơi xuống vách núi...
+Hôm nay Trần Linh Quân cùng huynh đệ Dư Mễ và Tiểu Mễ chơi đùa bên bàn đá. Hắn bảo tiểu đệ duy nhất Vân Tử hiện nguyên hình, đặt đầu trên vách đá, thân thể treo bên ngoài. Tiểu Mễ Lạp nhắm mắt nghiêng người, không ngừng ra quyền, cuối cùng đánh đại mãng rơi xuống vách núi...
 
 Về cơ bản ngày nào cũng phải làm vậy. Vân Tử có lẽ đã muốn chết, không phải vì chơi đùa với tiểu thủy quái hồ Ách Ba khó xử thế nào, mà vì vị kiếm tiên Ngọc Phác bình cảnh kia đang cười tủm tỉm cắn hạt dưa, khiến hắn thật sự sợ hãi.
 
@@ -1124,7 +1124,7 @@ Sau khi Bùi Tiền trở về, núi Lạc Phách còn có thêm một đứa tr
 
 Mễ Dụ, kiếm tu Ngọc Phác cảnh, tên giả là Dư Mễ.
 
-Thôi Sàm ở Bái Kiếm đài đã xuống núi đi xa, là kiếm tu Nguyên Anh.
+Thôi Ngôi ở Bái Kiếm đài đã xuống núi đi xa, là kiếm tu Nguyên Anh.
 
 Tùy Hữu Biên có vẻ muốn chiếm lấy Bái Kiếm đài, là kiếm tu Kim Đan bình cảnh.
 
@@ -1144,7 +1144,7 @@ Sau này sẽ không gặp lại nữa.
 
 Bên Bái Kiếm đài, Bùi Tiền tìm được Tùy Hữu Biên kết nhà tranh tu hành ở đây.
 
-Hôm nay kiếm tu Nguyên Anh Thôi Sàm đã đến địa giới Nam Nhạc, Tưởng Đi và Trương Gia Trinh cũng sớm dọn tới núi Lạc Phách, cho nên nơi này rất thanh tĩnh.
+Hôm nay kiếm tu Nguyên Anh Thôi Ngôi đã đến địa giới Nam Nhạc, Tưởng Khứ và Trương Gia Trinh cũng sớm dọn tới núi Lạc Phách, cho nên nơi này rất thanh tĩnh.
 
 Tùy Hữu Biên thấy Bùi Tiền thì rất bất ngờ.
 
@@ -1152,7 +1152,7 @@ Nàng thật sự không thể liên hệ nữ tử trẻ tuổi thần sắc tr
 
 Càng không thể liên hệ tiểu cô nương chỉ hơi chạm vào đã đau đến nước mắt nước mũi giàn giụa với võ phu thuần túy trước mắt.[?]
 
-Tuy từng nghe Noãn Thụ và Mễ Hạt kể vài chuyện nhỏ về Bùi Tiền luyện võ, chẳng hạn thích nhảy núi, Tùy Hữu Biên vẫn không dám tin.
+Tuy từng nghe Noãn Thụ và Mễ Lạp kể vài chuyện nhỏ về Bùi Tiền luyện võ, chẳng hạn thích nhảy núi, Tùy Hữu Biên vẫn không dám tin.
 
 Bùi Tiền ôm quyền hành lễ, gọi Tùy tỷ tỷ. Tùy Hữu Biên cười gật đầu.
 

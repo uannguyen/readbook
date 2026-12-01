@@ -292,13 +292,13 @@ Ngụy Bách thở dài, dứt khoát đặt chén xuống bàn, thân hình ti�
 
 Trước đó Tùy Hữu Biên từng đến cửa hàng Áp Tuế ở ngõ Kỵ Long, nói sơ qua với chưởng quầy về Thư Giản hồ và Chân Cảnh tông. Về tu vi bản thân, nàng chỉ nói mình đang ở bình cảnh Kim Đan.
 
-Đại đệ tử của kiếm tu Lịch Thải ở Phù Bình kiếm hồ là Vinh Sướng dẫn sư muội Tùy Cảnh Trừng cùng đến làm khách Lạc Phách sơn. Hai người từng tới một lần, nên đã quen đường.
+Đại đệ tử của kiếm tu Ly Thải ở Phù Bình kiếm hồ là Vinh Sướng dẫn sư muội Tùy Cảnh Trừng cùng đến làm khách Lạc Phách sơn. Hai người từng tới một lần, nên đã quen đường.
 
 Chủng Thu và Tào Tình Lãng đi từ bắc xuống nam, cũng về Lạc Phách sơn trước sau hai người Vinh Sướng không lâu.
 
-Thôi Sàm đi Phi Thăng đài một chuyến, bước vào Nguyên Anh kiếm tu rồi tới chiến trường Lão Long thành. Trước đó hắn không quên tìm Ngụy sơn quân giúp đỡ; Thôi Sàm đã có thân phận cung phụng của Phi Vân sơn[?].
+Thôi Ngôi đi Phi Thăng đài một chuyến, bước vào Nguyên Anh kiếm tu rồi tới chiến trường Lão Long thành. Trước đó hắn không quên tìm Ngụy sơn quân giúp đỡ; Thôi Ngôi đã có thân phận cung phụng của Phi Vân sơn[?].
 
-Thôi Sàm là kiếm tu sinh trưởng ở Kiếm Khí Trường Thành, lại có thể trở thành gián điệp quốc sư Đại Ly bố trí ở đó, tính tình, tư chất và đầu óc đương nhiên đều không kém.
+Thôi Ngôi là kiếm tu sinh trưởng ở Kiếm Khí Trường Thành, lại có thể trở thành gián điệp quốc sư Đại Ly bố trí ở đó, tính tình, tư chất và đầu óc đương nhiên đều không kém.
 
 Hạ Tẩu giao thành công, cũng bước vào Nguyên Anh cảnh. Dưỡng thương xong ở hang nước Ngọc Dịch giang, nàng trở về theo đường cũ. Theo mật thư của đại quản gia Chu Liễm dặn, dọc đường nàng phải lần lượt đến cảm tạ các vị chính thần sông nước và sơn thần.
 
@@ -600,7 +600,7 @@ Sau đó có một ngày, kiếm tiên Tả Hữu đến Lạc Phách sơn.
 
 Mễ Dụ đã quen sống lười biếng trên núi, thỉnh thoảng bàn chính sự mới chột dạ. Chỉ khi nhìn thấy Tả Hữu, sư huynh Ẩn Quan đại nhân, hắn mới chột dạ đến mức muốn đào hố chui xuống, trực tiếp trốn khỏi núi đi tìm hảo hữu Lưu Tiện Dương uống rượu.
 
-Vì vậy mới có cảnh trên quảng trường ngoài tổ sư đường ở Kỵ Sắc phong: Tả Hữu, đệ tử Văn Thánh, trước thắp hương cho tiên sinh rồi ngồi ngay ngắn trên ghế ngoài cửa.
+Vì vậy mới có cảnh trên quảng trường ngoài tổ sư đường ở Tễ Sắc phong: Tả Hữu, đệ tử Văn Thánh, trước thắp hương cho tiên sinh rồi ngồi ngay ngắn trên ghế ngoài cửa.
 
 Ngoài Trần Noãn Thụ mở cửa, Chu Mễ Lạp giúp chuyển ghế, chỉ có Chu Liễm đứng xa nhìn. Tào Tình Lãng vừa cùng Chủng Thu đi châu thành, đang trên đường trở về.
 
@@ -824,7 +824,7 @@ Thôi Đông Sơn gật mạnh: “Sau đó thì sao? Chung quy cách một tòa
 
 Hắn ra sức lắc đầu: “Thật sự không thể.”
 
-Trường Mệnh nhẹ gật đầu: “Ta sẽ nói rõ chuyện này với chủ nhân.”
+Trường Mệnh khẽ gật đầu: “Ta sẽ nói rõ chuyện này với chủ nhân.”
 
 Thôi Đông Sơn chắp tay: “Tiên sinh có cánh tay này giúp đỡ, trọng trách trên vai đệ tử giảm được một nửa.”
 

@@ -348,7 +348,7 @@ Hiện giờ Cố Sán còn chưa tới năm mươi, đã là quan môn đệ t�
 
 Nếu nói lúc nhỏ Trần Bình An không được phép sợ phiền, thành thói quen rồi mới rất không sợ phiền, vậy tính kiên nhẫn của Cố Sán quả thật là trời sinh.
 
-Dù hôm nay gặp lại Trần Bình An, Tống Tập Tân vẫn thấy Cố Sán giống một người tu đạo thuần túy hơn. Đó là dã tu trời sinh, hay nói cách khác, là đích truyền Bạch Đế thành trời sinh.
+Dù hôm nay gặp lại Trần Bình An, Tống Tập Tân vẫn thấy Cố Sán giống một tu sĩ thuần túy hơn. Đó là dã tu trời sinh, hay nói cách khác, là đích truyền Bạch Đế thành trời sinh.
 
 Hắn tin chắc trong trăm năm tới, Cố Sán nhất định sẽ là một trong những tu sĩ thiên tài nổi bật nhất Trung Thổ Thần Châu. Hoặc có lẽ, chẳng có “một trong”?
 
@@ -426,7 +426,7 @@ Một vị là Lễ Thánh, người nói lý nhất Hạo Nhiên thiên hạ ch
 
 Ai không phục, vị Lễ Thánh rất ít có mặt ở Văn miếu Trung Thổ ấy sẽ từ thiên ngoại trở về Hạo Nhiên, tự tới tổ sư đường của một nhà Chư Tử Bách Gia nào đó giảng đạo lý.
 
-A Lương kể, từng có lão tổ một nhà bị ép quá, mắng Lễ Thánh mượn danh nội thánh làm việc bá đạo. Kết quả Lễ Thánh chẳng nói lời nào, kéo thẳng ông ta ra thiên ngoại, trò chuyện một trận thấu đáo. Nếu không phải Lễ Thánh giúp bù lại chỗ thiếu trong học vấn nhà ấy, chỉ điểm đến là dừng, vị kia suýt chuyển sang Nho gia làm thánh hiền.
+A Lương kể, từng có lão tổ một nhà bị ép quá, mắng Lễ Thánh mượn danh nội thánh làm việc bá đạo. Kết quả Lễ Thánh chẳng nói lời nào, kéo thẳng lão ra thiên ngoại, trò chuyện một trận thấu đáo. Nếu không phải Lễ Thánh giúp bù lại chỗ thiếu trong học vấn nhà ấy, chỉ điểm đến là dừng, vị kia suýt chuyển sang Nho gia làm thánh hiền.
 
 Một vị nữa là đệ tử đầu tiên của Đạo Tổ, đại chưởng giáo Bạch Ngọc Kinh. Còn một vị là Bồ Tát ở Phật quốc phương tây, đã thề không thành Phật.
 

@@ -56,7 +56,7 @@ Bởi vậy, dù hai người đã ở Thanh Minh thiên hạ nhiều năm, lão
 
 Đừng thấy Tôn đạo trưởng ngày thường nói năng xuề xòa. Lão từng có một lời bình rất văn vẻ. Trong làng văn chương, thơ là gia đình giàu sang bậc nhất. Từ tuy sa sút vẫn thuộc nhà có của. Đến khúc thì thành kẻ nghèo khó. May mà từ có Tô Tử, khí tượng quang minh chính đại, kỳ vĩ khoáng đạt, đủ sức đuổi theo Bạch Dã. Còn những người như Thất Lang, Nguyên Sủng chỉ xứng mài mực cho Bạch Tiên, cúi đầu dâng rượu cho hậu nhân đạo thống của Tô Tử[?].
 
-Lời đã nói ra, nước đổ khó hốt. Bảo lão quan chủ đích thân ra đón Liễu, Tào, lão thật có chút ngượng. Lão vốn tưởng hai bên sẽ già chết không qua lại, nào ngờ Bạch Dã vừa tới đạo quan, Tô Tử cũng đến làm khách, hai người kia liền theo tới như thể đòi nợ cũ.
+Lời đã nói ra, nước đổ khó hốt. Bảo lão quan chủ đích thân ra đón Liễu, Tào, lão thật có chút ngượng. Lão vốn tưởng hai bên sẽ già chết không qua lại, nào ngờ Bạch Dã vừa tới đạo quan, Tô Tử cũng đến làm khách, hai người kia liền theo tới tựa như đòi nợ cũ.
 
 Đổng Họa Phù liếc Yến mập mạp một cái. Yến Trác lập tức biết phải lấy công chuộc tội:
 
@@ -80,7 +80,7 @@ Nàng phải tự mình ra đón, hay lão quan chủ sẽ đích thân đi?
 
 Lão quan chủ trừng mắt:
 
-- Trạm Nhiên, còn đứng đó làm gì? Mau cùng ta ra đón hai bậc thánh thủ của từ đàn. Bỏ mặc thượng khách ngoài cổng là đạo đãi khách của đạo quan chúng ta sao? Ai dạy ngươi thế? Sư phụ ngươi ư? Bảo hắn dùng ngón trâm hoa tiểu khải sở trường chép Hoàng Đình Kinh một trăm lần, rồi tự mình mang tới cung Trừ Tuế[?]. Đạo quan chúng ta vô ý làm mất nghiên mực vuông[?] của người ta, không bày tỏ chút thành ý sao được.
+- Trạm Nhiên, còn đứng đó làm gì? Mau cùng ta ra đón hai bậc thánh thủ của từ đàn. Bỏ mặc thượng khách ngoài cổng là đạo đãi khách của đạo quan chúng ta sao? Ai dạy ngươi thế? Sư phụ ngươi ư? Bảo hắn dùng ngón trâm hoa tiểu khải sở trường chép Hoàng Đình Kinh một trăm lần, rồi tự mình mang tới Tuế Trừ cung. Đạo quan chúng ta vô ý làm mất nghiên mực vuông[?] của người ta, không bày tỏ chút thành ý sao được.
 
 Trạm Nhiên[?] lập tức nhận lời thay sư phụ. Dù sao người phải vất vả là sư phụ, chẳng liên quan mấy đến nàng.
 

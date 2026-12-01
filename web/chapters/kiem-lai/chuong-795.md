@@ -114,7 +114,7 @@ Khắp màn trời tựa như có đá lớn nện xuống hồ, từng vòng g�
 
 Chí Thánh tiên sư phụ trách vá lại màn trời, tránh để Lễ Thánh quá mức vất vả. Một số thuật pháp thần thông của đại tổ Thác Nguyệt sơn ở núi sông nhân gian cũng bị tiên sư lần lượt đánh tan.
 
-Một vỏ kiếm Thái Bạch bỗng hiện ra bên cạnh đứa nhỏ, chính là Phù Lục đưa về Tuệ Sơn từ Huyền Vu.
+Một vỏ kiếm Thái Bạch bỗng hiện ra bên cạnh đứa nhỏ, chính là do Phù Lục Vu Huyền đưa về Tuệ Sơn.
 
 Bạch Dã nhẹ nhàng cầm lấy, muốn nói lại thôi.
 

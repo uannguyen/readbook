@@ -120,7 +120,7 @@ Thôi Đông Sơn quay đầu cười:
 
 - Thuần Thanh cô nương biết đánh cờ không? Cờ vây, cờ tướng đều được.
 
-- Biết thì biết, nhưng chẳng hứng thú. Ta cũng đánh không hay. Khương Thái Công thường kéo Hứa Bạch chơi cờ. Úy tiên sinh không tiện nhúng tay, cứ đứng cạnh Hứa Bạch, mong hắn thắng, rồi quay sang hỏi ta nước này của Hứa Bạch ổn không, nước kia hay không. Ta làm sao biết? Phiền chết đi được. Về sau cứ thấy Úy tiên sinh quay đầu, ta liền gật lấy gật để: đúng, đúng, tuyệt diệu! Tưởng ông ấy thấy ta qua loa sẽ thôi, ai ngờ vẫn chẳng có tác dụng.
+- Biết thì biết, nhưng chẳng hứng thú. Ta cũng đánh không hay. Khương Thái Công thường kéo Hứa Bạch chơi cờ. Úy tiên sinh không tiện nhúng tay, cứ đứng cạnh Hứa Bạch, mong hắn thắng, rồi quay sang hỏi ta nước này của Hứa Bạch ổn không, nước kia hay không. Ta làm sao biết? Phiền chết đi được. Về sau cứ thấy Úy tiên sinh quay đầu, ta liền gật lấy gật để: đúng, đúng, tuyệt diệu! Tưởng lão thấy ta qua loa sẽ thôi, ai ngờ vẫn chẳng có tác dụng.
 
 Thôi Đông Sơn cảm thán:
 
@@ -260,7 +260,7 @@ Phỉ Nhiên tái mặt. Trong lòng hắn, người hắn kính ngưỡng nhấ
 
 Chu Mật vẫn mỉm cười, nói hộ tiếng lòng hắn:
 
-- Trời đất có trật tự, nhân gian có luật lệ, chúng sinh có chỗ lập mệnh. Vạn vật tự đi con đường của mình, bình an vô sự, hòa hợp với nhau. Việc Lễ Thánh làm quả thật đáng kính. Ta năm xưa cũng giống ngươi, kính phục ông ấy nhất.
+- Trời đất có trật tự, nhân gian có luật lệ, chúng sinh có chỗ lập mệnh. Vạn vật tự đi con đường của mình, bình an vô sự, hòa hợp với nhau. Việc Lễ Thánh làm quả thật đáng kính. Ta năm xưa cũng giống ngươi, kính phục ngài nhất.
 
 Bị nhìn thấu, Phỉ Nhiên chẳng che giấu nữa:
 

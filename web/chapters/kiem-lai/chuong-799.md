@@ -144,7 +144,7 @@ Lão chân nhân cười nói:
 
 Trúc Tuyền đặt một tay lên chuôi đao, ngẩng cao đầu nhìn về phía nam, cười nhạo:
 
-- Đánh rắm! Lão nương ta, Nghệ Thải và Bồ Phản, nữ tử Bắc Câu Lô Châu chúng ta, bất kể có phải kiếm tu hay không, là người hay quỷ, bản thân đã là phong cảnh!
+- Đánh rắm! Lão nương ta, Ly Thải và Bồ Phản, nữ tử Bắc Câu Lô Châu chúng ta, bất kể có phải kiếm tu hay không, là người hay quỷ, bản thân đã là phong cảnh!
 
 Một nhóm lớn tu sĩ đóng trên mấy ngọn núi của dãy Nam Nhạc. Phần lớn luyện khí sĩ cảnh giới thấp ở trên tổ sơn Nam Nhạc, từ chân núi kéo dài đến sườn núi. Linh khí trời đất nồng đậm đến mức ngưng tụ thành hơi nước mênh mông, khiến một số luyện khí sĩ hạ ngũ cảnh giống như say rượu.
 
@@ -224,7 +224,7 @@ Lão tổ Đào gia cười ha ha:
 
 Hứa Bân Tiên cười nói:
 
-- Hình như bọn họ cho quân đội Đại Ly một chiếc độ thuyền thuyền rồng, cũng coi như xuất lực? Giả nhân giả nghĩa, làm ăn lâu dài thì phải biết thu mua lòng người, thủ đoạn cũng khá đấy. Nhờ ánh sáng của Ngụy đại sơn quân Phi Vân sơn, lại dựa vào bến đò Ngưu Giác sơn mà ôm đùi tiên gia Bắc Câu Lô Châu như Phi Ma tông, phố Xuân Lộ. Hôm nay Lạc Phách sơn đã thành địa chủ lớn nhất địa giới Ly Châu cũ, số núi phụ thuộc còn vượt cả Long Tuyền kiếm tông.
+- Hình như bọn họ cho quân đội Đại Ly một chiếc độ thuyền rồng, cũng coi như xuất lực? Giả nhân giả nghĩa, làm ăn lâu dài thì phải biết thu mua lòng người, thủ đoạn cũng khá đấy. Nhờ ánh sáng của Ngụy đại sơn quân Phi Vân sơn, lại dựa vào bến đò Ngưu Giác sơn mà ôm đùi tiên gia Bắc Câu Lô Châu như Phi Ma tông, phố Xuân Lộ. Hôm nay Lạc Phách sơn đã thành địa chủ lớn nhất địa giới Ly Châu cũ, số núi phụ thuộc còn vượt cả Long Tuyền kiếm tông.
 
 Bàn Sơn lão viên của Chính Dương sơn mặc áo trắng, thân hình khôi ngô, hai tay ôm ngực, cười khẩy:
 
@@ -252,7 +252,7 @@ Lão viên cười lớn, đan hai bàn tay vào nhau, nhẹ nhàng xoa:
 
 Có một vị kiếm tiên phong lưu, không biết là Ngọc Phác cảnh hay Tiên Nhân cảnh, dung mạo trung niên cực kỳ anh tuấn. Người này đột nhiên xuất hiện, tự xưng là sơn trạch dã tu đến từ Bắc Câu Lô Châu. Hắn từng xuất kiếm ở chiến trường Lão Long thành, kiếm thuật cao tuyệt khiến người ta than thở, chiến công cực lớn, giết yêu như chém dưa thái rau, đặc biệt thích nhắm vào kiếm tu Địa tiên của Man Hoang thiên hạ.
 
-Thôi Sàm[?] ở Bái Kiếm đài sau khi đi qua Phi Thăng đài đã phá bình cảnh Kim Đan, trở thành kiếm tu Nguyên Anh. Hắn tạm tuyên bố với bên ngoài là khách khanh núi Thái tử của Phi Vân sơn, đến vùng duyên hải thuộc Đông Nhạc phụ trách một chiến trường, xuất kiếm cực nhanh, giết rất nhiều yêu tộc. Vân Lâm Khương thị muốn mời hắn làm cung phụng gia tộc, nhưng hắn dùng tên giả từ chối.
+Thôi Ngôi ở Bái Kiếm đài sau khi đi qua Phi Thăng đài đã phá bình cảnh Kim Đan, trở thành kiếm tu Nguyên Anh. Hắn tạm tuyên bố với bên ngoài là khách khanh núi Thái tử của Phi Vân sơn, đến vùng duyên hải thuộc Đông Nhạc phụ trách một chiến trường, xuất kiếm cực nhanh, giết rất nhiều yêu tộc. Vân Lâm Khương thị muốn mời hắn làm cung phụng gia tộc, nhưng hắn dùng tên giả từ chối.
 
 Võ phu đỉnh phong Viễn Du cảnh Chủng Thu lấy thân phận võ phu Bắc Câu Lô Châu, ở địa giới Tây Nhạc Bảo Bình châu đã mấy năm, trở thành thượng khách của lão tổ miếu Phong Tuyết.
 
@@ -260,7 +260,7 @@ Cũng ở chiến trường Lão Long thành, nghe nói có một nữ kiếm tu
 
 Những người này nếu không phải sơn trạch dã tu thì cũng đến từ Bắc Câu Lô Châu, thoạt nhìn quả thật chẳng có quan hệ gì với Lạc Phách sơn.
 
-Một nữ võ phu tên Trịnh Tiễn[?] cũng vừa đến núi phụ thuộc Nam Nhạc, tìm tiền bối Lý Nhị từng giúp nàng luyện quyền.
+Một nữ võ phu tên Trịnh Tiền cũng vừa đến núi phụ thuộc Nam Nhạc, tìm tiền bối Lý Nhị từng giúp nàng luyện quyền.
 
 Thật ra nàng ở rất gần mấy người đương gia Thanh Phong thành và Chính Dương sơn.
 

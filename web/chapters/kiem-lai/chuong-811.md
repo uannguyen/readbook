@@ -156,7 +156,7 @@ Nếu lúc ở Kiếm Khí Trường Thành, Lục Đài hiện thân với thâ
 
 Hắn theo thói quen dán một tấm Khư Uế phù bên cửa sổ rồi bắt đầu đi cọc. Hắn cần mau chóng thích ứng với đại đạo áp thắng của vùng trời đất này.
 
-Đó là di chứng sau khi hắn hợp đạo với Kiếm Khí Trường Thành. Ở Man Hoang thiên hạ bị áp thắng, về Hạo Nhiên thiên hạ cũng vậy. Với võ phu thuần túy, đây là chuyện tốt bằng trời. Chẳng cần đấu quyền, ngay cả mỗi hơi thở cũng là luyện quyền. Nhưng với người tu đạo, tình cảnh khó xử hơn. Nếu thiếu nền tảng võ phu, chỉ dựa vào thân phận kiếm tu, lúc này có khi hắn đã bị ép nằm sấp trên đất.
+Đó là di chứng sau khi hắn hợp đạo với Kiếm Khí Trường Thành. Ở Man Hoang thiên hạ bị áp thắng, về Hạo Nhiên thiên hạ cũng vậy. Với võ phu thuần túy, đây là chuyện tốt bằng trời. Chẳng cần đấu quyền, ngay cả mỗi hơi thở cũng là luyện quyền. Nhưng với tu sĩ, tình cảnh khó xử hơn. Nếu thiếu nền tảng võ phu, chỉ dựa vào thân phận kiếm tu, lúc này có khi hắn đã bị ép nằm sấp trên đất.
 
 Một khi quen với đại đạo của Hạo Nhiên thiên hạ, sức áp thắng sẽ giảm dần. Dẫu vậy, lúc liều mạng với người khác vẫn có thể nảy sinh bất ngờ. Nói ngắn gọn, Trần Bình An bây giờ giống nửa tu sĩ Yêu tộc bị đặt vào tiểu thiên địa của thánh nhân Hạo Nhiên.
 

@@ -84,7 +84,7 @@ Người khác lên thành chẳng khác gì lên một ngôi mộ. Trong mộ c
 
 Lưu Bạch tựa như vừa đi đến chỗ núi cùng nước tận, chợt thấy trước mắt mở ra một vùng non xanh nước biếc.
 
-Chỉ có một cảnh chướng mắt. Long Quân tiền bối cố ý mở cấm chế, thế là bộ pháp bào đỏ tươi xuất hiện như thể đã hẹn trước. Người nọ cầm đao trong tay, vừa thong thả bước vừa gõ nhẹ sống đao lên vai, cuối cùng dừng ở mép vách đá bên kia.
+Chỉ có một cảnh chướng mắt. Long Quân tiền bối cố ý mở cấm chế, thế là bộ pháp bào đỏ tươi xuất hiện tựa như đã hẹn trước. Người nọ cầm đao trong tay, vừa thong thả bước vừa gõ nhẹ sống đao lên vai, cuối cùng dừng ở mép vách đá bên kia.
 
 Hắn vác đao trên vai, đứng đối diện với nàng.
 

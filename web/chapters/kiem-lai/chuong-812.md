@@ -72,7 +72,7 @@ Trần Bình An dẫn bọn trẻ đến khu nhà ở lối vào chợ Khu Sơn 
 
 Điều lạ là Ngọc Khuê Tông không nắm Khu Sơn Độ. Theo 《Bổ Chí》, tiên môn đứng đầu Đại Doanh vốn là tông môn phiên thuộc Ngọc Khuê Tông. Dù xét tình nghĩa hay lợi ích, Ngọc Khuê Tông đều có danh phận để giúp vương triều thu xếp núi sông phía nam sau chiến tranh. Đại Doanh lại là một nơi quan trọng, Du Châu càng là chỗ binh gia tranh giành. Kỳ lạ hơn, những tiên sư điều hành thuyền bè ở đây nói nhã ngôn Đồng Diệp Châu, nhưng lẫn khẩu âm Ngai Ngai Châu.
 
-Một tòa bến đò ở cửa ngõ phía nam có thể nối các tuyến vượt châu, lại thông đường đến Ngọc Khuê Tông. Dẫu Đại Doanh suy sụp sau chiến tranh, nắm lấy Khu Sơn Độ vẫn là nắm lấy đầu mối lui tới của cả vùng. Bởi vậy, sự vắng mặt của Ngọc Khuê Tông khiến hắn càng để tâm đến người đang thực sự làm chủ nơi này.
+Một tòa bến đò ở cửa ngõ phía nam có thể nối các tuyến vượt châu, lại thông đường đến Ngọc Khuê Tông. Dẫu Đại Doanh suy sụp sau chiến tranh, nắm lấy Khu Sơn Độ vẫn là nắm lấy đầu mối lui tới của cả vùng. Bởi vậy, sự vắng mặt của Ngọc Khuê Tông khiến hắn càng để tâm đến người đang thật sự làm chủ nơi này.
 
 Trần Bình An dẫn cả một bầy trẻ con, đương nhiên dễ gây chú ý. Chín đứa nhìn qua đều có tư chất tu đạo, khiến người khác vừa hâm mộ vừa kiêng dè. Song chẳng ai dám nghĩ cả chín đều đã dưỡng ra phi kiếm bản mệnh, đều là phôi kiếm tiên, lại xuất thân Kiếm Khí Trường Thành.
 
@@ -80,7 +80,7 @@ Trần Bình An dẫn cả một bầy trẻ con, đương nhiên dễ gây chú
 
 Hắn lấy một đồng tiền cốc vũ, nhận lại mấy đồng tiền tiểu thử, mua mười tấm ngọc bài thông quan lên thuyền. Giá vé nay tăng hẳn, vì tiền thần tiên đã lên giá quá nhiều so với trước. Tiên sư còn đủ tiền ngồi thuyền đi xa lúc này hẳn đều là người có của.
 
-Khoản lộ phí ấy, với luyện khí sĩ có mắt nhìn đồ, vẫn có dịp kiếm lại trên đường. Kiếm nhiều hay ít phải xem cơ duyên. Thời thịnh, đồ cổ quý; thời loạn, vàng bạc mới đáng giá. Cổ vật từng trị giá ngàn vàng giờ bán rẻ như rau, thế mà vẫn ít người hỏi. Khi loạn thế chuyển sang thái bình chính là lúc dã tu sơn trạch dễ nhặt được của hời nhất. Bởi thế người tu đạo coi trọng phương thốn vật, còn vật gang tấc thì quá xa xỉ, chỉ dám mơ.
+Khoản lộ phí ấy, với luyện khí sĩ có mắt nhìn đồ, vẫn có dịp kiếm lại trên đường. Kiếm nhiều hay ít phải xem cơ duyên. Thời thịnh, đồ cổ quý; thời loạn, vàng bạc mới đáng giá. Cổ vật từng trị giá ngàn vàng giờ bán rẻ như rau, thế mà vẫn ít người hỏi. Khi loạn thế chuyển sang thái bình chính là lúc dã tu sơn trạch dễ nhặt được của hời nhất. Bởi thế tu sĩ coi trọng phương thốn vật, còn vật gang tấc thì quá xa xỉ, chỉ dám mơ.
 
 Luyện khí sĩ lúc này xuống núi, đại thể vì hai việc: tìm cơ duyên hoặc kiếm tiền. So với du khách bến đò mấy năm trước, họ hoặc có tu vi cao hơn, hoặc có chỗ dựa lớn hơn, làm việc cũng cẩn thận hơn. Chợ đông người mà ai nấy cố giữ khoảng cách, trong cửa hàng chật kín vẫn đề phòng nhau. Một người dẫn theo cả bầy trẻ như Trần Bình An thì càng ít ai muốn dây vào.
 
@@ -144,7 +144,7 @@ Trần Bình An thuận miệng hỏi chuyện chiến trường Kim Giáp Châu
 
 Cao Vân Thụ là dã tu, chẳng có mạng tin tức của tông môn để dựa vào. Chuyện chiến trường Kim Giáp Châu hắn còn biết được phần nào nhờ tận mắt thấy hoặc nghe người qua đường kể lại; chuyện hai nữ võ phu thì mơ hồ hơn nhiều. Dù vậy, nghe tên một người trẻ đến mức ấy mà đã có thể đứng ngang hàng những võ phu nổi danh, hắn vẫn không giấu nổi kinh ngạc.
 
-Trần Bình An thầm nhẩm mốc thời gian, nhớ đến chuyện Hoàn Nhan Lão Cảnh và giáp trướng Man Hoang khắc chữ trên đầu thành [?], rồi nhớ Thạch Tại Khê, Úc Thỉ Phu [?] của cuộc chiến năm ấy. Nữ võ phu trẻ hơn Tào Từ kia có lẽ là một đệ tử đích truyền của Võ Thần Bùi Bôi [?]. Hắn nghe xong, cười nói mình quả thật không phải Từ Quân, còn vỗ chuôi hiệp đao Trảm Khám để tỏ mình là võ phu thuần túy.
+Trần Bình An thầm nhẩm mốc thời gian, nhớ đến chuyện Hoàn Nhan Lão Cảnh và giáp trướng Man Hoang khắc chữ trên đầu thành [?], rồi nhớ Thạch Tại Khê, Úc Dận Phu của cuộc chiến năm ấy. Nữ võ phu trẻ hơn Tào Từ kia có lẽ là một đệ tử đích truyền của Võ Thần Bùi Bôi [?]. Hắn nghe xong, cười nói mình quả thật không phải Từ Quân, còn vỗ chuôi hiệp đao Trảm Khám để tỏ mình là võ phu thuần túy.
 
 Cao Vân Thụ đánh bạo hỏi vì sao Hoàng quản sự lại đặc biệt cho người tặng hộp gỗ. Hắn lập tức giải thích mình vô tình trông thấy, chỉ vì người đeo đao này từ khi lên thuyền đã khiến hắn chú ý. Trần Bình An thầm nghĩ: mắt tinh thật, lần theo chút dấu vết mà đến “ăn vạ” với ta. Hắn chẳng buồn giải thích, chỉ ôm quyền:
 
@@ -294,7 +294,7 @@ Trong phạm vi trăm dặm Khu Sơn Độ, đất bằng trải rộng, chỉ m
 
 Một người trẻ đẹp, mới khoảng hai trăm tuổi, chính là đại kiếm tiên Kim Giáp Châu mang biệt hiệu Từ Quân. Tên thật của hắn là Từ Sường [?]. Không rõ vì sao hắn thành khách khanh Lưu thị Ngai Ngai Châu. Chuyến ngự kiếm tới cực nam Đồng Diệp Châu là để trông nom “chậu tụ bảo” mới của Lưu đại tài thần. Thuyền Thải Y chẳng hạn, Ô Tôn Lan mua chịu từ Lưu thị bằng khoản tiền cốc vũ lớn. Lưu thị giao cả con thuyền vượt châu sẵn có, lại cho giá phải chăng và phần lợi nhuận suốt năm trăm năm sau [?], khiến Ô Tôn Lan cũng bất ngờ.
 
-Đối với Đồng Diệp Châu, vị đại kiếm tiên từng tung trăm nghìn kiếm trên chiến trường Kim Giáp Châu [?] quả là một mãnh long quá giang. Điều khiến tu sĩ đỉnh núi thấy phức tạp hơn là hắn thuộc lớp người như thể được thời thế sinh ra.
+Đối với Đồng Diệp Châu, vị đại kiếm tiên từng tung trăm nghìn kiếm trên chiến trường Kim Giáp Châu [?] quả là một mãnh long quá giang. Điều khiến tu sĩ đỉnh núi thấy phức tạp hơn là hắn thuộc lớp người tựa như được thời thế sinh ra.
 
 Người chơi cờ còn lại là Vương Ngao [?], tu sĩ Ngọc Phác cảnh bản xứ Đồng Diệp Châu. Hắn từng là học trò của Đào Nham, tự xưng môn sinh Đào Nhai, biệt hiệu “gieo trồng lâm tẩu” [?]. Không phải kiếm tu nhưng trẻ tuổi thích cầm kiếm du lịch, lại thích quyền thuật. Dáng vẻ nho nhã mà trên núi gọi hắn là giám trảm quan. Hắn tu đạo khá muộn; trước đó làm quan văn thanh lưu ba mươi năm. Những kẻ ác hắn tự tay cầm kiếm giết, từ ác bộc đến đạo tặc lục lâm, đã hơn mười người. Từ quan ở ẩn, hắn thành dã tu sơn trạch, cuối cùng làm cung phụng Ngọc Khuê Tông, có ghế trong tổ sư đường. Trước đó, trong các tu sĩ thượng ngũ cảnh, hắn là người mắng Khương Thượng Chân nhiều nhất. Chuyến xuống Du Châu này, nói đùa cũng là thay Ngọc Khuê Tông mắng người [?].
 

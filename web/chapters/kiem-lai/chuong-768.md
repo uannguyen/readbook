@@ -228,7 +228,7 @@ Hai chân Liễu Tuế Dư vừa chạm đất, nàng nhẹ nhàng thở ra mộ
 
 Lưu U Châu tưởng trận hỏi quyền hôm nay như vậy là cả đôi bên đã tận hứng. Nào ngờ nữ tử trẻ tuổi kia lại đứng lên, nhổ một ngụm máu bầm xuống đất, tiếp tục bày quyền giá. Nhìn bộ dạng nàng, tựa hồ chẳng hề hay biết mình đã bị thương.
 
-Chẳng hiểu sao hắn nhớ đến trận Úc Thỉ Phu hỏi quyền Tào Từ năm xưa ở di chỉ chiến trường cổ tại Kim Giáp châu. Quang cảnh khi ấy đại khái giống bây giờ, mà dường như vẫn khác đôi chút. Lưu U Châu chẳng phải võ phu, nói chẳng rõ khác ở đâu. Có lẽ vì Úc Thỉ Phu biết mình chẳng địch nổi Tào Từ?
+Chẳng hiểu sao hắn nhớ đến trận Úc Dận Phu hỏi quyền Tào Từ năm xưa ở di chỉ chiến trường cổ tại Kim Giáp châu. Quang cảnh khi ấy đại khái giống bây giờ, mà dường như vẫn khác đôi chút. Lưu U Châu chẳng phải võ phu, nói chẳng rõ khác ở đâu. Có lẽ vì Úc Dận Phu biết mình chẳng địch nổi Tào Từ?
 
 Nữ tử kỳ quái ấy có lẽ vẫn chẳng thấy mình kém Liễu di. Nhưng nàng càng như thế, với tính tình của một kẻ si quyền như Liễu di, quyền sau chỉ càng nặng hơn.
 
@@ -490,7 +490,7 @@ Hẳn sau này, trên đường đi xa, Cử Hình và Triêu Mộ mới hiểu 
 
 Trên bậc thềm ngoài miếu, Bái A Hương càng nhìn Bùi Tiền càng thấy nàng khác trước. Con đường võ đạo chú trọng làm bao nhiêu, thu bấy nhiêu. Thiên tài càng trẻ càng dễ vì rèn thể phách mà để lại mối họa lớn, tới ngày muốn bước lên đỉnh võ đạo mới thấy.
 
-Tông sư võ học hỏi quyền lẫn nhau, có thể phách cứng như thép là chuyện vừa lợi vừa hại. Lợi ở chỗ tăng quyền ý, hoàn thiện quyền pháp. Chỉ sợ sau mỗi trận, gân cốt chưa thực sự lành hẳn, để lại những mầm bệnh nhỏ khó thấy. Cảnh giới càng cao, hậu họa càng lớn.
+Tông sư võ học hỏi quyền lẫn nhau, có thể phách cứng như thép là chuyện vừa lợi vừa hại. Lợi ở chỗ tăng quyền ý, hoàn thiện quyền pháp. Chỉ sợ sau mỗi trận, gân cốt chưa thật sự lành hẳn, để lại những mầm bệnh nhỏ khó thấy. Cảnh giới càng cao, hậu họa càng lớn.
 
 Như tầng đầu của Chỉ cảnh gọi là Khí Thịnh. Trong tiểu thiên địa của thân người, một khi gân cốt, kinh mạch có quá nhiều chỗ tựa núi sông tan vỡ, khí còn thịnh thế nào được?
 
@@ -622,7 +622,7 @@ Bùi Tiền lắc đầu.
 
 Chuyện gì có thể nói, chuyện gì chẳng nên nói, Bùi Tiền biết rất rõ. Việc chẳng nói được thì cứ ngậm miệng. Đó cũng là một cách chân thành với người ta.
 
-Năm ấy ở Kiếm Khí Trường Thành, trong một trận võ phu hỏi quyền, Úc Thỉ Phu từng cắt ngang quyền ý Thần Nhân Lôi Cổ Thức của sư phụ.
+Năm ấy ở Kiếm Khí Trường Thành, trong một trận võ phu hỏi quyền, Úc Dận Phu từng cắt ngang quyền ý Thần Nhân Lôi Cổ Thức của sư phụ.
 
 Hôm nay ở ngoài miếu Lôi Công phủ Mã Hồ, Thần Nhân Lôi Cổ Thức của Bùi Tiền cũng bị Liễu Tuế Dư đánh gãy, chỉ ra được mười bảy quyền.
 

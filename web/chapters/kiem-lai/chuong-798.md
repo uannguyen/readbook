@@ -220,7 +220,7 @@ Sau đó Phỉ Nhiên đứng ở mũi thuyền, đám người kia đứng trê
 
 Chu Mật đều nghe thấy.
 
-Chân thân Chu Mật vẫn ngồi trên thuyền, nhận chén trà từ tay Ký Nguyệt, cười nói:
+Chân thân Chu Mật vẫn ngồi trên thuyền, nhận chén trà từ tay Xa Nguyệt, cười nói:
 
 - Nấu trà mà chỉ là dùng nước pha trà thôi sao[?].
 
@@ -294,7 +294,7 @@ Thôi Đông Sơn lập tức quay đầu, giơ ngón cái với nàng:
 
 - Đại sư tỷ thật tinh mắt, có kiến giải!
 
-Hạt gạo Chu Mễ cuối cùng đã có đất dụng võ, ôm đòn gánh vàng và trượng trúc xanh, nhanh chóng vỗ tay không thành tiếng.
+Chu Mễ Lạp cuối cùng đã có đất dụng võ, ôm đòn gánh vàng và trượng trúc xanh, nhanh chóng vỗ tay không thành tiếng.
 
 Cái gọi là bình cảnh là vì lãnh thổ phúc địa lớn nhỏ có định số. Ngẫu Hoa phúc địa của Quan Đạo quan năm đó lại thuộc loại địa bàn nhỏ trong bảy mươi hai phúc địa.
 
@@ -348,7 +348,7 @@ Bùi Tiền suy nghĩ một lát, lẩm bẩm:
 
 - Cái gì với cái gì vậy.
 
-Chu Mễ nhẹ nhàng lắc đầu nhỏ, xem như chào hỏi Bùi Tiền. Nàng đưa tay đè đầu nó, nhẹ giọng nói:
+Chu Mễ Lạp nhẹ nhàng lắc đầu nhỏ, xem như chào hỏi Bùi Tiền. Nàng đưa tay đè đầu nó, nhẹ giọng nói:
 
 - Đừng nghe lão đầu bếp nói hươu nói vượn, không có chuyện gì đâu. Một mạch trúc lâu chúng ta, ai cũng chân thành với nhau.
 
@@ -544,7 +544,7 @@ Huynh đệ tốt Trần Trọc Lưu cái gì cũng tốt. Tiền không nhiều
 
 Nghe đi, rõ ràng là một thư sinh nghèo túng chưa chết lòng với công danh khoa cử, Trần Linh Quân hắn có thể không giúp sao?
 
-Chu Liễm nhất thời nảy ý, chỉ để Ngụy Sơn Quân một mình ở lại màn trời, còn mình cùng Phái Tương đến Hồ quốc. Lão cũng gọi Trần Noãn Thụ và hạt gạo Châu Mễ theo.
+Chu Liễm nhất thời nảy ý, chỉ để Ngụy Sơn Quân một mình ở lại màn trời, còn mình cùng Phái Tương đến Hồ quốc. Lão cũng gọi Trần Noãn Thụ và hạt gạo Chu Mễ Lạp theo.
 
 Phái Tương thi triển thủ thuật che mắt cho đoàn người, rơi xuống một vườn hoa riêng của nàng tên Việt Nữ Hàm.
 
@@ -552,7 +552,7 @@ Phái Tương thi triển thủ thuật che mắt cho đoàn người, rơi xu�
 
 Trong đình ngắm cảnh trải một chiếc chiếu ngà voi trắng. Phái Tương mặc cẩm bào ôm người, bên ngoài khoác áo tơ trúc, lúc này đang quỳ ngồi trên chiếu.
 
-Chu Mễ học theo, chỉ cảm thấy không tự nhiên, vẫn nên học lão đầu bếp ngồi xếp bằng thì hơn.
+Chu Mễ Lạp học theo, chỉ cảm thấy không tự nhiên, vẫn nên học lão đầu bếp ngồi xếp bằng thì hơn.
 
 Được chủ nhân Phái Tương đồng ý, Trần Noãn Thụ pha trà bên cạnh, dụng cụ đều đầy đủ. Nước sôi trên bếp, ánh lửa đỏ, hương thơm phảng phất trên tay áo và váy hồng nhỏ.
 
@@ -560,7 +560,7 @@ Chu Mễ Lạp liếc nhìn lão đầu bếp, một tay cầm chén, một tay 
 
 - Ngon.
 
-Đại khái cảm thấy nói ít quá không thể hiện được học vấn của mình, Chu Mễ vội nhấn giọng bổ sung:
+Đại khái cảm thấy nói ít quá không thể hiện được học vấn của mình, Chu Mễ Lạp vội nhấn giọng bổ sung:
 
 - Ngon cực!
 
@@ -604,7 +604,7 @@ Chu Liễm gật đầu cười:
 
 Sắc mặt Phái Tương trắng bệch, hơi thở không đều, bàn tay nhẹ nhàng đặt lên bàn.
 
-Chu Mễ vừa định mở miệng, nháy mắt ra hiệu với lão đầu bếp, đã thấy tỷ tỷ Noãn Thụ khẽ lắc đầu. Tiểu Mễ Lạp vội ngậm miệng, tiếp tục cúi đầu uống trà. Hiểu rồi, lão đầu bếp đang bàn chuyện lớn với Phái Tương tỷ tỷ.
+Chu Mễ Lạp vừa định mở miệng, nháy mắt ra hiệu với lão đầu bếp, đã thấy tỷ tỷ Noãn Thụ khẽ lắc đầu. Tiểu Mễ Lạp vội ngậm miệng, tiếp tục cúi đầu uống trà. Hiểu rồi, lão đầu bếp đang bàn chuyện lớn với Phái Tương tỷ tỷ.
 
 Trần Noãn Thụ đưa Phái Tương một chén trà.
 
@@ -806,7 +806,7 @@ Trịnh Hoãn, một trong những hóa thân của Lục Trầm, mỉm cười 
 
 Du Chân Ý càng cúi thấp người, nhẹ giọng đáp: “Không dám.”
 
-Lục Trầm cười nói: “Chắp tay là được rồi. Đạo môn truyền xuống lễ này, đâu phải pháp môn bắt người tu đạo đời sau mềm đầu gối. Du Chân Ý à Du Chân Ý, cảnh giới của ngươi càng cao thì càng sợ chết. Khó trách lão quan chủ không vừa mắt ngươi, ngươi mới tới Nguyên Anh cảnh đã bảo ngươi cút đi, nhường chỗ cho người bên cạnh. Không sao, lão quan chủ không coi trọng ngươi, ta lại thấy ngươi là một khối liệu tốt. Sau này ta tặng ngươi một cơ duyên, không lớn không nhỏ, vừa vặn ngươi có thể tiếp nhận.”
+Lục Trầm cười nói: “Chắp tay là được rồi. Đạo môn truyền xuống lễ này, đâu phải pháp môn bắt tu sĩ đời sau mềm đầu gối. Du Chân Ý à Du Chân Ý, cảnh giới của ngươi càng cao thì càng sợ chết. Khó trách lão quan chủ không vừa mắt ngươi, ngươi mới tới Nguyên Anh cảnh đã bảo ngươi cút đi, nhường chỗ cho người bên cạnh. Không sao, lão quan chủ không coi trọng ngươi, ta lại thấy ngươi là một khối liệu tốt. Sau này ta tặng ngươi một cơ duyên, không lớn không nhỏ, vừa vặn ngươi có thể tiếp nhận.”
 
 Du Chân Ý im lặng, cố giữ lòng phẳng lặng như nước. Pháp thuật hắn vận dụng rất đơn giản: chỉ nhớ đối phương là Lục Trầm, còn tất cả những lời kia đều mau chóng quên đi.
 

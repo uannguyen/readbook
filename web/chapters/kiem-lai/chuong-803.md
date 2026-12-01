@@ -12,7 +12,7 @@ Chu Mật cũng quan sát bốn phía, dò xét những dấu vết đại đạ
 
 Chu Mật lấy làm lạ vì Tề Tĩnh Xuân chẳng che giấu chút nào. Dù sao cũng đang rảnh, hắn thuận miệng nói toạc ra:
 
-- Con đường Trần Bình An từng đi qua Đồng Diệp Châu chính là ngọn đèn dẫn lối mà sư huynh Thôi Sàm chọn cho ngươi? Vậy nên ngươi chẳng sợ thủ đoạn điều khiển dòng sông thời gian mà ta từng dùng đối phó vị cảnh giới mười bốn ở Phù Diêu Châu [?]. Nói cách khác, hôm nay trong lòng ngươi chỉ còn vài ý niệm, mà ý niệm lớn nhất là tiểu sư đệ Trần Bình An? Xem ra hắn không khiến hai vị sư huynh thất vọng. Trên đường du lịch, dù cố ý hay vô tình, hắn vẫn luôn mang một tâm niệm, như thể đang cùng ai đó đi ngắm núi sông. Có lẽ chính hắn cũng chẳng biết bộ sách đầu tiên mình viết là một thiên du ký sơn thủy. Hay cho một cuốn sách viết ra trong vô thức, vừa khéo hô ứng với chuyến đi Đồng Diệp Châu hôm nay của ngươi.
+- Con đường Trần Bình An từng đi qua Đồng Diệp Châu chính là ngọn đèn dẫn lối mà sư huynh Thôi Sàm chọn cho ngươi? Vậy nên ngươi chẳng sợ thủ đoạn điều khiển dòng sông thời gian mà ta từng dùng đối phó vị cảnh giới mười bốn ở Phù Diêu Châu [?]. Nói cách khác, hôm nay trong lòng ngươi chỉ còn vài ý niệm, mà ý niệm lớn nhất là tiểu sư đệ Trần Bình An? Xem ra hắn không khiến hai vị sư huynh thất vọng. Trên đường du lịch, dù cố ý hay vô tình, hắn vẫn luôn mang một tâm niệm, tựa như đang cùng ai đó đi ngắm núi sông. Có lẽ chính hắn cũng chẳng biết bộ sách đầu tiên mình viết là một thiên du ký sơn thủy. Hay cho một cuốn sách viết ra trong vô thức, vừa khéo hô ứng với chuyến đi Đồng Diệp Châu hôm nay của ngươi.
 
 Tề Tĩnh Xuân dường như chẳng nghe thấy, vẫn mải nhìn những bức họa thời gian.
 
@@ -20,7 +20,7 @@ Chu Mật không cho rằng đây là thủ bút của Tề Tĩnh Xuân. Quá n�
 
 Đường lui ấy tựa hai cành cây một đứa trẻ vô tình đặt lại trên mặt đất rồi đi xa. Lại tựa những viên đá ai đó vừa đi vừa thả xuống vũng bùn giữa con ngõ hẹp.
 
-Tề Tĩnh Xuân hôm nay rất khác thường. Hắn không còn thân thể, cũng chẳng có hồn phách thực sự. Tuy chẳng có vật gì hữu hình để nương tựa, hắn vẫn có tu vi cảnh giới thứ mười bốn. Nhưng hắn không thể phân tâm sang ý niệm khác, bằng không sẽ tự phá cảnh giới huyền diệu ấy. Hắn đã tự vẽ một vòng lao tù, chỉ giữ lại vài tín niệm làm chỗ đứng chân, chém bỏ mọi ý nghĩ còn lại. Suốt những năm qua, hắn giam mình trong một đoạn dòng sông thời gian. Trên đời, người có thể hiểu thấu thủ đoạn này đếm chưa hết một bàn tay: các vị tổ sư ba giáo, Thôi Sàm và Chu Mật. Những tu sĩ cảnh giới mười bốn khác dù tu vi đủ cao, sự hiểu biết về dòng sông thời gian cũng chưa chắc bằng họ.
+Tề Tĩnh Xuân hôm nay rất khác thường. Hắn không còn thân thể, cũng chẳng có hồn phách thật sự. Tuy chẳng có vật gì hữu hình để nương tựa, hắn vẫn có tu vi cảnh giới thứ mười bốn. Nhưng hắn không thể phân tâm sang ý niệm khác, bằng không sẽ tự phá cảnh giới huyền diệu ấy. Hắn đã tự vẽ một vòng lao tù, chỉ giữ lại vài tín niệm làm chỗ đứng chân, chém bỏ mọi ý nghĩ còn lại. Suốt những năm qua, hắn giam mình trong một đoạn dòng sông thời gian. Trên đời, người có thể hiểu thấu thủ đoạn này đếm chưa hết một bàn tay: các vị tổ sư ba giáo, Thôi Sàm và Chu Mật. Những tu sĩ cảnh giới mười bốn khác dù tu vi đủ cao, sự hiểu biết về dòng sông thời gian cũng chưa chắc bằng họ.
 
 Vì vậy, Tề Tĩnh Xuân rất dễ hỏi một đằng đáp một nẻo, chỉ nói những điều xuất phát từ mấy tín niệm còn sót lại. Mỗi ý niệm mới nổi lên đều làm hao tổn đạo hạnh của hắn. Trận chiến sắp tới sẽ khác hẳn cuộc giao thủ với Bạch [?]. Bạch cầm kiếm, ý thơ trong lòng chưa cạn nên vẫn giữ được đỉnh cao tu vi. Còn cảnh giới của Tề Tĩnh Xuân trước mắt chỉ có thể ngày một đi xuống.
 
@@ -150,7 +150,7 @@ Tề Tĩnh Xuân ngước nhìn tòa lầu:
 
 - Ngươi chọn sách để đối địch cả thế gian, kết bạn với cổ nhân, kết bạn với trời. Nhưng ngươi chỉ đứng ngoài nhìn lòng người. Đừng tưởng Văn Miếu Trung Thổ nhận mười ba sách “Thái Bình” là thiên hạ sẽ thái bình muôn đời. Không thể đâu.
 
-Thuở còn trẻ, Thôi Sàm từng giảng về một nước mạnh thực sự. Theo hắn, giữa thái bình thịnh thế, nước ấy có sức xâm chiếm nước khác mà vẫn chọn chung sống yên ổn. Trong nước, người ta cày ruộng đọc sách, lòng dân gắn bó. Người với người đối đãi nhau bằng thiện ý [?], kẻ đi xa vẫn gần gũi quê nhà. Càng nhiều người chưa từng đọc sách thánh hiền cũng có thể làm việc hợp tình hợp lý.
+Thuở còn trẻ, Thôi Sàm từng giảng về một nước mạnh thật sự. Theo hắn, giữa thái bình thịnh thế, nước ấy có sức xâm chiếm nước khác mà vẫn chọn chung sống yên ổn. Trong nước, người ta cày ruộng đọc sách, lòng dân gắn bó. Người với người đối đãi nhau bằng thiện ý [?], kẻ đi xa vẫn gần gũi quê nhà. Càng nhiều người chưa từng đọc sách thánh hiền cũng có thể làm việc hợp tình hợp lý.
 
 Hôm ấy, lão tú tài lặng lẽ đứng ngoài cửa vỗ tay cười, vui hơn cả thắng một cuộc biện luận ba giáo. Cũng là lần đầu Tả Hữu chủ động bảo rằng hôm nay có thể uống rượu.
 

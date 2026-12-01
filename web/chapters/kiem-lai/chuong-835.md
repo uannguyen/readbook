@@ -292,7 +292,7 @@ Trần Bình An liền lấy từ Chỉ Xích vật ra hai bầu rượu tiên g
 
 - Ngoài Ngũ Tùng sơn gặp tiên sinh, cả gan tặng rượu, tiểu tử vinh hạnh.
 
-Nhìn bóng người thanh niên thanh sam bước qua ngưỡng cửa, hán tử đưa tay cầm một bầu rượu, nhẹ gật đầu. Đây là hậu sinh có thể khiến trời đất trở nên rộng rãi. Bởi vậy hán tử lên tiếng gọi:
+Nhìn bóng người thanh niên thanh sam bước qua ngưỡng cửa, hán tử đưa tay cầm một bầu rượu, khẽ gật đầu. Đây là hậu sinh có thể khiến trời đất trở nên rộng rãi. Bởi vậy hán tử lên tiếng gọi:
 
 - Tiểu tử, rảnh thì chủ động tới bái kiến Bôn Ông [?].
 

@@ -72,7 +72,7 @@ Cắt đứt hoàn toàn cảm ứng tâm thần giữa Trần Bình An và nàn
 
 Ở Thái Bình sơn, Trần Bình An vất vả lắm mới nhờ Khương Thượng Chân, người “tu chân ngã” trong “cảnh mộng”, mà tin được đó là thật[?]. Kết quả trở về quê ở Bảo Bình Châu, hắn lại khó tránh khỏi mơ hồ.
 
-Bởi suốt dọc đường, từ Kiếm Khí Trường Thành, Tạo Hóa quật, Khu Sơn độ, Thái Bình sơn, Vân Quật phúc địa, Thâm Cảnh thành tới Thiên Khuyết phong... Càng đi về bắc, nhất là khi đã lên thuyền vượt châu, tới địa giới Nam Nhạc Bảo Bình Châu, hắn vẫn không có lấy một tia cảm ứng tâm thần.
+Bởi suốt dọc đường, từ Kiếm Khí Trường Thành, Tạo Hóa quật, Khu Sơn độ, Thái Bình sơn, Vân Quật phúc địa, Thận Cảnh thành tới Thiên Khuyết phong... Càng đi về bắc, nhất là khi đã lên thuyền vượt châu, tới địa giới Nam Nhạc Bảo Bình Châu, hắn vẫn không có lấy một tia cảm ứng tâm thần.
 
 Mãi đến ngôi miếu ở Đại Độc Bảo Bình Châu, Trần Bình An mới thật sự trút bỏ nỗi lo ấy.
 
@@ -124,7 +124,7 @@ Với tư chất kiếm đạo của Lý Đoàn Cảnh, tùy tiện đặt ở t
 
 Trong mười người trẻ tuổi dự khuyết, Chính Dương sơn có một thiếu niên, hạt giống kiếm tiên, tên Ngô Đề Kinh.
 
-Xa Nguyệt Man Hoang Thiên Hạ sang Hạo Nhiên dùng tên giả Dư Thiến Nguyệt. Bùi Mân, vị kiếm tu Trung Thổ Thần Châu, ở Đồng Diệp Châu tự đặt tên giả Bùi Văn Nguyệt.
+Xa Nguyệt Man Hoang Thiên Hạ sang Hạo Nhiên dùng tên giả Dư Thiến Nguyệt. Bùi Sàm, vị kiếm tu Trung Thổ Thần Châu, ở Đồng Diệp Châu tự đặt tên giả Bùi Văn Nguyệt.
 
 Lý Đoàn Cảnh của Phong Lôi viên binh giải hơn hai mươi năm, Chính Dương sơn liền có thêm thiếu niên kiếm tiên Ngô Đề Kinh?
 
@@ -388,7 +388,7 @@ Người từng làm đốc tạo quan Tào Canh Tâm và quận thủ Viên Ch�
 
 Hơn mười việc làm ăn trong tay Đổng Thủy Tỉnh hiện nay, bất kể lớn nhỏ, đều không bắt mắt.
 
-Ngoài mấy con phố lớn trong châu thành, gần hai trăm nhà cửa, cửa hiệu, ba khách sạn tiên gia trong Long Châu, đều là sản nghiệp mang tên vị Đổng Bán Thành này. Còn có hai bến đò tiên gia, một ở đường lớn Long Châu[?], một trong địa giới Nam Nhạc, thật ra cũng thuộc về hắn, chỉ là không thấy tên Đổng Thủy Tỉnh trên đó.
+Ngoài mấy con phố lớn trong châu thành, gần hai trăm nhà cửa, cửa hiệu, ba khách điếm tiên gia trong Long Châu, đều là sản nghiệp mang tên vị Đổng Bán Thành này. Còn có hai bến đò tiên gia, một ở đường lớn Long Châu[?], một trong địa giới Nam Nhạc, thật ra cũng thuộc về hắn, chỉ là không thấy tên Đổng Thủy Tỉnh trên đó.
 
 Một tôn chỉ lớn trong cách làm ăn của hắn là giúp bằng hữu kiếm chút bạc. Tiền thần tiên giao dưới gầm bàn, đồng thời lại rất sạch sẽ[?].
 

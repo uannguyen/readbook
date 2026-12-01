@@ -86,7 +86,7 @@ Trương Sơn Phong cũng nằm bò trên bàn, mắt say lờ đờ:
 
 Hoa năm sau còn nở, con người chẳng thể trở lại tuổi thiếu niên. Chén rượu dưới gió xuân, giữa hoa đào hoa mận năm ấy, rốt cuộc uống bao nhiêu cũng không đủ.
 
-Một cô nương áo bông mặt tròn đi dọc sông Thiết Phù đến sông Long Tu, thấy nhiều chiếc lá trôi trong nước. Cuối cùng nàng trông thấy một người đang ngồi xổm bên bờ sông, thả lá thành thuyền. Nhìn qua hắn mới ngoài hai mươi, nhưng đã là người tu đạo, tuổi thật hẳn lớn hơn.
+Một cô nương áo bông mặt tròn đi dọc sông Thiết Phù đến sông Long Tu, thấy nhiều chiếc lá trôi trong nước. Cuối cùng nàng trông thấy một người đang ngồi xổm bên bờ sông, thả lá thành thuyền. Nhìn qua hắn mới ngoài hai mươi, nhưng đã là tu sĩ, tuổi thật hẳn lớn hơn.
 
 Lưu Tiện Dương vừa thấy cô nương lạ mặt, nụ cười đã bừng lên. Hắn đứng phắt dậy, tự giới thiệu:
 
@@ -174,7 +174,7 @@ Ngoài khơi Nam Bà Sa châu, đại quân yêu tộc Man Hoang đóng quân đ
 
 Trong lịch sử Hạo Nhiên thiên hạ chưa từng có một chiến trường, một cuộc chiến nào khiến non sông cả châu vỡ từng tấc, thành “sơn hà lục trầm” theo đúng nghĩa. Bảo Bình châu đã làm được.
 
-Vậy mà ở Trung Thổ Thần Châu, những lời chỉ trích Trần Thuần An ngày một dữ. Hai quân ở Nam Bà Sa châu vẫn giằng co, bầu không khí căng đến nghẹt thở. Nhưng trong mắt không ít thư sinh Trung Thổ chỉ khoanh tay bàn tâm tính, Nam Bà Sa châu có nhiều thế lực trên núi, rõ ràng đủ sức đánh lớn và giữ địch ngoài cửa. Dưới sự dẫn dắt của Trần Thuần An, chiến trường lại im ắng, chẳng lập được công trạng gì, chỉ chờ Man Hoang chưa chịu tiến. Họ nói năng như thể nếu tự mình ở đó, hẳn đã liều chết báo quân vương.
+Vậy mà ở Trung Thổ Thần Châu, những lời chỉ trích Trần Thuần An ngày một dữ. Hai quân ở Nam Bà Sa châu vẫn giằng co, bầu không khí căng đến nghẹt thở. Nhưng trong mắt không ít thư sinh Trung Thổ chỉ khoanh tay bàn tâm tính, Nam Bà Sa châu có nhiều thế lực trên núi, rõ ràng đủ sức đánh lớn và giữ địch ngoài cửa. Dưới sự dẫn dắt của Trần Thuần An, chiến trường lại im ắng, chẳng lập được công trạng gì, chỉ chờ Man Hoang chưa chịu tiến. Họ nói năng tựa như nếu tự mình ở đó, hẳn đã liều chết báo quân vương.
 
 Nữ đại kiếm tiên Lục Chi của Kiếm Khí Trường Thành ném tờ sơn thủy công báo đầy những lời ấy xuống, nhíu mày. Kiếm tiên Thiệu Vân Nham của Xuân Phiên trai cười giải thích:
 
@@ -192,7 +192,7 @@ Nàng vốn chẳng có chút thiện cảm nào với Hạo Nhiên thiên hạ,
 
 Phu nhân im bặt. Xuân Phiên trai, vườn Mai Hoa và nơi của Viên Nhựu Phủ[?] năm xưa đều giao cho vị Ẩn Quan trẻ tuổi, vì thế khi Kiếm Khí Trường Thành thất thủ đã bị vét sạch, hủy thành vỏ rỗng. Chỉ riêng Thủy Tinh cung núi Đảo Huyền không có giao tình với Kiếm Khí Trường Thành, bị tiểu đạo đồng Khương Vân Sinh đẩy xuống biển, cuối cùng rơi vào tay một đại yêu.
 
-Thiệu Vân Nham và phu nhân từ lâu đã bất hòa. Trước đây hắn không hiểu vì sao hành cung tránh nóng lại xếp mình ở bên Lục Chi. Giờ thì rõ, nếu để mặc phu nhân ngày nào cũng nói những lời cực đoan có vẻ hợp lý, lâu dần sẽ gây chuyện. Phu nhân chẳng định cố ý châm ngòi, nhưng nhiều lúc không nhịn được. Nghe Thiệu Vân Nham nhắc bóng gió, nàng cũng lo. Nàng thực sự sợ vị Ẩn Quan trẻ tuổi tay cứng lòng đen ấy.
+Thiệu Vân Nham và phu nhân từ lâu đã bất hòa. Trước đây hắn không hiểu vì sao hành cung tránh nóng lại xếp mình ở bên Lục Chi. Giờ thì rõ, nếu để mặc phu nhân ngày nào cũng nói những lời cực đoan có vẻ hợp lý, lâu dần sẽ gây chuyện. Phu nhân chẳng định cố ý châm ngòi, nhưng nhiều lúc không nhịn được. Nghe Thiệu Vân Nham nhắc bóng gió, nàng cũng lo. Nàng thật sự sợ vị Ẩn Quan trẻ tuổi tay cứng lòng đen ấy.
 
 Phu nhân vội đổi đề tài:
 
@@ -224,7 +224,7 @@ Lục Chi nhìn thẳng nàng:
 
 - Ngươi thật sự biết sao?
 
-Một câu sơn thủy công báo, sao sánh được với thanh kiếm của Nguyên Thanh Thục bỏ mạng ở đất khách? Phu nhân đổi sắc, khẽ nói rằng bây giờ nàng đã nhớ ra, thực sự hiểu rồi.
+Một câu sơn thủy công báo, sao sánh được với thanh kiếm của Nguyên Thanh Thục bỏ mạng ở đất khách? Phu nhân đổi sắc, khẽ nói rằng bây giờ nàng đã nhớ ra, thật sự hiểu rồi.
 
 Một thanh niên tuấn mỹ mặc áo trắng bỗng xuất hiện bên Lục Chi. Chính là Tề Đình Tể. Hắn từ các chiến trường khác chuyển đến đây, còn mang theo tin dữ:
 
@@ -286,13 +286,13 @@ Tôn đạo trưởng cười nhạt. Quả nhiên chẳng coi người đứng 
 
 Liễu Thất khéo léo từ chối Tôn đạo trưởng và Tô Tử đi cùng. Hắn chỉ cáo từ bằng hữu Tào Tổ rồi ra gặp cung chủ Tuế Trừ. Ngô Sương Hàng trông như nam tử trung niên bình thường, nhưng trong mắt tu sĩ thượng ngũ cảnh, sau lưng hắn có một pháp tướng cao bằng người, mờ ảo chồng lên chân thân, hơi lệch đi. Pháp tướng không rõ mặt, mặc áo đỏ, quấn khăn tím, đứng giữa mây mù.
 
-Rõ ràng hắn đã đặt một chân vào cảnh giới mười bốn, song vẫn chưa thực sự bước qua. Theo lẽ thường hắn nên ở Tuế Trừ cung tiếp tục bế quan. Hắn đã đích thân đến, ắt có chuyện lớn. Đường tu đạo của hắn vốn đầy những chuyện truyền kỳ, đến mức một người trẻ tuổi họ Ngô trong danh sách dự khuyết cũng được thơm lây danh tiếng “Đại Tiểu Ngô”[?].
+Rõ ràng hắn đã đặt một chân vào cảnh giới mười bốn, song vẫn chưa thật sự bước qua. Theo lẽ thường hắn nên ở Tuế Trừ cung tiếp tục bế quan. Hắn đã đích thân đến, ắt có chuyện lớn. Đường tu đạo của hắn vốn đầy những chuyện truyền kỳ, đến mức một người trẻ tuổi họ Ngô trong danh sách dự khuyết cũng được thơm lây danh tiếng “Đại Tiểu Ngô”[?].
 
 Ngô Sương Hàng nói thẳng:
 
 - Ta muốn mượn nửa bộ sổ nhân duyên ấy.
 
-Hắn đã tìm ra nơi đạo lữ lẩn trốn, một phần nhờ tự suy diễn, một phần nhờ tin tức từ khách sạn Quán Tước trên núi Đảo Huyền. Đạo lữ ấy vừa do tâm ma hắn sinh ra, vừa là một Hóa Ngoại thiên ma bị hắn bắt từ ngoài trời rồi nhốt trong tâm hồ. Hắn dùng thần thông trái lẽ thường để giữ nàng “sống” trong lòng mình. Lúc hắn bế quan sinh tử, định phá cảnh, nàng chờ cơ hội đã lâu, cuối cùng thoát đi, nấp trong tay áo một đạo nhân Đại Huyền Đô quan, theo người ấy tới Hạo Nhiên thiên hạ.
+Hắn đã tìm ra nơi đạo lữ lẩn trốn, một phần nhờ tự suy diễn, một phần nhờ tin tức từ khách điếm Quán Tước trên núi Đảo Huyền. Đạo lữ ấy vừa do tâm ma hắn sinh ra, vừa là một Hóa Ngoại thiên ma bị hắn bắt từ ngoài trời rồi nhốt trong tâm hồ. Hắn dùng thần thông trái lẽ thường để giữ nàng “sống” trong lòng mình. Lúc hắn bế quan sinh tử, định phá cảnh, nàng chờ cơ hội đã lâu, cuối cùng thoát đi, nấp trong tay áo một đạo nhân Đại Huyền Đô quan, theo người ấy tới Hạo Nhiên thiên hạ.
 
 Có thể hình dung Ngô Sương Hàng nghĩ gì về đạo quan. Tôn quan chủ đứng trước hắn cứ bó tay bó chân, có lẽ cũng hơi chột dạ. Còn chuyện lão quan chủ mượn một nghiên mực[?] chưa trả, trong mắt cung chủ nắm đại động thiên và hai phúc địa thì đáng kể gì.
 
@@ -308,7 +308,7 @@ Liễu Thất lắc đầu:
 
 Nếu giao nửa bộ sổ ấy, Tào Tổ sẽ thành tù nhân Tuế Trừ cung. Liễu Thất là Phi Thăng cảnh chân chính, còn bằng hữu Tào Tổ thì khác. Thọ mệnh Tào Tổ đã gần cạn, tu vi thực tế trước chuyến đi chỉ ở Ngọc Phác cảnh, thậm chí chưa tới Tiên Nhân cảnh. Liễu Thất lấy được sổ nhân duyên rồi trao nửa bộ hợp đại đạo cho hắn. Nhờ luyện hóa, Tào Tổ mới bước lên Tiên Nhân cảnh. Khi cùng vượt màn trời sang Thanh Minh, Liễu Thất giấu chân thân hắn trong tay áo, khiến người ngoài tưởng hắn đã Phi Thăng. Liễu Thất còn tạo từ bài phúc địa cho bằng hữu mượn văn vận tu hành, mong sau này thật sự bước vào Phi Thăng cảnh.
 
-Còn bản lĩnh giao chiến của Liễu Thất chẳng hề thấp trong hàng Phi Thăng cảnh mấy tòa thiên hạ. Hắn là người đầu tiên thực sự hiểu hết huyền diệu của “Lưu Nhân cảnh”[?], chỉ vì thiên hạ mê tài làm từ của hắn hơn. Nếu tự luyện hóa nửa bộ sổ nhân duyên, có khi hắn đã thành cảnh giới mười bốn. Hợp đạo đâu dễ. Tô Tử vì Bạch Tiên đi trước mà đại đạo bị chặn, dừng ở Phi Thăng cảnh, chỉ là ông vốn rộng lòng, xem nhẹ chuyện ấy.
+Còn bản lĩnh giao chiến của Liễu Thất chẳng hề thấp trong hàng Phi Thăng cảnh mấy tòa thiên hạ. Hắn là người đầu tiên thật sự hiểu hết huyền diệu của “Lưu Nhân cảnh”[?], chỉ vì thiên hạ mê tài làm từ của hắn hơn. Nếu tự luyện hóa nửa bộ sổ nhân duyên, có khi hắn đã thành cảnh giới mười bốn. Hợp đạo đâu dễ. Tô Tử vì Bạch Tiên đi trước mà đại đạo bị chặn, dừng ở Phi Thăng cảnh, chỉ là ông vốn rộng lòng, xem nhẹ chuyện ấy.
 
 Ngô Sương Hàng nhấn mạnh:
 
@@ -412,7 +412,7 @@ Lưu Tiện Dương cúi đầu lật báo lần nữa, vẫn không thấy tên
 
 “Ta vất vả dựa bản lĩnh thật mới có cảnh giới hôm nay. Đám biên báo mù mắt kia, vì sao so đo một hai tuổi? Bảng mười người và mười người dự khuyết trước kia còn từng có đến mười một cái tên[?], thêm Lưu đại gia vài nét bút thì mất tiền của các ngươi sao?”
 
-Nhưng hắn cũng biết, dù đủ tuổi, Nguyễn sư phụ khó lòng dùng thân phận thủ tịch cung phụng Đại Ly để nâng tên hắn lên bảng. Hắn chẳng trách sư phụ. Chuyện khác khoan nói, nhân phẩm Nguyễn Cung thực sự không chê được. Kiếm thuật Lưu Tiện Dương luyện quá kỳ quái. Nguyễn Cung từng bảo trước khi vào thượng ngũ cảnh thì đừng vội nổi danh, sớm muộn gì cũng sẽ có, phúc muộn càng tốt.
+Nhưng hắn cũng biết, dù đủ tuổi, Nguyễn sư phụ khó lòng dùng thân phận thủ tịch cung phụng Đại Ly để nâng tên hắn lên bảng. Hắn chẳng trách sư phụ. Chuyện khác khoan nói, nhân phẩm Nguyễn Cung thật sự không chê được. Kiếm thuật Lưu Tiện Dương luyện quá kỳ quái. Nguyễn Cung từng bảo trước khi vào thượng ngũ cảnh thì đừng vội nổi danh, sớm muộn gì cũng sẽ có, phúc muộn càng tốt.
 
 Nguyễn Cung xuất thân miếu Phong Tuyết, là thánh nhân Binh gia và thủ tịch cung phụng hoàng gia, nhưng tu vi vẫn chỉ Ngọc Phác cảnh. Sau khi thiết kỵ Đại Ly nam hạ, Bảo Bình châu có thêm biết bao cao nhân và thế lực, vậy mà từ hai đời hoàng đế, quốc sư Thôi Sàm đến thượng trụ quốc, tuần thú sứ, không ai dị nghị danh hiệu thủ tịch của ông. Sơn quân Ngụy Bách, các sơn trưởng thư viện Lâm Lộc, nhất là người núi Lạc Phách từ đầu bếp già đến Bùi Tiền, đều rất mực kính trọng ông. Trần Linh Quân gặp ông cứ như chuột gặp mèo[?].
 

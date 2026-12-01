@@ -478,7 +478,7 @@ Tề Thú đã sớm quyết định, nói thẳng:
 
 - Việc này giao cho Ẩn Quan là được. Nếu chỉ giám sát Phi Thăng thành thì quá đại tài tiểu dụng.
 
-Đặng Lương nhẹ nhàng gật đầu. Là Hình Quan, phải có độ lượng ấy.
+Đặng Lương khẽ gật đầu. Là Hình Quan, phải có độ lượng ấy.
 
 Như vậy vừa tránh Ẩn Quan suốt ngày tìm sơ hở Hình Quan, hai bên mắt to trừng mắt nhỏ gây nội chiến tiêu hao, vừa để kiếm tu hành cung tránh nóng vốn quen tình báo và điều hành chiến dịch thật sự buông tay chân, giúp Phi Thăng thành phóng mắt khắp thiên hạ.
 
@@ -716,7 +716,7 @@ Nghe đồn Quách Trúc Tửu lén bỏ chút tiền mua thêm mấy bầu rư�
 
 Người thích đến đây dạo chơi nhất ngoài Quách Trúc Tửu còn có Cố Kiến Long. Một người thích nghe chuyện xưa, một người thích vừa uống rượu vừa nghe chuyện.
 
-Đương nhiên Trịnh Đại Phong kể chuyện khác nhau cho từng người. Quách Trúc Tửu chỉ thích nghe chuyện liên quan sư phụ, lớn nhỏ không quan trọng. Điều này khiến Đại Phong ca chưa thỏa mãn, cảm thấy mười tám loại võ nghệ không chỗ thi triển. Vì vậy hắn kể cho Cố Kiến Long chuyện thần tiên đánh nhau, chính là món nhắm rượu ngon nhất.
+Đương nhiên Trịnh Đại Phong kể chuyện khác nhau cho từng người. Quách Trúc Tửu chỉ thích nghe chuyện liên quan sư phụ, lớn nhỏ không quan trọng. Chuyện này khiến Đại Phong ca chưa thỏa mãn, cảm thấy mười tám loại võ nghệ không chỗ thi triển. Vì vậy hắn kể cho Cố Kiến Long chuyện thần tiên đánh nhau, chính là món nhắm rượu ngon nhất.
 
 Người nói có người hiểu ý, có thể nói là thầy trò. Cố Kiến Long thích nghe chuyện nam nữ đánh nhau; đến một lần Đại Phong ca kể chuyện nữ tử đánh nhau, hắn trợn tròn mắt. Lần sau uống rượu, ngay cả Vương Hãn Thủy cũng hấp tấp theo tới, nhất định phải lĩnh giáo học vấn của Đại Phong huynh đệ.
 

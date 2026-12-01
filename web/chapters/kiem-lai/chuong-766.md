@@ -96,7 +96,7 @@ Nghe sư phụ nói Bùi tỷ tỷ là đại đệ tử khai sơn của Ẩn Qu
 
 Nào là mở quán bán rượu, rốt cuộc rượu là cái bẫy hay cái bẫy nằm ở tiền rượu [?]. Nào là trong bụng đầy chuyện chí dị về thần tiên và chuyện lạ sơn thủy. Hắn với Ninh Diêu là đôi thần tiên quyến lữ trời đất tác thành. Vì nàng mà hai lần đi xa ngàn vạn dặm. Lại còn liên tiếp vượt ba cửa, đến Tề Thú và Bàng Nguyên Tế cũng thua dưới quyền. Hắn chủ động thế chỗ Ninh Diêu, từng cùng nàng đi chém giết với phía Thác Nguyệt sơn [?], đánh một trận mà thành danh.
 
-Hắn trở thành Ẩn Quan trẻ nhất trong lịch sử Kiếm Khí Trường Thành, cũng là người ngoại hương đầu tiên giữ chức ấy. Úc Tật Phu đến hỏi quyền, hắn tiếp quyền, một quyền đã có người ngã gục, cuối cùng còn thắng liền ba trận [?]. Lời lẽ châm chọc của hắn nhiều vô kể, đến đại kiếm tiên nghe cũng phải đau đầu. Hắn tự tay viết ấn phổ 《Kiếm Tiên》, tọa trấn Tị Thử hành cung bày mưu tính kế. Ra chiến trường thì còn âm hiểm hơn cả đại yêu mang danh Đại Thụ Thần [?], có lúc giả làm nữ tử, lại thích đi nhặt đồ vặt vãnh khắp nơi...
+Hắn trở thành Ẩn Quan trẻ nhất trong lịch sử Kiếm Khí Trường Thành, cũng là người ngoại hương đầu tiên giữ chức ấy. Úc Dận Phu đến hỏi quyền, hắn tiếp quyền, một quyền đã có người ngã gục, cuối cùng còn thắng liền ba trận [?]. Lời lẽ châm chọc của hắn nhiều vô kể, đến đại kiếm tiên nghe cũng phải đau đầu. Hắn tự tay viết ấn phổ 《Kiếm Tiên》, tọa trấn Tị Thử hành cung bày mưu tính kế. Ra chiến trường thì còn âm hiểm hơn cả đại yêu mang danh Đại Thụ Thần [?], có lúc giả làm nữ tử, lại thích đi nhặt đồ vặt vãnh khắp nơi...
 
 Tiểu cô nương có hai thanh phi kiếm bản mạng Hồng Nghê và Khanh kẹp chiếc thẻ trúc giữa hai ngón tay, giơ lên, chầm chậm xoay dưới nắng. Nàng thích món quà này lắm.
 
@@ -116,7 +116,7 @@ Nàng giơ ngón tay cái lên.
 
 Bùi Tiền hơi thẹn. Những năm sư phụ dẫn nàng đi xa, quả thật rất vất vả.
 
-Tạ Tùng Hoa ngoài miệng càu nhàu, trong lòng lại rất tự hào. Nàng chẳng hề thấy Trần Lý và Cao Ấu Thanh của Trử Thái, Dã Độ và Tuyết Chu của Bồ Hòa, Tôn Tảo và Kim Loan của Tống Sính, hay những đứa trẻ khác đang lưu lạc khắp Hạo Nhiên Thiên Hạ, có thể xuất sắc hơn hai đệ tử của mình. Tuyệt đối không thể! Nàng đã nhận hai đứa làm đệ tử, dốc hết sở học truyền cho chúng. Sáu mươi năm sau, chúng nhất định còn ra dáng tiểu kiếm tiên hơn cả Trần Lý, đứa đã sớm có biệt hiệu Tiểu Ẩn Quan.
+Tạ Tùng Hoa ngoài miệng càu nhàu, trong lòng lại rất tự hào. Nàng chẳng hề thấy Trần Lý và Cao Ấu Thanh của Trử Thải, Dã Độ và Tuyết Chu của Bồ Hòa, Tôn Tảo và Kim Loan của Tống Sính, hay những đứa trẻ khác đang lưu lạc khắp Hạo Nhiên Thiên Hạ, có thể xuất sắc hơn hai đệ tử của mình. Tuyệt đối không thể! Nàng đã nhận hai đứa làm đệ tử, dốc hết sở học truyền cho chúng. Sáu mươi năm sau, chúng nhất định còn ra dáng tiểu kiếm tiên hơn cả Trần Lý, đứa đã sớm có biệt hiệu Tiểu Ẩn Quan.
 
 Mà dù chẳng được như vậy thì đã sao? Triêu Mộ và Cử Hình vẫn là hai đệ tử nàng thương yêu.
 

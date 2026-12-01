@@ -38,7 +38,7 @@ Tiểu đạo đồng vẫn không chút biểu cảm, giọng lạnh lùng:
 
 Luyện Chân lo lắng, muốn khuyên can vài câu, nhưng nào dám xen miệng vào đại sự của chủ nhân.
 
-Như năm đó chính chủ nhân từng nói, nhân gian lúc nào cũng huyền diệu, khắp nơi đều có áp chế. Đạo pháp của người tu đạo càng cao, con đường dưới chân càng ít; lên núi càng cao, càng gần trời thì gió càng lớn.
+Như năm đó chính chủ nhân từng nói, nhân gian lúc nào cũng huyền diệu, khắp nơi đều có áp chế. Đạo pháp của tu sĩ càng cao, con đường dưới chân càng ít; lên núi càng cao, càng gần trời thì gió càng lớn.
 
 Mỗi lần thân bất do kỷ, mỗi lần lòng chẳng thể tự chủ, đều có thể dẫn đến thân chết đạo tiêu. Phong lưu rồi cũng bị mưa vùi gió dập, cùng dòng sông thời gian vạn cổ tịch liêu.
 
@@ -648,7 +648,7 @@ Lão tú tài cuối cùng vẫn hiện thân trước mặt người nhà, cư�
 
 Bùi Tiền theo bản năng ôm quyền, sau lại thấy không đúng. Thấy Bảo Bình tỷ tỷ chắp tay, nàng lập tức làm theo, hành lễ với Văn Thánh lão gia.
 
-Cách đây không lâu, Bùi Tiền theo Úc Phi Phu trở về Trung Thổ Thần Châu. Sau đó nghe nói đến thư viện gần Úc thị này, nàng một mình đeo hòm trúc, cầm gậy leo núi đi xa đến đây. Đứa trẻ câm điếc kia nhất quyết không chịu dời chỗ, ở lại bên gia tộc Úc Phi Phu tiếp tục làm người câm điếc. Bùi Tiền đành dặn hắn đừng quên luyện quyền; lúc ấy hắn vẫn không nói gì, không đáp ứng cũng không từ chối.
+Cách đây không lâu, Bùi Tiền theo Úc Dận Phu trở về Trung Thổ Thần Châu. Sau đó nghe nói đến thư viện gần Úc thị này, nàng một mình đeo hòm trúc, cầm gậy leo núi đi xa đến đây. Đứa trẻ câm điếc kia nhất quyết không chịu dời chỗ, ở lại bên gia tộc Úc Dận Phu tiếp tục làm người câm điếc. Bùi Tiền đành dặn hắn đừng quên luyện quyền; lúc ấy hắn vẫn không nói gì, không đáp ứng cũng không từ chối.
 
 Thư viện này không nằm trong bảy mươi hai thư viện Nho gia. Nếu nằm trong số đó, ngược lại Bùi Tiền sẽ không đến. Chỉ là nàng không ngờ có thể gặp Bảo Bình tỷ tỷ.
 

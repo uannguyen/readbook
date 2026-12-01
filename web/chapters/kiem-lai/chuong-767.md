@@ -126,7 +126,7 @@ Hoàng hậu trẻ tuổi nâng lò sưởi. Tay đã nóng, trong lòng vẫn l
 
 Nàng còn nhớ năm ấy, trên đường đến Thận Cảnh, nàng lén bói cho mình một quẻ. Với nàng là đại cát, nhưng với vương triều Đại Tuyền lại chẳng có gì lành. Lúc ấy nghĩ mãi nàng cũng không hiểu.
 
-Bây giờ nhìn lại, hóa ra quẻ có đúng có sai. Đúng là quốc tộ Đại Tuyền thực sự nguy ngập. Sai là mệnh của nàng, vì nàng nhất định sẽ cùng Đại Tuyền gặp nạn.
+Bây giờ nhìn lại, hóa ra quẻ có đúng có sai. Đúng là quốc tộ Đại Tuyền thật sự nguy ngập. Sai là mệnh của nàng, vì nàng nhất định sẽ cùng Đại Tuyền gặp nạn.
 
 Nếu tổ phụ không còn dẫn quân chém giết ngoài biên quan, nếu Diêu Lĩnh Chi không vào cung bảo vệ nàng, Diêu Cận Chi thật chẳng biết mình phải làm sao. Nàng đến chết cũng không dám. Thấy xà nhà, nàng không dám nghĩ đến dải lụa trắng. Từng có lúc nàng lấy hết can đảm liếc cái giếng trong cung từ đằng xa, nhìn rồi lại càng sợ chết.
 
@@ -136,7 +136,7 @@ Bấy giờ Diêu Lĩnh Chi ngồi xuống ôm tỷ tỷ. Nàng nào dám nói, 
 
 Diêu Cận Chi đột nhiên lên tiếng: “Mấy ngày nay muội ở bên ta một tấc không rời, bằng không ta đã chẳng chịu nổi. Nhưng đợi Yêu tộc đánh đến thành Thận Cảnh, nếu thấy thành sắp vỡ, muội hãy giết ta. Chỉ cần nhớ ra đao nhanh một chút.”
 
-Mặt Diêu Lĩnh Chi thoắt trắng bệch. Nàng nhẹ nhàng gật đầu.
+Mặt Diêu Lĩnh Chi thoắt trắng bệch. Nàng khẽ gật đầu.
 
 Hoàng hậu trẻ tuổi bỗng cười. Nhìn tuyết bay ngoài cửa, nàng nhớ tới một người.
 
@@ -408,7 +408,7 @@ Phụ nhân ngồi đó, trong lòng thấp thỏm. Có lẽ nàng đã hối h�
 
 Sơn chủ nhìn nàng, hiếm hoi nở nụ cười: “Cứ quyết định như vậy. Ngươi đi thuyết phục Nguyên Bạch vào hàng đích truyền của tổ sư đường. Thành rồi, chúng ta lập tức truyền tin Nguyên Bạch sẽ hỏi kiếm Hoàng Hà ở Phong Lôi viên.”
 
-Phụ nhân nhẹ nhàng gật đầu.
+Phụ nhân khẽ gật đầu.
 
 Tâm tình sơn chủ rất tốt, nhìn nàng cũng thuận mắt thêm mấy phần.
 

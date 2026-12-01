@@ -10,7 +10,7 @@ Hắn lặng lẽ châm hương. Làn khói nhẹ lượn lờ không tan vào t
 
 Hắn vượt qua nửa châu núi sông, chẳng khác nào tạm mượn thần thông của một đại tu sĩ Phi Thăng cảnh để nhanh chóng trở về. Hắn có thể ở lại trong thời gian một nén hương, sau đó phải trở về độ thuyền, tiếp tục đi về phương bắc. Người tới đây đúng là chân thân của hắn, nhưng được một đạo Tam Sơn phù huyền diệu kéo tới.
 
-Trần Linh Quân vẫn mang dáng vẻ tiểu đồng áo xanh, há hốc miệng nhìn lão gia đứng sau tiểu cô nương áo đen. Hắn không biết rốt cuộc là Tiểu Mễ Hạt đang mơ hay mình đang mơ, bèn hung hăng tát mình một cái. Tiếng tát vang dội, khiến hắn lộn một vòng, mông rời khỏi ghế đá, suýt nữa ngã xuống đất.
+Trần Linh Quân vẫn mang dáng vẻ tiểu đồng áo xanh, há hốc miệng nhìn lão gia đứng sau tiểu cô nương áo đen. Hắn không biết rốt cuộc là Tiểu Mễ Lạp đang mơ hay mình đang mơ, bèn hung hăng tát mình một cái. Tiếng tát vang dội, khiến hắn lộn một vòng, mông rời khỏi ghế đá, suýt nữa ngã xuống đất.
 
 Trần Bình An bước tới đỡ vai hắn, lại đá một cước vào mông, đưa kẻ từng tuyên bố “trong địa giới Bắc Nhạc hôm nay, ngoại trừ Lạc Phách sơn, ai có thể đỡ được một quyền của ta” ngồi về chỗ cũ.
 
@@ -42,7 +42,7 @@ Trường Mệnh mặc trường bào trắng như tuyết hành lễ, mỉm cư
 
 Ngụy Bách cảm khái, lại trêu chọc:
 
-- Cuối cùng cũng trông được ngươi trở về. Xem ra công lao của Tiểu Mễ Hạt rất lớn.
+- Cuối cùng cũng trông được ngươi trở về. Xem ra công lao của Tiểu Mễ Lạp rất lớn.
 
 Trần Bình An không dịch chân được. Hạt gạo nhỏ giống như năm ấy bên hồ Ách Ba, đã quyết bám lấy hắn không buông.
 
@@ -60,7 +60,7 @@ Trần Linh Quân cười ha ha, thầm nghĩ một vị Bắc Nhạc sơn quân
 
 Lão gia vừa về nhà, Trần Linh Quân lập tức cứng rắn, chẳng sợ ai nữa.
 
-Tiểu Mễ Hạt cuối cùng cũng chịu buông tay, nhảy nhót quanh Trần Bình An, gọi hết lần này tới lần khác: “Sơn chủ người tốt!”
+Tiểu Mễ Lạp cuối cùng cũng chịu buông tay, nhảy nhót quanh Trần Bình An, gọi hết lần này tới lần khác: “Sơn chủ người tốt!”
 
 Lần này sơn chủ người tốt về nhà không mang sọt lớn, vậy thì cũng không có tiểu cô nương xa lạ nào đứng trong sọt.
 
@@ -72,7 +72,7 @@ Chu Mễ Lạp không ngồi xuống, chạy đi lấy gậy trúc xanh và đò
 
 Một thân thanh sam, đầu cài trâm ngọc, dáng người thon dài, bên hông đeo hồ lô rượu màu son. Trong mắt người ngoài, hắn đúng là ngọc thụ lâm phong; trong mắt người nhà lại càng thần thái sáng láng.
 
-Trần Linh Quân và Tiểu Mễ Hạt đều lấy ra một nắm hạt dưa. Tiểu Mễ Hạt chia một nửa cho sơn chủ người tốt, số còn lại chia cho ba người kia. Tiểu đồng áo xanh cũng đưa cho lão gia trước, sau đó chia cho lão đầu bếp và chưởng luật Trường Mệnh, đến lượt Ngụy Bách thì hết. Hắn còn cố ý giũ tay áo rỗng, áy náy nói:
+Trần Linh Quân và Tiểu Mễ Lạp đều lấy ra một nắm hạt dưa. Tiểu Mễ Lạp chia một nửa cho sơn chủ người tốt, số còn lại chia cho ba người kia. Tiểu đồng áo xanh cũng đưa cho lão gia trước, sau đó chia cho lão đầu bếp và chưởng luật Trường Mệnh, đến lượt Ngụy Bách thì hết. Hắn còn cố ý giũ tay áo rỗng, áy náy nói:
 
 - Thật sự xin lỗi Ngụy huynh.
 
@@ -82,9 +82,9 @@ Trần Bình An cười nói:
 
 - Độ thuyền còn dừng ở một ngọn núi phía nam trung bộ Bảo Bình châu. Ngoài ta ra, trên thuyền có Bùi Tiền tình cờ gặp ở Vân Quật phúc địa, Chu Phì cung phụng cùng ta trở về, và chín mầm kiếm tiên ta đưa từ Kiếm Khí Trường Thành tới. Bọn trẻ tuổi còn nhỏ, trước mắt cứ để chúng tu hành luyện kiếm bên Bái Kiếm đài. Nếu ai muốn thu đệ tử thì tự chọn đi.
 
-- Chu Phì sau này sẽ là thủ tịch cung phụng của Lạc Phách sơn. Nhưng một tháng sau, khi nghị sự ở tổ sư đường trên Kỳ Sắc phong, các ngươi cứ khiến chuyện này quanh co một chút, việc tốt cũng phải trải qua trắc trở.
+- Chu Phì sau này sẽ là thủ tịch cung phụng của Lạc Phách sơn. Nhưng một tháng sau, khi nghị sự ở tổ sư đường trên Tễ Sắc phong, các ngươi cứ khiến chuyện này quanh co một chút, việc tốt cũng phải trải qua trắc trở.
 
-- Sau khi rời Kiếm Khí Trường Thành, ta tới Tạo Hóa quật và Đồng Diệp châu trước, không lập tức về núi, bỏ lỡ rất nhiều chuyện. Nguyên nhân khá phức tạp, lần sau về ta sẽ kể. Trên đường tới Đồng Diệp châu cũng xảy ra không ít sóng gió. Chẳng hạn Khương Thượng Chân vì muốn làm thủ tịch cung phụng, ở thành Thận Cảnh của vương triều Đại Tuyền, thiếu chút nữa đã cùng ta và Thôi Đông Sơn hỏi kiếm Bùi Mân. Chính là Bùi Mân có kiếm thuật đứng trong Hạo Nhiên tam tuyệt ấy.
+- Sau khi rời Kiếm Khí Trường Thành, ta tới Tạo Hóa quật và Đồng Diệp châu trước, không lập tức về núi, bỏ lỡ rất nhiều chuyện. Nguyên nhân khá phức tạp, lần sau về ta sẽ kể. Trên đường tới Đồng Diệp châu cũng xảy ra không ít sóng gió. Chẳng hạn Khương Thượng Chân vì muốn làm thủ tịch cung phụng, ở thành Thận Cảnh của vương triều Đại Tuyền, thiếu chút nữa đã cùng ta và Thôi Đông Sơn hỏi kiếm Bùi Sàm. Chính là Bùi Sàm có kiếm thuật đứng trong Hạo Nhiên tam tuyệt ấy.
 
 - Vì hai chữ thủ tịch mà Khương Thượng Chân thiếu chút nữa mất mạng[?]. Không cho hắn làm thủ tịch thì nói không xuôi. Trên đời tìm đâu ra cung phụng vừa tặng tiền, vừa sẵn sàng liều mạng như vậy? Ta nói trước với các ngươi một tiếng, coi như chuyện này sơn chủ ta tự quyết.
 
@@ -96,7 +96,7 @@ Chưởng luật Trường Mệnh cười híp mắt. Có thể gặp lại Ẩn
 
 Trần Bình An quay sang lão đầu bếp:
 
-- Chu Liễm, những người ở bên ngoài nếu không bận chính sự thì gọi hết về núi. Tạm định một tháng sau nghị sự ở Kỳ Sắc phong, tốt nhất mọi người đều có mặt. Ngày cụ thể ngươi và Ngụy sơn quân chọn giúp.
+- Chu Liễm, những người ở bên ngoài nếu không bận chính sự thì gọi hết về núi. Tạm định một tháng sau nghị sự ở Tễ Sắc phong, tốt nhất mọi người đều có mặt. Ngày cụ thể ngươi và Ngụy sơn quân chọn giúp.
 
 Chu Liễm cười gật đầu:
 
@@ -122,7 +122,7 @@ Hắn nhìn sơn thị do hương khói ngưng tụ đang nhạt dần, đứng 
 
 Thấy vẻ mặt ba người đều có chút nghiền ngẫm, hắn cười nói:
 
-- Đừng đoán nữa. Kiếm tu Ngọc Phác cảnh gà mờ, võ phu Chỉ Cảnh Khí Thịnh. Đối mặt với kiếm thuật của Bùi Mân đã áp cảnh, ta chỉ có chút sức chống đỡ.
+- Đừng đoán nữa. Kiếm tu Ngọc Phác cảnh gà mờ, võ phu Chỉ Cảnh Khí Thịnh. Đối mặt với kiếm thuật của Bùi Sàm đã áp cảnh, ta chỉ có chút sức chống đỡ.
 
 Trần Linh Quân lau nước mắt, tiếc nuối nói:
 
@@ -170,7 +170,7 @@ Khoảng ba nén hương sau, Trần Bình An đã đi qua ba ngọn núi quan t
 
 Nếu không muốn quay lại độ thuyền gặp Bùi Tiền và Khương Thượng Chân, hắn chỉ cần lần lượt thắp hương hướng bắc là có thể ở lại Lạc Phách sơn.
 
-Từ ngọn núi nhỏ ngự gió về đầu thuyền mây, Trần Bình An loạng choạng, một tay vội ôm trán, một tay giữ bụng. Hai vết thương này đều do kiếm thuật của Bùi Mân ban tặng.
+Từ ngọn núi nhỏ ngự gió về đầu thuyền mây, Trần Bình An loạng choạng, một tay vội ôm trán, một tay giữ bụng. Hai vết thương này đều do kiếm thuật của Bùi Sàm ban tặng.
 
 Bùi Tiền lập tức nhìn Khương Thượng Chân. Hắn cười lắc đầu, ý bảo không sao, sư phụ nàng chịu được.
 

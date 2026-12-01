@@ -258,7 +258,7 @@ Tả Hữu không cần nghĩ ngợi.
 
 Lưu Thập Lục thở dài. Quả nhiên là vậy, hắn đành nói những lời đại sư huynh đã sớm nghĩ kỹ, dặn hắn chuyển lại:
 
-“Tả sư huynh, ngươi còn chưa từng đến núi Lạc Phách. Có người hy vọng bên ngoài tổ sư đường Kỳ Sắc phong, mỗi chiếc ghế đều có người thật sự ngồi, hoặc từng ngồi ở đó, cuối cùng mọi người cùng nhau hoàn thành một bức họa. Trước khi rời đi, tiên sinh đã ngồi ở chính giữa. Lần này ta rời núi Lạc Phách cũng dời ghế đến một vị trí... Đương nhiên, dù ngươi có đi hay không, về sau bức họa vẫn có thể vẽ đủ một Tả sư huynh ngồi ngoài cửa, dù sao núi Lạc Phách hôm nay không thiếu chút thuật pháp thần tiên ấy.”
+“Tả sư huynh, ngươi còn chưa từng đến núi Lạc Phách. Có người hy vọng bên ngoài tổ sư đường Tễ Sắc phong, mỗi chiếc ghế đều có người thật sự ngồi, hoặc từng ngồi ở đó, cuối cùng mọi người cùng nhau hoàn thành một bức họa. Trước khi rời đi, tiên sinh đã ngồi ở chính giữa. Lần này ta rời núi Lạc Phách cũng dời ghế đến một vị trí... Đương nhiên, dù ngươi có đi hay không, về sau bức họa vẫn có thể vẽ đủ một Tả sư huynh ngồi ngoài cửa, dù sao núi Lạc Phách hôm nay không thiếu chút thuật pháp thần tiên ấy.”
 
 Tả Hữu im lặng một lát rồi gật đầu: “Vậy trước tiên đi núi Lạc Phách một chuyến, sau đó ta đến Lão Long thành, vừa khéo xem kiếm thuật Ngụy Tấn có tiến bộ hay không. Lão đại kiếm tiên từng đặt kỳ vọng vào người này.”
 
@@ -364,7 +364,7 @@ Sau đó hắn hóa thành kiếm quang rộng lớn, đi thẳng đến địa 
 
 Thôi Sàm tiếp tục dạy học, không nói nửa lời với Tả kiếm tiên vượt châu đi xa, cũng không ngăn những người trẻ tuổi tạm thời phân tâm, mặc họ thần thái sáng láng xì xào bàn tán, đoán thân phận vị kiếm tiên kia.
 
-Tả Hữu lướt qua địa giới Bắc Nhạc, cuối cùng dừng ở núi Lạc Phách. Trần Noãn Thụ giúp mở cửa, hắn đến tổ sư đường Kỳ Sắc phong thắp hương trước. Bên ngoài, Hạt Gạo đã chuyển sẵn ghế, vị trí đặt ghế hết sức chú ý, không được sai chút nào. Tiểu cô nương áo đen thậm chí nằm rạp xuống đất, ngẩng đầu nhìn kỹ, chỉ sợ đặt không ngay ngắn.
+Tả Hữu lướt qua địa giới Bắc Nhạc, cuối cùng dừng ở núi Lạc Phách. Trần Noãn Thụ giúp mở cửa, hắn đến tổ sư đường Tễ Sắc phong thắp hương trước. Bên ngoài, Hạt Gạo đã chuyển sẵn ghế, vị trí đặt ghế hết sức chú ý, không được sai chút nào. Tiểu cô nương áo đen thậm chí nằm rạp xuống đất, ngẩng đầu nhìn kỹ, chỉ sợ đặt không ngay ngắn.
 
 Tả Hữu ngồi xuống chiếc ghế cuối cùng, thanh sam nhìn sang hai bên trái phải.
 

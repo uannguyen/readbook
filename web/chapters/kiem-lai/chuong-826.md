@@ -444,7 +444,7 @@ Nuôi cá.
 
 Có thể tâm ý tương thông với sơn chủ trẻ tuổi, mỗi người một câu, ý tưởng xa đến đâu cũng không ngại, Khương Thượng Chân và Thôi Đông Sơn đều làm được rất nhẹ nhàng.
 
-Bí mật nuôi vài tờ sơn thủy đệ báo chuyên “để ta nói một câu công đạo”, đồng thời lưu ý kính hoa thủy nguyệt tương lai ở Bảo Bình Châu, thật ra Trần Bình An đã nghĩ sẵn người phụ trách. Một là lão đạo mù Giả Thịnh ở cửa hàng Thảo Đầu, ngõ Kỵ Long, một là tiểu phu tử phòng thu chi Trương Gia Trinh trên Lạc Phách sơn.
+Bí mật nuôi vài tờ sơn thủy đệ báo chuyên “để ta nói một câu công đạo”, đồng thời lưu ý kính hoa thủy nguyệt tương lai ở Bảo Bình Châu, thật ra Trần Bình An đã nghĩ sẵn người phụ trách. Một là lão đạo mù Cổ Thịnh ở cửa hàng Thảo Đầu, ngõ Kỵ Long, một là tiểu phu tử phòng thu chi Trương Gia Trinh trên Lạc Phách sơn.
 
 Hắn hơi nhớ hành cung tránh nóng năm xưa. Kiếm tu nhất mạch Ẩn Quan ai cũng là cao thủ việc này, dù tự ra trận viết sơn thủy đệ báo cũng hạ bút thành văn: Lâm Quân Bích, Cố Kiến Long, Tào Cổn, Huyền Tham...
 

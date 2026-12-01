@@ -28,9 +28,9 @@ Trần Bình An hỏi:
 
 Khương Thượng Chân gật đầu:
 
-- Làm chủ nhà ba năm, đến chó cũng thấy sợ[?]. Ta lại da mặt mỏng, ngày nào cũng bị người ta chỉ thẳng mặt mắng, đành nhường chỗ cho tiểu tử Vi Ly[?] kia.
+- Làm chủ nhà ba năm, đến chó cũng thấy sợ[?]. Ta lại da mặt mỏng, ngày nào cũng bị người ta chỉ thẳng mặt mắng, đành nhường chỗ cho tiểu tử Vi Huỳnh kia.
 
-Trước khi bế quan, Khương Thượng Chân đã chính thức từ chức tông chủ trước một tổ sư đường gần như toàn gương mặt mới. Tông chủ mới của Ngọc Khuê tông là chủ nhân cũ của Cửu Dịch phong, kiếm tu Tiên Nhân cảnh Vi Tránh. Vi Miểu[?] cũng thuận thế rời chức tông chủ Chân Cảnh tông, nhường vị trí cho cung phụng đứng đầu hạ tông, tu sĩ Tiên Nhân cảnh xuất thân dã tu Thư Giản hồ là Lưu Lão Thành.
+Trước khi bế quan, Khương Thượng Chân đã chính thức từ chức tông chủ trước một tổ sư đường gần như toàn gương mặt mới. Tông chủ mới của Ngọc Khuê tông là chủ nhân cũ của Cửu Dịch phong, kiếm tu Tiên Nhân cảnh Vi Huỳnh. Hắn cũng thuận thế rời chức tông chủ Chân Cảnh tông, nhường vị trí cho cung phụng đứng đầu hạ tông, tu sĩ Tiên Nhân cảnh xuất thân dã tu Thư Giản hồ là Lưu Lão Thành.
 
 Vì thế Dương Phác mới gọi hắn là “Khương lão tông chủ”. Dĩ nhiên, tuổi tác của Khương Thượng Chân cũng chẳng còn trẻ.
 
@@ -320,7 +320,7 @@ Hắn búng ngón tay. Cối xay thứ nhất chuyển động, tiến tới ngh
 
 Khương Thượng Chân chậm rãi nói:
 
-- Võ phu thuần túy nhìn thế giới khác người tu đạo nhìn thiên địa. Sau khi nối lại trường sinh kiều, ngươi tu tâm tu hành không thể chê. Nhưng trong mắt ta, ngươi càng nhận mình là võ phu thuần túy, càng khó thật lòng xem mình là người tu đạo. Ngươi chưa từng khao khát chứng đạo trường sinh, càng chưa từng cho đó là việc nhất định phải làm. Trái lại, nhiều khi ngươi còn cố ý đi ngược dòng. Hiểu điều này rồi, quay lại xét mộng thật hay giả còn quan trọng đến vậy sao? Mộng cũng được, tỉnh cũng được, lẽ nào lòng ngươi vì thế chẳng còn nơi nương tựa? Một giấc mộng lớn có gì đáng sợ?
+- Võ phu thuần túy nhìn thế giới khác tu sĩ nhìn thiên địa. Sau khi nối lại trường sinh kiều, ngươi tu tâm tu hành không thể chê. Nhưng trong mắt ta, ngươi càng nhận mình là võ phu thuần túy, càng khó thật lòng xem mình là tu sĩ. Ngươi chưa từng khao khát chứng đạo trường sinh, càng chưa từng cho đó là việc nhất định phải làm. Trái lại, nhiều khi ngươi còn cố ý đi ngược dòng. Hiểu chuyện này rồi, quay lại xét mộng thật hay giả còn quan trọng đến vậy sao? Mộng cũng được, tỉnh cũng được, lẽ nào lòng ngươi vì thế chẳng còn nơi nương tựa? Một giấc mộng lớn có gì đáng sợ?
 
 Trần Bình An lắng nghe từng chữ, mắt chăm chú nhìn hai cảnh tượng kia. Rất lâu sau, hắn nhẹ người, gật đầu:
 

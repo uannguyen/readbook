@@ -166,7 +166,7 @@ Lão dẫn Lưu Thập Lục đến Bàng Giải phường, tòa đại học s�
 
 Lão tú tài một tay chắp sau lưng, một tay chỉ lên trời:
 
-- Từng có một vị thiên tướng phụ trách tiếp dẫn địa tiên phi thăng. Đương nhiên, địa tiên khi ấy đều biết nhân gian là “chân thật”, điều này rất đáng quý. So với “thiên tiên”, bọn họ trường sinh ở thế gian, dạo chơi trên mặt đất, được xưng là lục địa thần tiên. Nguyên Anh, Kim Đan bây giờ cũng gọi là địa tiên, thật ra hoàn toàn không thể so sánh. Tiên Nhân cảnh “cầu thực” kia, đại để chính là cầu sự chân thật, thể ngộ thiên đạo, giải thoát khỏi ràng buộc, cuối cùng phi thăng. Trong trận chém giết nghiêng trời lệch đất năm ấy, vị thiên tướng khoác bảo giáp “Đại Sương” này là người duy nhất lựa chọn tử chiến không lùi, bị một vị lão tiền bối... sai rồi, là tiền bối không già chút nào, vị ấy dùng một kiếm đóng đinh trên cửa lớn.
+- Từng có một vị thiên tướng phụ trách tiếp dẫn địa tiên phi thăng. Đương nhiên, địa tiên khi ấy đều biết nhân gian là “chân thật”, chuyện này rất đáng quý. So với “thiên tiên”, bọn họ trường sinh ở thế gian, dạo chơi trên mặt đất, được xưng là lục địa thần tiên. Nguyên Anh, Kim Đan bây giờ cũng gọi là địa tiên, thật ra hoàn toàn không thể so sánh. Tiên Nhân cảnh “cầu thực” kia, đại để chính là cầu sự chân thật, thể ngộ thiên đạo, giải thoát khỏi ràng buộc, cuối cùng phi thăng. Trong trận chém giết nghiêng trời lệch đất năm ấy, vị thiên tướng khoác bảo giáp “Đại Sương” này là người duy nhất lựa chọn tử chiến không lùi, bị một vị lão tiền bối... sai rồi, là tiền bối không già chút nào, vị ấy dùng một kiếm đóng đinh trên cửa lớn.
 
 Con chân long cuối cùng của thế gian trải qua muôn vàn khổ cực cũng phải chạy đến đây, không phải không có nguyên do. Chỉ cần Thanh Đồng thiên quân chịu mở lại Phi Thăng đài, nó sẽ có một đường sinh cơ. Trời đã mất, đương nhiên không thể nói đến phi thăng, nhưng chạy tới một bí cảnh núi sông vỡ nát nào đó không khó, đến lúc ấy mới thật là trời cao đất xa. Chỉ là Thanh Đồng thiên quân thân làm một trong những tội đồ lớn nhất thiên địa, tình cảnh gian nan chẳng khác Bồ Tát đất qua sông. Dù tự bảo vệ mình không khó, nhưng phải như mỗi ngày hai tay nâng hương quá đầu mới không đến mức hương khói đoạn tuyệt[?], tự nhiên không muốn vì một con chân long nhỏ bé mà phá hỏng quy củ lớn với ba vị cảnh giới mười lăm kia.
 
@@ -484,7 +484,7 @@ Của cải núi Lạc Phách hôm nay, ngoài tình hương khói với Ngụy 
 
 Đáng tiếc Lưu Thập Lục không thể gặp Chu Liễm có biệt hiệu là lão đầu bếp. Tiên sinh còn nói Bùi Tiền, đại đệ tử khai sơn của tiểu sư đệ, sớm muộn sẽ khiến cả thiên hạ chấn động, cho nên hắn rất tò mò.
 
-Mễ Dụ dùng tên giả là Dư Thước kiếm tiên, chưa dâng hương ở tổ sư đường Kỳ Sắc phong. Nhưng tại Bảo Bình châu, một kiếm tu Ngọc Phác cảnh đến từ Kiếm Khí Trường Thành thật ra có phân lượng không nhẹ.
+Mễ Dụ dùng tên giả là Dư Thước kiếm tiên, chưa dâng hương ở tổ sư đường Tễ Sắc phong. Nhưng tại Bảo Bình châu, một kiếm tu Ngọc Phác cảnh đến từ Kiếm Khí Trường Thành thật ra có phân lượng không nhẹ.
 
 Chỉ có điều vị kiếm tu này quả thật cũng quá phá của.
 
@@ -496,7 +496,7 @@ Sầm Uyên Ky có tên trong gia phả tổ sư đường núi Lạc Phách, đ
 
 Hai tỷ đệ Nguyên Bảo và Nguyên Lai[?] là đệ tử đích truyền của Lô Bạch Tượng, nghe nói vừa rời núi Lạc Phách chưa bao lâu, cho nên trên núi càng vắng vẻ.
 
-Ở Bái Kiếm đài, Thôi Sàm đang gặp bình cảnh Kim Đan cảnh; Tưởng Khứ trở thành luyện khí sĩ, hơn nữa đi theo một đường phù lục.
+Ở Bái Kiếm đài, Thôi Ngôi đang gặp bình cảnh Kim Đan cảnh; Tưởng Khứ trở thành luyện khí sĩ, hơn nữa đi theo một đường phù lục.
 
 Hoàn Vân lão chân nhân của Bắc Câu Lô Châu vân du đến đây, đặc biệt vì Tưởng Khứ mà lưu lại núi Lạc Phách một năm, truyền thụ phù lục thuật cho hắn. Bởi Tưởng Khứ tạm thời chưa phải đích truyền tổ sư đường núi Lạc Phách, việc truyền đạo không có nhiều kiêng kỵ, hai bên không có danh thầy trò nhưng có thực sư đồ.
 
@@ -508,7 +508,7 @@ Trương Gia Trinh cùng tuổi với hắn[?], vì không có tư chất tu hà
 
 Con rắn đen từ núi Lạc Phách chuyển đến Hôi Mông sơn tu hành xuất thân từ Kỳ Đôn sơn, nay đã là Long Môn cảnh. Sau khi hóa người, hắn là một thanh niên áo đen sắc mặt trắng bệch, mặc pháp bào “Nha Thanh” luyện từ xác rắn. Hắn dùng tên giả Vân Tử, tên thật là “Đức Chương”.
 
-Tên thật tương đương với nửa cái mạng. Nghe Tiểu Mễ Hạt nói, đó là “ý chỉ” của con ngỗng trắng kia, Vân Tử không dám không nghe theo.
+Tên thật tương đương với nửa cái mạng. Nghe Tiểu Mễ Lạp nói, đó là “ý chỉ” của con ngỗng trắng kia, Vân Tử không dám không nghe theo.
 
 Cũng may ngoài ban tên, Thôi Đông Sơn còn thưởng một món tiên gia trọng bảo thích hợp cho giao long tu luyện.
 
@@ -558,7 +558,7 @@ Võ phu, kiếm tu, nho sinh, luyện khí sĩ Đạo môn, đủ loại sơn tr
 
 Cũng có chút kỳ lạ.
 
-Hôm nay Chu Mễ Lạp kéo tên to con ngồi trên đỉnh núi, cùng nàng xem Sầm tỷ tỷ ngốc nghếch luyện quyền xuống núi. Thân hình Sầm Uyên Ky càng lúc càng nhỏ, khiến Tiểu Mễ Hạt vui vẻ đưa hai tay che miệng cười ha hả.
+Hôm nay Chu Mễ Lạp kéo tên to con ngồi trên đỉnh núi, cùng nàng xem Sầm tỷ tỷ ngốc nghếch luyện quyền xuống núi. Thân hình Sầm Uyên Ky càng lúc càng nhỏ, khiến Tiểu Mễ Lạp vui vẻ đưa hai tay che miệng cười ha hả.
 
 Cười xong, thấy không ai nhắc nàng phải thục nữ một chút, Chu Mễ Lạp hơi buồn, bèn định nói chuyện vui. Nàng quay đầu, nhẹ giọng hỏi Lưu Thập Lục:
 
@@ -612,7 +612,7 @@ Lưu Thập Lục cười xoa đầu nàng:
 
 - Cao lớn, gần trời, thật hâm mộ.
 
-Tiểu Mễ Hạt chắp tay nhìn xa, nỗi buồn nho nhỏ mà thật sự sầu não:
+Tiểu Mễ Lạp chắp tay nhìn xa, nỗi buồn nho nhỏ mà thật sự sầu não:
 
 - Nửa sơn chủ sư huynh, ta nói cho ngươi một bí mật. Thật ra ta cũng không phải thích tuần núi, nhưng mỗi ngày ở trên núi chỉ cắn hạt dưa, không có việc gì làm, không giúp được gì. Ngươi nói có sầu không? Cho nên mỗi lần tuần núi ta đều chạy rất nhanh, là ta lén lười biếng.
 
@@ -632,7 +632,7 @@ Lưu Thập Lục hiểu ý cười, nghiêm trang nói:
 
 - Vậy ngươi thật sự rất lợi hại. Có thể gõ tiểu sư đệ ta một cái, nếu truyền ra ngoài, thanh danh đại thủy quái hồ Câm Điếc thật sự còn lớn hơn trời.
 
-Tiểu Mễ Hạt vốn đang thần thái bay bổng, thoáng cái đã ảm đạm:
+Tiểu Mễ Lạp vốn đang thần thái bay bổng, thoáng cái đã ảm đạm:
 
 - Những câu đố kia đều là hắn dạy ta. Hắn không về nhà nữa, ta cũng sắp quên một hai câu rồi.
 
@@ -644,7 +644,7 @@ Lưu Thập Lục thở dài, sớm biết vậy đã hỏi tiên sinh xem chuy�
 
 Trong chớp mắt, hắn biến mất tại chỗ.
 
-Tiểu Mễ Hạt dùng sức chớp mắt. Sao tên to con lại chạy mất rồi? Nàng còn chưa hỏi câu đố nào khó hơn mà.
+Tiểu Mễ Lạp dùng sức chớp mắt. Sao tên to con lại chạy mất rồi? Nàng còn chưa hỏi câu đố nào khó hơn mà.
 
 Lưu Thập Lục đứng trên một cây cầu vòm màu vàng, khẽ nhíu mày.
 

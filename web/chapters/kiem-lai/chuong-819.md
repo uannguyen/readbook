@@ -90,7 +90,7 @@ Họ còn giỏi “đổi quyền”: tự mình đánh hai ba quyền, chỉ �
 
 Bởi vậy Khương Thượng Chân mới dặn Diệp Vân Vân chớ tùy tiện luận bàn với Võ thánh Ngô Cầu[?]. Quyền của vị Võ thánh ấy nặng đến mức gần như chẳng có võ đức; quyền cước Diệp Vân Vân cũng không nhẹ, tàn nhẫn chẳng kém.
 
-Võ phu chỉ cảnh Vương Nhật Khải[?] ở Bắc Câu Lô Châu từng nói Phái A Hương của Lôi Công miếu đánh quyền như cô nương, còn Diệp Vân Vân của Vân Thảo đường đánh như đàn ông. A Hương không gả cho Hoàng Y Vân[?] thật đáng tiếc.
+Võ phu chỉ cảnh Vương Nhật Khải[?] ở Bắc Câu Lô Châu từng nói Bái A Hương của Lôi Công miếu đánh quyền như cô nương, còn Diệp Vân Vân của Vân Thảo đường đánh như đàn ông. A Hương không gả cho Hoàng Y Vân[?] thật đáng tiếc.
 
 Bùi Tiền nhìn kỹ hơn một chút, cố nhịn mấy lần, cuối cùng vẫn truyền âm cho sư phụ:
 
@@ -184,7 +184,7 @@ Diệp Dĩ Nguy vẫn không tin hẳn:
 
 Sự huyền diệu của Tọa Vong đan còn ở chỗ nó như đặt hai môn thần trấn cửa tâm của tu sĩ, giúp trừ tà tránh uế. Khi luyện khí sĩ tọa vong nhập định, tâm thần chìm vào tiểu thiên địa, đan dược còn tựa một bộ pháp bào lông vũ khoác lên người Địa tiên Kim Đan, Nguyên Anh. Bởi thế nó có mỹ danh “Vũ Y hoàn”.
 
-Chuyện Lục Ung ghét võ phu cũng có nguyên do. Năm xưa một chân nhân Thanh Hổ cung đang hộ đạo cho đệ tử xuống núi thì bị võ phu Viễn Du cảnh đánh trọng thương, Kim Đan vỡ nát, đại đạo đoạn tuyệt. Về sau sư phụ của võ phu ấy lại bị Võ thánh Ngô Cầu[?] đánh trọng thương, cần Tọa Vong đan giữ mạng. Tên võ phu đích thân tới Thanh Hổ cung cúi đầu cầu thuốc, Lục Ung chỉ đóng cửa không gặp. Vị sư phụ chỉ cảnh[?] cầm cự mười năm rồi chết. Nếu có vài lò Tọa Vong đan, ông ta có thể sống thêm năm sáu năm nữa. Ân oán trên núi xoay chuyển chẳng khác phong thủy; người ngoài xem chuyện cười thì cứ lén xem, có bật cười cũng đừng quá lớn tiếng.
+Chuyện Lục Ung ghét võ phu cũng có nguyên do. Năm xưa một chân nhân Thanh Hổ cung đang hộ đạo cho đệ tử xuống núi thì bị võ phu Viễn Du cảnh đánh trọng thương, Kim Đan vỡ nát, đại đạo đoạn tuyệt. Về sau sư phụ của võ phu ấy lại bị Võ thánh Ngô Cầu[?] đánh trọng thương, cần Tọa Vong đan giữ mạng. Tên võ phu đích thân tới Thanh Hổ cung cúi đầu cầu thuốc, Lục Ung chỉ đóng cửa không gặp. Vị sư phụ chỉ cảnh[?] cầm cự mười năm rồi chết. Nếu có vài lò Tọa Vong đan, lão có thể sống thêm năm sáu năm nữa. Ân oán trên núi xoay chuyển chẳng khác phong thủy; người ngoài xem chuyện cười thì cứ lén xem, có bật cười cũng đừng quá lớn tiếng.
 
 Diệp Vân Vân gật đầu:
 
@@ -302,11 +302,11 @@ Hai thầy trò quay đi, Tào Mạt còn như vô tình chỉnh lại trai gi�
 
 Ngoài phố, cả Trần Bình An lẫn Bùi Tiền đều nghe rõ. Nàng bật cười:
 
-- Sư phụ, bản lĩnh mắng người của ông ta cao thật. Mắng mình còn độc hơn mắng người khác.
+- Sư phụ, bản lĩnh mắng người của lão cao thật. Mắng mình còn độc hơn mắng người khác.
 
 Bùi Tiền lại nói:
 
-- Đạo tâm người này bẩn thỉu không chịu nổi. Kim Đỉnh quan chọn ông ta làm thủ tịch cung phụng, môn phong e cũng chẳng tốt đến đâu.
+- Đạo tâm người này bẩn thỉu không chịu nổi. Kim Đỉnh quan chọn lão làm thủ tịch cung phụng, môn phong e cũng chẳng tốt đến đâu.
 
 Trần Bình An đáp một tiếng, rồi nhíu mày. Hắn có cảm giác chuyện này còn chỗ sơ suất nhưng nhất thời không tìm ra. Đó là trực giác của người từng chịu đủ đòn đau mà nhớ lâu, chẳng có đạo lý rõ ràng nào để giảng.
 
@@ -636,7 +636,7 @@ Nữ quỷ quay đầu nhìn khách:
 
 - Trông công tử lạ mặt.
 
-- Cô nương thấy lạ là phải. Chừng hai mươi năm trước ta đi qua đây, gặp đoàn đón dâu của phủ quân, sau còn may mắn gặp chính ông ấy. Khi ấy chưa kịp uống chén rượu hoa lan, hôm nay ngang qua muốn bù lại.
+- Cô nương thấy lạ là phải. Chừng hai mươi năm trước ta đi qua đây, gặp đoàn đón dâu của phủ quân, sau còn may mắn gặp chính phủ quân. Khi ấy chưa kịp uống chén rượu hoa lan, hôm nay ngang qua muốn bù lại.
 
 Nàng ngẩn ra, hơi nghi. Năm ấy mình ở trong đoàn đón dâu, sao không nhớ mặt người này?
 
@@ -648,7 +648,7 @@ Bùi Tiền nắm gậy trúc, mỉm cười. Nữ quỷ bỗng reo:
 
 - Là ngươi! Hồi ấy còn là một thiếu niên... một công tử trẻ. Thảo nào ta không nhận ra.
 
-Người thường chưa chắc thấy được đoàn sơn thần đón dâu. Hoặc dương khí quá yếu, hoặc là người tu đạo xuống núi. Nữ quỷ thầm tiếc, khách này chắc không phải cao nhân, nếu không sao mới hai mươi năm diện mạo đã đổi khác đến vậy.
+Người thường chưa chắc thấy được đoàn sơn thần đón dâu. Hoặc dương khí quá yếu, hoặc là tu sĩ xuống núi. Nữ quỷ thầm tiếc, khách này chắc không phải cao nhân, nếu không sao mới hai mươi năm diện mạo đã đổi khác đến vậy.
 
 Phủ sơn thần Kim Hoàng và phủ hồ quân Tùng Châm nay là một nhà, phủ quân cùng hồ quân phu nhân hẳn còn giống thần tiên đạo lữ hơn tu sĩ trên núi. Vậy mà hai phủ vẫn bị chuyện dưới núi quấy nhiễu. Nếu không, bên đình kia nào dám nói lời phong cấm. Tu sĩ Quan Hải cảnh không yếu, nhưng bình thường chẳng dám ngông nghênh trước hai phủ. Rốt cuộc ai cũng dựa vào cây lớn sau lưng; vấn đề là phủ Kim Hoàng nằm trong Bắc Tấn.
 

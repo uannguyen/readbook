@@ -52,7 +52,7 @@ Trần Bình An chắp tay đáp lễ:
 
 - Xin chào đạo nhân Long Châu.
 
-Diêu Tiên Chi lười đáp lễ, nén cười nhìn hai người. Vừa gặp mặt mà không đánh nhau, thật sự xem như đã tu tâm dưỡng tính, không hổ là người tu đạo.
+Diêu Tiên Chi lười đáp lễ, nén cười nhìn hai người. Vừa gặp mặt mà không đánh nhau, thật sự xem như đã tu tâm dưỡng tính, không hổ là tu sĩ.
 
 Hắn định tháo hồ lô bên hông uống rượu xem náo nhiệt, lại bị Trần Bình An vỗ cánh tay:
 
@@ -174,7 +174,7 @@ Thấy người trẻ tuổi áo xanh giống văn sĩ chỉ cười không nói
 
 - Trần kiếm tiên hôm nay không phải khách quý của Thần Cương phong, Kim Đỉnh quán hoặc Thanh Hổ cung sao? Cho dù đến thành Thận Cảnh, thế nào cũng không nên tới Hoàng Hoa quán. Giữa chúng ta không có gì để ôn chuyện. Chẳng lẽ đây là ý của hoàng đế bệ hạ?
 
-- Nếu là ý bệ hạ, vậy thật sự lo xa rồi. Bần đạo tự biết mình như con bọ ngựa, không lay nổi cây lớn[?], bởi vô tâm cũng vô lực. Đại cục đã định, một nước thái bình, thiên hạ trở lại yên ổn, bần đạo là người tu đạo càng hiểu thiên mệnh không thể trái.
+- Nếu là ý bệ hạ, vậy thật sự lo xa rồi. Bần đạo tự biết mình như con bọ ngựa, không lay nổi cây lớn[?], bởi vô tâm cũng vô lực. Đại cục đã định, một nước thái bình, thiên hạ trở lại yên ổn, bần đạo là tu sĩ càng hiểu thiên mệnh không thể trái.
 
 - Trần kiếm tiên dù không tin đạo nhân Long Châu, ít nhất cũng nên tin ánh mắt của mình. Lưu Mậu chưa bao giờ là người thật sự thông minh, nhưng không đến mức ngu xuẩn như châu chấu đá xe, đối địch với đại thế. Đúng không?
 
@@ -460,7 +460,7 @@ Dám sao? Người có tâm há lại không nghĩ thêm vài phần? Lui một 
 
 Cho nên vụ mua bán này với Trần Bình An chỉ có thiệt ít hay thiệt nhiều.
 
-Chỗ lòng người quỷ vực đáng sợ nhất là dù tiên sinh, sư huynh và tam sư huynh Lưu Thập Lục không để tâm, Trần Bình An vẫn mong Văn Thánh nhất mạch khai chi tán diệp nhất. Một khi hắn để tâm, hoặc vì thế hành động, sẽ rút dây động rừng đến cả văn mạch, từ tiên sinh, sư huynh đến mọi người ở tổ sư đường Lạc Phách sơn, Kỳ Sắc phong.
+Chỗ lòng người quỷ vực đáng sợ nhất là dù tiên sinh, sư huynh và tam sư huynh Lưu Thập Lục không để tâm, Trần Bình An vẫn mong Văn Thánh nhất mạch khai chi tán diệp nhất. Một khi hắn để tâm, hoặc vì thế hành động, sẽ rút dây động rừng đến cả văn mạch, từ tiên sinh, sư huynh đến mọi người ở tổ sư đường Lạc Phách sơn, Tễ Sắc phong.
 
 Chuyện còn có thể liên lụy Hạo Nhiên thiên hạ và thành Phi Thăng ở thiên hạ thứ năm, kéo theo những cuộc tranh đấu ngấm ngầm khác[?].
 
@@ -662,7 +662,7 @@ Lão giả họ Bùi nói tiếp:
 
 - Người trẻ tuổi ấy trưởng thành cực nhanh, hôm nay đã trở thành... quỷ trong mắt rất nhiều người đi đêm. May mắn thì hai bên lướt qua, không may thì gặp quỷ. Ví dụ như Lưu Mậu tối nay.
 
-Người hộ đạo lớn nhất trên đời rốt cuộc là chính người tu đạo. Không những hộ đạo nhiều nhất mà còn lâu nhất. Ngoài đạo tâm, đời người có quá nhiều điều bất trắc.
+Người hộ đạo lớn nhất trên đời rốt cuộc là chính tu sĩ. Không những hộ đạo nhiều nhất mà còn lâu nhất. Ngoài đạo tâm, đời người có quá nhiều điều bất trắc.
 
 Thần tiên khó cứu người muốn chết[?].
 
@@ -716,7 +716,7 @@ Thân hình hắn chợt lóe, lần theo dấu vết kiếm khí, súc địa s
 
 Trước khi hắn tới chùa, một thiếu niên áo trắng đã phá màn mưa lướt đến, giận dữ nói:
 
-- Cuối cùng cũng tìm được ngươi rồi, Bùi Diệp[?]! Tốt, tốt, tốt! Không hổ là một trong Tam Tuyệt Hạo Nhiên, sư phụ của nửa kiếm thuật Bạch Dã!
+- Cuối cùng cũng tìm được ngươi rồi, Bùi Sàm! Tốt, tốt, tốt! Không hổ là một trong Tam Tuyệt Hạo Nhiên, sư phụ của nửa kiếm thuật Bạch Dã!
 
 Lão quản gia dùng tên giả Bùi Văn Nguyệt sớm đã bước ra khỏi phòng, ngăn cách thiên địa. Nhìn thiếu niên áo trắng, lão lắc đầu:
 
@@ -726,7 +726,7 @@ Thôi Đông Sơn nhảy dựng, nhổ một bãi nước bọt:
 
 - Bằng không ta đến chịu chết sao? Hả? Lão khốn kiếp, dám đánh lén tiên sinh của ta, chán sống rồi phải không? Mẹ nó, không biết sư bá lão tử là ai sao? Tả đại kiếm tiên đã tìm ngươi trên biển suốt một trăm năm! Có biết lão tử còn sư bá nào không? Lưu Thập Lục, bạn tri kỷ của Bạch Dã! Mau quỳ xuống dập đầu nhận sai với lão tử...
 
-Theo lịch cũ của Hạo Nhiên thiên hạ từng có Tam Tuyệt: toán thuật Trâu Tử, đạo thuật Thiên Sư, kiếm thuật Bùi Lẫm[?]. Ngoài Thiên Sư phủ Long Hổ sơn vẫn dựa vào đạo pháp của các đời Đại Thiên Sư sừng sững trên đỉnh núi Hạo Nhiên, hai người còn lại đã sớm không rõ tung tích.
+Theo lịch cũ của Hạo Nhiên thiên hạ từng có Tam Tuyệt: toán thuật Trâu Tử, đạo thuật Thiên Sư, kiếm thuật Bùi Sàm. Ngoài Thiên Sư phủ Long Hổ sơn vẫn dựa vào đạo pháp của các đời Đại Thiên Sư sừng sững trên đỉnh núi Hạo Nhiên, hai người còn lại đã sớm không rõ tung tích.
 
 Thôi Đông Sơn đột nhiên im bặt, thần sắc phức tạp.
 
@@ -734,4 +734,4 @@ Tiên sinh đã luyện hóa áo bào xám của Long Quân thành vỏ kiếm. 
 
 Có qua có lại, đồng thời phá vỡ một tòa tiểu thiên địa của đối phương.
 
-Một kiếm phá màn trời, trực tiếp hỏi kiếm Bùi Chẩn[?].
+Một kiếm phá màn trời, trực tiếp hỏi kiếm Bùi Sàm.

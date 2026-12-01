@@ -144,7 +144,7 @@ Chu Mễ cười hì hì:
 
 Trần Noãn Thụ nhịn cười nói:
 
-- Hạt Gạo Nhỏ giúp Tả tiên sinh chuyển ghế tới ngoài cửa tổ sư đường đỉnh Kỳ Sắc. Tả tiên sinh thức dậy định tự chuyển về, Hạt Gạo Nhỏ hung dữ lắm, lớn tiếng nói “Ta không đồng ý”, khiến Tả tiên sinh khó xử.
+- Hạt Gạo Nhỏ giúp Tả tiên sinh chuyển ghế tới ngoài cửa tổ sư đường đỉnh Tễ Sắc. Tả tiên sinh thức dậy định tự chuyển về, Hạt Gạo Nhỏ hung dữ lắm, lớn tiếng nói “Ta không đồng ý”, khiến Tả tiên sinh khó xử.
 
 Hạt Gạo Nhỏ che miệng cười, ngồi trên ghế lắc đầu đung đưa chân:
 

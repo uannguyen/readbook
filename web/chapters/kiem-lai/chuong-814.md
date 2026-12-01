@@ -10,7 +10,7 @@ Lão chẳng để tâm đến khí thế võ phu cuồn cuộn nơi cửa núi.
 
 Khương Thượng Chân lại tỏ ra sốt ruột, nói nhanh như sợ chậm một câu Trần Bình An sẽ chịu thiệt:
 
-- Người tốt huynh, ngươi uống rượu quá chén rồi à? Tiên nhân giấy gì chứ! Phù lục thần thông của Hàn tông chủ đứng đầu Đồng Diệp châu, còn được gọi là người thứ hai của giới phù lục Hạo Nhiên[?]. Không thể khinh địch. Bí pháp chính tông Tam Sơn của ông ấy khí tượng nghiêm cẩn, xét về thanh thế chẳng kém Ngũ Lôi chính pháp của Long Hổ sơn. Ông ấy đặc biệt tinh thông hai loại phù thủy, thổ, lại có tiên thuật bàng môn Phù Loan Hàng Chân[?] độc nhất vô nhị...
+- Người tốt huynh, ngươi uống rượu quá chén rồi à? Tiên nhân giấy gì chứ! Phù lục thần thông của Hàn tông chủ đứng đầu Đồng Diệp châu, còn được gọi là người thứ hai của giới phù lục Hạo Nhiên[?]. Không thể khinh địch. Bí pháp chính tông Tam Sơn của lão khí tượng nghiêm cẩn, xét về thanh thế chẳng kém Ngũ Lôi chính pháp của Long Hổ sơn. Lão đặc biệt tinh thông hai loại phù thủy, thổ, lại có tiên thuật bàng môn Phù Loan Hàng Chân[?] độc nhất vô nhị...
 
 Hàn Ngọc Thụ mặc hắn phơi bày gốc gác. Người trẻ tuổi kia cũng vểnh tai nghe, trong lúc tay vẫn bận rộn. Lão chẳng buồn ngăn cản.
 
@@ -26,7 +26,7 @@ Hàn Ngọc Thụ phất tay áo, bảo con gái khỏi nổi giận. Khương T
 
 Cũng trong cái phất tay áo ấy, lão đánh tan mấy lá phù Trần Bình An đã lén giấu quanh núi sông. Giở trò bày trận trước mặt Hàn Ngọc Thụ, chẳng khác nào múa rìu qua mắt thợ.
 
-Dẫu vậy, Hàn Ngọc Thụ vẫn kiêng dè vị tông chủ tiền nhiệm của Ngọc Khuê tông, nhất là thanh phi kiếm bản mệnh Lá Liễu đã tổn hại của hắn. Hồi Khương Thượng Chân còn ở Ngọc Phác cảnh, hắn từng tuyên bố dùng Lá Liễu chém tiên nhân. Chuyện ấy không phải lời khoác lác. Từ Phi Thăng cảnh rơi xuống Tiên Nhân cảnh[?], Khương Thượng Chân ngày nay không còn tế được phi kiếm bản mệnh. Nếu không chắc điều đó, Hàn Ngọc Thụ sẽ chỉ cứu con gái rồi lập tức rời khỏi Thái Bình sơn. Lão hiểu rõ chuyện phân thắng bại với người khác trên núi còn phải xét lá bài chưa lật, không thể chỉ nhìn cảnh giới ghi trong gia phả. Chính danh tiếng Lá Liễu đã đủ khiến lão thận trọng đến thế.
+Dẫu vậy, Hàn Ngọc Thụ vẫn kiêng dè vị tông chủ tiền nhiệm của Ngọc Khuê tông, nhất là thanh phi kiếm bản mệnh Lá Liễu đã tổn hại của hắn. Hồi Khương Thượng Chân còn ở Ngọc Phác cảnh, hắn từng tuyên bố dùng Lá Liễu chém tiên nhân. Chuyện ấy không phải lời khoác lác. Từ Phi Thăng cảnh rơi xuống Tiên Nhân cảnh[?], Khương Thượng Chân ngày nay không còn tế được phi kiếm bản mệnh. Nếu không chắc chuyện đó, Hàn Ngọc Thụ sẽ chỉ cứu con gái rồi lập tức rời khỏi Thái Bình sơn. Lão hiểu rõ chuyện phân thắng bại với người khác trên núi còn phải xét lá bài chưa lật, không thể chỉ nhìn cảnh giới ghi trong gia phả. Chính danh tiếng Lá Liễu đã đủ khiến lão thận trọng đến thế.
 
 Miễn Khương Thượng Chân không tự mình xuất thủ, hắn nói toạc bí mật cũng chẳng sao. Hàn Ngọc Thụ tự tin cả cảnh giới lẫn đạo pháp của mình đều đứng cao hơn người trẻ tuổi kia.
 
@@ -62,7 +62,7 @@ Người trước mắt chiếm đủ cả hai điều ấy. Tuổi chưa đến
 
 Sự điềm nhiên của Khương Thượng Chân lại khiến Hàn Ngọc Thụ nghiêng về khả năng hắn đã ra tay với con gái mình. Với thân phận, cảnh giới và bản lĩnh chém giết của Khương Thượng Chân, việc ấy chẳng khác nào lấy lớn hiếp nhỏ. Ngay chính Hàn Ngọc Thụ cũng không tin mình có thể phân thắng bại sinh tử với hắn. Ở Đồng Diệp châu, nếu luận chiến công, Khương Thượng Chân ngồi ghế đầu, người thứ hai còn cách hắn rất xa.
 
-Giáng Thụ là một tu sĩ Ngọc Phác cảnh thực thụ. Nàng lại nghiến răng nghiến lợi với Khương Thượng Chân như thế, dù trước đây hai người gần như chưa giao tiếp. Lão càng nghĩ càng thấy hẳn chính Khương đã bắt nàng. Con gái lão vốn biết đại thể, khéo xét thời thế. Vì vậy lão mới dẫn nàng đi lại giữa các tiên gia, vun đắp tình hương khói và giúp Vạn Dao tông kết nối các mối quan hệ.
+Giáng Thụ là một tu sĩ Ngọc Phác cảnh thực thụ. Nàng lại nghiến răng nghiến lợi với Khương Thượng Chân như thế, dù trước đây hai người gần như chưa giao tiếp. Lão càng nghĩ càng thấy hẳn chính Khương đã bắt nàng. Con gái lão vốn biết đại thể, khéo xét thời thế. Vì vậy lão mới dẫn nàng đi lại giữa các tiên gia, vun đắp tình hương khói và giúp Vạn Dao tông kết nối các quan hệ.
 
 Trên núi có câu đùa rằng lúm đồng tiền của nữ tử là phi kiếm sắc bén nhất thế gian. Đẹp thì một kiếm đâm trúng lòng người, không đẹp thì một kiếm đâm mù mắt. Người từng nói câu ấy bây giờ đang ngồi uống rượu nơi cửa núi.
 
@@ -96,7 +96,7 @@ Trần Bình An nắm chuôi đao hẹp đang cắm nghiêng dưới đất, khu
 
 Hàn Ngọc Thụ lạnh mắt nhìn. Giáng Thụ lại thua một mãng phu như thế này sao? Chuyện lộ ra ngoài, lão và Vạn Dao tông còn mặt mũi nào?
 
-Lưỡi đao chém vào khoảng không. Dây lửa tránh được nhát đao, quấn chặt cánh tay cầm đao của Trần Bình An. Hơn mười trượng chân hỏa lập tức co lại. Hàn Ngọc Thụ động niệm, lửa hóa rồng, men theo trường sinh kiều mà xông vào các khí phủ. Linh khí tích góp trong thân người tu đạo chẳng khác núi rừng cỏ cây, gặp rồng lửa liền bị đốt sạch.
+Lưỡi đao chém vào khoảng không. Dây lửa tránh được nhát đao, quấn chặt cánh tay cầm đao của Trần Bình An. Hơn mười trượng chân hỏa lập tức co lại. Hàn Ngọc Thụ động niệm, lửa hóa rồng, men theo trường sinh kiều mà xông vào các khí phủ. Linh khí tích góp trong thân tu sĩ chẳng khác núi rừng cỏ cây, gặp rồng lửa liền bị đốt sạch.
 
 Hàn Giáng Thụ sáng mắt. Cha nàng đã dùng đến sợi tinh túy nhất của Tam Muội Chân Hỏa trong hồ lô cổ. Trong tiểu động thiên của Càn Khôn hồ lô, nhiều đời tổ sư Vạn Dao tông đã lấy long tiên và vô số dị bảo nuôi ngọn lửa ấy suốt mấy nghìn năm. Họ đốt cả bảo vật thuộc mộc để dưỡng lửa, cuối cùng mới có ba hạt chân hỏa tinh thuần, mỗi hạt nhỏ như bấc đèn. Phi kiếm bản mệnh của một kiếm tiên Ngọc Phác cảnh cũng khó chém đứt sợi lửa ấy.
 
@@ -204,7 +204,7 @@ Trong phạm vi mấy trăm dặm của Thái Bình sơn, mây trắng dâng t�
 
 Chân thân Hàn Ngọc Thụ khẽ thở ra. Từ khí phủ bản mệnh bay ra một lá phù xanh biếc chứa thủy vận tinh thuần.
 
-Hàn Giáng Thụ biến sắc. Phụ thân đã thực sự muốn giết người ấy sao? Bằng không sao phải dùng lá phù này?
+Hàn Giáng Thụ biến sắc. Phụ thân đã thật sự muốn giết người ấy sao? Bằng không sao phải dùng lá phù này?
 
 Đó là một trong sáu đại bí phù của phúc địa Tam Sơn. Vạn Dao tông có bí kíp truyền đời, nhưng mỗi thế hệ chỉ một người luyện được lá phù. Kẻ khác dù lén đọc thuộc hết đạo quyết cũng không làm nổi.
 
@@ -264,7 +264,7 @@ Hàn Giáng Thụ vừa thẹn vừa giận. Hàn Ngọc Thụ nhíu mày. Chẳ
 
 Lão chợt nhớ một đệ tử từng nói Giáng Thụ vô cớ truy sát một kẻ giàu có mang biệt danh “Thiện Tài đồng tử”[?]. Khi ấy tin báo về Vạn Dao tông lại nói kẻ đó là đích truyền Đồng Diệp tông. Lão không hỏi tiếp, bởi Đồng Diệp tông thuở ấy như mặt trời ban trưa. Lão tổ Đỗ Mậu là Phi Thăng cảnh duy nhất của Đồng Diệp châu, lại có pháp bảo bản mệnh chuyên nuốt kiếm thuyền[?], khắc chế kiếm tiên.
 
-Hàn Ngọc Thụ thôi nghĩ. Dính đến Khương Thượng Chân thì chuyện nào cũng rối. May mà tông chủ Ngọc Khuê tông ngày nay là Vi Tránh.
+Hàn Ngọc Thụ thôi nghĩ. Dính đến Khương Thượng Chân thì chuyện nào cũng rối. May mà tông chủ Ngọc Khuê tông ngày nay là Vi Huỳnh.
 
 Hàn Giáng Thụ không nhịn được:
 

@@ -204,7 +204,7 @@ Nàng lạnh lùng nói:
 
 - Có ý giết người mà còn muốn lừa ta giữ sức khi chém giết, ngươi không phải người quân tử[?].
 
-Khí thế Trần Bình An đột nhiên biến đổi, chẳng còn nửa điểm giận dữ. Hắn nhẹ nhàng gật đầu, vẻ mặt hết sức tán đồng, còn hơi áy náy, nhưng ngoài miệng lại nói:
+Khí thế Trần Bình An đột nhiên biến đổi, chẳng còn nửa điểm giận dữ. Hắn khẽ gật đầu, vẻ mặt hết sức tán đồng, còn hơi áy náy, nhưng ngoài miệng lại nói:
 
 - Ta đến từ ngõ nhỏ nơi nhân gian, ngươi đến từ vầng trăng sáng trên trời. Xa Nguyệt cô nương là trích tiên nhân trong sách, so đo với ta làm gì? Chẳng phải cô nương đang bắt nạt người sao? Như vậy không tốt lắm, về sau sửa đi.
 
@@ -286,7 +286,7 @@ Thật sự coi mình là Tiêu Tiêu ra quyền sao?!
 
 Chỉ nhìn quyền đầu tiên của Xa Nguyệt, ngay cả một người luôn coi trọng đối thủ như Trần Bình An cũng nhận ra quyền pháp của nàng quá thô, thần ý quá giả, nội tình quá kém.
 
-Có lẽ điểm duy nhất đáng nói của vị võ phu do ánh trăng tạo thành này là tốc độ không chậm, có vài phần giống lúc Úc Phu hỏi quyền năm đó.
+Có lẽ điểm duy nhất đáng nói của vị võ phu do ánh trăng tạo thành này là tốc độ không chậm, có vài phần giống lúc Úc Dận Phu hỏi quyền năm đó.
 
 Một thân áo đỏ tươi, tay áo tung bay, hắn cầm song đao không ngừng xê dịch, đuổi theo kẻ địch, ánh đao cắt ngang trời đất.
 

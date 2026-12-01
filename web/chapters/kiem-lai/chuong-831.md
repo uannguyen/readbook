@@ -56,7 +56,7 @@ Nghe tới đó, Trần Bình An cười:
 
 - Du ký có quyển hạ làm điểm mấu chốt hay không, chỉ xem người ấy có bình yên thoát khốn, về quê khai tông lập phái được không.
 
-May những điều này chỉ là xem lại ván cờ. May Liễu Thanh Phong không phải người viết sách.
+May những chuyện này chỉ là xem lại ván cờ. May Liễu Thanh Phong không phải người viết sách.
 
 Người đọc sách chỉ biết ngồi yên bàn suông thật ra chẳng gây nổi sóng. Diệu bút sinh hoa, trước tác đầy mình, có khi vẫn chẳng địch một bài đồng dao đã làm trời long đất lở [?]. Nhưng người đọc sách đứng vững được nơi quan trường, nhất là còn một bước lên mây, chớ dễ trêu.
 
@@ -424,7 +424,7 @@ Rồi cả hai im lặng.
 
 Trần Bình An quay đầu, thấy lão thần sắc tự nhiên, nghiêng tựa bàn đá nhìn xa ngoài vách, mặt cười, thậm chí mấy phần... thoải mái. Như đại mộng cuối cùng tỉnh, cũng như người mệt mỏi mãi chẳng ngủ được cuối cùng rơi vào mộng ngọt. Tựa ngủ chẳng ngủ, tựa tỉnh chẳng tỉnh, cả người trong trạng thái huyền diệu.
 
-Đó chẳng phải trạng thái võ phu thuần túy nên có, giống người tu đạo đã chứng đạo, đắc đạo, biết đạo hơn [?].
+Đó chẳng phải trạng thái võ phu thuần túy nên có, giống tu sĩ đã chứng đạo, đắc đạo, biết đạo hơn [?].
 
 Ngụy Bách cảm ứng, lập tức hiện ở Lạc Phách sơn, nhưng chẳng dám gần bàn đá, chỉ đứng hành lang trúc lâu.
 
@@ -514,7 +514,7 @@ Trần Linh Quân theo sát sơn quân, miệng từng tiếng Ngụy lão ca, s
 
 Từ lúc tới Lạc Phách sơn, thái độ nó với Ngụy sơn quân luôn lên xuống như vậy, có ranh rất rõ: sơn chủ đi xa, trong nhà chẳng chỗ dựa, nó khách khí hơn; lão gia ở núi, nó chẳng khách sáo với Ngụy lão ca.
 
-Người tu đạo leo núi thường nhớ đòn chẳng nhớ ăn; Cảnh Thanh đại gia ngược lại, chỉ nhớ ăn, chẳng nhớ đòn.
+Tu sĩ leo núi thường nhớ đòn chẳng nhớ ăn; Cảnh Thanh đại gia ngược lại, chỉ nhớ ăn, chẳng nhớ đòn.
 
 Một đứa trẻ mặt sưng vù khập khiễng tới bàn đá, hai tay chẳng chắp sau lưng nữa.
 

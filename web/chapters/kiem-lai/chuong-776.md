@@ -8,11 +8,11 @@ Thiên hạ có đạo thì xuất hiện, không có đạo thì ẩn mình. L�
 
 Cho nên Lưu Thập Lục, người ngoài mang thân phận sư huynh sơn chủ này, càng ngày càng có ấn tượng tốt với Lạc Phách sơn.
 
-Nhưng trong lòng hắn có một nghi hoặc. Người nàng gặp lại trước đây rốt cuộc là kiếm thị năm đó theo vị tồn tại chí cao chinh phạt bốn phương, cũng chính là thứ đời sau gọi là tiên kiếm chi linh? Hay nàng vốn là chủ nhân thật sự của kiếm thị kia, cố ý đổi khuôn mặt để lừa gạt người đời sau? Bởi theo Lưu Thập Lục thấy, kiếm thị hay kiếm linh kia đều không tồn tại, ít nhất không phải tồn tại hoàn chỉnh[?].
+Nhưng trong lòng hắn có một nghi hoặc. Người hắn gặp lại trước đây rốt cuộc là kiếm thị năm đó theo vị tồn tại chí cao chinh phạt bốn phương, cũng chính là thứ đời sau gọi là tiên kiếm chi linh? Hay nàng vốn là chủ nhân thật sự của kiếm thị kia, cố ý đổi khuôn mặt để lừa gạt người đời sau? Bởi theo Lưu Thập Lục thấy, kiếm thị hay kiếm linh kia đều không tồn tại, ít nhất không phải tồn tại hoàn chỉnh[?].
 
 Hắn đã hỏi, đáng tiếc nàng không trả lời. Ánh mắt nàng vẫn lạnh lùng như trước, thậm chí khinh thường chẳng buồn để ý.
 
-Hôm nay Mễ Dụ không đi cùng Tiểu Mễ Hạt, mà lên bậc thang tìm Lưu Thập Lục đang ngồi dưới đất.
+Hôm nay Mễ Dụ không đi cùng Tiểu Mễ Lạp, mà lên bậc thang tìm Lưu Thập Lục đang ngồi dưới đất.
 
 Mễ Dụ ngồi xuống bên cạnh, nói: “Có Lưu tiên sinh ở Lạc Phách sơn, ta yên tâm rồi.”
 
@@ -62,13 +62,13 @@ Mễ Dụ gật đầu: “Gặp nhiều rồi, chẳng có gì lạ.”
 
 Nói đến chuyện này, Mễ Dụ rất thích kiếm tiên[?]. Lưu Thập Lục không nói gì nữa.
 
-Trên Lạc Phách sơn, một tiểu cô nương áo đen tung tăng. Trước tiên nàng cùng Noãn Thụ tỷ tỷ quét dọn tổ sư đường ở Kỳ Sắc phong, sau đó một mình tuần núi. Hôm nay tâm tình nàng không tệ, đại khái vì quen được bằng hữu mới. Nàng chạy không nhanh, cũng không bay nhanh[?], vui vẻ hát câu đố: “Một tiểu cô nương, ngồi giữa nước, mặc áo đỏ, chống thuyền chẳng cần chèo. Đoán không ra là gì... Bình đỏ nho nhỏ, chứa đầy sủi cảo đỏ. Cả đám đoán không ra, cứ vò đầu bứt tóc...”
+Trên Lạc Phách sơn, một tiểu cô nương áo đen tung tăng. Trước tiên nàng cùng Noãn Thụ tỷ tỷ quét dọn tổ sư đường ở Tễ Sắc phong, sau đó một mình tuần núi. Hôm nay tâm tình nàng không tệ, đại khái vì quen được bằng hữu mới. Nàng chạy không nhanh, cũng không bay nhanh[?], vui vẻ hát câu đố: “Một tiểu cô nương, ngồi giữa nước, mặc áo đỏ, chống thuyền chẳng cần chèo. Đoán không ra là gì... Bình đỏ nho nhỏ, chứa đầy sủi cảo đỏ. Cả đám đoán không ra, cứ vò đầu bứt tóc...”
 
 Lưu Thập Lục đặt hai tay lên đầu gối: “Kiếm tiên, ta không tiễn. Sau này gặp lại ở Lão Long thành, uống rượu xong, ngươi cũng không cần tiễn ta.”
 
 Mễ Dụ cười khổ: “Họ Mễ.”
 
-Hắn lại nhoẻn miệng cười: “Tiểu Noãn Thụ và Tiểu Mễ Hạt, xin Lưu tiên sinh che chở nhiều hơn.”
+Hắn lại nhoẻn miệng cười: “Tiểu Noãn Thụ và Tiểu Mễ Lạp, xin Lưu tiên sinh che chở nhiều hơn.”
 
 “Kiếm tiên cứ yên tâm, có ta ở đây, sẽ không có vạn nhất.”
 
@@ -76,7 +76,7 @@ Lưu Thập Lục nói lời hứa ấy vô cùng nhẹ nhàng. Sau đó hắn c
 
 Mễ Dụ không còn để ý cách gọi kiếm tiên thiếu chữ Mễ nữa. Xem ra tính toán bao nhiêu lần cũng vô dụng.
 
-Kiếm tiên thanh sam cười tiêu sái đứng dậy, trịnh trọng ôm quyền với Lưu Thập Lục, rồi ngự kiếm đi xa, trong nháy mắt hóa thành cầu vồng về phương nam. Lo Tiểu Mễ Hạt trông thấy sẽ thương tâm, biết sớm thương tâm sớm, biết muộn sẽ thương tâm muộn hơn một chút, hắn cố ý thu liễm khí tức và cảnh tượng ngự kiếm, kiếm quang chỉ lóe lên rồi biến mất.
+Kiếm tiên thanh sam cười tiêu sái đứng dậy, trịnh trọng ôm quyền với Lưu Thập Lục, rồi ngự kiếm đi xa, trong nháy mắt hóa thành cầu vồng về phương nam. Lo Tiểu Mễ Lạp trông thấy sẽ thương tâm, biết sớm thương tâm sớm, biết muộn sẽ thương tâm muộn hơn một chút, hắn cố ý thu liễm khí tức và cảnh tượng ngự kiếm, kiếm quang chỉ lóe lên rồi biến mất.
 
 Mễ Dụ không biết lời “người không tệ” của Lưu Thập Lục có phân lượng thế nào. Trước kia Lưu Thập Lục từng nói với Lưu Tiện Dương về bằng hữu tốt của mình: “Bằng hữu tốt Bạch Dã, kiếm thuật không tệ”...
 
@@ -100,7 +100,7 @@ Chỉ tiếc Lạc Phách sơn thủy chung không đưa ra được một tu s�
 
 Lưu Thập Lục mỉm cười. Một tiểu cô nương áo đen chạy một mạch theo bậc thang lên đỉnh núi, dừng lại còn cố ý thở hồng hộc.
 
-Lưu Thập Lục quá cao, ngồi cũng có thể dễ dàng vỗ lưng Tiểu Mễ Hạt.
+Lưu Thập Lục quá cao, ngồi cũng có thể dễ dàng vỗ lưng Tiểu Mễ Lạp.
 
 Chu Mễ Lạp ngồi bên cạnh hỏi: “Ăn hạt dưa không?”
 
@@ -125,7 +125,7 @@ Chu Mễ Lạp đặt đòn gánh và gậy trúc xuống, như trước hít s�
 
 Rất lâu vẫn không thấy Hạ tỷ tỷ. Thật ra nữ tử áo vàng nhạt đang cười tủm tỉm trên bờ, ngồi xổm bên cạnh, nhẹ nhàng vỗ đầu nàng.
 
-Tiểu Mễ Hạt đáng thương sợ đến mức chui cả người xuống nước, hai tay quơ loạn, thoáng chốc đã chạy xa mấy chục trượng dưới đáy hồ. Hạ Bì sau đó hơi áy náy.
+Tiểu Mễ Lạp đáng thương sợ đến mức chui cả người xuống nước, hai tay quơ loạn, thoáng chốc đã chạy xa mấy chục trượng dưới đáy hồ. Hạ Bì sau đó hơi áy náy.
 
 Một lát sau tiểu cô nương thò đầu ra, ban đầu gấp đến phát khóc vì gia sản còn để hết trên bờ, nhưng rất nhanh đã nhếch miệng cười ha ha. Ở đây nàng có thể há miệng cười thật lớn, cũng chẳng ai quản.
 
@@ -145,7 +145,7 @@ Hạ Bì bỗng sợ hãi trong lòng. Người khiến nàng căn bản không 
 
 Đó là một vị tồn tại từng như “phi thăng” về phía màn trời Bảo Bình châu, tự tay đánh chết một thần linh viễn cổ.
 
-May có Tiểu Mễ Hạt hồ đồ đứng giữa chu toàn. Thấy Tú Tú, nàng cực kỳ vui vẻ, dùng sức vẫy tay: “Tú Tú tỷ, ăn hạt dưa!”
+May có Tiểu Mễ Lạp hồ đồ đứng giữa chu toàn. Thấy Tú Tú, nàng cực kỳ vui vẻ, dùng sức vẫy tay: “Tú Tú tỷ, ăn hạt dưa!”
 
 Nguyễn Tú cười tủm tỉm, chậm rãi đến bên cạnh, cúi người xoa đầu tiểu cô nương, nhận một nắm hạt dưa lớn.
 
@@ -159,7 +159,7 @@ Hạ Bì[?] răng run cầm cập, chỉ có thể khẽ gật đầu. Thật ra
 
 Chu Mễ Lạp chớp mắt, nhìn Tú Tú tỷ đang cắn hạt dưa rồi nhìn Hạ tỷ tỷ, nhẹ giọng hỏi: “Tú Tú tỷ, sao Hạ tỷ tỷ hình như hơi sợ tỷ?”
 
-Nguyễn Tú cười: “Lá gan nhỏ thôi, còn nhỏ hơn Tiểu Mễ Hạt.”
+Nguyễn Tú cười: “Lá gan nhỏ thôi, còn nhỏ hơn Tiểu Mễ Lạp.”
 
 Chu Mễ Lạp vốn muốn cười, nhưng Tú Tú tỷ đang nói Hạ tỷ tỷ của nàng, bèn nhịn lại, còn lén xua tay trước người với Hạ tỷ tỷ, ý bảo không phải đâu.
 
@@ -171,7 +171,7 @@ Chu Mễ Lạp khó xử: “Ta vừa đến, còn chưa nói với Hạ tỷ t�
 
 Cuối cùng tiểu cô nương áo đen ngồi giữa. Hạ Bì sao dám ngồi cạnh Nguyễn Tú?
 
-Nghe một chuyện cũ về hồ Câm Điếc xong, Nguyễn Tú mở khăn lấy một miếng bánh đưa cho Tiểu Mễ Hạt. Chu Mễ Lạp lập tức hiểu ý, lắc lư đầu ăn bánh trước, rồi kể chuyện giang hồ liên quan đến sơn chủ tốt!
+Nghe một chuyện cũ về hồ Câm Điếc xong, Nguyễn Tú mở khăn lấy một miếng bánh đưa cho Tiểu Mễ Lạp. Chu Mễ Lạp lập tức hiểu ý, lắc lư đầu ăn bánh trước, rồi kể chuyện giang hồ liên quan đến sơn chủ tốt!
 
 Nàng có cả một sọt chuyện lớn.
 
@@ -213,7 +213,7 @@ Trên đài có lão nhân sống trong núi, cũng có người trẻ tuổi th
 
 Trong số đó có đạo sĩ Thần Cáo tông, tu sĩ Binh gia Chân Vũ sơn và Phong Tuyết miếu, thứ tử Vân Lâm Khương thị Khương Uẩn, hai lão kiếm tu Chính Dương sơn, gia chủ Hứa thị Thanh Phong thành ở bình cảnh Nguyên Anh...
 
-Còn có đại đệ tử Long Tuyền kiếm tông Đổng Cốc, Tạ Linh; kiếm tu bình cảnh Kim Đan của Lạc Phách sơn Thôi Sàm[?], tu sĩ Kim Đan Vân Hà sơn Thái Kim Giản; và Lưu Bá Kiều, kiếm tu Phong Lôi viên từ nơi cũ trở về Long Châu.
+Còn có đại đệ tử Long Tuyền kiếm tông Đổng Cốc, Tạ Linh; kiếm tu bình cảnh Kim Đan của Lạc Phách sơn Thôi Ngôi, tu sĩ Kim Đan Vân Hà sơn Thái Kim Giản; và Lưu Bá Kiều, kiếm tu Phong Lôi viên từ nơi cũ trở về Long Châu.
 Viên chủ Hoàng Hà tuy nhận được ý chỉ Đại Ly, lại trực tiếp bỏ qua cơ duyên đại đạo này, chỉ để Lưu Bá Kiều lên đường. Hắn nói với sư đệ rằng đời này Hoàng Hà luyện kiếm, một người một kiếm, ngoài sư phụ không nhận nửa điểm ân huệ của ai.
 
 Lưu Bá Kiều khuyên mấy câu. Cuối cùng Hoàng Hà nói một câu vừa rất giống Lý Đoàn Cảnh, vừa đúng giọng Hoàng Hà: “Tư chất ngươi kém ta. Từ nay trăm ngàn năm, ta phải chuyên tâm luyện kiếm. Viên chủ mới như ngươi cảnh giới quá thấp, làm mất mặt sư phụ và Phong Lôi viên. Ngươi không có tư cách cò kè mặc cả với ta, mau cút đến Long Châu Đại Ly.”
@@ -278,7 +278,7 @@ Trên Đăng Long đài sát biển ở Lão Long thành, nữ tử Trĩ Khuê d
 
 Thư Giản hồ.
 
-Một lão nhân thanh nhã, mũ cao đai rộng, đứng bên bờ một hòn đảo nhỏ. Tông chủ Chân Cảnh tông Vi Tranh có cảm ứng, nhưng không tự tiện dùng thần thông nhìn trộm núi sông nơi xa.
+Một lão nhân thanh nhã, mũ cao đai rộng, đứng bên bờ một hòn đảo nhỏ. Tông chủ Chân Cảnh tông Vi Huỳnh có cảm ứng, nhưng không tự tiện dùng thần thông nhìn trộm núi sông nơi xa.
 
 Hàng trăm hàng ngàn anh linh kỳ lạ lần lượt hiện lên khỏi mặt hồ, trở về nhân gian. Không ai ngoại lệ, sau trăm năm ngàn năm vẫn giữ được chút chân linh oan khuất chưa tan.
 
@@ -715,11 +715,11 @@ Hôm nay Bùi Tiền rời chiến trường muộn hơn Úc Dận Phu nhưng v�
 
 Năm xưa trên núi quê nhà, có khi nằm ở tầng hai lầu trúc, ngồi bên bàn đá cạnh vách núi, cùng đi trên đường núi, cùng giẫm lên lan can bạch ngọc trên đỉnh núi, hoặc ở bàn cơm chỗ lão đầu bếp, Bùi Tiền nhỏ tuổi thường cùng Chu Mễ Lạp tùy tiện tán gẫu những chuyện chẳng đáng gọi là tâm sự.
 
-“Mây trắng không chào hỏi đã đi, ánh trăng chẳng gõ cửa đã đến. Tiểu Mễ Hạt, ngươi nói xem có tức không? Làm sao giữ chúng lại đánh một trận?”
+“Mây trắng không chào hỏi đã đi, ánh trăng chẳng gõ cửa đã đến. Tiểu Mễ Lạp, ngươi nói xem có tức không? Làm sao giữ chúng lại đánh một trận?”
 
 “Bùi Tiền tỷ tỷ, đơn giản thôi, hai ta mỗi ngày luyện quyền, tăng cảnh giới thật nhanh[?]! Đến lúc đó cho chúng biết lợi hại! Bùi Tiền tỷ tỷ, sao tỷ còn chưa gọi ta là Hữu hộ pháp và phó đà chủ? Hôm nay chưa gọi đâu. Bây giờ không gọi cũng không sao, trước khi trời tối đừng quên.”
 
-“Tiểu Mễ Hạt, ngươi nghe này, gió đang đánh nhau với lá trúc, chim đầu cành đang khuyên can.”
+“Tiểu Mễ Lạp, ngươi nghe này, gió đang đánh nhau với lá trúc, chim đầu cành đang khuyên can.”
 
 “Ha ha, Bùi tỷ tỷ, ta cũng nghe thấy! Ta không lừa tỷ, thật sự nghe thấy! Trời đất chứng giám, nếu ta nói dối thì không phải Tả hộ pháp ngõ Kỵ Long!”
 
@@ -731,7 +731,7 @@ Năm xưa trên núi quê nhà, có khi nằm ở tầng hai lầu trúc, ngồi
 
 “Cũng đúng, Bùi Tiền tỷ tỷ nghe lời người ta nhất. Không lớn thì không lớn, ta cũng không muốn kiễng chân vẫn không với tới tỷ.”
 
-Những lời đối đáp ấy, Bùi Tiền giờ nhớ lại thấy ngốc nghếch vô cùng. Đó là chuyện nhiều năm trước ở Lạc Phách sơn, khi nàng chỉ cao hơn Tiểu Mễ Hạt một chút, không khác Noãn Thụ tỷ tỷ bao nhiêu.
+Những lời đối đáp ấy, Bùi Tiền giờ nhớ lại thấy ngốc nghếch vô cùng. Đó là chuyện nhiều năm trước ở Lạc Phách sơn, khi nàng chỉ cao hơn Tiểu Mễ Lạp một chút, không khác Noãn Thụ tỷ tỷ bao nhiêu.
 
 Bùi Tiền nhìn bờ bên kia, suy nghĩ xuất thần. Úc Dận Phu đến bên cạnh, cười hỏi: “Nghĩ gì thế? Quê nhà Bảo Bình châu hay sư phụ ngươi?”
 
@@ -880,7 +880,7 @@ Nàng không nhịn được cười: “Ngươi chắc một nén nhang giết 
 
 Trần Bình An gật đầu như bừng tỉnh: “Ta nhìn người luôn rất chuẩn. Xa Nguyệt cô nương không phải Lưu Tài, nhưng cũng là một trong mười người.”
 
-Hắn chẳng những không rút thanh hẹp đao Trảm Khám, còn tháo xuống tùy tay ném xa. Chỉ là từ hai ống tay áo, mỗi bên trượt ra một thanh đoản đao. Hắn hơi khom lưng, mặt cười, hai tay cầm đao.
+Hắn chẳng những không rút thanh hiệp đao Trảm Khám, còn tháo xuống tùy tay ném xa. Chỉ là từ hai ống tay áo, mỗi bên trượt ra một thanh đoản đao. Hắn hơi khom lưng, mặt cười, hai tay cầm đao.
 
 Xa Nguyệt vỗ hai má. Hai thanh đoản đao xoay tròn rất nhanh, khiến người hoa mắt; khí tượng thiên địa hai bên vô cùng hỗn loạn, như vô số kiếm khí nhỏ bé tung hoành.
 

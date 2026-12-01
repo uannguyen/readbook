@@ -40,7 +40,7 @@ Trịnh Tố nói:
 
 - Ta đã dặn nhà bếp chuẩn bị vài món thịt rừng và đồ ăn trong núi. Chừng hai khắc nữa là có thể cùng Tào tiên sư uống rượu hoa lan.
 
-Vị phủ quân ấy có nghĩ nát óc cũng không ngờ, một đoàn khách chỉ đi ngang qua lại khiến phủ Kim Hoàng hôm nay thực sự có thể xưng là “kiếm tu như mây”.
+Vị phủ quân ấy có nghĩ nát óc cũng không ngờ, một đoàn khách chỉ đi ngang qua lại khiến phủ Kim Hoàng hôm nay thật sự có thể xưng là “kiếm tu như mây”.
 
 Trần Bình An bỗng đứng dậy:
 
@@ -216,7 +216,7 @@ Trịnh Tố đứng lên, cười xòa:
 
 - Đừng nghĩ nhiều. Uống rượu thôi! Trên đời chẳng có chuyện gì một bình Lan Hoa Nhưỡng không giải quyết được. Tào tiên sư uống được mấy bình cứ uống, nếu chưa đủ thì mang thêm về. Nhưng ta thấy ngươi đâu giống người tửu lượng kém. Ba bình hẳn chẳng thành vấn đề.
 
-Vị phủ quân vẫn chưa biết người mình vừa mời rượu thực sự là bậc tiền bối trong chuyện uống rượu [?].
+Vị phủ quân vẫn chưa biết người mình vừa mời rượu thật sự là bậc tiền bối trong chuyện uống rượu [?].
 
 Trần Bình An bỗng nói:
 

@@ -152,7 +152,7 @@ Lục Đài sớm đã để âm thần xuất khiếu, lưu ở Thanh Minh thi�
 
 Những gì âm thần chứng kiến bên kia không mất đi đối với chân thân. Lục Đài ở Phù Dung sơn có thể biết người kia đã đến đâu, gặp ai và trải qua chuyện gì. Ngược lại, âm thần tại Thanh Minh cũng hiểu biến cố xảy ra ở Ngẫu Hoa phúc địa. Đây là chỗ huyền diệu khiến Lục Trầm còn muốn đi tìm âm thần ấy trước, bởi hai bên dù xa đến vậy vẫn giữ được liên hệ. Với tu sĩ khác, ranh giới giữa hai tòa thiên hạ đủ cắt đứt sự cảm ứng ấy.
 
-Đại tu sĩ Tiên Nhân cảnh như Trương Nguyên Bá [?] của Tuế Trừ cung hay Quân Ngu Phong [?] cũng không dễ làm được. Nếu âm thần họ đi xa qua Đảo Huyền sơn, ở khách sạn Quán Tước cùng người giữ cửa [?] mưu tính đại sự, chân thân ở quê nhà sẽ gần như thành một người khác. Chỉ khi âm thần trở về, tâm thần mới hợp nhất.
+Đại tu sĩ Tiên Nhân cảnh như Trương Nguyên Bá [?] của Tuế Trừ cung hay Quân Ngu Phong [?] cũng không dễ làm được. Nếu âm thần họ đi xa qua Đảo Huyền sơn, ở khách điếm Quán Tước cùng người giữ cửa [?] mưu tính đại sự, chân thân ở quê nhà sẽ gần như thành một người khác. Chỉ khi âm thần trở về, tâm thần mới hợp nhất.
 
 Lục Trầm tiếp:
 
@@ -324,15 +324,15 @@ Năm đó, mười sáu kiếm tu Kiếm Khí Trường Thành từ Đảo Huy�
 
 Một thiếu niên kiếm tu nhặt được cán phất trần gỗ ở đầu thành đi theo Đổng Họa Phù. Tổng cộng chín người chọn Bạch Ngọc Kinh, tản vào năm thành mười hai lầu, nhưng các kiếm tu trẻ tạm chưa nhập gia phả đạo quán. Những người còn lại, như Trình Thuyên và Yến Trác, tùy lòng chọn nơi dừng chân. Bạch Ngọc Kinh đặc biệt cho họ rất nhiều tự do.
 
-Đến Tuế Trừ cung, Trình Thuyên mới biết khách sạn Quán Tước ở Đảo Huyền sơn, mở đã hai ba trăm năm, có quan hệ sâu với Quán Tước lâu của cung [?]. Chưởng quỹ trẻ tuổi là một thủ thành chỉ dưới cung chủ Ngô Sương Hàng [?], nhưng nay mất tung tích. Bốn đầu bếp, tạp dịch đều dùng họ Độ giả, đều từng lấy thân phận Âm Thần tới Đảo Huyền sơn. “Thiếu nữ” năm xưa là con gái ruột của cung chủ. Một khách sạn bé trong ngõ hẹp mà có một Phi Thăng, hai Tiên Nhân, hai Ngọc Phác [?].
+Đến Tuế Trừ cung, Trình Thuyên mới biết khách điếm Quán Tước ở Đảo Huyền sơn, mở đã hai ba trăm năm, có quan hệ sâu với Quán Tước lâu của cung [?]. Chưởng quỹ trẻ tuổi là một thủ thành chỉ dưới cung chủ Ngô Sương Hàng [?], nhưng nay mất tung tích. Bốn đầu bếp, tạp dịch đều dùng họ Độ giả, đều từng lấy thân phận Âm Thần tới Đảo Huyền sơn. “Thiếu nữ” năm xưa là con gái ruột của cung chủ. Một khách điếm bé trong ngõ hẹp mà có một Phi Thăng, hai Tiên Nhân, hai Ngọc Phác [?].
 
-Trình Thuyên bàn chính sự, Đổng Họa Phù cùng Yến Trác đi dạo. Sau khi Đảo Huyền sơn chuyển đến Thanh Minh, Tuế Trừ cung đã mua mọi kiến trúc quanh khách sạn Quán Tước trong vòng vài dặm. Trương Nguyên Bá, tiên nhân có đạo hiệu Trong Động Rồng [?], dùng thuật dời núi chuyển cả khu tới gần Quán Tước lâu.
+Trình Thuyên bàn chính sự, Đổng Họa Phù cùng Yến Trác đi dạo. Sau khi Đảo Huyền sơn chuyển đến Thanh Minh, Tuế Trừ cung đã mua mọi kiến trúc quanh khách điếm Quán Tước trong vòng vài dặm. Trương Nguyên Bá, tiên nhân có đạo hiệu Trong Động Rồng [?], dùng thuật dời núi chuyển cả khu tới gần Quán Tước lâu.
 
 Trên đường, hai người gặp “thiếu nữ” ấy. Nàng khách sáo với Yến Trác mà lời nào cũng có gai. Yến Trác cười hì hì làm như không để ý. Đổng Họa Phù thì không chịu nổi một cô nương lớn tuổi mà vẫn hẹp hòi, buông lời châm chọc:
 
-- Khách sạn Quán Tước của ngươi oai gì? Có giỏi thì tới quê Trần Bình An. Ở đó hoặc ngươi đánh không lại một người, hoặc đánh ai cũng không lại [?].
+- Khách điếm Quán Tước của ngươi oai gì? Có giỏi thì tới quê Trần Bình An. Ở đó hoặc ngươi đánh không lại một người, hoặc đánh ai cũng không lại [?].
 
-Nàng nghe chẳng hiểu. Cãi nhau mà đối thủ nói điều khó nghe nhưng mình không hiểu, ấy mới khó chịu. Nàng biết Trần Bình An, từng là khách quen của khách sạn, sau còn thành Ẩn quan trẻ nhất lịch sử Kiếm Khí Trường Thành. Một phụ nhân dùng tên giả Xuân Nhi [?], đạo lữ của Quân Ngu Du [?], từng khen đôi mắt thiếu niên đeo kiếm ấy trong trẻo đến mức không nỡ nửa đêm gõ cửa hỏi có cần thêm chăn. Nghe hắn thành Ẩn quan, nàng tiếc xanh ruột, đùa rằng biết vậy đã kiếm cớ dọa hắn rồi trốn trong phòng, để “tỷ tỷ” tới thăm [?].
+Nàng nghe chẳng hiểu. Cãi nhau mà đối thủ nói điều khó nghe nhưng mình không hiểu, ấy mới khó chịu. Nàng biết Trần Bình An, từng là khách quen của khách điếm, sau còn thành Ẩn quan trẻ nhất lịch sử Kiếm Khí Trường Thành. Một phụ nhân dùng tên giả Xuân Nhi [?], đạo lữ của Quân Ngu Du [?], từng khen đôi mắt thiếu niên đeo kiếm ấy trong trẻo đến mức không nỡ nửa đêm gõ cửa hỏi có cần thêm chăn. Nghe hắn thành Ẩn quan, nàng tiếc xanh ruột, đùa rằng biết vậy đã kiếm cớ dọa hắn rồi trốn trong phòng, để “tỷ tỷ” tới thăm [?].
 
 Ba người chỉ đấu võ mồm, hẹn sau này đánh một trận. Đổng Họa Phù xem như thay Trần Bình An nhận lời, cô nương Tuế Trừ cung cũng đồng ý ngay.
 

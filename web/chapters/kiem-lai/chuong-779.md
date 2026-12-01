@@ -208,7 +208,7 @@ Ngày mười lăm tháng tám hằng năm, trăng tròn như gương lớn. M�
 
 Đương nhiên hắn đã nói trước sẽ tặng vật ấy cho khai sơn đại đệ tử làm lễ vật võ đạo phá cảnh, trong lòng không chút luyến tiếc.
 
-Trên mặt đất ngoài thành, lão già mù vẫn nhẹ nhàng gật đầu.
+Trên mặt đất ngoài thành, lão già mù vẫn khẽ gật đầu.
 
 Tuy thân phận người đọc sách của vị Ẩn Quan này khó tránh khỏi chướng mắt, nhưng một người trẻ tuổi đủ thông minh chắc chắn không sai. Nếu còn mong mỏi thế đạo tốt đẹp hơn đôi chút thì càng tốt.
 

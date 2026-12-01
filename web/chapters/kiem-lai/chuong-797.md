@@ -348,7 +348,7 @@ Nhưng tại Phi Ưng bảo, Trần Bình An từng có cảm giác kỳ lạ, t
 
 Cho nên Trần Bình An rất mong cô nương mặt tròn mặc áo bông đến Kiếm Khí Trường Thành khi ấy chính là Lưu Tài.
 
-Vì thế Ký Nguyệt mới nghi hoặc, hỏi tại sao sau khi xác định nàng không phải Lưu Tài, hắn lại tức giận.
+Vì thế Xa Nguyệt mới nghi hoặc, hỏi tại sao sau khi xác định nàng không phải Lưu Tài, hắn lại tức giận.
 
 Trần Bình An không giận vì Lục Đài là “nhất” kia, mà giận kẻ chủ mưu phía sau đã khiến Lục Đài dần trở thành như vậy.
 

@@ -106,7 +106,7 @@ Mao Tiểu Đông vội đứng thẳng, hai hàm răng vẫn run lập cập. L
 
 Tiên sinh nhà mình vóc dáng chẳng cao, học vấn lại dày như đất, cao như trời!
 
-Lão tú tài gật gù. “Cùng lắm ba lần thôi, khá lắm. Tiểu Đông à, tiên sinh chẳng có ý trách ngươi. Chỉ là cứ thấy ngươi chắp tay hành lễ, ta lại giật mình. Hồi ấy đã thấy như thể ngươi đang thắp hương vái ta rồi.”
+Lão tú tài gật gù. “Cùng lắm ba lần thôi, khá lắm. Tiểu Đông à, tiên sinh chẳng có ý trách ngươi. Chỉ là cứ thấy ngươi chắp tay hành lễ, ta lại giật mình. Hồi ấy đã thấy tựa như ngươi đang thắp hương vái ta rồi.”
 
 Mao Tiểu Đông áy náy. “Là học sinh sai.”
 

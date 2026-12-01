@@ -220,7 +220,7 @@ Trên đường, Trần Bình An thấy từ xa một nhóm người đảo Lô 
 
 Hắn lấy hồ lô dưỡng kiếm buộc bên hông, vỗ nhẹ lên bầu rượu, như chào một người quen cũ lâu ngày gặp lại.[?] Chiếc quạt ngọc trúc học trò Thôi Đông Sơn tặng cũng được giắt xéo bên hông.
 
-Ngồi xuống đầu thuyền bên kia, hắn hỏi bọn trẻ về tình hình trong trâm ngọc. Nạp Lan Ngọc Điệp giọng trong trẻo, kể rành mạch những năm chúng “tu hành” trong đó. Thời gian bên trong trôi chậm hơn bên ngoài, quả thật là một động thiên khác biệt. Bởi vậy chín đứa trẻ tuy đã ở trong trâm nhiều năm theo thời gian bên ngoài, thời gian thực sự luyện kiếm lại chưa lâu.
+Ngồi xuống đầu thuyền bên kia, hắn hỏi bọn trẻ về tình hình trong trâm ngọc. Nạp Lan Ngọc Điệp giọng trong trẻo, kể rành mạch những năm chúng “tu hành” trong đó. Thời gian bên trong trôi chậm hơn bên ngoài, quả thật là một động thiên khác biệt. Bởi vậy chín đứa trẻ tuy đã ở trong trâm nhiều năm theo thời gian bên ngoài, thời gian thật sự luyện kiếm lại chưa lâu.
 
 Trần Bình An im lặng hồi lâu, bỗng hỏi:
 
@@ -298,7 +298,7 @@ Vu Tà ghé gần Hà Cô, thì thầm:
 
 Mấy đứa khác gật đầu lia lịa.
 
-Trần Bình An chợt nghĩ tới một chuyện. Hắn lấy từ vật gang tấc ra chiếc pháp bào xanh biếc dệt bằng sợi trúc tinh xảo, mặc vào, rồi đổi tấm da mặt thiếu niên thành diện mạo một người đàn ông trung niên. Hắn thu hết khí cơ luyện khí sĩ, chỉ để lộ khí tượng võ phu Kim Thân cảnh, đeo thanh đao ngắn bên hông. Giơ tay chộp lấy thủy vận, hắn ngưng thành một chiếc nón đội lên đầu. Giờ trông hắn đúng là đao khách Tào Mạt.
+Trần Bình An chợt nghĩ tới một chuyện. Hắn lấy từ vật gang tấc ra chiếc pháp bào xanh biếc dệt bằng sợi trúc tinh xảo, mặc vào, rồi đổi tấm da mặt thiếu niên thành diện mạo một nam tử trung niên. Hắn thu hết khí cơ luyện khí sĩ, chỉ để lộ khí tượng võ phu Kim Thân cảnh, đeo thanh đao ngắn bên hông. Giơ tay chộp lấy thủy vận, hắn ngưng thành một chiếc nón đội lên đầu. Giờ trông hắn đúng là đao khách Tào Mạt.
 
 Thuật che mắt này còn vận dụng cả tiểu thiên địa trong thân người. Nếu không có tu vi Tiên Nhân, chưa chắc đã thấy được chân tướng.
 

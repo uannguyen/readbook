@@ -426,7 +426,7 @@ Tân chưởng luật của Đồng Diệp tông mở cấm chế sơn thủy, �
 
 Lão nhân không đi tiếp. Trong sáu người trẻ tuổi, có người vẫn chuyên tâm luyện kiếm, có người ngẩng đầu nhìn lão, ánh mắt chứa thù hận, đau khổ hoặc không hiểu.
 
-Lão không giải thích nửa câu, trái lại còn tỏ vẻ bất thiện, như thể chuyến này chỉ tới đề phòng đám phản đồ tông môn mưu tính điều gì.
+Lão không giải thích nửa câu, trái lại còn tỏ vẻ bất thiện, tựa như chuyến này chỉ tới đề phòng đám phản đồ tông môn mưu tính điều gì.
 
 Lão chỉ nhìn mấy lượt rồi nhanh chóng xoay người rời đi.
 
@@ -506,7 +506,7 @@ Thật ra tu sĩ Bắc Câu Lô Châu, nhất là kiếm tu, cũng thay đổi c
 
 Dám chết là thật sự dám chết, biết đánh là thật sự biết đánh. Trước kia không ngờ láng giềng nhỏ phía nam lại giống Bắc Câu Lô Châu ta đến vậy! Trong cả Hạo Nhiên thiên hạ, không nơi nào giống hơn!
 
-Ở Thư Giản hồ, tông chủ Vi Tránh của Chân Cảnh tông, thủ tịch cung phụng Lưu Lão Thành và cung phụng Lưu Chí Mậu, cả ba vị thượng ngũ cảnh của một tông môn, cùng đi về phía Vân Lâm Khương thị bên bờ biển.
+Ở Thư Giản hồ, tông chủ Vi Huỳnh của Chân Cảnh tông, thủ tịch cung phụng Lưu Lão Thành và cung phụng Lưu Chí Mậu, cả ba vị thượng ngũ cảnh của một tông môn, cùng đi về phía Vân Lâm Khương thị bên bờ biển.
 
 Đạo gia thiên quân Tạ Thực dẫn theo một nhóm lớn luyện khí sĩ và kiếm tu Bắc Câu Lô Châu cũng đã đến Vân Lâm Khương thị. Trong đó có Viên Linh Điện, cao đồ của Hỏa Long chân nhân, khai sơn tổ sư nhất mạch Chỉ Huyền phong. Ở quê nhà kiếm tu nhiều như mây, hắn vẫn được công nhận là Ngọc Phác cảnh có chiến lực tương đương Tiên Nhân cảnh.
 

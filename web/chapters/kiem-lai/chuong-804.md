@@ -102,7 +102,7 @@ Tề Tĩnh Xuân cười:
 
 - Chẳng phải còn các ngươi sao [?].
 
-Bên ngoài tổ sư đường trên đỉnh Kỳ Sắc của núi Lạc Phách đã có nhiều ghế đến vậy.
+Bên ngoài tổ sư đường trên đỉnh Tễ Sắc của núi Lạc Phách đã có nhiều ghế đến vậy.
 
 Đã thế, còn gì phải nói thêm?
 
@@ -226,7 +226,7 @@ Thôi Đông Sơn lẩm bẩm:
 
 Thuần Thanh lặng lẽ ăn hết một đĩa điểm tâm, cuối cùng khẽ nhắc:
 
-- Vị lão thần tiên Đình Vân ở Quan Hải quán thì sao? Ngươi cứ nhốt ông ấy trong tay áo à?
+- Vị lão thần tiên ở Đình Vân quán thì sao? Ngươi cứ nhốt lão trong tay áo à?
 
 Thôi Đông Sơn thản nhiên đáp:
 

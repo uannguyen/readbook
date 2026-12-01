@@ -460,7 +460,7 @@ Cao Thích Chân nhắm mắt im lặng. Thôi Đông Sơn cười lớn:
 
 Người trẻ tuổi ngoài cửa sổ đưa tay vỗ vào cửa, như gõ vào tim, không ngừng lẩm bẩm trong tiếng mưa một câu: “Đừng chết”.
 
-Cao Thích Chân không nhịn được nước mắt giàn giụa, ngẩng đầu ngơ ngác nhìn ra cửa sổ. Thôi Đông Sơn nhíu mày, thầm nghĩ kỹ thuật diễn của lão Cao không tệ. Hắn vẫn lo tình hình chiến đấu của tiên sinh, không có tâm trạng so diễn xuất, bèn thở dài:
+Cao Thích Chân không nhịn được nước mắt giàn giụa, ngẩng đầu ngơ ngác nhìn ra cửa sổ. Thôi Đông Sơn nhíu mày, thầm nghĩ kỹ thuật diễn của lão Cao không tệ. Hắn vẫn lo tình hình chiến đấu của tiên sinh, không có tâm tình so diễn xuất, bèn thở dài:
 
 - Được rồi, trong phòng ngoài phòng đừng giả vờ thương cảm nữa. Năm đó thi thể Cao Thụ Nghị được đưa về thành Thận Cảnh, quốc công phủ lén đắp kim thân cho hắn là chuyện ván đã đóng thuyền, ngươi không giấu được. Sau này qua lại nhiều sẽ biết, lừa ta còn khó hơn lừa quỷ.
 
@@ -978,17 +978,17 @@ Nàng căng khuôn mặt nhỏ, hét một tiếng rồi xoay tròn trên từng
 
 Tiểu cô nương chạy về bờ, khiêng đòn gánh vàng nhỏ, tay cầm gậy leo núi, nghênh ngang đi xuống chân núi trông cửa.
 
-Bây giờ Tiểu Mễ Hạt một mình tuần núi. Ngoài việc kiên trì đi ra, cùng người giữ cửa sau khi tuần núi về nhà, mong mình là người đầu tiên nhìn thấy sơn chủ người tốt, nàng còn thêm một việc quan trọng: sau khi trông cửa xong, nửa đêm chạy đến tổ sư đường Kỳ Sắc phong, rồi đi giật lùi về chỗ ở ngủ. Nàng đã làm như vậy hơn nửa năm.[?]
+Bây giờ Tiểu Mễ Lạp một mình tuần núi. Ngoài việc kiên trì đi ra, cùng người giữ cửa sau khi tuần núi về nhà, mong mình là người đầu tiên nhìn thấy sơn chủ người tốt, nàng còn thêm một việc quan trọng: sau khi trông cửa xong, nửa đêm chạy đến tổ sư đường Tễ Sắc phong, rồi đi giật lùi về chỗ ở ngủ. Nàng đã làm như vậy hơn nửa năm.[?]
 
-Hôm nay ngồi ghế nhỏ trông cửa xong, thấy trời tối đen, nàng đặt ghế về chỗ cũ rồi chạy tới Kỳ Sắc phong. Khi nàng lùi đến bậc thang, Trần Linh Quân đang ngồi xổm ngẩn người tò mò hỏi:
+Hôm nay ngồi ghế nhỏ trông cửa xong, thấy trời tối đen, nàng đặt ghế về chỗ cũ rồi chạy tới Tễ Sắc phong. Khi nàng lùi đến bậc thang, Trần Linh Quân đang ngồi xổm ngẩn người tò mò hỏi:
 
-- Tiểu Mễ Hạt, rốt cuộc ngươi làm gì vậy?
+- Tiểu Mễ Lạp, rốt cuộc ngươi làm gì vậy?
 
 Nàng phồng má không nói, chỉ từng bước lùi lại. Trần Linh Quân cắn hạt dưa:
 
 - Hữu hộ pháp, làm cái gì thế, nói ta nghe đi.
 
-Tiểu Mễ Hạt nhếch miệng cười, vội mím môi, vừa lùi vừa buồn bã nói:
+Tiểu Mễ Lạp nhếch miệng cười, vội mím môi, vừa lùi vừa buồn bã nói:
 
 - Ta muốn dòng sông thời gian chảy ngược. Ngươi nghĩ xem, trước kia ta tuần núi mỗi ngày đều đi về phía trước, đúng không? Vậy nếu mỗi ngày ta đi lùi... A! Ta nói vậy ngươi hiểu chưa? Nhưng ngươi lại không hiểu rồi, mỗi ngày tuần núi ta bước bao nhiêu bước, bây giờ bước chân nhỏ bao nhiêu, đều có tính toán cả đấy.
 
@@ -1008,7 +1008,7 @@ Tiểu cô nương rung đùi đắc ý, vui vẻ gọi:
 
 - Cảnh Thanh, Cảnh Thanh, Cảnh Thanh Thanh!
 
-Trong màn đêm, hai người đến trúc lâu. Tiểu Mễ Hạt đặt gậy trúc xanh và đòn gánh vàng lên bàn, ngồi xếp bằng, nhỏ giọng hỏi:
+Trong màn đêm, hai người đến trúc lâu. Tiểu Mễ Lạp đặt gậy trúc xanh và đòn gánh vàng lên bàn, ngồi xếp bằng, nhỏ giọng hỏi:
 
 - Sáng mai còn đi cùng không?
 
@@ -1016,10 +1016,10 @@ Nàng gãi đầu cười hắc hắc, đại khái cảm thấy Cảnh Thanh s�
 
 - Ta thích ngủ nướng, mai ngươi ra cửa gọi ta, nhớ gọi thêm mấy tiếng nhé.
 
-Tiểu Mễ Hạt liên tiếp gọi Cảnh Thanh, rồi ghé lên bàn đá, cau mày lẩm bẩm:
+Tiểu Mễ Lạp liên tiếp gọi Cảnh Thanh, rồi ghé lên bàn đá, cau mày lẩm bẩm:
 
 - Có phải sơn chủ người tốt cảm thấy hữu hộ pháp trên núi chúng ta chẳng có tác dụng gì, hơi mất mặt, nên không vui về nhà? Ta nghĩ mãi, sơn chủ người tốt đều rất thích mỗi người các ngươi. Cảnh Thanh, nếu ngươi theo ta đi thêm vài ngày vẫn không có tác dụng, ta sẽ về hồ Câm. Nói không chừng ta vừa về nhà, sơn chủ người tốt cũng theo đó về nhà, đúng không?[?]
 
-Một trận gió mát lặng lẽ thổi qua Lạc Phách sơn. Sau lưng Tiểu Mễ Hạt, một giọng nói ôn hòa vang lên:
+Một trận gió mát lặng lẽ thổi qua Lạc Phách sơn. Sau lưng Tiểu Mễ Lạp, một giọng nói ôn hòa vang lên:
 
 - Ta thấy không đúng rồi.

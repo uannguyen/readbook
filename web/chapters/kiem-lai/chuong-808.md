@@ -1,6 +1,6 @@
 # Chương 808: Đêm gió tuyết, sơn thủy đảo điên
 
-Một thư sinh từ phương xa tới, tên Trần Trọc Lưu, gửi thư truyền tin cho núi Lạc Phách tại Trường Xuân cung. Hắn ghé qua kinh thành Đại Ly rồi đi bộ xuôi nam, thong thả du ngoạn đến cửa hàng Áp Tuế ở ngõ Kỵ Long trong trấn nhỏ. Ở đó, hắn gặp chưởng quầy Thạch Nhu và tiểu nhị A Man. Đang cân nhắc túi tiền để chọn bánh ngọt, hắn thấy Giả Thịnh, chưởng quầy cửa hàng Cỏ Đầu bên cạnh, đến gõ cửa. Đạo bào trên người vị “lão thần tiên” hôm nay mộc mạc hơn trước nhiều. Cảnh giới đã cao, pháp bào rốt cuộc cũng chỉ là vật ngoài thân, quá chú trọng vào nó lại thành thấp kém. Trần Trọc Lưu nhìn lão đạo sĩ, mỉm cười. Giả Thịnh bắt gặp ánh mắt ấy, vuốt râu gật đầu.
+Một thư sinh từ phương xa tới, tên Trần Trọc Lưu, gửi thư truyền tin cho núi Lạc Phách tại Trường Xuân cung. Hắn ghé qua kinh thành Đại Ly rồi đi bộ xuôi nam, thong thả du ngoạn đến cửa hàng Áp Tuế ở ngõ Kỵ Long trong trấn nhỏ. Ở đó, hắn gặp chưởng quầy Thạch Nhu và tiểu nhị A Man. Đang cân nhắc túi tiền để chọn bánh ngọt, hắn thấy Cổ Thịnh, chưởng quầy cửa hàng Thảo Đầu bên cạnh, đến gõ cửa. Đạo bào trên người vị “lão thần tiên” hôm nay mộc mạc hơn trước nhiều. Cảnh giới đã cao, pháp bào rốt cuộc cũng chỉ là vật ngoài thân, quá chú trọng vào nó lại thành thấp kém. Trần Trọc Lưu nhìn lão đạo sĩ, mỉm cười. Cổ Thịnh bắt gặp ánh mắt ấy, vuốt râu gật đầu.
 
 Rời cửa hàng Áp Tuế, Trần Trọc Lưu đến cửa hàng Dương gia. Hắn không gặp được Dương lão nhân, có chút tiếc nuối. Biết thế, năm xưa hắn đã đến đây cùng ông lão hàn huyên chuyện cũ[?].
 
@@ -10,7 +10,7 @@ Trần Linh Quân hò hét, vội vàng ngự gió chạy tới. Trước đó, 
 
 Tiểu nhị chỉ đứng trên chiếc ghế sau quầy, lật sách xem, hoàn toàn không để ý đến hắn.
 
-Trần Linh Quân chắp tay sau lưng sang cửa hàng bên cạnh tìm bằng hữu cũ Giả Thịnh. Hắn vỗ ngực nói sẽ giới thiệu cho Giả lão ca một bằng hữu mới. Nhưng đến giờ hẹn rồi lại qua thêm một nén nhang, hắn vẫn ngồi xổm trước cửa hàng chờ mãi chẳng thấy Trần Trọc Lưu. Hắn chạy về cửa hàng Áp Tuế hỏi Thạch Nhu có người đọc sách đeo hòm sách nào ghé qua không. Thạch Nhu đáp có, người ấy mua bánh ngọt từ một canh giờ trước rồi đi mất.
+Trần Linh Quân chắp tay sau lưng sang cửa hàng bên cạnh tìm bằng hữu cũ Cổ Thịnh. Hắn vỗ ngực nói sẽ giới thiệu cho Cổ lão ca một bằng hữu mới. Nhưng đến giờ hẹn rồi lại qua thêm một nén nhang, hắn vẫn ngồi xổm trước cửa hàng chờ mãi chẳng thấy Trần Trọc Lưu. Hắn chạy về cửa hàng Áp Tuế hỏi Thạch Nhu có người đọc sách đeo hòm sách nào ghé qua không. Thạch Nhu đáp có, người ấy mua bánh ngọt từ một canh giờ trước rồi đi mất.
 
 Trần Linh Quân giậm chân. Hắn dùng phép che mắt, ngự gió bay lên cao nhìn khắp trấn nhỏ mà vẫn không thấy bóng dáng người bằng hữu. Chẳng lẽ lúc nãy hắn chỉ chăm chăm bay xuống núi, không nhìn kỹ trong núi, vừa hay hai người lướt qua nhau, một người ra núi, một người vào núi? Hắn lại vội vã quay về núi Lạc Phách hỏi Tiểu Mễ Lạp, nhưng nàng cũng chưa thấy Trần Trọc Lưu. Trần Linh Quân ngồi bệt xuống đất, hai tay ôm đầu, thở dài thườn thượt. Rốt cuộc là chuyện gì vậy?
 
@@ -50,7 +50,7 @@ Lão cẩu chẳng thấy tủi thân. Nó chỉ muốn cãi, mình vốn là ch
 
 Rời Đảo Huyền sơn, A Lương đã đi thẳng đến động thiên Ly Châu, rồi phi thăng tới Bạch Ngọc Kinh ở Thanh Minh thiên hạ. Tại ngoài trời, hắn vừa chém giết Hóa Ngoại Thiên Ma vừa đọ sức với Đạo Lão Nhị.
 
-Sau khi trở thành kiếm tu cảnh giới thứ mười bốn, hắn vẫn không về quê ở Trung Thổ Thần Châu mà quay lại Kiếm Khí Trường Thành. Rồi hắn bị trấn dưới Thác Nguyệt sơn[?], một trong hai đài phi thăng thời viễn cổ. Năm xưa, ba kiếm tu từng đến hỏi kiếm Thác Nguyệt sơn, chém đứt con đường vốn có hy vọng nối thông trời và người. “Thiên địa tương thông” suy cho cùng chính là để người tu đạo đời sau đi tới tòa thiên đình của thần linh đã tan vỡ năm ấy. Không ai luyện hóa được di chỉ này. Ngay cả tổ sư ba giáo cũng chỉ có thể đặt cấm chế lên đó.
+Sau khi trở thành kiếm tu cảnh giới thứ mười bốn, hắn vẫn không về quê ở Trung Thổ Thần Châu mà quay lại Kiếm Khí Trường Thành. Rồi hắn bị trấn dưới Thác Nguyệt sơn[?], một trong hai đài phi thăng thời viễn cổ. Năm xưa, ba kiếm tu từng đến hỏi kiếm Thác Nguyệt sơn, chém đứt con đường vốn có hy vọng nối thông trời và người. “Thiên địa tương thông” suy cho cùng chính là để tu sĩ đời sau đi tới tòa thiên đình của thần linh đã tan vỡ năm ấy. Không ai luyện hóa được di chỉ này. Ngay cả tổ sư ba giáo cũng chỉ có thể đặt cấm chế lên đó.
 
 Lão mù đưa tay vuốt gò má khô quắt:
 
@@ -110,7 +110,7 @@ Phỉ Nhiên bị Chu Mật giữ lại Đào Diệp Độ.
 
 Lúc chia tay, Chu Mật dường như bị thương không nhẹ. Một người ở đỉnh cao cảnh giới thứ mười bốn mà sắc mặt cũng trắng bệch.
 
-Trên người ông ta còn vương kiếm khí, đạo ý lôi pháp sắc bén đến cực điểm, cùng một luồng quyền cương kỳ lạ không xua đi được.
+Trên người hắn còn vương kiếm khí, đạo ý lôi pháp sắc bén đến cực điểm, cùng một luồng quyền cương kỳ lạ không xua đi được.
 
 Phỉ Nhiên tiện tay ném chiếc ấn tàng thư[?] rồi trở về quân trướng. Ở đó, Chu Thanh Cao, đệ tử quan môn của Chu Mật, đã chờ sẵn. Hắn nói tiếp theo sẽ cùng Phỉ Nhiên du lịch Đồng Diệp châu, rồi đến Tạo Hóa quật trên đảo Lô Hoa. Phỉ Nhiên vốn thưởng thức người trẻ tuổi này, nhưng không thích cảm giác hắn là con rối bị người khác giật dây, khắp nơi đều bị ràng buộc[?]. Song Chu Thanh Cao đã đến, hẳn là nhận ý chỉ của Chu Mật. Phỉ Nhiên nghĩ gì cũng chẳng còn quan trọng.
 
@@ -124,7 +124,7 @@ Phỉ Nhiên đưa Chu Thanh Cao về đỉnh Chiếu Bình, sau đó hai ngư�
 
 Người mặc thanh sam đeo kiếm, gương mặt bị che khuất[?], dừng ở đỉnh vòm cầu. Phỉ Nhiên hỏi:
 
-- Đã quyết ăn cả ngã về không, sao vẫn chia quân đánh cả Bảo Bình châu lẫn Bà Sa châu? Chiếm một trong hai châu ấy đâu có khó. Cách đánh hôm nay chẳng giống đánh giặc, cứ như đã buông xuôi. Tại sao không bổ sung binh mã ở Phù Dao châu và Kim Giáp châu, rồi dồn hết sang Bảo Bình châu và Bà Sa châu? Các quân trướng lớn không ai phản đối sao? Chỉ cần chiếm được một châu, đánh hạ Bảo Bình châu rồi tiến lên Bắc Câu Lô châu, hoặc lấy Nam Bà Sa châu làm bàn đạp, từ Kim Giáp châu tiếp tục đánh lên Lưu Hà châu[?], trận chiến còn kéo dài được vài chục năm. Phần thắng của chúng ta đâu có nhỏ.
+- Đã quyết ăn cả ngã về không, sao vẫn chia quân đánh cả Bảo Bình châu lẫn Bà Sa châu? Chiếm một trong hai châu ấy đâu có khó. Cách đánh hôm nay chẳng giống đánh giặc, cứ như đã buông xuôi. Tại sao không bổ sung binh mã ở Phù Diêu châu và Kim Giáp châu, rồi dồn hết sang Bảo Bình châu và Bà Sa châu? Các quân trướng lớn không ai phản đối sao? Chỉ cần chiếm được một châu, đánh hạ Bảo Bình châu rồi tiến lên Bắc Câu Lô châu, hoặc lấy Nam Bà Sa châu làm bàn đạp, từ Kim Giáp châu tiếp tục đánh lên Lưu Hà châu[?], trận chiến còn kéo dài được vài chục năm. Phần thắng của chúng ta đâu có nhỏ.
 
 Riêng Bảo Bình châu, lấy Đại Ly làm ranh giới nam bắc, ven biển phía nam đã có yêu tộc từ biển lớn điên cuồng tràn vào khắp nơi.
 

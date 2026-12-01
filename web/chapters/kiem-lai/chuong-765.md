@@ -76,7 +76,7 @@ Phía sau nàng có một bà lão đeo bao tải lớn, vai đung đưa theo t�
 
 “Tiểu cô nương quyền cước sắc bén thật. Suốt dọc đường xuôi nam, ngươi lại nỡ bỏ hết yêu đan, khiến chúng ta tìm vất vả. Võ phu thuần túy chỉ lo luyện quyền, chẳng ham tiền của như ngươi còn đáng ghét hơn cả bà nương họ Liễu.”
 
-Trên đường xuôi nam của đám tu sĩ, một đạo nhân chân trần mặc pháp bào lông hạc [?] đang rẽ tuyết đi tới. Hắn lớn tiếng ngâm thiên Thu Thủy trong sách Nam Hoa của Đạo môn. Tay hắn cầm mấy cành mai đang nở. Giữa hai câu ngâm, hắn lại ngắt mấy đóa cho vào miệng nhai, bốc thêm một nắm tuyết, nuốt cả tuyết lẫn hoa. Mỗi lần nhai mai nuốt tuyết, kinh mạch và xương cốt dưới da hắn đều ánh lên hào quang. Kim chi ngọc cốt, quả có khí tượng của người tu đạo đã thành.
+Trên đường xuôi nam của đám tu sĩ, một đạo nhân chân trần mặc pháp bào lông hạc [?] đang rẽ tuyết đi tới. Hắn lớn tiếng ngâm thiên Thu Thủy trong sách Nam Hoa của Đạo môn. Tay hắn cầm mấy cành mai đang nở. Giữa hai câu ngâm, hắn lại ngắt mấy đóa cho vào miệng nhai, bốc thêm một nắm tuyết, nuốt cả tuyết lẫn hoa. Mỗi lần nhai mai nuốt tuyết, kinh mạch và xương cốt dưới da hắn đều ánh lên hào quang. Kim chi ngọc cốt, quả có khí tượng của tu sĩ đã thành.
 
 Một nam một bắc, đường đi lối về đều bị chặn.
 

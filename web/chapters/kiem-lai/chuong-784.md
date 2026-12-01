@@ -1,14 +1,14 @@
 # Chương 784: Không thể lãng phí thời gian
 
-Trên núi Lạc Phách không có việc lớn gì. Theo lời Chu Liễm và Bái Tương, dù trời trong nắng ấm hay gió núi thổi mưa, mưa dầm không dứt, cũng đều là cảnh đẹp ý vui.
+Trên núi Lạc Phách không có việc lớn gì. Theo lời Chu Liễm và Phái Tương, dù trời trong nắng ấm hay gió núi thổi mưa, mưa dầm không dứt, cũng đều là cảnh đẹp ý vui.
 
 Núi Lạc Phách được an ổn như vậy, đương nhiên không phải vì không tranh quyền thế, mà là nhờ từng người lớn, từng vị trưởng bối đã trưởng thành, đứng ở những nơi xa gần khác nhau, che gió chắn mưa cho ngọn núi này.
 
-Chẳng hạn như kiếm tiên Mễ Dụ đã đi chiến trường Lão Long thành một chuyến, còn có kiếm tu Nguyên Anh Thôi Sàm đang trên đường đến chiến trường[?].
+Chẳng hạn như kiếm tiên Mễ Dụ đã đi chiến trường Lão Long thành một chuyến, còn có kiếm tu Nguyên Anh Thôi Ngôi đang trên đường đến chiến trường.
 
 Ngay cả Bùi Tiền năm đó chỉ cao hơn hạt gạo nhỏ Chu một chút, bây giờ cũng đã đặt chân lên chiến trường miền trung Kim Giáp châu. Người nàng muốn đuổi theo là võ phu thập cảnh Tào Từ, kẻ nàng coi là túc địch trên võ đạo của sư phụ. Bùi Tiền muốn đuổi kịp hắn về quyền pháp, cũng muốn so xem ai giết địch trên chiến trường nhiều hơn.
 
-Dù trước mắt còn lâu mới đuổi kịp, chênh lệch với Tào Từ vẫn rất lớn, nhưng đối với Bùi Tiền, đã học quyền thì dù sao cũng phải làm chút gì đó. Bởi vậy, khắp nửa Kim Giáp châu đang tràn ngập nguy cơ đều biết bên cạnh Tào Từ, ngoài thiên tài võ phu Úc Tễ Phu tiếng tăm lừng lẫy, còn có nữ võ phu trẻ tuổi tên Bùi Tiền.
+Dù trước mắt còn lâu mới đuổi kịp, chênh lệch với Tào Từ vẫn rất lớn, nhưng đối với Bùi Tiền, đã học quyền thì dù sao cũng phải làm chút gì đó. Bởi vậy, khắp nửa Kim Giáp châu đang tràn ngập nguy cơ đều biết bên cạnh Tào Từ, ngoài thiên tài võ phu Úc Dận Phu tiếng tăm lừng lẫy, còn có nữ võ phu trẻ tuổi tên Bùi Tiền.
 
 Nàng thiên phú dị bẩm, ra quyền càng bá đạo, sở trường lấy thương đổi mạng. Trên chiến trường, nàng thích chủ động tìm cường địch yêu tộc; tu sĩ Địa Tiên yêu tộc nào bất hạnh đối địch với nàng, dưới quyền nàng đều không còn toàn thây.
 
@@ -16,9 +16,9 @@ Bắc Nhạc Đại Ly là nơi vương triều long hưng, tuy tạm thời ch�
 
 Huống chi Ngụy Bách và Thôi Đông Sơn đều có quan thân Đại Ly, lại ra sức che đậy[?], khiến các tiên sư gia phả và sơn trạch dã tu ở Bắc Nhạc đến nay vẫn không rõ con giao long trên sông đột ngột xuất thế kia có phải do Long Tuyền kiếm tông bí mật bồi dưỡng làm cung phụng hộ sơn hay không.
 
-Bái Tương của Hồ quốc đã dời đến núi Lạc Phách vì chọn Liên Ngẫu phúc địa làm nơi cư ngụ. Còn Hứa Hồn ở Thanh Phong thành phải dựa vào chiến công tại Lão Long thành để hoàn trả đạo duyên Phi Thăng đài cho Đại Ly. Bởi vậy, dù vị phụ nhân Hứa thị ở Thanh Phong thành có chút phỏng đoán, nhất thời cũng không thể làm gì, chỉ biết nơm nớp lo sợ chờ xử trí.
+Phái Tương của Hồ quốc đã dời đến núi Lạc Phách vì chọn Liên Ngẫu phúc địa làm nơi cư ngụ. Còn Hứa Hồn ở Thanh Phong thành phải dựa vào chiến công tại Lão Long thành để hoàn trả đạo duyên Phi Thăng đài cho Đại Ly. Bởi vậy, dù vị phụ nhân Hứa thị ở Thanh Phong thành có chút phỏng đoán, nhất thời cũng không thể làm gì, chỉ biết nơm nớp lo sợ chờ xử trí.
 
-Trong mắt người ngoài, thành chủ Hứa Hồn chuyên tâm tu hành, không rành việc vặt, để mặc phụ nhân bên cạnh nắm quyền. Nhưng Bái Tương và Nhan chưởng quỹ đều hiểu rõ, người thật sự nắm quyền sau màn ở Thanh Phong thành vẫn luôn là Hứa Hồn, kẻ mỗi khi gặp đại sự đều đưa ra quyết định cuối cùng.
+Trong mắt người ngoài, thành chủ Hứa Hồn chuyên tâm tu hành, không rành việc vặt, để mặc phụ nhân bên cạnh nắm quyền. Nhưng Phái Tương và Nhan chưởng quỹ đều hiểu rõ, người thật sự nắm quyền sau màn ở Thanh Phong thành vẫn luôn là Hứa Hồn, kẻ mỗi khi gặp đại sự đều đưa ra quyết định cuối cùng.
 
 Lại có Chủng Thu muốn đến miếu Phong Tuyết xem thử, Tùy Hữu Biên cũng đã chết một lần. Ngụy Tiện và Lô Bạch Tượng lần lượt có thân phận trong biên quân và quan trường Đại Ly. Ở vương triều này, người ngoài muốn kiếm quan thân, ngoài chiến công ra thì chỉ có chiến công lớn hơn.
 
@@ -110,7 +110,7 @@ Mễ kiếm tiên phiền lòng cái rắm, có thể so với ta sao? Còn mu�
 
 Dù sao cũng có thân sơ khác biệt. Thôi Đông Sơn tự nhận vẫn rất che chở Mễ kiếm tiên, người sau này sẽ đứng đầu việc Kính Hoa Thủy Nguyệt. Còn đối với một số người mới tới mà hắn không quá để mắt, hắn không khách khí như vậy. Đã bịt mũi nhận các ngươi là nửa người nhà, khách khí quá ngược lại thành xa lạ.
 
-Chẳng hạn, vật phương thốn chủ nhân Hồ quốc Phái Tương thêm minh văn cho Chu Liễm, âm thầm rơi vào túi Thôi Đông Sơn. Hắn rất thích câu “thật lòng mấy tiền”[?], bèn đem vật gang tấc mình đã không còn thích lắm tặng cho Bái Tương tỷ tỷ. Đó vừa là cuộc mua bán công bằng, đôi bên tình nguyện, vừa là chút lễ đáp lại của núi Lạc Phách.
+Chẳng hạn, vật phương thốn chủ nhân Hồ quốc Phái Tương thêm minh văn cho Chu Liễm, âm thầm rơi vào túi Thôi Đông Sơn. Hắn rất thích câu “thật lòng mấy tiền”[?], bèn đem vật gang tấc mình đã không còn thích lắm tặng cho Phái Tương tỷ tỷ. Đó vừa là cuộc mua bán công bằng, đôi bên tình nguyện, vừa là chút lễ đáp lại của núi Lạc Phách.
 
 Nhận được vật gang tấc mà ngay cả tu sĩ thượng ngũ cảnh cũng chưa chắc có, chủ nhân Hồ quốc vốn quen nhìn tiền thần tiên cũng ngỡ như đang nằm mơ.
 
@@ -122,7 +122,7 @@ Chu Liễm liếc nhìn, cười hỏi:
 
 Thôi Đông Sơn cười tủm tỉm:
 
-- Nhiều lắm, nhiều lắm. Phải dùng một vật gang tấc để đổi, đương nhiên không chỉ là chuyện tiền bạc. Bái Tương tỷ tỷ quyền cao chức trọng, cũng phải nghĩ cho Hồ quốc chứ. Lão đầu bếp đừng thương tâm, bằng không sẽ càng làm Phái Tương tỷ tỷ đau lòng.
+- Nhiều lắm, nhiều lắm. Phải dùng một vật gang tấc để đổi, đương nhiên không chỉ là chuyện tiền bạc. Phái Tương tỷ tỷ quyền cao chức trọng, cũng phải nghĩ cho Hồ quốc chứ. Lão đầu bếp đừng thương tâm, bằng không sẽ càng làm Phái Tương tỷ tỷ đau lòng.
 
 Chu Liễm cười nói mình đã rất bất ngờ, vẻ mặt thong dong, lời nói cũng hết sức chân thành. Thôi Đông Sơn lại hỏi nếu Phái Tương chủ động xin lỗi thì hắn làm thế nào. Chu Liễm nói tự có cách giúp nàng bớt lo, bằng không còn có thể thế nào?
 

@@ -116,7 +116,7 @@ Tông chủ đương nhiệm Khương Thượng Chân thoáng hiện thân giữ
 
 Chỉ là đại thế đã mất, một Tiên Nhân cảnh không còn thiên thời che chở, một cây khó chống nổi tòa nhà sắp đổ.
 
-Phong chủ Cửu Dịch phong Vi Miểu vốn có hy vọng kế thừa chức tông chủ hơn Khương Thượng Chân, nay đã đến Bảo Bình châu làm tông chủ hạ tông, tạm thời giúp sức cho Đại Ly Tống thị, chắc chắn không thể vượt châu về Ngọc Khuê tông.
+Phong chủ Cửu Dịch phong Vi Huỳnh vốn có hy vọng kế thừa chức tông chủ hơn Khương Thượng Chân, nay đã đến Bảo Bình châu làm tông chủ hạ tông, tạm thời giúp sức cho Đại Ly Tống thị, chắc chắn không thể vượt châu về Ngọc Khuê tông.
 
 Chưởng luật lão tổ nhìn chiếc ghế đối diện, rồi lại nhìn hai chiếc ghế trống phía dưới tổ sư đường. Chỗ ngồi của Khương Thượng Chân đã chuyển từ đối diện lão xuống dưới. Nhìn nhiều thêm một chút thật khiến người ta lo lắng.
 
@@ -354,7 +354,7 @@ Ha, Bạch Vân Thương Cẩu.
 
 Nó từng cùng tiểu cô nương ngồi xổm trước trường tư do Trần thị ở Long Vĩ Khê xây, đợi Bùi Tiền luôn miệng nói “đuổi ngỗng đánh chó hào kiệt nhất” tan học về nhà, thường phải đợi hơn nửa ngày. Tiểu cô nương sẽ trò chuyện với nó rất lâu, tuyệt đối không giống Bùi Tiền, rảnh rỗi là túm miệng nó, thành thạo vặn một cái rồi hỏi này hỏi nọ.
 
-Tiểu Mễ Hạt mở to mắt chờ mây trắng đến làm khách núi Lạc Phách.
+Tiểu Mễ Lạp mở to mắt chờ mây trắng đến làm khách núi Lạc Phách.
 
 Biết làm sao được, người trên núi hôm nay đều đi xa chưa về: sơn chủ tốt bụng, người nhảy nhót chẳng bao giờ báo trước[?], bạn tốt nhất Bùi Tiền, lão đầu bếp cứ cúi đầu tìm tiền trên đường mà chưa từng nhặt được, con ngỗng trắng điên điên khùng khùng bị đánh mắng cũng không giận, Tào tiểu phu tử cười hì hì thích đọc sách giữa gió lớn, giống người đọc sách và lão tiên sinh nhất...
 
@@ -362,7 +362,7 @@ Chu Mễ cau mày, càng nghĩ càng buồn. Nhỡ khi Bùi Tiền về nhà, n�
 
 Mễ Dụ đến ngồi cạnh nàng. Chu Mễ vỗ tay cười lớn, có một đám mây trắng bay qua sơn cốc.
 
-Nhưng Mễ Dụ vừa ngồi xuống đã lập tức đứng dậy, dùng tiếng lòng nói với Ngụy Bách mấy câu. Hắn tế ra phi kiếm bản mạng Hà Mãn Thiên, ngự kiếm đến tổ sư đường Kỳ Sắc phong.
+Nhưng Mễ Dụ vừa ngồi xuống đã lập tức đứng dậy, dùng tiếng lòng nói với Ngụy Bách mấy câu. Hắn tế ra phi kiếm bản mạng Hà Mãn Thiên, ngự kiếm đến tổ sư đường Tễ Sắc phong.
 
 Bên kia cánh cửa, Mễ Dụ nhìn thấy một người đọc sách và một hán tử vạm vỡ. Thư sinh đeo kiếm mỉm cười với hắn, thoáng chốc đã biến mất, lặng lẽ vượt châu đi xa.
 
@@ -380,7 +380,7 @@ Hán tử gật đầu:
 
 - Vậy làm phiền kiếm tiên đi một chuyến, ta chờ ở đây.
 
-Ngụy Bách đưa Noãn Thụ và Tiểu Mễ Hạt đến. Hai tiểu cô nương cung kính chắp tay hành lễ với vị “sư huynh của sơn chủ” mà Ngụy Sơn Quân nhắc đến.
+Ngụy Bách đưa Noãn Thụ và Tiểu Mễ Lạp đến. Hai tiểu cô nương cung kính chắp tay hành lễ với vị “sư huynh của sơn chủ” mà Ngụy Sơn Quân nhắc đến.
 
 Nhìn thấy hai nha đầu, hán tử cười nhiều hơn đôi chút. Tiểu sư đệ quả thật không tệ.
 

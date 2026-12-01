@@ -144,7 +144,7 @@ Hai người chậm rãi đi. Khương Thượng Chân hỏi:
 
 Thôi Đông Sơn gật đầu:
 
-- Vì tiên sinh thấy có người gửi hy vọng vào Vương Chu, nên cũng bằng lòng hy vọng thêm vài phần. Trước mắt, nàng quả thật chưa khiến người ta thất vọng. Vậy ta học tiên sinh, nhìn thêm nàng vài lần. Thực ra từ khi rời Ly Châu động thiên, Vương Chu quá thuận, đúng nghĩa xuôi gió xuôi nước. Nói chính xác, từ lúc rời giếng xích sắt, nàng chưa chịu khổ mấy. So với tiên sinh bôn ba nhọc nhằn, nàng đúng là nằm hưởng phúc. Trĩ Khuê, Trĩ Khuê, tên chẳng phải đặt không. Đục tường trộm ánh sáng, làm tên trộm nhỏ, trộm khí vận phúc duyên của tiên sinh, trộm long khí Tống Tập Tân, cuối cùng chiếm đại thế, thuận đà đi Độc hóa long. Chỉ sợ nàng cho rằng tất cả đều là mình đáng có. Chẳng hạn Văn miếu chọn bà béo ở hố nước kia nắm thủy vận lục địa,[?] nàng lại thấy bị chia mất nửa khí số mà oán. Lên Phi Thăng cảnh, tưởng thật sự trời đất chẳng ai quản, bắt đầu gây sóng gió.
+- Vì tiên sinh thấy có người gửi hy vọng vào Vương Chu, nên cũng bằng lòng hy vọng thêm vài phần. Trước mắt, nàng quả thật chưa khiến người ta thất vọng. Vậy ta học tiên sinh, nhìn thêm nàng vài lần. Thật ra từ khi rời Ly Châu động thiên, Vương Chu quá thuận, đúng nghĩa xuôi gió xuôi nước. Nói chính xác, từ lúc rời giếng xích sắt, nàng chưa chịu khổ mấy. So với tiên sinh bôn ba nhọc nhằn, nàng đúng là nằm hưởng phúc. Trĩ Khuê, Trĩ Khuê, tên chẳng phải đặt không. Đục tường trộm ánh sáng, làm tên trộm nhỏ, trộm khí vận phúc duyên của tiên sinh, trộm long khí Tống Tập Tân, cuối cùng chiếm đại thế, thuận đà đi Độc hóa long. Chỉ sợ nàng cho rằng tất cả đều là mình đáng có. Chẳng hạn Văn miếu chọn bà béo ở hố nước kia nắm thủy vận lục địa,[?] nàng lại thấy bị chia mất nửa khí số mà oán. Lên Phi Thăng cảnh, tưởng thật sự trời đất chẳng ai quản, bắt đầu gây sóng gió.
 
 Khương Thượng Chân hỏi điều then chốt:
 
@@ -176,7 +176,7 @@ Quần phong ôm tổ sơn, nhờ đại trận hộ sơn, nơi nơi kiếm khí
 
 Có vị cung phụng hộ sơn thuộc loài vượn Bàn Sơn, tên Viên Chân Trang,[?] gần hai mươi năm qua, Chính Dương sơn lại lần lượt dời ba ngọn núi đổ nát ở phía nam Đại Ly về, dành cho kiếm tiên tông môn khai phong sau này.
 
-Với triều đình tiểu quốc phiên thuộc, thay vì hao sức sửa căn cơ núi và thủy vận, dựng lại miếu sơn quân, chẳng bằng chọn một ngọn núi nguyên vẹn khác, sắc phong sơn quân mới. Lại nhận được một khoản tiền thần tiên từ Chính Dương sơn, kết hương khói với tông môn kiếm tu như mây. Còn những ngọn núi bề ngoài đổ nát không chịu nổi, tưởng như gân gà giữ chẳng ích gì ấy, thực ra đã tàng phong tụ thủy trăm nghìn năm, nội tình dày.
+Với triều đình tiểu quốc phiên thuộc, thay vì hao sức sửa căn cơ núi và thủy vận, dựng lại miếu sơn quân, chẳng bằng chọn một ngọn núi nguyên vẹn khác, sắc phong sơn quân mới. Lại nhận được một khoản tiền thần tiên từ Chính Dương sơn, kết hương khói với tông môn kiếm tu như mây. Còn những ngọn núi bề ngoài đổ nát không chịu nổi, tưởng như gân gà giữ chẳng ích gì ấy, thật ra đã tàng phong tụ thủy trăm nghìn năm, nội tình dày.
 
 Chính Dương sơn trả tình hương khói cũng đơn giản. Kiếm tu sau này xuống núi rèn luyện, tới ba tiểu quốc trảm yêu trừ ma, xử lý tà ma quan phủ thật sự không làm nổi. Với họ chỉ là tiện tay. Thật ra chẳng ai lỗ, ai cũng lãi lớn.
 
@@ -198,11 +198,11 @@ Thanh Phong thành có một Hồ quốc? Cũng chỉ là thế lực phiên thu
 
 Trong các tông môn bản địa ba châu Bảo Bình, Đồng Diệp, Bắc Câu Lô, ngoài Ngọc Khuê tông, hiện chưa nhà nào có hạ tông.
 
-Long Tuyền kiếm tông của Nguyễn Cung tuy thường bị tu sĩ coi là hạ tông Phong Tuyết miếu, thực ra không phải. Huống chi ông còn là thủ tịch cung phụng Đại Ly, trong các đích truyền lại có kỳ tài Tạ Linh. Cho nên Chính Dương sơn vẫn chịu nhìn Long Tuyền kiếm tông cao hơn một bậc.
+Long Tuyền kiếm tông của Nguyễn Cung tuy thường bị tu sĩ coi là hạ tông Phong Tuyết miếu, thật ra không phải. Huống chi ông còn là thủ tịch cung phụng Đại Ly, trong các đích truyền lại có kỳ tài Tạ Linh. Cho nên Chính Dương sơn vẫn chịu nhìn Long Tuyền kiếm tông cao hơn một bậc.
 
 Khương Thượng Chân cười:
 
-- Nguyên Bạch thân thế khá đáng thương, ra ngoài một chuyến, sơn hà đổi dời. Những năm này chẳng thư thả bằng vị Thiệu Pha tiên ở núi Hôi Mông nhà ta.[?] Tư chất cũng khá, Vi Huỳnh đều thấy. Trước khi tới Thần Cáo phong,[?] Vi Huỳnh vốn định xin người với Chính Dương sơn, bồi dưỡng cho tốt. Tiếc làm người quá hiền, lại tổn thương phi kiếm bản mệnh. Dù tới Thư Giản hồ, e cũng bị Lưu Lão Thành với Lưu Chí Mậu gài chết.
+- Nguyên Bạch thân thế khá đáng thương, ra ngoài một chuyến, sơn hà đổi dời. Những năm này chẳng thư thả bằng vị Thiệu Pha Tiên ở núi Hôi Mông nhà ta.[?] Tư chất cũng khá, Vi Huỳnh đều thấy. Trước khi tới Thần Cáo phong,[?] Vi Huỳnh vốn định xin người với Chính Dương sơn, bồi dưỡng cho tốt. Tiếc làm người quá hiền, lại tổn thương phi kiếm bản mệnh. Dù tới Thư Giản hồ, e cũng bị Lưu Lão Thành với Lưu Chí Mậu gài chết.
 
 Thôi Đông Sơn nói:
 
@@ -246,7 +246,7 @@ Khương Thượng Chân hơi chuyển mắt:
 
 - Vẫn ngắm núi tuyết dễ mến hơn.
 
-Đối Tuyết phong có tên vì đối diện một ngọn núi quanh năm tuyết đọng. Ngọn núi kia không tên. Chỉ nghe tổ sư khai phong, về sau là kiếm tu Nguyên Anh, từng cùng đạo lữ tu hành trên núi tuyết đối diện. Đạo lữ không lên được Kim Đan, mất sớm, vị kiếm tiên cô độc ấy bèn phong cấm đỉnh núi. Mấy trăm năm sau nàng vẫn ở núi tuyết, nói là bế quan, thực ra chán sự vụ sơn môn, chẳng khác bỏ ghế chưởng môn sơn chủ Chính Dương sơn.
+Đối Tuyết phong có tên vì đối diện một ngọn núi quanh năm tuyết đọng. Ngọn núi kia không tên. Chỉ nghe tổ sư khai phong, về sau là kiếm tu Nguyên Anh, từng cùng đạo lữ tu hành trên núi tuyết đối diện. Đạo lữ không lên được Kim Đan, mất sớm, vị kiếm tiên cô độc ấy bèn phong cấm đỉnh núi. Mấy trăm năm sau nàng vẫn ở núi tuyết, nói là bế quan, thật ra chán sự vụ sơn môn, chẳng khác bỏ ghế chưởng môn sơn chủ Chính Dương sơn.
 
 Nhưng chân tướng trong bí lục tổ sư đường lại chẳng thê mỹ động lòng như vậy.
 
@@ -332,7 +332,7 @@ Bởi thế hôm nay sắc mặt lão tổ Đào gia không đẹp.
 
 Việc Chính Dương sơn lên hàng tông môn, trên núi Bảo Bình châu chẳng phải không có đàm tiếu.
 
-Tu sĩ của họ tổn thất thực sự quá ít. Tích chiến công, ngoài chém giết, phần nhiều dựa tiền thần tiên và vật tư. Mỗi chiến trường họ chọn đều rất kỹ, do tổ sư đường tính toán tỉ mỉ. Ban đầu chưa lộ, đợi chiến tranh xong, nhìn lại một chút, ai cũng chẳng ngốc. Tu sĩ gia phả các tông lâu đời như Thần Cáo tông, Phong Tuyết miếu, Chân Võ sơn không ít lần công khai tỏ thái độ với Chính Dương sơn. Nhất là lão tổ họ Tần của Phong Tuyết miếu Đại Ly, vốn chẳng oán thù, lại điên cuồng nói mát: bằng chiến công hiển hách của kiếm tiên Chính Dương sơn, đừng nói hạ tông, hạ hạ hạ tông cũng có, cứ cố mở khắp Hạo Nhiên cửu châu, ai chẳng giơ ngón cái, ai chẳng tâm phục khẩu phục?
+Tu sĩ của họ tổn thất thật sự quá ít. Tích chiến công, ngoài chém giết, phần nhiều dựa tiền thần tiên và vật tư. Mỗi chiến trường họ chọn đều rất kỹ, do tổ sư đường tính toán tỉ mỉ. Ban đầu chưa lộ, đợi chiến tranh xong, nhìn lại một chút, ai cũng chẳng ngốc. Tu sĩ gia phả các tông lâu đời như Thần Cáo tông, Phong Tuyết miếu, Chân Võ sơn không ít lần công khai tỏ thái độ với Chính Dương sơn. Nhất là lão tổ họ Tần của Phong Tuyết miếu Đại Ly, vốn chẳng oán thù, lại điên cuồng nói mát: bằng chiến công hiển hách của kiếm tiên Chính Dương sơn, đừng nói hạ tông, hạ hạ hạ tông cũng có, cứ cố mở khắp Hạo Nhiên cửu châu, ai chẳng giơ ngón cái, ai chẳng tâm phục khẩu phục?
 
 May Văn miếu hiện cấm sơn thủy công báo, không thì chẳng biết bao lời như thế truyền đi.
 
@@ -488,7 +488,7 @@ Nhưng phía đầu tường bên kia, trên nửa Kiếm Khí Trường Thành 
 
 Hiện tu sĩ Hạo Nhiên tới đây du lịch nối nhau không dứt.
 
-Giữa Man Hoang thiên hạ và Kiếm Khí Trường Thành, Hạo Nhiên đã dựng ba bến đò tiên gia khổng lồ. Gọi bến đò, thực ra quy mô không thua kinh thành đại vương triều. Văn miếu chủ trì xây dựng lớn, Trung Thổ Thần Châu, Lưu Hà châu, Ngai Ngai châu mỗi bên góp tiền, góp sức, góp người.
+Giữa Man Hoang thiên hạ và Kiếm Khí Trường Thành, Hạo Nhiên đã dựng ba bến đò tiên gia khổng lồ. Gọi bến đò, thật ra quy mô không thua kinh thành đại vương triều. Văn miếu chủ trì xây dựng lớn, Trung Thổ Thần Châu, Lưu Hà châu, Ngai Ngai châu mỗi bên góp tiền, góp sức, góp người.
 
 Như ba chiếc đinh đóng vào bản đồ Man Hoang.
 
@@ -580,7 +580,7 @@ Văn Thánh nhất mạch, Tả Hữu, Trần Bình An, Thôi Sàm.
 
 Tả Hữu xuất kiếm nơi này, Trần Bình An làm Ẩn Quan.
 
-Sơn hà đảo lộn, Thôi Sàm vượt châu tới đây, tán đạo hạnh cảnh mười bốn, ghép hai thiên địa, thành một “Kiếm Khí Trường Thành” thứ hai, cắt hẳn đường lui Man Hoang. Đại tổ Thác Nguyệt buộc phải chia tâm lực, mở ba Quy Khư trên biển. Bằng không thước đo và cân bằng thời gian của hai thiên địa trong trăm năm cũng đừng mong vá xong.[?] Lễ nhạc vô hình sụp đổ như thế ảnh hưởng phàm phu không lớn, lại hại tất cả người tu đạo hai thiên hạ. Tâm ma nhân kẽ hở quấy phá sẽ như cỏ dại mọc. Đạo tâm tu sĩ có kín không lọt, nhưng trời sập đất nứt, chút không rò lọt ấy sao địch nổi chỗ khuyết của trời đất. Sửa càng muộn, ảnh hưởng thiên thời càng lớn.
+Sơn hà đảo lộn, Thôi Sàm vượt châu tới đây, tán đạo hạnh cảnh mười bốn, ghép hai thiên địa, thành một “Kiếm Khí Trường Thành” thứ hai, cắt hẳn đường lui Man Hoang. Đại tổ Thác Nguyệt buộc phải chia tâm lực, mở ba Quy Khư trên biển. Bằng không thước đo và cân bằng thời gian của hai thiên địa trong trăm năm cũng đừng mong vá xong.[?] Lễ nhạc vô hình sụp đổ như thế ảnh hưởng phàm phu không lớn, lại hại tất cả tu sĩ hai thiên hạ. Tâm ma nhân kẽ hở quấy phá sẽ như cỏ dại mọc. Đạo tâm tu sĩ có kín không lọt, nhưng trời sập đất nứt, chút không rò lọt ấy sao địch nổi chỗ khuyết của trời đất. Sửa càng muộn, ảnh hưởng thiên thời càng lớn.
 
 Lý Hòe thấy chán.
 
@@ -710,7 +710,7 @@ Trên đường tới, hắn quả thật lén khoác lác không cần nháp th
 
 Còn lão nhân ra tay dữ, một cước giẫm gãy sống lưng người khác này, nàng đã đoán ra: “lão mù” Man Hoang thiên hạ.
 
-Bởi Long Sơn Công thu đồ đệ mà phải dập đầu cầu người, xương sống rõ đã nát, vẫn nằm thoải mái, mắt còn vẻ nghiền ngẫm, lén ngắm Lý Hòe. Áo vàng chỉ hơi có nét mặc kệ đời, tuyệt không giống bị thương. Đổi bất cứ người tu đạo nào, thân cứng mấy, thần thông rộng mấy, thương nặng thế cũng phải ủ rũ.
+Bởi Long Sơn Công thu đồ đệ mà phải dập đầu cầu người, xương sống rõ đã nát, vẫn nằm thoải mái, mắt còn vẻ nghiền ngẫm, lén ngắm Lý Hòe. Áo vàng chỉ hơi có nét mặc kệ đời, tuyệt không giống bị thương. Đổi bất cứ tu sĩ nào, thân cứng mấy, thần thông rộng mấy, thương nặng thế cũng phải ủ rũ.
 
 Lão mù chỉ mắt mình. Hốc mắt lõm, chẳng có tròng.
 

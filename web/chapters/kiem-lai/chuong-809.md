@@ -106,7 +106,7 @@ Thôi Sàm hiếm khi chịu nhắc thẳng, giọng hơi bực:
 
 - Cái tên Tào Tình Lãng.
 
-Trần Bình An càng nhíu mày. Trong hồ lô của ông ta rốt cuộc bán thuốc gì?
+Trần Bình An càng nhíu mày. Trong hồ lô của lão rốt cuộc bán thuốc gì?
 
 - “Nhìn thân chẳng phải thân, bóng trong gương, trăng dưới nước. Quán tâm vô tướng, sáng rỡ quang minh.”[?]
 
@@ -138,7 +138,7 @@ Trần Bình An thở nhẹ. Không đến mới tốt. Chuyến này của Tả
 
 Nhìn về Thập Vạn Đại Sơn phía nam, Thôi Sàm nói:
 
-- Chuyện thiên hạ xưa nay vẫn vậy. Không làm được tức là không làm được, có lòng mà thiếu sức. Dân thường hay người trên núi, cảnh giới cao đến đâu cũng chẳng khác bao nhiêu. Kẻ phàm có chuyện bất lực, người tu đạo cũng có việc bó tay. Bởi thế ngươi đã bỏ lỡ rất nhiều.
+- Chuyện thiên hạ xưa nay vẫn vậy. Không làm được tức là không làm được, có lòng mà thiếu sức. Dân thường hay người trên núi, cảnh giới cao đến đâu cũng chẳng khác bao nhiêu. Kẻ phàm có chuyện bất lực, tu sĩ cũng có việc bó tay. Bởi thế ngươi đã bỏ lỡ rất nhiều.
 
 - Chẳng hạn?
 
@@ -180,11 +180,11 @@ Thôi Sàm hỏi:
 
 - Để ta nghĩ thêm. Chuyện tốt không ngại muộn mà.
 
-Lần này Thôi Sàm không châm chọc. Ông hiểu lòng người trẻ tuổi: muốn trở về quê nhà, nhưng lại chẳng dám về. Chính ông thuở trước từng có tâm trạng như thế, mới viết bức “Quy hương thiếp” mà tiên đế Đại Ly vẫn trân trọng đặt trên bàn sách. Về quê, có lúc chẳng bằng không về.
+Lần này Thôi Sàm không châm chọc. Ông hiểu lòng người trẻ tuổi: muốn trở về quê nhà, nhưng lại chẳng dám về. Chính ông thuở trước từng có tâm tình như thế, mới viết bức “Quy hương thiếp” mà tiên đế Đại Ly vẫn trân trọng đặt trên bàn sách. Về quê, có lúc chẳng bằng không về.
 
 Nhìn trời đất xa lạ rộng lớn, Thôi Sàm cảm khái:
 
-- Sức một người rốt cuộc có hạn. Ai cũng có một ranh giới, từ lời nói, hành động đến ý nghĩ. Ngươi có đập tan hết khuôn phép quanh mình, trông như được tự do hoàn toàn, cũng chưa chắc. Nếu không thể dựng lại trật tự, chính việc phá bỏ ấy sẽ trở thành ngục tù lớn. Lật tay khiến trời đất không còn, nâng tay khiến trời đất tái sinh, ấy mới là đại tự do. Nhưng gom vạn vật về một mà không thể từ một sinh ra vạn vật, vẫn chưa phải tự do thực sự.[?]
+- Sức một người rốt cuộc có hạn. Ai cũng có một ranh giới, từ lời nói, hành động đến ý nghĩ. Ngươi có đập tan hết khuôn phép quanh mình, trông như được tự do hoàn toàn, cũng chưa chắc. Nếu không thể dựng lại trật tự, chính việc phá bỏ ấy sẽ trở thành ngục tù lớn. Lật tay khiến trời đất không còn, nâng tay khiến trời đất tái sinh, ấy mới là đại tự do. Nhưng gom vạn vật về một mà không thể từ một sinh ra vạn vật, vẫn chưa phải tự do thật sự.[?]
 
 Ông khẽ giậm chân:
 
@@ -200,7 +200,7 @@ Thôi Sàm cười đầy thâm ý:
 
 Trần Bình An hiểu Thôi Sàm nói đến thứ gì: người sứ.[?]
 
-Chúng biết làm thơ phú, biết chơi cờ, biết tu hành, còn tự nghiền ngẫm thất tình lục dục, tưởng mình có đủ vui buồn ly hợp. Chúng có thể tùy ý đổi tâm cảnh, cắt bỏ cảm xúc, nhìn chẳng khác con người. Song chúng không thực sự là người: sinh ra đã có đạo tâm, có thể gạt bỏ sinh tử. Thoạt trông chúng chỉ là rối giật dây, vận mệnh nằm trong tay kẻ khác, dễ bị đập tan. Nhưng năm xưa thần linh trên cao đã nhìn loài người dưới đất ra sao? Chỉ cần xảy ra một chuyện không ai lường trước, núi sông sẽ đổi màu. Chúng có thể trỗi dậy nhanh hơn loài người khi trước, và sự diệt vong của nhân tộc cũng sẽ đến nhanh hơn.[?]
+Chúng biết làm thơ phú, biết chơi cờ, biết tu hành, còn tự nghiền ngẫm thất tình lục dục, tưởng mình có đủ vui buồn ly hợp. Chúng có thể tùy ý đổi tâm cảnh, cắt bỏ cảm xúc, nhìn chẳng khác con người. Song chúng không thật sự là người: sinh ra đã có đạo tâm, có thể gạt bỏ sinh tử. Thoạt trông chúng chỉ là rối giật dây, vận mệnh nằm trong tay kẻ khác, dễ bị đập tan. Nhưng năm xưa thần linh trên cao đã nhìn loài người dưới đất ra sao? Chỉ cần xảy ra một chuyện không ai lường trước, núi sông sẽ đổi màu. Chúng có thể trỗi dậy nhanh hơn loài người khi trước, và sự diệt vong của nhân tộc cũng sẽ đến nhanh hơn.[?]
 
 Trần Bình An thận trọng hỏi:
 
@@ -228,7 +228,7 @@ Thôi Sàm gật đầu, dường như khá vừa ý. Hiếm khi ông tán thàn
 
 Thôi Sàm nhìn xa. Gió tuyết nhường đường trước mắt, ông dõi hết tầm nhìn về ngọn Thác Nguyệt Sơn.
 
-Tựa như ông thấy nhiều năm trước, một người đọc sách Hạo Nhiên lưu lạc đất khách đang trò chuyện cùng một ông lão áo xám. Ông lão mời người kia đi lên nơi cao nhất, nghiên cứu học vấn còn cao hơn cả tổ sư tam giáo, thay mình xem đại tự do thực sự là gì. Chu Mật chắp tay hành lễ, đáp bốn chữ: “Sao dám không theo.”
+Tựa như ông thấy nhiều năm trước, một người đọc sách Hạo Nhiên lưu lạc đất khách đang trò chuyện cùng một ông lão áo xám. Ông lão mời người kia đi lên nơi cao nhất, nghiên cứu học vấn còn cao hơn cả tổ sư tam giáo, thay mình xem đại tự do thật sự là gì. Chu Mật chắp tay hành lễ, đáp bốn chữ: “Sao dám không theo.”
 
 Thôi Sàm ngước nhìn trời. Thiên hạ đã thái bình chưa? Có lẽ rồi. Nhưng từ đây có thể yên lòng ngủ ngon sao? Ông thấy chưa chắc.
 

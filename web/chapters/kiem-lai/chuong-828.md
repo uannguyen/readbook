@@ -14,7 +14,7 @@ Tiếp đó là đại quản gia Chu Liễm, cung phụng hộ sơn Chu Mễ L�
 
 Hôm nay, loại ghế ấy tất nhiên sẽ tăng thêm mấy chiếc. Chẳng hạn như chưởng luật Trường Mệnh, tiên sinh phòng thu chi Vi Văn Long, Mễ Dụ, cung phụng Thôi Ngôi, Phái Tương và Hạ Bì[?].
 
-Loại tiếp theo dành cho những người tuy đã ghi tên trong gia phả sơn thủy, nhưng xét vai vế vẫn là hàng đệ tử đời sau, như Sầm Uyên Ky, Nguyên Bảo, Nguyên Lai. Còn có cung phụng, khách khanh, như ba thầy trò Giả Thịnh ở ngõ Kỵ Long, Đỗ Văn Tư và Bàng Lan Khê của Phi Ma tông. Hai người sau là khách khanh ký danh của núi Lạc Phách.
+Loại tiếp theo dành cho những người tuy đã ghi tên trong gia phả sơn thủy, nhưng xét vai vế vẫn là hàng đệ tử đời sau, như Sầm Uyên Ky, Nguyên Bảo, Nguyên Lai. Còn có cung phụng, khách khanh, như ba thầy trò Cổ Thịnh ở ngõ Kỵ Long, Đỗ Văn Tư và Bàng Lan Khê của Phi Ma tông. Hai người sau là khách khanh ký danh của núi Lạc Phách.
 
 Cuối cùng mới là hơn ba mươi vị khách từ các châu Hạo Nhiên đến xem lễ.
 
@@ -134,7 +134,7 @@ Thái Huy Kiếm tông, tông chủ tiền nhiệm Hàn Hòe Tử chết trận 
 
 Đến nay, cả tông môn chỉ còn một vị kiếm tiên thượng ngũ cảnh là Lưu Cảnh Long, tu vi Ngọc Phác. Đệ tử Bạch Thủ đã trở thành kiếm tu Kim Đan. Kết đan rồi được khai phong, hắn trở thành sơn chủ mới của Phiên Nhiên phong.
 
-Hôm nay, Bạch Thủ hơi lấy làm lạ. Trong chín đứa nhỏ của Kiếm Khí Trường Thành, có tên Bạch Huyền cứ nhìn mình mãi, như thể đã quen từ lâu.
+Hôm nay, Bạch Thủ hơi lấy làm lạ. Trong chín đứa nhỏ của Kiếm Khí Trường Thành, có tên Bạch Huyền cứ nhìn mình mãi, tựa như đã quen từ lâu.
 
 Liễu Chất Thanh ở Kim Ô cung và Từ Hạnh Tửu của Vân Thượng thành đều ngồi gần Lưu Cảnh Long. Hai người từng đến Phiên Nhiên phong tìm vị tông chủ trẻ tuổi của Thái Huy Kiếm tông uống rượu. Tửu lượng của Lưu Cảnh Long nay nổi danh hai châu, công lao của họ thật không nhỏ. Sau đó, lại có nữ tử kiếm tiên Ly Thải và lão võ phu Vương Phó Tố[?] góp sức, coi như đóng đinh kết luận: Lưu kiếm tiên hoặc là không uống, đã uống thì tửu lượng vô địch.
 
@@ -386,7 +386,7 @@ Phạm Nhị, Tôn Gia Thụ, Kim Túc thì chuyện trò với vị Tài thần
 
 Sơn quân Ngụy Bách, nữ tử kiếm tiên Tạ Tùng Hoa, Viên Linh Điện ở Chỉ Huyền phong, Úc Dận Phu và Lâm Quân Bích, năm người đến từ bốn châu, cũng nói chuyện hết sức vui vẻ.
 
-Những người xuất thân hai cửa hàng thuộc “một mạch ngõ Kỵ Long” gồm Thạch Nhu, A Man ít nói, đạo nhân mù Giả Thịnh, Triệu Đăng Cao và Điền Tửu Nhi, đi cùng Trương Gia Trinh và Tưởng Khứ, hai người từng làm nhị chưởng quầy, tiểu nhị, cũng từng đến ngõ Kỵ Long.
+Những người xuất thân hai cửa hàng thuộc “một mạch ngõ Kỵ Long” gồm Thạch Nhu, A Man ít nói, đạo nhân mù Cổ Thịnh, Triệu Đăng Cao và Điền Tửu Nhi, đi cùng Trương Gia Trinh và Tưởng Khứ, hai người từng làm nhị chưởng quầy, tiểu nhị, cũng từng đến ngõ Kỵ Long.
 
 Lão đạo nhân vuốt râu cười, tinh thần khoan khoái. Chẳng còn cách nào, hôm nay lại thăng quan, muốn ngăn cũng không ngăn được. Cung phụng núi Lạc Phách chia ba bậc, hắn cứ nằm yên hưởng phúc mà thành cung phụng bậc hai.
 

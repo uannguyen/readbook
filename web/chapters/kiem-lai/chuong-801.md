@@ -24,7 +24,7 @@ Vợ hắn vì chuyện ấy mà mắng trời mắng đất, mắng hắn nhi�
 
 Thấy con trai lặng lẽ rụt đũa, ngoan ngoãn ngồi xuống ghế, lòng người đàn ông chất phác ấy như vỡ ra. Nhưng dù sao cũng là họ hàng bên vợ, cả nhà lại đang ăn nhờ ở đậu. Đánh chẳng được, mắng cũng chẳng xong. Có cãi cho ra lẽ thì người khó xử sau cùng vẫn là vợ hắn. Lý Nhị chỉ đành chịu đựng.
 
-May mà Lý Liễu chẳng bận tâm những điều đó. Nàng lấy một chiếc bát không, sang bàn bên cậu, gắp đầy một bát thức ăn mặn đem đặt trước mặt em trai. Bấy giờ Lý Nhị mới dễ chịu hơn đôi chút.
+May mà Lý Liễu chẳng bận tâm những chuyện đó. Nàng lấy một chiếc bát không, sang bàn bên cậu, gắp đầy một bát thức ăn mặn đem đặt trước mặt em trai. Bấy giờ Lý Nhị mới dễ chịu hơn đôi chút.
 
 Bùi Tiền khẽ gật đầu, khó khăn lắm mới ép được sát ý trong lòng xuống.
 
@@ -128,7 +128,7 @@ Lý Nhị quả thật chẳng biết tán gẫu. Hủy cả tổ sư đường 
 
 Vương Phó Bạt thật ra chẳng ngại hỏi quyền với hắn, nhưng hôm nay có Trịnh Tiền ở đây, lão tạm tha cho Lý Nhị một lần.
 
-Bùi Tiền liếc con vượn già áo trắng. Hình như tâm trạng lão chẳng tốt lắm? Hay lắm, vậy tâm trạng nàng lại tốt. Chính Dương sơn kiếm tiên nhiều như mây phải không? Cứ chờ đó.
+Bùi Tiền liếc con vượn già áo trắng. Hình như tâm tình lão chẳng tốt lắm? Hay lắm, vậy tâm tình nàng lại tốt. Chính Dương sơn kiếm tiên nhiều như mây phải không? Cứ chờ đó.
 
 Vương Phó Bạt tiếc nuối:
 
@@ -138,7 +138,7 @@ Từ đỉnh Thải Chi, đám võ phu chỉ nhìn rõ dị tượng chiến tr�
 
 Trong đình nghỉ, Thuần Thanh vội lấy một vò rượu Thanh Thần sơn, uống một ngụm để trấn tĩnh. Vương triều Đại Ly, hay đúng hơn là Tú Hổ Thôi Sàm, rốt cuộc đã làm thế nào mà gom đủ văn vận, võ vận của cả một châu rồi biến chúng thành sức mạnh cho mình?
 
-Thân người phàm rốt cuộc khó sánh với thần linh chân chính. Sau trận chiến này, có lẽ người tu đạo Hạo Nhiên thiên hạ sẽ chẳng còn dám khẳng định điều ấy.
+Thân người phàm rốt cuộc khó sánh với thần linh chân chính. Sau trận chiến này, có lẽ tu sĩ Hạo Nhiên thiên hạ sẽ chẳng còn dám khẳng định điều ấy.
 
 Vị thần nhân mặc giáp cao vạn trượng khi nãy cầm một cây thiết giản. Cùng lúc ấy, một thần nhân mặc giáp khác cầm chiến đao kiểu Đại Ly bỗng xuất hiện giữa nhân gian. Hai vị võ tướng đứng hai bên như thần giữ cửa, chặn đại quân yêu tộc đang ùn ùn xông đến phá trận.
 
@@ -206,7 +206,7 @@ Lôi cục ầm ầm chìm xuống biển. Sơn thủy trận pháp đã vây v�
 
 Gần bốn trăm pháp ấn nhà Phật cũng chia làm hai. Một nửa rơi xuống đất, bén rễ thành những tiểu thiên địa, khiến đại quân yêu tộc đông nghịt trên mặt đất lần lượt biến mất vào trong. Gần hai trăm ấn còn lại rơi xuống vùng biển rộng giữa hai châu, tạo những xoáy nước sâu đến thấy đáy biển. Đám đại yêu Man Hoang chạy vạy khắp nơi, kẻ điên cuồng tránh nạn, kẻ tìm cách lấp xoáy nước để nối lại con đường trên biển.
 
-Trên đỉnh Nam Nhạc, lão hòa thượng canh gà giũ tay áo. Rồi lão bỗng nghiêng vai, thân hình lảo đảo, như thể ống tay áo chợt nặng hơn nhiều.
+Trên đỉnh Nam Nhạc, lão hòa thượng canh gà giũ tay áo. Rồi lão bỗng nghiêng vai, thân hình lảo đảo, tựa như ống tay áo chợt nặng hơn nhiều.
 
 Ở tổ sơn Ngọc Khuê tông phía nam Đồng Diệp châu, một đạo sĩ trẻ tuổi hiểu ý cười:
 
@@ -366,7 +366,7 @@ Nào ngờ Thôi Sàm lắc đầu:
 
 - Sức người rốt cuộc có hạn. Đồng Diệp châu có hai Thôi Sàm cũng chẳng làm nên chuyện gì.
 
-Cảnh giới người tu đạo trong thời thái bình khiến người ta thích thú, song chưa hẳn có ý nghĩa lớn. Đến thời loạn, cảnh giới ấy có ý nghĩa lớn lao, nhưng chưa chắc còn gì thú vị.
+Cảnh giới tu sĩ trong thời thái bình khiến người ta thích thú, song chưa hẳn có ý nghĩa lớn. Đến thời loạn, cảnh giới ấy có ý nghĩa lớn lao, nhưng chưa chắc còn gì thú vị.
 
 Khương lão tổ hỏi:
 
@@ -390,7 +390,7 @@ Hôm nay không có buổi truyền đạo. Trên biển mây vắng bóng ngư�
 
 Sau khi bị Thôi Đông Sơn đánh nát, con dấu chỉ còn trơ lại một chữ “Xuân”.
 
-Lâm Thủ Nhất ngự gió từ miếu Đại Độc ngoài thành Hầu Vệ[?] tới. Hôm nay có lẽ hắn là người duy nhất của Đại Ly được phép đến gần biển mây. Việc hắn tạm giữ chức miếu chúc miếu Tề Độc đã đủ nói lên điều đó.
+Lâm Thủ Nhất ngự gió từ miếu Đại Độc ngoài thành Hầu Vệ[?] tới. Hôm nay có lẽ hắn là người duy nhất của Đại Ly được phép đến gần biển mây. Việc hắn tạm giữ chức miếu chúc miếu Tề Độc đã đủ nói lên chuyện đó.
 
 Hắn chắp tay thi lễ, rồi ngồi ngay ngắn trên biển mây cách quốc sư Thôi Sàm không xa, khẽ hỏi:
 

@@ -72,7 +72,7 @@ Trần Bình An gật đầu rồi hỏi:
 
 Thôi Đông Sơn đếm trên đầu ngón tay:
 
-- Mễ Dụ Ngọc Phác cảnh, Thôi Sàm Nguyên Anh cảnh [?], hai vị kiếm tiên từng giết địch lập công, chỉ là thân phận trước nay nương vào núi Phi Vân. Phu tử Chủng Thu vừa ra quyền giết địch ở Tây Nhạc, vừa giúp bày mưu, còn gây dựng giao tình cho núi Lạc Phách với miếu Phong Tuyết và sơn quân Tây Nhạc. Tùy Hữu Biên chưa lên Nguyên Anh, nhưng chiến công vẫn nằm trong sổ Đại Ly. Nàng về lại sơn môn thì phần ấy cũng có thể tính. Lưu Lão Thành, tông chủ đời thứ ba của Chân Cảnh tông, vốn là bằng hữu cũ của tiên sinh, sẽ không so đo việc nhỏ ấy. Lô Bạch Tượng và Ngụy Tiện tạm chưa cần công bố thân phận. Còn đại sư tỷ thì khỏi phải nói, nàng giết địch vô số tại Kim Giáp Châu và Bảo Bình Châu, công lao còn hơn hai kiếm tiên. Lão võ phu Vương Phó Bạt [?] từ Bắc Câu Lô Châu thèm tư chất nàng đến mức suýt quỳ xuống xin nhận làm đồ đệ...
+- Mễ Dụ Ngọc Phác cảnh, Thôi Ngôi Nguyên Anh cảnh, hai vị kiếm tiên từng giết địch lập công, chỉ là thân phận trước nay nương vào núi Phi Vân. Phu tử Chủng Thu vừa ra quyền giết địch ở Tây Nhạc, vừa giúp bày mưu, còn gây dựng giao tình cho núi Lạc Phách với miếu Phong Tuyết và sơn quân Tây Nhạc. Tùy Hữu Biên chưa lên Nguyên Anh, nhưng chiến công vẫn nằm trong sổ Đại Ly. Nàng về lại sơn môn thì phần ấy cũng có thể tính. Lưu Lão Thành, tông chủ đời thứ ba của Chân Cảnh tông, vốn là bằng hữu cũ của tiên sinh, sẽ không so đo việc nhỏ ấy. Lô Bạch Tượng và Ngụy Tiện tạm chưa cần công bố thân phận. Còn đại sư tỷ thì khỏi phải nói, nàng giết địch vô số tại Kim Giáp Châu và Bảo Bình Châu, công lao còn hơn hai kiếm tiên. Lão võ phu Vương Phó Bạt [?] từ Bắc Câu Lô Châu thèm tư chất nàng đến mức suýt quỳ xuống xin nhận làm đồ đệ...
 
 Bùi Tiền khẽ ho một tiếng. Thôi Đông Sơn đổi lời ngay:
 
@@ -128,7 +128,7 @@ Im lặng một chốc, hắn dặn:
 
 - Học sinh nhớ, sẽ nhắc tiên sinh mở một mắt nhắm một mắt.
 
-Sau cùng Trần Bình An nói mọi điều vừa bàn chỉ là dự định. Về nhà còn phải xem tình hình, đến Kỳ Sắc phong sẽ cùng mọi người thương nghị. Hắn thầm nhắc mình, lúc nào cũng ở trong pháp, khắp nơi chẳng có gì ngăn ngại.
+Sau cùng Trần Bình An nói mọi điều vừa bàn chỉ là dự định. Về nhà còn phải xem tình hình, đến Tễ Sắc phong sẽ cùng mọi người thương nghị. Hắn thầm nhắc mình, lúc nào cũng ở trong pháp, khắp nơi chẳng có gì ngăn ngại.
 
 Thôi Đông Sơn ghé miệng, thì thầm:
 
@@ -218,7 +218,7 @@ Thôi Đông Sơn ngẩng phắt đầu:
 
 Ông lão cũng tin câu trả lời đã có sẵn trong lòng Trần Bình An, chỉ chờ có người đặt câu hỏi. Trần Bình An giới thiệu mình tên Tào Mạt, bảo ông cứ gọi bằng tên. Ông lão lại lắc đầu:
 
-- Học không kể già trẻ, người giỏi thì làm thầy. Phu tử khỏi khiêm nhường. Tên ngươi cũng hay. Tào Mạt xưa kia được xếp đầu hàng thích khách, đã thua vẫn giành lại được phần thắng. Người cùng tên họ với ông ta hẳn sau này cũng chẳng kém.
+- Học không kể già trẻ, người giỏi thì làm thầy. Phu tử khỏi khiêm nhường. Tên ngươi cũng hay. Tào Mạt xưa kia được xếp đầu hàng thích khách, đã thua vẫn giành lại được phần thắng. Người cùng tên họ với vị ấy hẳn sau này cũng chẳng kém.
 
 Trần Bình An vội xua tay, lén nhìn Thôi Đông Sơn. Học trò đưa mắt bảo hắn đừng nghĩ nhiều. Hắn mới nhẹ nhõm, vừa rồi còn sợ người chèo thuyền chính là Tào Mạt trong chuyện xưa, nếu thế thật quá xấu hổ.
 
@@ -252,7 +252,7 @@ Thôi Đông Sơn cười lạnh:
 
 Ông từng để lại tích "Giang Hoài trảm muỗi". Con muỗi ấy thật ra là yêu vật Ngọc Phác cảnh, chuyên âm thầm ăn trộm linh khí trời đất, gần như không để lại dấu vết. Khương Thượng Chân khi ấy đã là Ngọc Phác mà phải mất bao công mới tìm thấy. Hai lần hắn đều không giết được nó, hệt như người đứng bờ muốn ném đá trúng con muỗi trong kẽ nước. Ông lão chưa hẳn có cảnh giới hay kiếm thuật cao hơn Khương Thượng Chân, nhưng thần thông riêng của ông khắc chế yêu vật ấy. Dẫu vậy, một kiếm chém muỗi trên sông vẫn là việc kiếm tiên Ngọc Phác bình thường khó làm.
 
-Lúc ấy Khương Thượng Chân vừa lên Ngọc Phác, chưa có thanh danh "nhành liễu cũng chém được tiên nhân" [?] về sau. Hắn đã dốc sức truy tìm loài thiên địa liêm tặc [?] ấy mà hai lần không thành. Ông lão nắm một đạo thần thông vừa đúng khắc chế nó, nhưng tìm được cơ hội rồi ra nổi một kiếm giết nó vẫn là bản lĩnh thực sự. Bởi vậy, tích xưa không chỉ nhằm kể chuyện một kiếm tiên có vận may gặp đối thủ hợp tay.
+Lúc ấy Khương Thượng Chân vừa lên Ngọc Phác, chưa có thanh danh "nhành liễu cũng chém được tiên nhân" [?] về sau. Hắn đã dốc sức truy tìm loài thiên địa liêm tặc [?] ấy mà hai lần không thành. Ông lão nắm một đạo thần thông vừa đúng khắc chế nó, nhưng tìm được cơ hội rồi ra nổi một kiếm giết nó vẫn là bản lĩnh thật sự. Bởi vậy, tích xưa không chỉ nhằm kể chuyện một kiếm tiên có vận may gặp đối thủ hợp tay.
 
 Nếu ông không phải người từ Quan Đạo Quan trong Ngẫu Hoa phúc địa, lại không phải vị tiên sinh mà Tùy Hữu Biên nhớ mãi, Thôi Đông Sơn cũng mặc ông giấu tên ở đây chèo đò thêm vạn năm. Nhưng ông vừa dùng lời thử Trần Bình An, hắn không thể bỏ qua. Chuyện từ quan về quê, chuyện thích khách Tào Mạt, nghe như nói chơi mà đều chứa mũi nhọn. Tiên sinh rộng lượng, gặp rồi tan là được. Hắn làm học trò lại chẳng muốn để một lão mưu sĩ thử tới thử lui.
 
@@ -394,7 +394,7 @@ Khương Thượng Chân phủi thanh sam, thở dài bảo Diệp tỷ tỷ là
 
 Diệp Vân Vân lo Vân Thảo Đường liên hệ quá sâu với họ là sai. Khương Thượng Chân bảo tình thế mỗi lúc mỗi khác, hôm qua đúng chưa chắc hôm nay vẫn đúng, hôm nay sai cũng chưa chắc ngày mai còn sai. Nàng muốn câu trả lời rõ ràng, không thích kiểu tu sĩ nói mây nói gió. Nàng đến Vân Quật lần này vì ba việc: tế bái Tuân Uyên, giữ cho phúc địa một tòa Hoa Thần sơn [?], và hỏi Khương Thượng Chân chuyện liên minh.
 
-Nàng đã ngồi chung bàn với Kim Đỉnh quan và Bạch Long động trong minh ước Đào Diệp. Đỗ Hàm Linh giỏi mượn thế nên tất sẽ đi lên, nhưng chuyện một thế lực đi lên có thực sự giúp sơn hà Đồng Diệp Châu lại là chuyện khác. Bạch Long động chỉ biết nhìn bên nào mạnh để nương theo. Vân Thảo Đường đã liên lụy vào minh ước, về sau muốn giữ khoảng cách cũng khó. Diệp Vân Vân phải hỏi vì nàng còn gánh cả mấy trăm môn nhân Bồ Sơn.
+Nàng đã ngồi chung bàn với Kim Đỉnh quan và Bạch Long động trong minh ước Đào Diệp. Đỗ Hàm Linh giỏi mượn thế nên tất sẽ đi lên, nhưng chuyện một thế lực đi lên có thật sự giúp sơn hà Đồng Diệp Châu lại là chuyện khác. Bạch Long động chỉ biết nhìn bên nào mạnh để nương theo. Vân Thảo Đường đã liên lụy vào minh ước, về sau muốn giữ khoảng cách cũng khó. Diệp Vân Vân phải hỏi vì nàng còn gánh cả mấy trăm môn nhân Bồ Sơn.
 
 Hắn chắp tay sau lưng, nhìn núi sông:
 
@@ -402,7 +402,7 @@ Hắn chắp tay sau lưng, nhìn núi sông:
 
 Nàng chờ nghe. Hắn gõ lan can:
 
-- Muốn nhìn xa nghìn dặm, phải lên thêm một tầng lầu. Chỉ cảnh có ba tầng: Khí Thịnh, Quy Chân, Thần Đến. Ngươi, Phái A Hương [?] ở Lôi Công miếu và Vương Phó Bạt [?] xứ Bắc Câu Lô đều đã lên tầng thứ hai, nhưng nền Khí Thịnh chưa đánh cho vững. Lên Quy Chân mà thân như còng lưng bò lầu thì tầng Thần Đến còn xa. Người ở Lôi Công miếu hiểu điều ấy nên mới thu mình trong miếu [?].
+- Muốn nhìn xa nghìn dặm, phải lên thêm một tầng lầu. Chỉ cảnh có ba tầng: Khí Thịnh, Quy Chân, Thần Đến. Ngươi, Bái A Hương ở Lôi Công miếu và Vương Phó Bạt [?] xứ Bắc Câu Lô đều đã lên tầng thứ hai, nhưng nền Khí Thịnh chưa đánh cho vững. Lên Quy Chân mà thân như còng lưng bò lầu thì tầng Thần Đến còn xa. Người ở Lôi Công miếu hiểu điều ấy nên mới thu mình trong miếu [?].
 
 Hắn nhắc người láng giềng họ Ngô nghiên cứu trăm loại thương thuật trong thiên hạ, muốn mở một lối lên đỉnh cho mọi võ phu dùng thương. Đó cũng là một cách hỏi quyền, vừa mở tầm mắt vừa nuôi chí lớn. Diệp Vân Vân thì nhặt được bức đồ tiên nhân diện bích, tâm lại dao động, muốn trở về đường tu đạo, mượn việc từ Kim Đan phá liền hai cảnh để phá bình cảnh Quy Chân. Hắn hỏi nàng có quên lời Tuân Uyên chưa. Võ phu mà không thuần, dù được tổ sư thưởng cơm cũng chỉ càng ăn càng ít, đường võ càng đi càng hẹp. Nàng còn hỏi Tào Mạt có phải võ phu thuần túy, sao lên được Chỉ cảnh. Nếu hắn nghe thấy chắc cười đến chết, coi như nàng thắng một trận hỏi quyền.
 
@@ -440,9 +440,9 @@ Hắn vỗ tay:
 
 Diệp Vân Vân kinh ngạc, hắn mới là Nguyên Anh sao làm nổi việc ấy. Khương Thượng Chân nói chính vì mới Nguyên Anh mà dám nghĩ, hắn mới phục. Trên đời không chỉ mình Khương Thượng Chân biết đè cảnh giới. Dù thay hai nơi kia bằng chỗ khác, trận vẫn có thể hoàn chỉnh. Nếu Đỗ Hàm Linh ở Ngọc Phác ngồi trong trận, uy thế chẳng khác tiên nhân. Tương lai bảy hiện hai ẩn đều đủ, qua mấy trăm năm, hắn còn có hy vọng tiến gần Phi Thăng. Kim Đỉnh quan vốn là một nhánh phụ của đạo mạch Lâu Quan Tinh [?], nhưng Đỗ Hàm Linh giấu pháp thống ấy. Hàn Ngọc Thụ và Đỗ Hàm Linh đều là kẻ tính sâu. Tiếc là họ gặp Khương Thượng Chân và Trần Bình An. Nếu Trần Bình An rời Vân Cấp phong là đến Sơn Hà đồ Lão Quân sơn, chuyện đặt hạ tông ở miền bắc sẽ từ "có thể" thành "nhất định".
 
-Khương Thượng Chân hỏi bức họa tiên nhân diện bích nàng lấy ở đâu. Nàng đã xem thật giả và cho rằng chẳng có vấn đề. Hắn bảo nàng tin mình, bức họa nhất định có vấn đề. Nàng phải đề phòng cả khách khanh Bồ Sơn lẫn một đích truyền nào đó. Quan trọng nhất là đừng tùy tiện hỏi quyền võ thánh họ Ngô. Không hẳn ông ấy có vấn đề, nhưng ông ra tay quá nặng. Nàng bị thương, Bồ Sơn sẽ hở sườn, đến lúc ấy người vốn không có vấn đề cũng có thể thành vấn đề. Hắn vốn tính đợi Tào Mạt hỏi quyền với nàng rồi giải thích, nhờ người ấy lặng lẽ theo về Bồ Sơn, trong thời gian nàng dưỡng thương trông chừng Vân Thảo Đường. Nàng hỏi thật sự hiểm đến thế sao. Hắn gật đầu, thiên hạ còn xa mới thái bình. Trăm năm tới mới là thời hào kiệt lẫn kiêu hùng cùng nổi lên.
+Khương Thượng Chân hỏi bức họa tiên nhân diện bích nàng lấy ở đâu. Nàng đã xem thật giả và cho rằng chẳng có vấn đề. Hắn bảo nàng tin mình, bức họa nhất định có vấn đề. Nàng phải đề phòng cả khách khanh Bồ Sơn lẫn một đích truyền nào đó. Quan trọng nhất là đừng tùy tiện hỏi quyền võ thánh họ Ngô. Không hẳn lão có vấn đề, nhưng lão ra tay quá nặng. Nàng bị thương, Bồ Sơn sẽ hở sườn, đến lúc ấy người vốn không có vấn đề cũng có thể thành vấn đề. Hắn vốn tính đợi Tào Mạt hỏi quyền với nàng rồi giải thích, nhờ người ấy lặng lẽ theo về Bồ Sơn, trong thời gian nàng dưỡng thương trông chừng Vân Thảo Đường. Nàng hỏi thật sự hiểm đến thế sao. Hắn gật đầu, thiên hạ còn xa mới thái bình. Trăm năm tới mới là thời hào kiệt lẫn kiêu hùng cùng nổi lên.
 
-Trên đường đến Vân Cấp phong, Thôi Đông Sơn bàn với Trần Bình An chuyện chín đứa trẻ có tư chất kiếm tu. Hắn muốn tự dạy Ngu Thanh Chương. Chu Liễm nhận Trình Triêu Lộ, dạy nấu nướng và quyền. Trường Mệnh có thể thu Nạp Lan Ngọc Điệp. Mễ Dụ truyền kiếm cho đứa trẻ khác [?], Tùy Hữu Biên nhận Diêu Tiểu Nghiên làm đại đệ tử, dẫn đến Bái Kiếm đài luyện kiếm. Bạch Huyền giao Tào Tình Lãng, Hạ Hương Đình giao phu tử Chủng Thu. Chúng còn nhỏ, không nên vừa lên núi đã có bối phận quá cao, thành đích truyền của chính sơn chủ. Để chúng là đệ tử đời thứ ba trong gia phả tổ sư đường Phù Sắc phong sẽ ổn hơn.
+Trên đường đến Vân Cấp phong, Thôi Đông Sơn bàn với Trần Bình An chuyện chín đứa trẻ có tư chất kiếm tu. Hắn muốn tự dạy Ngu Thanh Chương. Chu Liễm nhận Trình Triêu Lộ, dạy nấu nướng và quyền. Trường Mệnh có thể thu Nạp Lan Ngọc Điệp. Mễ Dụ truyền kiếm cho đứa trẻ khác [?], Tùy Hữu Biên nhận Diêu Tiểu Nghiên làm đại đệ tử, dẫn đến Bái Kiếm đài luyện kiếm. Bạch Huyền giao Tào Tình Lãng, Hạ Hương Đình giao phu tử Chủng Thu. Chúng còn nhỏ, không nên vừa lên núi đã có bối phận quá cao, thành đích truyền của chính sơn chủ. Để chúng là đệ tử đời thứ ba trong gia phả tổ sư đường Tễ Sắc phong sẽ ổn hơn.
 
 Trần Bình An gật đầu. Mọi chuyện mới là dự tính, phải xem cả thầy lẫn trò có hợp ý. Thu đồ đâu thể chỉ một bên muốn là xong. Thôi Đông Sơn tán thưởng tiên sinh cao kiến. Nghe Bùi Tiền có đệ tử khai sơn còn chưa chính thức ký danh, Trần Bình An hỏi nàng dạy quyền ra sao. Nàng ngượng ngùng, bảo Tiểu A Man chịu khó hơn mình hồi bé luyện quyền và chép sách. Thôi Đông Sơn giơ ngón cái khen đại sư tỷ tự biết mình. Nàng cười, nghĩ đến quyển sổ ghi thù của mình với ngỗng trắng lớn, lại nhớ Trần Linh Quân từng tuyên bố ở địa giới Bắc Nhạc, ngoài quê nhà hắn không ai hạ được hắn bằng một quyền. Nghĩ đến Long Tuyền Kiếm Tông đã dời khỏi Long Châu lên miền bắc Đại Ly, lòng nàng hơi chùng xuống.
 

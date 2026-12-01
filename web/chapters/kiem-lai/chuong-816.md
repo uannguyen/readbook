@@ -36,13 +36,13 @@ Thôi Đông Sơn trở lại ghế, cầm bầu rượu rót đầy chén sứ.
 
 Vừa uống xong, hắn đột ngột rít lên, trợn trắng mắt, toàn thân run bần bật như bị sét đánh. Khương Thượng Chân suýt tưởng có ai bỏ độc vào rượu. Thôi Đông Sơn nấc một tiếng, rồi như chưa có chuyện gì xảy ra, nói:
 
-- Vi Mô[?] giống ngươi quá. Trong vài chục, vài trăm năm tới, chuyện ấy tốt cho Ngọc Khuê tông. Với tâm tính và thủ đoạn của hắn, tông môn sẽ càng ngày càng hưng thịnh. Nhưng sau này, muốn thật sự là chính mình, hắn chỉ có thể tìm cách xóa bóng Khương Thượng Chân.
+- Vi Huỳnh giống ngươi quá. Trong vài chục, vài trăm năm tới, chuyện ấy tốt cho Ngọc Khuê tông. Với tâm tính và thủ đoạn của hắn, tông môn sẽ càng ngày càng hưng thịnh. Nhưng sau này, muốn thật sự là chính mình, hắn chỉ có thể tìm cách xóa bóng Khương Thượng Chân.
 
-Lời ấy nghe như châm ngòi hai đời tông chủ. Khương Thượng Chân lại hiểu ý hắn. Ngọc Khuê tông rốt cuộc phải là Ngọc Khuê tông của Vi Mô. Người ấy chí lớn, chẳng cam lòng làm một Khương Thượng Chân thứ hai. Những cách dùng người, gây dựng thế lực và tích lũy hương hỏa từng mang dấu ấn của Khương Thượng Chân rồi Tuân Uyên, có lẽ dần bị hắn thay bằng cách của riêng mình. Hơn trăm năm nữa, Khương Thượng Chân ở lại tông môn sẽ càng khó xử, quan hệ giữa Ngọc Khuê tông với Khương thị và Vân Quật phúc địa cũng càng vi diệu.
+Lời ấy nghe như châm ngòi hai đời tông chủ. Khương Thượng Chân lại hiểu ý hắn. Ngọc Khuê tông rốt cuộc phải là Ngọc Khuê tông của Vi Huỳnh. Người ấy chí lớn, chẳng cam lòng làm một Khương Thượng Chân thứ hai. Những cách dùng người, gây dựng thế lực và tích lũy hương hỏa từng mang dấu ấn của Khương Thượng Chân rồi Tuân Uyên, có lẽ dần bị hắn thay bằng cách của riêng mình. Hơn trăm năm nữa, Khương Thượng Chân ở lại tông môn sẽ càng khó xử, quan hệ giữa Ngọc Khuê tông với Khương thị và Vân Quật phúc địa cũng càng vi diệu.
 
-Trừ phi Khương Thượng Chân lùi hẳn khỏi mọi việc. Hắn chẳng thể làm thái thượng tông chủ, cũng không hợp đến hồ Thư Giản làm tông chủ hạ tông. Với tính tình ấy, hắn càng chẳng chịu rúc mãi trong Vân Quật phúc địa. Con đường còn lại là làm khách nhàn du bốn phương. Không hẳn Vi Mô ghét vị tiền nhiệm lập công lớn trong chiến tranh. Nhưng bên cạnh một tông chủ luôn có người thúc đẩy, như quần thần quanh một hoàng đế. Tình thế ấy dần buộc hắn làm suy yếu quyền của Khương Thượng Chân.
+Trừ phi Khương Thượng Chân lùi hẳn khỏi mọi việc. Hắn chẳng thể làm thái thượng tông chủ, cũng không hợp đến hồ Thư Giản làm tông chủ hạ tông. Với tính tình ấy, hắn càng chẳng chịu rúc mãi trong Vân Quật phúc địa. Con đường còn lại là làm khách nhàn du bốn phương. Không hẳn Vi Huỳnh ghét vị tiền nhiệm lập công lớn trong chiến tranh. Nhưng bên cạnh một tông chủ luôn có người thúc đẩy, như quần thần quanh một hoàng đế. Tình thế ấy dần buộc hắn làm suy yếu quyền của Khương Thượng Chân.
 
-Nói cho cùng, Khương Thượng Chân tự chọn lối này. Hắn nhường ghế quá sớm. Nếu đợi Vi Mô bước vào Phi Thăng cảnh rồi mới giao quyền, mọi thứ sẽ thuận hơn. Khi ấy, hắn còn đủ thời gian dìu dắt những đệ tử trẻ một lòng kính phục mình. Đến lúc họ trưởng thành, tổ sư đường đỉnh Thần Khuyết[?] sẽ có rất nhiều người thân tín của Khương Thượng Chân. Trong mấy trăm, thậm chí nghìn năm, hắn vẫn có thể là người nắm thực quyền của một tông, một châu.
+Nói cho cùng, Khương Thượng Chân tự chọn lối này. Hắn nhường ghế quá sớm. Nếu đợi Vi Huỳnh bước vào Phi Thăng cảnh rồi mới giao quyền, mọi thứ sẽ thuận hơn. Khi ấy, hắn còn đủ thời gian dìu dắt những đệ tử trẻ một lòng kính phục mình. Đến lúc họ trưởng thành, tổ sư đường đỉnh Thần Khuyết[?] sẽ có rất nhiều người thân tín của Khương Thượng Chân. Trong mấy trăm, thậm chí nghìn năm, hắn vẫn có thể là người nắm thực quyền của một tông, một châu.
 
 Khương Thượng Chân cười:
 
@@ -150,7 +150,7 @@ Chỉ Đồng Diệp Châu vừa đáng thương, vừa đáng giận, lại v�
 
 Thôi Đông Sơn gác tay sau đầu:
 
-- Có gì khó hiểu? Người trẻ tuổi Đồng Diệp tông xứng đáng được nâng đỡ. Cũng như Vi Mô xứng làm tông chủ Ngọc Khuê tông, nên ngươi cam tâm nhường ghế. Ngươi tưởng trong mắt lão khốn Thôi Sàm chỉ có Bảo Bình Châu sao? Ngay với triều đình Đại Ly, hắn cũng chẳng thiên vị mù quáng. Hắn còn lười hơn ngươi: ai đáng được giữ thì giữ. Hắn tuyệt chẳng cho hạng Hàn Ngọc Thụ lén lớn mạnh nghìn năm, nhân lúc loạn đục nước béo cò mà ngồi vào chỗ cao. Đồng Diệp tông mất mát hơn Ngọc Khuê tông, đau đến tận lòng người. Chính vì nếm đủ khổ nạn, đám trẻ ấy sẽ nhớ thế nào là gian nan thật sự. Họ có thể là hy vọng của Đồng Diệp Châu.
+- Có gì khó hiểu? Người trẻ tuổi Đồng Diệp tông xứng đáng được nâng đỡ. Cũng như Vi Huỳnh xứng làm tông chủ Ngọc Khuê tông, nên ngươi cam tâm nhường ghế. Ngươi tưởng trong mắt lão khốn Thôi Sàm chỉ có Bảo Bình Châu sao? Ngay với triều đình Đại Ly, hắn cũng chẳng thiên vị mù quáng. Hắn còn lười hơn ngươi: ai đáng được giữ thì giữ. Hắn tuyệt chẳng cho hạng Hàn Ngọc Thụ lén lớn mạnh nghìn năm, nhân lúc loạn đục nước béo cò mà ngồi vào chỗ cao. Đồng Diệp tông mất mát hơn Ngọc Khuê tông, đau đến tận lòng người. Chính vì nếm đủ khổ nạn, đám trẻ ấy sẽ nhớ thế nào là gian nan thật sự. Họ có thể là hy vọng của Đồng Diệp Châu.
 
 Một đám mây che trăng. Thôi Đông Sơn vươn hai ngón tay, dùng thuật pháp nhẹ nhàng rẽ biển mây, cười:
 
@@ -222,7 +222,7 @@ Khương Thượng Chân chợt nhớ chuyện khác:
 
 Khương Thượng Chân gật đầu. Như thế hắn mới yên tâm.
 
-Thế cục Bảo Bình Châu hiện rất phức tạp. Đại Ly từng chiếm cả một châu. Sau chiến tranh, hoàng đế Tống Hòa giữ lời, cho nhiều vương triều cũ và nước chư hầu phục quốc, nhưng vùng quanh Tề Độc vẫn do Đại Ly giữ, giao phiên vương Tống Mục trấn thủ. Sắp xếp thế nào cho người em có công lớn, thanh danh quá cao ấy, chắc đủ khiến Tống Hòa đau đầu. Tống Mục, hay Tống Tập Tân, trong chiến tranh quá chói mắt. Bên cạnh hắn dần tụ nhiều người tu đạo, như Trĩ Khuê vốn là nửa chân long Phi Thăng cảnh[?], Mã Khổ Huyền của Chân Võ sơn, lại thân thiết với kiếm tu Bắc Câu Lô Châu. Quan viên sáu bộ của nha môn bồi đô cũng từng lăn qua chiến trận, phần lớn đang tuổi sung sức, sắc bén mà giỏi làm việc, tuyệt chẳng phải hạng ngồi không bàn suông.
+Thế cục Bảo Bình Châu hiện rất phức tạp. Đại Ly từng chiếm cả một châu. Sau chiến tranh, hoàng đế Tống Hòa giữ lời, cho nhiều vương triều cũ và nước chư hầu phục quốc, nhưng vùng quanh Tề Độc vẫn do Đại Ly giữ, giao phiên vương Tống Mục trấn thủ. Sắp xếp thế nào cho người em có công lớn, thanh danh quá cao ấy, chắc đủ khiến Tống Hòa đau đầu. Tống Mục, hay Tống Tập Tân, trong chiến tranh quá chói mắt. Bên cạnh hắn dần tụ nhiều tu sĩ, như Trĩ Khuê vốn là nửa chân long Phi Thăng cảnh[?], Mã Khổ Huyền của Chân Võ sơn, lại thân thiết với kiếm tu Bắc Câu Lô Châu. Quan viên sáu bộ của nha môn bồi đô cũng từng lăn qua chiến trận, phần lớn đang tuổi sung sức, sắc bén mà giỏi làm việc, tuyệt chẳng phải hạng ngồi không bàn suông.
 
 Trên núi Đồng Diệp Châu có lời đùa chua chát: tùy tiện lấy một quan viên trung tầng ở bồi đô Đại Ly, cũng đủ làm thượng thư sáu bộ của vương triều lớn nơi đây. Đại Ly khi nắm cả Bảo Bình Châu còn xếp cuối mười vương triều lớn Hạo Nhiên. Giờ nhường gần nửa giang sơn, lại được Trung Thổ Thần Châu xếp thứ hai. Cả trên núi lẫn dưới núi đều hầu như không phản đối.
 
@@ -332,7 +332,7 @@ Chủ nhân Vân Thảo đường là nữ võ phu áo vàng Diệp Vân Vân, c
 
 - Phải đấy, may còn bảng son phấn cùng các tiên tử an ủi lòng ta.
 
-Không ít tu sĩ bản địa bất mãn vì Ngọc Khuê tông quá mềm yếu trong những việc lớn. Hạ tông lại đặt ở hồ Thư Giản Bảo Bình Châu, giao tình với Đại Ly mật thiết. Vi Mô từ Chân Cảnh tông lên làm tông chủ thượng tông. Trong mắt họ, từ Khương Thượng Chân đến Vi Mô đều nghĩ cho nhà mình quá nhiều, lấy lợi ích Đồng Diệp Châu đổi lợi ích Ngọc Khuê tông, tính ôm cả hai đầu rồi thành ra chẳng được bên nào. Họ nghĩ Khương Thượng Chân thân với đại thiên sư, lẽ ra nên kết minh Thiên Sư phủ, mạnh tay cản thương thuyền vượt châu và tu sĩ hai châu phương bắc xuống nam. Như vậy Đồng Diệp Châu mới không bị người ngoài nắm giữ các vị trí cao, tu sĩ bản địa không phải cúi đầu.
+Không ít tu sĩ bản địa bất mãn vì Ngọc Khuê tông quá mềm yếu trong những việc lớn. Hạ tông lại đặt ở hồ Thư Giản Bảo Bình Châu, giao tình với Đại Ly mật thiết. Vi Huỳnh từ Chân Cảnh tông lên làm tông chủ thượng tông. Trong mắt họ, từ Khương Thượng Chân đến Vi Huỳnh đều nghĩ cho nhà mình quá nhiều, lấy lợi ích Đồng Diệp Châu đổi lợi ích Ngọc Khuê tông, tính ôm cả hai đầu rồi thành ra chẳng được bên nào. Họ nghĩ Khương Thượng Chân thân với đại thiên sư, lẽ ra nên kết minh Thiên Sư phủ, mạnh tay cản thương thuyền vượt châu và tu sĩ hai châu phương bắc xuống nam. Như vậy Đồng Diệp Châu mới không bị người ngoài nắm giữ các vị trí cao, tu sĩ bản địa không phải cúi đầu.
 
 Thôi Đông Sơn làm vẻ lo lắng:
 
@@ -444,7 +444,7 @@ Triêu Lộ thu quyền, lặng lẽ trở về cạnh Ngọc Điệp. Bạch Hu
 
 Triêu Lộ cười ngây ngô, gãi đầu. Đây là lần đầu hắn đánh nhau kể từ khi học quyền, nên hơi ngượng. Khương Thượng Chân quan sát bộ pháp thiếu niên áo lục:
 
-- Thú vị. Giống quyền của Ngô Thành. Có lẽ ông ta thu một đệ tử khai sơn ở xứ khác, Kim Thân cảnh còn trẻ.
+- Thú vị. Giống quyền của Ngô Thành. Có lẽ lão thu một đệ tử khai sơn ở xứ khác, Kim Thân cảnh còn trẻ.
 
 Thôi Đông Sơn bĩu môi:
 
@@ -494,7 +494,7 @@ Lân Tử nhìn hắn, sắc mặt đổi liên tục. Một tu sĩ đứng cạ
 
 Lúc ấy, hai lão giả từ phủ đệ vỏ ốc cuối cùng cũng ngự gió tới. Một người là thủ tịch cung phụng Kim Đỉnh quan, tu vi Nguyên Anh. Người kia là võ phu Viễn Du cảnh của Bồ Sơn Vân Thảo đường, đệ tử đích truyền của Diệp Vân Vân. Có họ hộ đạo, trong đám trẻ lại có thiếu niên Kim Thân cảnh và Vưu Kỳ Long Môn cảnh, chuyến đi lẽ ra vô cùng yên ổn. Ai ngờ giữa Vân Quật phúc địa xảy ra chuyện mất mặt này. Ban đầu hai người chần chừ vì sợ bốn đứa trẻ có quan hệ với Khương thị hay đỉnh Thần Khuyết. Việc cả nhóm đến Vân Quật du lịch vốn là cách biểu lộ thiện chí, thậm chí xuống nước với Khương thị và Ngọc Khuê tông.
 
-Diệp Vân Vân chẳng mấy để tâm, nhưng Đỗ Hàm Linh, quán chủ Kim Đỉnh quan, cùng lão tổ Bạch Long động đều là lão Nguyên Anh rất biết xem sắc mặt đỉnh Thần Khuyết. Đỗ Hàm Linh từng lén đi gặp đại kiếm tiên Vi Mô, rồi mới có minh ước Đào Diệp. Việc ấy hắn chưa kể cả với lão tổ Bạch Long động.
+Diệp Vân Vân chẳng mấy để tâm, nhưng Đỗ Hàm Linh, quán chủ Kim Đỉnh quan, cùng lão tổ Bạch Long động đều là lão Nguyên Anh rất biết xem sắc mặt đỉnh Thần Khuyết. Đỗ Hàm Linh từng lén đi gặp đại kiếm tiên Vi Huỳnh, rồi mới có minh ước Đào Diệp. Việc ấy hắn chưa kể cả với lão tổ Bạch Long động.
 
 Võ phu Viễn Du cảnh ôm quyền, cung phụng Kim Đỉnh quan chắp tay vái. Thôi Đông Sơn vui vẻ nhận lễ, miệng vẫn trêu:
 

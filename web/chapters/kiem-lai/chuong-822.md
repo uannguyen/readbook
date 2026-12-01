@@ -588,13 +588,13 @@ Tên hạ tông không cần vội. Đặt tên vốn là sở trường nhất 
 
 Thôi Đông Sơn và Bùi Tiền có thể một người sẽ đến Đồng Diệp Châu giúp Tào Tình Lãng. Hắn rất có thể là tông chủ trẻ tuổi nhất trong lịch sử Hạo Nhiên thiên hạ, hoặc ít nhất cũng là một trong số đó.
 
-Ngoài ra còn có kiếm tu Nguyên Anh Thôi Sàm[?] và kiếm tu Kim Đan Tùy Hữu Biên, không ngoài dự đoán đều sẽ từ núi Lạc Phách đến đây. Nếu Mễ đại kiếm tiên nguyện ý, cũng có thể tới Đồng Diệp Châu, dù sao hạ tông khá gần Hoa Thần sơn và Vân Quật phúc địa.
+Ngoài ra còn có kiếm tu Nguyên Anh Thôi Ngôi và kiếm tu Kim Đan Tùy Hữu Biên, không ngoài dự đoán đều sẽ từ núi Lạc Phách đến đây. Nếu Mễ đại kiếm tiên nguyện ý, cũng có thể tới Đồng Diệp Châu, dù sao hạ tông khá gần Hoa Thần sơn và Vân Quật phúc địa.
 
 Nhưng ngoại trừ tông chủ Tào Tình Lãng, những người khác có rời núi Lạc Phách hay không còn phải xem ý họ. Trần Bình An nói với Khương Thượng Chân rằng đó là núi Lạc Phách của mọi người, thật sự không phải lời nói suông.[?]
 
 Liễu Nhu lắc đầu liên tục:
 
-- Bán cái gì mà bán, đã tặng rồi thì không phải của ta. Khương lão tông chủ quả thật là lão anh hùng, đổi chuyện khác, được kết giao với ông ấy ta còn mừng không kịp. Nhưng buôn bán thì thôi, ta không thích, bằng hữu do làm ăn mà có thì không lâu dài. Ngọc giản và đạo quyết đều của tiểu phu tử, ngươi muốn buôn bán thì tự đi, nên kiếm tiền cứ kiếm, đừng chậm trễ, cũng đừng sợ ta nghĩ nhiều. Không tin ai thì ta vẫn tin ngươi.
+- Bán cái gì mà bán, đã tặng rồi thì không phải của ta. Khương lão tông chủ quả thật là lão anh hùng, đổi chuyện khác, được kết giao với lão ta còn mừng không kịp. Nhưng buôn bán thì thôi, ta không thích, bằng hữu do làm ăn mà có thì không lâu dài. Ngọc giản và đạo quyết đều của tiểu phu tử, ngươi muốn buôn bán thì tự đi, nên kiếm tiền cứ kiếm, đừng chậm trễ, cũng đừng sợ ta nghĩ nhiều. Không tin ai thì ta vẫn tin ngươi.
 
 Nàng nói tiếp:
 
@@ -716,7 +716,7 @@ Bởi tầng lớp cao nhất Đại Tuyền đều biết trên Chiếu Bình p
 
 Nhưng làm sao hắn lại trở thành đệ tử quan môn Văn Thánh nhất mạch? Chẳng lẽ thủy thần nương nương Mai Hà bị che mắt?
 
-Dù thế nào, bất luận Phỉ Nhiên hay Trần Bình An, người ấy đã hai lần cứu Diêu gia, còn thuận tay cứu cả vương triều Đại Tuyền một lần. Hơn nữa Phỉ Nhiên ở Đồng Diệp Châu có thanh danh không xấu, dường như chưa từng ra tay, chẳng khác Ký Nguyệt đã được văn miếu thừa nhận.
+Dù thế nào, bất luận Phỉ Nhiên hay Trần Bình An, người ấy đã hai lần cứu Diêu gia, còn thuận tay cứu cả vương triều Đại Tuyền một lần. Hơn nữa Phỉ Nhiên ở Đồng Diệp Châu có thanh danh không xấu, dường như chưa từng ra tay, chẳng khác Xa Nguyệt đã được văn miếu thừa nhận.
 
 Giữa hai hàng mày Diêu Lĩnh Chi lộ vẻ sầu lo, đột nhiên hỏi:
 

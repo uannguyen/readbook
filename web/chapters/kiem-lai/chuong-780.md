@@ -1,12 +1,12 @@
 # Chương 780: Giả Sinh khiến người ta thất vọng
 
-Lưu Thập Lục rời núi Lạc Phách, chuẩn bị đến chiến trường Lão Long thành. Trước khi xuống núi, hán tử khôi ngô tự xưng Quân Thiến không chỉ đến tổ sư đường Kỳ Sắc phong dâng hương, mà còn ghé tầng một trúc lâu. Nơi này ngoài chiếc giường gỗ kê trong góc thì giống thư phòng hơn.
+Lưu Thập Lục rời núi Lạc Phách, chuẩn bị đến chiến trường Lão Long thành. Trước khi xuống núi, hán tử khôi ngô tự xưng Quân Thiến không chỉ đến tổ sư đường Tễ Sắc phong dâng hương, mà còn ghé tầng một trúc lâu. Nơi này ngoài chiếc giường gỗ kê trong góc thì giống thư phòng hơn.
 
 Tiểu quản gia cầm chìa khóa mở cửa. Chu Mễ Lạp tay cầm gậy trúc xanh và đòn gánh vàng, ưỡn ngực đứng thẳng làm môn thần.
 
 Lưu Thập Lục mở mấy quyển sách xếp ngay ngắn trên bàn. Phần lớn trang sách có chú giải bằng chữ nhỏ chi chít bên cạnh. Nếu chữ như người, tiểu sư đệ hẳn là người rất nghiêm túc, lại thật lòng thích đọc sách. Sách quý năm xưa của đại sư huynh Thôi Sàm cũng như vậy. Mỗi khi thấy chỗ có cách nhìn khác Thôi Sàm, hắn sẽ bảo Tiểu Tề cầm bút viết vào. Trên một quyển sách thường có mấy chục chỗ bọn họ tranh luận.
 
-Lưu Thập Lục đặt sách xuống, ngẩng đầu nhìn câu đối thư trai treo trên tường, nền xanh chữ vàng, có hoa văn mây và dơi. Theo lời Tiểu Mễ Hạt, tiểu sư đệ nhặt được nó ở Bắc Câu Lô Châu.
+Lưu Thập Lục đặt sách xuống, ngẩng đầu nhìn câu đối thư trai treo trên tường, nền xanh chữ vàng, có hoa văn mây và dơi. Theo lời Tiểu Mễ Lạp, tiểu sư đệ nhặt được nó ở Bắc Câu Lô Châu.
 
 “Ngoài núi mưa gió, kiếm ba thước, có việc rút kiếm xuống núi.
 
@@ -82,13 +82,13 @@ Vì không xuất kiếm, không muốn dùng kiếm ý chống cương phong tr
 
 Rời Phi Thăng đài, kiếm tâm nàng trong suốt, chẳng những không nản lòng mà đạo tâm càng kiên định. Nàng mua chút điểm tâm ở cửa hàng Áp Tuế ngõ Kỵ Long, sau đó ngự gió đi về châu thành.
 
-Các đích truyền Chân Cảnh tông cùng rời Thư Giản hồ đều được tông chủ Vi Sàm đưa từ Cửu Dịch phong của thượng tông đến Bảo Bình châu. Hai người cùng Tùy Hữu Biên đi lên phía bắc là đích truyền của Vi Sàm, đều là kiếm tu giống sư phụ. Thiếu nữ tên Tuế Ngư luôn ồn ào đòi đến Kiếm Khí Trường Thành, muốn tận mắt xem Mễ Dụ kiếm tiên có tuấn mỹ bằng sư phụ hay không.
+Các đích truyền Chân Cảnh tông cùng rời Thư Giản hồ đều được tông chủ Vi Huỳnh đưa từ Cửu Dịch phong của thượng tông đến Bảo Bình châu. Hai người cùng Tùy Hữu Biên đi lên phía bắc là đích truyền của Vi Huỳnh, đều là kiếm tu giống sư phụ. Thiếu nữ tên Tuế Ngư luôn ồn ào đòi đến Kiếm Khí Trường Thành, muốn tận mắt xem Mễ Dụ kiếm tiên có tuấn mỹ bằng sư phụ hay không.
 
 Nam tử tên Niên Tửu dường như ngoài tu hành luyện kiếm thì chẳng biết chút gì về chuyện đời. Chuyện duy nhất hắn có thể làm là ngăn sư tỷ mình yêu mến đi Kiếm Khí Trường Thành.
 
 Nhưng tên ghi trên gia phả sơn thủy Chân Cảnh tông của hai người là Vi Cô Tô và Vi Tiên Du.
 
-Phi kiếm bản mạng của họ lần lượt là “Ngư Long” và “Hồ Lô”, đều do sư phụ Vi Sàm đặt. Tuế Ngư thích tên của nàng, Niên Tửu cũng thích tên mình, bởi trong hồ lô có động thiên khác.
+Phi kiếm bản mạng của họ lần lượt là “Ngư Long” và “Hồ Lô”, đều do sư phụ Vi Huỳnh đặt. Tuế Ngư thích tên của nàng, Niên Tửu cũng thích tên mình, bởi trong hồ lô có động thiên khác.
 
 Họ rời Phi Thăng đài sớm hơn Tùy Hữu Biên.
 
@@ -358,7 +358,7 @@ Phái Tương đã nhắc đến, nay lại gần quê nhà, Chu Liễm không g
 
 - Nàng tên Nguyễn Cung[?], đã tu hành lâu năm ở một đỉnh núi phiên thuộc núi Lạc Phách. Với ngươi bây giờ cũng xem như nửa người nhà. Đều là nữ tử, nếu hợp tính, sau này các ngươi qua lại nhiều là được. Núi Lạc Phách không kiêng kỵ chuyện phe nhóm nhỏ, mọi việc đều bày ra trước mặt. Thân sơ khác nhau thì chính là thân sơ khác nhau.
 
-Dù sao sơn quy chỉ có mấy điều, ngay cả Tiểu Mễ Hạt cũng thuộc làu.
+Dù sao sơn quy chỉ có mấy điều, ngay cả Tiểu Mễ Lạp cũng thuộc làu.
 
 Phái Tương hơi kinh ngạc, oán trách:
 
@@ -374,7 +374,7 @@ Nếu Hứa Hồn Thanh Phong thành chưa vào thượng ngũ cảnh, lại là
 
 Chu Liễm cười. Trước sự chấn động của nàng, hắn chỉ nói một câu như vậy, không thêm gì nữa.
 
-Không khéo, ở quê nhà bên kia, ngay cả Bá Hạ cũng không dám tới núi Lạc Phách nói một tiếng. Nếu Chu Liễm nhớ không lầm, nó còn chưa từng đến tổ sư đường Kỳ Sắc phong lần nào.
+Không khéo, ở quê nhà bên kia, ngay cả Bá Hạ cũng không dám tới núi Lạc Phách nói một tiếng. Nếu Chu Liễm nhớ không lầm, nó còn chưa từng đến tổ sư đường Tễ Sắc phong lần nào.
 
 Hắn lập tức lo lắng hơn cho Trần Linh Quân đang tẩu thủy ở Bắc Câu Lô Châu. Nếu đến nay Bảo Bình châu chưa có tin xác thực, nghĩa là Trần Linh Quân còn chưa đi sông.
 
@@ -620,7 +620,7 @@ Phái Tương bật cười.
 
 Chu Liễm nói:
 
-- Không lừa ngươi. Tiểu Mễ Hạt là hữu hộ pháp có tên trong gia phả núi Lạc Phách, chỗ ngồi ở tổ sư đường Kỳ Sắc phong rất gần phía trước.
+- Không lừa ngươi. Tiểu Mễ Lạp là hữu hộ pháp có tên trong gia phả núi Lạc Phách, chỗ ngồi ở tổ sư đường Tễ Sắc phong rất gần phía trước.
 
 Nàng nửa tin nửa ngờ:
 
@@ -772,11 +772,11 @@ Chủng Thu và Tào Tình Lãng rốt cuộc đi xa trở về Bảo Bình châ
 
 Một nhóm khác là Tùy Cảnh Trừng cùng sư huynh Vinh Sướng của Phù Bình Kiếm Hồ. Hai người du lịch từ phía nam Bảo Bình châu về phương bắc, sẽ lại đi ngang núi Lạc Phách.
 
-Khi họ đến Lão Long thành tìm sư phụ Cù Thải Thải, nàng không để đại đệ tử Vinh Sướng ở lại chiến trường. Nàng nói nếu hắn một mình chết mất, sau này Phù Bình Kiếm Hồ chẳng phải bị người ta bắt nạt đến chết sao? Cho nên đừng tham gia náo nhiệt. Dù sao có tông chủ nàng chống lưng, tuy không giành được bao nhiêu thể diện, cũng không đến mức mất mặt.
+Khi họ đến Lão Long thành tìm sư phụ Ly Thải, nàng không để đại đệ tử Vinh Sướng ở lại chiến trường. Nàng nói nếu hắn một mình chết mất, sau này Phù Bình Kiếm Hồ chẳng phải bị người ta bắt nạt đến chết sao? Cho nên đừng tham gia náo nhiệt. Dù sao có tông chủ nàng chống lưng, tuy không giành được bao nhiêu thể diện, cũng không đến mức mất mặt.
 
-Trên núi, ngoài trúc lâu, kiếm tu Thôi Sàm tu hành ở đài bái kiếm lại muốn xuống núi, vừa từ biệt kiếm tiên tiền bối Mễ Dụ, vừa tiện đường nhìn phù tu Tưởng Khứ một chút.
+Trên núi, ngoài trúc lâu, kiếm tu Thôi Ngôi tu hành ở đài bái kiếm lại muốn xuống núi, vừa từ biệt kiếm tiên tiền bối Mễ Dụ, vừa tiện đường nhìn phù tu Tưởng Khứ một chút.
 
-Thôi Sàm cũng từng đến Phi Thăng đài, hiện đã là kiếm tu Nguyên Anh.
+Thôi Ngôi cũng từng đến Phi Thăng đài, hiện đã là kiếm tu Nguyên Anh.
 
 Bắc Nhạc sơn quân Ngụy Bách hôm nay xem như khá thanh nhàn. Không phải hắn lười biếng, mà mấy trận đại chiến khi màn trời mở cửa từ đầu đến cuối không cần hắn ra tay nhiều, chỉ nhặt được tiện nghi. Ước chừng sau này gặp lại Trung Nhạc sơn quân Tấn Thanh, đối phương sẽ không ít lời mỉa mai.
 
@@ -1058,11 +1058,11 @@ Lần đầu gặp nhau, đứa trẻ nằm sấp trên đất, trước tiên t
 
 Bùi Tiền đưa tay muốn kéo nó khỏi đống người chết. Đứa trẻ ngồi dưới đất bất động, chỉ nhìn chằm chằm thiếu nữ toàn thân đẫm máu, gương mặt nứt nẻ, gò má trần trụi. Ánh mắt nó âm u, đầy tử khí.
 
-Úc Phu đến bên cạnh, nhìn đứa trẻ gầy trơ xương đáng thương rồi nói:
+Úc Dận Phu đến bên cạnh, nhìn đứa trẻ gầy trơ xương đáng thương rồi nói:
 
 - Một quyền ấy, cảm ơn.
 
-Bùi Tiền gượng cười, nhẹ nhàng lắc đầu. Quyền cứu Úc Phu trên chiến trường lúc trước là nàng học từ Phái tiền bối ở Lôi Công miếu, cho nên nàng không thấy có gì đáng cảm tạ. Nếu sư phụ biết, chẳng phải nàng sẽ ăn một cái gõ đầu oan sao?
+Bùi Tiền gượng cười, nhẹ nhàng lắc đầu. Quyền cứu Úc Dận Phu trên chiến trường lúc trước là nàng học từ Phái tiền bối ở Lôi Công miếu, cho nên nàng không thấy có gì đáng cảm tạ. Nếu sư phụ biết, chẳng phải nàng sẽ ăn một cái gõ đầu oan sao?
 
 Nam tử trẻ tuổi áo trắng cực kỳ bắt mắt đứng một mình trên đỉnh sườn núi.
 
@@ -1082,7 +1082,7 @@ Nhưng trên chiến trường, “đứa trẻ” xuất thân Kim Giáp châu 
 
 Cuối cùng đứa trẻ đứng dậy, lặng lẽ khập khiễng theo sau Bùi Tiền. Nàng đi nhanh, nó đi nhanh; nàng đi chậm, nó cũng đi chậm.
 
-Úc Phu thẳng thắn:
+Úc Dận Phu thẳng thắn:
 
 - Bùi Tiền, ta lắm miệng một câu. Sau này ngươi vừa muốn tự mình ra quyền, vừa chăm sóc một đứa trẻ, không dễ đâu.
 
@@ -1100,13 +1100,13 @@ Bùi Tiền dừng bước, xoay người đối diện nó, dùng nhã ngôn Ki
 
 - Muốn theo ta học quyền không?
 
-Đứa trẻ thờ ơ đứng tại chỗ. Úc Phu nhíu mày, bởi nàng thấy trong mắt nó thù hận khắc cốt, đối với mình lẫn Bùi Tiền, dường như đối với cả thiên hạ và thế đạo đều như vậy.
+Đứa trẻ thờ ơ đứng tại chỗ. Úc Dận Phu nhíu mày, bởi nàng thấy trong mắt nó thù hận khắc cốt, đối với mình lẫn Bùi Tiền, dường như đối với cả thiên hạ và thế đạo đều như vậy.
 
 Không có đạo lý, nhưng sự thật chính là như vậy.
 
 Đứa trẻ đối diện Bùi Tiền rốt cuộc bằng lòng mở miệng, vươn một tay. Giọng nó khàn khàn, mơ hồ không rõ, tựa như vì căn bản đại đạo bị tổn thương mà nói chuyện cũng khó khăn.
 
-Úc Phu vất vả lắm mới nghe rõ:
+Úc Dận Phu vất vả lắm mới nghe rõ:
 
 - Cho ta mượn tiền, ta đi. Tiền mua mạng, sau này trả.
 
@@ -1114,7 +1114,7 @@ Bùi Tiền nói:
 
 - Học quyền có thể kiếm tiền.
 
-Đứa trẻ không biểu cảm, cúi đầu. Úc Phu hơi bất đắc dĩ, Bùi Tiền và đứa trẻ này quả thật giống nhau.
+Đứa trẻ không biểu cảm, cúi đầu. Úc Dận Phu hơi bất đắc dĩ, Bùi Tiền và đứa trẻ này quả thật giống nhau.
 
 Ở Thiên Khuyết phong Thanh Hổ cung của Đồng Diệp châu, lão Nguyên Anh Lục Ung mang ý định liều mạng, tìm đến võ tướng dẫn đầu tu sĩ tùy quân, nói muốn theo quy củ ký kết với quốc sư trên núi, làm một vụ mua bán cùng vương triều Đại Ly.
 
@@ -1198,13 +1198,13 @@ Thôi Sàm trấn giữ “Bạch Ngọc Kinh”, phụ trách chém đại yêu
 
 Một nữ tử kiếm tiên từ đường xa tới không ngừng chém giết, không ngừng xuất kiếm. Bội kiếm “Năm Xưa” đã vỡ vụn không dùng được, trong tay nàng là một thanh lấy từ bảo khố Phù Bình Kiếm Hồ.
 
-Kiếm tiên lấy bản mạng phi kiếm làm căn bản lập thân, trong hai trận đại chiến nơi đất khách và quê nhà, phi kiếm của Cù Thải đều bị tổn hại[?].
+Kiếm tiên lấy bản mạng phi kiếm làm căn bản lập thân, trong hai trận đại chiến nơi đất khách và quê nhà, phi kiếm của Ly Thải đều bị tổn hại[?].
 
 Nữ kiếm tiên thoáng nhìn qua, bỗng nhoẻn miệng cười. Một nam nhân xuất quỷ nhập thần từ xa xuất kiếm chém một kiếm tu yêu tộc Nguyên Anh, rồi chạy đi, chỉ kéo dài cổ quẳng lại một câu:
 
 - Tối nay nương tử đặc biệt xinh đẹp, động lòng người nhất!
 
-Cù Thải cười lớn đáp:
+Ly Thải cười lớn đáp:
 
 - Lão nương đẹp hay không còn cần ngươi nói?!
 

@@ -1,6 +1,6 @@
 # Chương 774: Chỉ đuổi rồng rắn, không đuổi muỗi
 
-Trong tổ sư đường của Kỳ Sắc phong, Lưu Thập Lục ngẩng đầu nhìn ba bức họa treo trên tường, ngày ngày hưởng hương khói của Lạc Phách sơn, im lặng không nói.
+Trong tổ sư đường của Tễ Sắc phong, Lưu Thập Lục ngẩng đầu nhìn ba bức họa treo trên tường, ngày ngày hưởng hương khói của Lạc Phách sơn, im lặng không nói.
 
 Trần Noãn Thụ hai tay nâng một ống hương bằng trúc đưa tới. Lưu Thập Lục nói tiếng cảm ơn, xoay người cúi đầu, rút ra ba nén hương.
 
@@ -46,7 +46,7 @@ Mễ Dụ nhìn vào trong cửa. Hán tử cao lớn từ phương xa đến sa
 
 Mễ Dụ rất hâm mộ Lưu Thập Lục, vừa đến Lạc Phách sơn đã có thể thắp hương trước chân dung.
 
-Vị kiếm tiên Ngọc Phác cảnh dùng tên giả Mễ Dư này đến Lạc Phách sơn đã lâu, vẫn chưa được dâng hương trong tổ sư đường Kỳ Sắc phong. Chuyện ấy cũng không thể trách người khác: chính hắn nói phải đợi Ẩn Quan đại nhân về quê, đợi Lạc Phách sơn đông người hơn, rồi mới ghi tên “Mễ Dụ” vào gia phả tổ sư đường. Kết quả vừa đợi đã nhiều năm.
+Vị kiếm tiên Ngọc Phác cảnh dùng tên giả Mễ Dư này đến Lạc Phách sơn đã lâu, vẫn chưa được dâng hương trong tổ sư đường Tễ Sắc phong. Chuyện ấy cũng không thể trách người khác: chính hắn nói phải đợi Ẩn Quan đại nhân về quê, đợi Lạc Phách sơn đông người hơn, rồi mới ghi tên “Mễ Dụ” vào gia phả tổ sư đường. Kết quả vừa đợi đã nhiều năm.
 
 Mễ Dụ đợi đến hơi phiền. Ở Lạc Phách sơn không thiếu chuyện làm: cùng hạt gạo nhỏ cắn hạt dưa, ngắm mây trôi, hoặc dạo quanh lan can bạch ngọc ngoài miếu sơn thần. Lúc thật sự buồn chán, hắn đến lò rèn bên sông Long Tu tìm Lưu Tiện Dương, một hán tử cũng lười biếng như mình, tán gẫu về môn đạo và học vấn liên quan đến Kính Hoa Thủy Nguyệt. Hắn còn tính sau này kéo Ngụy sơn quân, cung phụng Chu Phì và thiếu niên áo trắng kia cùng làm ăn, mong mở hàng đại cát, kiếm chút tiền thần tiên cho Lạc Phách sơn, bổ sung linh khí núi sông.
 
@@ -70,7 +70,7 @@ Tu sĩ bình thường hoặc tinh quái sơn trạch, chẳng hạn hắc xà x
 
 Thật ra với tính tình Mễ Dụ, không biết thì thôi, chẳng sao cả. Có thành Tiên Nhân cảnh hay không đều tùy duyên, lão thiên gia không cho thì hắn không cầu, cho thì hắn nhận.
 
-Chỉ là sau khi đến Lạc Phách sơn, Ẩn Quan đại nhân không ở trên núi, đại quản gia Chu Liễm cũng vắng mặt, ngay cả người trông cửa Trịnh Đại Phong cũng đi xa. Quanh quẩn chỉ có Noãn Thụ, Mễ Hạt và mấy đứa trẻ mới luyện quyền chưa bao lâu, ngoài ra là vài tinh quái, quỷ vật mà Mễ Dụ không thích giao tiếp. Thế là hắn mơ mơ hồ hồ trở thành người đứng ra trông nom Lạc Phách sơn, cảm giác rất kỳ quái.
+Chỉ là sau khi đến Lạc Phách sơn, Ẩn Quan đại nhân không ở trên núi, đại quản gia Chu Liễm cũng vắng mặt, ngay cả người trông cửa Trịnh Đại Phong cũng đi xa. Quanh quẩn chỉ có Noãn Thụ, Mễ Lạp và mấy đứa trẻ mới luyện quyền chưa bao lâu, ngoài ra là vài tinh quái, quỷ vật mà Mễ Dụ không thích giao tiếp. Thế là hắn mơ mơ hồ hồ trở thành người đứng ra trông nom Lạc Phách sơn, cảm giác rất kỳ quái.
 
 Ở quê hương Kiếm Khí Trường Thành, Mễ Dụ đã quen với việc có nhiều lão kiếm tiên và đại kiếm tiên như thế, dù trời sập cũng không sợ. Huống chi hắn còn có ca ca Mễ Hỗ, một kiếm tu thiên tài vốn có cơ hội bước vào hàng ngũ mười đại kiếm tiên đứng đầu Kiếm Khí Trường Thành.
 
@@ -242,7 +242,7 @@ Lão tú tài đứng dậy xoa tay:
 
 - Tên ngốc to xác tay không, chịu thiệt nhiều lắm, không bằng Bạch huynh có tiên kiếm...
 
-Lão còn chưa nói xong, thân hình khôi ngô vốn ở Kỳ Sắc phong đã được sơn quân Ngụy Bách đưa đến một nơi vắng vẻ ở ranh giới Bắc Nhạc. Trong phạm vi trăm dặm đất rung chuyển như địa ngưu xoay mình, sau đó thân hình ấy vọt thẳng lên trời.
+Lão còn chưa nói xong, thân hình khôi ngô vốn ở Tễ Sắc phong đã được sơn quân Ngụy Bách đưa đến một nơi vắng vẻ ở ranh giới Bắc Nhạc. Trong phạm vi trăm dặm đất rung chuyển như địa ngưu xoay mình, sau đó thân hình ấy vọt thẳng lên trời.
 
 Ngụy Bách lau mồ hôi trên trán. Chỉ đưa người tự xưng “Quân Thiến” kia đến ranh giới địa phận mà đã vất vả như vậy sao?
 
@@ -272,7 +272,7 @@ Dương lão nhân gật đầu.
 
 Lưu Thập Lục khẽ động tâm niệm, nhanh chóng hạ xuống. Đến gần mặt đất, hắn chợt súc địa sơn hà mấy ngàn dặm, đi tới hậu viện tiệm thuốc trong trấn nhỏ.
 
-Thấy lão tú tài đang đứng trên băng ghế, Lưu Thập Lục lập tức đỏ mắt. May mà trước đó đã khóc ở tổ sư đường Kỳ Sắc phong, bằng không bây giờ còn mất mặt hơn.
+Thấy lão tú tài đang đứng trên băng ghế, Lưu Thập Lục lập tức đỏ mắt. May mà trước đó đã khóc ở tổ sư đường Tễ Sắc phong, bằng không bây giờ còn mất mặt hơn.
 
 Lão tú tài đứng trên ghế, vuốt râu mỉm cười.
 

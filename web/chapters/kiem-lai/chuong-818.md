@@ -60,7 +60,7 @@ Nghê Nguyên Trâm hỏi:
 
 - Ngươi không tò mò ta định tặng kim đan cho ai?
 
-Khương Thượng Chân cười nhạt. Hắn cất bình rượu hình bán nguyệt. Đừng xem thường viên kim đan ấy. Nếu năm xưa hắn thật sự chém chết Xa Nguyệt bằng một lá liễu, vầng trăng trên Vân Quật phúc địa có lẽ đã trở thành một vầng trăng thuần túy bậc nhất giữa các động thiên phúc địa[?]. Còn bây giờ, nói thật, nếu chẳng ham ghế thủ tịch cung phụng núi Lạc Phách, hắn không muốn tới Đại Ly. Ký Nguyệt[?] đang ở trấn nhỏ quê Trần Bình An, nhờ chiến công lớn được Văn miếu Trung Thổ thừa nhận. Nàng muốn khai tông lập phái ở Hạo Nhiên thiên hạ cũng thừa sức.
+Khương Thượng Chân cười nhạt. Hắn cất bình rượu hình bán nguyệt. Đừng xem thường viên kim đan ấy. Nếu năm xưa hắn thật sự chém chết Xa Nguyệt bằng một lá liễu, vầng trăng trên Vân Quật phúc địa có lẽ đã trở thành một vầng trăng thuần túy bậc nhất giữa các động thiên phúc địa[?]. Còn bây giờ, nói thật, nếu chẳng ham ghế thủ tịch cung phụng núi Lạc Phách, hắn không muốn tới Đại Ly. Xa Nguyệt đang ở trấn nhỏ quê Trần Bình An, nhờ chiến công lớn được Văn miếu Trung Thổ thừa nhận. Nàng muốn khai tông lập phái ở Hạo Nhiên thiên hạ cũng thừa sức.
 
 Nghê Nguyên Trâm nói thế, lại nhất quyết không giao kim đan cho Thôi Đông Sơn trên thuyền, đủ thấy đệ tử mà hắn yêu quý ở Ngẫu Hoa phúc địa là Tùy Hữu Biên không phải người hữu duyên.
 
@@ -88,7 +88,7 @@ Nghê Nguyên Trâm nói:
 
 Khương Thượng Chân lắc đầu:
 
-- Đêm nay ông để lại trâm trúc và trâm hạc, quả nhiên quà gặp mặt chẳng tặng suông. Ông đã nhìn ra huynh đệ Tào Mạt của ta vướng vào Kim Đỉnh quan. Đám cao nhân ẩn sĩ các ông làm việc cứ thích giăng dây dài âm thầm[?], thật đáng ghét. Một người tu đạo xuôi theo sông thời gian, năm tháng trôi êm là tốt. Mọi người nước giếng không phạm nước sông. Vậy mà cứ đến bến đò hạ du nào đó lại thấy bóng cùng một người. Một hai lần còn nhịn được, ba bốn lần không dứt. Đừng nói Tào Mạt, ngay người hiền như ta cũng thấy vô lý.
+- Đêm nay ông để lại trâm trúc và trâm hạc, quả nhiên quà gặp mặt chẳng tặng suông. Ông đã nhìn ra huynh đệ Tào Mạt của ta vướng vào Kim Đỉnh quan. Đám cao nhân ẩn sĩ các ông làm việc cứ thích giăng dây dài âm thầm[?], thật đáng ghét. Một tu sĩ xuôi theo sông thời gian, năm tháng trôi êm là tốt. Mọi người nước giếng không phạm nước sông. Vậy mà cứ đến bến đò hạ du nào đó lại thấy bóng cùng một người. Một hai lần còn nhịn được, ba bốn lần không dứt. Đừng nói Tào Mạt, ngay người hiền như ta cũng thấy vô lý.
 
 Nghê Nguyên Trâm nghiêm mặt:
 
@@ -240,9 +240,9 @@ Thôi Đông Sơn lắc đầu, đáp dè dặt:
 
 Trần Bình An sững người, dở khóc dở cười:
 
-- Chủ Hồ quốc Bái Tương[?] là Nguyên Anh cảnh cơ mà, dễ bị lừa đến thế? Hậu thủ Hứa thị Thanh Phong thành cài trong Hồ quốc đã dẹp hết chưa?
+- Chủ Hồ quốc Phái Tương là Nguyên Anh cảnh cơ mà, dễ bị lừa đến thế? Hậu thủ Hứa thị Thanh Phong thành cài trong Hồ quốc đã dẹp hết chưa?
 
-- Đâu dễ lừa. Chỉ là lão đầu bếp đối phó nữ tử có khi giỏi hơn cả Khương lão ca. Tai họa ngầm thì ta cùng lão đã dẹp rồi. Có người từng động tay vào thần hồn Bái Tương. Kẻ đó rất có thể là...
+- Đâu dễ lừa. Chỉ là lão đầu bếp đối phó nữ tử có khi giỏi hơn cả Khương lão ca. Tai họa ngầm thì ta cùng lão đã dẹp rồi. Có người từng động tay vào thần hồn Phái Tương. Kẻ đó rất có thể là...
 
 Đến đây, sắc mặt Thôi Đông Sơn trắng bệch, mồ hôi rịn ra. Hắn đưa một ngón tay ấn mi tâm.
 
@@ -264,7 +264,7 @@ Thôi Đông Sơn thở ra một hơi:
 
 Trần Bình An nói:
 
-- Ngươi biết điều ta khâm phục Nguyễn sư phụ nhất là gì không? Ngoài tâm tính, ông ấy thấy thu đồ đệ là để truyền đạo, để đệ tử yên tâm luyện kiếm, chứ chẳng phải gom người cãi nhau, đánh nhau vì môn phái. Sư phụ dẫn vào cửa, tu hành ở mỗi người. Đệ tử vào cửa không thể mặc kệ thanh danh tổ sư đường, nhưng cũng không cần cố tính toán danh phận thầy trò rồi hành động chỉ vì nó. Tu hành rốt cuộc là chuyện của con người. Trên núi Lạc Phách, ta chẳng cần Bùi Tiền phải giống ai, cũng không cần mọi người giống ta hoặc giống nàng. Điều này năm đó ngươi đã sớm nói rõ rồi. Kể chuyện vui nào.
+- Ngươi biết điều ta khâm phục Nguyễn sư phụ nhất là gì không? Ngoài tâm tính, người thấy thu đồ đệ là để truyền đạo, để đệ tử yên tâm luyện kiếm, chứ chẳng phải gom người cãi nhau, đánh nhau vì môn phái. Sư phụ dẫn vào cửa, tu hành ở mỗi người. Đệ tử vào cửa không thể mặc kệ thanh danh tổ sư đường, nhưng cũng không cần cố tính toán danh phận thầy trò rồi hành động chỉ vì nó. Tu hành rốt cuộc là chuyện của con người. Trên núi Lạc Phách, ta chẳng cần Bùi Tiền phải giống ai, cũng không cần mọi người giống ta hoặc giống nàng. Điều này năm đó ngươi đã sớm nói rõ rồi. Kể chuyện vui nào.
 
 Thôi Đông Sơn nằm nghiêng, hai tay nâng má, thu người lại, cười:
 
@@ -350,7 +350,7 @@ Trong lòng hắn quả thật xót tiền. Một món phương thốn vật c�
 
 Dẫu vậy, Khương Thượng Chân tự tay tặng quà lại thấy vui. Ống trúc vàng chứa một bí cảnh sơn thủy[?], đáng giá hơn phần vật liệu có thể mất, nhưng chi tiền tự nguyện và chịu người khác lấy đi vốn là hai chuyện.
 
-Đó là bí cảnh nơi Trần Bình An từng dưỡng thương, ngôi nhà tranh ẩn trong biển trúc. Hắn nhận ống trúc, cất vào tay áo. Muốn giữ chức thủ tịch cung phụng, Khương Thượng Chân cũng phải tỏ chút thành ý, còn phải giải thích với tổ sư đường Sàm Sắc phong[?].
+Đó là bí cảnh nơi Trần Bình An từng dưỡng thương, ngôi nhà tranh ẩn trong biển trúc. Hắn nhận ống trúc, cất vào tay áo. Muốn giữ chức thủ tịch cung phụng, Khương Thượng Chân cũng phải tỏ chút thành ý, còn phải giải thích với tổ sư đường Tễ Sắc phong.
 
 Phong cảnh trong bí cảnh đẹp tuyệt. Trần Bình An có chút tư tâm, định sau khi về núi Lạc Phách nhờ Ngụy Bách nối thủy vận nơi ấy với chân núi, làm chỗ bế quan cho mình.
 
@@ -516,7 +516,7 @@ Bùi Tiền ngồi trên ghế nhỏ bên cạnh, muốn nói lại thôi. Trầ
 
 - Sư phụ dạy không nên nhìn tâm cảnh người khác nhiều. Với người thân, con chỉ xem nhiều nhất một lần. Lão đầu bếp cũng một lần.
 
-Tâm cảnh Thôi Đông Sơn là vực nước thăm thẳm, bên bờ rải những cuốn sách vàng. Tâm cảnh Chu Liễm, người từng đi qua gió tanh mưa máu, có tòa lầu cao vút, bóng người tựa lan can. Hồi về quê, Chu Liễm từng cười hỏi Bái Tương ai có thể nói cho hắn biết thiên địa rốt cuộc có thật hay không. Hắn còn bảo tỉnh dậy sau giấc mộng tựa một lần nhảy khỏi vách núi[?]. Vị quý công tử từng lang bạt giang hồ, chỉ một cái nhìn với con chó bên quán trọ thôn quê cũng suốt đời khó quên[?]. Cảnh ấy như câu thơ người trong mộng chẳng biết mình là khách, xuân theo nước chảy hoa rơi, trăng sáng trên lầu cao, trời và nhân gian[?].
+Tâm cảnh Thôi Đông Sơn là vực nước thăm thẳm, bên bờ rải những cuốn sách vàng. Tâm cảnh Chu Liễm, người từng đi qua gió tanh mưa máu, có tòa lầu cao vút, bóng người tựa lan can. Hồi về quê, Chu Liễm từng cười hỏi Phái Tương ai có thể nói cho hắn biết thiên địa rốt cuộc có thật hay không. Hắn còn bảo tỉnh dậy sau giấc mộng tựa một lần nhảy khỏi vách núi[?]. Vị quý công tử từng lang bạt giang hồ, chỉ một cái nhìn với con chó bên quán trọ thôn quê cũng suốt đời khó quên[?]. Cảnh ấy như câu thơ người trong mộng chẳng biết mình là khách, xuân theo nước chảy hoa rơi, trăng sáng trên lầu cao, trời và nhân gian[?].
 
 Trần Bình An không hiểu hết chuyện đó, Bùi Tiền cũng vậy. Nhưng khi thấy Bạch Ngọc Kinh mô phỏng của Đại Ly trong tâm cảnh lão đầu bếp[?], nàng càng lo.
 

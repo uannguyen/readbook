@@ -48,7 +48,7 @@ Mễ Dụ nghe đến đau đầu, giơ bầu rượu lên:
 
 Chu Liễm nói:
 
-- Nha đầu Uyên Cơ và đứa nhỏ kia là hai dòng nước trong hiếm hoi của núi Lạc Phách chúng ta. Hai người đứng cùng nhau chính là bộ mặt của ngọn núi.
+- Nha đầu Uyên Ky và đứa nhỏ kia là hai dòng nước trong hiếm hoi của núi Lạc Phách chúng ta. Hai người đứng cùng nhau chính là bộ mặt của ngọn núi.
 
 Mễ Dụ nghi hoặc hỏi:
 
@@ -78,13 +78,13 @@ Sau khi phần nào cởi bỏ khúc mắc về tấm bia cấm chế kia, Bùi 
 
 Chẳng hạn nàng đã giúp núi Lạc Phách và Lôi Công miếu ở phủ Mã Hồ, hai nơi vốn xa lạ, trở nên thân cận hơn đôi phần.
 
-Bảy luyện khí sĩ thượng ngũ cảnh, ba mươi mốt vị Địa tiên cùng nhiều tu sĩ từng kề vai chiến đấu với nàng và Úc Thất Phu, rút khỏi chiến trường Kim Giáp châu, đều biết võ phu Bùi Tiền đến từ Bảo Bình châu. Nữ tử trẻ tuổi từng lấy danh hiệu mạnh nhất bước vào Sơn Điên cảnh ở trung bộ Kim Giáp châu là đại đệ tử khai sơn của một người nào đó, trên một ngọn núi nào đó. Nàng đối đãi với người khác cũng không tệ, ít nhất không thiếu lễ nghĩa, không phải kẻ gia giáo cực kém. Đôi quyền của nàng chỉ nhằm vào cường địch trên chiến trường.
+Bảy luyện khí sĩ thượng ngũ cảnh, ba mươi mốt vị Địa tiên cùng nhiều tu sĩ từng kề vai chiến đấu với nàng và Úc Dận Phu, rút khỏi chiến trường Kim Giáp châu, đều biết võ phu Bùi Tiền đến từ Bảo Bình châu. Nữ tử trẻ tuổi từng lấy danh hiệu mạnh nhất bước vào Sơn Điên cảnh ở trung bộ Kim Giáp châu là đại đệ tử khai sơn của một người nào đó, trên một ngọn núi nào đó. Nàng đối đãi với người khác cũng không tệ, ít nhất không thiếu lễ nghĩa, không phải kẻ gia giáo cực kém. Đôi quyền của nàng chỉ nhằm vào cường địch trên chiến trường.
 
 Còn người kia là ai, ngọn núi kia ở đâu, Bùi Tiền luôn giấu kín, không muốn cũng không dám nói nhiều, sợ mang phiền phức không cần thiết đến cho sư phụ và núi Lạc Phách. Lão đầu bếp từng dặn nàng, cùng là võ phu thuần túy, có những phiền phức ngoài ý muốn mà Kim Thân cảnh gây ra, phải đến Viễn Du cảnh, thậm chí Sơn Điên cảnh mới có thể tự tay giải quyết.
 
 Điều này cũng giống lời sư phụ năm xưa dạy nàng: “Hành tẩu giang hồ, trước tiên ta tự hạ hai ba cảnh giới, không thành kính ý.”
 
-Gần đến đỉnh núi, còn cách lão đầu bếp và Mễ Dụ mấy bậc thang, Bùi Tiền dừng lại ôm quyền. Nàng chủ yếu hành lễ với vị kiếm tiên tiền bối đến từ Kiếm Khí Trường Thành này, bởi hôm nay hắn còn chưa dâng hương ở tổ sư đường Kỳ Sắc phong; bằng không nàng cũng không cần giữ lễ phiền phức như vậy. Sau đó nàng ném đao rọc giấy cho Chu Liễm, tụ âm thành tuyến, nói tỉ mỉ cách mở cấm chế.
+Gần đến đỉnh núi, còn cách lão đầu bếp và Mễ Dụ mấy bậc thang, Bùi Tiền dừng lại ôm quyền. Nàng chủ yếu hành lễ với vị kiếm tiên tiền bối đến từ Kiếm Khí Trường Thành này, bởi hôm nay hắn còn chưa dâng hương ở tổ sư đường Tễ Sắc phong; bằng không nàng cũng không cần giữ lễ phiền phức như vậy. Sau đó nàng ném đao rọc giấy cho Chu Liễm, tụ âm thành tuyến, nói tỉ mỉ cách mở cấm chế.
 
 Chu Liễm chìm tâm thần vào trong giây lát, cười nói:
 
@@ -161,7 +161,7 @@ Chu Mễ Lạp ra sức lắc đầu:
 
 - Noãn Thụ tỷ tỷ sẽ ném đồ lung tung sao?
 
-Chu Mễ lập tức đổi giọng:
+Chu Mễ Lạp lập tức đổi giọng:
 
 - Cảnh Thanh Thanh! Có thể là Cảnh Thanh, hắn nói tiền tài như cặn bã... Nhất định Cảnh Thanh ăn nhiều hạt dẻ rang của ngươi như vậy, lại ngại đưa tiền nên lén tới đây. Cảnh Thanh cũng có lòng tốt, trách ta trông cửa không hết sức...
 
@@ -282,7 +282,7 @@ Phong khí đến Phiên Nhiên phong hỏi rượu bắt đầu từ sơn chủ
 
 Vị võ phu là lão nhân họ Vương từng luyện võ tẩu hỏa nhập ma, trước đó ở địa giới Sư Tử phong vì mấy câu tâm huyết mà bị vãn bối Lý Nhị đánh một trận. May có kiếm tiên đồng hành, lão mới được uống rượu ở Phiên Nhiên phong. Chuyện hỏi kiếm Thái Huy Kiếm tông cũng không bằng hỏi rượu ở đó.[?]
 
-Nhờ hai cái miệng rộng của lão võ phu và kiếm tiên, chuyện hỏi rượu Phiên Nhiên phong thành một thứ “oai phong tà khí” ở Bắc Câu Lô châu. Nghệ Thải vừa về đến nơi cũng không về Phù Bình Kiếm hồ trước, mà mang rượu thẳng tới Thái Huy Kiếm tông. May cho Lưu Cảnh Long lúc ấy đã xuống núi đi xa.
+Nhờ hai cái miệng rộng của lão võ phu và kiếm tiên, chuyện hỏi rượu Phiên Nhiên phong thành một thứ “oai phong tà khí” ở Bắc Câu Lô châu. Ly Thải vừa về đến nơi cũng không về Phù Bình Kiếm hồ trước, mà mang rượu thẳng tới Thái Huy Kiếm tông. May cho Lưu Cảnh Long lúc ấy đã xuống núi đi xa.
 
 Trường Mệnh hỏi:
 
@@ -327,7 +327,7 @@ Chu Liễm cười đáp ứng, rồi rời sân phòng thu chi, một mình t�
 
 Ông hơi nhớ huynh đệ Đại Phong. Vui một mình không bằng mọi người cùng vui, những trang quan trọng trong sách thần tiên, nơi có tranh màu, ông đều chu đáo gấp nhẹ góc sách. Trước kia mỗi lần Đại Phong lên núi mượn sách, chỉ cần giũ nhẹ, nhìn số góc gấp là biết sách hay hay dở. Hắn vội vàng lên núi, xuống núi còn vội vàng hơn.
 
-Trời vừa sáng, Chu Liễm đi xuống trúc lâu, thấy hai bóng người một lớn một nhỏ của Bùi Tiền và Chu Mễ. Ông nhẹ bước ngồi xuống bên cạnh. Hạt gạo nhỏ vẫn đang ngủ say. Người lớn có tâm tư phức tạp của người lớn, tiểu thủy quái có tâm sự của tiểu thủy quái; đặt trong lòng mỗi người, sức nặng thật ra như nhau.
+Trời vừa sáng, Chu Liễm đi xuống trúc lâu, thấy hai bóng người một lớn một nhỏ của Bùi Tiền và Chu Mễ Lạp. Ông nhẹ bước ngồi xuống bên cạnh. Hạt gạo nhỏ vẫn đang ngủ say. Người lớn có tâm tư phức tạp của người lớn, tiểu thủy quái có tâm sự của tiểu thủy quái; đặt trong lòng mỗi người, sức nặng thật ra như nhau.
 
 Chu Liễm truyền âm kể cho Bùi Tiền kết quả bàn bạc ở phòng thu chi đêm qua. Nàng biết lão đầu bếp muốn mình đừng xem nhẹ những gì chưởng luật Trường Mệnh và kiếm tiên Mễ Dụ làm cho núi Lạc Phách.
 
@@ -379,13 +379,13 @@ Bùi Tiền cười ha ha, đột nhiên hỏi:
 
 Chu Liễm lắc đầu:
 
-- Trong đó chắc chắn có quân cờ Hứa thị Thanh Phong thành cài vào. Bái Tương đã giam giữ một số, hoặc phái tâm phúc âm thầm theo dõi. Còn có những kẻ ngay cả nàng cũng chưa phát hiện. Đặt Hồ quốc trong Liên Ngẫu phúc địa là tốt nhất, chúng có lăn lộn cũng không làm nên trò trống gì.
+- Trong đó chắc chắn có quân cờ Hứa thị Thanh Phong thành cài vào. Phái Tương đã giam giữ một số, hoặc phái tâm phúc âm thầm theo dõi. Còn có những kẻ ngay cả nàng cũng chưa phát hiện. Đặt Hồ quốc trong Liên Ngẫu phúc địa là tốt nhất, chúng có lăn lộn cũng không làm nên trò trống gì.
 
 - Hứa thị có chết cũng không ngờ Hồ quốc sẽ dời đi. Những quân cờ quan trọng nhất phần nhiều dựa vào sức mạnh, chủ yếu để kiềm chế vị chủ nhân Nguyên Anh cảnh. Nói khó nghe một chút, chỉ cần Trần Linh Quân và Phù Huề đến đó là có thể đánh chúng trở tay không kịp. Còn mưu kế thủ đoạn, chỉ cần chúng dám động, ta có thể lần theo tìm ra từng kẻ, không sợ chúng đấu trí đấu sức. Đợi đại thế Tân Hồ quốc đã thành, nhiều người và việc vốn là biến số tự nhiên sẽ thuận theo đại thế.
 
 Bùi Tiền do dự. Chu Liễm cười:
 
-- Ngươi cảm thấy ta quá lằng nhằng, không đủ quyết đoán với Bái Tương? Hay cảm thấy ta có tư tâm quá nặng với nàng, lo nàng không được lòng người ở núi Lạc Phách, tích tụ tai họa, sau này những chuyện nhỏ thành biến cố lớn? Không phải vậy. Muốn người ta thật lòng tâm phục khẩu phục, chỉ dựa vào sức mạnh và uy thế là không đủ.
+- Ngươi cảm thấy ta quá lằng nhằng, không đủ quyết đoán với Phái Tương? Hay cảm thấy ta có tư tâm quá nặng với nàng, lo nàng không được lòng người ở núi Lạc Phách, tích tụ tai họa, sau này những chuyện nhỏ thành biến cố lớn? Không phải vậy. Muốn người ta thật lòng tâm phục khẩu phục, chỉ dựa vào sức mạnh và uy thế là không đủ.
 
 - Nếu là lúc ngươi vừa đến núi Lạc Phách, ta đương nhiên sẽ dùng thủ đoạn sấm sét trấn áp mọi tâm tư bất ổn. Nhưng hôm nay chúng ta đã có tự tin và nội tình để từ từ tính toán.
 
@@ -393,7 +393,7 @@ Bùi Tiền do dự. Chu Liễm cười:
 
 - Đạo lý này ta hiểu, nhưng chưa chắc để tâm. Chu Liễm trong hay ngoài Ngẫu Hoa phúc địa đều như vậy. Chỉ là công tử rất để tâm, cả núi Lạc Phách cũng tự nhiên để tâm theo. Trong quy củ phải chừa cho lòng người chút co giãn, cho phép đối phương có đúng có sai giữa hai con đường phải trái rõ ràng.[?]
 
-- Những lời này vốn phải đợi Bái Tương chủ động nhắc đến văn vận Hồ quốc với núi Lạc Phách, ta mới chân thành nói với nàng. Hôm nay coi như lải nhải đạo lý với ngươi trước, nghe rồi tự cân nhắc.
+- Những lời này vốn phải đợi Phái Tương chủ động nhắc đến văn vận Hồ quốc với núi Lạc Phách, ta mới chân thành nói với nàng. Hôm nay coi như lải nhải đạo lý với ngươi trước, nghe rồi tự cân nhắc.
 
 Bùi Tiền gật đầu:
 
@@ -492,9 +492,9 @@ Có võ phu Sơn Điên cảnh Chu Liễm và Bùi Tiền, Thôi Đông Sơn Ti�
 
 Chưởng luật núi Lạc Phách sinh ra đã có thần thông Ngọc Phác cảnh. Sau ba trận mưa vàng từ màn trời rơi xuống nhân gian, cảnh giới hiện nay của nàng là một điều bí ẩn. Còn có tu sĩ Kim Đan Vi Văn Long xuất thân từ Xuân Phiên trai ở Đảo Huyền sơn; Trần Linh Quân, người đã thất bại khi rẽ nước đi qua một sông bốn sông dưới đáy nước; tiểu quản gia Trần Noãn Thụ và hữu hộ pháp hạt gạo nhỏ.[?]
 
-Chủ nhân Hồ quốc Bái Tương vốn đã ở phúc địa, phát hiện một tia dị tượng trên màn trời cố ý để lộ cho nàng, liền từ Tân Hồ quốc nằm ở biên giới Tùng Lai quốc ngự gió lên không. Nàng hành lễ vạn phúc với mọi người, cuối cùng chọn đứng bên cạnh Bặc Huân ở vùng biên giới.[?]
+Chủ nhân Hồ quốc Phái Tương vốn đã ở phúc địa, phát hiện một tia dị tượng trên màn trời cố ý để lộ cho nàng, liền từ Tân Hồ quốc nằm ở biên giới Tùng Lai quốc ngự gió lên không. Nàng hành lễ vạn phúc với mọi người, cuối cùng chọn đứng bên cạnh Bặc Huân ở vùng biên giới.[?]
 
-Lần nâng phẩm phúc địa này, lão phu tử Chủng Thu, kiếm tu Nguyên Anh Thôi Sàm và một số người khác đều vắng mặt như sơn chủ trẻ tuổi. Có người tạm thời không nên liên lụy quá sâu, như Trương Gia Trinh, Tưởng Khứ và Thạch Nhu, người thay mặt trông coi cửa hàng Áp Tuế ở ngõ Kỵ Long.
+Lần nâng phẩm phúc địa này, lão phu tử Chủng Thu, kiếm tu Nguyên Anh Thôi Ngôi và một số người khác đều vắng mặt như sơn chủ trẻ tuổi. Có người tạm thời không nên liên lụy quá sâu, như Trương Gia Trinh, Tưởng Khứ và Thạch Nhu, người thay mặt trông coi cửa hàng Áp Tuế ở ngõ Kỵ Long.
 
 Chu Liễm cười đưa cho Tào Tình Lãng một túi tiền. Hắn bất ngờ, lắc đầu:
 
@@ -530,7 +530,7 @@ Ban đầu phụ nhân mập mạp hơi ngượng, cho rằng một số hạt k
 
 Ngoài ra, bãi Hài Cốt, Phi Ma tông, phố Xuân Lộ, phủ Thải Tước, Vân Thượng thành, lão chân nhân Hoàn Vân, Phù Bình Kiếm hồ, Lưu Cảnh Long của Thái Huy Kiếm tông, Tế Độc Linh Nguyên công Thẩm Lâm, Long Đình hầu Lý Nguyên đều gửi lễ xem lễ cho núi Lạc Phách. Các mạch của Hỏa Long chân nhân ở Địa Phế sơn, gồm Bạch Vân, Đào Sơn, Chỉ Huyền phong và Thái Hà, cũng có lễ vật.[?]
 
-Phù Bình Kiếm hồ có mười tám hồ lớn nhỏ, Cù Thải lấy ra một hồ tên “Vân Vụ Kiếm Hào”. Tuy không rộng, hồ tràn đầy kiếm khí, là một trong hai nơi tôi kiếm của kiếm tu Địa tiên trong môn.
+Phù Bình Kiếm hồ có mười tám hồ lớn nhỏ, Trử Thải lấy ra một hồ tên “Vân Vụ Kiếm Hào”. Tuy không rộng, hồ tràn đầy kiếm khí, là một trong hai nơi tôi kiếm của kiếm tu Địa tiên trong môn.
 
 Thái Huy Kiếm tông nhờ Phi Ma tông gửi tới một ngọn núi, luyện hóa nhỏ bằng bàn tay, kích thước thật không thua núi Hôi Mông.[?]
 

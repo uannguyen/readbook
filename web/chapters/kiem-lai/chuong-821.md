@@ -264,7 +264,7 @@ Diêu Lĩnh Chi cẩn thận đỡ gia gia nằm xuống nghỉ ngơi. Trần B�
 
 Hai tỷ đệ đứng dưới hành lang thấp giọng nói chuyện. Diêu Lĩnh Chi nói:
 
-- Sư phụ thật kỳ lạ, vừa gặp đã hỏi người đến có phải họ Trần không. Chẳng lẽ ông ấy quen Trần công tử?
+- Sư phụ thật kỳ lạ, vừa gặp đã hỏi người đến có phải họ Trần không. Chẳng lẽ sư phụ quen Trần công tử?
 
 Sư phụ võ đạo của nàng chính là thủ tịch cung phụng Đại Tuyền, Ma Đao Nhân Lưu Tông đến từ Ngẫu Hoa phúc địa. Chẳng qua ông chưa tiết lộ lai lịch, ngay cả với đệ tử đích truyền cũng chưa từng nhắc đến quê hương.
 
@@ -370,11 +370,11 @@ Cho nên bất kể hoàng đế Diêu Cận Chi hay tỷ tỷ Diêu Lĩnh Chi n
 
 Ba người rời viện, trở lại chỗ ở của Diêu Tiên Chi. Diêu Lĩnh Chi do dự một chút rồi nói:
 
-- Trần công tử, sư phụ ta là một vị võ học tông sư, đã làm cung phụng nhiều năm ở kinh thành Đại Tuyền. Lúc trước hình như ông ấy thấy bóng ngươi, lập tức tới hỏi khách Diêu phủ có phải họ Trần không. Ta không trả lời, nhưng có lẽ sư phụ đã nhìn ra điều gì, nên bảo ta chuyển lời rằng ông quen Chủng phu tử, năm đó còn cùng vị phu tử ấy đối phó kiếm tiên họ Du.
+- Trần công tử, sư phụ ta là một vị võ học tông sư, đã làm cung phụng nhiều năm ở kinh thành Đại Tuyền. Lúc trước hình như sư phụ thấy bóng ngươi, lập tức tới hỏi khách Diêu phủ có phải họ Trần không. Ta không trả lời, nhưng có lẽ sư phụ đã nhìn ra điều gì, nên bảo ta chuyển lời rằng ông quen Chủng phu tử, năm đó còn cùng vị phu tử ấy đối phó kiếm tiên họ Du.
 
 Trần Bình An gật đầu:
 
-- Sư phụ Diêu cô nương quả thật là người quen cũ của ta. Nếu trong phủ không có điều gì kiêng kỵ, ta xin làm cao một chút, phiền ông ấy đến Diêu phủ một chuyến ôn chuyện.
+- Sư phụ Diêu cô nương quả thật là người quen cũ của ta. Nếu trong phủ không có điều gì kiêng kỵ, ta xin làm cao một chút, phiền tiền bối đến Diêu phủ một chuyến ôn chuyện.
 
 - Vậy ta đi gọi sư phụ tới.
 

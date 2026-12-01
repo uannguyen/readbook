@@ -2,7 +2,7 @@
 
 Lúc Trần Bình An còn ngồi ngủ gật trong tổ sư đường, mọi người ngoài cửa đã im lặng chờ sơn chủ hiện thân.
 
-Với người tu đạo, nghỉ ngơi ngủ say là chuyện quan trọng hàng đầu. Đời người chẳng qua chỉ có hai việc tỉnh và ngủ, một đời, lúc đến tỉnh lại, lúc đi ngủ say.
+Với tu sĩ, nghỉ ngơi ngủ say là chuyện quan trọng hàng đầu. Đời người chẳng qua chỉ có hai việc tỉnh và ngủ, một đời, lúc đến tỉnh lại, lúc đi ngủ say.
 
 Thôi Đông Sơn lồng hai tay trong tay áo, liếc hai mái đầu đã bạc của Khương Thượng Chân, mỉm cười:
 
@@ -88,7 +88,7 @@ Bùi Tiền ngơ ngác:
 
 - Hả?
 
-Thôi Đông Sơn thở dài tiếc nuối. Đáng tiếc Giả lão thần tiên ngõ Kỵ Long không có đây. Nếu lão mở đầu tốt, gió sẽ thổi nối nhau, chẳng ngăn nổi nữa.
+Thôi Đông Sơn thở dài tiếc nuối. Đáng tiếc Cổ lão thần tiên ngõ Kỵ Long không có đây. Nếu lão mở đầu tốt, gió sẽ thổi nối nhau, chẳng ngăn nổi nữa.
 
 Trần Bình An bước nhanh tới:
 
@@ -424,7 +424,7 @@ Lưu Cảnh Long day mi tâm.
 
 Tới tòa thứ tư, Mễ Dụ cảm thấy khó khăn lắm mới giữ được nửa mạng trong tổ sư đường Tễ Sắc phong, nửa còn lại dường như lại treo lơ lửng.
 
-Thôi Ngôi từng xuất kiếm sắc bén trong chiến sự Bảo Bình Châu, tâm trạng lại nặng hơn hắn. Trước khi qua cửa còn hít sâu.
+Thôi Ngôi từng xuất kiếm sắc bén trong chiến sự Bảo Bình Châu, tâm tình lại nặng hơn hắn. Trước khi qua cửa còn hít sâu.
 
 Hai đích truyền của nữ kiếm tiên Ly Thải là Trần Lý, Cao Ấu Thanh; hai ái đồ của Tạ Tùng Hoa là Cử Hình, Triêu Mộ.
 
@@ -904,7 +904,7 @@ Trần Bình An rất sợ nữ kiếm tiên Ngai Ngai Châu này, vội cáo t�
 
 Sau đó cuối cùng chẳng tính là đáp lễ, hắn mang Phái Tương, Phiếu Phiếu đi gặp nhất mạch ngõ Kỵ Long.
 
-Giả Thịnh Long Môn cảnh lúc này như mở thiên nhãn, “nhìn” sơn chủ, vuốt râu thổn thức:
+Cổ Thịnh Long Môn cảnh lúc này như mở thiên nhãn, “nhìn” sơn chủ, vuốt râu thổn thức:
 
 - Khí tượng sơn chủ, thế nặng mà khí nhẹ, khí nhẹ thì thanh quý. Chẳng nói cảnh giới cao vút mây, riêng đạo làm người xử thế, sơn chủ như người hợp thiên địa, có thể gọi xuất thần nhập hóa.
 
@@ -1050,7 +1050,7 @@ Hắn cười:
 
 Trần Bình An ho:
 
-- Ta thăm chị dâu.
+- Ta thăm tẩu tử.
 
 Lưu Tiện Dương sững ra, lực tay chợt lỏng, để hắn nói thêm mấy câu.
 
