@@ -254,7 +254,7 @@ Bùi Tiền mở to mắt. Văn sĩ áo xanh mỉm cười lắc đầu, ra hi�
 
 Bên ngoài từ miếu của sơn quân Nam Nhạc, Tống Tập Tân ngồi một mình trong thư phòng tạm, tay xoa mi tâm. Vị phiên vương quyền cao của Đại Ly bỗng đứng bật dậy, chắp tay với tiên sinh.
 
-Trong từ miếu Tề Độ ngoài bồi đô Đại Ly, Lâm Thủ Nhất vừa định cất quyển hạ của “Vân Thượng Lang Lang Thư” [?]. Văn sĩ áo xanh mỉm cười ngồi xuống, bảo hắn mang giấy bút tới để mình viết lời chú giải.
+Trong từ miếu Đại Độc ngoài bồi đô Đại Ly, Lâm Thủ Nhất vừa định cất quyển hạ của “Vân Thượng Lang Lang Thư” [?]. Văn sĩ áo xanh mỉm cười ngồi xuống, bảo hắn mang giấy bút tới để mình viết lời chú giải.
 
 Ở một thủy phủ Đại Độc gần đó, Vương Chu, vị chân long duy nhất còn lại ở nhân gian, bướng bỉnh ngẩng cao đầu nhìn khách không mời.
 

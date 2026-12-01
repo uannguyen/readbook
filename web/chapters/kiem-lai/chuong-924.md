@@ -28,7 +28,7 @@ Lục Chi đột nhiên quay đầu, Tề Đình Tể khẽ nhíu mày, mới v�
 
 Dị tượng bực này, không phải đại tu sĩ cảnh giới thứ mười bốn không làm được. Nhìn phương hướng đại khái, hình như là cố ý nhằm vào bên Quy Khư hành tung?
 
-Lục Chi nhanh chóng không để ý, lười suy nghĩ nhiều. Trong đoàn người có Tề Đình Tế đa mưu túc trí, lại có ẩn quan trẻ tuổi làm việc kín kẽ, đến lượt nàng phí đầu óc?
+Lục Chi nhanh chóng không để ý, lười suy nghĩ nhiều. Trong đoàn người có Tề Đình Tể đa mưu túc trí, lại có ẩn quan trẻ tuổi làm việc kín kẽ, đến lượt nàng phí đầu óc?
 
 Bàn rượu nơi khác của quán rượu, có tu sĩ Yêu tộc ánh mắt sáng lên, n*ng m*ng, tầm mắt dời xuống, nhìn phía phong cảnh mông mông cô gái kia trở xuống, hung hăng làm mấy lần, "Con đàn bà này bộ dáng khó coi, trái lại có đôi chân dài! Sau khi che mặt..."
 
@@ -280,7 +280,7 @@ Sau khi Lục Trầm và Hào Tố rời đi, trên cành cây đại thụ bên
 
 Tu sĩ Yêu tộc trong núi Tha Nguyệt như lâm đại địch, đều không ngoại lệ, đều nhìn không chớp mắt về phía một chỗ chân núi, mây mù cuồn cuộn, che khuất bầu trời.
 
-Có một người dẫn đầu từ trong dòng sông thời gian đi ra, sau đó là Trữ Diêu, Lục Chi. Cuối cùng là Tề Đình Tế, Hình Quan Hào Tố.
+Có một người dẫn đầu từ trong dòng sông thời gian đi ra, sau đó là Trữ Diêu, Lục Chi. Cuối cùng là Tề Đình Tể, Hình Quan Hào Tố.
 
 Vạn năm trước, Kiếm Khí Trường Thành từng có ba vị hình đồ kiếm tu, Trần Thanh Đô lĩnh hàm ở giữa, dẫn Long Quân, quan chiếu cùng chém xuống Nguyệt Sơn.
 

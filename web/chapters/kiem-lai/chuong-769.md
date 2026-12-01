@@ -294,7 +294,7 @@ Quách Trúc Tửu nghiêng đầu, nhíu mày. Sao lời của Trịnh chưởn
 
 La Chân Ý hơi ngạc nhiên, cúi đầu uống một ngụm rồi vẫn chẳng lên tiếng.
 
-Trịnh Đại Phong ho khan: “Để ta kể cho các ngươi chuyện ngõ Nê Bình. Chỗ ấy đúng là đất lành phong thủy. Ngoài sơn chủ núi Lạc Phách chúng ta, còn có một hỗn thế ma vương tên Cố Sán và một vị kiếm tiên tên Tào Hi. Nhà tổ của cả ba đều nằm trong một con ngõ bé tí.”
+Trịnh Đại Phong ho khan: “Để ta kể cho các ngươi chuyện ngõ Nê Bình. Chỗ ấy đúng là đất lành phong thủy. Ngoài sơn chủ núi Lạc Phách chúng ta, còn có một hỗn thế ma vương tên Cố Xán và một vị kiếm tiên tên Tào Hi. Nhà tổ của cả ba đều nằm trong một con ngõ bé tí.”
 
 Nói tới đó, Trịnh Đại Phong hơi ngượng. Chuyện này đem kể với người ở Hạo Nhiên Thiên Hạ có khi còn dọa được họ. Đem khoe trước mặt kiếm tu Kiếm Khí Trường Thành thì chẳng có gì ghê gớm.
 

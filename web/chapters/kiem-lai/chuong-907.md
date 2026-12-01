@@ -148,7 +148,7 @@ Hôm nay bọn họ đến bên này, tự nhiên so với quần chúng bình t
 
 Về phần hành động lần này có phạm kỵ hay không, những người này thật ra đều rất không sao cả, triều đình Đại Ly Tống thị vẫn có chút độ lượng, mà chống đỡ phần khí độ này, xét đến cùng, tự nhiên vẫn là quốc lực. Năm đó thiết kỵ Đại Ly một đường từ bắc đi hướng nam, thế như chẻ tre, vó ngựa vang vọng ven Nam Hải, các quốc gia núi sông đều thành cố hương, làm người ta sợ hãi, cảm giác sâu sắc sợ hãi, cuối cùng vương triều Đại Ly lại bảo vệ một châu núi sông không đến mức lục đục phá vỡ, lại giành được một phần kính trọng.
 
-Đồng dạng là Chu Hải Kính của võ phu Sơn Điên cảnh, tạm thời không có loại quan thân này, lúc trước nàng từng nói giỡn cùng Thanh Trúc Kiếm Tiên, để Tô Lang hỗ trợ tiến cử một hai ở hai bộ Lễ Hình bên kia, giật dây bắc cầu, nói vài câu tốt với hai vị trọng thần trung khu Đổng Hồ, Triệu Diêu Đại Ly kia.
+Đồng dạng là Chu Hải Kính của võ phu Sơn Điên cảnh, tạm thời không có loại quan thân này, lúc trước nàng từng nói giỡn cùng Thanh Trúc Kiếm Tiên, để Tô Lang hỗ trợ tiến cử một hai ở hai bộ Lễ Hình bên kia, giật dây bắc cầu, nói vài câu tốt với hai vị trọng thần trung khu Đổng Hồ, Triệu Dao Đại Ly kia.
 
 Nhưng Tô Lang trong lòng biết rõ ràng, đây chỉ là phong cách ngôn ngữ nhất quán của Chu Hải Kính, không thể coi là thật, sau trận vấn quyền này, Chu Hải Kính chỉ thua một bậc, như vậy một thân phận cung phụng hạng nhất, khẳng định là vật trong bàn tay của nàng, nói không chừng không đợi Chu Hải Kính trở lại nơi kinh thành sụp đổ, Binh bộ Võ Tuyển ti hoặc là Lễ bộ Từ Tế Thanh Lại ti, sẽ có quan viên chủ động tìm được Chu Hải Kính.
 
@@ -500,7 +500,7 @@ Trần Bình An quay đầu nói: "Vậy trước tiên không vội từ quan, 
 
 Tào Tình Lãng nghe ra ngụ ý của lời nói, nhẹ giọng hỏi: "Tiên sinh là giống với tiểu sư huynh, cũng hy vọng ta giữ lại quan thân Đại Ly?"
 
-Trần Bình An hai tay áo che lại, cười ha ha nói: "Nói nhảm, Văn Thánh nhất mạch chúng ta, tuy nói hôm nay Triệu Diêu là quan thân cao nhất trong triều đình, làm Hình bộ thị lang, nhưng hắn không phải xuất thân thanh lưu, lộ số bất chính, thuộc về triều đình không câu nệ một bậc chọn lựa nhân tài, ngươi thì khác, ngươi là ba người xuất thân nhất danh chính ngôn thuận nhất, ngươi nếu từ quan, về sau tiên sinh sẽ mất đi một nửa công lực thổi phồng với người ta."
+Trần Bình An hai tay áo che lại, cười ha ha nói: "Nói nhảm, Văn Thánh nhất mạch chúng ta, tuy nói hôm nay Triệu Dao là quan thân cao nhất trong triều đình, làm Hình bộ thị lang, nhưng hắn không phải xuất thân thanh lưu, lộ số bất chính, thuộc về triều đình không câu nệ một bậc chọn lựa nhân tài, ngươi thì khác, ngươi là ba người xuất thân nhất danh chính ngôn thuận nhất, ngươi nếu từ quan, về sau tiên sinh sẽ mất đi một nửa công lực thổi phồng với người ta."
 
 Tào Tình Lãng không nói gì để chống đỡ.
 

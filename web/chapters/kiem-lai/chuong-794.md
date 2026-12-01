@@ -4,7 +4,7 @@ Bùi Tiền lên núi, trong tay cầm một thanh đao rọc giấy màu vàng 
 
 Tuy chỉ là một món đồ dùng trên bàn sách, thanh đao này được làm từ tổ trúc của Thanh Thần sơn thuộc Trúc Hải động thiên. Nếu dùng để đối địch, nó cũng là một pháp bảo có thể khắc chế yêu ma quỷ mị.
 
-Sầm Uyên Ky vừa đi cọc xuống núi. Bùi Tiền dừng bước, nghiêng người nhường đường cho nàng, đồng thời cất đao trúc vào tay áo.
+Sầm Uyên Cơ vừa đi cọc xuống núi. Bùi Tiền dừng bước, nghiêng người nhường đường cho nàng, đồng thời cất đao trúc vào tay áo.
 
 Trên bậc thang gần đỉnh núi, Chu Liễm và Mễ Dụ đang ngồi uống rượu. Chu Liễm nhìn cảnh ấy, cảm khái nói:
 
@@ -16,7 +16,7 @@ Sau khi lên núi, những chuyện Mễ Dụ biết về Bùi Tiền đều ngh
 
 Một câu vô tâm của hạt gạo nhỏ suýt khiến kiếm tiên từng tiêu dao ở quê nhà, say nằm giữa mây tía hết trăm năm này đến trăm năm khác, bật khóc ngay tại chỗ.
 
-Sầm Uyên Ky đi cọc đến cổng núi, lau mồ hôi trên trán, ngồi nghỉ bên cạnh Tào Tình Lãng, nhẹ giọng hỏi:
+Sầm Uyên Cơ đi cọc đến cổng núi, lau mồ hôi trên trán, ngồi nghỉ bên cạnh Tào Tình Lãng, nhẹ giọng hỏi:
 
 - Bùi Tiền thay đổi lớn như vậy sao?
 
@@ -528,7 +528,7 @@ Thôi Đông Sơn phất tay áo, thi triển thần thông càn khôn trong tay
 
 Ban đầu phụ nhân mập mạp hơi ngượng, cho rằng một số hạt không đáng đem tặng, muốn chọn những hạt tốt nhất. Kết quả nàng bị Thôi Đông Sơn mắng cho té tát, chẳng những phải đưa hết châu, còn bị hắn đòi thêm một món chí bảo thủy pháp.[?]
 
-Ngoài ra, bãi Hài Cốt, Phi Ma tông, phố Xuân Lộ, phủ Thải Tước, Vân Thượng thành, lão chân nhân Hoàn Vân, Phù Bình Kiếm hồ, Lưu Cảnh Long của Thái Huy Kiếm tông, Tế Độc Linh Nguyên công Thẩm Lâm, Long Đình hầu Lý Nguyên đều gửi lễ xem lễ cho núi Lạc Phách. Các mạch của Hỏa Long chân nhân ở Địa Phế sơn, gồm Bạch Vân, Đào Sơn, Chỉ Huyền phong và Thái Hà, cũng có lễ vật.[?]
+Ngoài ra, bãi Hài Cốt, Phi Ma tông, phố Xuân Lộ, phủ Thải Tước, Vân Thượng thành, lão chân nhân Hoàn Vân, Phù Bình Kiếm hồ, Lưu Cảnh Long của Thái Huy Kiếm tông, Đại Độc Linh Nguyên công Thẩm Lâm, Long Đình hầu Lý Nguyên đều gửi lễ xem lễ cho núi Lạc Phách. Các mạch của Hỏa Long chân nhân ở Địa Phế sơn, gồm Bạch Vân, Đào Sơn, Chỉ Huyền phong và Thái Hà, cũng có lễ vật.[?]
 
 Phù Bình Kiếm hồ có mười tám hồ lớn nhỏ, Trử Thải lấy ra một hồ tên “Vân Vụ Kiếm Hào”. Tuy không rộng, hồ tràn đầy kiếm khí, là một trong hai nơi tôi kiếm của kiếm tu Địa tiên trong môn.
 

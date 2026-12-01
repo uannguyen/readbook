@@ -212,7 +212,7 @@ Hạ tông tên là "Mang Sơn", trúc mọc đầy núi, ngụ ý đương nhi�
 
 Tông chủ Trúc Hoàng, đương nhiên cũng có hai cái tư tâm, một là hy vọng mượn điều này nói cho toàn bộ đệ tử hai tông dưới núi đời sau, tòa hạ tông này, là một tay hắn sáng lập lên, tiếp đó chính là "Trúc hoàng" tức "Khí", đồng thời trúc xanh đầy "sơn", là có thể tụ lại kiếm đạo khí vận như nước lưu chuyển của địa giới Chu Huỳnh, Trúc hoàng hiển nhiên là muốn bằng vào kiếm đạo khí vận của cả tòa hạ tông, ở tương lai giúp mình phá vỡ bình cảnh Ngọc Phác Cảnh, tễ thân tiên nhân, nhảy lên trở thành vị kiếm tu tiên nhân cảnh thứ hai sau Ngụy đại kiếm tiên của kế Phong miếu.
 
-Giống như Tề Đình Tế xây dựng ở Nam Bà Sa Châu Long Tượng Kiếm Tông, còn có Nguyễn sư phó Long Tuyền Kiếm Tông, cùng với Bắc Câu Lô Châu bên kia, Thái Huy Kiếm Tông, Phù Bình Kiếm Hồ... Những kiếm đạo tông môn này, phần lớn mang chữ kiếm tiền tố, cũng không phải là đơn giản thể hiện thân phận, trình độ rất lớn liên quan đến chuyện khí vận. Cùng loại với Yêu tộc lấy tên thật, Sơn Thủy Thần Linh đạt được triều đình phong chính, đều theo đuổi một cái "danh chính".
+Giống như Tề Đình Tể xây dựng ở Nam Bà Sa Châu Long Tượng Kiếm Tông, còn có Nguyễn sư phó Long Tuyền Kiếm Tông, cùng với Bắc Câu Lô Châu bên kia, Thái Huy Kiếm Tông, Phù Bình Kiếm Hồ... Những kiếm đạo tông môn này, phần lớn mang chữ kiếm tiền tố, cũng không phải là đơn giản thể hiện thân phận, trình độ rất lớn liên quan đến chuyện khí vận. Cùng loại với Yêu tộc lấy tên thật, Sơn Thủy Thần Linh đạt được triều đình phong chính, đều theo đuổi một cái "danh chính".
 
 Về chuyện hạ tông đặt tên Lạc Phách Sơn, sở dĩ thủy chung treo mà chưa quyết, là vì Thôi Đông Sơn, là hy vọng bên trong tên của hạ tông có chữ kiếm.
 
@@ -412,7 +412,7 @@ Nhìn cánh cửa đang mở rộng, lão nhân cảm khái không thôi, năm �
 
 Trần Bình An nhịn cười, đi thẳng vào vấn đề nói: "Hồng lão tiên sinh, thực không muốn đi hỗ trợ bên ta?"
 
-Cửa ra Ngưu Giác sơn, việc làm ăn của Bao Phục trai, sạp càng ngày càng lớn, vẫn luôn thiếu một nhân vật quản sự chân chính. Đại chưởng quầy, Thạch Nhu cùng Cổ Thịnh hai gian cửa hàng ngõ Kỵ Long, đều không quá thích hợp.
+Cửa ra Ngưu Giác sơn, việc làm ăn của Bao Phục trai, sạp càng ngày càng lớn, vẫn luôn thiếu một nhân vật quản sự chân chính. Đại chưởng quầy, Thạch Nhu cùng Giả Thịnh hai gian cửa hàng ngõ Kỵ Long, đều không quá thích hợp.
 
 Thạch Nhu càng thích cuộc sống an ổn hơn. Về phần Cổ lão thần tiên, thật ra càng thích hợp làm một người đứng thứ hai.
 

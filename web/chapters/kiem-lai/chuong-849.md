@@ -468,7 +468,7 @@ Nhưng mặc kệ nói như thế nào, Tề Đình Tể nguyện ý bướng b�
 
 Trần Bình An đột nhiên nói một câu: "Hôm nay nhóm viễn du kiếm tiên thân ở Man Hoang thiên hạ, Lạc Phách Sơn sẽ không cướp người với Long Tượng Kiếm Tông, hơn nữa đây là kính ý tiền bối nên có, vãn bối cũng không tranh được cái gì."
 
-Những kiếm tiên đi xa từng chủ động buông tha việc ẩn nấp thân phận, tuy được lão đại kiếm tiên bí mật bày mưu đặt kế, chưa từng dấn thân vào chiến trường, hôm nay cũng chưa chắc mỗi người đều nguyện ý đi tới tòa Hạo Nhiên Thiên Hạ nhìn không vừa mắt này, nói không chừng đại chiến kết thúc, rất nhiều kiếm tiên đã trở về Man Hoang thiên hạ, nhưng mà khẳng định sẽ có một bộ phận nhỏ kiếm tiên, không ngại ở Long Tượng kiếm tông hoặc là Lạc Phách sơn làm khách khanh ký danh, Trần Bình An suy đoán Tề Đình Tế đã âm thầm liên hệ bọn họ, chỉ là đang chờ cơ hội thích hợp nào đó, lại đến tra ra manh mối.
+Những kiếm tiên đi xa từng chủ động buông tha việc ẩn nấp thân phận, tuy được lão đại kiếm tiên bí mật bày mưu đặt kế, chưa từng dấn thân vào chiến trường, hôm nay cũng chưa chắc mỗi người đều nguyện ý đi tới tòa Hạo Nhiên Thiên Hạ nhìn không vừa mắt này, nói không chừng đại chiến kết thúc, rất nhiều kiếm tiên đã trở về Man Hoang thiên hạ, nhưng mà khẳng định sẽ có một bộ phận nhỏ kiếm tiên, không ngại ở Long Tượng kiếm tông hoặc là Lạc Phách sơn làm khách khanh ký danh, Trần Bình An suy đoán Tề Đình Tể đã âm thầm liên hệ bọn họ, chỉ là đang chờ cơ hội thích hợp nào đó, lại đến tra ra manh mối.
 
 Cho nên lời nói của Trần Bình An, vừa là một câu hay, cũng là lời thật lòng.
 
@@ -478,7 +478,7 @@ Tề Đình Tể hiểu ý cười nói: "Nếu có người nguyện ý đi t�
 
 Cái này gọi là có qua có lại.
 
-Đúng như Trần Bình An dự liệu, Tề Đình Tế quả thật đã sớm lặng lẽ liên hệ với nhóm kiếm tiên kia, trong đó ba người, quả thật nguyện ý đảm nhiệm khách khanh kiếm tông. Còn có hai người trong đó, lại hứng thú với Lạc Phách Sơn lớn hơn nữa, chỉ là vẫn không thể nghe được tin tức ẩn quan trẻ tuổi về quê xác thực, cho nên mới chưa khởi hành lên đường.
+Đúng như Trần Bình An dự liệu, Tề Đình Tể quả thật đã sớm lặng lẽ liên hệ với nhóm kiếm tiên kia, trong đó ba người, quả thật nguyện ý đảm nhiệm khách khanh kiếm tông. Còn có hai người trong đó, lại hứng thú với Lạc Phách Sơn lớn hơn nữa, chỉ là vẫn không thể nghe được tin tức ẩn quan trẻ tuổi về quê xác thực, cho nên mới chưa khởi hành lên đường.
 
 Hôm nay sau khi cùng tuổi trẻ Ẩn Quan thổ lộ tâm tình, Tề Đình Tể trở lại Nam Bà Sa Châu, sẽ bí mật phi kiếm truyền tin cho hai vị kiếm tiên kia.
 
@@ -492,7 +492,7 @@ Giống như Tề Đình Tể và Lục Chi chính miệng nói, khí lượng c
 
 Thật ra Trần Bình An thuyết phục Xuân Phiên Trai Thiệu Vân Nham đảm nhiệm khách khanh của Long Tượng Kiếm Tông, cũng đã biểu hiện ra một phần xu thế kết minh rất có thiện ý.
 
-Thiệu Vân Nham đảm nhiệm khách khanh nhà mình, ý nghĩa sâu xa, không phải bởi vì Long Tượng Kiếm Tông cần gấp một vị khách khanh kiếm tu Ngọc Phác Cảnh, mà là Thiệu Vân Nham kinh doanh ở Xuân Phiên Trai Đảo Huyền sơn kia nhiều năm, nghênh đón đưa đi tiễn đưa, hơn nữa còn mua bán nhiều hồ lô dưỡng kiếm, tương đương không tầm thường với tình hương hỏa của tông môn Hạo Nhiên Sơn. Thật ra lúc trước Thiệu Vân Nham đi Lạc Phách Sơn, Tề Đình Tế đã chuẩn bị sẵn tâm lý cho vị kiếm tiên này một đi không trở lại, chỉ có Dục Nhan phu nhân trở về tông môn, chưa từng nghĩ Trần Bình An cho hắn một niềm vui bất ngờ không nhỏ, Thiệu Vân Nham ở trong bí mật, thậm chí đáp ứng thần tài tạm đảm nhiệm quang âm trăm năm của tông môn, đợi đến khi Tề Đình Tế tìm được người thích hợp, Thiệu Vân Nhan mới từ chức chức chức vụ này.
+Thiệu Vân Nham đảm nhiệm khách khanh nhà mình, ý nghĩa sâu xa, không phải bởi vì Long Tượng Kiếm Tông cần gấp một vị khách khanh kiếm tu Ngọc Phác Cảnh, mà là Thiệu Vân Nham kinh doanh ở Xuân Phiên Trai Đảo Huyền sơn kia nhiều năm, nghênh đón đưa đi tiễn đưa, hơn nữa còn mua bán nhiều hồ lô dưỡng kiếm, tương đương không tầm thường với tình hương hỏa của tông môn Hạo Nhiên Sơn. Thật ra lúc trước Thiệu Vân Nham đi Lạc Phách Sơn, Tề Đình Tể đã chuẩn bị sẵn tâm lý cho vị kiếm tiên này một đi không trở lại, chỉ có Dục Nhan phu nhân trở về tông môn, chưa từng nghĩ Trần Bình An cho hắn một niềm vui bất ngờ không nhỏ, Thiệu Vân Nham ở trong bí mật, thậm chí đáp ứng thần tài tạm đảm nhiệm quang âm trăm năm của tông môn, đợi đến khi Tề Đình Tể tìm được người thích hợp, Thiệu Vân Nhan mới từ chức chức chức vụ này.
 
 Trần Bình An hỏi: "Hạ tông Lạc Phách Sơn chọn địa chỉ Đồng Diệp Châu, tiền bối là chuẩn bị chọn địa chỉ Trung Thổ Thần Châu, hay là Ngai Ngai châu?"
 
@@ -528,7 +528,7 @@ Trong nháy mắt.
 
 Năm vị kiếm tu Kiếm Khí Trường Thành, lại trở thành nơi tầm mắt tụ tập, còn có Thiết Thụ sơn Quách Ngẫu Đinh, cũng rước lấy không ít ánh mắt nghiền ngẫm.
 
-Cuối cùng bên Kiếm Khí Trường Thành, là Tề Đình Tế một người lên tiếng, không nói lời nào hùng hồn, chỉ nói Long Tượng Kiếm Tông vị trí gần biển, cho nên ngay cả Tề Đình Tế hắn ở bên trong, từ thủ tịch cung phụng Lục tiên sinh, đến khách khanh kiếm tiên Thiệu Vân Nham, lại đến mười tám vị kiếm tu đích truyền mới thu hoạch mấy năm của Kiếm Tông, đều nguyện ý ra biển giảo sát Yêu tộc ẩn nấp.
+Cuối cùng bên Kiếm Khí Trường Thành, là Tề Đình Tể một người lên tiếng, không nói lời nào hùng hồn, chỉ nói Long Tượng Kiếm Tông vị trí gần biển, cho nên ngay cả Tề Đình Tể hắn ở bên trong, từ thủ tịch cung phụng Lục tiên sinh, đến khách khanh kiếm tiên Thiệu Vân Nham, lại đến mười tám vị kiếm tu đích truyền mới thu hoạch mấy năm của Kiếm Tông, đều nguyện ý ra biển giảo sát Yêu tộc ẩn nấp.
 
 Một phen ngôn ngữ, Tề Đình Tể nói không nóng không lạnh, nhưng y nguyên cho người ta một loại cảm giác kiếm khí lăng lệ, đằng đằng sát khí.
 
@@ -536,7 +536,7 @@ Tề Đình Tể kiếm thuật trác tuyệt, không giết được một vị
 
 Ẩn Quan trẻ tuổi vẫn không nói một lời.
 
-Gia chủ tân nhiệm của Thuần Nho Trần thị, Trần Thuần Hóa, tán thành Tề Đình Tế.
+Gia chủ tân nhiệm của Thuần Nho Trần thị, Trần Thuần Hóa, tán thành Tề Đình Tể.
 
 Trong số các Tông sư võ phu, Trương Điều Hà, Vương phó Kỳ Dư, Ngô Dận đều nguyện ý nghe theo sự điều khiển của văn miếu, ra biển giết yêu.
 
@@ -690,7 +690,7 @@ Trần Bình An biết chỗ lợi hại của lời Nguyên Tịnh.
 
 Thành công, khẳng định vẫn là bố cục cụ thể của văn miếu, Nguyên Tịnh có công dựng ngôn.
 
-Cho dù việc này không thành, tỉ như Tề Đình Tế, Tứ Thủy Hố Phu Nhân, hoa chủ Bách Hoa phúc địa, những tu sĩ đỉnh núi này, ít nhất đều niệm một phần tình hương khói của Tứ Nguyên.
+Cho dù việc này không thành, tỉ như Tề Đình Tể, Tứ Thủy Hố Phu Nhân, hoa chủ Bách Hoa phúc địa, những tu sĩ đỉnh núi này, ít nhất đều niệm một phần tình hương khói của Tứ Nguyên.
 
 Nếu nói chủ nhân của các tông môn khác, thật sự sẽ sinh ác cảm với Nguyên Tịnh? Có thể sẽ có mấy người, nhưng mà càng nhiều đại tu sĩ, đều sẽ từ giờ khắc này bắt đầu xem Nguyên Tịnh kia là sơn trưởng thư viện, mà không chỉ là đệ tử đích truyền của Á Thánh nhất mạch mà thôi.
 

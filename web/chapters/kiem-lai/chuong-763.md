@@ -10,7 +10,7 @@ Có điều viết cũng vô ích. Tên khốn Thôi Sàm nào có nhớ tình c
 
 Thôi Sàm đợi được, Mao Tiểu Đông thì sốt ruột đến sắp cháy cổ.
 
-Đồng Diệp châu đã loạn cả lên. Lễ Ký học cung ngày nào cũng có công báo truyền đọc. Ở ven biển Phù Diêu châu, hai bên đánh với nhau còn có thắng có thua. Các tu sĩ thượng ngũ cảnh của Phù Diêu châu cố chọn chiến trường ngoài biển, kẻo lúc thi triển thuật pháp chém giết đại yêu, lỡ tay vạ lây binh mã các vương triều đang tập kết trên bờ. Bọn họ có được gan ấy cũng nhờ cuộc tập kích do Tề Đình Tế, Chu Thần Chi và một tu sĩ Phi Thăng cảnh của Phù Diêu châu cùng ra tay.
+Đồng Diệp châu đã loạn cả lên. Lễ Ký học cung ngày nào cũng có công báo truyền đọc. Ở ven biển Phù Diêu châu, hai bên đánh với nhau còn có thắng có thua. Các tu sĩ thượng ngũ cảnh của Phù Diêu châu cố chọn chiến trường ngoài biển, kẻo lúc thi triển thuật pháp chém giết đại yêu, lỡ tay vạ lây binh mã các vương triều đang tập kết trên bờ. Bọn họ có được gan ấy cũng nhờ cuộc tập kích do Tề Đình Tể, Chu Thần Chi và một tu sĩ Phi Thăng cảnh của Phù Diêu châu cùng ra tay.
 
 Đồng Diệp châu ngay từ đầu đã giữ thế thủ, vậy mà tình hình mỗi lúc một tệ. Từ tiên gia trên núi đến vương triều dưới núi, khắp nơi đều tan vỡ. Bây giờ chỉ còn ba thư viện lớn và các tông môn đau khổ chống đỡ. Ngọc Khuê tông giữ được trận tuyến. Đồng Diệp tông và Phù Kê tông đều đã có dấu hiệu rối loạn. Phù Kê tông ở sát biển, đất đai giữ được ngày một ít.
 
@@ -252,7 +252,7 @@ Tiểu gia hỏa không có việc gì làm, lại đứng lên chạy tới ố
 
 Ngoài lầu trúc, hôm nay có ba người từ ngõ Kỵ Long trở về núi. Đạo hữu Trường Mệnh đến thăm Vi Văn Long ở phòng thu chi, còn Trương Gia Trinh và Tưởng Khứ cùng tới lầu trúc. Hai người đã dọn khỏi đài Bái Kiếm. Bây giờ chỉ còn kiếm tu Thôi Ngôi tu hành ở đó.
 
-Ngõ Kỵ Long bây giờ náo nhiệt hơn nhiều. Ngoài cửa hàng Thảo Đầu do ba thầy trò Cổ Thịnh trông nom, chưởng quỹ Thạch Nhu của cửa hàng Áp Tuế sát vách cũng có thêm hai viên đại tướng là Trương Gia Trinh và Tưởng Khứ. Lại có một nữ tử tên Trường Mệnh thường đến cả hai cửa hàng giúp việc.
+Ngõ Kỵ Long bây giờ náo nhiệt hơn nhiều. Ngoài cửa hàng Thảo Đầu do ba thầy trò Giả Thịnh trông nom, chưởng quỹ Thạch Nhu của cửa hàng Áp Tuế sát vách cũng có thêm hai viên đại tướng là Trương Gia Trinh và Tưởng Khứ. Lại có một nữ tử tên Trường Mệnh thường đến cả hai cửa hàng giúp việc.
 
 Chẳng rõ vì sao, Trương Gia Trinh và Tưởng Khứ đều kính sợ nữ tử hay cười ấy. Chẳng biết nàng lấy tiền từ đâu, một hơi mua hai căn nhà trên bậc thềm ngõ Kỵ Long.
 
@@ -394,7 +394,7 @@ Tề Cảnh Long mỉm cười, nhắm mắt lại, tiếp tục ôn dưỡng ki
 
 Mấy ngày sau, đỉnh Phiên Nhiên có khách. Tề Cảnh Long từng nghe danh nhưng chưa gặp mặt. Đó là Liễu Chất Thanh, kiếm tu Kim Ô cung vừa bước vào Nguyên Anh cảnh.
 
-Thì ra Liễu Chất Thanh không tới thẳng Thái Huy kiếm tông. Hắn đi dọc Tế Độc trước, qua hoặc ghé thăm Thủy Long tông, Phù Bình kiếm hồ và nội tông của Sùng Huyền thự ở vương triều Đại Nguyên. Sau đó hắn mới tới đỉnh Phiên Nhiên.
+Thì ra Liễu Chất Thanh không tới thẳng Thái Huy kiếm tông. Hắn đi dọc Đại Độc trước, qua hoặc ghé thăm Thủy Long tông, Phù Bình kiếm hồ và nội tông của Sùng Huyền thự ở vương triều Đại Nguyên. Sau đó hắn mới tới đỉnh Phiên Nhiên.
 
 Bạch Thủ ngự kiếm xuống chân núi. Nghe người tới là bằng hữu của Trần Bình An, hắn liền chờ xem kịch hay.
 
@@ -656,7 +656,7 @@ Chẳng hiểu quỷ xui ma khiến thế nào mà lão khốn Thôi Sàm lại 
 
 Còn Đồng Diệp châu, tự mình làm thì tự chịu sống chết. Thôi Đông Sơn từng nói từ lâu rồi, chiếm được món hời thì cứ lén mà vui, đừng la lối om sòm. Sớm muộn gì cũng phải trả.
 
-Bây giờ Tống Tập Tân đã từ phiên dinh ở Lão Long thành tới đất cũ vương triều Chu Huỳnh, trên danh nghĩa toàn quyền lo việc xây bồi đô. Kỳ thực phiên vương “Tống Mục” chỉ lộ mặt khi khởi công, bây giờ lại tới vào lúc hoàn tất. Người thật sự làm việc là cự tử Mặc gia và Liễu Thanh Phong, người từ chức đốc tạo quan Tề Độ được thăng làm Hữu thị lang bộ Công Đại Ly.
+Bây giờ Tống Tập Tân đã từ phiên dinh ở Lão Long thành tới đất cũ vương triều Chu Huỳnh, trên danh nghĩa toàn quyền lo việc xây bồi đô. Kỳ thực phiên vương “Tống Mục” chỉ lộ mặt khi khởi công, bây giờ lại tới vào lúc hoàn tất. Người thật sự làm việc là cự tử Mặc gia và Liễu Thanh Phong, người từ chức đốc tạo quan Đại Độc được thăng làm Hữu thị lang bộ Công Đại Ly.
 
 Thôi Sàm nói: “Cao Thừa sắp xuống phía nam, đến Bảo Bình châu.”
 
@@ -664,7 +664,7 @@ Cao Thừa chẳng có lựa chọn nào. Một mình Phi Ma tông có lẽ ch�
 
 Thôi Đông Sơn nói: “Lão hòa thượng cũng vậy.”
 
-Trĩ Khuê đã bắt đầu đi sông dọc theo Tề Độ. Chuyện ấy tuyệt đối không xảy ra bất trắc. Một khi đi sông thành công, nàng sẽ lập tức từ Ngọc Phác cảnh bước vào Tiên Nhân cảnh. Dù sao nàng cũng là chân long mang khí vận, ít nhất có thể tính như hơn nửa vị Phi Thăng cảnh. Để nàng trấn giữ đoạn giữa Đại Độc Bảo Bình châu thì dư sức.
+Trĩ Khuê đã bắt đầu đi sông dọc theo Đại Độc. Chuyện ấy tuyệt đối không xảy ra bất trắc. Một khi đi sông thành công, nàng sẽ lập tức từ Ngọc Phác cảnh bước vào Tiên Nhân cảnh. Dù sao nàng cũng là chân long mang khí vận, ít nhất có thể tính như hơn nửa vị Phi Thăng cảnh. Để nàng trấn giữ đoạn giữa Đại Độc Bảo Bình châu thì dư sức.
 
 Tòa Bạch Ngọc Kinh phỏng dựng đã dời vào bồi đô Đại Ly sau lưng Thôi Đông Sơn. Du hiệp Mặc gia Hứa Nhược tọa trấn bên trong. Sơn quân Ngũ Nhạc đều có thể cầm kiếm giết yêu.
 

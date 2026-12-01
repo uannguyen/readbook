@@ -80,7 +80,7 @@ Tu hành luyện kiếm, hỏi kiếm trời cao, kiếm tiên phi thăng. Tập
 
 Đó đều là đạo lý hắn tự cho rằng mình đã hiểu thấu, nắm rất vững trong lòng.
 
-Sau khi “đánh cờ” với Thôi Sàm, Trần Bình An đọc sách suốt một đêm ở miếu Tề Độ mới chợt tỉnh ngộ. Hắn sợ vấn tâm cục Thư Giản hồ của quốc sư Thôi Sàm quá sâu. Dù Thôi Sàm đã trở thành đại sư huynh hộ đạo, chỉ cần người ngồi đối diện bàn cờ là Thôi Sàm, hắn vẫn luôn cảm thấy mình chỉ có thể cầu thua ít đi, chưa từng dám mong không thua, càng chưa nói tới thắng một Tú Hổ trong Hạo Nhiên Tam Cẩm Tú.
+Sau khi “đánh cờ” với Thôi Sàm, Trần Bình An đọc sách suốt một đêm ở miếu Đại Độc mới chợt tỉnh ngộ. Hắn sợ vấn tâm cục Thư Giản hồ của quốc sư Thôi Sàm quá sâu. Dù Thôi Sàm đã trở thành đại sư huynh hộ đạo, chỉ cần người ngồi đối diện bàn cờ là Thôi Sàm, hắn vẫn luôn cảm thấy mình chỉ có thể cầu thua ít đi, chưa từng dám mong không thua, càng chưa nói tới thắng một Tú Hổ trong Hạo Nhiên Tam Cẩm Tú.
 
 Đã vậy, Trần Bình An còn nói gì tới “trước mặt không còn người”?
 
@@ -142,7 +142,7 @@ Nhưng vừa nghĩ đến “Ngô Đề Kinh”, lại nghĩ tới bằng hữu 
 
 Gia phả tổ sư đường Chính Dương sơn cùng gia phả từ đường Thanh Phong thành, hắn đều đã đọc mấy lượt. Nhất là Chính Dương sơn, từ “Ngưu Mao”, một trong bảy hồ lô dưỡng kiếm lão tổ tông, đến chuyện tiên tử gia phả đổi đạo lữ[?], rồi thiếu niên Ngô Đề Kinh lên núi tu hành... Thật ra manh mối không ít, đủ để hắn khoanh vào tên phụ nhân Điền Uyển trong gia phả tổ sư đường.
 
-Cộng thêm tin Cố Sán từng hỏi được từ Sài Bá Phù, việc Hứa thị Thanh Phong thành thông gia với Thượng Trụ quốc Viên thị, cùng mưu đồ văn vận Hồ quốc, rất có thể Điền Uyển, nữ tử ngồi gần cuối tổ sư đường Chính Dương sơn, xưa nay luôn nhún nhường nhẫn nhịn, chính là người bí mật truyền đạo cho phụ nhân Hứa thị Thanh Phong thành.
+Cộng thêm tin Cố Xán từng hỏi được từ Sài Bá Phù, việc Hứa thị Thanh Phong thành thông gia với Thượng Trụ quốc Viên thị, cùng mưu đồ văn vận Hồ quốc, rất có thể Điền Uyển, nữ tử ngồi gần cuối tổ sư đường Chính Dương sơn, xưa nay luôn nhún nhường nhẫn nhịn, chính là người bí mật truyền đạo cho phụ nhân Hứa thị Thanh Phong thành.
 
 Một nữ tu ngồi tận cuối tổ sư đường, chẳng cần tự mình đánh giết với ai, chỉ mấy sợi tơ hồng đã đảo lộn thế cục sơn hà cả châu, khiến Bảo Bình Châu mấy trăm năm không có kiếm tiên.
 
@@ -418,7 +418,7 @@ Trần Bình An cười, không nói nữa.
 
 Đổng Thủy Tỉnh nói:
 
-- Bên triều đình Đại Ly chắc sắp có người tìm ngươi. Ta đoán khả năng Triệu Diêu tới khá lớn.
+- Bên triều đình Đại Ly chắc sắp có người tìm ngươi. Ta đoán khả năng Triệu Dao tới khá lớn.
 
 Một lão nhân xuất hiện trong sân.
 
@@ -478,7 +478,7 @@ Lễ bộ thượng thư bồi đô Đại Ly Liễu Thanh Phong[?], được c�
 
 Vị người đọc sách đã lớn tuổi, quê Thanh Loan quốc, thân hình gầy gò, da bọc xương, nhưng mắt vẫn sáng rực.
 
-Lại bộ khảo công ty lang trung kinh thành Đại Ly, Triệu Diêu. Quê hắn chính là Ly Châu động thiên.
+Lại bộ khảo công ty lang trung kinh thành Đại Ly, Triệu Dao. Quê hắn chính là Ly Châu động thiên.
 
 Còn một lang trung của Từ Tế Thanh Lại ty thuộc Lễ bộ kinh thành, tư lịch rất sâu, phụ trách toàn bộ chuyện phong chính thần linh Đại Ly[?].
 
@@ -498,7 +498,7 @@ Liễu Thanh Phong hiểu ý, cười đáp:
 
 - May dọc đường không có “Trịnh Tiền” chặn lối, gần đây cũng chẳng có hồ nước.
 
-Triệu Diêu dùng tiếng lòng nói:
+Triệu Dao dùng tiếng lòng nói:
 
 - Ở Phi Thăng thành, ta từng gặp Ninh Diêu một lần. Nàng rất khỏe.
 
@@ -506,7 +506,7 @@ Trần Bình An bực bội:
 
 - Ngươi là ai mà liên quan cái rắm gì tới ngươi?
 
-Triệu Diêu như câm ăn hoàng liên, có khổ chẳng nói được. Đôi đạo lữ trên núi này sao đều bắt nạt người như vậy?
+Triệu Dao như câm ăn hoàng liên, có khổ chẳng nói được. Đôi đạo lữ trên núi này sao đều bắt nạt người như vậy?
 
 Hắn bỗng nói:
 

@@ -88,9 +88,9 @@ Trần Noãn Thụ quả thật không xen vào đại sự, nhưng biết hết
 
 Thôi Đông Sơn kể cho nàng nghe chuyện Trần Linh Quân đi sông ở Bắc Câu Lô Châu. Hắn không phải lười biếng, mà gặp phải chuyện ngoài ý muốn không nhỏ.
 
-Trần Linh Quân kết bạn với một người mới, hai người vì bằng hữu mà sẵn sàng xả thân. Hai người từng nghiêm chỉnh chém đầu gà, đốt giấy vàng kết nghĩa, có phúc cùng hưởng có họa cùng chịu. Bây giờ cả hai đều bị giam tại Lôi Thần trạch trên núi Anh Nhi, ở phía tây Tế Độc.
+Trần Linh Quân kết bạn với một người mới, hai người vì bằng hữu mà sẵn sàng xả thân. Hai người từng nghiêm chỉnh chém đầu gà, đốt giấy vàng kết nghĩa, có phúc cùng hưởng có họa cùng chịu. Bây giờ cả hai đều bị giam tại Lôi Thần trạch trên núi Anh Nhi, ở phía tây Đại Độc.
 
-Long Cung động thiên ở giữa Tế Độc trước sau gửi hai phong thư cầu tình cho Trần Linh Quân, vẫn không khiến Lôi Thần trạch chịu thả người. Bên kia tức giận không nhẹ: môn phái tổn thất chẳng lớn, nhưng mất mặt quá lớn. Ai đời lại cạy mất hơn phân nửa chữ trên tấm biển vàng trước cửa Lôi Thần trạch?
+Long Cung động thiên ở giữa Đại Độc trước sau gửi hai phong thư cầu tình cho Trần Linh Quân, vẫn không khiến Lôi Thần trạch chịu thả người. Bên kia tức giận không nhẹ: môn phái tổn thất chẳng lớn, nhưng mất mặt quá lớn. Ai đời lại cạy mất hơn phân nửa chữ trên tấm biển vàng trước cửa Lôi Thần trạch?
 
 Đầu óc có bệnh thì cũng phải biết chừng mực chứ? Muốn trộm thì trộm cả tấm biển, sau này tìm lại còn nguyên vẹn, treo lên là xong. Hai tên kia lại chỉ cạy hai chữ vàng “Thần trạch”...
 
@@ -124,7 +124,7 @@ Thôi Đông Sơn gật đầu:
 
 Dù sao hai người gửi thư, bây giờ ngay cả tông môn ở Bắc Câu Lô Châu cũng phải nể mặt.
 
-Trầm Lâm xuất thân Nam Huân Thủy điện, hiện giữ thần vị mấy ngàn năm sau mới lại xuất hiện: Tế Độc Linh Nguyên công. Người còn lại kém phẩm chất hơn một chút, từng là thủy chính Đại Độc Lý Nguyên, nay là Tế Độc Long Đình hầu. Quan phẩm của hắn cao hơn Linh Nguyên công, nhưng hai người đại khái mỗi người quản một phía đông tây.
+Trầm Lâm xuất thân Nam Huân Thủy điện, hiện giữ thần vị mấy ngàn năm sau mới lại xuất hiện: Đại Độc Linh Nguyên công. Người còn lại kém phẩm chất hơn một chút, từng là thủy chính Đại Độc Lý Nguyên, nay là Đại Độc Long Đình hầu. Quan phẩm của hắn cao hơn Linh Nguyên công, nhưng hai người đại khái mỗi người quản một phía đông tây.
 
 Chu Mễ Lạp chăm chú lắng nghe, tán thưởng không thôi:
 
@@ -196,13 +196,13 @@ Lão hòa thượng canh gà và Phạm tiên sinh của Thương gia đứng b�
 
 Vị Thanh Đồng thiên quân của hiệu thuốc Dương gia nhờ Nguyễn Tú mang một tấm biển, nhờ Lý Liễu tiện thể mang một bộ câu đối làm lễ thượng lương cho từ miếu Đại Độc.
 
-Tấm biển đề “Từ đường Tế Độc”.
+Tấm biển đề “Từ đường Đại Độc”.
 
 Như tắm gió xuân, quân tử qua lại, việc nhân đức không nhường ai, lập tâm cho trời đất.
 
 Tĩnh tâm đắc ý, thánh hiền giúp đời cứu dân, lấy văn chở đạo, muôn đời thái bình.
 
-Tấm biển và câu đối đều góp chữ mà thành, giống như vị Tề Độc công kia tự tay viết vậy[?].
+Tấm biển và câu đối đều góp chữ mà thành, giống như vị Đại Độc công kia tự tay viết vậy[?].
 
 Trong từ miếu Đại Độc còn treo một tấm biển trống, tựa như đang chờ người đề chữ. Có lẽ sẽ viết “Thiên hạ nghênh xuân”, có lẽ sẽ viết “Lòng ta quang minh”, bây giờ ai biết được.
 
@@ -516,7 +516,7 @@ Thiếu niên co ngón tay nhẹ nhàng gõ cửa, gào lên:
 
 Hai tinh quái thủy phủ bên cạnh nhìn nhau. Chưa nói người này là thần thánh phương nào, tại sao có thể lặng lẽ vượt qua cấm chế núi sông mà Địa Tiên cũng khó phá bên ngoài, chỉ riêng đại môn thủy phủ trước mắt vốn không đóng, vậy “Đông Sơn” ngươi đang gõ cái gì?
 
-Ở cửa hàng Thảo Đầu ngõ Kỵ Long, mấy năm gần đây lão đạo nhân mù cười nhiều hơn trước. Nói không khoa trương, đôi khi nằm mơ cũng cười tỉnh. Ngay cả hai đồ đệ cũng ít bị Cổ Thịnh mắng hơn. Đánh là thương mắng là yêu, không đánh không mắng thì đâu phải sư phụ. Cổ Thịnh cảm thấy vận may đã đến, cuối cùng cũng sống được cuộc sống thần tiên mà thần tiên nên có.
+Ở cửa hàng Thảo Đầu ngõ Kỵ Long, mấy năm gần đây lão đạo nhân mù cười nhiều hơn trước. Nói không khoa trương, đôi khi nằm mơ cũng cười tỉnh. Ngay cả hai đồ đệ cũng ít bị Giả Thịnh mắng hơn. Đánh là thương mắng là yêu, không đánh không mắng thì đâu phải sư phụ. Giả Thịnh cảm thấy vận may đã đến, cuối cùng cũng sống được cuộc sống thần tiên mà thần tiên nên có.
 
 Nhưng lão cũng thầm nhắc mình, dù thần tiên đến đâu cũng phải nhớ đạo lý ăn nhờ ở đậu. Một số quy củ trước kia rất có tác dụng, bây giờ phải xếp lại phía sau.
 
@@ -530,7 +530,7 @@ Lão đạo chắp tay sau lưng, cười tủm tỉm đi tới cửa hàng Áp 
 
 Lão đạo ta thân là lão thần tiên Long Môn cảnh, vận dụng thần thông vô thượng, “mở thiên nhãn”, vẫn nhìn ra được đại khái dung mạo tư thái của Linh Xuân đạo hữu.
 
-Thạch Nhu đứng sau quầy, lười liếc Cổ Thịnh một cái.
+Thạch Nhu đứng sau quầy, lười liếc Giả Thịnh một cái.
 
 Lão đạo tinh ranh này còn làm được gì? Trước kia chưa đến Hoàng Hồ sơn kết cỏ tu hành, chưa mèo mù vớ được chuột chết mà phá cảnh, cả ngày rảnh rỗi đều tới chỗ nàng nói chuyện đâu đâu, khoe tổ tiên ngày trước. Đợi Long Môn cảnh từ trên trời rơi xuống, lão lập tức đổi thái độ, không gọi Thạch đại chưởng quầy nữa, cũng không nói hai người phải chiếu ứng lẫn nhau, mở miệng là “Thạch lão đệ”, lại khoe đủ thứ huyền diệu không thể nói. Sao ngươi không câm miệng luôn đi?
 
@@ -550,9 +550,9 @@ Thạch Nhu chỉ cười ha ha.
 
 Lão đạo thần sắc thoải mái, lại “bốp” một tiếng khép quạt. Cũng không trách Thạch lão đệ không tự nhiên như vậy, dù sao hai người đều là ký danh cung phụng núi Lạc Phách, nhưng cảnh giới cách biệt quá xa.
 
-Cổ Thịnh chậm rãi đi, bình phẩm mùi thơm của các loại bánh, cầm một miếng lên. Lão biết Thạch lão đệ sắp mở miệng, bây giờ nàng cũng chỉ có thể trông cậy thân phận chưởng quầy cửa hàng này. Quả nhiên Thạch Nhu nói sẽ ghi sổ, cuối tháng tính tiền.
+Giả Thịnh chậm rãi đi, bình phẩm mùi thơm của các loại bánh, cầm một miếng lên. Lão biết Thạch lão đệ sắp mở miệng, bây giờ nàng cũng chỉ có thể trông cậy thân phận chưởng quầy cửa hàng này. Quả nhiên Thạch Nhu nói sẽ ghi sổ, cuối tháng tính tiền.
 
-Cổ Thịnh cười:
+Giả Thịnh cười:
 
 - Thạch lão đệ cứ tính giá gấp đôi cũng được. Dù sao bán mấy chục cân, hơn trăm cân bánh này chưa chắc bằng một món ở cửa hàng của ta.
 
@@ -560,23 +560,23 @@ Thạch Nhu cúi đầu mở sổ:
 
 - Không cần.
 
-Cổ Thịnh thầm cười. Da mặt Thạch lão đệ mỏng quá, vẫn khách khí với lão ca ta. Cho dù ta thành lão thần tiên Long Môn cảnh thì sao, chẳng phải vẫn là Cổ lão ca ở cửa hàng bên cạnh ngươi?
+Giả Thịnh thầm cười. Da mặt Thạch lão đệ mỏng quá, vẫn khách khí với lão ca ta. Cho dù ta thành lão thần tiên Long Môn cảnh thì sao, chẳng phải vẫn là Cổ lão ca ở cửa hàng bên cạnh ngươi?
 
-Cổ Thịnh đợi ở cửa hàng Áp Tuế nửa canh giờ, không gặp được Linh Xuân cô nương, bèn cắm quạt sau cổ áo, chắp tay thong thả về cửa hàng mình.
+Giả Thịnh đợi ở cửa hàng Áp Tuế nửa canh giờ, không gặp được Linh Xuân cô nương, bèn cắm quạt sau cổ áo, chắp tay thong thả về cửa hàng mình.
 
-Kết quả lão “nhìn thấy” một thiếu niên áo trắng cà lơ phất phơ ngồi trên quầy. Cổ Thịnh không khựng lại chút nào, một tay cài quạt bên hông, bước nhanh tới, xoay người chắp tay, mừng rỡ kêu:
+Kết quả lão “nhìn thấy” một thiếu niên áo trắng cà lơ phất phơ ngồi trên quầy. Giả Thịnh không khựng lại chút nào, một tay cài quạt bên hông, bước nhanh tới, xoay người chắp tay, mừng rỡ kêu:
 
 - Thôi tiên sư!
 
 Thôi Đông Sơn không để ý lão, chỉ bảo Điền Tửu Nhi đang trông cửa hàng sang cửa hàng bên cạnh ăn chút bánh, tính tiền lên đầu Thạch chưởng quầy, không cần khách khí, nếu không hắn sẽ tức giận thay Thạch chưởng quầy.
 
-Sư huynh của Điền Tửu Nhi là Triệu Đăng Cao đã tới Long Tuyền Kiếm tông tìm đại đệ tử Đổng Cốc của Nguyễn Cung. Hai người hợp ý, Triệu Đăng Cao thường tìm hắn thỉnh giáo việc tu hành. Sư phụ Cổ Thịnh vốn khó nói chuyện, riêng chuyện này lại nhiệt tình hơn cả đồ đệ, giống như người tu hành thật sự là lão. Lão còn ngầm khuyên Triệu Đăng Cao đừng ngại, thường xuyên sang đó làm khách. Đổng thần tiên là lục địa thần tiên, đầu óc tiểu tử ngu ngốc như ngươi cũng có thể mang chút tiên khí về. Việc buôn bán trong cửa hàng để một mình sư muội ngươi chăm sóc là được.
+Sư huynh của Điền Tửu Nhi là Triệu Đăng Cao đã tới Long Tuyền Kiếm tông tìm đại đệ tử Đổng Cốc của Nguyễn Cung. Hai người hợp ý, Triệu Đăng Cao thường tìm hắn thỉnh giáo việc tu hành. Sư phụ Giả Thịnh vốn khó nói chuyện, riêng chuyện này lại nhiệt tình hơn cả đồ đệ, giống như người tu hành thật sự là lão. Lão còn ngầm khuyên Triệu Đăng Cao đừng ngại, thường xuyên sang đó làm khách. Đổng thần tiên là lục địa thần tiên, đầu óc tiểu tử ngu ngốc như ngươi cũng có thể mang chút tiên khí về. Việc buôn bán trong cửa hàng để một mình sư muội ngươi chăm sóc là được.
 
 Điền Tửu Nhi vừa rời đi, Thôi Đông Sơn ngồi trên quầy nhìn lão nhân gầy khô mặc bộ đạo bào cực rộng, chậc chậc nói:
 
 - Hay cho một vị lão thần tiên Long Môn cảnh! Thân thể nặng chín mươi cân, một nửa là công lao của pháp bào tiên gia trên người nhỉ? Cổ lão thần tiên đây đâu phải mặc đạo bào, mà mặc cả đống tiền thần tiên. Ôi chao, đạo bào lớn quá, tay áo cũng quét đất rồi. Sao, lão thần tiên định đi quét rác ngõ Kỵ Long à?
 
-Trán Cổ Thịnh đầy mồ hôi, cười gượng:
+Trán Giả Thịnh đầy mồ hôi, cười gượng:
 
 - Thôi tiên sư nói đùa, nói đùa rồi.
 
@@ -584,13 +584,13 @@ Lão đạo nhân thật ra không ngốc. Mấy năm nay ở cửa hàng trong 
 
 Những lời châm chọc của Thôi tiên sinh rất tốt, giống như gió mát mùa hè thổi vào mặt, càng thêm sảng khoái.
 
-Cổ Thịnh chẳng thấy khó xử chút nào. Da mặt rơi xuống đất, lão đạo ta cũng không buồn khom lưng nhặt lên, đỡ tốn sức!
+Giả Thịnh chẳng thấy khó xử chút nào. Da mặt rơi xuống đất, lão đạo ta cũng không buồn khom lưng nhặt lên, đỡ tốn sức!
 
 Bỏ chút tiền tùy tiện ăn mấy miếng bánh ở cửa hàng bên cạnh là bù lại được. Nào ngờ Linh Xuân cô nương không xuất hiện sớm không xuất hiện muộn, đúng lúc này lại đứng ở cửa hàng Thảo Đầu nhà mình, hơi nghiêng vai dựa cửa, khoanh tay cười tủm tỉm.
 
 Khổ thật là khổ.
 
-Cổ Thịnh này quả thật chỉ là lão đạo sĩ Cổ Thịnh mà thôi. Thôi Đông Sơn lười nói nhảm, gõ ngón tay lên quầy, đi thẳng vào vấn đề:
+Giả Thịnh này quả thật chỉ là lão đạo sĩ Giả Thịnh mà thôi. Thôi Đông Sơn lười nói nhảm, gõ ngón tay lên quầy, đi thẳng vào vấn đề:
 
 - Cung phụng ký danh của núi Lạc Phách bây giờ có sức hấp dẫn thế nào, ngươi có biết rõ không?
 
@@ -608,7 +608,7 @@ Thôi Đông Sơn nhảy xuống quầy, đi vòng quanh lão đạo đang câm 
 
 - Phung phí của trời, tư tâm quá nặng thì cũng chỉ là làm người không phúc hậu! Thành lão thần tiên Long Môn cảnh rồi, ngươi chán sống sao? Lão thọ tinh ăn thạch tín? Ngươi muốn ăn mấy cân, cho lão tử một lời chắc chắn! Lão tử thiếu ngươi một lạng thì cũng coi như không giận ngươi!
 
-Cổ Thịnh hơi ngẩng đầu, trong lòng bất an, vẻ mặt già nua vô cùng ấm ức, run giọng nói:
+Giả Thịnh hơi ngẩng đầu, trong lòng bất an, vẻ mặt già nua vô cùng ấm ức, run giọng nói:
 
 - Thôi tiên sư, ý của lão nhân gia ngài ta hiểu, chỉ là trong lòng ta có nỗi khổ khó nói. Hôm nay gặp Thôi tiên sư, dù bỏ hết da mặt, ta cũng phải cả gan kể với ngài chuyện khó xử của ba thầy trò chúng ta.
 
@@ -616,11 +616,11 @@ Nói đến chỗ thương tâm, lão day khóe mắt, miệng vẫn không ng�
 
 - Thể phách Tửu Nhi nhà ta quả thật thích hợp, đâu phải lão đạo không nỡ chút thiên tài địa bảo này. Thân là cung phụng ký danh, lão đạo đâu phải kẻ trái lương tâm? Với núi Lạc Phách và sơn chủ đại nhân, ta cảm ân đội đức, chỉ hận không lập bài vị trong nhà để ngày ngày dâng hương. Nếu không nhờ hồng phúc của sơn chủ, sao ta có thể ở Hoàng Hồ sơn bước vào Long Môn cảnh? Ta nên thật lòng làm việc tốt cho núi Lạc Phách mới đúng. Chỉ là năm xưa vân du giết yêu hàng ma, lão đạo cũng coi như cứng lòng, nhưng đạo hạnh thấp kém, bản lĩnh chẳng ra sao, để Thôi tiên sư chê cười. Máu tươi của đồ đệ Tửu Nhi có ích thế nào, lão đạo sao không biết? Chỉ sợ làm vậy tổn hại hòa khí, sau này sơn chủ biết được lại trách tội. Nếu không ta đã sớm bảo Tửu Nhi làm rồi. Cho dù nàng không chịu, nông nổi không biết cảm ơn núi Lạc Phách, ta là ân sư truyền đạo, chẳng những bắt nàng lấy ra mấy cân phù tuyền, còn phải dạy nàng đạo lý làm người! Dù thương hai đệ tử đến đâu, ta cũng nỡ dùng côn bổng dạy con nên người!
 
-Cổ Thịnh nói toàn lời bịa đặt. Lão không chỉ tự đội mũ cao cho mình, còn hắt nước bẩn lên người đệ tử Điền Tửu Nhi.
+Giả Thịnh nói toàn lời bịa đặt. Lão không chỉ tự đội mũ cao cho mình, còn hắt nước bẩn lên người đệ tử Điền Tửu Nhi.
 
 Vị “lão thần tiên” Long Môn cảnh này chỉ có một câu thật: lão sợ sơn chủ Trần Bình An cảm thấy làm vậy tổn hại hòa khí, khiến lão bán sức mà không được lòng người. Chẳng phải là một vụ mua bán lỗ vốn lớn bằng trời sao?
 
-Cổ Thịnh mắt mù tâm không mù, biết giới hạn của núi Lạc Phách là phải có chút lương tâm, biết làm người. Giở chút khôn vặt không đến mức khiến lão mất bát cơm cung phụng ký danh.
+Giả Thịnh mắt mù tâm không mù, biết giới hạn của núi Lạc Phách là phải có chút lương tâm, biết làm người. Giở chút khôn vặt không đến mức khiến lão mất bát cơm cung phụng ký danh.
 
 Thật ra đến bây giờ, khôn khéo như lão vẫn không hiểu vị sơn chủ trẻ tuổi kia vì sao vừa mở pháp nhãn đã nhìn trúng ba thầy trò, để bọn họ vốn quen ăn gió nằm sương may mắn có bát cơm ở núi Lạc Phách.
 
@@ -636,15 +636,15 @@ Lão đạo gật đầu như gà mổ thóc, ôm quyền:
 
 - Cẩn tuân pháp chỉ Thôi tiên sư. Ta biết giúp tiên sinh tích góp phù tuyền, cũng sẽ chăm sóc Tửu Nhi, sao nỡ để nàng chịu khổ? Dù sao cũng như khuê nữ nhà mình.
 
-Cổ Thịnh tu hành qua loa, nói chuyện lại thật nghiêm túc.
+Giả Thịnh tu hành qua loa, nói chuyện lại thật nghiêm túc.
 
 Trên thực tế, chính vì lão quá khôn khéo, vài lựa chọn không thông minh của lão mới lọt vào mắt núi Lạc Phách.
 
-Hai đồ đệ gặp sư phụ như lão thật khổ, động một chút là đánh mắng, lời khó nghe nào cũng nói được, lúc đánh đồ đệ không nhẹ tay hơn khi giết yêu trừ ma kiếm tiền. Nhưng có những việc Cổ Thịnh làm rất khác tiên sư trên núi. Chẳng hạn thu đệ tử xuất thân tinh quái, còn giúp che giấu thân phận. Lại chẳng hạn không bán Điền Tửu Nhi cho tiên sư gia phả của ngọn núi chuyên về phù lục.
+Hai đồ đệ gặp sư phụ như lão thật khổ, động một chút là đánh mắng, lời khó nghe nào cũng nói được, lúc đánh đồ đệ không nhẹ tay hơn khi giết yêu trừ ma kiếm tiền. Nhưng có những việc Giả Thịnh làm rất khác tiên sư trên núi. Chẳng hạn thu đệ tử xuất thân tinh quái, còn giúp che giấu thân phận. Lại chẳng hạn không bán Điền Tửu Nhi cho tiên sư gia phả của ngọn núi chuyên về phù lục.
 
 Điền Tửu Nhi thiên phú dị bẩm, máu tươi là phù tuyền thiên nhiên thích hợp cho tu sĩ vẽ bùa.
 
-Năm xưa Cổ Thịnh kiếm tiền, dù dựa bản lĩnh hay giả làm chân nhân Đạo môn lừa người giàu, lôi phù bàng môn vẽ trong lòng bàn tay đều nhờ phù tuyền phát huy tác dụng.
+Năm xưa Giả Thịnh kiếm tiền, dù dựa bản lĩnh hay giả làm chân nhân Đạo môn lừa người giàu, lôi phù bàng môn vẽ trong lòng bàn tay đều nhờ phù tuyền phát huy tác dụng.
 
 Chỉ là chút vàng bạc kiếm được bằng bản lĩnh và lừa gạt ấy so với bán Điền Tửu Nhi giá cao thì khác biệt một trời một vực.
 
@@ -652,13 +652,13 @@ Thôi Đông Sơn gật đầu:
 
 - Vậy cứ thế đi. Vãn bối không quấy rầy lão thần tiên tu hành nữa.
 
-Hắn ném quạt trả lại. Cổ Thịnh vội dùng hai tay đón lấy, như nhặt được chí bảo.
+Hắn ném quạt trả lại. Giả Thịnh vội dùng hai tay đón lấy, như nhặt được chí bảo.
 
 Thôi Đông Sơn đi về phía Trường Mệnh ở cửa, bỗng quay đầu:
 
 - Một cân phù tuyền, một đồng tiền tiểu thử. Coi như ta tự mua của Tửu Nhi cô nương, không liên quan đến núi Lạc Phách.
 
-Cổ Thịnh lập tức nói:
+Giả Thịnh lập tức nói:
 
 - Không thể nhiều như vậy. Hai cân phù tuyền thu nửa đồng tiền tiểu thử của Thôi tiên sư đã là cửa hàng Thảo Đầu kiếm tiền trái lương tâm rồi.
 
@@ -666,7 +666,7 @@ Thôi Đông Sơn mỉm cười:
 
 - Ồ? Sao lại trái lương tâm?
 
-Cổ Thịnh lập tức thẳng lưng, trời đất chứng giám, thật có mấy phần phong thái tiên phong đạo cốt:
+Giả Thịnh lập tức thẳng lưng, trời đất chứng giám, thật có mấy phần phong thái tiên phong đạo cốt:
 
 - Tất cả tiền thần tiên đều thuộc về Tửu Nhi. Người làm sư phụ như ta truyền dạy nàng không nhiều, đã áy náy vô cùng. Nếu nàng nhờ số tiền này mà không cần sư phụ nâng đỡ, tự mình đi xa thêm mấy bước, vậy thì không gì tốt bằng!
 
@@ -678,7 +678,7 @@ Hắn búng tay mấy lần, mỗi lần một đồng tiền cốc vũ leng ken
 
 - Thưởng cho ngươi, yên tâm nhận lấy. Làm cung phụng ký danh núi Lạc Phách mà cả ngày mặc đồ rách rưới đi khắp nơi, chẳng phải để người ngoài cười núi Lạc Phách quá nghèo túng sao?
 
-Cổ Thịnh lập tức hiểu. Pháp bào trên người có thể đổi, sau này cũng nên ít ra ngoài đi dạo.
+Giả Thịnh lập tức hiểu. Pháp bào trên người có thể đổi, sau này cũng nên ít ra ngoài đi dạo.
 
 Thôi Đông Sơn cười nói với Trường Mệnh:
 

@@ -1,6 +1,6 @@
 # Chương 808: Đêm gió tuyết, sơn thủy đảo điên
 
-Một thư sinh từ phương xa tới, tên Trần Trọc Lưu, gửi thư truyền tin cho núi Lạc Phách tại Trường Xuân cung. Hắn ghé qua kinh thành Đại Ly rồi đi bộ xuôi nam, thong thả du ngoạn đến cửa hàng Áp Tuế ở ngõ Kỵ Long trong trấn nhỏ. Ở đó, hắn gặp chưởng quầy Thạch Nhu và tiểu nhị A Man. Đang cân nhắc túi tiền để chọn bánh ngọt, hắn thấy Cổ Thịnh, chưởng quầy cửa hàng Thảo Đầu bên cạnh, đến gõ cửa. Đạo bào trên người vị “lão thần tiên” hôm nay mộc mạc hơn trước nhiều. Cảnh giới đã cao, pháp bào rốt cuộc cũng chỉ là vật ngoài thân, quá chú trọng vào nó lại thành thấp kém. Trần Trọc Lưu nhìn lão đạo sĩ, mỉm cười. Cổ Thịnh bắt gặp ánh mắt ấy, vuốt râu gật đầu.
+Một thư sinh từ phương xa tới, tên Trần Trọc Lưu, gửi thư truyền tin cho núi Lạc Phách tại Trường Xuân cung. Hắn ghé qua kinh thành Đại Ly rồi đi bộ xuôi nam, thong thả du ngoạn đến cửa hàng Áp Tuế ở ngõ Kỵ Long trong trấn nhỏ. Ở đó, hắn gặp chưởng quầy Thạch Nhu và tiểu nhị A Man. Đang cân nhắc túi tiền để chọn bánh ngọt, hắn thấy Giả Thịnh, chưởng quầy cửa hàng Thảo Đầu bên cạnh, đến gõ cửa. Đạo bào trên người vị “lão thần tiên” hôm nay mộc mạc hơn trước nhiều. Cảnh giới đã cao, pháp bào rốt cuộc cũng chỉ là vật ngoài thân, quá chú trọng vào nó lại thành thấp kém. Trần Trọc Lưu nhìn lão đạo sĩ, mỉm cười. Giả Thịnh bắt gặp ánh mắt ấy, vuốt râu gật đầu.
 
 Rời cửa hàng Áp Tuế, Trần Trọc Lưu đến cửa hàng Dương gia. Hắn không gặp được Dương lão nhân, có chút tiếc nuối. Biết thế, năm xưa hắn đã đến đây cùng ông lão hàn huyên chuyện cũ[?].
 
@@ -10,7 +10,7 @@ Trần Linh Quân hò hét, vội vàng ngự gió chạy tới. Trước đó, 
 
 Tiểu nhị chỉ đứng trên chiếc ghế sau quầy, lật sách xem, hoàn toàn không để ý đến hắn.
 
-Trần Linh Quân chắp tay sau lưng sang cửa hàng bên cạnh tìm bằng hữu cũ Cổ Thịnh. Hắn vỗ ngực nói sẽ giới thiệu cho Cổ lão ca một bằng hữu mới. Nhưng đến giờ hẹn rồi lại qua thêm một nén nhang, hắn vẫn ngồi xổm trước cửa hàng chờ mãi chẳng thấy Trần Trọc Lưu. Hắn chạy về cửa hàng Áp Tuế hỏi Thạch Nhu có người đọc sách đeo hòm sách nào ghé qua không. Thạch Nhu đáp có, người ấy mua bánh ngọt từ một canh giờ trước rồi đi mất.
+Trần Linh Quân chắp tay sau lưng sang cửa hàng bên cạnh tìm bằng hữu cũ Giả Thịnh. Hắn vỗ ngực nói sẽ giới thiệu cho Cổ lão ca một bằng hữu mới. Nhưng đến giờ hẹn rồi lại qua thêm một nén nhang, hắn vẫn ngồi xổm trước cửa hàng chờ mãi chẳng thấy Trần Trọc Lưu. Hắn chạy về cửa hàng Áp Tuế hỏi Thạch Nhu có người đọc sách đeo hòm sách nào ghé qua không. Thạch Nhu đáp có, người ấy mua bánh ngọt từ một canh giờ trước rồi đi mất.
 
 Trần Linh Quân giậm chân. Hắn dùng phép che mắt, ngự gió bay lên cao nhìn khắp trấn nhỏ mà vẫn không thấy bóng dáng người bằng hữu. Chẳng lẽ lúc nãy hắn chỉ chăm chăm bay xuống núi, không nhìn kỹ trong núi, vừa hay hai người lướt qua nhau, một người ra núi, một người vào núi? Hắn lại vội vã quay về núi Lạc Phách hỏi Tiểu Mễ Lạp, nhưng nàng cũng chưa thấy Trần Trọc Lưu. Trần Linh Quân ngồi bệt xuống đất, hai tay ôm đầu, thở dài thườn thượt. Rốt cuộc là chuyện gì vậy?
 

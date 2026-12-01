@@ -154,7 +154,7 @@ Dù sao cũng không tốn tiền của nàng.
 
 Lục Trầm lẩm bẩm nói: "Tam Sơn Cửu Hầu tiên sinh, thế ngoại cao nhân, cũng phải vui nở hoa."
 
-Trần Bình An, Trữ Diêu, Tề Đình Tế, đồng thời thắp hương lễ kính cùng một người.
+Trần Bình An, Trữ Diêu, Tề Đình Tể, đồng thời thắp hương lễ kính cùng một người.
 
 Lục Trầm hỏi: "Có Vô Sơn Hương không?"
 
@@ -266,7 +266,7 @@ Khi hắn còn trẻ, từng có một biệt danh, tề tiễn hành.
 
 Thích hỗ trợ binh giải ra đường.
 
-Tề Đình Tế, Lục Chi, Trữ Diêu...
+Tề Đình Tể, Lục Chi, Trữ Diêu...
 
 Tông chủ Tiên Nhân cảnh kia không nói nhiều lời, dẫn đầu chạy trốn, sau đó chính là một hồi chim thú tán loạn ầm ĩ.
 
@@ -302,7 +302,7 @@ Lục Chi không phải là loại người giấu được lời nói, "Đổng
 
 Tề Đình Tể gật gật đầu, "Rốt cục đợi được những lời thật lòng này."
 
-Nếu Lục Chi vẫn không mở miệng, chưa từng chủ động nói toạc ra chuyện này, Tề Đình Tế ngược lại không cảm thấy là chuyện tốt lành gì.
+Nếu Lục Chi vẫn không mở miệng, chưa từng chủ động nói toạc ra chuyện này, Tề Đình Tể ngược lại không cảm thấy là chuyện tốt lành gì.
 
 Người với người hai lòng không hợp, hơi có khoảng cách, tựa như cách núi sông, không thể vượt qua. A Lương từng nói, ngôn ngữ thế gian, đều là cầu nối. Lời ấy không sai.
 
@@ -536,7 +536,7 @@ Kiếm tu vốn nổi bật, thật ra phù hợp với mong muốn chu đáo ch
 
 Dù sao vị cầm kiếm giả kia vẫn còn trên đời.
 
-Nhưng mà một đoạn Thái Bạch tiên kiếm Bạch cũng tặng kia, đã chọn trúng Trần Bình An, Lưu Tài, Triệu Diêu, Phỉ Nhiên cùng một người cuối cùng rõ ràng là tu sĩ Yêu tộc!
+Nhưng mà một đoạn Thái Bạch tiên kiếm Bạch cũng tặng kia, đã chọn trúng Trần Bình An, Lưu Tài, Triệu Dao, Phỉ Nhiên cùng một người cuối cùng rõ ràng là tu sĩ Yêu tộc!
 
 Quả thực chính là một cái vô lý thủ mà thành Trịnh Cư trong Bạch Đế thành cũng không ra.
 

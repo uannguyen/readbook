@@ -364,7 +364,7 @@ Trịnh Cư Trung cười nói: "Không giúp được gì."
 
 Trịnh Cư Trung cùng người trảm long, thầy trò hai người kia, thật ra ở Bảo Bình châu từng có một hồi cửu biệt trùng phùng, lúc ấy vị đệ tử trong Trịnh Cư Trung này, thật ra đã vững vàng thắng qua vị truyền đạo nhân kia.
 
-Lúc đó lão đạo sĩ mù "Cổ Thịnh" lúc đó cũng quả thật thẳng thắn thành khẩn việc này, tự nhận cảnh giới tu vi, cũng không bằng Trịnh Cư Trung.
+Lúc đó lão đạo sĩ mù "Giả Thịnh" lúc đó cũng quả thật thẳng thắn thành khẩn việc này, tự nhận cảnh giới tu vi, cũng không bằng Trịnh Cư Trung.
 
 Còn bây giờ, khó mà nói.
 

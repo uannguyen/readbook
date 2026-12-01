@@ -214,7 +214,7 @@ Trần Bình An lắc đầu cười nói: "Tiền bối nếu là nguyện ý n
 
 Nàng vươn hai ngón tay khép lại, nhẹ nhàng gõ má, híp mắt cười, tựa như đang do dự có nên nói toạc ra thiên cơ hay không.
 
-Mã Khổ Huyền ngõ Hạnh Hoa, Tống Tập Tân ngõ Nê Bình, Triệu Diêu phố Phúc Lộc, Tạ Linh ngõ Đào Diệp... Đây chỉ là thế hệ trẻ tuổi nhất của Ly Châu động thiên, hướng lên trên nữa, thật ra vẫn là đều có đặt cược, có một số là thuần túy nhàm chán, nhìn thấy có duyên mắt hợp tâm ý, liền thuận tay mà làm, nâng đỡ một cái, có một số là có mưu đồ, phục tuyến ngàn dặm. Ví dụ như một vị lão gia trong đó, là đương đại tổ sư gia của nhân gian Dưỡng Long Sĩ nhất mạch, gia tộc tổ tiên Hoạn Long có công, năm đó người này ẩn nấp thân phận, từ Trung Thổ Thần Châu một đường chạy tới Bảo Bình châu, ngăn cách thiên cơ, giấu ở giữa nhóm Luyện khí sĩ trảm long kia.
+Mã Khổ Huyền ngõ Hạnh Hoa, Tống Tập Tân ngõ Nê Bình, Triệu Dao phố Phúc Lộc, Tạ Linh ngõ Đào Diệp... Đây chỉ là thế hệ trẻ tuổi nhất của Ly Châu động thiên, hướng lên trên nữa, thật ra vẫn là đều có đặt cược, có một số là thuần túy nhàm chán, nhìn thấy có duyên mắt hợp tâm ý, liền thuận tay mà làm, nâng đỡ một cái, có một số là có mưu đồ, phục tuyến ngàn dặm. Ví dụ như một vị lão gia trong đó, là đương đại tổ sư gia của nhân gian Dưỡng Long Sĩ nhất mạch, gia tộc tổ tiên Hoạn Long có công, năm đó người này ẩn nấp thân phận, từ Trung Thổ Thần Châu một đường chạy tới Bảo Bình châu, ngăn cách thiên cơ, giấu ở giữa nhóm Luyện khí sĩ trảm long kia.
 
 Dì Phong đột nhiên nhịn cười, không biết sao nói câu, "Cõng một cô nương trong lòng đi đường xa nữa, quả thật không mệt người. Lúc ấy lá gan rất lớn nha, sao hôm nay cảnh giới cao, ngược lại nhát gan. Ta cũng cảm thấy sốt ruột thay ngươi."
 
@@ -488,7 +488,7 @@ Lễ bộ quản sơn thủy một nước, hắn lại là thị lang đại nh
 
 Cho dù là Mã Khổ Huyền kiệt ngạo bất tuân, không phục quản thúc, thế nhưng là tại bên trong từng tràng đại chiến, chưa từng lười biếng?
 
-Ngoài ra, còn có Triệu Diêu đã là quan kinh thành, cùng với Lâm Thủ Nhất kia hiện giờ đang ở trong kinh thành, ai không phải thiên tài trong thiên tài?
+Ngoài ra, còn có Triệu Dao đã là quan kinh thành, cùng với Lâm Thủ Nhất kia hiện giờ đang ở trong kinh thành, ai không phải thiên tài trong thiên tài?
 
 Lưu Phất cười nói: "Vậy thị lang đại nhân tiếp tục ngồi xổm uống gió tây bắc."
 

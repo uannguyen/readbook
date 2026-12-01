@@ -64,7 +64,7 @@ Trần Bình An nói:
 
 Tống Tập Tân cười, không nói thêm, dẫn Trần Bình An đi tìm người coi miếu. Hắn nói bằng hữu trên núi đi cùng mình muốn ở nhờ một đêm. Người coi miếu đương nhiên không dám từ chối phiên vương. Dù khách hành hương đông, những gian phòng sạch đẹp trong miếu không còn nhiều, xoay xở một chút vẫn có thể thu xếp vài gian.
 
-Người coi miếu Tế Độc hiện nay là một luyện khí sĩ từng học ở thư viện Sơn Nhai Đại Ly từ nhỏ. Lão nhân đã hơn trăm tuổi, tinh thần quắc thước, tu vi Long Môn cảnh, thuộc lớp học sinh đầu tiên của thư viện. Lão vốn không phải người Đại Ly, cho nên việc năm đó chủ động tới đây du học càng khác thường. Những năm ấy, Đại Ly phương bắc vẫn bị cả châu coi là đất man di. Văn hào, đại nho bản địa nổi tiếng là khiêm nhường, lấy việc có thể cùng người đọc sách vương triều Lô thị hay Đại Tùy xướng họa thơ từ làm vinh. Thư gửi đi rất nhiều, thư hồi âm lại cực ít.
+Người coi miếu Đại Độc hiện nay là một luyện khí sĩ từng học ở thư viện Sơn Nhai Đại Ly từ nhỏ. Lão nhân đã hơn trăm tuổi, tinh thần quắc thước, tu vi Long Môn cảnh, thuộc lớp học sinh đầu tiên của thư viện. Lão vốn không phải người Đại Ly, cho nên việc năm đó chủ động tới đây du học càng khác thường. Những năm ấy, Đại Ly phương bắc vẫn bị cả châu coi là đất man di. Văn hào, đại nho bản địa nổi tiếng là khiêm nhường, lấy việc có thể cùng người đọc sách vương triều Lô thị hay Đại Tùy xướng họa thơ từ làm vinh. Thư gửi đi rất nhiều, thư hồi âm lại cực ít.
 
 Dù trong nước có Tú Hổ Thôi Sàm, có sơn trưởng thư viện Tề Tĩnh Xuân, họ vẫn chẳng mấy quan tâm học vấn văn chương của hai người. Khi ấy trên văn đàn sĩ lâm còn lưu truyền không ít lời được tán thưởng, chẳng hạn cảnh mặt trời lặn trên sơn hà Lô thị là đẹp nhất phía bắc một châu; nửa vầng trăng Đại Tùy còn hơn trăng tròn Đại Ly...
 
@@ -94,7 +94,7 @@ Trần Bình An nói:
 
 - Một kẻ từ nhỏ trong túi đã leng keng tiền như ngươi, không có tư cách nói ta câu ấy.
 
-Người coi miếu nghe mà chấn động. Lão thật sự không biết kiếm khách áo xanh lạ mặt này là thần thánh phương nào, sao lại thân quen với phiên vương Tống Mục đến mức ấy, nói chuyện chẳng có chút kiêng dè. Chẳng lẽ là một vị đồng hương bên Ly Châu động thiên? Ví như người coi miếu Tế Độc tiền nhiệm, Lâm Thủ Nhất, cũng có chút tình bạn học với phiên vương, lúc nói chuyện không quá câu nệ quan trường. Nhưng dù Lâm miếu chúc thoải mái đến đâu, vẫn không tùy ý bằng nam tử trước mắt.
+Người coi miếu nghe mà chấn động. Lão thật sự không biết kiếm khách áo xanh lạ mặt này là thần thánh phương nào, sao lại thân quen với phiên vương Tống Mục đến mức ấy, nói chuyện chẳng có chút kiêng dè. Chẳng lẽ là một vị đồng hương bên Ly Châu động thiên? Ví như người coi miếu Đại Độc tiền nhiệm, Lâm Thủ Nhất, cũng có chút tình bạn học với phiên vương, lúc nói chuyện không quá câu nệ quan trường. Nhưng dù Lâm miếu chúc thoải mái đến đâu, vẫn không tùy ý bằng nam tử trước mắt.
 
 Tống Mục đến miếu Đại Độc thắp hương đếm được trên đầu ngón tay, ba năm chưa chắc đã có một lần. Lần nào cũng thích cải trang vi hành, không phô trương. Vị phiên vương ở toàn Bảo Bình châu chỉ dưới một người, trên vạn người, hôm nay lại tự mình xin phòng giúp khách, càng là chuyện khó tin.
 
@@ -182,9 +182,9 @@ Trần Bình An nói:
 
 Tống Tập Tân chẳng những không giận, còn cười ha hả. Bất cẩn cười hơi lớn, hắn bị Trần Bình An thúc khuỷu tay vào sườn, đau đến nhe răng nhếch miệng.
 
-Mẹ Cố Sán ở ngõ Nê Bình, mẹ Lý Hòe ở phía tây trấn nhỏ, lão bà ngõ Hạnh Hoa, thêm Hoàng Nhị Nương bán rượu trong trấn.
+Mẹ Cố Xán ở ngõ Nê Bình, mẹ Lý Hòe ở phía tây trấn nhỏ, lão bà ngõ Hạnh Hoa, thêm Hoàng Nhị Nương bán rượu trong trấn.
 
-Bốn vị tông sư ấy đại khái có thể xem là những người tập hợp tinh hoa của dân phong thuần phác quê nhà, là tiền bối. Cố Sán, Lý Hòe, Tống Tập Tân, Mã Khổ Huyền, Trần Bình An đều chỉ là vãn bối trên con đường này...
+Bốn vị tông sư ấy đại khái có thể xem là những người tập hợp tinh hoa của dân phong thuần phác quê nhà, là tiền bối. Cố Xán, Lý Hòe, Tống Tập Tân, Mã Khổ Huyền, Trần Bình An đều chỉ là vãn bối trên con đường này...
 
 Khi lớp trẻ Ly Châu động thiên lần lượt rời quê, chẳng biết bao nhiêu người ngoài đã lĩnh giáo bản lĩnh cao thấp của họ.
 
@@ -194,7 +194,7 @@ Tống Tập Tân xoa sườn, cảm khái:
 
 Trần Bình An do dự một lát rồi nói:
 
-- Chưa tới lúc nhớ khổ nghĩ ngọt đâu. Chém giết trên đường Dương Quan, đơn giản là ai chịu đựng được, kẻ kia chết thì mình sống. Sau đó đi đường đêm, càng lên cao càng khó đi, ngươi nên chừng mực một chút. Bên kinh thành, trước có Liễu Thanh Phong, sau có Triệu Diêu, một người rất lợi hại, một người rất quen ngươi. Dù thế nào cũng nhớ chừa cho mình đường lui. Đường ấy là đi lên hay quay về, tóm lại có đường lui là được.
+- Chưa tới lúc nhớ khổ nghĩ ngọt đâu. Chém giết trên đường Dương Quan, đơn giản là ai chịu đựng được, kẻ kia chết thì mình sống. Sau đó đi đường đêm, càng lên cao càng khó đi, ngươi nên chừng mực một chút. Bên kinh thành, trước có Liễu Thanh Phong, sau có Triệu Dao, một người rất lợi hại, một người rất quen ngươi. Dù thế nào cũng nhớ chừa cho mình đường lui. Đường ấy là đi lên hay quay về, tóm lại có đường lui là được.
 
 Tống Tập Tân ừ, khẽ gật đầu, bỗng quay sang hỏi nhỏ:
 
@@ -226,7 +226,7 @@ Ngón cái tay phải Trần Bình An đã lặng lẽ đặt lên chuôi kiếm
 
 - Ngươi đừng quên tay phải dâng hương, chân trái bước ra.[?]
 
-Tống Tập Tân cười, bước chân trái qua ngưỡng, ra khỏi miếu Tế Độc. Xuống bậc thang, hắn xoay lại nhìn đôi câu đối.
+Tống Tập Tân cười, bước chân trái qua ngưỡng, ra khỏi miếu Đại Độc. Xuống bậc thang, hắn xoay lại nhìn đôi câu đối.
 
 Trần Bình An cũng vậy, lại sóng vai đứng cạnh hắn.
 
@@ -238,7 +238,7 @@ Trần Bình An không đáp.
 
 Tống Tập Tân nhẹ giọng:
 
-- Các đỉnh núi ở những châu khác thật ra đều biết miếu Tế Độc thờ ai, cũng biết tượng thần trong chính điện hiện nay chỉ để bày. Tin rằng chẳng bao lâu sẽ có người kiến nghị Đại Ly thay bằng Trĩ Khuê, càng danh xứng với thực. Dù sao nàng là chân long duy nhất thế gian. Tính nàng thế nào, ngươi rất rõ, chắc chắn chẳng từ chối, thậm chí thấy là lẽ đương nhiên. Mấu chốt là nàng cũng có tâm tư không muốn người khác nhúng tay vào miếu Tế Độc. Đương nhiên, nàng còn chút giận riêng với Tề tiên sinh, ta chẳng thể nói lý với nàng. Đến lúc ấy, e hoàng đế bệ hạ từ chối một hai lần rồi sẽ đồng ý. Nói lại, ngươi sớm giải khế ước với Trĩ Khuê, không hưởng phần vận ấy, thật ra là đúng. Lợi ích lớn, hậu hoạn cũng không nhỏ.
+- Các đỉnh núi ở những châu khác thật ra đều biết miếu Đại Độc thờ ai, cũng biết tượng thần trong chính điện hiện nay chỉ để bày. Tin rằng chẳng bao lâu sẽ có người kiến nghị Đại Ly thay bằng Trĩ Khuê, càng danh xứng với thực. Dù sao nàng là chân long duy nhất thế gian. Tính nàng thế nào, ngươi rất rõ, chắc chắn chẳng từ chối, thậm chí thấy là lẽ đương nhiên. Mấu chốt là nàng cũng có tâm tư không muốn người khác nhúng tay vào miếu Đại Độc. Đương nhiên, nàng còn chút giận riêng với Tề tiên sinh, ta chẳng thể nói lý với nàng. Đến lúc ấy, e hoàng đế bệ hạ từ chối một hai lần rồi sẽ đồng ý. Nói lại, ngươi sớm giải khế ước với Trĩ Khuê, không hưởng phần vận ấy, thật ra là đúng. Lợi ích lớn, hậu hoạn cũng không nhỏ.
 
 Trần Bình An gật đầu:
 
@@ -324,7 +324,7 @@ Cuối năm giúp giết lợn, hắn bỏ không ít sức. Đến lúc theo l�
 
 Hắn tìm rừng trúc đào măng, phơi măng khô, nhặt nhạnh từng chút đồ bỏ từ lò gốm. Chỉ vì thấy đồ thanh cung trên án thư nhà hàng xóm, lúc rảnh lại dẫn con sên nhỏ đến núi Lão Từ lục tìm. Tự làm khung gỗ, chọn những mảnh sứ có hoa văn khá nguyên vẹn, ghép thành bình phong sứ. Trần Bình An từng hỏi Tống Tập Tân có mua không. Thật ra Tống Tập Tân rất thích một bức có hoa văn rồng, nhưng con sên nhỏ khi ấy oang oang bên cạnh, bảo cái bình phong dán này đáng giá mười cái chăn Trĩ Khuê vừa phơi, không mua thì tổ tiên trong mộ cũng tức đến bật nắp quan tài...
 
-Tống Tập Tân nghe mà phiền. Thằng nhóc giẫm lên ghế trong sân bên kia, vừa la vừa quệt nước mũi ném sang sân hắn. Hắn bèn nói thứ đồ thô kệch này, có cho cũng chẳng ai thèm, dựa vào nó kiếm tiền là quá thất đức. Từ đó Trần Bình An không đến núi Lão Từ nhặt đồ nữa. Mấy bức bình phong đã làm đều đem tặng: Lưu Tiện Dương, Cố Sán ở ngõ Nê Bình, còn có vài đứa trẻ đi học trường tư trong những nhà hàng xóm.
+Tống Tập Tân nghe mà phiền. Thằng nhóc giẫm lên ghế trong sân bên kia, vừa la vừa quệt nước mũi ném sang sân hắn. Hắn bèn nói thứ đồ thô kệch này, có cho cũng chẳng ai thèm, dựa vào nó kiếm tiền là quá thất đức. Từ đó Trần Bình An không đến núi Lão Từ nhặt đồ nữa. Mấy bức bình phong đã làm đều đem tặng: Lưu Tiện Dương, Cố Xán ở ngõ Nê Bình, còn có vài đứa trẻ đi học trường tư trong những nhà hàng xóm.
 
 Trước năm mười bốn tuổi, người học đồ lò gốm ăn cơm trăm nhà lớn lên ấy dường như đã trả hết ân tình thiếu từ thuở nhỏ.
 
@@ -336,21 +336,21 @@ Hồi nhỏ, thỉnh thoảng hắn bỏ Trĩ Khuê ở nhà, một mình đi d�
 
 Về sau Trần Bình An vào long diêu học nung sứ, Tống Tập Tân lớn hơn, biết đạo lý trên sách không nói chuyện quái lực loạn thần, bèn thôi náo loạn như vậy. Hắn cũng thấy mất mặt, lại sợ làm ồn Trĩ Khuê. Sau trận xích mích giữa hai người, e dù một người còn chịu gọi, người kia cũng chẳng đáp.
 
-Nhưng ở đầu kia ngõ Nê Bình, con sên nhỏ Cố Sán đã thay Tống Bàn Sài làm việc ấy. Chẳng hiểu sao, mỗi lần một mình ra bờ ruộng câu lươn, lúc về nó cứ thích đi vòng, nhất định phải xuyên hết ngõ Nê Bình. Trên lưng đeo giỏ cá nhỏ đan bằng trúc, nó vừa chạy vừa gọi Trần Bình An. Chỉ cần ở nhà, Trần Bình An đều ra khỏi phòng, phần lớn còn đứng ngoài cửa sân trò chuyện với nó mấy câu.
+Nhưng ở đầu kia ngõ Nê Bình, con sên nhỏ Cố Xán đã thay Tống Bàn Sài làm việc ấy. Chẳng hiểu sao, mỗi lần một mình ra bờ ruộng câu lươn, lúc về nó cứ thích đi vòng, nhất định phải xuyên hết ngõ Nê Bình. Trên lưng đeo giỏ cá nhỏ đan bằng trúc, nó vừa chạy vừa gọi Trần Bình An. Chỉ cần ở nhà, Trần Bình An đều ra khỏi phòng, phần lớn còn đứng ngoài cửa sân trò chuyện với nó mấy câu.
 
-Lưu Tiện Dương đôi khi nghe phiền, sẽ rống lên mắng nó kêu hồn ai. Cố Sán dừng bước đáp ngay: kêu tên tổ tông ngươi đấy, mau gọi con sâu lười Vương Chu kia dậy, cùng thắp hương cầu mộ tổ bốc khói xanh... Thật ra Tống Tập Tân hiểu rất rõ, nếu không có Trần Bình An ngăn con sên nhỏ, chẳng biết dỗ dành nó thế nào, nhà hắn ngày nào cũng phải thay câu đối xuân, môn thần. Hắn không tiếc chút bạc ấy, nhưng ai mà chẳng thấy phiền.
+Lưu Tiện Dương đôi khi nghe phiền, sẽ rống lên mắng nó kêu hồn ai. Cố Xán dừng bước đáp ngay: kêu tên tổ tông ngươi đấy, mau gọi con sâu lười Vương Chu kia dậy, cùng thắp hương cầu mộ tổ bốc khói xanh... Thật ra Tống Tập Tân hiểu rất rõ, nếu không có Trần Bình An ngăn con sên nhỏ, chẳng biết dỗ dành nó thế nào, nhà hắn ngày nào cũng phải thay câu đối xuân, môn thần. Hắn không tiếc chút bạc ấy, nhưng ai mà chẳng thấy phiền.
 
-Tên tiểu vương bát đản Cố Sán thù dai hơn Trần Bình An nhiều. Nó thật sự có thể cắn răng thức, cố chịu đến nửa đêm rồi chạy tới ném đá vào cửa sổ nhà hắn. Năm ấy thấy buồn cười, về sau càng nghĩ càng đáng sợ. Mỗi khi đường lầy vì mưa tuyết, dấu giày để lại trong ngõ đều là giày người lớn. Hai hàng dấu còn hơi lệch nhau, chỉ có trên nửa con ngõ. Nghĩa là Cố Sán đội mưa tuyết ra khỏi nhà, ngoặt về phía nhà Trần Bình An và Tống Tập Tân, ném hết đá rồi chạy ngược đường cũ. Đến nay hắn vẫn tò mò, đôi giày người lớn kia rốt cuộc Cố Sán muốn đổ vạ cho ai, trộm từ nhà nào, cụ thể nó đã “đi đường” thế nào.
+Tên tiểu vương bát đản Cố Xán thù dai hơn Trần Bình An nhiều. Nó thật sự có thể cắn răng thức, cố chịu đến nửa đêm rồi chạy tới ném đá vào cửa sổ nhà hắn. Năm ấy thấy buồn cười, về sau càng nghĩ càng đáng sợ. Mỗi khi đường lầy vì mưa tuyết, dấu giày để lại trong ngõ đều là giày người lớn. Hai hàng dấu còn hơi lệch nhau, chỉ có trên nửa con ngõ. Nghĩa là Cố Xán đội mưa tuyết ra khỏi nhà, ngoặt về phía nhà Trần Bình An và Tống Tập Tân, ném hết đá rồi chạy ngược đường cũ. Đến nay hắn vẫn tò mò, đôi giày người lớn kia rốt cuộc Cố Xán muốn đổ vạ cho ai, trộm từ nhà nào, cụ thể nó đã “đi đường” thế nào.
 
-Phải biết khi ấy Cố Sán mới bốn, năm tuổi.
+Phải biết khi ấy Cố Xán mới bốn, năm tuổi.
 
-Hiện giờ Cố Sán còn chưa tới năm mươi, đã là quan môn đệ tử của thành chủ Bạch Đế thành, nổi tiếng là “người biết nói lý” ở Trung Thổ Thần Châu.
+Hiện giờ Cố Xán còn chưa tới năm mươi, đã là quan môn đệ tử của thành chủ Bạch Đế thành, nổi tiếng là “người biết nói lý” ở Trung Thổ Thần Châu.
 
-Nếu nói lúc nhỏ Trần Bình An không được phép sợ phiền, thành thói quen rồi mới rất không sợ phiền, vậy tính kiên nhẫn của Cố Sán quả thật là trời sinh.
+Nếu nói lúc nhỏ Trần Bình An không được phép sợ phiền, thành thói quen rồi mới rất không sợ phiền, vậy tính kiên nhẫn của Cố Xán quả thật là trời sinh.
 
-Dù hôm nay gặp lại Trần Bình An, Tống Tập Tân vẫn thấy Cố Sán giống một tu sĩ thuần túy hơn. Đó là dã tu trời sinh, hay nói cách khác, là đích truyền Bạch Đế thành trời sinh.
+Dù hôm nay gặp lại Trần Bình An, Tống Tập Tân vẫn thấy Cố Xán giống một tu sĩ thuần túy hơn. Đó là dã tu trời sinh, hay nói cách khác, là đích truyền Bạch Đế thành trời sinh.
 
-Hắn tin chắc trong trăm năm tới, Cố Sán nhất định sẽ là một trong những tu sĩ thiên tài nổi bật nhất Trung Thổ Thần Châu. Hoặc có lẽ, chẳng có “một trong”?
+Hắn tin chắc trong trăm năm tới, Cố Xán nhất định sẽ là một trong những tu sĩ thiên tài nổi bật nhất Trung Thổ Thần Châu. Hoặc có lẽ, chẳng có “một trong”?
 
 Nghĩ đến đây, Tống Tập Tân cười, nói khẽ:
 
@@ -362,7 +362,7 @@ Có điều bây giờ, chắc phải đổi thành hỏi kiếm.
 
 Nửa bằng hữu Dư Thời Vụ đã thức thời rời đi. Dư Thời Vụ chỉ có điểm này là tốt nhất: lời khó nghe chịu nói một hai lần, nhưng không nói mãi, không khiến người ta phiền.
 
-Quay lưng về cửa miếu Tế Độc, một bộ áo xanh chậm rãi bước đi. Kiếm khách trời sinh thuận tay trái đeo kiếm bên phải, ngón cái tay phải đặt lên chuôi, từ tốn đẩy kiếm ra khỏi vỏ.
+Quay lưng về cửa miếu Đại Độc, một bộ áo xanh chậm rãi bước đi. Kiếm khách trời sinh thuận tay trái đeo kiếm bên phải, ngón cái tay phải đặt lên chuôi, từ tốn đẩy kiếm ra khỏi vỏ.
 
 Thanh trường kiếm ấy tên “Dạ Du”.
 
@@ -800,23 +800,23 @@ Mặt Dục Nhan phu nhân cứng lại.
 
 Thiệu Vân Nham cười lớn mãi.
 
-Lão kiếm tiên Tề Đình Tế dung mạo tuấn mỹ chọn nơi khai tông lập phái ngoài dự liệu mọi người. Không phải Trung Thổ Thần Châu rộng lớn nhất, cũng không phải Ngai Ngai châu có Thần Tài Lưu thị, mà là Nam Bà Sa châu đã không còn thuần nho.
+Lão kiếm tiên Tề Đình Tể dung mạo tuấn mỹ chọn nơi khai tông lập phái ngoài dự liệu mọi người. Không phải Trung Thổ Thần Châu rộng lớn nhất, cũng không phải Ngai Ngai châu có Thần Tài Lưu thị, mà là Nam Bà Sa châu đã không còn thuần nho.
 
-Tề Đình Tế thường tới trò chuyện vài câu với Lục Chi. Chẳng che giấu, lão rõ ràng muốn nàng làm thủ tịch cung phụng. Lui một bước, làm khách khanh tông môn cũng được.
+Tề Đình Tể thường tới trò chuyện vài câu với Lục Chi. Chẳng che giấu, lão rõ ràng muốn nàng làm thủ tịch cung phụng. Lui một bước, làm khách khanh tông môn cũng được.
 
 Nàng đương nhiên không muốn làm cung phụng. Còn khách khanh không chịu nhiều ràng buộc, thật ra có thể cân nhắc.
 
-Dù sao đều là kiếm tu Kiếm Khí Trường Thành. Những lần Tề Đình Tế xuất kiếm ở Hạo Nhiên thiên hạ quả thật chưa khiến người ta thất vọng. Nhất là chặng cuối Trần Thuần An rời Nam Bà Sa châu ra biển, chính Tề Đình Tế một mình cầm kiếm hộ đạo cho vị thuần nho ấy.
+Dù sao đều là kiếm tu Kiếm Khí Trường Thành. Những lần Tề Đình Tể xuất kiếm ở Hạo Nhiên thiên hạ quả thật chưa khiến người ta thất vọng. Nhất là chặng cuối Trần Thuần An rời Nam Bà Sa châu ra biển, chính Tề Đình Tể một mình cầm kiếm hộ đạo cho vị thuần nho ấy.
 
 Cuối cùng Trần Thuần An thành công giữ kiếm khách đại yêu Lưu Xoa lại Hạo Nhiên thiên hạ, không để vị đại yêu vương tọa trở về Man Hoang.
 
 Thế nhưng Hạo Nhiên thiên hạ, nhất là Trung Thổ Thần Châu, vẫn chỉ trích vị thuần nho sống khó hiểu, chết khó hiểu ấy rất nhiều. Họ thấy đại cục đã định, người gánh nhật nguyệt như đồ trang trí kia lại chưa giết nổi một đại yêu Phi Thăng cảnh. Lúc nên chết thì không chết, lúc có thể sống lại đi chết, không chịu đưa than ngày tuyết, cứ muốn dệt hoa trên gấm. Quả là tiếc mạng sợ chết đến một mức, cuối cùng giữ danh lại tới mức không thể hơn. Cả cuộc đại chiến, ngoài miễn cưỡng giữ được sơn hà Nam Bà Sa châu, chẳng có thành tích... Man Hoang thiên hạ hiện giờ thêm một Lưu Xoa thì sao?
 
-Nếu không phải Tề Đình Tế vì thế xuất kiếm một lần ở Trung Thổ Thần Châu, lời oán trách còn nhiều nữa.
+Nếu không phải Tề Đình Tể vì thế xuất kiếm một lần ở Trung Thổ Thần Châu, lời oán trách còn nhiều nữa.
 
-Kẻ bị hỏi kiếm trúng một kiếm vẫn cứng xương, nói dù Lưu Xoa ở Man Hoang, gom khí vận bước vào cảnh mười bốn thì đã sao? Tiêu Tiêu chẳng phải kiếm tu cảnh mười bốn? Chẳng phải cũng bị đẩy đến chiến trường thiên ngoại, tới nay chưa về, không về Man Hoang được? Thêm Lưu Xoa tính cái rắm. Tề Đình Tế thật có bản lĩnh thì trở lại Kiếm Khí Trường Thành, khắc thêm chữ trên đầu tường đi... Thế là lão chẳng buồn nói nữa, tặng hắn thêm một kiếm.
+Kẻ bị hỏi kiếm trúng một kiếm vẫn cứng xương, nói dù Lưu Xoa ở Man Hoang, gom khí vận bước vào cảnh mười bốn thì đã sao? Tiêu Tiêu chẳng phải kiếm tu cảnh mười bốn? Chẳng phải cũng bị đẩy đến chiến trường thiên ngoại, tới nay chưa về, không về Man Hoang được? Thêm Lưu Xoa tính cái rắm. Tề Đình Tể thật có bản lĩnh thì trở lại Kiếm Khí Trường Thành, khắc thêm chữ trên đầu tường đi... Thế là lão chẳng buồn nói nữa, tặng hắn thêm một kiếm.
 
-Một Ngọc Phác cảnh, Tề Đình Tế phải ra hai kiếm, chỉ có thể đánh trọng thương, lại không thể giết.
+Một Ngọc Phác cảnh, Tề Đình Tể phải ra hai kiếm, chỉ có thể đánh trọng thương, lại không thể giết.
 
 Vì thế khi về Nam Bà Sa châu tìm Lục Chi, lần ấy hiếm hoi lão không khuyên nàng gia nhập tông môn, chỉ lặng lẽ uống rượu.
 
@@ -826,7 +826,7 @@ Trong Hạo Nhiên thiên hạ, người nàng chịu nói thêm vài câu chỉ
 
 Lục Chi nói:
 
-- Tề Đình Tế nói đúng, tông môn của hắn có một kiếm tiên không quá giữ quy củ, ta sẽ nhận làm khách khanh.
+- Tề Đình Tể nói đúng, tông môn của hắn có một kiếm tiên không quá giữ quy củ, ta sẽ nhận làm khách khanh.
 
 Nàng lại bảo:
 
@@ -1026,7 +1026,7 @@ Trên chiếc đò mây, Khương Thượng Chân ngồi lan can, cười:
 
 Trần Bình An lắc đầu.
 
-Khi ở miếu Tế Độc, hắn và Vương Chu, một người trong phòng, một người ngoài cửa sổ, chỉ trò chuyện hai câu.
+Khi ở miếu Đại Độc, hắn và Vương Chu, một người trong phòng, một người ngoài cửa sổ, chỉ trò chuyện hai câu.
 
 Nàng hỏi:
 
@@ -1034,7 +1034,7 @@ Nàng hỏi:
 
 Hắn hỏi ngược:
 
-- Ngươi nghĩ kỹ rồi, thật muốn làm Tế Độc công?
+- Ngươi nghĩ kỹ rồi, thật muốn làm Đại Độc công?
 
 Kết quả cả hai đều không trả lời.
 
@@ -1128,11 +1128,11 @@ Cung phụng hộ sơn, hữu hộ pháp núi Lạc Phách Chu Mễ Lạp.
 
 Tưởng Khứ, Trương Gia Trinh. Triệu Thụ Hạ, Triệu Loan.
 
-Sầm Uyên Ky, Nguyên Bảo, Nguyên Lai. A Man, tên thật Chu Tuấn Thần.
+Sầm Uyên Cơ, Nguyên Bảo, Nguyên Lai. A Man, tên thật Chu Tuấn Thần.
 
 Kiếm tu Tiên Nhân cảnh Khương Thượng Chân, võ phu Viễn Du cảnh đỉnh phong Chủng Thu. Kiếm tu cảnh giới viên mãn Mễ Dụ,[?] kiếm tu Nguyên Anh Thôi Ngôi.
 
-Cung phụng ký danh, đạo nhân mù Cổ Thịnh, Triệu Đăng Cao, Điền Tửu Nhi. Tu sĩ Bắc Câu Lô Châu Đỗ Văn Tư, kiếm tu Kim Đan Bàng Lan Khê.
+Cung phụng ký danh, đạo nhân mù Giả Thịnh, Triệu Đăng Cao, Điền Tửu Nhi. Tu sĩ Bắc Câu Lô Châu Đỗ Văn Tư, kiếm tu Kim Đan Bàng Lan Khê.
 
 Chủ Hồ quốc Phái Tương, thủy giao Nguyên Anh Hạ cô nương,[?] Vân Tử ở Kỳ Đôn sơn.
 

@@ -406,7 +406,7 @@ Tạ Linh ngẩn ra. Từ Tiểu Kiều giải thích:
 
 - Hắn hỏi ngươi trả sơn thủy công báo bao nhiêu tiền thần tiên mới lọt vào bảng. Lưu sư đệ cũng muốn trả.
 
-Tạ Linh chỉ mỉm cười ngồi xuống, hai tay đặt lên gối, dáng vẻ phong nhã như thần tiên. Người trẻ tuổi sinh ở động thiên Ly Châu vốn có không ít người tuấn tú. Lâm Thủ Nhất, Mã Khổ Huyền, Cố Xán, Tống Tập Tân nay là phiên vương Tống Mục, cả Triệu Diêu phố Phúc Lộc, từ nhỏ đã nổi bật về dung mạo. Gần đây Bảo Bình châu cũng học theo các châu khác, bình chọn mười người trẻ tuổi dưới bốn mươi. Tạ Linh, kiếm tu đích truyền Long Tuyền, có tên trong đó.
+Tạ Linh chỉ mỉm cười ngồi xuống, hai tay đặt lên gối, dáng vẻ phong nhã như thần tiên. Người trẻ tuổi sinh ở động thiên Ly Châu vốn có không ít người tuấn tú. Lâm Thủ Nhất, Mã Khổ Huyền, Cố Xán, Tống Tập Tân nay là phiên vương Tống Mục, cả Triệu Dao phố Phúc Lộc, từ nhỏ đã nổi bật về dung mạo. Gần đây Bảo Bình châu cũng học theo các châu khác, bình chọn mười người trẻ tuổi dưới bốn mươi. Tạ Linh, kiếm tu đích truyền Long Tuyền, có tên trong đó.
 
 Lưu Tiện Dương cúi đầu lật báo lần nữa, vẫn không thấy tên mình, bèn mắng thầm. Hắn vừa đúng bốn mươi mốt tuổi. Lớn hơn Trần Bình An hai tuổi, lúc trẻ hắn thích khai tuổi mụ cho ra vẻ trưởng thành. Giờ lại chỉ muốn tính tuổi tròn. Hắn đâu phải hơi để ý hư danh. Hắn rất để ý!
 

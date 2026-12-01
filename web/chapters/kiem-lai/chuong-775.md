@@ -492,7 +492,7 @@ Nghe nói hắn nhờ độ thuyền nhà mình mua đủ thứ trên núi dùng
 
 Trịnh Đại Phong trông cửa chính, xuất thân võ phu thuần túy, đã đi tòa thiên hạ thứ năm.
 
-Sầm Uyên Ky có tên trong gia phả tổ sư đường núi Lạc Phách, đồng thời là đệ tử ký danh của Chu Liễm. Tiểu cô nương luyện quyền rất dụng tâm, mỗi ngày đều đi đi lại lại trên đường lên đỉnh núi. Lưu Thập Lục nhìn thấy, định tìm cơ hội hợp với quy củ trên núi để chỉ điểm nàng mấy câu về quyền pháp, quyền lý.
+Sầm Uyên Cơ có tên trong gia phả tổ sư đường núi Lạc Phách, đồng thời là đệ tử ký danh của Chu Liễm. Tiểu cô nương luyện quyền rất dụng tâm, mỗi ngày đều đi đi lại lại trên đường lên đỉnh núi. Lưu Thập Lục nhìn thấy, định tìm cơ hội hợp với quy củ trên núi để chỉ điểm nàng mấy câu về quyền pháp, quyền lý.
 
 Hai tỷ đệ Nguyên Bảo và Nguyên Lai[?] là đệ tử đích truyền của Lô Bạch Tượng, nghe nói vừa rời núi Lạc Phách chưa bao lâu, cho nên trên núi càng vắng vẻ.
 
@@ -558,7 +558,7 @@ Võ phu, kiếm tu, nho sinh, luyện khí sĩ Đạo môn, đủ loại sơn tr
 
 Cũng có chút kỳ lạ.
 
-Hôm nay Chu Mễ Lạp kéo tên to con ngồi trên đỉnh núi, cùng nàng xem Sầm tỷ tỷ ngốc nghếch luyện quyền xuống núi. Thân hình Sầm Uyên Ky càng lúc càng nhỏ, khiến Tiểu Mễ Lạp vui vẻ đưa hai tay che miệng cười ha hả.
+Hôm nay Chu Mễ Lạp kéo tên to con ngồi trên đỉnh núi, cùng nàng xem Sầm tỷ tỷ ngốc nghếch luyện quyền xuống núi. Thân hình Sầm Uyên Cơ càng lúc càng nhỏ, khiến Tiểu Mễ Lạp vui vẻ đưa hai tay che miệng cười ha hả.
 
 Cười xong, thấy không ai nhắc nàng phải thục nữ một chút, Chu Mễ Lạp hơi buồn, bèn định nói chuyện vui. Nàng quay đầu, nhẹ giọng hỏi Lưu Thập Lục:
 

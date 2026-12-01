@@ -154,7 +154,7 @@ Thôi Đông Sơn tự vỗ đầu gối:
 
 - Đừng nói ngươi đi sớm, đã có người đi đường sớm hơn. Đừng nói ngươi đi cao, sớm đã có đường lên đỉnh núi.[?]
 
-Thiếu niên áo trắng quay đầu nhìn về phương bắc xa xôi. Bỗng hắn giơ tay, dùng hai ngón tay kẹp lấy phi kiếm truyền tin trở về từ Thần Cương phong. Trước đó hắn từng hỏi Khương Thượng Chân, năm xưa khi Tuân lão nhi đến thành Thận Cảnh, ngoài việc chính có lén đi gặp ai hay không.
+Thiếu niên áo trắng quay đầu nhìn về phương bắc xa xôi. Bỗng hắn giơ tay, dùng hai ngón tay kẹp lấy phi kiếm truyền tin trở về từ Thần Cáo phong. Trước đó hắn từng hỏi Khương Thượng Chân, năm xưa khi Tuân lão nhi đến thành Thận Cảnh, ngoài việc chính có lén đi gặp ai hay không.
 
 Thư hồi âm nói quả thật lão đã gặp người, nhưng ngay cả Khương Thượng Chân cũng bị giấu trong trống. Hẳn là Tuân lão nhân da mặt mỏng, ngại nói mình đi gặp tình nhân cũ.[?]
 
@@ -570,7 +570,7 @@ Nói vậy, nhưng khi đi đường, thủy thần nương nương ngẩng đ�
 
 Trần Bình An nói:
 
-- Ta có một đề nghị. Nương nương có thể dùng đạo quyết này làm một vụ mua bán với tông môn tiên gia nào thuận mắt, như Thần Khuyết phong của Ngọc Khuê tông, Vân Quật phúc địa, Phù Kê tông, hay Thái Bình sơn sau này nối lại hương khói tổ sư đường. Nếu cảm thấy một cô nương không gả hai nhà, ta đề nghị bán cho Khương Thượng Chân ở Vân Quật phúc địa.
+- Ta có một đề nghị. Nương nương có thể dùng đạo quyết này làm một vụ mua bán với tông môn tiên gia nào thuận mắt, như Thần Cáo phong của Ngọc Khuê tông, Vân Quật phúc địa, Phù Kê tông, hay Thái Bình sơn sau này nối lại hương khói tổ sư đường. Nếu cảm thấy một cô nương không gả hai nhà, ta đề nghị bán cho Khương Thượng Chân ở Vân Quật phúc địa.
 
 Thái Bình sơn còn phải đợi bảy tám chục năm, thủy thần nương nương hơn phân nửa cũng ngại, hắn có thể làm thay. Nhưng đó vẫn là ân tình của Bích Du cung, hắn chỉ chuyển lời với vị sơn chủ tương lai.
 

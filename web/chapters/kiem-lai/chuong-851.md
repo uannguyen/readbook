@@ -38,7 +38,7 @@ Lục Chi hít sâu một hơi, thần thái sáng láng, ngón cái nhẹ nhàn
 
 Là học lão đại kiếm tiên, Long Quân, Quan Chiếu vạn năm trước, ba người dắt tay nhau hỏi kiếm Man Hoang thiên hạ.
 
-Tề Đình Tế hiện giờ là nhất tông chi chủ, không nên tự tiện hỏi kiếm Thác Nguyệt Sơn. Long Tượng Kiếm Tông nếu như chỉ thiếu một thủ tịch cung phụng, vấn đề không lớn.
+Tề Đình Tể hiện giờ là nhất tông chi chủ, không nên tự tiện hỏi kiếm Thác Nguyệt Sơn. Long Tượng Kiếm Tông nếu như chỉ thiếu một thủ tịch cung phụng, vấn đề không lớn.
 
 Tả Hữu nói: "Ta sẽ hỏi Kiếm Tiêu Tiêu trước, nếu như còn có thể xuất kiếm, thì cùng đi đến núi Mặt Trăng."
 
@@ -72,7 +72,7 @@ Ngón cái Lục Chi chống lên chuôi kiếm: "Được đấy, ba cái chân
 
 Thần tài Lưu Tụ Bảo có thể là nhân vật cảm tạ ẩn quan trẻ tuổi nhất tuyến trên văn miếu. Về công về tư, hắn đều hy vọng ở bên kia Man Hoang thiên hạ đánh một trận nữa.
 
-Hơn nữa lần này mấy đại minh hữu của Ngai Ngai châu Lưu thị sẽ không là Úc Phán Thủy kia nữa, mà là đám người Trịnh Cư Trung cùng Bạch Đế thành, Long Tượng Kiếm Tông Tề Đình Tế, Ngọc Khuê Tông Vi Tranh, cùng với Phù Diêu châu Lưu Thuế.
+Hơn nữa lần này mấy đại minh hữu của Ngai Ngai châu Lưu thị sẽ không là Úc Phán Thủy kia nữa, mà là đám người Trịnh Cư Trung cùng Bạch Đế thành, Long Tượng Kiếm Tông Tề Đình Tể, Ngọc Khuê Tông Vi Tranh, cùng với Phù Diêu châu Lưu Thuế.
 
 Tiền tài trong thiên hạ tụ tán, xét đến cùng, chẳng qua chỉ là học vấn bốn chữ, phân phối lại một lần nữa.
 

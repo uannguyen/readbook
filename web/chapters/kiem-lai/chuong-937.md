@@ -194,7 +194,7 @@ Bạch Hoa thành, một tòa sơn môn chữ đầu Man Hoang tông, tông môn
 
 Chỗ chiến trường cổ Long Ngao phía sau bị kiếm quang quét sạch.
 
-Nhưng Trần Bình An cũng không quên nói ra, chiến công cụ thể của hai nơi này, sau chuyện Văn Miếu vẫn cần hỏi Tề Đình Tế bọn họ.
+Nhưng Trần Bình An cũng không quên nói ra, chiến công cụ thể của hai nơi này, sau chuyện Văn Miếu vẫn cần hỏi Tề Đình Tể bọn họ.
 
 Hạ lão phu tử ngồi xếp bằng, híp mắt vuốt râu mà cười, thống khoái thống khoái.
 
@@ -330,7 +330,7 @@ Nhưng một con Tiên Nhân Yêu tộc trong đó, bị một Kiếm tu Nguyên
 
 Lục Trầm mang bức quang âm Tẩu Mã Đồ kia lấy ra một đoạn ngắn, "âm dung tướng mạo" của những tu sĩ Yêu tộc kia, đều bị vị Lục chưởng giáo này làm thành một bức họa.
 
-Nhưng Lục Trầm biết Trần Bình An tính toán như thế nào, cho nên đem toàn bộ chiến công bên ngoài đại yêu nguyên hung, đều phân chia cho Tề Đình Tế Long Tượng Kiếm Tông cùng Trữ Diêu Phi Thăng thành.
+Nhưng Lục Trầm biết Trần Bình An tính toán như thế nào, cho nên đem toàn bộ chiến công bên ngoài đại yêu nguyên hung, đều phân chia cho Tề Đình Tể Long Tượng Kiếm Tông cùng Trữ Diêu Phi Thăng thành.
 
 Những chiến công kinh thế hãi tục này, văn miếu Trung Thổ đều sẽ cẩn thận ghi lại từng chữ một.
 

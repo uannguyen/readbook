@@ -146,7 +146,7 @@ Trần Bình An hiểu rõ trong lòng, nháy mắt hiểu vì sao mình sẽ �
 
 Mà Bùi Tiền có được một bộ bối tử hoàn chỉnh, lại là một nhân quả một phần cơ duyên thuộc về nó, cho nên nó liền nhìn thấy câu văn tự kia.
 
-Tấm Vân Mộng Trường Tùng tiểu cung kia quả nhiên phỏng tay. Cái này có phải có thể nói, rất nhiều nhân quả mạch lạc hư vô mờ mịt ở Hạo Nhiên Thiên Hạ có thể có có có thể có có không, ở trên thuyền hàng đêm, sẽ được thể hiện cực lớn? Ví dụ như Thanh Ngưu đạo sĩ, Triệu Diêu cưỡi xe đẩy rời khỏi Ly Châu động thiên, lão quan chủ của Đông Hải quan đạo quan, bức hình đồ chân thật lão tổ tông Ngẫu Hoa phúc địa kia của lão tổ tông Ngũ Nhạc. Cầu Khách, người què chân lừa, Bùi Tiền ở trên tiểu thuyết diễn nghĩa từng xem chuyện giang hồ của hắn. Bùi Tiền lúc nhỏ, đã tâm tâm niệm niệm muốn có một con lừa, cùng nhau đi giang hồ. Ngũ Tùng tiên sinh của cửa hàng binh khí, Bạch Dã tiên kiếm Thái Bạch một đoạn mũi kiếm, đeo kiếm dạo đêm...
+Tấm Vân Mộng Trường Tùng tiểu cung kia quả nhiên phỏng tay. Cái này có phải có thể nói, rất nhiều nhân quả mạch lạc hư vô mờ mịt ở Hạo Nhiên Thiên Hạ có thể có có có thể có có không, ở trên thuyền hàng đêm, sẽ được thể hiện cực lớn? Ví dụ như Thanh Ngưu đạo sĩ, Triệu Dao cưỡi xe đẩy rời khỏi Ly Châu động thiên, lão quan chủ của Đông Hải quan đạo quan, bức hình đồ chân thật lão tổ tông Ngẫu Hoa phúc địa kia của lão tổ tông Ngũ Nhạc. Cầu Khách, người què chân lừa, Bùi Tiền ở trên tiểu thuyết diễn nghĩa từng xem chuyện giang hồ của hắn. Bùi Tiền lúc nhỏ, đã tâm tâm niệm niệm muốn có một con lừa, cùng nhau đi giang hồ. Ngũ Tùng tiên sinh của cửa hàng binh khí, Bạch Dã tiên kiếm Thái Bạch một đoạn mũi kiếm, đeo kiếm dạo đêm...
 
 Bùi Tiền nhìn sư phụ trầm ngâm không nói, nhẹ nhàng hỏi: "Có phiền toái?"
 

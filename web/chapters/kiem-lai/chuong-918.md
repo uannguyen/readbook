@@ -102,7 +102,7 @@ Trần Bình An hỏi: "Nếu Lý Liễu hoặc là Mã Khổ Huyền thấy đ�
 
 Cho tới nay, Trần Bình An luôn nghĩ lầm văn tự này xuất phát từ bút tích của Lý Liễu hoặc là Mã Khổ Huyền.
 
-Đạo tổ lắc đầu nói: "Không nhất định. Những gì Lý Liễu nhìn thấy, có thể là Đổng Thủy Tỉnh giống như thay người khác đòi nợ, hoặc là Lâm Thủ Nhất "Đạo tâm thủ nhất". Điều Mã Khổ Huyền nhìn thấy, có thể là Hỏa Thần Nguyễn Tú, hoặc là thuỷ thần Lý Liễu. Thứ Cố Xán nhìn thấy, có thể là Tống Tập Tân, hoặc là Triệu Diêu vẽ rồng điểm mắt, thứ Nguyễn Tú nhìn thấy, có thể là chữ viết của ngõ Nê Bình Trần Bình An hoặc là Lưu Tiện Dương. Chỉ có thể xác định một điểm, mặc kệ ai nhìn thấy, đều không phải bút tích của mình."
+Đạo tổ lắc đầu nói: "Không nhất định. Những gì Lý Liễu nhìn thấy, có thể là Đổng Thủy Tỉnh giống như thay người khác đòi nợ, hoặc là Lâm Thủ Nhất "Đạo tâm thủ nhất". Điều Mã Khổ Huyền nhìn thấy, có thể là Hỏa Thần Nguyễn Tú, hoặc là thuỷ thần Lý Liễu. Thứ Cố Xán nhìn thấy, có thể là Tống Tập Tân, hoặc là Triệu Dao vẽ rồng điểm mắt, thứ Nguyễn Tú nhìn thấy, có thể là chữ viết của ngõ Nê Bình Trần Bình An hoặc là Lưu Tiện Dương. Chỉ có thể xác định một điểm, mặc kệ ai nhìn thấy, đều không phải bút tích của mình."
 
 Đạo tổ cười nói: "Khi các ngươi nhận định một chuyện trong lòng, sẽ không ngừng tìm kiếm lý do cùng luận cứ, để chống đỡ phần nhận thức này của các ngươi. Diêu công, Đồ tử, ngỗ tác, mộc tượng, tiều phu tìm củi, ngư ông tìm cá, đơn giản là một nghề, đều có khác biệt, như vậy đối đãi cùng một thế giới, sẽ có trọng điểm của mỗi người."
 
@@ -358,9 +358,9 @@ Thái Sử cục, thuật tính cục, xây dựng thế cục, trước đó kh
 
 Lịch pháp khắc trong đó, lại được gọi là Lân Đài. Phân giới cục mới được thiết lập, phụ trách chưởng quản sách vẽ vảy vàng của lịch triều lịch đại hoàng gia.
 
-Mà cái ngôn cục kia, là do Lễ bộ tập hợp ngôn ngữ phương, thị lang Triệu Diêu cụ thể trụ trì việc này, cuối cùng gửi ở Khâm Thiên Giám.
+Mà cái ngôn cục kia, là do Lễ bộ tập hợp ngôn ngữ phương, thị lang Triệu Dao cụ thể trụ trì việc này, cuối cùng gửi ở Khâm Thiên Giám.
 
-Đây là một khoản chi tiêu to lớn liên quan đến tiền thần tiên, Hộ bộ mắng chửi mẹ không ít, bởi vì Triệu Diêu từng làm ở Hộ bộ mấy ngày, cho nên nói vị Lễ bộ thị lang đột nhiên địa vị cao này là bại gia tử bán ruộng gia sản. Đám người Binh bộ kia to gan không thể trêu vào, Triệu Diêu ngươi là một quan viên Lễ bộ, động mồm mép cãi nhau không quan trọng, đánh nhau là có nhục nhã.
+Đây là một khoản chi tiêu to lớn liên quan đến tiền thần tiên, Hộ bộ mắng chửi mẹ không ít, bởi vì Triệu Dao từng làm ở Hộ bộ mấy ngày, cho nên nói vị Lễ bộ thị lang đột nhiên địa vị cao này là bại gia tử bán ruộng gia sản. Đám người Binh bộ kia to gan không thể trêu vào, Triệu Dao ngươi là một quan viên Lễ bộ, động mồm mép cãi nhau không quan trọng, đánh nhau là có nhục nhã.
 
 Trong Khâm Thiên Giám, vô hình trung cũng có phân chia cao thấp, xem trời đất, xem thường tướng địa, xem thường tướng địa chỉ biết làm từng bước, tuân theo lễ nghi tế tự cũ, tế tự lại khinh thường canh chừng, sau đó trong đó lịch pháp khoa địa vị siêu nhiên nhất, Linh Đài lang xuất thân Lân Đài Đài xuất thân, khảo định lịch pháp, thân phận thanh quý nhất, ai cũng xem thường.
 

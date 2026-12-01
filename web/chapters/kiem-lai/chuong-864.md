@@ -276,7 +276,7 @@ Nếu như không nói Lý Liễu và nữ tử kia.
 
 Đồng dạng còn có Lạc Phách Sơn Trần Bình An, Long Tuyền Kiếm Tông Lưu Tiện Dương, Bạch Đế Thành Cố Xán. Ngõ Hạnh Hoa Mã Khổ Huyền.
 
-Tống Tập Tân ngõ Nê Bình, phiên vương Đại Ly. Phố Phúc Lộc Triệu Diêu, kinh thành Đại Ly Hình bộ Thị Lang. Phố Đào Diệp Tạ Linh, đích truyền Long Tuyền Kiếm Tông. Đốc tạo nha thự Lâm Thủ Nhất.
+Tống Tập Tân ngõ Nê Bình, phiên vương Đại Ly. Phố Phúc Lộc Triệu Dao, kinh thành Đại Ly Hình bộ Thị Lang. Phố Đào Diệp Tạ Linh, đích truyền Long Tuyền Kiếm Tông. Đốc tạo nha thự Lâm Thủ Nhất.
 
 Đương nhiên còn có Lý Bảo Bình, Lý Hòe của thư viện Sơn Nhai.
 

@@ -2,7 +2,7 @@
 
 Năm Gia Xuân thứ ba, Bạch Dã dùng một kiếm tiễn lão tú tài ra khỏi tòa thiên hạ thứ năm.
 
-Lão tú tài sau đó đi thăm Bạch Trạch. Đến khi trở về Văn miếu Trung Thổ thì đã là năm Gia Xuân thứ tư. Lại đến lúc lão tới đất Đại Ly ở miền giữa Bảo Bình Châu, gặp lại đệ tử năm xưa, cùng đứng bên bờ Tề Độ vừa thay da đổi thịt, thì đã sang đầu xuân năm Gia Xuân thứ năm. Dương liễu buông cành, cỏ cây xanh tốt, chim oanh bay lượn. Lũ trẻ tan học sớm, thả diều lên cao theo gió.
+Lão tú tài sau đó đi thăm Bạch Trạch. Đến khi trở về Văn miếu Trung Thổ thì đã là năm Gia Xuân thứ tư. Lại đến lúc lão tới đất Đại Ly ở miền giữa Bảo Bình Châu, gặp lại đệ tử năm xưa, cùng đứng bên bờ Đại Độc vừa thay da đổi thịt, thì đã sang đầu xuân năm Gia Xuân thứ năm. Dương liễu buông cành, cỏ cây xanh tốt, chim oanh bay lượn. Lũ trẻ tan học sớm, thả diều lên cao theo gió.
 
 Giữa cảnh xuân ấm áp ấy, lão tú tài lại nhăn mặt. Lão hỏi Thôi Sàm đứng cạnh mình có nghĩ ra cái tên nào hay cho tòa thiên hạ thứ năm hay chưa.
 

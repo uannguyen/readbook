@@ -188,7 +188,7 @@ Trong số tổ sư Tam Giáo, công nhận Đạo Tổ tính tình kém nhất,
 
 Trong chiến dịch không thấy ghi lại kia, chính là đạo sĩ bộ dáng thiếu niên kia, pháp tướng đội trời đạp đất, trong tay túm thân thể to lớn của binh gia sơ tổ, lần lượt đập về phía vị kiếm tu kia.
 
-Bạch Trạch nói: "Cố ý buông tha Tửu Tuyền Tông và Đại Nhạc Thanh Sơn, không đại khai sát giới như ở Bạch Hoa Thành, Tiên Trâm Thành, Duệ Lạc Hà và Thác Nguyệt Sơn. Tề Đình Tế mấy người, một đường làm theo. Trừ lúc Lục Chi uống rượu ở Tửu Tuyền Tông, có nhóm tu sĩ thấy sắc nảy ý, chém chết nàng, ngoài ra hai nơi này đều không có sóng gió gì."
+Bạch Trạch nói: "Cố ý buông tha Tửu Tuyền Tông và Đại Nhạc Thanh Sơn, không đại khai sát giới như ở Bạch Hoa Thành, Tiên Trâm Thành, Duệ Lạc Hà và Thác Nguyệt Sơn. Tề Đình Tể mấy người, một đường làm theo. Trừ lúc Lục Chi uống rượu ở Tửu Tuyền Tông, có nhóm tu sĩ thấy sắc nảy ý, chém chết nàng, ngoài ra hai nơi này đều không có sóng gió gì."
 
 Trần Thanh Đô cười nói: "Ẩn quan cuối cùng này, nên vẫn mềm lòng."
 

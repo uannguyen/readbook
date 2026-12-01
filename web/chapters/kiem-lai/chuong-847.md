@@ -162,7 +162,7 @@ Khách nhân dựa vào đóa hoa xanh, bạch y khanh tướng Liễu Thất La
 
 Phó Hòe thích một bộ bạch y hành tẩu thiên hạ, là đại đệ tử Trịnh Cư Trung của Bạch Đế thành. Phó câm có được một hồ lô dưỡng kiếm của lão tổ tông. Hồ lô dưỡng kiếm này, tên cực kỳ quái, chỉ một chữ "Ba". Phi kiếm ôn dưỡng ra là cứng cỏi nhất. Đương nhiên trọng yếu nhất, vẫn là Phó chớ có đẹp. Về phần bản mạng phi kiếm là cái gì, hồ lô dưỡng kiếm như thế nào, cũng chỉ là dệt hoa trên gấm.
 
-Tề Đình Tế, đến từ Kiếm Khí Trường Thành, nghe nói cực kỳ tuấn mỹ, nữ tử từng gặp, đều nói Tề Kiếm Tiên không già chút nào, về phần kiếm thuật như thế nào, càng không cần nhiều lời.
+Tề Đình Tể, đến từ Kiếm Khí Trường Thành, nghe nói cực kỳ tuấn mỹ, nữ tử từng gặp, đều nói Tề Kiếm Tiên không già chút nào, về phần kiếm thuật như thế nào, càng không cần nhiều lời.
 
 Mà Tào Từ kia, trẻ tuổi nhất, đã là quyền cao như thần minh.
 

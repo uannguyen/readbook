@@ -2,7 +2,7 @@
 
 Nhìn hạt kê nhỏ dùng sức cười ngây ngô, Bùi Tiền có chút bất đắc dĩ, may mà là ngươi vị Hữu hộ pháp Lạc Phách Sơn này, bằng không đừng nói là đổi thành Trần Linh Quân, cho dù là Tào Tình Lãng học sinh đắc ý như vậy, ngày mai cũng không xong.
 
-Chu Mễ Hạt cáo từ một tiếng, chạy vội rời đi, đi phòng của mình một chuyến, lúc nàng trở về, mang theo một túi lớn hạt dưa, một túi nhỏ cá khô.
+Chu Mễ Lạp cáo từ một tiếng, chạy vội rời đi, đi phòng của mình một chuyến, lúc nàng trở về, mang theo một túi lớn hạt dưa, một túi nhỏ cá khô.
 
 Trần Bình An đứng ở cửa sổ bên kia, nhìn sắc trời, sau đó kẹp ra một tấm Thiêu Đăng Phù, chậm rãi thiêu đốt, không khác gì hai tấm phù lục lúc trước. Hai ngón tay bắt kiếm quyết, mặc niệm một chữ khởi, một kiếm khí màu vàng như giao long trườn đi, cuối cùng đầu đuôi nối tiếp, ở trong phòng vẽ ra một cái hình tròn lớn màu vàng, tạo ra một tòa thuật pháp cấm địa của lôi trì màu vàng, phù trận khí tượng, gần như một tòa tiểu thiên địa.
 

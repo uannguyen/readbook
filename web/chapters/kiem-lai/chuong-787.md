@@ -230,7 +230,7 @@ Vu Lộc và Tạ Tạ cũng đều rất tốt. Một người tầm mắt rộ
 
 Tiểu cô nương Thạch Xuân Gia đã sớm gả làm vợ người, con của nàng qua vài năm nữa cũng sẽ thành thiếu niên.
 
-Triệu Diêu học thuật, học đạo đều có thành tựu, đã đi tòa thiên hạ thứ năm. Tuy hắn vẫn thật sự không buông được khúc mắc về ấn chữ Xuân, nhưng người trẻ tuổi càng chịu so đo với chính mình trong một hai chuyện, tương lai tiền đồ càng lớn. Đương nhiên điều kiện tiên quyết là đọc đủ nhiều sách, hơn nữa không làm giá sách hai chân.
+Triệu Dao học thuật, học đạo đều có thành tựu, đã đi tòa thiên hạ thứ năm. Tuy hắn vẫn thật sự không buông được khúc mắc về ấn chữ Xuân, nhưng người trẻ tuổi càng chịu so đo với chính mình trong một hai chuyện, tương lai tiền đồ càng lớn. Đương nhiên điều kiện tiên quyết là đọc đủ nhiều sách, hơn nữa không làm giá sách hai chân.
 
 Một lão giả bỗng hiện ra bên cạnh lão tú tài, mỉm cười nói:
 

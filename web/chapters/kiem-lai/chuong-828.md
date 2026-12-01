@@ -14,7 +14,7 @@ Tiếp đó là đại quản gia Chu Liễm, cung phụng hộ sơn Chu Mễ L�
 
 Hôm nay, loại ghế ấy tất nhiên sẽ tăng thêm mấy chiếc. Chẳng hạn như chưởng luật Trường Mệnh, tiên sinh phòng thu chi Vi Văn Long, Mễ Dụ, cung phụng Thôi Ngôi, Phái Tương và Hạ Bì[?].
 
-Loại tiếp theo dành cho những người tuy đã ghi tên trong gia phả sơn thủy, nhưng xét vai vế vẫn là hàng đệ tử đời sau, như Sầm Uyên Ky, Nguyên Bảo, Nguyên Lai. Còn có cung phụng, khách khanh, như ba thầy trò Cổ Thịnh ở ngõ Kỵ Long, Đỗ Văn Tư và Bàng Lan Khê của Phi Ma tông. Hai người sau là khách khanh ký danh của núi Lạc Phách.
+Loại tiếp theo dành cho những người tuy đã ghi tên trong gia phả sơn thủy, nhưng xét vai vế vẫn là hàng đệ tử đời sau, như Sầm Uyên Cơ, Nguyên Bảo, Nguyên Lai. Còn có cung phụng, khách khanh, như ba thầy trò Giả Thịnh ở ngõ Kỵ Long, Đỗ Văn Tư và Bàng Lan Khê của Phi Ma tông. Hai người sau là khách khanh ký danh của núi Lạc Phách.
 
 Cuối cùng mới là hơn ba mươi vị khách từ các châu Hạo Nhiên đến xem lễ.
 
@@ -144,7 +144,7 @@ Cho nên lần này tới nhà làm khách, Lưu Cảnh Long vừa chúc mừng 
 
 Đứng đầu mười người trẻ tuổi là Mã Khổ Huyền của Chân Vũ sơn. Ngoài Tạ Linh, còn có kiếm tu Nguyên Anh Lưu Bá Kiều, tu sĩ Nguyên Anh Khương Dao[?] của Vân Lâm Khương thị, Chu Củ của thư viện Quan Hồ, người đã ba lần lên xuống giữa danh hiệu quân tử và hiền nhân, vẫn vui vẻ không biết mệt; cùng kiếm tu ở bình cảnh Kim Đan Tùy Hữu Biên của Chân Cảnh tông.
 
-Những người còn lại đều là gương mặt mới nổi lên trong đại chiến, như Dư Thời, tu sĩ Binh gia, sư bá của Mã Khổ Huyền.
+Những người còn lại đều là gương mặt mới nổi lên trong đại chiến, như Dư Thời Vụ, tu sĩ Binh gia, sư bá của Mã Khổ Huyền.
 
 Bảo Bình Châu còn có mười người dự khuyết. Trong đó có thiếu niên kiếm tu Chính Dương sơn tên Ngô Đề Kinh, được xem là hạt giống kiếm tiên. Lúc Chính Dương sơn thăng tông môn, thiếu niên cũng được sơn chủ thu làm quan môn đệ tử.
 
@@ -172,7 +172,7 @@ Lý Hi Thánh dẫn thư đồng Thôi Tứ du lịch Thiên Ngung động thiê
 
 Chung Khôi cùng Cao Thừa, thành chủ Kinh Quan thành trong Quỷ Vực cốc, được Á Thánh hộ tống từ Thác Nguyệt sơn của Man Hoang trở lại Hạo Nhiên, rồi theo vị lão hòa thượng thích nói lời canh gà kia sang Phật quốc phương tây.
 
-Cố Sán, quan môn đệ tử của thành chủ Bạch Đế thành, hiện ở Phù Diêu Châu. Nghe nói hắn tình cờ tìm được một bí cảnh tiểu động thiên, đang bế quan luyện hóa.
+Cố Xán, quan môn đệ tử của thành chủ Bạch Đế thành, hiện ở Phù Diêu Châu. Nghe nói hắn tình cờ tìm được một bí cảnh tiểu động thiên, đang bế quan luyện hóa.
 
 Tông chủ Phi Ma tông Trúc Tuyền đã tới thượng tông ở Trung Thổ.
 
@@ -364,7 +364,7 @@ Lưu Tiện Dương nói chuyện với Ngụy Tấn xong, bước nhanh tới b
 
 Sắc mặt Hàn Trừng Giang cứng đờ, người cũng căng lên. Hắn quay đầu, cố nặn ra nụ cười với Lưu Tiện Dương, mắt nhìn thẳng.
 
-Lâm Thủ Nhất, người coi miếu ở Tề Độ, nheo mắt. Đổng Thủy Tỉnh, vị Xa Đao Nhân kia, nhếch khóe miệng.
+Lâm Thủ Nhất, người coi miếu ở Đại Độc, nheo mắt. Đổng Thủy Tỉnh, vị Xa Đao Nhân kia, nhếch khóe miệng.
 
 Trán người đọc sách Hàn Trừng Giang lập tức đổ mồ hôi.
 
@@ -386,7 +386,7 @@ Phạm Nhị, Tôn Gia Thụ, Kim Túc thì chuyện trò với vị Tài thần
 
 Sơn quân Ngụy Bách, nữ tử kiếm tiên Tạ Tùng Hoa, Viên Linh Điện ở Chỉ Huyền phong, Úc Dận Phu và Lâm Quân Bích, năm người đến từ bốn châu, cũng nói chuyện hết sức vui vẻ.
 
-Những người xuất thân hai cửa hàng thuộc “một mạch ngõ Kỵ Long” gồm Thạch Nhu, A Man ít nói, đạo nhân mù Cổ Thịnh, Triệu Đăng Cao và Điền Tửu Nhi, đi cùng Trương Gia Trinh và Tưởng Khứ, hai người từng làm nhị chưởng quầy, tiểu nhị, cũng từng đến ngõ Kỵ Long.
+Những người xuất thân hai cửa hàng thuộc “một mạch ngõ Kỵ Long” gồm Thạch Nhu, A Man ít nói, đạo nhân mù Giả Thịnh, Triệu Đăng Cao và Điền Tửu Nhi, đi cùng Trương Gia Trinh và Tưởng Khứ, hai người từng làm nhị chưởng quầy, tiểu nhị, cũng từng đến ngõ Kỵ Long.
 
 Lão đạo nhân vuốt râu cười, tinh thần khoan khoái. Chẳng còn cách nào, hôm nay lại thăng quan, muốn ngăn cũng không ngăn được. Cung phụng núi Lạc Phách chia ba bậc, hắn cứ nằm yên hưởng phúc mà thành cung phụng bậc hai.
 
@@ -548,7 +548,7 @@ Bùi Tiền nói:
 
 - Sư phụ, ai làm thủ tịch con cũng không có ý kiến, chỉ nghe sư phụ và chưởng luật. Có điều, con đề nghị để Chu Phì làm thứ tịch cung phụng, tránh lộ thân phận Khương lão tông chủ của hắn.
 
-Khương lão tông chủ Ngọc Khuê tông? Chính là vị ở Đồng Diệp Châu, lại nổi danh tại Bắc Câu Lô Châu, vị đại kiếm tiên cuối cùng gần như một mình bảo vệ Thần Cương phong?
+Khương lão tông chủ Ngọc Khuê tông? Chính là vị ở Đồng Diệp Châu, lại nổi danh tại Bắc Câu Lô Châu, vị đại kiếm tiên cuối cùng gần như một mình bảo vệ Thần Cáo phong?
 
 Mí mắt Trần Linh Quân giật giật. Hắn lập tức cẩn thận nhớ lại mấy lần Chu Phì huynh đệ đến làm khách, mình có lời nào thất lễ, việc nào mạo phạm hay không.
 
@@ -714,7 +714,7 @@ Nàng không dám nói thêm, vội hành lễ vạn phúc:
 
 - Đa tạ sơn chủ.
 
-Khương Thượng Chân cảm khái vô cùng. Còn bảo không phải nhất ngôn đường? Nếu ở tổ sư đường Thần Cương phong, đã có bao nhiêu người nhổ nước bọt vào mình, đập ghế rồi?
+Khương Thượng Chân cảm khái vô cùng. Còn bảo không phải nhất ngôn đường? Nếu ở tổ sư đường Thần Cáo phong, đã có bao nhiêu người nhổ nước bọt vào mình, đập ghế rồi?
 
 Trần Bình An cười dịu giọng:
 
@@ -906,7 +906,7 @@ Sau này chuyện trò với A Lương, hắn mới biết từ vạn năm trư�
 
 Trần Bình An bật cười, xoay người đi về phía cửa chính tổ sư đường.
 
-Về thắng bại trong vấn tâm cục giấc mộng thứ hai, từ lúc ở Tề Độ, hắn thật ra đã hiểu. Muốn thắng đại sư huynh Thôi Sàm, trước hết phải có tâm khí rằng mình có thể thắng Tú Hổ trên bàn cờ. Có tâm ấy chưa chắc thắng; không có, mọi chuyện chắc chắn đều thôi.
+Về thắng bại trong vấn tâm cục giấc mộng thứ hai, từ lúc ở Đại Độc, hắn thật ra đã hiểu. Muốn thắng đại sư huynh Thôi Sàm, trước hết phải có tâm khí rằng mình có thể thắng Tú Hổ trên bàn cờ. Có tâm ấy chưa chắc thắng; không có, mọi chuyện chắc chắn đều thôi.
 
 Một bộ thanh sam, đeo kiếm rời đi, mỉm cười nói:
 

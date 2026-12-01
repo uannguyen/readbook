@@ -172,7 +172,7 @@ Về phần Ngô Sương hàng như thế nào đi Thanh Minh thiên hạ, lại
 
 Mà con đường tu đạo của Ngô Sương giáng xuống, sở dĩ có thể trôi chảy như thế, tự nhiên là bởi vì Ngô Sương giáng xuống tu đạo như luyện binh, đúc đúc bách gia chi trưởng, giống như danh tướng mang binh, càng nhiều càng tốt.
 
-Người trảm long từng là lão đạo sĩ mù "Cổ Thịnh" kia trêu ghẹo nói: "Sơn chủ thật sự là phúc duyên tốt, cái này cũng gặp được, còn có thể bắt được, cung phụng ký danh ta ở trấn nhỏ mấy năm đó, đáng không oan."
+Người trảm long từng là lão đạo sĩ mù "Giả Thịnh" kia trêu ghẹo nói: "Sơn chủ thật sự là phúc duyên tốt, cái này cũng gặp được, còn có thể bắt được, cung phụng ký danh ta ở trấn nhỏ mấy năm đó, đáng không oan."
 
 Ngõ Kỵ Long, cửa hàng Thảo Đầu.
 

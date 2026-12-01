@@ -130,11 +130,11 @@ Trần Bình An cười đáp ứng việc này.
 
 Lục Trầm thần sắc khoan thai.
 
-Trần Bình An hỏi Tề Đình Tế trước hay là hỏi Lục Chi trước, bên trong có cất giấu một môn học vấn đối nhân xử thế.
+Trần Bình An hỏi Tề Đình Tể trước hay là hỏi Lục Chi trước, bên trong có cất giấu một môn học vấn đối nhân xử thế.
 
-Lục Chi nhất định sẽ đáp ứng, Tề Đình Tế thì không hẳn là vậy. Nếu hỏi Lục Chi trước, sẽ không nói, Tề Đình Tế không đáp ứng, sẽ làm mất phong phạm của Kiếm Tiên và tông chủ.
+Lục Chi nhất định sẽ đáp ứng, Tề Đình Tể thì không hẳn là vậy. Nếu hỏi Lục Chi trước, sẽ không nói, Tề Đình Tể không đáp ứng, sẽ làm mất phong phạm của Kiếm Tiên và tông chủ.
 
-Chỉ là Lục Trầm có chút bất ngờ, Tề Đình Tế chẳng những đáp ứng xuất kiếm, hơn nữa còn sớm có ý này? Tề Đình Tể lúc trước sau khi rời khỏi Kiếm Khí Trường Thành, trời cao đất rộng, không còn cản trở nữa, thật vất vả mới lấy tâm tính, buông tha mưu tính của Ngũ Thải Thiên Hạ đệ nhất nhân, đứng vững gót chân ở Hạo Nhiên Thiên Hạ, hôm nay nếu lựa chọn theo mọi người ra khỏi thành đưa kiếm, sinh tử chưa biết chừng, ai cũng không dám nói mình nhất định có thể còn sống rời khỏi Man Hoang Thiên Hạ. Mà Long Tượng Kiếm Tông, một khi mất đi tông chủ cùng thủ tịch cung phụng, dựa vào cái gì mà một kỵ tuyệt trần ở Hạo Nhiên Thiên Hạ? Nói không chừng ở Nam Bà Sa Châu kia, đều là tông môn kiếm đạo danh bất hữu thực.
+Chỉ là Lục Trầm có chút bất ngờ, Tề Đình Tể chẳng những đáp ứng xuất kiếm, hơn nữa còn sớm có ý này? Tề Đình Tể lúc trước sau khi rời khỏi Kiếm Khí Trường Thành, trời cao đất rộng, không còn cản trở nữa, thật vất vả mới lấy tâm tính, buông tha mưu tính của Ngũ Thải Thiên Hạ đệ nhất nhân, đứng vững gót chân ở Hạo Nhiên Thiên Hạ, hôm nay nếu lựa chọn theo mọi người ra khỏi thành đưa kiếm, sinh tử chưa biết chừng, ai cũng không dám nói mình nhất định có thể còn sống rời khỏi Man Hoang Thiên Hạ. Mà Long Tượng Kiếm Tông, một khi mất đi tông chủ cùng thủ tịch cung phụng, dựa vào cái gì mà một kỵ tuyệt trần ở Hạo Nhiên Thiên Hạ? Nói không chừng ở Nam Bà Sa Châu kia, đều là tông môn kiếm đạo danh bất hữu thực.
 
 Lục Trầm tò mò hỏi: "Tề lão kiếm tiên, vì sao nguyện ý như thế, tựa như không quá phù hợp tác phong làm việc nhất quán mưu rồi sau đó động của ngươi."
 
@@ -228,7 +228,7 @@ Ta ở Man Hoang thiên hạ xuất kiếm như thế nào, Lễ Thánh và văn
 
 Lục Trầm nhắc nhở: "Chư vị, trước khi đi, để bần đạo lắm miệng một câu, không đúng lúc hắt nước lạnh, của cải của Man Hoang thiên hạ không tệ, nói không chừng sẽ đụng phải mấy thần quái rất có thể đánh nhau."
 
-Trần Bình An, Trữ Diêu, Tề Đình Tế, Lục Chi, Hào Tố, năm vị kiếm tu, cực kỳ ăn ý, hiểu ý cười, đều không nói gì.
+Trần Bình An, Trữ Diêu, Tề Đình Tể, Lục Chi, Hào Tố, năm vị kiếm tu, cực kỳ ăn ý, hiểu ý cười, đều không nói gì.
 
 Xem thường Man Hoang thiên hạ, chính là xem thường Kiếm Khí Trường Thành ở đây sừng sững vạn năm.
 
@@ -244,7 +244,7 @@ Cho dù là ở bên nghị sự Văn Miếu, hầu như mỗi một vị bồi 
 
 Không nói đạo lữ Trữ Diêu của Trần Bình An.
 
-Chỉ nói lão kiếm tiên Tề Đình Tế khắc chữ trên đầu tường kia, xuất thân Hạo Nhiên, lại cho tới bây giờ chỉ coi Kiếm Khí Trường Thành là Lục Chi quê nhà, còn có cực ít xuất đầu lộ diện, vừa ra tay chính là giết tu sĩ Phi Thăng cảnh hình quan hào hùng.
+Chỉ nói lão kiếm tiên Tề Đình Tể khắc chữ trên đầu tường kia, xuất thân Hạo Nhiên, lại cho tới bây giờ chỉ coi Kiếm Khí Trường Thành là Lục Chi quê nhà, còn có cực ít xuất đầu lộ diện, vừa ra tay chính là giết tu sĩ Phi Thăng cảnh hình quan hào hùng.
 
 Mấy vị này, hình như so với tu sĩ Hạo Nhiên Thiên Hạ, càng thêm coi trọng thân phận ẩn quan của Trần Bình An.
 
@@ -872,7 +872,7 @@ Tuyệt đối không phải ngay từ đầu đã như thế.
 
 Dương lão nhân tựa như tự tay lặng yên đánh tan một, sau đó tùy ý mọi người trong sáu mươi năm của trấn nhỏ, đi tranh đoạt một, là tất cả mọi người đều có tư cách tranh đoạt vật ấy, cho dù là thần linh như Nguyễn Tú cùng Lý Liễu chuyển thế, cũng có cơ hội. Tất cả tốt số, mệnh mỏng, mệnh cứng, ai cũng có cơ hội, ai cũng có phần.
 
-Nguyễn Tú, Lý Liễu, Lý Hi Thánh, Lý Bảo Bình, nam tử lò nung ẻo lả, Mã Khổ Huyền ngõ Hạnh Hoa, Tống Tập Tân ngõ Nê Bình, Chân Long Trĩ Khuê, Lý Hòe, Lưu Tiện Dương, Cố Xán, Triệu Diêu, Lâm Thủ Nhất, Tô đ**m, Tạ Linh...
+Nguyễn Tú, Lý Liễu, Lý Hi Thánh, Lý Bảo Bình, nam tử lò nung ẻo lả, Mã Khổ Huyền ngõ Hạnh Hoa, Tống Tập Tân ngõ Nê Bình, Chân Long Trĩ Khuê, Lý Hòe, Lưu Tiện Dương, Cố Xán, Triệu Dao, Lâm Thủ Nhất, Tô đ**m, Tạ Linh...
 
 Tất cả mọi người đều lặng yên không một tiếng động, bất tri bất giác đã ở trong cục này.
 

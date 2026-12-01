@@ -11,20 +11,131 @@ File chung để người đọc theo dõi, yêu cầu sửa tên hàng loạt v
 - Khi sửa hàng loạt, nêu phạm vi chương, tên cũ → tên chuẩn và số lượt sửa; kiểm tra diff chỉ đổi những tên được duyệt. Nếu đổi tiêu đề, sinh lại `index.json`.
 - Danh sách đang được bổ sung, chưa phải toàn bộ nhân vật. Căn cứ chương Việt chỉ xác nhận tính nhất quán trong repo, không đồng nghĩa đã đối chiếu nguyên tác Trung.
 
-## Tên dùng từ các chương đầu
+## 1. Nhân vật chính & tuyến xoay quanh Trần Bình An
 
-Kế thừa danh sách tham chiếu chương 1–200 trong style guide. Dấu “—” nghĩa là chưa ghi nhận biến thể sai trong danh sách, không có nghĩa không tồn tại lỗi.
+Nhóm nhân vật cốt lõi xuất hiện xuyên suốt hoặc gắn bó trực tiếp với Trần Bình An từ chương 1–945 (làm mốc ưu tiên khi đối chiếu tên).
+
+### 1.1. Ngõ Nê Bình, trấn nhỏ & Sư môn Văn Thánh
+
+| Tên chuẩn | Biến thể sai / tên gọi khác | Ch. đầu | Vai trò / quan hệ |
+|---|---|---:|---|
+| Trần Bình An | Giả danh từng dùng: Trần Hảo Nhân, Trần Thập Nhất (hoặc theo ngữ cảnh từng chặng) | 1 | Nhân vật chính, xuất thân ngõ Nê Bình, sơn chủ núi Lạc Phách, Ẩn Quan đời cuối Kiếm Khí Trường Thành |
+| Ninh Diêu | Trữ Diêu, Trữ cô nương | 34 | Nữ chính, kiếm tu Kiếm Khí Trường Thành, đạo lữ của Trần Bình An |
+| Lưu Tiện Dương | Lưu Dương Tiện | 1 | Bạn thân từ nhỏ ở ngõ Nê Bình, học nghề gốm cùng Trần Bình An |
+| Tống Tập Tân | Tống Mục (tên cũ phủ Tông Nhân) | 1 | Thiếu niên ngõ Nê Bình, hoàng tử Đại Ly |
+| Trĩ Khuê | — | 1 | Chân thân hỏa long, tỳ nữ của Tống Tập Tân |
+| Diêu lão đầu | Diêu lão nhân, Lão Diêu | 1 | Sư phụ làm gốm ở lò gốm trấn nhỏ (thầy của Lưu Tiện Dương, Trần Bình An) |
+| Lý Hòe | — | 121 | Bạn học trường trấn nhỏ (Ly Châu động thiên) |
+| Lý Bảo Bình | — | 125 | Tiểu cô nương đường Phúc Lộc, đệ tử Tề Tĩnh Xuân |
+| Lâm Thủ Nhất | — | 125 | Bạn học trường trấn nhỏ, đệ tử Tề Tĩnh Xuân |
+| Đổng Thủy Tỉnh | — | 126 | Bạn học trường trấn nhỏ (nhóm 5 người cùng Trần Bình An) |
+| Lý Liễu | — | 127 | Chị gái của Lý Hòe *(cần phân biệt với lão tổ khai sơn Sư Tử phong trùng tên ở ch.612)* |
+| Nguyễn Cung | — | 29 | Kiếm thợ trấn nhỏ, thánh nhân đúc kiếm, cha của Nguyễn Tú |
+| Nguyễn Tú | — | 1 | Con gái Nguyễn Cung, nữ tử ăn đồ ở trấn nhỏ |
+| Triệu Dao | Triệu Diêu | 11 | Thiếu niên đọc sách trấn nhỏ (nhóm Tống Tập Tân) |
+| Mã Khổ Huyền | — | 67 | Thiếu niên ngõ Hạnh Hoa, tu sĩ chân võ / quyền pháp |
+| Mã bà bà | Mã Lan Hoa | 67 | Bà nội của Mã Khổ Huyền ở ngõ Hạnh Hoa |
+| Cố Xán | Cố Sán | 16 | Thiếu niên ngõ Nê Bình, sau là đệ tử Thư Giản hồ / Lưu Ly các |
+| Lý Bảo Châm | — | 181 | Anh trai Lý Bảo Bình, con thứ của Lý Hồng |
+| Lý Hồng | — | 99 | Trưởng bối họ Lý đường Phúc Lộc, cha Lý Bảo Bình |
+| Tề Tĩnh Xuân | — | 22 | Tiên sinh sơn chủ Sơn Nhai thư viện, nhị sư huynh của Trần Bình An (môn hạ Văn Thánh) |
+| Tả Hữu | — | 323 | Đại sư huynh của Trần Bình An (môn hạ Văn Thánh), kiếm tu |
+| Thôi Sàm | — | 135 | Quốc sư Đại Ly, sư huynh của Tề Tĩnh Xuân (môn hạ Văn Thánh) |
+| Thôi Đông Sơn | Không dùng Thôi Bạch; hay bị gọi là "Tiểu Bạch", "Ngỗng Trắng" | 185 | Phân thân/tiểu đồng áo trắng của Thôi Sàm, đệ tử khai sơn của Trần Bình An |
+| Lưu Thập Lục | — | 769 | Đệ tử mạch Văn Thánh (cùng sư môn Tề Tĩnh Xuân), võ phu rời Công Đức lâm |
+| Trịnh Cư Trung | Trịnh Cư | 752 | Thành chủ thành Bạch Đế, một trong hai sư huynh của Tề Tĩnh Xuân mạch Văn Thánh |
+| Quân Thiến | — | 774 | Tên giả dùng ở Hạo Nhiên thiên hạ của đại nhân vật liên quan mạch Văn Thánh |
+
+### 1.2. Núi Lạc Phách & người đồng hành
+
+| Tên chuẩn | Biến thể sai / tên gọi khác | Ch. đầu | Vai trò / quan hệ |
+|---|---|---:|---|
+| Bùi Tiền | Bùi Tiễn; Trịnh Tiền (chơi chữ); tiểu danh Hắc Thán | 385 | Đệ tử chính thức của Trần Bình An, sơn chủ núi Lạc Phách kế nhiệm |
+| Chu Liễm | — | 372 | Tứ đại tông sư Ngẫu Hoa phúc địa, quản gia núi Lạc Phách |
+| Ngụy Bách | — | 156 | Sơn quân núi Phi Vân (Dạ Du thần) |
+| Lô Chính Thuần | Lư Chính Thuần | 102 | Nhân vật ở trấn nhỏ / núi Lạc Phách |
+| Thạch Nhu | — | 447 | Nữ quỷ ký khế ước với Trần Bình An, quản lý cửa hàng Áp Tuế |
+| Trần Linh Quân | — | 530 | Tiểu đồng áo xanh do Trần Bình An đặt tên, hộ pháp núi Lạc Phách |
+| Trần Như Sơ | Noãn Thụ | 530 | Nữ đồng váy hồng do Trần Bình An đặt tên, tự gọi Noãn Thụ |
+| Chu Mễ Lạp | Chu Mễ Hạt; hay bị gọi là Tiểu Mễ Lạp; giả danh Chu Ách Ba | 574 | Thủy quái được Trần Bình An đặt tên, hữu hộ pháp núi Lạc Phách |
+| Sầm Uyên Cơ | Sầm Uyên Ky | 525 | Cô gái luyện quyền ở núi Lạc Phách |
+| Quách Trúc Tửu | tiểu danh Lục Đoan | 641 | Nữ kiếm tu thiên tài Kiếm Khí Trường Thành, đệ tử Trần Bình An |
+| Tào Tình Lãng | — | 369 | Đệ tử/người theo học Trần Bình An từ Ngẫu Hoa phúc địa |
+| Khương Thượng Chân | Chu Phì, Chu Thâm Tình | 250 | Tông chủ Thư Giản hồ / Ngọc Khuê tông, người quen thân Trần Bình An |
+| Hạ Bì | Phật Tùng (tên thật); sai: Hạ Sàm Sàm, Hạ Tầm, Đát Hạ, Phiếu Phiếu (ch.829) | 776 | Thủy giao Nguyên Anh ở Hoàng Hồ sơn / núi Lạc Phách |
+| Vân Tử | — | 775 | Con rắn đen từ núi Lạc Phách chuyển sang Hôi Mông sơn |
+| Chu Tuấn Thần | A Man | 827 | Tên thật của A Man trên núi Lạc Phách |
+| Tiểu Mạch | — | 939 | Đại yêu kiếm tu Phi Thăng cảnh theo Trần Bình An về núi Lạc Phách |
+| Cử Hình & Triêu Mộ | Tội Gì (dịch nghĩa Cử Hình), sớm chiều (dịch nghĩa Triêu Mộ) | 763 | Hai đứa trẻ từ Kiếm Khí Trường Thành theo nhóm Trần Bình An |
+| Nhóm 9 đứa trẻ Đồng Diệp châu | Bạch Huyền, Nạp Lan Ngọc Điệp, Trình Triêu Lộ, Ngu Thanh Chương, Hạ Hương Đình, Diêu Tiểu Nghiên (Tiểu Nghiên), Tôn Xuân Vương, Hà Cô, Vu Tà Hồi (Vu Tà) | 810 | Nhóm thiếu niên kiếm tu đi cùng Trần Bình An từ Đồng Diệp châu về Bảo Bình châu |
+
+### 1.3. Kiếm Khí Trường Thành & Ẩn Quan nhất mạch
+
+| Tên chuẩn | Biến thể sai / tên gọi khác | Ch. đầu | Vai trò / quan hệ |
+|---|---|---:|---|
+| Trần Thanh Đô | Trần Thanh, Trần Thanh đều | 337 | Lão đại kiếm tiên đứng đầu Kiếm Khí Trường Thành |
+| Tiêu Tiêu | Tiêu Việt, Tiêu Tiển, Tiêu Ngọc, Tiêu Quýnh, Tiêu Dực, Tiêu Thiến, Tiêu Tầm, Tiêu Nghiễn, Tiêu Sàm, Tiêu Sưởng | 690 | Tiền nhiệm Ẩn Quan, sư phụ Bàng Nguyên Tế |
+| Lục Chi | — | 658 | Một trong thập đại kiếm tiên Kiếm Khí Trường Thành |
+| Trần Hi | Trần Tập (tên mới ở Phi Thăng thành) | 653 | Lão tổ Trần thị, một trong thập đại kiếm tiên |
+| Tề Đình Tể | Tề Đình Tế | 653 | Một trong thập đại kiếm tiên Kiếm Khí Trường Thành |
+| Nạp Lan Thiêu Vi | — | 658 | Một trong thập đại kiếm tiên Kiếm Khí Trường Thành |
+| Long Quân | — | 677 | Đại kiếm tiên cổ xưa, bạn cũ Trần Thanh Đô và Quan Chiếu |
+| Quan Chiếu | — | 677 | Thủ lĩnh Hình Đồ Kiếm Khí Trường Thành |
+| Hào Tố | — | 869 | Hình Quan của Kiếm Khí Trường Thành |
+| Điệp Chướng | Thiên Chướng | 635 | Nữ kiếm tu trẻ tuổi, nhóm bằng hữu Ninh Diêu – Trần Bình An |
+| Yến Trác | — | 635 | Kiếm tu trẻ tuổi, nhóm bằng hữu Ninh Diêu – Trần Bình An |
+| Trần Tam Thu | — | 635 | Kiếm tu trẻ tuổi, nhóm bằng hữu Ninh Diêu – Trần Bình An |
+| Đổng Họa Phù & Đổng Bất Đắc | — | 635 | Hai chị em kiếm tu trẻ tuổi họ Đổng |
+| Tề Thú | — | 638 | Kiếm tu trẻ tuổi Kiếm Khí Trường Thành |
+| Bàng Nguyên Tế | Bàng Nguyên Tể | 638 | Kiếm tu trẻ tuổi, đệ tử của Tiêu Tiêu |
+| Cao Dã Hầu | — | 638 | Kiếm tu trẻ tuổi nhóm Tề Thú, Bàng Nguyên Tế |
+| Cố Kiến Long | — | 679 | Kiếm tu thuộc Ẩn Quan nhất mạch (phi kiếm Tỳ Sương) |
+| Vương Hãn Thủy | — | 686 | Kiếm tu thuộc Ẩn Quan nhất mạch |
+| Sầu Miêu | — | 693 | Kiếm tiên gia nhập Ẩn Quan nhất mạch |
+| Mễ Dụ | Dư Mễ (tên giả ch.751) | 670 | Kiếm tiên Ngọc Phác cảnh, em trai Mễ Hỗ |
+| Nạp Lan Dạ Hành | — | 636 | Kiếm tu đã phế ở Ninh phủ |
+| Bạch Luyện Sương | — | 636 | Lão ẩu ở Ninh phủ |
+| Giả Thịnh | Cổ Thịnh | 631 | Lão đạo mù cung phụng cửa hàng Thảo Đầu (cùng Điền Tửu Nhi, Triệu Đăng Cao) |
+
+### 1.4. Bạn đồng hành & Nhân vật trọng yếu các châu
+
+| Tên chuẩn | Biến thể sai / tên gọi khác | Ch. đầu | Vai trò / quan hệ |
+|---|---|---:|---|
+| Lục Trầm | — | 90 | Tam chưởng giáo Bạch Ngọc Kinh, xuất hiện từ Ly Châu động thiên |
+| Dư Đấu | — | 792 | Nhị chưởng giáo Bạch Ngọc Kinh (cầm tiên kiếm Đạo Tàng) |
+| Tào Từ | — | 334 | Võ phu Đại Đoan Trung Thổ, đệ tử Bùi Bôi, bạn luận võ với Trần Bình An |
+| Lục Đài | — | 342 | Tu sĩ trẻ đệ tử Trâu Tử, đồng hành qua Bắc Câu Lô Châu và Ngẫu Hoa phúc địa |
+| Trâu Tử | — | 783 | Sư phụ của Lục Đài, kình địch bày cục với Thôi Đông Sơn |
+| Lý Hi Thánh | — | 181 | Người đọc sách áo xanh ở thư viện Sơn Nhai / Đại Tùy |
+| Tùy Hữu Biên | — | 372 | Nữ kiếm tiên, tứ đại tông sư Ngẫu Hoa phúc địa |
+| Ngụy Tiện | — | 372 | Hoàng đế khai quốc Nam Uyển, tứ đại tông sư Ngẫu Hoa phúc địa |
+| Lư Bạch Tượng | — | 372 | Thủy tổ khai sơn Ma giáo, tứ đại tông sư Ngẫu Hoa phúc địa |
+| Lưu Cảnh Long | Tề Cảnh Long, Khương Độc | 557 | Thiên tài Thái Huy Kiếm Tông (tên thật trong gia phả là Lưu Cảnh Long) |
+| Thiệu Vân Nham | — | 659 | Chủ nhân Xuân Phiên trai (Đảo Huyền sơn) |
+| Vi Văn Long | — | 701 | Đệ tử đích truyền của Thiệu Vân Nham |
+| Bạch Dã | — | 709 | Thư sinh/kiếm tu nổi danh ("Bạch Dã thi vô địch") |
+| Ngô Sương Hàng | Ngô Sương | 742 | Kiếm tiên Thanh Minh thiên hạ |
+| Vu Huyền | — | 784 | "Phù lục Vu Huyền", nhân vật đỉnh cao Đạo gia |
+| Tô Tử | — | 805 | Đại văn hào/tiên nhân từ Mi Sơn |
+| Ngụy Tấn | — | — | Đệ nhất kiếm tu Đại Ly / Phong Tuyết miếu |
+| Lý Nhị | — | — | Võ phu thập cảnh, cha của Lý Hòe và Lý Liễu |
+
+---
+
+## 2. Tên dùng từ các chương đầu (ch.1–400)
+
+Kế thừa danh sách tham chiếu chương 1–200 trong style guide và bổ sung kết quả rà soát ch.1–400. Dấu “—” nghĩa là chưa ghi nhận biến thể sai trong danh sách, không có nghĩa không tồn tại lỗi.
 
 | Tên chuẩn | Biến thể sai đã xác nhận | Căn cứ / ghi chú |
 |---|---|---|
 | Trần Bình An | — | Bản Việt ch.1–200 |
 | Tống Tập Tân | — | Bản Việt ch.1–200 |
 | Lý Hòe | — | Bản Việt ch.1–200 |
-| Lưu Tiện Dương | — | Bản Việt ch.1–200 |
+| Lưu Tiện Dương | Lưu Dương Tiện (ch.2, 3, 67) | Bản Việt ch.1–200 |
 | Tề Tĩnh Xuân | — | Bản Việt ch.1–200 |
 | Lý Bảo Bình | — | Bản Việt ch.1–200 |
 | Lâm Thủ Nhất | — | Bản Việt ch.1–200 |
-| Ninh Diêu | Chưa chốt thay hàng loạt “Trữ Diêu” | Chuẩn hiện dùng trong hồ sơ; các chương đầu cũng có “Trữ Diêu”, cần chốt riêng trước khi sửa |
+| Ninh Diêu | Trữ Diêu, Trữ cô nương (ch.34+) | Người dùng chốt đổi `Trữ Diêu` → `Ninh Diêu` (đã áp dụng ch.763–835; các chương khác sửa khi rà tới) |
 | Chu Hà | — | Bản Việt ch.1–200 |
 | Nguyễn Cung | — | Bản Việt ch.1–200 |
 | Thôi Sàm | — | Bản Việt ch.1–200 |
@@ -39,22 +150,83 @@ Kế thừa danh sách tham chiếu chương 1–200 trong style guide. Dấu �
 | Mã Khổ Huyền | — | Bản Việt ch.1–200 |
 | Thái Kim Giản | — | Bản Việt ch.1–200 |
 | Trần Tùng Phong | — | Bản Việt ch.1–200 |
-| Cố Sán | — | Bản Việt ch.1–200 |
+| Cố Xán | Cố Sán | Người dùng chốt chọn `Cố Xán` |
 | Hàn Thực | — | Bản Việt ch.1–200 |
 | Ngụy Bách | — | Bản Việt ch.1–200 |
 | Trần Đối | — | Bản Việt ch.1–200 |
 | Vu Lộc | — | Bản Việt ch.1–200 |
 | Hồng Chúc | — | Bản Việt ch.1–200 |
-| Triệu Diêu | — | Bản Việt ch.1–200 |
+| Triệu Dao | Triệu Diêu | Người dùng chốt đổi `Triệu Diêu` → `Triệu Dao` |
 | Thôi Minh Hoàng | — | Bản Việt ch.1–200 |
 | Tạ Tạ | — | Bản Việt ch.1–200 |
-| Lô Chính Thuần | — | Bản Việt ch.1–200 |
+| Lô Chính Thuần | Lư Chính Thuần (ch.102, 109) | Bản Việt ch.1–200 |
 | Ngụy Tấn | — | Bản Việt ch.1–200 |
 | Lý Nhị | — | Bản Việt ch.1–200 |
 | Trịnh Đại Phong | — | Bản Việt ch.1–200 |
 | Thạch Xuân Gia | — | Bản Việt ch.1–200 |
 
-## Tên đã đối chiếu bổ sung
+### Nhân vật bổ sung khi rà chặng ch.1–400
+
+- **Đại Ly, Ly Châu động thiên, Sơn Nhai thư viện & Đại Tùy:**
+  - **Lưu Chí Mậu** (ch.39): Tu sĩ phe Vân Hà sơn / Thư Giản hồ.
+  - **Trần Thuần An** (ch.291): Nhân vật kỳ cựu mạch Đại Ly / Bắc Câu Lô Châu.
+  - **Mao Tiểu Đông** (ch.214): Nhân vật chủ chốt tại thư viện Đại Tùy (tiếp nhận hương hỏa Sơn Nhai thư viện).
+  - **Tống Mục** (ch.136) & **Tống Hòa** (ch.171): Tên hồ sơ Tông Nhân phủ của Tống Tập Tân và em trai cùng mẹ.
+  - **Tống Chính Thuần** (ch.169): Quốc chủ Đại Ly.
+  - **Tống Dục Chương** (ch.137): Quan viên Lễ bộ Đại Ly tại trấn nhỏ.
+  - **Vương Chu** (ch.6): Cô gái cùng trấn nhỏ (nhờ Trần Bình An xách nước).
+  - **Tô Giá** (ch.119) & **Đào Tử / Quả Đào** (ch.102): Nhân vật núi Chính Dương.
+  - **Cao Huyên** (ch.213): Con cháu họ Cao quận Dực Dương Đại Tùy.
+  - **Dương Hoa** (ch.143): Nhân vật tại kinh thành Đại Ly.
+  - **Thôi Tứ** (ch.243): Trợ giảng trường học họ Trần quận Long Vĩ tại trấn nhỏ.
+  - **Ngụy Lễ** (ch.198): Quan viên xuất thân phía nam nước Hoàng Đình.
+  - **Huyền Cốc Tử (tên tục Từ Doanh Chấn)** (ch.183) & **Tửu Nhi** (ch.184): Hai thầy trò đạo sĩ đi tìm Ngụy đại kiếm tiên.
+  - **Lý Cẩm** (ch.162): Nhân vật sông Xung Đạm.
+  - **Trần Thập Nhất** (ch.83): Nhân vật xuất hiện từ Ly Châu động thiên.
+  - **Vương Nghị Phủ** (ch.143): Mãnh tướng số một vương triều họ Lư (Đại Tùy).
+  - **Thái Kinh Thần** (ch.221): Nhân vật vương triều Đại Tùy / núi Đông Hoa.
+  - **Mã Chiêm** (ch.136): Sư đệ của Tề Tĩnh Xuân, giữ hương khói thư viện Sơn Nhai.
+  - **Đổng Tịnh** (ch.216): Đại nho Đại Tùy rất coi trọng Lâm Thủ Nhất.
+  - **Tạ Linh Việt** (ch.209): Luyện khí sĩ vương triều họ Lư.
+  - **Cao Chẩn** (ch.26): Thiếu niên áo gấm ở Đại Ly (cầm ngọc tỷ).
+  - **Lưu Ngục** (ch.179): Tu sĩ Binh gia ở núi Kỳ Đôn.
+  - **Trần Chân Dung** (ch.247): Ông lão dạy học thích uống rượu ở trấn nhỏ.
+- **Thành Lão Long, Đảo Huyền sơn, Bắc Câu Lô Châu & Trung Thổ:**
+  - **Liễu Xích Thành** (ch.281): Công tử nước Bạch Sơn (tên thật **Liễu Đạo Thuần**, các chủ Lưu Ly các).
+  - **Hứa Nhược** (ch.241): Cao thủ Mặc gia hành tẩu giang hồ Trung Thổ.
+  - **Bùi Bôi** (ch.334): Sư phụ của Tào Từ.
+  - **Đổng Tam Canh** (ch.338): Kiếm tu/tu sĩ ở thành Lão Long / Kiếm Khí Trường Thành.
+  - **Tào Tuấn** (ch.236): Nhân vật nổi danh trên đường tới Bắc Câu Lô Châu.
+  - **Lý Đoàn Cảnh** (ch.268): Vườn chủ vườn Phong Lôi.
+  - **Bạch Trạch** (ch.243): Nhân vật bị trấn áp trong lầu Trấn Bạch Trạch.
+  - **Phạm Tuấn Mậu** & **Phạm Nhị** (ch.314): Hai chị em Phạm gia đảo Quế Hoa; cùng **Mã Trí** (ch.316) và **Dì Quế / Quế phu nhân** (ch.316).
+  - **Tống Vũ Thiêu** (ch.292) & **Tống Phượng Sơn** (ch.296): Lão trang chủ và thiếu trang chủ Kiếm Thủy sơn trang.
+  - **Tôn Gia Thụ** (ch.307): Bằng hữu ở thành Lão Long.
+  - **Phù Huề** (ch.308): Gia chủ Phù gia thành Lão Long.
+  - **Lâm Cô Sơn** (ch.303): Kiếm tôn nước Cổ Du *(lưu ý: `Cổ Du` là tên nước)*.
+  - **Đổng Cốc**, **Từ Tiểu Kiều**, **Tạ Linh** (ch.363): Ba đồ đệ/người liên quan miếu Phong Tuyết.
+  - **Đổng Hắc Thán** (ch.310): Nhân vật tại thành Lão Long.
+  - **Triệu Thụ Hạ** (ch.290) & **Loan Loan** (ch.288): Hai đứa nhỏ ở Triệu phủ.
+  - **Thẩm Ôn** (ch.281): Thành hoàng gia quận Yên Chi.
+  - **Lưu Cao Hoa** (ch.270) & **Lưu Cao Hinh** (ch.285): Hai chị em đi cùng Liễu Xích Thành.
+  - **Tô Lang** (ch.303): Nhân vật mạch Kiếm Thủy sơn trang.
+  - **Thu Thực** (ch.262): Tỳ nữ song sinh trên thuyền cá côn (cùng Xuân Hoa).
+  - **Sùng Diệu đạo nhân / Diệu đạo nhân** (ch.284): Đạo nhân Đạo gia có hai lực sĩ đồng thau.
+- **Ngẫu Hoa phúc địa & Đại Tuyền (ch.348–400):**
+  - **Chủng Thu** (ch.365): Quốc sư nước Nam Uyển ("nắm tay đệ nhất thiên hạ").
+  - **Chung Khôi** (ch.392): Nhân vật chủ chốt mạch Đại Tuyền / biên ải.
+  - **Đinh Anh** (ch.367): Thái thượng giáo chủ Ma giáo (Đinh lão ma).
+  - **Du Chân Ý (Du Chân)** (ch.365): Chưởng môn phái Hồ Sơn.
+  - **Lục Phảng** (ch.365): Sơn chủ đỉnh Điểu Khám.
+  - **Lưu Tông (Ma Đao Nhân)** (ch.369), **Nha Nhi** (ch.365), **Chu Sĩ (Trâm Hoa Lang)** (ch.365), **Đồng Thanh Thanh** (ch.365), **Phàn Hoàn Nhĩ** (ch.365), **Phùng Thanh Bạch** (ch.366), **Trình Nguyên Sơn (Tý Thánh)** (ch.369), **Mã Tuyên (Phấn Kim Cương)** (ch.367): Các cao thủ võ lâm Ngẫu Hoa phúc địa.
+  - **Ngụy Lương** (ch.381), **Ngụy Diễn** (ch.366), **Ngụy Chân** (ch.381): Hoàng đế, thái tử và công chúa Nam Uyển.
+  - **Đào Tà Dương** (ch.351), **Hoàn Dương** (ch.350), **Hoàn Thường**, **Hoàn Thục** (ch.349), **Hoàn Ấm** (ch.360): Nhóm nhân vật trấn Phi Ưng.
+  - **Diêu Cận Chi** (ch.397), **Diêu Lĩnh Chi** (ch.391), **Diêu Tiên Chi** (ch.391), **Diêu Trấn** (ch.394), **Diêu Cửu Nương** (ch.389): Nhóm họ Diêu và tướng quân Đại Tuyền.
+  - **Cao Thích Chân** & **Cao Thụ Nghị** (ch.393), **Đường Thiết Ý (Đường Thiết)** (ch.374), **Hứa Khinh Chu** (ch.393), **Lưu Trăn** & **Lưu Mậu** (ch.394), **Lý Lễ** (ch.395), **Từ Đồng** (ch.393), **Doãn Diệu Phong (Bảo Chân đạo nhân)** & **Thiệu Uyên Nhiên** (ch.400), **Lý Tích Linh** (ch.389): Các nhân vật trọng yếu ở Đại Tuyền.
+
+---
+
+## 3. Tên đã đối chiếu bổ sung (ch.401–945)
 
 Các biến thể dưới đây đã được rà trong phạm vi chương 1–825.
 
@@ -62,8 +234,8 @@ Các biến thể dưới đây đã được rà trong phạm vi chương 1–8
 |---|---|---|
 | Tiêu Tiêu | Tiêu Việt, Tiêu Tiển, Tiêu Ngọc, Tiêu Quýnh, Tiêu Dực, Tiêu Thiến, Tiêu Tầm, Tiêu Nghiễn, Tiêu Sàm, Tiêu Sưởng | Ch.690 ghi tên; cùng Ẩn Quan tiền nhiệm, sư phụ Bàng Nguyên Tế, ra quyền đánh Tả Hữu; ch.748 dùng lẫn tên trong cùng cảnh |
 | Trần Thanh Đô | Trần Thanh; Trần Thanh đều (chữ Đô bị dịch thành “đều”) | Ch.337–338, lão đại kiếm tiên Kiếm Khí Trường Thành |
-| Chu Mễ Lạp | Chu Mễ Hạt | Ch.574 đặt tên trực tiếp cho thủy quái, sau là hữu hộ pháp núi Lạc Phách |
-| Sầm Uyên Ky | Sầm Uyên Cơ | Ch.525, cô gái luyện quyền ở núi Lạc Phách |
+| Chu Mễ Lạp | Chu Mễ Hạt; hay bị gọi là Tiểu Mễ Lạp | Ch.574 đặt tên trực tiếp cho thủy quái, sau là hữu hộ pháp núi Lạc Phách |
+| Sầm Uyên Cơ | Sầm Uyên Ky | Người dùng chốt chọn `Sầm Uyên Cơ` (ch.525, cô gái luyện quyền ở núi Lạc Phách) |
 | Quan Ế Nhiên | Quan Diệp/Đạm/Huy/Thiên/Sán/Tịnh/Dật/Dực/Thương Nhiên | Ch.512–513, con cháu Quan thị, tướng Đại Ly, về sau phụ trách Đại Độc |
 | Chu Xu Chân | Chu Thù Chân | Ch.368, hoàng hậu Nam Uyển quốc, cùng Ngụy Lương |
 | Lữ Thải Tang | Lữ Thái Tang | Ch.492, Hoàng Ly đảo, nhóm bằng hữu Thư Giản hồ |
@@ -102,7 +274,12 @@ Các biến thể dưới đây đã được rà trong phạm vi chương 1–8
 
 Tên khách trong ch.827 còn cần đối chiếu: Khổ Phu, Lâm Bích Phu, Vu Tà/Vu Tà Hồi. Không tự gộp Khổ Phu với Khổ Hạ. Ch.830 giữ các giả danh Trần Bằng Án, Dư Thiến Nguyệt, Bùi Văn Nguyệt theo ngữ cảnh, không coi là lỗi tên để thay tự động.
 
-Địa danh liên quan: **Tễ Sắc phong**, nơi đặt tổ sư đường núi Lạc Phách (ch.631:291,293,479, xuất hiện trước biến thể “Kỳ Sắc” ở ch.657). Khi biên tập, dùng Tễ Sắc theo chương sớm; chưa sửa hàng loạt các chương cũ. Hạ Bì/Hạ Kỳ/Bá Hạ trong ch.828 còn cần đối chiếu, không tự thay hàng loạt.
+Địa danh liên quan: **Tễ Sắc phong**, nơi đặt tổ sư đường núi Lạc Phách (ch.631:291,293,479, xuất hiện trước biến thể “Kỳ Sắc” ở ch.657). Khi biên tập, dùng Tễ Sắc theo chương sớm; chưa sửa hàng loạt các chương cũ. **Đại Độc**: người dùng chốt thay cho `Tề Độc` / `Tế Độc` / `Tề Độ` (đã áp dụng ch.763–835, giữ riêng cụm “Đại Độc và Tế Độc” ở ch.783). **Thần Cáo phong**: người dùng chốt thay cho `Thần Khuyết phong` / `Thần Cương phong` (đã áp dụng ch.763–835).
+
+Bổ sung nhân vật đã đối chiếu (ch.763–835):
+- **Y Châu** (Lôi Cơ trai): `Trúc Cơ` ở ch.771 là biến thể sai.
+- **Dư Thời Vụ**: `Dư Thời` ở ch.828 là chỗ thiếu chữ `Vụ`.
+- **Hạ Bì** (tên thật **Phật Tùng**, thủy giao Nguyên Anh ở Hoàng Hồ sơn / Lạc Phách sơn, xuất hiện sớm từ ch.776): `Hạ Sàm Sàm`, `Hạ Tầm`, `Đát Hạ` ở ch.798 là biến thể sai; ở ch.829 câu “mang Phái Tương, Phiếu Phiếu” cũng là nhầm sang `Hạ Bì` (không nhầm với kiếm tu `Phiếu Phiếu` ở Đảo Huyền sơn / Kiếm Khí Trường Thành trong ch.659, 882+). Còn `Hạ Kỳ`/`Bá Hạ` nếu gặp ở chương khác vẫn xét theo ngữ cảnh.
 
 Tư Đồ Long Tương có ở ch.686; tên Tư Đồ Long Diệp trong nguồn ch.826 chưa đủ căn cứ để gộp cùng người, giữ dấu nghi vấn để đối chiếu.
 
@@ -114,7 +291,7 @@ Tư Đồ Long Tương có ở ch.686; tên Tư Đồ Long Diệp trong nguồn 
 | Trương Định | — | Ch.831 giới thiệu trạng nguyên; chưa đối chiếu chữ Hán |
 | Dương Sảng | — | Ch.831 giới thiệu thám hoa; chưa đối chiếu chữ Hán |
 | Vương Khâm Nhược | — | Ch.831 giới thiệu Mậu Lâm lang; chưa đối chiếu chữ Hán |
-| Cổ Thịnh | — | Ch.783, lão đạo mù trông cửa hàng Thảo Đầu |
+| Giả Thịnh | Cổ Thịnh là biến thể khác | Người dùng chốt chọn `Giả Thịnh` (lão đạo mù trông cửa hàng Thảo Đầu) |
 | Bạch Lao | “phí công” là chỗ bản máy dịch nghĩa tên, chỉ sửa đúng ngữ cảnh | Ch.793, bằng hữu Trần Linh Quân tìm để cùng về; áp dụng ch.832 |
 | Trần Trọc Lưu | — | Ch.793, bằng hữu Trần Linh Quân; giữ tên theo ngữ cảnh |
 | Thiệu Bảo Quyển | — | Ch.833 giới thiệu trực tiếp thành chủ; chưa đối chiếu chữ Hán |
@@ -136,19 +313,71 @@ Ch.835 nhắc **Phục Thắng** theo bản nguồn; danh xưng **Bôn Ông** c�
 
 Ch.832 còn cần đối chiếu **Yến Sờ**, **Nguyên Ương / Nguyên Tịnh**, **Vũ Dư / Trệ kiếm tiên**; giữ dấu nghi vấn. Chưa chốt tên kiếm **Giáp Ngọ Sinh / Thiên Chổi** và tên **Bạt Vân phong**.
 
-Ch.831 còn nghi tên **Triệu Tuân** trong chuyện khoa cử; chưa đủ căn cứ gộp với Triệu Diêu. Địa danh **Điều Mục thành**: thống nhất trong ch.831,833–835 theo mạch ba người Trần Bình An, Bùi Tiền, Chu Mễ Lạp vào cùng một thành trên Dạ Hàng thuyền; nguồn có biến thể Phế Mục, Đoạn Mục, Hảm Mục. Chưa sửa hàng loạt ngoài phạm vi này.
+Ch.831 còn nghi tên **Triệu Tuân** trong chuyện khoa cử; chưa đủ căn cứ gộp với Triệu Dao. Địa danh **Điều Mục thành**: thống nhất trong ch.831,833–835 theo mạch ba người Trần Bình An, Bùi Tiền, Chu Mễ Lạp vào cùng một thành trên Dạ Hàng thuyền; nguồn có biến thể Phế Mục, Đoạn Mục, Hảm Mục. Chưa sửa hàng loạt ngoài phạm vi này.
 
-## Ngoại lệ: không thay hàng loạt
+### Bổ sung khi rà tổng thể chặng ch.401–762
+
+- **Kiếm Khí Trường Thành & Ẩn Quan nhất mạch:** **Trúc Am**, **Lạc Sam** (ch.649), **Cao Khôi** (ch.640), **Nguyên Thanh Thục** (ch.641), **Mễ Hỗ** (ch.670, ca ca Mễ Dụ; lưu ý biến thể nghi vấn `Mễ Hỗn`), **Nhạc Thanh** (ch.670), **Diêu Trùng Đạo / tự Liên Vân** (ch.642), **Lý Thoái Mật / Lý Thối Mật** (ch.680), **Trình Thuyên** (ch.669) & **Triệu Hạm** (ch.687), **Nạp Lan Thải Hoán** (ch.693), **Yến Minh** (ch.692), **Tào Cổn**, **Đặng Lương**, **Tống Cao Nguyên**, **Huyền Tham** (ch.689), **La Chân Ý**, **Từ Ngưng**, **Thường Thái Thanh** (ch.693), **Tư Đồ Úy Nhiên** (ch.655), **Đổng Hắc Than** (ch.680), **Ngô Thừa Bái** (ch.669), **Tạ Tùng Hoa** (ch.684), **Trương Lộc** (ch.694), **Quách Giá** (ch.647), **Phạm Đại Triệt** (ch.649); đám thiếu niên/trẻ nhỏ **Trương Gia Trinh** (ch.646), **Phùng Khang Nhạc** (ch.656), **Hứa Cung** (ch.713), **Tôn Tảo** (ch.730); ba tiểu nhị quán rượu **Lưu Nga**, **Đào Bản** (ch.681), **Khâu Liễn / Khâu Quỳ** (ch.681–682); nhóm cửa hàng Thảo Đầu **Điền Tửu Nhi**, **Triệu Đăng Cao** (ch.631).
+- **Trung Thổ, Đảo Huyền sơn, Bắc Câu Lô Châu & Hạo Nhiên:** **Tôn Cự Nguyên** (ch.653; khác với **Tần Cự Nguyên** – tên giả của Địch Nguyên Phong ở ch.603), **Khổ Hạ** (ch.654), **Chu Thần Chi** (ch.660), **Tưởng Quan Trừng**, **Nghiêm Luật**, **Chu Mai**, **Biên Cảnh** (ch.654), **Kim Chân Mộng** (ch.655), **Chu Trừng** (ch.670), **Hoài Tiềm** (ch.607), **Bồ Hòa**, **Tống Sính**, **Tạ Trĩ**, **Bạch Khê** (ch.696), **Hàn Hòe Tử** & **Hoàng Đồng** (ch.645, Thái Huy Kiếm Tông), **Đào Văn** (ch.645), **Lô Tuệ / Lư Tuệ** (ch.602, Thủy Kinh sơn), **Tôn Thanh** (ch.602), **Thẩm Chấn Trạch** (ch.602) & **Từ Hạnh Tửu** (ch.609), **Hoàn Vân** (ch.602), **Tôn Kết** & **Thiệu Kính Chi** (ch.612), **Lý Liễu** (ch.612, Sư Tử phong), **Lý Nguyên** (ch.612) & **Thẩm Lâm** (ch.613), **Lý Dư / Thái Hà Nguyên Quân** & **Cố Mạch** (ch.587), **Trần Lý** (ch.734, đệ tử Ly Thải), **Tôn Hoài Trung** (ch.625), **Điền Sơn Thanh / Sơn Thanh** (ch.756, tiểu sư đệ Lục Trầm), **Vân Thiêm** (ch.738) & **Phó Khác** (ch.683, Vũ Long tông), **Từ Sưởng / Từ Sàm** (ch.616, Quỳnh Lâm tông), **Trúc Tuyền** (ch.556), **Đỗ Văn Tư** (ch.557), **Yến Túc**, **Vi Vũ Tùng** (ch.628), **Bàng Lan Khê** (ch.550, Phi Ma tông), **Đàm Lăng** (ch.577), **Đường Tỳ** (ch.627), **Sài Bá Phù / Long Bá** (ch.717), **Tằng Dịch / Tăng Dịch** (ch.503), **Điền Hồ Quân** (ch.491), **Lưu Trọng Nhuận** (ch.496), **Chương Yếp** (ch.503), **Chu Huyền** (ch.498), **Mã Viễn Trí** (ch.499), **Hồng Tô** (ch.497), **Đàm Nguyên Nghi** (ch.505), **Phạm Ngạn** (ch.492), **Dương Sùng Huyền** (ch.556), **Dương Ngưng Tính** (ch.559), **Đỗ Du** (ch.564), **Yến Thanh** (ch.565), **Phạm Nguy Nhiên** (ch.566), **Đỗ Mậu** (ch.424), **Tuân Uyên** (ch.425), **Đỗ Nghiễm** (ch.420) & **Phó Linh Thanh**, **Vu Tâm** (ch.757), **Khương Hành** (ch.694), **Khương Dao** (ch.703), **Khương Vân Sinh** (ch.694), **Niệp Tâm / Niết Tâm** (ch.734, người may áo), **Phục Thắng / Phục Thăng** (ch.458).
+- **Đại Ly, Bảo Bình châu & Đại Yêu Man Hoang:** **Thôi Thành** (ch.527, chân trần lão nhân), **Lưu Lão Thành** (ch.477), **Chu Mật** (ch.517), **Lưu Khám Mỹ / Lưu Khám** (ch.622; biến thể sai `Lưu Chẩn Mỹ`, `Lưu Bách Mỹ`), **Liễu Kính Đình** (ch.453), **Liễu Thanh Phong** (ch.458), **Liễu Thanh Sơn** (ch.454), **Tào Bình** (ch.510), **Tô Cao Sơn** (ch.506), **Viên Chính Định** & **Tào Canh Tâm** (ch.719), **Tấn Thanh** (ch.623), **Lục Ung** (ch.416), **Hàn Tĩnh Linh** (ch.509) & **Hàn Tĩnh Tín** (ch.510), **Vi Lượng** & **Khương Uẩn** (ch.438), **Lưu Quan** & **Mã Liêm** (ch.463, bạn học Lý Hòe), **Đỗ Hàm Linh** (ch.410), **Liễu Thích** (ch.598). Đại yêu Man Hoang: **Bạch Oánh** (ch.677), **Ngưỡng Chỉ** (ch.688), **Hoàng Loan** (ch.689), **Trọng Quang** (ch.676), **Diệu Giáp** (ch.746), **Phi Phi** (ch.746, tên giả của đại yêu Vương Tọa, khác với kiếm tu **Phiếu Phiếu** ch.659), **Vân Khanh** (ch.736), **Trường Mệnh** (ch.674), **Hoán Sa** (ch.743), **Ly Chân** (ch.677), **Lưu Xoa** (ch.689), **Phỉ Nhiên** (ch.756), **Thiết Vận** (ch.753), **Thụ Thần** (ch.686), **Trúc Quân** (ch.708), **Lưu Bạch** (ch.686), **Vũ Tứ** (ch.685), **Mộc Kịch** (ch.685, sau được ban tên **Chu Thanh Cao** ở ch.785), **Bối Ngôi** (ch.685).
+
+### Bổ sung khi rà tổng thể chặng ch.763–945
+
+- **Văn Miếu, Bạch Ngọc Kinh, Thanh Minh & Hạo Nhiên:** **Triệu Thiên Lại** (ch.791, Đại Thiên Sư Long Hổ sơn), **Triệu Diêu Quang** (ch.853), **Luyện Chân** (ch.791), **Tôn Hoài** (ch.787), **Giả Sinh** (ch.775), **Tào Dung** (ch.785), **Bạch Lạc** (ch.844), **Liễu Thất / Liễu Thất Lang** (ch.805), **Lưu Tụ Bảo** (ch.793), **Thuần Thanh** (ch.767), **Nam Quang Chiếu** (ch.857), **Phùng Tuyết Đào** (ch.862), **Kinh Kha** (ch.861), **Cần Tảo** (ch.846), **Hàn Tiếu Sắc / Hàn Tiếu** (ch.846) & **Liễu Đạo Thuần** (ch.859, tên thật Liễu Xích Thành), **Hàn Ngọc Thụ** & **Hàn Giáng Thụ** (ch.813), **Vi Miểu** (ch.846), **Cố Thanh Chỉ / Đào Đình** (ch.785, ch.838, tên giả của Long Sơn Công / Côn Bằng), **Quách Ngẫu Đinh** (ch.848), **Thanh Chung** (ch.793), **Lục Pháp Ngôn** (ch.797), **Liễu Tuế Dư** (ch.765), **Vương Phó Bạt** (ch.800), **Trương Điều Hà** (ch.846), **Hoài Ấm** (ch.832), **Văn Hải Chu** (ch.779), **Vân Diệp**, **Vu Tranh**, **Lý Thanh Trúc**, **Vân Đình** (ch.856), **Viên Trụ** (ch.861), **Thụy Phượng Nhi** (ch.848), **Bùi Oánh** (ch.837), **Cao Kiếm Phù** (ch.847), **Mã Trích Tiên** (ch.866), **Úc Thanh Khanh** (ch.793), **Chu Lễ** (ch.847), **Nạp Lan Tiên Tú** (ch.871), **Lô Ưng** (ch.817), **Diệp Vân Vân** (ch.816) & **Tiết Hoài** (ch.817), **Trịnh Tố** & **Liễu Ấu Dung** (ch.819), **Hứa Quân** (ch.787), **Hứa Bân Tiên** (ch.799), **Hứa Bạch** (ch.767), **Cù Phác** (ch.769), **Dương Phác** (ch.813), **Ngụy Tinh Túy**, **Dương Xác**, **Thôi Công Tráng** (ch.876), **Lý Nghiệp Hầu** (ch.847), **Tư Đồ Tích Ngọc** (ch.851), **Tư Đồ Văn Anh** (ch.884), **Nghê Nguyên Trâm** (ch.817), **Trịnh Hoãn** (ch.798), **Vương Nguyên Chương** (ch.845), **Từ Sường / Từ Quân** (ch.812), **Tưởng Long Dận / Tưởng Long Diệp** (ch.847), **Ngô Mạn Nghiên** & **Hạ Thu Thanh** (ch.862).
+- **Chính Dương sơn & Đại Ly (ch.830–945):** **Điền Uyển** (ch.830), **Trúc Hoàng** (ch.832), **Ngô Đề Kinh** (ch.828), **Nguyên Bạch** & **Lưu Thải** (ch.767), **Liễu Ngọc** (ch.883), **Nghê Nguyệt Dung** (ch.882, sai: `Nghê Nguyệt Dong`, `Sứ Nguyệt Dong`), **Vi Nguyệt Sơn** (ch.882), **Khương Sanh** (ch.882), **Dư Huy** (ch.887), **Nam Trâm** (ch.899), **Lục Giáng** (ch.899), **Triệu Đoan Minh** (ch.893), **Tống Tục** (ch.894), **Dư Du** & **Dư Miễn** (ch.894), **Chu Hải Kính** (ch.893), **Ngư Hồng** (ch.897), **Cát Lĩnh** (ch.894), **Hàn Trú Cẩm** (ch.894), **Viên Hóa Cảnh / Dạ Lang** (ch.897), **Lưu Phất** (ch.894), **Lục Diễm** (ch.897), **Tuân Thú** (ch.905), **Hạ Thụ** (ch.909), **Viên Cương** (ch.894), **Viên Thiên Phong** (ch.918), **Cổ Huyền** & **Chúc Viện** (ch.909), **Từ Tuyển**, **Thích Cổ**, **Vương Nguyên Kỳ** (ch.923).
+- **Man Hoang, Tiên Trâm thành & Phi Thăng (ch.767–945):** **Viên Thủ** (ch.779), **Chu Yếm** (ch.850), **Ngưu Đao** (ch.786), **Đậu Khấu** (ch.767), **Nguyên Hung** (ch.925), **Huyền Phố** & **Ngân Lộc** (ch.921), **Thiết Thụ Sơn** (ch.849), **Diệp Bộc** (ch.920), **Nguyên Hương** & **Hỉ Chúc** (ch.939), **Lưu Thuế** (ch.846), **Hoàn Nhan Lão Cảnh** (ch.785).
+
+### Tổng hợp biến thể sai mới phát hiện khi rà ch.1–945 (chưa sửa hết toàn bộ repo)
+
+| Tên chuẩn / đang dùng | Biến thể sai phát hiện | Phạm vi chương mẫu |
+|---|---|---|
+| Cố Xán | Cố Sán | Rải rác ch.1–945 (238 lượt, gồm ch.769–830; trừ ngoại lệ `Cố Sám`) |
+| Ninh Diêu | Trữ Diêu, Trữ cô nương | Ch.34+, ch.837–945 (ch.763–835 đã sửa) |
+| Triệu Dao | Triệu Diêu | Rải rác ch.1–945 (220 lượt, gồm ch.787–834; phân biệt với `Triệu Diêu Quang`) |
+| Lưu Tiện Dương | Lưu Dương Tiện | Ch.2, 3, 67 |
+| Lô Chính Thuần | Lư Chính Thuần | Ch.102, 109 |
+| Tiêu Tiêu | Tiêu Tiển, Tiêu Ngọc, Tiêu Sàm, Tiêu Thiến | Ch.838–922 |
+| Sầm Uyên Cơ | Sầm Uyên Ky | Rải rác ch.1–945 (187 lượt, gồm ch.771–831) |
+| Giả Thịnh | Cổ Thịnh | Rải rác ch.1–945 (56 lượt, gồm ch.763–832) |
+| Tề Đình Tể | Tề Đình Tế | Rải rác ch.1–945 (83 lượt, gồm ch.763–832) |
+| Chu Mễ Lạp | Chu Mễ Hạt | Ch.839–887 |
+| Vi Huỳnh | Vi Tránh, Vi Tranh | Ch.847–935 |
+| Xa Nguyệt | Ký Nguyệt | Ch.846–927 |
+| Phái Tương | Bái Tương | Ch.856–925 |
+| Úc Dận Phu | Úc Thù Phu, Úc Thỉ Phu, Úc Tễ Phu, Úc Phu | Ch.660–744, ch.847–928 |
+| Quan Ế Nhiên | Quan Diệp/Tông/Khuyết/Tuấn Nhiên | Ch.874–944 |
+| Lý Phù Cừ | Lý Phù Dung | Ch.882, 884, 941 |
+| Dư Thời Vụ | Dư Vụ, Dư Thời | Ch.884–937 |
+| Bàng Nguyên Tế | Bàng Nguyên Tể | Ch.641, 653 |
+| Lưu Khám Mỹ | Lưu Chẩn Mỹ, Lưu Bách Mỹ | Ch.715, 721, 782 |
+| Niệp Tâm | Niết Tâm | Ch.741–742 |
+| Trử Thải | Chử Thải | Ch.696, 746 |
+| Tằng Dịch | Tăng Dịch | Ch.694, 721 |
+| Từ Sưởng | Từ Sàm | Ch.618, 657 |
+| Phục Thắng | Phục Thăng | Ch.458 |
+| Khâu Liễn | Khâu Quỳ | Ch.681 |
+| Điệp Chướng | Thiên Chướng | Ch.682:5 |
+| Ngô Sương Hàng | Ngô Sương (bị ngắt chữ "hàng") | Ch.742:5, ch.839:199 |
+| Cử Hình | Tội Gì (dịch nghĩa) | Ch.816 |
+| Nghê Nguyệt Dung | Nghê Nguyệt Dong, Sứ Nguyệt Dong | Ch.882–934 |
+| Trần Thanh Đô | Trần Thanh | Ch.860–929 (phân biệt với Trình Thanh) |
+
+## 4. Ngoại lệ: không thay hàng loạt
 
 | Tên / cụm từ | Cách xử lý | Căn cứ |
 |---|---|---|
-| Cố Sám, Trần Bằng Án | Giữ tên trong quyển du ký bóng gió, không đổi thành Cố Sán, Trần Bình An | Ch.752,758 |
+| Cố Sám, Trần Bằng Án | Giữ tên trong quyển du ký bóng gió, không đổi thành Cố Xán, Trần Bình An | Ch.752,758 |
 | Lý Bảo Chu | Giữ theo tình tiết liên quan Lý Hi Thánh, không đổi thành Lý Bảo Châm | Ch.626,776 |
 | Chủng Du tiên quán | Không đổi Chủng Du thành Chủng Thu | Là tên tiên quán |
 | Trình Thuyên, Trình Thanh, Trình Thăng | Giữ riêng từng người | Lần lượt là kiếm tu, giáo úy, dịch thừa |
 | Từ Tống lão gia… đến Trịnh Đại Phong | Không đổi “Từ Tống” thành Từ Tủng | Ch.619 dùng kết cấu từ… đến… |
 
-## Tên còn cần đối chiếu
+## 5. Tên còn cần đối chiếu
+
+Các tên dưới đây cần người dùng chốt hoặc đối chiếu thêm với bản gốc/lần xuất hiện sớm trước khi sửa hàng loạt:
+
+- **Cặp biến thể mới phát hiện khi rà tổng thể:** `Mễ Hỗ` vs `Mễ Hỗn` (ch.670 vs ch.707, 747); `Lý Thoái Mật` vs `Lý Thối Mật` (ch.680, 688); `Lô Tuệ` vs `Lư Tuệ` (ch.602, 658); `Tào Sắc` / `Tào Tửu Quỷ` vs `Tào Tửu Tửu` (ch.893); `Tưởng Long Dận` / `Tưởng Long Diệp` / `Tương Long Khâu` / `Tương Long Nghiêu` (ch.847–870); `Lưu Tông Mỹ` vs `Lưu Khám Mỹ` (ch.884–885); `Lý Hoàn Dụng` vs `Lý Hoàn dùng` (ch.913, 932); `Yến Sờ` vs `Yến Sạn` / `Yến Sỡ` (ch.880, 883); địa danh `Thác Nguyệt sơn` vs `Tora Nguyệt` / `Mặt Trăng Sơn` (ch.850–937).
+- **Lưu ý không phải tên nhân vật (chỉ giữ để khỏi gộp nhầm):** `Kim Phi` (tên nước *Kim Phi quốc*, ch.579) và `Kim Lân` (tên tông môn *Kim Lân cung*, ch.579).
 
 Các tên dưới đây được kế thừa từ danh sách chương 578+ trong style guide, chưa có đủ căn cứ để coi là tên đã xác minh. Giữ cách viết hiện tại khi chưa có kết luận mới.
 
@@ -157,8 +386,6 @@ Các tên dưới đây được kế thừa từ danh sách chương 578+ trong
 | Hồ Tân Phong | Đối chiếu lần xuất hiện sớm / chữ Hán |
 | Tào Phú | Đối chiếu lần xuất hiện sớm / chữ Hán |
 | Dương Nguyên | Đối chiếu lần xuất hiện sớm / chữ Hán |
-| Kim Phi | Đối chiếu lần xuất hiện sớm / chữ Hán |
-| Kim Lân | Đối chiếu lần xuất hiện sớm / chữ Hán |
 | Đỗ Huỳnh | Đối chiếu lần xuất hiện sớm / chữ Hán |
 | Thanh Từ | Đối chiếu lần xuất hiện sớm / chữ Hán |
 | Tùy Văn Pháp | Đối chiếu lần xuất hiện sớm / chữ Hán |

@@ -624,7 +624,7 @@ Tề đình tế, Lục Chi, A Lương, Tả Hữu.
 
 A Lương không đứng bên cạnh Á Thánh, trái phải cũng chưa từng đứng ở bên cạnh Văn Thánh.
 
-Mà giữa Tề Đình Tế, Lục Chi và A Lương và Tả Hữu.
+Mà giữa Tề Đình Tể, Lục Chi và A Lương và Tả Hữu.
 
 Vừa vặn ở giữa có một vị nam tử trẻ tuổi dáng người thon dài đang đứng, kiếm khí Trường Thành Ẩn Quan, Trần Bình An.
 

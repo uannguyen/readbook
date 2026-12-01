@@ -120,7 +120,7 @@ Họ đến từ Lôi Cơ trai, tư trạch kiếm tiên gần Chủng Du tiên 
 
 Thật ra bọn họ muốn gia nhập nhất mạch Ẩn Quan hơn, nhưng Ninh Diêu, người tuyên bố tạm giữ chức Ẩn Quan, không đồng ý.
 
-Vị lão kiếm tiên ở Lôi Cơ trai giao tình rất tốt với A Lương, cất giữ nhiều nghiên mực cổ. Vì vậy ba người Trúc Cơ, Thủy Ngọc, Đồ Chân tuy cảnh giới không cao nhưng sát lực đặc biệt xuất chúng trong số kiếm tu Kim Đan, từ nhỏ đã quen thuộc với Quách Trúc Tửu thích trèo tường qua cửa.
+Vị lão kiếm tiên ở Lôi Cơ trai giao tình rất tốt với A Lương, cất giữ nhiều nghiên mực cổ. Vì vậy ba người Y Châu, Thủy Ngọc, Đồ Chân tuy cảnh giới không cao nhưng sát lực đặc biệt xuất chúng trong số kiếm tu Kim Đan, từ nhỏ đã quen thuộc với Quách Trúc Tửu thích trèo tường qua cửa.
 
 Cho nên dù phe phái trong tổ sư đường phân minh, quan hệ giữa mọi người vẫn có ngàn vạn sợi dây ràng buộc, hoặc hợp ý làm bạn, hoặc nhờ tình cảm đời trước.
 
@@ -176,7 +176,7 @@ Nhưng bên ngoài chiến trường, dựa vào bản lĩnh khiến đối phư
 
 Sâu trong lòng, Tề Thú không thể không thừa nhận: nếu tên kia theo tới thiên hạ này, hắn chắc chắn sẽ bị bó tay bó chân khắp nơi, nhưng nói không chừng cũng sẽ sinh thêm một phần ý chí chiến đấu.
 
-Hơn nữa ngoài gia tộc Tề thị có nội tình thâm hậu, lão tổ Tề Đình Tế nhà hắn là lão kiếm tiên duy nhất vẫn ở đỉnh phong kiếm đạo. Dù Tề Đình Tế hiện ở Hạo Nhiên thiên hạ tiếp tục cầm kiếm giết yêu, đối với Phi Thăng thành vẫn là một sự uy hiếp rất lớn.
+Hơn nữa ngoài gia tộc Tề thị có nội tình thâm hậu, lão tổ Tề Đình Tể nhà hắn là lão kiếm tiên duy nhất vẫn ở đỉnh phong kiếm đạo. Dù Tề Đình Tể hiện ở Hạo Nhiên thiên hạ tiếp tục cầm kiếm giết yêu, đối với Phi Thăng thành vẫn là một sự uy hiếp rất lớn.
 
 Ghế của Đặng Lương gần cửa lớn, làm hàng xóm với mấy đứa trẻ tư lịch nông cạn nhất nhưng tư chất rất tốt.
 
@@ -604,7 +604,7 @@ Trần Tập đi trong phủ đệ quen thuộc nhất, khẽ mỉm cười. V�
 
 Mật thư dùng từ ôn hòa, hành văn kín đáo, quan trọng nhất là khắp nơi đều giữ lễ vãn bối.
 
-Điều Ẩn Quan trẻ tuổi lo nhất trong thư là lão kiếm tiên Tề Đình Tế phụ trách trấn giữ cửa sơn thủy Phù Diêu châu sẽ trái hẹn tiến vào thiên hạ thứ năm. Tuyệt đối không thể để Tề Đình Tế nắm sinh tử của tất cả kiếm tu.
+Điều Ẩn Quan trẻ tuổi lo nhất trong thư là lão kiếm tiên Tề Đình Tể phụ trách trấn giữ cửa sơn thủy Phù Diêu châu sẽ trái hẹn tiến vào thiên hạ thứ năm. Tuyệt đối không thể để Tề Đình Tể nắm sinh tử của tất cả kiếm tu.
 
 Cho nên nhất định phải cẩn thận. Cửa Đồng Diệp châu đóng trước, cuối cùng cửa Phù Diêu châu đóng muộn hơn cả Nam Bà Sa châu.
 
@@ -612,19 +612,19 @@ Trần Tập lẩm bẩm:
 
 - Vẫn ổn.
 
-Cửa Phù Diêu châu quả thật đóng trễ nhất, nhưng Tề Đình Tế ở lại Hạo Nhiên thiên hạ. Nói cho cùng, người trẻ tuổi kia vẫn lo an nguy cho người vợ chưa qua cửa.
+Cửa Phù Diêu châu quả thật đóng trễ nhất, nhưng Tề Đình Tể ở lại Hạo Nhiên thiên hạ. Nói cho cùng, người trẻ tuổi kia vẫn lo an nguy cho người vợ chưa qua cửa.
 
-Sự thật chứng minh Trần Bình An lo nhiều. Thứ nhất, da mặt Tề Đình Tế không dày như hắn nghĩ.
+Sự thật chứng minh Trần Bình An lo nhiều. Thứ nhất, da mặt Tề Đình Tể không dày như hắn nghĩ.
 
-Thứ hai, Ninh Diêu phá cảnh quá nhanh. Dù Tề Đình Tế có dã tâm thật lớn, đến đây đoạt quyền, lôi kéo kiếm tu cả thành, dựa vào quy củ Nho gia[?], thì có nàng ở đây và Văn Thánh giúp theo dõi, lão cũng không dễ thực hiện. Huống chi quan hệ giữa Bạch Dã và lão tú tài, cùng quyền lớn của con cháu Tề Thú, chắc hẳn lão đều từng cân nhắc lợi hại.
+Thứ hai, Ninh Diêu phá cảnh quá nhanh. Dù Tề Đình Tể có dã tâm thật lớn, đến đây đoạt quyền, lôi kéo kiếm tu cả thành, dựa vào quy củ Nho gia[?], thì có nàng ở đây và Văn Thánh giúp theo dõi, lão cũng không dễ thực hiện. Huống chi quan hệ giữa Bạch Dã và lão tú tài, cùng quyền lớn của con cháu Tề Thú, chắc hẳn lão đều từng cân nhắc lợi hại.
 
 Nhưng Trần Tập không cảm thấy suy nghĩ mà sau này chứng minh là lo thừa ấy không cần thiết. Hoàn toàn ngược lại, đó là điều cần thiết nhất.
 
-Dù sao năm đó Tề Đình Tế suýt trở thành Tiêu Tiêu thứ hai. Một người như vậy, nếu nói chưa từng nghĩ làm đệ nhất thiên hạ mới, chiếm khí vận đại đạo, cuối cùng nhờ đó chen thân cảnh giới thứ mười bốn, không ai tin.
+Dù sao năm đó Tề Đình Tể suýt trở thành Tiêu Tiêu thứ hai. Một người như vậy, nếu nói chưa từng nghĩ làm đệ nhất thiên hạ mới, chiếm khí vận đại đạo, cuối cùng nhờ đó chen thân cảnh giới thứ mười bốn, không ai tin.
 
 Ẩn Quan trẻ tuổi là người đầu tiên không tin, Trần Tập hắn là người thứ hai.
 
-Một khi Tề Đình Tế phát rồ, xé mặt xông vào thiên hạ thứ năm, người đầu tiên lão muốn giết là Ninh Diêu, người thứ hai chắc chắn là “Trần Hi” hắn.
+Một khi Tề Đình Tể phát rồ, xé mặt xông vào thiên hạ thứ năm, người đầu tiên lão muốn giết là Ninh Diêu, người thứ hai chắc chắn là “Trần Hi” hắn.
 
 Về phần Trần Tập, mấy năm nay hắn không nhanh không chậm, mỗi năm phá một cảnh. Bây giờ vừa vặn là Kim Đan cảnh.
 
@@ -728,7 +728,7 @@ Hắn rất bất đắc dĩ. Con mẹ nó, nếu lão tử có gương mặt nh
 
 Chỉ là từ khi nào bản thân ngay cả Trần Bình An cũng không bằng?
 
-Trịnh Đại Phong xoa cằm. So với vị sơn chủ kia, mình vẫn dư sức nhỉ? Chỉ nói Sầm Uyên Ky, mỗi lần đi qua sơn môn núi Lạc Phách còn thẹn thùng nói chuyện với hắn. Nhưng nàng thấy sơn chủ trẻ tuổi lại không nói, càng không dám nhìn.
+Trịnh Đại Phong xoa cằm. So với vị sơn chủ kia, mình vẫn dư sức nhỉ? Chỉ nói Sầm Uyên Cơ, mỗi lần đi qua sơn môn núi Lạc Phách còn thẹn thùng nói chuyện với hắn. Nhưng nàng thấy sơn chủ trẻ tuổi lại không nói, càng không dám nhìn.
 
 Phùng Khang Nhạc và Đào Bản ngồi một bên, mỗi người ăn một bát mì Dương Xuân. Phùng Khang Nhạc tò mò hỏi:
 

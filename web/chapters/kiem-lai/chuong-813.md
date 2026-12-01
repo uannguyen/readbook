@@ -122,7 +122,7 @@ Trần Bình An hỏi:
 
 Khương Thượng Chân uống cạn bầu rượu, đặt sang một bên rồi nằm ngửa trên bậc thang, hai tay gối đầu. Hắn tiếp tục dùng tiếng lòng:
 
-- Không hẳn. Phần nhân tình ấy, thư viện phải nhận. Trước đây Hàn tiên nhân đến Thần Khuyết phong bái phỏng, ta đã trốn đi tìm thanh tịnh, còn Vi tông chủ[?] phải cười nói cảm tạ người ta. Vạn Dao tông muốn ra khỏi phúc địa Tam Sơn, chiếm một địa bàn tại Đồng Diệp châu. Dù thư viện Đại Phục không đồng ý trao Thái Bình sơn, họ cũng khó trở mặt quá gay gắt.
+- Không hẳn. Phần nhân tình ấy, thư viện phải nhận. Trước đây Hàn tiên nhân đến Thần Cáo phong bái phỏng, ta đã trốn đi tìm thanh tịnh, còn Vi tông chủ[?] phải cười nói cảm tạ người ta. Vạn Dao tông muốn ra khỏi phúc địa Tam Sơn, chiếm một địa bàn tại Đồng Diệp châu. Dù thư viện Đại Phục không đồng ý trao Thái Bình sơn, họ cũng khó trở mặt quá gay gắt.
 
 Trần Bình An hết hứng trò chuyện. Trong lòng khẽ động, hắn mở một nửa cấm chế “câu đối xuân” ở các khí phủ trọng yếu của Hàn Giáng Thụ, cười lạnh:
 

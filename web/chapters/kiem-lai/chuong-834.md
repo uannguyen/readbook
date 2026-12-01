@@ -218,7 +218,7 @@ Chỉ trong khoảnh khắc, hắn phát hiện mình đang ở một nơi non x
 
 Bên cạnh không còn đường phố Điều Mục. Trên sơn đạo chỉ có lão đạo cưỡi trâu xanh, mang hành lý, đeo một hàng ống trúc va nhau lanh canh, từ phía trước đi tới.
 
-Nhìn con trâu, thần sắc Trần Bình An hơi hoảng hốt, ngẩn ra hồi lâu. Nếu nhớ không nhầm, năm đó Triệu Diêu rời Ly Châu động thiên chính là ngồi xe ván gỗ do trâu kéo. Thiếu niên áo xanh, trâu xanh dẫn đường. Nghe nói còn có một hán tử đánh xe vẻ chất phác.
+Nhìn con trâu, thần sắc Trần Bình An hơi hoảng hốt, ngẩn ra hồi lâu. Nếu nhớ không nhầm, năm đó Triệu Dao rời Ly Châu động thiên chính là ngồi xe ván gỗ do trâu kéo. Thiếu niên áo xanh, trâu xanh dẫn đường. Nghe nói còn có một hán tử đánh xe vẻ chất phác.
 
 Hắn lại nhớ viên tướng tuần thành cầm trường kích, lúc trước đã nói câu rất vô lý: “Không được tự tiện phi thăng.” Chẳng lẽ Thanh Ngưu đạo sĩ trước mặt, ở trong biệt hữu động thiên, có thể dùng tư thái quỷ quyệt của hoạt thần tiên, tạm mượn cảnh giới hư ảo nào đó[?]?
 

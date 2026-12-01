@@ -284,7 +284,7 @@ Trường Mệnh nói: "Chuyện cản đường, ngươi dâng điểm tâm lê
 
 Cổ lão thần tiên trầm giọng nói: "Không thể trách nhiệm được người khác! Ngày mai bần đạo sẽ tự thân xuất mã. "
 
-Lúc trước là Lạc Phách sơn bên kia không có điểm tên của hắn, chỉ là để cho đệ tử Triệu Đăng Cao bận rộn việc này, lúc này Cổ lão thần tiên mới nhịn xuống, bằng không chỉ nói bản lãnh tiếp vật của người khác, Cổ Thịnh tự nhận ở Lạc Phách sơn, thứ tự ít nhất có thể xếp vào năm vị trí đầu, ở Lạc Phách sơn lĩnh bổng lộc tháng trăng, nếu nói chỉ lấy tiền không làm việc, Cổ Thịnh tự nhiên là không có chút gánh nặng nào, nhưng mà con ngỗng trắng xuất quỷ nhập thần kia, còn có hôm nay người này đối với ai cũng là khuôn mặt tươi cười mệnh dài? Thật sự là không thể để cho hắn mỗi ngày nằm hưởng phúc a.
+Lúc trước là Lạc Phách sơn bên kia không có điểm tên của hắn, chỉ là để cho đệ tử Triệu Đăng Cao bận rộn việc này, lúc này Cổ lão thần tiên mới nhịn xuống, bằng không chỉ nói bản lãnh tiếp vật của người khác, Giả Thịnh tự nhận ở Lạc Phách sơn, thứ tự ít nhất có thể xếp vào năm vị trí đầu, ở Lạc Phách sơn lĩnh bổng lộc tháng trăng, nếu nói chỉ lấy tiền không làm việc, Giả Thịnh tự nhiên là không có chút gánh nặng nào, nhưng mà con ngỗng trắng xuất quỷ nhập thần kia, còn có hôm nay người này đối với ai cũng là khuôn mặt tươi cười mệnh dài? Thật sự là không thể để cho hắn mỗi ngày nằm hưởng phúc a.
 
 Theo núi sông Hạo Nhiên Thiên Hạ báo giải cấm, còn có trận trăng trong gương, trăng trong nước của Chính Dương sơn, các lộ nhân mã đến thăm Lạc Phách Sơn chen chúc mà tới, từ bốn phương tám hướng núi sông một châu mà đến.
 
@@ -300,7 +300,7 @@ Bởi vì trước đó độ thuyền nghị sự, Trần Bình An nói trong v
 
 Cho nên có thêm một chuyện, Lạc Phách sơn bên này cần có người phụ trách cản đường, báo cho toàn bộ người xứ khác biết việc này, nhất là cần ngăn cản bọn họ tự tiện lên núi, coi Lạc Phách sơn như một nơi thưởng cảnh.
 
-Đi thông Lạc Phách Sơn, chỉ hai con đường, trừ đường núi bên huyện thành Hòe Hoàng kia, còn có từ trấn Hồng Chúc, Kỳ Đôn sơn một đường kéo dài tới đây. Tạm thời phụ trách chặn đường, chỗ sáng có Vân Tử, Bạch Huyền, Triệu Thụ Hạ, còn có lão đạo mù Cổ Thịnh đệ tử Triệu Đăng Cao. Làm loại chuyện này, cũng coi như một trận rèn luyện, chỗ tối có mệnh dài chưởng luật cùng kiếm tu Thôi Sàm, để ngừa bất ngờ. Chỉ có Bạch Huyền, thuần thuộc cán trên vô can vô giúp vui, dù sao Bùi Tiền gần đây vừa vặn không ở Lạc Phách Sơn.
+Đi thông Lạc Phách Sơn, chỉ hai con đường, trừ đường núi bên huyện thành Hòe Hoàng kia, còn có từ trấn Hồng Chúc, Kỳ Đôn sơn một đường kéo dài tới đây. Tạm thời phụ trách chặn đường, chỗ sáng có Vân Tử, Bạch Huyền, Triệu Thụ Hạ, còn có lão đạo mù Giả Thịnh đệ tử Triệu Đăng Cao. Làm loại chuyện này, cũng coi như một trận rèn luyện, chỗ tối có mệnh dài chưởng luật cùng kiếm tu Thôi Sàm, để ngừa bất ngờ. Chỉ có Bạch Huyền, thuần thuộc cán trên vô can vô giúp vui, dù sao Bùi Tiền gần đây vừa vặn không ở Lạc Phách Sơn.
 
 Bạch Huyền hôm nay cùng Tả hộ pháp hẻm Kỵ Long kia, lăn lộn tương đối quen thuộc. Thường xuyên ngồi chồm hổm trên mặt đất, hỏi ngươi có ăn hay không? Chính là cái kia?
 
@@ -474,7 +474,7 @@ Tống Tục dùng sức day day hai má, "Quả thật như thế, Trần tiên
 
 Trên đò lại có một vị khách.
 
-Lễ bộ Hữu thị lang Triệu Diêu.
+Lễ bộ Hữu thị lang Triệu Dao.
 
 Tống Tục là vãn bối, Triệu Tuân là bạn cũ đồng hương.
 
@@ -484,25 +484,25 @@ Tống Tập Tân cười vẫy tay nói: "Triệu Mộc Đầu, đã lâu khôn
 
 Khi nào gặp lại, năm Hòa Phong, giữa Vân Thủy.
 
-Triệu Diêu chắp tay hành lễ, sau đó hỏi: "Không bằng đánh bàn cờ, vừa đánh cờ vừa nói chuyện?"
+Triệu Dao chắp tay hành lễ, sau đó hỏi: "Không bằng đánh bàn cờ, vừa đánh cờ vừa nói chuyện?"
 
 Tống Tập Tân cười nói: "Không xuống, ngươi hôm nay là thần tiên trên núi tu đạo có thành tựu, suy nghĩ chu toàn, thần thức phong mậu, ta khẳng định thua, không cho ngươi cơ hội lấy lại danh dự."
 
-Triệu Diêu đột nhiên nói: "Tống Tập Tân, ta không nhìn lầm người, ngươi quả thật rất giỏi."
+Triệu Dao đột nhiên nói: "Tống Tập Tân, ta không nhìn lầm người, ngươi quả thật rất giỏi."
 
-Từ lúc còn trẻ, Triệu Diêu xuất thân hào môn phố Phúc Lộc, đã bội phục đối với Tống Tập Tân rối tinh rối mù.
+Từ lúc còn trẻ, Triệu Dao xuất thân hào môn phố Phúc Lộc, đã bội phục đối với Tống Tập Tân rối tinh rối mù.
 
-Khi hai người cùng nhau học ở môn hạ của Tề tiên sinh, vô luận là chơi cờ, đọc sách giải nghĩa, đều cao hơn Triệu Diêu một bậc.
+Khi hai người cùng nhau học ở môn hạ của Tề tiên sinh, vô luận là chơi cờ, đọc sách giải nghĩa, đều cao hơn Triệu Dao một bậc.
 
-Cho nên thái độ của Triệu Diêu đối với Tống Tập Tân ngõ Nê Bình, có chút tương tự với Trần Bình An đối đãi Lưu Tiện Dương.
+Cho nên thái độ của Triệu Dao đối với Tống Tập Tân ngõ Nê Bình, có chút tương tự với Trần Bình An đối đãi Lưu Tiện Dương.
 
-Tống Tập Tân vỗ vỗ bả vai Triệu Diêu, cười tủm tỉm nói: "Rốt cuộc là khen ta, hay là khen ánh mắt của mình tốt? Ngươi có thể a, không lăn lộn quan trường mấy năm nay vô ích, so với khi còn nhỏ còn biết nói chuyện hơn nhiều."
+Tống Tập Tân vỗ vỗ bả vai Triệu Dao, cười tủm tỉm nói: "Rốt cuộc là khen ta, hay là khen ánh mắt của mình tốt? Ngươi có thể a, không lăn lộn quan trường mấy năm nay vô ích, so với khi còn nhỏ còn biết nói chuyện hơn nhiều."
 
-Triệu Diêu cười ha ha nói: "Nhất cử lưỡng tiện, tất cả đều vui vẻ."
+Triệu Dao cười ha ha nói: "Nhất cử lưỡng tiện, tất cả đều vui vẻ."
 
 Tống Tục có chút kinh ngạc.
 
-Triệu Diêu tuy nói là người tuổi còn trẻ đã vào trung tâm triều đình, cũng quả thật đối xử với mọi người hiền lành, ở trong triều đình Đại Ly đánh giá vô cùng tốt, thiếu sót duy nhất, chính là thiếu đi công danh khoa cử xuất thân thanh lưu, tiếp đó chính là cũng không có kiến công lập nghiệp ở trên chiến trường.
+Triệu Dao tuy nói là người tuổi còn trẻ đã vào trung tâm triều đình, cũng quả thật đối xử với mọi người hiền lành, ở trong triều đình Đại Ly đánh giá vô cùng tốt, thiếu sót duy nhất, chính là thiếu đi công danh khoa cử xuất thân thanh lưu, tiếp đó chính là cũng không có kiến công lập nghiệp ở trên chiến trường.
 
 Nếu như nói thanh lưu chính đồ của quan văn Đại Ly, là cá chép vượt long môn trên con đường khoa cử, như vậy Triệu Tuân này giống như là dã hồ thiền trong Kim Mao Quật.
 

@@ -460,7 +460,7 @@ Ngụy Tấn là hồn nhiên bất giác, không sao cả.
 
 Tào Tuấn một kiếm tu Nguyên Anh cảnh nho nhỏ, nhưng không có phần khí phách to gan này.
 
-Làm Tề Đình Tế, kiếm thuật như thế nào, tường thành khắc chữ như thế nào, đều bày ra ở bên kia.
+Làm Tề Đình Tể, kiếm thuật như thế nào, tường thành khắc chữ như thế nào, đều bày ra ở bên kia.
 
 Về phần Lục Chi, đây chính là một bà nương dám can đảm một mình ngăn chặn đuổi giết Lưu Xoa đi Phù Diêu Châu.
 
@@ -484,7 +484,7 @@ Lục Chi tiếp được Bách Hoa Nhưỡng, ngồi xổm trên đầu thành,
 
 Tào Tuấn nghe mà da đầu phiền toái.
 
-Tề Đình Tế, Lục Chi là Kiếm Tiên, thật đúng là khinh thường cố ý nói lời hung ác, nói chuyện giật gân.
+Tề Đình Tể, Lục Chi là Kiếm Tiên, thật đúng là khinh thường cố ý nói lời hung ác, nói chuyện giật gân.
 
 Đoán chừng trước khi chém người, nhắc nhở một tiếng trước đó, đều tính cho mặt mũi?
 

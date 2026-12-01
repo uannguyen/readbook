@@ -218,7 +218,7 @@ Trữ Diêu nghiêm túc nói năng có ý tứ, mọi sự không quan tâm.
 
 Lục Chi giống như đối với người bên ngoài Kiếm Khí Trường Thành, nàng gặp ai cũng muốn chém mấy kiếm.
 
-Thanh niên Tề Đình Tế kiếp sau chú ý một chút, lão kiếm tiên dùng vẻ mặt hiền lành nhất, nói những lời tàn nhẫn nhất.
+Thanh niên Tề Đình Tể kiếp sau chú ý một chút, lão kiếm tiên dùng vẻ mặt hiền lành nhất, nói những lời tàn nhẫn nhất.
 
 Lại thêm sự hòa ái dễ gần của vị lão đại kiếm tiên này, bình dị gần gũi.
 

@@ -902,9 +902,9 @@ Tạ Tùng Hoa nói:
 
 Trần Bình An rất sợ nữ kiếm tiên Ngai Ngai Châu này, vội cáo từ.
 
-Sau đó cuối cùng chẳng tính là đáp lễ, hắn mang Phái Tương, Phiếu Phiếu đi gặp nhất mạch ngõ Kỵ Long.
+Sau đó cuối cùng chẳng tính là đáp lễ, hắn mang Phái Tương, Hạ Bì đi gặp nhất mạch ngõ Kỵ Long.
 
-Cổ Thịnh Long Môn cảnh lúc này như mở thiên nhãn, “nhìn” sơn chủ, vuốt râu thổn thức:
+Giả Thịnh Long Môn cảnh lúc này như mở thiên nhãn, “nhìn” sơn chủ, vuốt râu thổn thức:
 
 - Khí tượng sơn chủ, thế nặng mà khí nhẹ, khí nhẹ thì thanh quý. Chẳng nói cảnh giới cao vút mây, riêng đạo làm người xử thế, sơn chủ như người hợp thiên địa, có thể gọi xuất thần nhập hóa.
 
@@ -914,7 +914,7 @@ May nơi này chẳng có người ngoài.
 
 Đều là đích truyền hay tái truyền trên gia phả nhà mình.
 
-Nguyên Bảo, Nguyên Lai, Sầm Uyên Ky. Triệu Loan đứng dưới cây, cộng Vân Tử có mặt mà chẳng nói được gì, hóa hình thành thanh niên hắc y mắt dài hẹp.
+Nguyên Bảo, Nguyên Lai, Sầm Uyên Cơ. Triệu Loan đứng dưới cây, cộng Vân Tử có mặt mà chẳng nói được gì, hóa hình thành thanh niên hắc y mắt dài hẹp.
 
 Trần Bình An nhắc:
 
@@ -980,9 +980,9 @@ Ngoài Vi Văn Long, phòng thu chi còn Trương Gia Trinh, tiểu nhị thiế
 
 Ở sơn môn, Tào Tình Lãng và Nguyên Lai mỗi người đọc sách.
 
-Sầm Uyên Ky tiếp tục đi bộ thung luyện quyền, Nguyên Bảo ở cạnh.
+Sầm Uyên Cơ tiếp tục đi bộ thung luyện quyền, Nguyên Bảo ở cạnh.
 
-Nguyên Lai xem sách rồi nhìn Sầm Uyên Ky, Nguyên Bảo xem sách rồi nhìn Tào Tình Lãng.
+Nguyên Lai xem sách rồi nhìn Sầm Uyên Cơ, Nguyên Bảo xem sách rồi nhìn Tào Tình Lãng.
 
 Trên núi có đoàn người tuần sơn. Thôi Đông Sơn dẫn đầu, hai tay áo trắng tung bay. Sau là Trần Linh Quân học theo, rồi Noãn Thụ, Mễ Lạp, cuối cùng một tiểu nhân hương khói tới điểm danh. Cao tới thấp, nối nhau thành hàng.
 

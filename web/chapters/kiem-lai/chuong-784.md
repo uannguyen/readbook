@@ -30,7 +30,7 @@ Trước khi xuống núi, Thôi Đông Sơn đã chỉ điểm Tào Tình Lãng
 
 Như vậy rất tốt. Leo núi tu hành, chỉ cần tư chất đủ dùng, thật ra không cần phải kinh người. Thiên tài dễ chết yểu, cho nên vững vàng mới là điều quan trọng nhất. Năm đó có người chuyển sang học kiếm, có thể một tiếng kinh người, cũng là nhờ trước đó học rất vững[?].
 
-Sầm tỷ tỷ mà ngay cả Mễ Lạp cũng cảm thấy ngây thơ đáng yêu, mỗi lần về nhà đều bị người trong gia tộc giục chuyện hôn sự. Mẫu thân Sầm Uyên Ky đã mấy lần nói riêng với nữ nhi, không nhịn được đỏ cả mắt. Cô nương nhà mình rõ ràng xinh đẹp như vậy, gia cảnh cũng khá giả, vốn chẳng lo không lấy được chồng, sao đến khi thành đại cô nương rồi, người tới cầu hôn lại ngày càng ít? Bao nhiêu hạt giống đọc sách vừa mắt bà, cuối cùng đều chỉ có thể làm con rể nhà người khác.
+Sầm tỷ tỷ mà ngay cả Mễ Lạp cũng cảm thấy ngây thơ đáng yêu, mỗi lần về nhà đều bị người trong gia tộc giục chuyện hôn sự. Mẫu thân Sầm Uyên Cơ đã mấy lần nói riêng với nữ nhi, không nhịn được đỏ cả mắt. Cô nương nhà mình rõ ràng xinh đẹp như vậy, gia cảnh cũng khá giả, vốn chẳng lo không lấy được chồng, sao đến khi thành đại cô nương rồi, người tới cầu hôn lại ngày càng ít? Bao nhiêu hạt giống đọc sách vừa mắt bà, cuối cùng đều chỉ có thể làm con rể nhà người khác.
 
 Thôi Đông Sơn ngồi trên băng ghế trước sơn môn, nghe Tào Tình Lãng kể chuyện thời thiếu niên, không khỏi thổn thức. Tiên sinh lần này đi xa mãi không về, quả thật đã bỏ lỡ không ít chuyện thú vị.
 
@@ -44,7 +44,7 @@ Nay tiên sinh đi xa nhiều năm, nếu lớp trẻ núi Lạc Phách dưới 
 
 Thôi Đông Sơn hỏi:
 
-- Sư đệ, ngươi thấy hai vị cô nương Nguyên Bảo và Sầm Uyên Ky, ai đẹp hơn? Cứ nói đi, chúng ta đâu phải bàn chuyện thị phi sau lưng người ta. Tiểu sư huynh ta càng không phải người thích nói xấu. Hai ta chỉ là sư huynh đệ tâm sự thôi. Nếu ngươi không nói, chính là trong lòng có quỷ, vậy sư huynh đành phải quang minh chính đại nghi thần nghi quỷ rồi.
+- Sư đệ, ngươi thấy hai vị cô nương Nguyên Bảo và Sầm Uyên Cơ, ai đẹp hơn? Cứ nói đi, chúng ta đâu phải bàn chuyện thị phi sau lưng người ta. Tiểu sư huynh ta càng không phải người thích nói xấu. Hai ta chỉ là sư huynh đệ tâm sự thôi. Nếu ngươi không nói, chính là trong lòng có quỷ, vậy sư huynh đành phải quang minh chính đại nghi thần nghi quỷ rồi.
 
 Tào Tình Lãng đáp:
 
@@ -64,13 +64,13 @@ Tào Tình Lãng đáp:
 
 Thôi Đông Sơn không tiện nói thêm.
 
-Nguyên Bảo thích Tào Tình Lãng, giống như Nguyên Lai thích Sầm Uyên Ky.
+Nguyên Bảo thích Tào Tình Lãng, giống như Nguyên Lai thích Sầm Uyên Cơ.
 
 Người tỷ tỷ đầy khí phách giang hồ, tài năng bộc lộ ra ngoài, lại thầm thương một người đọc sách không thường gặp mặt, thương đến mức không dám để lộ quá nhiều.
 
 Rất nhiều hành động của Nguyên Bảo trông kiêu ngạo bất kham, cố ý làm người ta kinh ngạc, thật ra là vì sao? Đã không dám nói một câu trước mặt hắn, vậy đành để người nọ nghe chuyện về mình nhiều thêm vài lần.
 
-Người đệ đệ thích đọc sách thánh hiền, càng thích làm người đọc sách, thậm chí lén giấu mấy quyển sách văn chương khoa cử. Hắn lại thích Sầm Uyên Ky si mê võ học, cảm thấy núi Lạc Phách giống như có hai vầng trăng sáng, một vầng trên núi, một vầng trong lòng.
+Người đệ đệ thích đọc sách thánh hiền, càng thích làm người đọc sách, thậm chí lén giấu mấy quyển sách văn chương khoa cử. Hắn lại thích Sầm Uyên Cơ si mê võ học, cảm thấy núi Lạc Phách giống như có hai vầng trăng sáng, một vầng trên núi, một vầng trong lòng.
 
 Thôi Đông Sơn tự nhận mình quá thông minh, quá vô tình, giỏi xử lý rất nhiều chuyện xấu và những biến cố bất ngờ. Chính vì vậy, hắn không dám chạm vào những điều tốt đẹp này, sợ dùng sức quá mạnh, vừa chạm đã vỡ, khó mà lành lại.
 
@@ -442,7 +442,7 @@ Bạch Bận vừa mới nhận túi vàng lá, Trần Linh Quân vừa mới xo
 
 Bạch Bận mỉm cười nói:
 
-- Trần Linh Quân, trước đây ta quả thật vì trảm long mà đến di chỉ Ly Châu động thiên. Một công đôi việc, đỡ phiền phức: trước chém dư nghiệt Chân Long kia, sau đó đi xa thêm vài bước, đến cửa biển Tế Độc chém đầu ngươi, vừa hay làm một phần lễ nhỏ đối với Lục Trầm ta.
+- Trần Linh Quân, trước đây ta quả thật vì trảm long mà đến di chỉ Ly Châu động thiên. Một công đôi việc, đỡ phiền phức: trước chém dư nghiệt Chân Long kia, sau đó đi xa thêm vài bước, đến cửa biển Đại Độc chém đầu ngươi, vừa hay làm một phần lễ nhỏ đối với Lục Trầm ta.
 
 Trần Linh Quân nghe vậy xoay người, giơ ngón cái với Bạch Bận. Không hổ là hảo huynh đệ, nói chuyện cũng cùng một đức hạnh!
 

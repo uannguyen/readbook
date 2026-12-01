@@ -56,7 +56,7 @@ Thôi Đông Sơn ngập ngừng. Trần Bình An nói thêm:
 
 - Không tính hai chúng ta.
 
-Nếu không thể tự mình một kiếm mở trời, đi đến thiên hạ thứ năm, hắn sẽ theo quy củ, lấy công đức đổi quan điệp. Triệu Diêu có thể nhờ đó trở về Hạo Nhiên Thiên Hạ, hắn cũng có thể đến thiên hạ mới. Chuyện có phải tự tay chém ra đường đi hay không, giờ đã chẳng còn quan trọng. Nếu gặp lại Tả sư huynh, sau khi ôn chuyện, hắn sẵn lòng mặt dày xin sư huynh cầm kiếm mở đường. Tả sư huynh không chịu, hắn còn có thể mời tiên sinh ra mặt.
+Nếu không thể tự mình một kiếm mở trời, đi đến thiên hạ thứ năm, hắn sẽ theo quy củ, lấy công đức đổi quan điệp. Triệu Dao có thể nhờ đó trở về Hạo Nhiên Thiên Hạ, hắn cũng có thể đến thiên hạ mới. Chuyện có phải tự tay chém ra đường đi hay không, giờ đã chẳng còn quan trọng. Nếu gặp lại Tả sư huynh, sau khi ôn chuyện, hắn sẵn lòng mặt dày xin sư huynh cầm kiếm mở đường. Tả sư huynh không chịu, hắn còn có thể mời tiên sinh ra mặt.
 
 Thôi Đông Sơn đáp:
 
@@ -244,7 +244,7 @@ Hai người đã nói toạc chút gốc gác của nhau, nhưng vẫn chừa �
 
 Thôi Đông Sơn cười lạnh:
 
-- Ngươi có biết Ngẫu Hoa phúc địa từng có một nữ tử tên Tùy Hữu Biên, cả đời muốn theo phu tử lên thiên đài, cùng tiên nhân quét hoa rơi không? Nếu nàng biết tiên sinh mình từng có kiếm thuật chỉ thiếu nửa bước là phi thăng khỏi phúc địa, giờ lại khoác áo hạc chèo đò kiếm vài đồng tiền, còn phải gọi khách là phu tử, nàng sẽ đau lòng đến mức nào? Nàng đã rời phúc địa, từng tu hành ở Thần Khuyết phong Ngọc Khuê tông nhiều năm. Hai người vẫn chưa gặp nhau? Hay lão quan chủ bảo ngươi ở đây chờ nàng kết đan?
+- Ngươi có biết Ngẫu Hoa phúc địa từng có một nữ tử tên Tùy Hữu Biên, cả đời muốn theo phu tử lên thiên đài, cùng tiên nhân quét hoa rơi không? Nếu nàng biết tiên sinh mình từng có kiếm thuật chỉ thiếu nửa bước là phi thăng khỏi phúc địa, giờ lại khoác áo hạc chèo đò kiếm vài đồng tiền, còn phải gọi khách là phu tử, nàng sẽ đau lòng đến mức nào? Nàng đã rời phúc địa, từng tu hành ở Thần Cáo phong Ngọc Khuê tông nhiều năm. Hai người vẫn chưa gặp nhau? Hay lão quan chủ bảo ngươi ở đây chờ nàng kết đan?
 
 Ông lão thở dài:
 
@@ -412,7 +412,7 @@ Nàng cau mày:
 
 - Lão có nói thế à?
 
-Tuân Uyên ở bên nàng nói quá nhiều, nàng không nhớ hết. Nàng giữ kính ý với bậc trưởng bối, trước Khương Thượng Chân chưa từng chê lão không đứng đắn. Song lời say có quên, chuyện lão mượn cớ say nắm tay nàng thì nhớ rất rõ. Lão từng tìm đủ cách mời nàng đến Hoa Thần sơn, mỗi lần gặp ánh mắt lại đảo quanh làm nàng thấy không yên. Tuổi đã cao, lão vẫn như thiếu niên mới biết tương tư mà gan dạ, còn bày trò xem Kính Hoa Thủy Nguyệt của Vân Thảo Đường dưới một tên hiệu khó nghe. Mỗi lần nàng xuất hiện, lão vung tiền cốc vũ, hô hào chỉ cần Diệp sơn chủ ló mặt, dù chỉ lộ mép váy cũng đáng. Nàng nói thêm vài câu, lão sẽ đập nồi bán sắt, thậm chí trộm tiền tổ sư đường để tặng. Lão là tông chủ Ngọc Khuê tông, ai dám xóa tên khỏi gia phả Thần Cương phong?
+Tuân Uyên ở bên nàng nói quá nhiều, nàng không nhớ hết. Nàng giữ kính ý với bậc trưởng bối, trước Khương Thượng Chân chưa từng chê lão không đứng đắn. Song lời say có quên, chuyện lão mượn cớ say nắm tay nàng thì nhớ rất rõ. Lão từng tìm đủ cách mời nàng đến Hoa Thần sơn, mỗi lần gặp ánh mắt lại đảo quanh làm nàng thấy không yên. Tuổi đã cao, lão vẫn như thiếu niên mới biết tương tư mà gan dạ, còn bày trò xem Kính Hoa Thủy Nguyệt của Vân Thảo Đường dưới một tên hiệu khó nghe. Mỗi lần nàng xuất hiện, lão vung tiền cốc vũ, hô hào chỉ cần Diệp sơn chủ ló mặt, dù chỉ lộ mép váy cũng đáng. Nàng nói thêm vài câu, lão sẽ đập nồi bán sắt, thậm chí trộm tiền tổ sư đường để tặng. Lão là tông chủ Ngọc Khuê tông, ai dám xóa tên khỏi gia phả Thần Cáo phong?
 
 Khương Thượng Chân nheo mắt nhớ lão. Rượu ngon chưa chắc làm người say ngã, người đẹp lại dễ khiến kẻ uống say chết. Hắn nhớ lần trêu Tuân Uyên, hỏi nắm tay mỹ nhân thấy sao. Lão đáp tuyệt diệu, chỉ tiếc hồi ấy hồi hộp nên không dám bóp nhẹ, thiệt lớn. Diệp Vân Vân nhìn vẻ mặt Khương Thượng Chân, biết hắn đang nghĩ chuyện phong nguyệt nàng không muốn nghe.
 
@@ -422,7 +422,7 @@ Nàng hỏi Chu Phì, Tào Mạt, Trịnh Tiễn đều là tên giả phải kh
 
 Nàng bảo nếu nhóm người kia đến Đồng Diệp Châu chỉ để chia lợi ích, Bồ Sơn thà không qua lại. Khương Thượng Chân mời nàng khoan kết luận, về sau đôi bên có lẽ gặp nhau nhiều. Nàng gật đầu chờ xem.
 
-Ai chỉ nhìn Khương Thượng Chân như kẻ miệng lưỡi trơn tru thì đã phí mất phần tốt của hắn. Hắn từng nói, càng gần người đời, hắn càng gần chính mình. Lên núi tu đạo, cầu chân rồi quên mình, nhìn như trở lại tự nhiên mà chưa chắc chân thật. Tuân Uyên từng đùa với chưởng luật Ngọc Khuê tông, bảo tranh thủ khi Khương Thượng Chân chưa lên Thượng ngũ cảnh thì cứ mắng cứ đánh ở tổ sư đường, sau này sẽ hết cơ hội. Ý lão là Khương Thượng Chân lên Ngọc Phác rồi bước sang Tiên Nhân cảnh sẽ chẳng có bình cảnh. Khi ấy cả tổ sư đường muốn đánh cũng đánh không thắng, mắng cũng mắng không lại. Trên Thần Cương phong, mỗi lần họp tổ sư đường dường như chỉ có ba việc: bàn chuyện tông môn, nịnh Tuân Uyên, rồi hợp nhau mắng Khương Thượng Chân.
+Ai chỉ nhìn Khương Thượng Chân như kẻ miệng lưỡi trơn tru thì đã phí mất phần tốt của hắn. Hắn từng nói, càng gần người đời, hắn càng gần chính mình. Lên núi tu đạo, cầu chân rồi quên mình, nhìn như trở lại tự nhiên mà chưa chắc chân thật. Tuân Uyên từng đùa với chưởng luật Ngọc Khuê tông, bảo tranh thủ khi Khương Thượng Chân chưa lên Thượng ngũ cảnh thì cứ mắng cứ đánh ở tổ sư đường, sau này sẽ hết cơ hội. Ý lão là Khương Thượng Chân lên Ngọc Phác rồi bước sang Tiên Nhân cảnh sẽ chẳng có bình cảnh. Khi ấy cả tổ sư đường muốn đánh cũng đánh không thắng, mắng cũng mắng không lại. Trên Thần Cáo phong, mỗi lần họp tổ sư đường dường như chỉ có ba việc: bàn chuyện tông môn, nịnh Tuân Uyên, rồi hợp nhau mắng Khương Thượng Chân.
 
 Diệp Vân Vân chợt thấy người trước mắt hơi cô đơn, đáng thương. Đường hắn càng dài, có lẽ lòng càng tịch mịch. Hắn lại nói một câu phá tan chút thương cảm ấy:
 

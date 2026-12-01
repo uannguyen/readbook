@@ -188,7 +188,7 @@ Nguyên Chẩn nói: "Nếu không đoán sai, là Trữ Diêu thành Phi Thăng
 
 Nguyên Đà đành phải cười giải thích: "Lần này nàng rời khỏi thành Phi Thăng, mang theo một khối ngọc bài quan điệp văn miếu."
 
-Đạo sĩ trẻ tuổi dò hỏi: "Trữ Diêu là dựa vào tích góp công đức, học Triệu Diêu của Văn Thánh nhất mạch, ngoại lệ quay về Hạo Nhiên Thiên Hạ?"
+Đạo sĩ trẻ tuổi dò hỏi: "Trữ Diêu là dựa vào tích góp công đức, học Triệu Dao của Văn Thánh nhất mạch, ngoại lệ quay về Hạo Nhiên Thiên Hạ?"
 
 Vị lão kiếm tiên luôn luôn trầm mặc ít nói thình lình nói: "Nàng đã là một kiếm tu Phi Thăng cảnh."
 

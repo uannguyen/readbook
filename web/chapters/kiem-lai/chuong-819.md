@@ -244,7 +244,7 @@ Lô Ưng thong thả ra cửa, chắp tay:
 
 Trần Bình An đáp lễ, một hơi xưng đủ chức danh:
 
-- Nhị đẳng cung phụng Vân Quật Khương thị, nhị đẳng khách khanh Cửu Dịch phong Ngọc Khuê tông, tam đẳng khách khanh tổ sư đường Thần Khuyết phong[?], Tào Mạt.
+- Nhị đẳng cung phụng Vân Quật Khương thị, nhị đẳng khách khanh Cửu Dịch phong Ngọc Khuê tông, tam đẳng khách khanh tổ sư đường Thần Cáo phong, Tào Mạt.
 
 Bùi Tiền cau mày nhịn cười. Sư phụ bịa một tràng danh hiệu nghe thật thuận miệng. Hắn định khoe thân phận hay cố làm người ta e ngại đây?
 

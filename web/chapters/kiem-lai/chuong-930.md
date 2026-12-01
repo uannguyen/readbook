@@ -82,7 +82,7 @@ Việc của chưởng quầy hai cửa hàng hẻm Kỵ Long, nhân số càng 
 
 Cửa hàng Áp Tuế thay mặt chưởng quỹ Thạch Nhu, biệt danh là A Man Chu Tuấn Thần, trước đó không lâu còn có thêm một đồng tử tóc trắng tên là Oánh Oánh.
 
-Đại chưởng quầy cửa hàng Thảo Đầu cách vách, lão đạo sĩ mù Cổ Thịnh, lão thần tiên Long Môn cảnh. Trừ một đôi thầy trò, Triệu Đăng Cao và Điền Tửu Nhi. Lại tới thiếu nữ tên là Thôi Hoa Hoa, tự xưng là muội muội Thôi Đông Sơn, thiếu chút nữa mang Trần Linh Quân cười chết.
+Đại chưởng quầy cửa hàng Thảo Đầu cách vách, lão đạo sĩ mù Giả Thịnh, lão thần tiên Long Môn cảnh. Trừ một đôi thầy trò, Triệu Đăng Cao và Điền Tửu Nhi. Lại tới thiếu nữ tên là Thôi Hoa Hoa, tự xưng là muội muội Thôi Đông Sơn, thiếu chút nữa mang Trần Linh Quân cười chết.
 
 Trần Linh Quân hôm nay ở hành đình bên kia tán gẫu cùng Bạch lão đệ xong, liền một đường lắc lư đến trấn nhỏ, nghênh ngang đi vào cửa hàng Áp Tuế, cười lớn hô: "Kỳ lão muội!"
 
@@ -172,7 +172,7 @@ Lão thần tiên ngón cái lau lau khóe miệng, "Ba người mới đúng."
 
 Một già một trẻ, cười ha ha, uống rượu uống rượu.
 
-Cổ Thịnh đến từ một tiểu quốc thuộc phiên bộ trung bộ, một nơi tên là Biện Châu, nói quê nhà bên kia, từ xưa chính là hương rượu, chim sẻ cũng có thể uống hai lượng.
+Giả Thịnh đến từ một tiểu quốc thuộc phiên bộ trung bộ, một nơi tên là Biện Châu, nói quê nhà bên kia, từ xưa chính là hương rượu, chim sẻ cũng có thể uống hai lượng.
 
 Thế cho nên hiện giờ ngay cả người câm ở cách vách cũng học được cách mắng chửi người, không bằng một con chim sẻ Biện Châu.
 
@@ -238,7 +238,7 @@ Tần Bất Nghi cười hỏi: "Giả đạo trưởng rất tôn sùng Nam Pho
 
 Trần Linh Quân nghe mà không hiểu gì cả.
 
-Cổ Thịnh buông bát rượu, vuốt râu mà cười, "Đâu có, kỳ thật là sơn chủ nhà ta, cực kỳ thích văn chương của Tằng lão phu tử. Còn thường xuyên khuyên ta đọc nhiều, nói nhất là Nam Phong tiên sinh tán văn, toàn thiên nói rất êm tai, trật tự nghiêm cẩn, khí nhã ý dày, mới nhìn tựa hồ không hiển sơn không lộ thủy, kì thực dư vị vô tận."
+Giả Thịnh buông bát rượu, vuốt râu mà cười, "Đâu có, kỳ thật là sơn chủ nhà ta, cực kỳ thích văn chương của Tằng lão phu tử. Còn thường xuyên khuyên ta đọc nhiều, nói nhất là Nam Phong tiên sinh tán văn, toàn thiên nói rất êm tai, trật tự nghiêm cẩn, khí nhã ý dày, mới nhìn tựa hồ không hiển sơn không lộ thủy, kì thực dư vị vô tận."
 
 Tần Bất Nghi cười nói: "Chưa từng nghĩ vị Trần sơn chủ kia của các ngươi lại độc nhất văn chương của Chung Tình Nam Phong tiên sinh, đúng là ngoài ý muốn."
 

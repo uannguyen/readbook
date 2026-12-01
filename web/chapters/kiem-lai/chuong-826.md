@@ -306,11 +306,11 @@ Trong đầu Trần Bình An hiện lên hai chữ: dính chim, câu cá [?].
 
 Khương Thượng Chân cảm khái:
 
-- Trên núi Bảo Bình Châu đều nói đây là thủ đoạn của Liễu Thanh Phong, lão thượng thư Lễ bộ ở bồi đô Đại Ly. Người này cũng chẳng chừa đường lui cho mình. Nhưng theo tin ngầm Chân Cảnh tông có được, thật ra chủ ý do Hình bộ thị lang Triệu Diêu ở kinh thành đưa ra. Người trẻ tuổi từ Ly Châu động thiên, nhất là người đọc sách, quả thật đều tâm ngoan thủ lạt. Càng như vậy càng thấy Liễu Thanh Phong lòng dạ sắt đá.
+- Trên núi Bảo Bình Châu đều nói đây là thủ đoạn của Liễu Thanh Phong, lão thượng thư Lễ bộ ở bồi đô Đại Ly. Người này cũng chẳng chừa đường lui cho mình. Nhưng theo tin ngầm Chân Cảnh tông có được, thật ra chủ ý do Hình bộ thị lang Triệu Dao ở kinh thành đưa ra. Người trẻ tuổi từ Ly Châu động thiên, nhất là người đọc sách, quả thật đều tâm ngoan thủ lạt. Càng như vậy càng thấy Liễu Thanh Phong lòng dạ sắt đá.
 
 Trần Bình An gật đầu:
 
-- Ta quen Liễu Thanh Phong từ lâu. Hắn rất thực tế, rất lợi hại, đi con đường nội thánh ngoại vương kiêm bá, chẳng có chút khí chất thư sinh [?], thậm chí phần lớn thời gian không giống đệ tử Nho gia. Nếu hắn là người tu hành, Triệu Diêu chẳng có mấy cơ hội làm quốc sư. Nhiều ý tưởng của người đọc sách quá trống rỗng, không có bậc thang để tới nơi, hai tay trắng chẳng chống đỡ nổi kỳ tư diệu tưởng. Liễu Thanh Phong khác hẳn, hắn giỏi tạo thế, thậm chí không chỉ mượn thế. Năm xưa còn có thể rời hành cung tránh nóng tới Phiên Trai [?] trên Đảo Huyền sơn, ta từng đặc biệt lưu ý những sự tích quan trường của hắn.
+- Ta quen Liễu Thanh Phong từ lâu. Hắn rất thực tế, rất lợi hại, đi con đường nội thánh ngoại vương kiêm bá, chẳng có chút khí chất thư sinh [?], thậm chí phần lớn thời gian không giống đệ tử Nho gia. Nếu hắn là người tu hành, Triệu Dao chẳng có mấy cơ hội làm quốc sư. Nhiều ý tưởng của người đọc sách quá trống rỗng, không có bậc thang để tới nơi, hai tay trắng chẳng chống đỡ nổi kỳ tư diệu tưởng. Liễu Thanh Phong khác hẳn, hắn giỏi tạo thế, thậm chí không chỉ mượn thế. Năm xưa còn có thể rời hành cung tránh nóng tới Phiên Trai [?] trên Đảo Huyền sơn, ta từng đặc biệt lưu ý những sự tích quan trường của hắn.
 
 Khương Thượng Chân thở dài:
 
@@ -444,7 +444,7 @@ Nuôi cá.
 
 Có thể tâm ý tương thông với sơn chủ trẻ tuổi, mỗi người một câu, ý tưởng xa đến đâu cũng không ngại, Khương Thượng Chân và Thôi Đông Sơn đều làm được rất nhẹ nhàng.
 
-Bí mật nuôi vài tờ sơn thủy đệ báo chuyên “để ta nói một câu công đạo”, đồng thời lưu ý kính hoa thủy nguyệt tương lai ở Bảo Bình Châu, thật ra Trần Bình An đã nghĩ sẵn người phụ trách. Một là lão đạo mù Cổ Thịnh ở cửa hàng Thảo Đầu, ngõ Kỵ Long, một là tiểu phu tử phòng thu chi Trương Gia Trinh trên Lạc Phách sơn.
+Bí mật nuôi vài tờ sơn thủy đệ báo chuyên “để ta nói một câu công đạo”, đồng thời lưu ý kính hoa thủy nguyệt tương lai ở Bảo Bình Châu, thật ra Trần Bình An đã nghĩ sẵn người phụ trách. Một là lão đạo mù Giả Thịnh ở cửa hàng Thảo Đầu, ngõ Kỵ Long, một là tiểu phu tử phòng thu chi Trương Gia Trinh trên Lạc Phách sơn.
 
 Hắn hơi nhớ hành cung tránh nóng năm xưa. Kiếm tu nhất mạch Ẩn Quan ai cũng là cao thủ việc này, dù tự ra trận viết sơn thủy đệ báo cũng hạ bút thành văn: Lâm Quân Bích, Cố Kiến Long, Tào Cổn, Huyền Tham...
 
@@ -502,7 +502,7 @@ Khương Thượng Chân tựa lan can, thổn thức:
 
 Khương Thượng Chân nói:
 
-- Chỉ riêng ngõ Nê Bình nhà ngươi đã khiến người ta đi qua mà nơm nớp. Không nói sơn chủ, phiên vương Tống Mục nay ở bồi đô, tỳ nữ lại là chân long sắp vào Phi Thăng cảnh. Nhà tổ lão Tào ở đó có Tào Hi, Tào Tuấn, một nhà hai kiếm tiên. Cố Sán bên Bạch Đế thành cũng sống rất tốt. Nghe nói vài năm trước xuống núi rèn luyện lần thứ hai, hắn bám lấy một Ngọc Phác cảnh xuất thân dã tu để giảng đạo lý, đuổi theo mấy năm, ngày nào cũng vừa chém giết vừa lải nhải, suýt ép người ta phát điên. Cuối cùng dã tu ấy lại theo hắn về Bạch Đế thành.
+- Chỉ riêng ngõ Nê Bình nhà ngươi đã khiến người ta đi qua mà nơm nớp. Không nói sơn chủ, phiên vương Tống Mục nay ở bồi đô, tỳ nữ lại là chân long sắp vào Phi Thăng cảnh. Nhà tổ lão Tào ở đó có Tào Hi, Tào Tuấn, một nhà hai kiếm tiên. Cố Xán bên Bạch Đế thành cũng sống rất tốt. Nghe nói vài năm trước xuống núi rèn luyện lần thứ hai, hắn bám lấy một Ngọc Phác cảnh xuất thân dã tu để giảng đạo lý, đuổi theo mấy năm, ngày nào cũng vừa chém giết vừa lải nhải, suýt ép người ta phát điên. Cuối cùng dã tu ấy lại theo hắn về Bạch Đế thành.
 
 Trần Bình An hỏi:
 
@@ -510,11 +510,11 @@ Trần Bình An hỏi:
 
 Khương Thượng Chân lắc đầu:
 
-- Thật sự không. Chỉ là đạo tâm chịu chẳng nổi Cố Sán.
+- Thật sự không. Chỉ là đạo tâm chịu chẳng nổi Cố Xán.
 
 Trần Bình An im lặng.
 
-Chỉ nói kiên nhẫn, trong ba người năm xưa, Cố Sán nhỏ tuổi nhất vốn luôn giỏi nhất.
+Chỉ nói kiên nhẫn, trong ba người năm xưa, Cố Xán nhỏ tuổi nhất vốn luôn giỏi nhất.
 
 Nghĩ tới thằng nhóc thò lò mũi xanh, hắn lại nghĩ tới Lưu Tiện Dương. Từ Lưu Tiện Dương nghĩ ngay tới Xa Nguyệt chưa từng gặp, tâm niệm xoay chuyển, nhớ Tư Đồ Long Diệp hình như có chút ý với Lưu Tiện Dương. Nghĩ tới nữ kiếm tu bình cảnh Long Môn ở phố Ngọc Liễn ấy, khó tránh nhớ Ngũ Tuyệt cũ mới của Kiếm Khí Trường Thành. Rồi từ đó nghĩ tới Hạo Nhiên tam tuyệt về kiếm thuật, có Bùi Sàm trong đó; lại nhớ ba chuyện “cẩm tú Hạo Nhiên” của Thôi Sàm, nhớ đại sư huynh vất vả bày cục hộ đạo vấn tâm.
 
@@ -656,7 +656,7 @@ Mặc gia du hiệp, kiếm tiên Hứa Nhược.
 
 Trần Bình An chắp tay hành lễ, Hứa Nhược ôm quyền đáp lễ.
 
-Hai người cùng tới từ miếu Tế Độc.
+Hai người cùng tới từ miếu Đại Độc.
 
 Trần Bình An hỏi:
 
@@ -826,7 +826,7 @@ Tống Tập Tân thở dài rồi cười:
 
 Người đồng lứa ở ngõ Nê Bình này năm xưa bị đánh không kêu, chịu khổ không than, cả ngày chỉ thích làm người câm.
 
-Qua cửa chính từ miếu Tế Độc, Trần Bình An vẫn lồng tay trong tay áo, vẻ mặt thờ ơ:
+Qua cửa chính từ miếu Đại Độc, Trần Bình An vẫn lồng tay trong tay áo, vẻ mặt thờ ơ:
 
 - Cũng phải xem ở đâu.
 
@@ -844,7 +844,7 @@ Tống Tập Tân bật cười:
 
 - Cũng chẳng khác trước. Vừa rồi suýt không nhận ra, bây giờ thì được rồi, vẫn rất quen thuộc.
 
-Trên quảng trường ngoài chủ điện Tế Độc, Trần Bình An dừng lại, quay đầu:
+Trên quảng trường ngoài chủ điện Đại Độc, Trần Bình An dừng lại, quay đầu:
 
 - Hay chờ ngươi nói hết trước?
 

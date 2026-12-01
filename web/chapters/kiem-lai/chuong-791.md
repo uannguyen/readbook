@@ -414,15 +414,15 @@ Triệu Thiên Lại đứng dậy:
 
 - Nói tới nói lui, vẫn là nước phù sa không chảy ruộng người ngoài.
 
-Triệu Diêu năm đó cưỡi xe bò rời Ly Châu động thiên, là một trong những đệ tử đích truyền của Tề Tĩnh Xuân. Sau đó hắn du lịch Trung Thổ Thần Châu, tu hành một thời gian ở một đạo cung của Long Hổ sơn. Hắn không phải đệ tử ký danh nơi đó, thân phận vẫn là nho sinh, cuối cùng đi đến tòa thiên hạ thứ năm.
+Triệu Dao năm đó cưỡi xe bò rời Ly Châu động thiên, là một trong những đệ tử đích truyền của Tề Tĩnh Xuân. Sau đó hắn du lịch Trung Thổ Thần Châu, tu hành một thời gian ở một đạo cung của Long Hổ sơn. Hắn không phải đệ tử ký danh nơi đó, thân phận vẫn là nho sinh, cuối cùng đi đến tòa thiên hạ thứ năm.
 
-Hình như có người hắn luôn nhớ nhung đang ở Phi Thăng thành. Dựa vào một chút dấu vết, chân nhân đạo cung thôi diễn được rằng Triệu Diêu có quan hệ không cạn với Bạch Dã.
+Hình như có người hắn luôn nhớ nhung đang ở Phi Thăng thành. Dựa vào một chút dấu vết, chân nhân đạo cung thôi diễn được rằng Triệu Dao có quan hệ không cạn với Bạch Dã.
 
-Triệu Thiên Lại hai tay cầm sáo, chỉ cười không nói. Luyện Chân biết chủ nhân không muốn dính quá nhiều nhân duyên hồng trần, đành nhận thay con dấu bạch ngọc từ tay Văn Thánh. Thật ra nàng cũng không xa lạ gì với người trẻ tuổi Triệu Diêu.
+Triệu Thiên Lại hai tay cầm sáo, chỉ cười không nói. Luyện Chân biết chủ nhân không muốn dính quá nhiều nhân duyên hồng trần, đành nhận thay con dấu bạch ngọc từ tay Văn Thánh. Thật ra nàng cũng không xa lạ gì với người trẻ tuổi Triệu Dao.
 
 Lão tú tài cười ha hả:
 
-- Cũng chẳng phải thứ gì không thể cho người ta thấy, Luyện Chân cô nương cứ xem ấn văn. Dù sao cũng chưa vội chuyển cho Triệu Diêu, cần giữ hộ chừng chín mươi năm.
+- Cũng chẳng phải thứ gì không thể cho người ta thấy, Luyện Chân cô nương cứ xem ấn văn. Dù sao cũng chưa vội chuyển cho Triệu Dao, cần giữ hộ chừng chín mươi năm.
 
 Luyện Chân không khách khí nữa, dùng hai ngón tay kẹp con dấu lên xem. Trên đó khắc bốn chữ:
 

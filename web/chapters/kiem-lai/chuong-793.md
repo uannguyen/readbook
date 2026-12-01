@@ -526,9 +526,9 @@ Rượu trong bầu rơi xuống đất.
 
 Kiếm tu Long Quân và hai vị bạn thân của hắn vạn năm trước từng cùng nhau hỏi kiếm Thác Nguyệt sơn.
 
-Úc thị ở Trung Thổ và Lưu thị ở Ngai Ngai châu, một bên xuất lực, một bên xuất tiền, lại hao phí khí số núi sông ở một vùng đất thanh tú của vương triều Huyền Mật, khiến linh khí trong phạm vi trăm dặm khô kiệt, cuối cùng tạm thời tạo ra một cánh cửa dẫn từ phía bắc Kim Giáp châu tới nơi đây. Đương nhiên để làm được chuyện này còn cần có người xuất kiếm, chính là kiếm tiên khắc chữ Tề Đình Tế của Kiếm Khí Trường Thành.
+Úc thị ở Trung Thổ và Lưu thị ở Ngai Ngai châu, một bên xuất lực, một bên xuất tiền, lại hao phí khí số núi sông ở một vùng đất thanh tú của vương triều Huyền Mật, khiến linh khí trong phạm vi trăm dặm khô kiệt, cuối cùng tạm thời tạo ra một cánh cửa dẫn từ phía bắc Kim Giáp châu tới nơi đây. Đương nhiên để làm được chuyện này còn cần có người xuất kiếm, chính là kiếm tiên khắc chữ Tề Đình Tể của Kiếm Khí Trường Thành.
 
-Lời đồn về vị lão kiếm tiên ngoại hương hôm nay ở Trung Thổ Thần Châu nhiều như nấm mọc sau mưa. Hầu như mọi tờ sơn thủy công báo đều ít nhiều nhắc tới Tề Đình Tế ngang trời xuất thế. Gần như không tờ nào phủ nhận một chuyện: nếu không có Tề Đình Tế xuất kiếm giết yêu, Phù Diêu châu và Kim Giáp châu đã sớm luân hãm.
+Lời đồn về vị lão kiếm tiên ngoại hương hôm nay ở Trung Thổ Thần Châu nhiều như nấm mọc sau mưa. Hầu như mọi tờ sơn thủy công báo đều ít nhiều nhắc tới Tề Đình Tể ngang trời xuất thế. Gần như không tờ nào phủ nhận một chuyện: nếu không có Tề Đình Tể xuất kiếm giết yêu, Phù Diêu châu và Kim Giáp châu đã sớm luân hãm.
 
 Lão tú tài ở thư viện tức giận không nhẹ, đi tìm Úc lão nhân, cái sọt cờ thối kia, đòi chút rượu uống, tiện thể xem lão có vật gì không cần dùng nữa hay không.
 
@@ -724,23 +724,23 @@ Trong hoa viên riêng, lão tổ Úc thị đứng ở đình treo biển Mộc
 
 - Nhờ được thơm lây, may có Tề huynh ở đây, khí vận đứng về phía ta, lão tú tài hôm nay ra tay không nặng.
 
-Vị “công tử trẻ tuổi” tạm làm khách Úc gia chính là Tề Đình Tế. Ở sơn thủy quật Phù Diêu châu, hắn không cứu được Chu Thần Chi, may mà về sau tại Kim Giáp châu một kiếm chém Hoàn Nhan Lão Cảnh. Tuy vị Phi Thăng cảnh ấy hơn phân nửa chưa chết hẳn, chiến công này thật sự thuộc về lão kiếm tiên Kiếm Khí Trường Thành. Vị Phi Thăng cảnh bản thổ Phù Diêu châu kia càng cảm kích Tề Đình Tế, hẹn sau khi xuất quan ở Bạch Từ động thiên tại Lưu Hà châu sẽ cùng tìm một nơi uống rượu.
+Vị “công tử trẻ tuổi” tạm làm khách Úc gia chính là Tề Đình Tể. Ở sơn thủy quật Phù Diêu châu, hắn không cứu được Chu Thần Chi, may mà về sau tại Kim Giáp châu một kiếm chém Hoàn Nhan Lão Cảnh. Tuy vị Phi Thăng cảnh ấy hơn phân nửa chưa chết hẳn, chiến công này thật sự thuộc về lão kiếm tiên Kiếm Khí Trường Thành. Vị Phi Thăng cảnh bản thổ Phù Diêu châu kia càng cảm kích Tề Đình Tể, hẹn sau khi xuất quan ở Bạch Từ động thiên tại Lưu Hà châu sẽ cùng tìm một nơi uống rượu.
 
-Gọi là lão kiếm tiên vì Tề Đình Tế đã tu đạo nhiều năm, lại khắc chữ trên tường thành, thật ra dung mạo hắn cực kỳ trẻ tuổi. Ở Trung Thổ Thần Châu, danh tiếng hắn từ từ nổi lên rồi vang khắp một châu, nhưng sau đó lại biến mất không dấu vết. Có lời đồn thần tài Lưu thị Ngai Ngai châu bỏ số tiền lớn mời hắn làm thái thượng cung phụng của gia tộc. Số tiền lớn của Lưu thị tuyệt đối vượt quá tưởng tượng, vì vậy hôm nay Tề Đình Tế đã là thượng khách của Lưu thị.
+Gọi là lão kiếm tiên vì Tề Đình Tể đã tu đạo nhiều năm, lại khắc chữ trên tường thành, thật ra dung mạo hắn cực kỳ trẻ tuổi. Ở Trung Thổ Thần Châu, danh tiếng hắn từ từ nổi lên rồi vang khắp một châu, nhưng sau đó lại biến mất không dấu vết. Có lời đồn thần tài Lưu thị Ngai Ngai châu bỏ số tiền lớn mời hắn làm thái thượng cung phụng của gia tộc. Số tiền lớn của Lưu thị tuyệt đối vượt quá tưởng tượng, vì vậy hôm nay Tề Đình Tể đã là thượng khách của Lưu thị.
 
-Công đức tích góp trên chiến trường hai châu đủ để Tề Đình Tế khai tông lập phái ở Hạo Nhiên Thiên Hạ.
+Công đức tích góp trên chiến trường hai châu đủ để Tề Đình Tể khai tông lập phái ở Hạo Nhiên Thiên Hạ.
 
 Nhưng hắn vẫn do dự. Một khi cắm rễ tại đây, lấy thân phận khai sơn tổ sư dựng tổ sư đường, chẳng khác nào chủ động từ bỏ hai cánh cửa Phi Thăng thành và tòa thiên hạ thứ năm. Phù Diêu châu và Đồng Diệp châu chống đỡ không được mấy năm, sơn thủy công báo ở Hạo Nhiên Thiên Hạ hầu như không có tin về Phi Thăng thành, nếu có cũng chỉ là những lời đồn bịa đặt.[?]
 
-Lúc trước lão tú tài tìm tới cửa, Tề Đình Tế chủ động tránh mặt, không ngờ vì vậy bỏ lỡ đứa trẻ đội mũ đầu hổ.
+Lúc trước lão tú tài tìm tới cửa, Tề Đình Tể chủ động tránh mặt, không ngờ vì vậy bỏ lỡ đứa trẻ đội mũ đầu hổ.
 
-Úc Phán Thủy thậm chí không dám gọi thẳng tên, chỉ ấp a ấp úng, Tề Đình Tế đã đại khái đoán được kết cục trận chiến ở Phù Diêu châu. Văn miếu Nho gia nhất định trả giá không nhỏ.
+Úc Phán Thủy thậm chí không dám gọi thẳng tên, chỉ ấp a ấp úng, Tề Đình Tể đã đại khái đoán được kết cục trận chiến ở Phù Diêu châu. Văn miếu Nho gia nhất định trả giá không nhỏ.
 
 Úc Phán Thủy cười nói:
 
 - Lưu Tụ Bảo kia tài đại khí thô, lòng càng hung ác, cho nên không bằng ta. Ta không tốn một đồng nào đã mời được Tề huynh làm khách khanh trên danh nghĩa của Úc thị. Quân tử giao tình nhạt như nước mà.
 
-Tề Đình Tế cười trừ.
+Tề Đình Tể cười trừ.
 
 Úc Phán Thủy thu nụ cười:
 
@@ -748,11 +748,11 @@ Tề Đình Tế cười trừ.
 
 - Ta gặp vị tài thần Lưu thị này trước.
 
-Úc Phán Thủy gật đầu. Trong hoa viên, trăm hoa chợt đua nở. Sau đó một nam tử trung niên dáng người thon dài, quần áo thanh nhã, tựa như đứng giữa bụi hoa, đi vào đình, ôm quyền cười nói với Tề Đình Tế:
+Úc Phán Thủy gật đầu. Trong hoa viên, trăm hoa chợt đua nở. Sau đó một nam tử trung niên dáng người thon dài, quần áo thanh nhã, tựa như đứng giữa bụi hoa, đi vào đình, ôm quyền cười nói với Tề Đình Tể:
 
 - Lưu Tụ Bảo, gặp qua Tề kiếm tiên.
 
-Tề Đình Tế ôm quyền hoàn lễ.
+Tề Đình Tể ôm quyền hoàn lễ.
 
 Úc Phán Thủy cười nói:
 
@@ -938,7 +938,7 @@ Cho nên tình cảnh của Trần Linh Quân mới thảm đạm như vậy.
 
 Lý Nguyên bắt đầu lo cho tiền đồ của mình. Đến lúc đó Trần Bình An sẽ không giận chó đánh mèo, trách hắn hộ đạo bất lực chứ?
 
-Thủy thần điện Nam Huân, nay là Tế Độc Linh Nguyên công Thẩm Lâm, đứng sóng vai với Long Đình hầu Lý Nguyên, cười nói:
+Thủy thần điện Nam Huân, nay là Đại Độc Linh Nguyên công Thẩm Lâm, đứng sóng vai với Long Đình hầu Lý Nguyên, cười nói:
 
 - Ta lại thấy như vậy không tệ. Bắt đầu hiểu vì sao Trần Bình An nguyện ý chăm sóc Trần Linh Quân như thế.
 
@@ -1026,7 +1026,7 @@ Tào Tình Lãng lắc đầu:
 
 - Chưa từng có.
 
-Trần Linh Quân hơi thất vọng, nhưng rất nhanh đã bước nhanh lên núi. Không thấy Sầm Uyên Ky đi cọc, thật không chịu khó.
+Trần Linh Quân hơi thất vọng, nhưng rất nhanh đã bước nhanh lên núi. Không thấy Sầm Uyên Cơ đi cọc, thật không chịu khó.
 
 Nhưng hắn nhanh chóng thấy tiểu cô nương áo đen đang tuần núi. Hắn nghiêm mặt nhịn cười, chống gậy leo núi đứng tại chỗ.
 
@@ -1352,9 +1352,9 @@ Chu Mễ Lạp nhảy dựng lên:
 
 Tiểu nhân hương khói cười toe toét. Đại gia ta có thể tính là thăng chức rất nhanh. Hơn nữa nghe ý Hữu hộ pháp núi Lạc Phách mấy năm trước, nói không chừng sau này Bùi Tiền còn đặt chức tổng hộ pháp ngõ Kỵ Long.
 
-Đêm ấy Bùi Tiền một mình xuống núi, giữa đường gặp Sầm Uyên Ky đang đi cọc lên núi.
+Đêm ấy Bùi Tiền một mình xuống núi, giữa đường gặp Sầm Uyên Cơ đang đi cọc lên núi.
 
-Nàng nghiêng người đứng sang bên, đợi Sầm Uyên Ky đi qua mới tiếp tục xuống.
+Nàng nghiêng người đứng sang bên, đợi Sầm Uyên Cơ đi qua mới tiếp tục xuống.
 
 Tào Tình Lãng mang một chiếc ghế trúc cho Bùi Tiền.
 

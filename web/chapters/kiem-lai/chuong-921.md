@@ -126,7 +126,7 @@ Hình quan hào kiệt dẫn đầu phi thăng lên giữa ánh trăng, đến l
 
 Lục Trầm khổ sở nói: "Các ngươi không thể bắt một người thành thật mà bắt nạt đến chết như vậy chứ."
 
-Mượn tín vật chưởng giáo cùng đạo pháp cảnh giới thứ mười bốn cho Trần Bình An, mượn hộp kiếm vẽ ra cho Long Tượng Kiếm Tông, bất kể phí tổn vẽ ra Tam Sơn Phù kia, cùng Tề Đình Tế mua bán Tẩy Kiếm Phù, còn muốn tặng Bôn Nguyệt Phù... Lần này đi xa, hóa ra đến cuối cùng là một người ngoài không phải kiếm tu như hắn, bận rộn nhất?
+Mượn tín vật chưởng giáo cùng đạo pháp cảnh giới thứ mười bốn cho Trần Bình An, mượn hộp kiếm vẽ ra cho Long Tượng Kiếm Tông, bất kể phí tổn vẽ ra Tam Sơn Phù kia, cùng Tề Đình Tể mua bán Tẩy Kiếm Phù, còn muốn tặng Bôn Nguyệt Phù... Lần này đi xa, hóa ra đến cuối cùng là một người ngoài không phải kiếm tu như hắn, bận rộn nhất?
 
 Trần Bình An đánh ra quyền thứ nhất về phía Tiên Trâm thành.
 

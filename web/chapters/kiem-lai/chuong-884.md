@@ -194,7 +194,7 @@ Chưa từng nghĩ tới việc xem lễ trên núi buồn tẻ chán nản nh�
 
 Quả nhiên chọc ai cũng đừng chọc nhóm "thế hệ trẻ tuổi" Ly Châu động thiên đi ra kia.
 
-Không nói đến Tống Tập Tân đã là phiên vương ngõ Nê Bình của Đại Ly, có Mã Khổ Huyền xuất thân ngõ Hạnh Hoa, sau đó là ngõ Đào Diệp Tạ Linh, mấy năm trước trên đường một mình du lịch, trảm yêu trừ ma, thuật pháp thần thông ùn ùn, cực kỳ quả quyết, còn có hai vị võ phu thuần túy hiệu thuốc bắc Dương gia, cũng từng ở một di chỉ chiến trường cổ, náo ra một hồi phong ba trên núi động tĩnh không nhỏ, về phần sau khi Triệu Diêu phố Phúc Lộc về quê đảm nhiệm quan viên Đại Ly, xử lý tranh chấp trên núi, lại càng tâm ngoan thủ lạt. Chưa từng nghĩ hôm nay lại thêm Lưu Tiện Dương.
+Không nói đến Tống Tập Tân đã là phiên vương ngõ Nê Bình của Đại Ly, có Mã Khổ Huyền xuất thân ngõ Hạnh Hoa, sau đó là ngõ Đào Diệp Tạ Linh, mấy năm trước trên đường một mình du lịch, trảm yêu trừ ma, thuật pháp thần thông ùn ùn, cực kỳ quả quyết, còn có hai vị võ phu thuần túy hiệu thuốc bắc Dương gia, cũng từng ở một di chỉ chiến trường cổ, náo ra một hồi phong ba trên núi động tĩnh không nhỏ, về phần sau khi Triệu Dao phố Phúc Lộc về quê đảm nhiệm quan viên Đại Ly, xử lý tranh chấp trên núi, lại càng tâm ngoan thủ lạt. Chưa từng nghĩ hôm nay lại thêm Lưu Tiện Dương.
 
 Phù Nam Hoa thê tử dáng người mập mạp kia, ngồi trong đình Quan Cảnh với Vi Lượng, Khương Sanh hỏi: "Lưu Tiện Dương khi nào mới có thể một đường đánh tới kiếm đỉnh chứ."
 

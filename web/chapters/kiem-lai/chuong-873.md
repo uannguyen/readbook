@@ -358,7 +358,7 @@ Trần Bình An giả câm giả điếc.
 
 Đến Hoàng Phong cốc câm hồ của Bảo tướng quốc, sau khi rơi xuống đất, Bùi Tiền cười nói: "Hồ lớn như vậy?"
 
-Chu Mễ Hạt vừa sôi nổi, vừa nhếch miệng cười to. Tiểu cô nương rốt cuộc là nhớ cố hương này. Nghe được Bùi Tiền nói hồ câm điếc như vậy, hạt gạo liền vui vẻ.
+Chu Mễ Lạp vừa sôi nổi, vừa nhếch miệng cười to. Tiểu cô nương rốt cuộc là nhớ cố hương này. Nghe được Bùi Tiền nói hồ câm điếc như vậy, hạt gạo liền vui vẻ.
 
 Nhưng thật ra Bùi Tiền đã từng tới bên này.
 

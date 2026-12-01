@@ -26,7 +26,7 @@ Sáu vị tu sĩ Ngọc Phác cảnh Yêu tộc tham dự nghị sự ở bên t
 
 Trốn? Có thể trốn đi nơi nào? Đi tới bên ngoài Thác Nguyệt sơn, mất đi trận pháp che chở của Quang Âm Trường hà, đi đối mặt kiếm quang của những kiếm tu Phi Thăng cảnh? Huống chi trận này của Thác Nguyệt sơn vừa có thể ngăn cách kiếm quang, cũng là một tòa lao lung thiên nhiên vây khốn tu sĩ Yêu tộc, khiến cho tu sĩ Yêu tộc nguyên một đám kêu trời trời không biết kêu đất đất chẳng hay, dù sao ai có thể tưởng tượng, sẽ ở nơi an ổn nhất của Man Hoang thiên hạ, bị một hồi vấn kiếm hại đến cá trong ao.
 
-Lão kiếm tiên Tề Đình Tế khắc chữ trên tường thành, am hiểu nhất là giúp người binh giải lên đường.
+Lão kiếm tiên Tề Đình Tể khắc chữ trên tường thành, am hiểu nhất là giúp người binh giải lên đường.
 
 Lục Chi năm xưa từng hợp xưng "hung hãn" với Tiêu Tiêu và Kiếm Khí Trường Thành, hình như kiếm thuật lại có tinh tiến.
 

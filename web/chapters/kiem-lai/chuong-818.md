@@ -280,7 +280,7 @@ Trần Bình An lật sổ, thuận miệng hỏi:
 
 Thôi Đông Sơn nói nhỏ:
 
-- Con sông lớn cắt ngang miền trung Bảo Bình châu, tên là Tề Độ.
+- Con sông lớn cắt ngang miền trung Bảo Bình châu, tên là Đại Độc.
 
 Trần Bình An ngừng lật trang, rồi gật đầu, sắc mặt bình thản:
 

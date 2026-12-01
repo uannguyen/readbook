@@ -164,9 +164,9 @@ Trần Bình An liền về tới đầu thuyền bên kia.
 
 Chỉ để lại một Đại Ly phiên vương thần sắc cô đơn, ngơ ngác nhìn chén trà trước mắt.
 
-Triệu Diêu vẫn chờ Trần Bình An quay về, lấy tiếng lòng hỏi: "Hai vị kiếm tu còn lại?"
+Triệu Dao vẫn chờ Trần Bình An quay về, lấy tiếng lòng hỏi: "Hai vị kiếm tu còn lại?"
 
-Thật ra lần đầu tiên Triệu Diêu đi gặp Trần Bình An, không phải không có lo lắng, khó tránh khỏi lo lắng Trần Bình An sẽ nghĩ đến chuyện bù đắp tiên kiếm Thái Bạch.
+Thật ra lần đầu tiên Triệu Dao đi gặp Trần Bình An, không phải không có lo lắng, khó tránh khỏi lo lắng Trần Bình An sẽ nghĩ đến chuyện bù đắp tiên kiếm Thái Bạch.
 
 Trần Bình An nói: "Kiếm tu Lưu Tài, Man Hoang Phỉ Nhiên."
 
@@ -174,7 +174,7 @@ Triệu Tuân nhíu mày nói:"Sao lại là Phỉ Nhiên?"
 
 Trần Bình An lắc đầu nói: "Không rõ lắm. Về sau ngươi có thể tự mình đi hỏi, hôm nay hắn tu hành ngay tại Đại Huyền Đô quan, đã là kiếm tu."
 
-Triệu Diêu cười khổ nói: "Hôm nay mới là Ngọc Phác cảnh, ngươi bảo ta phi thăng đi hướng Thanh Minh thiên hạ, chuyện trâu ngựa ngày nào, còn không bằng chờ Bạch tiên sinh trở về Hạo Nhiên càng thực tế hơn."
+Triệu Dao cười khổ nói: "Hôm nay mới là Ngọc Phác cảnh, ngươi bảo ta phi thăng đi hướng Thanh Minh thiên hạ, chuyện trâu ngựa ngày nào, còn không bằng chờ Bạch tiên sinh trở về Hạo Nhiên càng thực tế hơn."
 
 Trần Bình An cười nói: "Nếu có thể từ ngũ sắc thiên hạ phá lệ về quê, nói không chừng có thể đi Thanh Minh thiên hạ phá cách du lịch."
 
@@ -182,7 +182,7 @@ Triệu Tuân nhất thời nghẹn lời.
 
 Trò chuyện với cái tên thích mang thù này, thật không thoải mái.
 
-Triệu Diêu khách khí một câu, "Cùng nhau trở lại kinh thành?"
+Triệu Dao khách khí một câu, "Cùng nhau trở lại kinh thành?"
 
 Trần Bình An lắc đầu nói: "Phía nam đi thăm lại mấy chốn cũ."
 

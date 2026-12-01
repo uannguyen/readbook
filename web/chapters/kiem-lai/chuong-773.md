@@ -108,7 +108,7 @@ Chu Mật cảm khái:
 
 - Thuật âm dương diễn hóa trong thiên hạ, một người độc chiếm nửa giang sơn.
 
-Tổ sơn Ngọc Khuê tông, Thần Cương phong.
+Tổ sơn Ngọc Khuê tông, Thần Cáo phong.
 
 Lão tông chủ Tuân Uyên đã chết trận. Kim thân lưu ly của vị đại tu sĩ Phi Thăng cảnh vỡ vụn giữa trời đất, những mảnh vỡ bị đại yêu chặn lấy.
 

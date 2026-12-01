@@ -88,7 +88,7 @@ Bình thường thế lực tiên phủ đầu chữ Tông, thường thường 
 
 Nếu đã hẹn với Trần Bình An nửa nén hương, Tề Đình Tể sẽ không tiếp tục vơ vét nữa, loại hoạt động đào ba thước đất này, vẫn là Ẩn Quan đại nhân am hiểu hơn.
 
-Nhưng những thứ có thể nhìn thấy được, Tề Đình Tế vẫn không có nửa điểm lãng phí, những pháp bảo linh khí bị nghiền nát kia, bị Lục Chi chém rơi đầy đất, đủ loại, tuy nói sau khi bảo vật trên núi vỡ vụn, giá cả cùng trước kia khác nhau một trời một vực, nhưng không đáng giá như vậy, không ý nghĩa không đáng tiền.
+Nhưng những thứ có thể nhìn thấy được, Tề Đình Tể vẫn không có nửa điểm lãng phí, những pháp bảo linh khí bị nghiền nát kia, bị Lục Chi chém rơi đầy đất, đủ loại, tuy nói sau khi bảo vật trên núi vỡ vụn, giá cả cùng trước kia khác nhau một trời một vực, nhưng không đáng giá như vậy, không ý nghĩa không đáng tiền.
 
 Còn có đông đảo tu sĩ Yêu tộc sau khi bị chém giết hiện ra nguyên hình chân thân thi thể, cùng với một ít anh linh tư chất bạch cốt thi hài, toàn bộ bị Tề Đình Tể thu vào trong tay áo.
 
@@ -170,7 +170,7 @@ Kiếm tu trên núi, nếu tinh thông bàng môn tà đạo ngoài kiếm đ�
 
 Lục Chi tạm thời rảnh rỗi, liền lấy hai kiếm còn lại từ hộp kiếm ra, áo giáp chính là một bộ thể xác quý hiếm của tu sĩ Phi Thăng cảnh Bạch Ngọc Kinh, có thể lấy ra làm pháp bào giống như binh gia giáp hoàn, có thể làm cho tu sĩ giống như vô sự tự thông, nắm giữ hai đạo thuật pháp bí truyền cực kỳ thượng thừa của Bạch Ngọc Kinh, một công một thủ. Nhưng lại làm cho Lục Chi cảm thấy không được tự nhiên đến cực điểm, liền ném kiếm này trở về hộp kiếm.
 
-Ngược lại là thanh "Nam Minh" kia, cầm kiếm trong tay, liền có thể nhiều ra một tòa trận pháp cổ quái, Lục Chi phát hiện mình, giống như đứng ở trung ương một chỗ thiên trì đại thủy, nhìn như cách Tề Đình Tế một bên, chỉ vài bước đường, kì thực kém ngàn dặm xa, thích hợp đối phó những trọng bảo công phạt áp đáy hòm kia, đương nhiên cũng có thể lấy phi kiếm đối phó kiếm tu đối địch.
+Ngược lại là thanh "Nam Minh" kia, cầm kiếm trong tay, liền có thể nhiều ra một tòa trận pháp cổ quái, Lục Chi phát hiện mình, giống như đứng ở trung ương một chỗ thiên trì đại thủy, nhìn như cách Tề Đình Tể một bên, chỉ vài bước đường, kì thực kém ngàn dặm xa, thích hợp đối phó những trọng bảo công phạt áp đáy hòm kia, đương nhiên cũng có thể lấy phi kiếm đối phó kiếm tu đối địch.
 
 Về phần thanh kiếm kia cũng rất khéo léo, Lục Chi cầm trường kiếm trong tay, bên người có thêm một linh vật ảo ảnh tư thái ngư long, con cá lớn màu xanh này bay quanh Lục Chi.
 

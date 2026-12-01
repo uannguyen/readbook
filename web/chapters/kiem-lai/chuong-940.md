@@ -148,21 +148,21 @@ Thôi Đông Sơn có chút bất đắc dĩ, thật ra trước đó lần đ�
 
 Tuy nói là vị Cổ lão thần tiên kia tự tay viết, nhưng nội dung câu đối kia, thấy thế nào cũng lộ ra một cỗ huyền bí, kẻ ngốc cũng nhìn ra được không thích hợp nha.
 
-Cho nên lúc ấy Thôi Đông Sơn cười không được, đoạt câu đối liền chạy ra bên ngoài cửa hàng, nói là muốn cho sư huynh của tiên sinh nhìn một cái, dọa Cổ lão thần tiên đến hồn vía lên mây, may mà Thôi Đông Sơn chỉ hù dọa Cổ lão thần tiên một chút, rất nhanh đã ném trả lại cho Cổ Thịnh, nói là cứ treo tiếp là được.
+Cho nên lúc ấy Thôi Đông Sơn cười không được, đoạt câu đối liền chạy ra bên ngoài cửa hàng, nói là muốn cho sư huynh của tiên sinh nhìn một cái, dọa Cổ lão thần tiên đến hồn vía lên mây, may mà Thôi Đông Sơn chỉ hù dọa Cổ lão thần tiên một chút, rất nhanh đã ném trả lại cho Giả Thịnh, nói là cứ treo tiếp là được.
 
 Thật ra Thôi Đông Sơn lúc ấy đã mang đôi liên thư kia từ chất liệu, văn tự, lạc khoản, cương ấn đều nghiên cứu một lần, đích đích xác xác, không có nửa điểm huyền diệu đáng nói, thật sự chỉ là câu đối rất bình thường, càng là chữ viết tay của Cổ lão thần tiên không thể nghi ngờ.
 
 Đợi cho Trịnh Cư Trung tự mình nói toạc ra thiên cơ, Thôi Đông Sơn mới bùi ngùi thở dài một tiếng, thật sự hiểu được hàm nghĩa chân thật "biết chỗ không xa" kia.
 
-Học vấn không ở trên bản thân câu đối, mà là trên người Cổ Thịnh cách câu đối "Cách đó không xa".
+Học vấn không ở trên bản thân câu đối, mà là trên người Giả Thịnh cách câu đối "Cách đó không xa".
 
 Đồng thời nhắc nhở tiên sinh, chỉ cần nghĩ đến việc này, liền cách Trịnh Cư trung thành Bạch Đế không xa.
 
 Điều này nói rõ Trịnh Cư Trung vô cùng có khả năng, lúc sư phụ hắn Trần Thanh Lưu vẫn còn là Giả Thịnh, Trịnh Cư Trung đã nhanh chân đến trước, tựa như tiếp giáp với sư phụ nhiều năm, Trịnh Cư Trung dùng cái này xem đạo, cùng người trảm long học tập kiếm thuật?
 
-Trên thực tế, trước đó hai Trịnh Cư Trung, quả thật đều ở Man Hoang thiên hạ, chỉ có điều Trần Bình An từng có một phen tiếng lòng ở cửa hàng Thảo Đầu cùng "Cổ lão thần tiên", chỉ có điều bản thân Cổ Thịnh tựa như một người phụ trách thu nhận phong thư, đối với nội dung thư từ qua lại của hai bên, Cổ Thịnh là không biết chút nào.
+Trên thực tế, trước đó hai Trịnh Cư Trung, quả thật đều ở Man Hoang thiên hạ, chỉ có điều Trần Bình An từng có một phen tiếng lòng ở cửa hàng Thảo Đầu cùng "Cổ lão thần tiên", chỉ có điều bản thân Giả Thịnh tựa như một người phụ trách thu nhận phong thư, đối với nội dung thư từ qua lại của hai bên, Giả Thịnh là không biết chút nào.
 
-Trịnh Cư Trung thì lặng lẽ đi theo Hàn Tiếu Sắc thông qua Quy Khư, dựa vào đó man thiên quá hải trở về Hạo Nhiên, lại lấy "Cổ Thịnh" làm một bến đò sơn thủy, vượt biển lên bờ, trực tiếp đi tới hẻm Kỵ Long bên này, về phần vì sao làm điều thừa, cố ý từ bên "Hội tâm không xa" hiện thân, chẳng qua là để Thôi Đông Sơn sau này phục bàn việc này, để nửa con Tú Hổ này suy nghĩ kỹ một chút, Bạch Đế thành từ biệt giữa đám mây, hơn trăm năm trôi qua, vì sao hôm nay lực cờ không tăng ngược lại giảm.
+Trịnh Cư Trung thì lặng lẽ đi theo Hàn Tiếu Sắc thông qua Quy Khư, dựa vào đó man thiên quá hải trở về Hạo Nhiên, lại lấy "Giả Thịnh" làm một bến đò sơn thủy, vượt biển lên bờ, trực tiếp đi tới hẻm Kỵ Long bên này, về phần vì sao làm điều thừa, cố ý từ bên "Hội tâm không xa" hiện thân, chẳng qua là để Thôi Đông Sơn sau này phục bàn việc này, để nửa con Tú Hổ này suy nghĩ kỹ một chút, Bạch Đế thành từ biệt giữa đám mây, hơn trăm năm trôi qua, vì sao hôm nay lực cờ không tăng ngược lại giảm.
 
 Thôi Đông Sơn nhất thời nghĩ rõ ràng một chuyện, đột nhiên sắc mặt giận dữ nói: "Trịnh tiên sinh cái này quá đáng rồi! Thật sự quá đáng!"
 

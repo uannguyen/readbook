@@ -672,7 +672,7 @@ Người phía sau màn đại khái cần ba năm năm công phu, sẽ khiến 
 
 Hàn Tiếu Sắc ở cửa ra vào bên kia quay đầu hỏi: "Nếu như không có cơ hội như Lý Thanh Trúc, Vân Đình thì nên làm gì bây giờ?"
 
-Cố Sán đặt hai quân cờ lên, nắm ở lòng bàn tay, kẽo kẹt rung động, cười nói: "Xa xa chân trời, gần ngay trước mắt."
+Cố Xán đặt hai quân cờ lên, nắm ở lòng bàn tay, kẽo kẹt rung động, cười nói: "Xa xa chân trời, gần ngay trước mắt."
 
 Trần Bình An khẳng định sẽ tìm sư phụ của bọn họ, vị thành chủ thành Bạch Đế trước mắt này buôn bán.
 

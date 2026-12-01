@@ -92,7 +92,7 @@ Bị chưởng quầy "Thạch Nhu" của một con Ngoại Thiên Ma Phi Thăng
 
 Dưới sự va chạm của thủy giao Nguyên Anh cảnh, chỉ cảm thấy hôm nay mình đứng ở chỗ này, cũng là tồn tại duy nhất góp đủ số.
 
-Nếu nói cảnh giới, Bá Hạ quả thật là cao hơn tiểu cô nương áo đen kia mấy cảnh, nhưng mà Lạc Phách Sơn nhà mình, môn phong quái lạ bao nhiêu, trên đời này độc nhất một phần, dù sao cũng không xem cái này nha, hơn nữa, Bá Hạ làm sao dám đánh đồng với vị hữu hộ pháp Chu Mễ Hạt này.
+Nếu nói cảnh giới, Bá Hạ quả thật là cao hơn tiểu cô nương áo đen kia mấy cảnh, nhưng mà Lạc Phách Sơn nhà mình, môn phong quái lạ bao nhiêu, trên đời này độc nhất một phần, dù sao cũng không xem cái này nha, hơn nữa, Bá Hạ làm sao dám đánh đồng với vị hữu hộ pháp Chu Mễ Lạp này.
 
 Cho nên Nguyễn Cung hạ quyết tâm, dù sao lần này xem lễ xong, sau khi về quê, nàng liền tránh ở trong Liên Ngẫu phúc địa, không đến ngọc phác, không ra khỏi cửa nữa.
 

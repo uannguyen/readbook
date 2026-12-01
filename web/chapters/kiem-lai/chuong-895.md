@@ -322,7 +322,7 @@ Trần Bình An đi dạo trong nhà, đi thong thả, mở ra cửa lớn tàng
 
 Trần Bình An không sốt ruột tìm sách lật sách, chỉ là ngồi ở trên ngạch cửa, lấy ra hồ lô dưỡng kiếm, một mình uống rượu.
 
-Ba ngàn năm trước trận đại chiến liên lụy đến thủy vận thiên hạ, người trảm long, cũng chính là Cổ Thịnh, Bạch Phát, Trần Trọc Lưu sau này, dù sao đều là cùng một người với Trần Linh Quân xưng huynh gọi đệ, đuổi giết một Chân Long cuối cùng ở nhân gian, cũng chính là tỳ nữ vương Chu ngõ Nê Bình Vương Chu trước đó, Tống Tập Tân ngõ Nê Bình.
+Ba ngàn năm trước trận đại chiến liên lụy đến thủy vận thiên hạ, người trảm long, cũng chính là Giả Thịnh, Bạch Phát, Trần Trọc Lưu sau này, dù sao đều là cùng một người với Trần Linh Quân xưng huynh gọi đệ, đuổi giết một Chân Long cuối cùng ở nhân gian, cũng chính là tỳ nữ vương Chu ngõ Nê Bình Vương Chu trước đó, Tống Tập Tân ngõ Nê Bình.
 
 Năm đó Vương Chu lên bờ ở phía nam Bảo Bình châu, sau đó tiếp tục hướng bắc bỏ chạy, nhô ra con đường ngầm sau đó bị xem là tuyến đường của độ thuyền tiên gia, kết thúc bước ở địa giới Long Châu cũ, tạo ra một tòa Ly Châu động thiên một trong ba mươi sáu tiểu động thiên.
 

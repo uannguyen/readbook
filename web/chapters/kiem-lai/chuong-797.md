@@ -114,7 +114,7 @@ Nhưng Viên Thủ chịu xuất kiếm chém kiếm quyết cứu mình, hắn 
 
 - Viên lão tổ, kiếm và ấn của Đại Thiên Sư Long Hổ sơn trời sinh khắc chế thuật pháp thần thông của ta. Tổn thất hôm nay của lão tổ, ta nhất định bồi thường gấp đôi.
 
-Viên Thủ đưa tay, trong tay hiện ra trường côn khắc hai chữ Định Hải, nhưng đã hư hại càng nghiêm trọng. Trải qua hai trận đại chiến với Bạch Dã và Triệu Thiên Lại, trường côn thực tế chỉ còn cái tên. Trừ phi sau này luyện hóa cả một con sông lớn mới có thể khôi phục. Chỉ là gần có sông lớn Bảo Bình châu, xa hơn có Tế Độc Bắc Câu Lô châu[?], bây giờ hắn đều không muốn tới gần.
+Viên Thủ đưa tay, trong tay hiện ra trường côn khắc hai chữ Định Hải, nhưng đã hư hại càng nghiêm trọng. Trải qua hai trận đại chiến với Bạch Dã và Triệu Thiên Lại, trường côn thực tế chỉ còn cái tên. Trừ phi sau này luyện hóa cả một con sông lớn mới có thể khôi phục. Chỉ là gần có sông lớn Bảo Bình châu, xa hơn có Đại Độc Bắc Câu Lô châu[?], bây giờ hắn đều không muốn tới gần.
 
 Trọng Quang đứng dậy, trong lòng bi phẫn. Ngoài pháp bào tổn hại đại đạo, hắn bị Thiên Sư ấn trấn áp, vô số roi lôi điện luyện hóa thể phách, khiến thần hồn bị thương nặng hơn bề ngoài nhiều. Nhưng Man Hoang thiên hạ cường giả vi tôn, tranh đoạt đại đạo thường phải chém giết. Một khi ba quân trướng gần đây biết được thương thế thật của hắn, chắc chắn sẽ có không ít vãn bối đầy dã tâm muốn thay thế.
 

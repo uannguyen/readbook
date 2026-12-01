@@ -2,7 +2,7 @@
 
 Một chiếc độ thuyền vượt châu đi xa Trung Thổ Thần Châu, độ thuyền thuộc về Long Tượng Kiếm Tông Nam Bà Sa Châu mới thành lập không được mấy năm.
 
-Tông chủ Tề Đình Tế, một lão kiếm tiên từng khắc chữ ở Kiếm Khí Trường Thành.
+Tông chủ Tề Đình Tể, một lão kiếm tiên từng khắc chữ ở Kiếm Khí Trường Thành.
 
 Thủ tịch cung phụng Lục Chi, nghe nói tạm thời còn kiêm nhiệm chưởng luật. Nàng cũng từng là một trong mười đại kiếm tiên đỉnh phong của Kiếm Khí Trường Thành.
 
@@ -14,7 +14,7 @@ Long Tượng kiếm tông đồn đãi cùng Ngai Ngai châu Lưu thị, Trung 
 
 Bởi vì chính là Tề Đình Tể, trước tiên hộ đạo cho Trần Thuần An ra biển, lại là Tề Đình Tể, vì Trần Thuần An hỏi kiếm một lần.
 
-Hạo Nhiên Cửu Châu, Tề Đình Tế trước sau xuất hiện ở chiến trường ba châu, chiến công rực rỡ, cả thế gian chú ý.
+Hạo Nhiên Cửu Châu, Tề Đình Tể trước sau xuất hiện ở chiến trường ba châu, chiến công rực rỡ, cả thế gian chú ý.
 
 Còn vị đại tu sĩ Phi Thăng cảnh bản thổ Phù Diêu Châu kia tên là Lưu Thuế, nếu không có Tề Đình Tể xuất kiếm ngăn cản một con đại yêu vương tọa, phỏng chừng tên đã bị Giáp Tử Trướng Chu Tuân Uyên khắc lên đầu thành rồi. Sau khi Lưu Thuế giảm cảnh làm tiên nhân, ở tiểu động thiên hạ tông Lưu Hà Châu bế quan dưỡng thương mấy năm, nghe nói lần này cũng sẽ xuất quan tham dự nghị sự, Lưu Sật cảm kích Tề Đình Tể, càng bội phục, trên núi có một ít tin đồn, nói Lưu Thuế lần này xuất quan, ngoại trừ nghị sự Văn Miếu, còn chủ động yêu cầu đảm nhiệm khách khanh Long Tượng Kiếm Tông.
 
@@ -22,7 +22,7 @@ Phù Diêu châu là tiểu châu, bản đồ sơn hà chỉ lớn hơn Bảo B
 
 Chiếc thuyền này đã tới gần một bến đò tiên gia tên là Vấn Tân Độ của văn miếu.
 
-Tề Đình Tế đứng ở đầu thuyền ngắm cảnh, đột nhiên truyền lệnh xuống, để độ thuyền giảm tốc độ, làm lễ kính văn miếu.
+Tề Đình Tể đứng ở đầu thuyền ngắm cảnh, đột nhiên truyền lệnh xuống, để độ thuyền giảm tốc độ, làm lễ kính văn miếu.
 
 Tề Đình Tể mặc dù là một vị "Lão kiếm tiên" hoàn toàn xứng đáng, nhưng dung mạo lại cực kỳ tuấn mỹ.
 
@@ -142,7 +142,7 @@ Có người cầm dị nghị, "Tả tiên sinh đương nhiên rất lợi h�
 
 Tề Đình Tể cười rời đi, không muốn nghe những lời nghị luận này.
 
-Tề Đình Tế, Lục Chi của Hạo Nhiên Thiên Hạ.
+Tề Đình Tể, Lục Chi của Hạo Nhiên Thiên Hạ.
 
 Trần Hi, người ở tòa thành phi thăng thứ năm. Trữ Diêu.
 
@@ -996,7 +996,7 @@ Mưa dần dần lớn, màn mưa nặng nề, ban ngày như đêm, nước mư
 
 Cửa chính cửa hàng Thảo Đầu, đặt băng ghế dài, một tiểu đồng áo xanh mặt mày hớn hở, đang cùng một vị lão đạo sĩ mù, đều tự nhếch lên hai chân, ở bên kia huyên thuyên núi lớn.
 
-Sau khi nhìn thấy Vương Chu, Trần Linh Quân liền giống như gặp quỷ, đại khái hiểu được thân phận của nữ tử kia và lão đạo sĩ Cổ Thịnh nền móng, cũng không khá hơn chút nào, hai huynh đệ không hẹn mà cùng dịch chuyển cái mông, sóng vai mà ngồi, tăng thêm can đảm cho nhau.
+Sau khi nhìn thấy Vương Chu, Trần Linh Quân liền giống như gặp quỷ, đại khái hiểu được thân phận của nữ tử kia và lão đạo sĩ Giả Thịnh nền móng, cũng không khá hơn chút nào, hai huynh đệ không hẹn mà cùng dịch chuyển cái mông, sóng vai mà ngồi, tăng thêm can đảm cho nhau.
 
 Hai người ngồi nghiêm chỉnh, không có chân xếp bằng.
 

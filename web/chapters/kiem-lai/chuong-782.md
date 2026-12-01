@@ -187,7 +187,7 @@ Trước khi đi xa, Trần Bình An đã giao bức tranh này cho Ngụy Bách
 
 Không phải Trần Bình An không tin Chu Liễm. Thứ nhất, quy củ là quy củ; thứ hai, nếu làm khác thì không thể giải thích với ba người còn lại. Tranh của họ do Chu Liễm giữ vì hắn là đại quản gia Lạc Phách sơn, thân phận khác ba người; vậy tranh của Chu Liễm nhất định phải ở trong tay sơn chủ.
 
-Trên Lạc Phách sơn, mỗi người có đại đạo riêng, thân sơ khác nhau là không tránh được, chỉ không thể quá đáng. Trần Bình An đương nhiên thiên vị ba tiểu cô nương Bùi Tiền, Noãn Thụ và Mễ Lạp hơn, đối với Sầm Uyên Ky, Nguyên Bảo Nguyên thì xa cách hơn một chút. Nhưng sơn quy, quy củ truyền thừa của Lạc Phách sơn, từng điều đều đã định. Sau này ban cơ duyên, phân chia thiên tài địa bảo hay trưởng bối xuống núi hộ đạo vãn bối đều phải theo sơn quy. Trần Bình An ở núi là như thế, không ở núi càng phải như thế.
+Trên Lạc Phách sơn, mỗi người có đại đạo riêng, thân sơ khác nhau là không tránh được, chỉ không thể quá đáng. Trần Bình An đương nhiên thiên vị ba tiểu cô nương Bùi Tiền, Noãn Thụ và Mễ Lạp hơn, đối với Sầm Uyên Cơ, Nguyên Bảo Nguyên thì xa cách hơn một chút. Nhưng sơn quy, quy củ truyền thừa của Lạc Phách sơn, từng điều đều đã định. Sau này ban cơ duyên, phân chia thiên tài địa bảo hay trưởng bối xuống núi hộ đạo vãn bối đều phải theo sơn quy. Trần Bình An ở núi là như thế, không ở núi càng phải như thế.
 
 Chuyện thứ năm mới là Hồ quốc dời từ Thanh Phong thành tới nên an trí ở đâu. Chu Liễm bảo mọi người cứ nói thoải mái.
 
@@ -447,7 +447,7 @@ Mễ Dụ, Phái Tương và Trường Mệnh cùng tiến vào Liên Ngẫu ph�
 
 Chu Liễm đứng một mình bên vách núi, hơi mệt mỏi. Không phải công việc khó làm, chỉ là sơn chủ lâu chưa về, chung quy khiến người ta cảm thấy lòng có gánh nặng.
 
-Hắn đã nhận Sầm Uyên Ky làm đệ tử ký danh, chưa phải đích truyền. Nàng đang ở bình cảnh võ đạo tứ cảnh, ra ngoài Lạc Phách sơn quả thật được coi là thiên tài võ học.
+Hắn đã nhận Sầm Uyên Cơ làm đệ tử ký danh, chưa phải đích truyền. Nàng đang ở bình cảnh võ đạo tứ cảnh, ra ngoài Lạc Phách sơn quả thật được coi là thiên tài võ học.
 
 Kiếm tu Tùy Hữu Biên ở Chân Cảnh tông chưa nhận đệ tử đích truyền, ngay cả đệ tử ký danh cũng không có.
 
@@ -461,9 +461,9 @@ Tào Tình Lãng đến chỗ Lưu Trọng Nhuận, mang về tin tốt. Nàng c
 
 Trở về núi, Tào Tình Lãng tự nhiên trở thành người trông cửa. Nói chuyện với Chu Liễm xong, hắn quay về chân núi.
 
-Chủng phu tử cũng dọc đường núi luyện quyền. Hôm nay ông cố ý đợi Sầm Uyên Ky ở chân núi, chỉ điểm nàng một chút.
+Chủng phu tử cũng dọc đường núi luyện quyền. Hôm nay ông cố ý đợi Sầm Uyên Cơ ở chân núi, chỉ điểm nàng một chút.
 
-Sầm Uyên Ky rất kính trọng vị quốc sư Chủng Thu đến từ Ngẫu Hoa phúc địa này, chỉ sau nửa sư phụ Chu lão tiên sinh. Trong lòng nàng, tiền bối hiền hòa nho nhã như vậy mới là người đọc sách chân chính.
+Sầm Uyên Cơ rất kính trọng vị quốc sư Chủng Thu đến từ Ngẫu Hoa phúc địa này, chỉ sau nửa sư phụ Chu lão tiên sinh. Trong lòng nàng, tiền bối hiền hòa nho nhã như vậy mới là người đọc sách chân chính.
 
 Chủng phu tử về chỗ ở, khêu đèn đêm đọc sách thánh hiền. Chuyến du lịch này đi từ Bảo Bình châu đến Kiếm Khí Trường Thành, lại từ Đảo Huyền sơn qua Nam Bà Sa châu, Trung Thổ Thần Châu, Ngai Ngai châu, Bắc Câu Lô Châu rồi trở lại Bảo Bình châu, tương đương đi qua nửa Hạo Nhiên thiên hạ.
 
@@ -471,7 +471,7 @@ Chủng Thu thu hoạch rất nhiều. Ngoài đọc qua tôn chỉ học vấn 
 
 Chủng Thu từng là hủ nho sao? Thân là quốc sư Nam Uyển quốc, ông vốn chưa bao giờ là người đọc sách cổ hủ.
 
-Hôm nay Sầm Uyên Ky dừng luyện quyền ở chân núi, do dự một chút rồi chủ động đi tới chỗ nho sĩ trẻ tuổi đang mượn ánh trăng đọc sách.
+Hôm nay Sầm Uyên Cơ dừng luyện quyền ở chân núi, do dự một chút rồi chủ động đi tới chỗ nho sĩ trẻ tuổi đang mượn ánh trăng đọc sách.
 
 Ở Lạc Phách sơn, nàng là người chăm luyện quyền nhất. Nàng biết Tào Tình Lãng là con cháu Nho gia, cũng là tu sĩ; nghe nói hắn theo Chủng phu tử đi rất xa, nhiều năm mới trở về, nàng có chút hâm mộ.
 
@@ -479,21 +479,21 @@ Nhà nàng ở Long Châu, cách Lạc Phách sơn không xa, đến nay nàng c
 
 Người trông cửa từ Trịnh Đại Phong, Nguyên Lai, Tiểu Mễ Lạp đến Tào Tình Lãng đều ngồi ghế đẩu hoặc ghế trúc, bên cạnh đặt thêm hai ba chiếc để dự phòng. Đương nhiên còn có hạt dưa.
 
-Sầm Uyên Ky ngồi xuống một chiếc ghế trúc, im lặng hồi lâu rồi nói: “Tào Tình Lãng, bây giờ ta mới ở bình cảnh võ phu tứ cảnh. Trước đó Nguyên Bảo gửi thư lên núi nói nàng đã ngũ cảnh. Ngươi đi qua nhiều nơi, võ phu tứ cảnh, ngũ cảnh ở tuổi ta và Nguyên Lai có nhiều không?”
+Sầm Uyên Cơ ngồi xuống một chiếc ghế trúc, im lặng hồi lâu rồi nói: “Tào Tình Lãng, bây giờ ta mới ở bình cảnh võ phu tứ cảnh. Trước đó Nguyên Bảo gửi thư lên núi nói nàng đã ngũ cảnh. Ngươi đi qua nhiều nơi, võ phu tứ cảnh, ngũ cảnh ở tuổi ta và Nguyên Lai có nhiều không?”
 
 Tào Tình Lãng thật thà đáp: “Không gặp nhiều, nhất là nữ tử. Nhưng lần này theo phu tử đi xa, dọc đường ta quả thật gặp không ít thiên tài võ học, tuổi còn trẻ đã có thành tựu.”
 
 Hắn cười bổ sung: “Nhưng tiên sinh của ta luôn tin rằng trên đường võ học, cao thấp trước sau đều có. Điều không nên sợ nhất chính là lúc đầu học võ thành tựu thấp.”
 
-Sầm Uyên Ky nghi hoặc: “Vì sao không sợ? Nếu là ta thì lo chết mất.”
+Sầm Uyên Cơ nghi hoặc: “Vì sao không sợ? Nếu là ta thì lo chết mất.”
 
 “Thật ra ta cũng không rõ. Khi ấy tiên sinh nói rất nghiêm túc, chỉ giải thích rằng sợ nhất là bản thân học quyền thành chết cứng[?]. Ta không phải võ phu thuần túy nên không hỏi thêm, chỉ thấy quyền lý này đặt vào việc đọc sách cũng thích hợp, bởi vậy nhớ rất rõ.”
 
-Sầm Uyên Ky chợt bật cười, cố nhịn nhưng đôi mắt đã cong như trăng lưỡi liềm, cuối cùng phải che miệng. Lời Tào Tình Lãng khiến nàng nhớ tới một chuyện, tâm tình tốt hơn nhiều. Chỉ tiếc chuyện ấy có thể kể với mọt sách Nguyên Lai, lại không thể nói với Tào Tình Lãng.
+Sầm Uyên Cơ chợt bật cười, cố nhịn nhưng đôi mắt đã cong như trăng lưỡi liềm, cuối cùng phải che miệng. Lời Tào Tình Lãng khiến nàng nhớ tới một chuyện, tâm tình tốt hơn nhiều. Chỉ tiếc chuyện ấy có thể kể với mọt sách Nguyên Lai, lại không thể nói với Tào Tình Lãng.
 
 Tào Tình Lãng hơi khó hiểu, nhưng thấy nàng không còn nặng nề nữa thì mỉm cười, tiếp tục cúi đầu đọc sách.
 
-Trước khi đi, Sầm Uyên Ky hỏi: “Ta có thể hỏi tiên sinh của ngươi là võ đạo mấy cảnh không?”
+Trước khi đi, Sầm Uyên Cơ hỏi: “Ta có thể hỏi tiên sinh của ngươi là võ đạo mấy cảnh không?”
 
 Tào Tình Lãng mỉm cười lắc đầu: “Sầm cô nương đương nhiên có thể hỏi, chỉ là ta làm học sinh không thể nói chuyện này.”
 
@@ -568,7 +568,7 @@ Chu Liễm chậm rãi đến ngồi bên cạnh, đưa cho hắn một bình r�
 
 Mễ Dụ mở bình nhấp một ngụm, vị rượu êm dịu, dư vị thật ngon. Hắn cười nói: “Khó trách Lạc Phách sơn có bầu không khí này.”
 
-Từ Vi Văn Long như cá gặp nước, bản thân hắn nhập gia tùy tục, đến tối nay tận mắt thấy và nghe Tào Tình Lãng nói chuyện với Sầm Uyên Ky, đều là như vậy.
+Từ Vi Văn Long như cá gặp nước, bản thân hắn nhập gia tùy tục, đến tối nay tận mắt thấy và nghe Tào Tình Lãng nói chuyện với Sầm Uyên Cơ, đều là như vậy.
 
 Chu Liễm uống một ngụm lớn, lau miệng gật đầu: “Một sơn chủ, một môn phong.”
 

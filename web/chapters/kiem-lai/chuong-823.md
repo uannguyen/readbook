@@ -172,7 +172,7 @@ Lưu Mậu đứng cạnh án thư, cuối cùng không nhịn được mỉm c�
 
 Thấy người trẻ tuổi áo xanh giống văn sĩ chỉ cười không nói, Lưu Mậu hỏi:
 
-- Trần kiếm tiên hôm nay không phải khách quý của Thần Cương phong, Kim Đỉnh quán hoặc Thanh Hổ cung sao? Cho dù đến thành Thận Cảnh, thế nào cũng không nên tới Hoàng Hoa quán. Giữa chúng ta không có gì để ôn chuyện. Chẳng lẽ đây là ý của hoàng đế bệ hạ?
+- Trần kiếm tiên hôm nay không phải khách quý của Thần Cáo phong, Kim Đỉnh quán hoặc Thanh Hổ cung sao? Cho dù đến thành Thận Cảnh, thế nào cũng không nên tới Hoàng Hoa quán. Giữa chúng ta không có gì để ôn chuyện. Chẳng lẽ đây là ý của hoàng đế bệ hạ?
 
 - Nếu là ý bệ hạ, vậy thật sự lo xa rồi. Bần đạo tự biết mình như con bọ ngựa, không lay nổi cây lớn[?], bởi vô tâm cũng vô lực. Đại cục đã định, một nước thái bình, thiên hạ trở lại yên ổn, bần đạo là tu sĩ càng hiểu thiên mệnh không thể trái.
 

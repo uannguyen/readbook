@@ -154,7 +154,7 @@ Một con se sẻ đậu ở đầu vai Lục Trầm.
 
 Năm đó ở Ly Châu Động Thiên bên kia bày sạp đoán mệnh, làm ăn vắng vẻ, thật sự nhàm chán, Lục Trầm chỉ bằng vào con chim sẻ này khám nghiệm văn vận nhiều ít,
 
-Triệu Diêu, Tống Tập Tân, Lưu Tiện Dương, Trần Bình An... Hầu như toàn bộ người trẻ tuổi của trấn nhỏ, đều bị Lục chưởng giáo thật sự buồn bực mà phát hoảng thử văn vận.
+Triệu Dao, Tống Tập Tân, Lưu Tiện Dương, Trần Bình An... Hầu như toàn bộ người trẻ tuổi của trấn nhỏ, đều bị Lục chưởng giáo thật sự buồn bực mà phát hoảng thử văn vận.
 
 Về phần Lục Trầm vì sao sẽ độc đoán Trần Bình An nhìn lầm, đã sớm nhận thua, dù sao không thiếu một hai món này.
 

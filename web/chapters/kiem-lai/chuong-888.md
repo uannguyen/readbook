@@ -30,7 +30,7 @@ Một vị nữ tử tổ sư quay đầu nhìn phía Lưu Tiện Dương, trợ
 
 Lưu Tiện Dương chẳng những không đối chọi gay gắt, ngược lại như gà con mổ thóc, dùng sức gật đầu nói: "Đúng đúng đúng, vị thẩm thẩm lớn tuổi này, tuổi tác ngươi lớn, nói cũng đúng, lần sau nếu còn có cơ hội, ta nhất định kéo Trần Bình An hỏi kiếm như vậy."
 
-Loại chuyện như cãi nhau này, trấn nhỏ quê nhà tàng long ngọa hổ, cao thủ nhiều như mây, thế hệ trẻ tuổi, trừ con em nhà giàu phố Phúc Lộc cùng ngõ Đào Diệp, ví dụ như Triệu Diêu, Tạ Linh, khả năng bản lãnh kém một chút, còn lại ai không phải từ nhỏ đã mưa dầm thấm đất, từng ngõ nhỏ, cạnh giếng rồng, dưới cây hòe già, giữa ruộng đồng, cửa đối với tường ngăn, nơi nào không phải diễn võ trường mài giũa công phu mồm mép.
+Loại chuyện như cãi nhau này, trấn nhỏ quê nhà tàng long ngọa hổ, cao thủ nhiều như mây, thế hệ trẻ tuổi, trừ con em nhà giàu phố Phúc Lộc cùng ngõ Đào Diệp, ví dụ như Triệu Dao, Tạ Linh, khả năng bản lãnh kém một chút, còn lại ai không phải từ nhỏ đã mưa dầm thấm đất, từng ngõ nhỏ, cạnh giếng rồng, dưới cây hòe già, giữa ruộng đồng, cửa đối với tường ngăn, nơi nào không phải diễn võ trường mài giũa công phu mồm mép.
 
 Nữ tử tổ sư đầu đội mũ miện kim ti, mặc pháp bào xanh biếc, quả nhiên bị những lời nói không chút tiếc nuối này của Lưu Tiện Dương, tức giận đến thân thể run rẩy không thôi.
 

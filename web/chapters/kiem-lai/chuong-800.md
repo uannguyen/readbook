@@ -194,9 +194,9 @@ Phụ nhân gật đầu:
 
 - Sư huynh luôn cẩn thận. Từ khi chúng ta chia đường tu hành năm ấy đến lúc gặp lại ở Thanh Phong thành, thật ra ta vẫn chưa từng thấy mặt thật của hắn.
 
-Thật ra Long Bá lão đệ đi theo Liễu Xích Thành không phải chưa nghĩ đến chuyện để lại manh mối, tìm viện thủ từ Thanh Phong thành. Nhưng chẳng cần kẻ mù cố ý ra tay, cả hai lần đều bị Cố Sán bắt được.
+Thật ra Long Bá lão đệ đi theo Liễu Xích Thành không phải chưa nghĩ đến chuyện để lại manh mối, tìm viện thủ từ Thanh Phong thành. Nhưng chẳng cần kẻ mù cố ý ra tay, cả hai lần đều bị Cố Xán bắt được.
 
-Kết cục có thể tưởng tượng. Rơi vào tay Cố Sán, kẻ còn giống ma đầu dã tu hơn cả Sài Bá Phù, tuyệt đối không nhẹ nhàng bằng rơi vào tay Liễu Xích Thành. Trên đường vượt châu đi xa sau đó, Long Bá lão đệ gần như nằm giả chết, thầm nghĩ: Hai sư huynh đệ chó má Liễu Xích Thành, Cố Sán các ngươi hoặc đánh chết Sài Bá Phù ta cho xong; còn ngã cảnh gì đó chẳng đáng kể. Tu sĩ chúng ta leo lên cảnh giới chẳng phải để ngã xuống sao?
+Kết cục có thể tưởng tượng. Rơi vào tay Cố Xán, kẻ còn giống ma đầu dã tu hơn cả Sài Bá Phù, tuyệt đối không nhẹ nhàng bằng rơi vào tay Liễu Xích Thành. Trên đường vượt châu đi xa sau đó, Long Bá lão đệ gần như nằm giả chết, thầm nghĩ: Hai sư huynh đệ chó má Liễu Xích Thành, Cố Xán các ngươi hoặc đánh chết Sài Bá Phù ta cho xong; còn ngã cảnh gì đó chẳng đáng kể. Tu sĩ chúng ta leo lên cảnh giới chẳng phải để ngã xuống sao?
 
 Hứa Hồn đột nhiên hỏi:
 
@@ -310,6 +310,6 @@ Thôi Đông Sơn ngây người không nói, rồi đột nhiên mắng Thôi S
 
 Thuần Thanh không hiểu ra sao, nhưng rất nhanh đã biết nguyên do.
 
-Một văn sĩ khuôn mặt mơ hồ hiện thân từ từ miếu Tề Độ, mặc thanh sam, ban đầu thân hình chẳng khác người thường. Chỉ một bước, hắn đã vượt qua nửa châu núi sông, thân hình bỗng cao vạn trượng, xuất hiện trên phế tích Lão Long thành cũ. Hắn đưa một tay đè đầu vị thần linh viễn cổ, mỉm cười nói:
+Một văn sĩ khuôn mặt mơ hồ hiện thân từ từ miếu Đại Độc, mặc thanh sam, ban đầu thân hình chẳng khác người thường. Chỉ một bước, hắn đã vượt qua nửa châu núi sông, thân hình bỗng cao vạn trượng, xuất hiện trên phế tích Lão Long thành cũ. Hắn đưa một tay đè đầu vị thần linh viễn cổ, mỉm cười nói:
 
 - Gặp chuyện không quyết, hỏi ta gió xuân.

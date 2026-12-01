@@ -94,7 +94,7 @@ Hắn chợt thấy Thôi Sàm đang nhìn mình, bèn nói:
 
 - Từ nhỏ Bảo Bình đã cần mặc áo đỏ. Ta sớm lưu ý chuyện ấy, trong hai lá thư nhờ người chuyển đi đều có nhắc.
 
-Một lá hắn nhờ Niệp Tâm chuyển cho Trữ Diêu. Lá kia gửi học trò Tào Tình Lãng, người mà trong lòng hắn sẽ là sơn chủ tương lai của núi Lạc Phách, dặn Tào Tình Lãng chủ động nói việc này với Lý Hi Thánh.
+Một lá hắn nhờ Niệp Tâm chuyển cho Ninh Diêu. Lá kia gửi học trò Tào Tình Lãng, người mà trong lòng hắn sẽ là sơn chủ tương lai của núi Lạc Phách, dặn Tào Tình Lãng chủ động nói việc này với Lý Hi Thánh.
 
 Thôi Sàm hỏi:
 

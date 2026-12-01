@@ -226,7 +226,7 @@ Hắn bảo là cái tên “Lớn Lên” kia.
 
 Lão nhếch môi, đưa ngón cái lên khẽ chạm vào một chiếc răng rồi thở dài mãi.
 
-Huyền tôn dòng đích của lão là Quan Ế Nhiên vừa phong trần mệt mỏi trở về kinh. Hắn chính thức thôi chức đốc tạo ở Tề Độc, sắp vào Hộ bộ bổ khuyết. Lần này hắn chẳng được thăng lên làm thị lang một bộ như Liễu Thanh Phong. Nói thật, dù đem so với Lưu Hoàn Mỹ, người xuất thân dòng dõi tướng môn [?], thì chức hoàng đế ban cho Quan Ế Nhiên lần này cũng có phần keo kiệt.
+Huyền tôn dòng đích của lão là Quan Ế Nhiên vừa phong trần mệt mỏi trở về kinh. Hắn chính thức thôi chức đốc tạo ở Đại Độc, sắp vào Hộ bộ bổ khuyết. Lần này hắn chẳng được thăng lên làm thị lang một bộ như Liễu Thanh Phong. Nói thật, dù đem so với Lưu Hoàn Mỹ, người xuất thân dòng dõi tướng môn [?], thì chức hoàng đế ban cho Quan Ế Nhiên lần này cũng có phần keo kiệt.
 
 Quan Ế Nhiên vốn là tu sĩ theo quân nơi biên ải, quả thật chẳng mấy muốn về kinh. Hắn không chê chức quan nhỏ, chỉ vì trong xương cốt đã quen với nếp sống thô ráp nơi sa trường. Rốt cuộc hắn vẫn nghe lời thái gia gia dặn, về kinh nhậm chức. Vừa về tới nhà, hắn đã chạy ngay đến bên lão nhân.
 

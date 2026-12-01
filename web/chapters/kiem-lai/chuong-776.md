@@ -288,7 +288,7 @@ Cuối cùng, tất cả âm linh quỷ vật khó tránh cùng nghi hoặc: đ�
 
 Rồi một người trẻ tuổi ngoại hương hình thần tiều tụy đến đây. Vì vô số âm linh quỷ vật chết rồi vẫn quanh quẩn không đi, vì câu hỏi trong lòng họ, hắn tìm một lời đáp.
 
-Cố Sán lạm sát là sai. Hắn không giết Cố Sán cũng là sai. Phong tục Thư Giản hồ, thêm một ngàn năm hay một vạn năm nữa vẫn là sai. Có những sai lầm và nỗi khó chịu nhất định khiến người ta day dứt cả đời.
+Cố Xán lạm sát là sai. Hắn không giết Cố Xán cũng là sai. Phong tục Thư Giản hồ, thêm một ngàn năm hay một vạn năm nữa vẫn là sai. Có những sai lầm và nỗi khó chịu nhất định khiến người ta day dứt cả đời.
 
 Bởi giữa trời đất, sai chính là sai. Có sai thì phải sửa. Xưa nay vẫn thế thì đã đúng sao? Chẳng lẽ muốn trăm ngàn đời sau vẫn mãi hỏi câu ấy? Đương nhiên không đúng, tự nhiên không được.
 
@@ -296,7 +296,7 @@ Cùng đưa ra từng lời đáp là những quỷ vật chết oan, mỗi ngư
 
 “Họ Trần, ngươi gầy như sào trúc, sau này làm sao cưới vợ? Rời khỏi nơi quỷ quái này rồi, nhớ bữa nào cũng ăn thịt cá, thêm mấy bát cơm! Không phải lão tử khoác lác, tài nấu nướng của ta rất giỏi, nổi tiếng với món Phật Nhảy Tường. Ha ha, tiếc là tiểu tử ngươi không có lộc ăn.”
 
-“Trần Bình An, kiềm chế một chút, chúng ta đừng gặp nhau quá sớm. Còn nữa, tiên sinh phòng thu chi bản lãnh tệ hại nhà ngươi, rảnh thì nhớ tát Cố Sán mấy cái cho hả giận. Gặp phải tên vương bát đản Cố Sán ấy là ngươi xui xẻo tám đời. Sau này bớt lo chuyện bao đồng, không đáng.”
+“Trần Bình An, kiềm chế một chút, chúng ta đừng gặp nhau quá sớm. Còn nữa, tiên sinh phòng thu chi bản lãnh tệ hại nhà ngươi, rảnh thì nhớ tát Cố Xán mấy cái cho hả giận. Gặp phải tên vương bát đản Cố Xán ấy là ngươi xui xẻo tám đời. Sau này bớt lo chuyện bao đồng, không đáng.”
 
 “Trần tiên sinh, ta vẫn thấy thế đạo không tốt đẹp cho lắm, nhưng... hình như còn chút hy vọng. Vậy ta đi đây, Trần tiên sinh bảo trọng.”
 
@@ -308,7 +308,7 @@ Lão nhân thu hồi suy nghĩ, cười nói: “Các ngươi còn giữ đượ
 
 Lời lão như ngậm thiên hiến. Những âm vật như được đại xá, từ anh linh tựa như hóa thành từng kim thân thủy thần.
 
-Trước đó Đại Ly đã sớm mở một con đường thần đạo cho những anh linh như chính thần sông hồ đi về Tề Độc ở trung bộ Bảo Bình châu.
+Trước đó Đại Ly đã sớm mở một con đường thần đạo cho những anh linh như chính thần sông hồ đi về Đại Độc ở trung bộ Bảo Bình châu.
 
 Lão nhân lại cười: “Thủy duệ, sơn quỷ thiên hạ đều là bằng hữu của ta, phải hay không?”
 

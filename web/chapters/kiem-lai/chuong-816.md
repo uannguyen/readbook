@@ -216,13 +216,13 @@ Thôi Đông Sơn giơ ngón cái:
 
 Khương Thượng Chân chợt nhớ chuyện khác:
 
-- Thiên hạ thứ năm phá lệ cho một nho sĩ trẻ trở lại Hạo Nhiên, tên Triệu Diêu phải không? Cũng là đồng hương của sơn chủ chúng ta?
+- Thiên hạ thứ năm phá lệ cho một nho sĩ trẻ trở lại Hạo Nhiên, tên Triệu Dao phải không? Cũng là đồng hương của sơn chủ chúng ta?
 
 - Đúng. Hắn rất có thể là quốc sư Đại Ly tương lai. Trước mắt làm trữ tướng vài năm[?], rồi phò tá đời hoàng đế kế tiếp. Toàn là nét bút của lão khốn Thôi Sàm, chẳng liên quan nửa đồng đến ta.
 
 Khương Thượng Chân gật đầu. Như thế hắn mới yên tâm.
 
-Thế cục Bảo Bình Châu hiện rất phức tạp. Đại Ly từng chiếm cả một châu. Sau chiến tranh, hoàng đế Tống Hòa giữ lời, cho nhiều vương triều cũ và nước chư hầu phục quốc, nhưng vùng quanh Tề Độc vẫn do Đại Ly giữ, giao phiên vương Tống Mục trấn thủ. Sắp xếp thế nào cho người em có công lớn, thanh danh quá cao ấy, chắc đủ khiến Tống Hòa đau đầu. Tống Mục, hay Tống Tập Tân, trong chiến tranh quá chói mắt. Bên cạnh hắn dần tụ nhiều tu sĩ, như Trĩ Khuê vốn là nửa chân long Phi Thăng cảnh[?], Mã Khổ Huyền của Chân Võ sơn, lại thân thiết với kiếm tu Bắc Câu Lô Châu. Quan viên sáu bộ của nha môn bồi đô cũng từng lăn qua chiến trận, phần lớn đang tuổi sung sức, sắc bén mà giỏi làm việc, tuyệt chẳng phải hạng ngồi không bàn suông.
+Thế cục Bảo Bình Châu hiện rất phức tạp. Đại Ly từng chiếm cả một châu. Sau chiến tranh, hoàng đế Tống Hòa giữ lời, cho nhiều vương triều cũ và nước chư hầu phục quốc, nhưng vùng quanh Đại Độc vẫn do Đại Ly giữ, giao phiên vương Tống Mục trấn thủ. Sắp xếp thế nào cho người em có công lớn, thanh danh quá cao ấy, chắc đủ khiến Tống Hòa đau đầu. Tống Mục, hay Tống Tập Tân, trong chiến tranh quá chói mắt. Bên cạnh hắn dần tụ nhiều tu sĩ, như Trĩ Khuê vốn là nửa chân long Phi Thăng cảnh[?], Mã Khổ Huyền của Chân Võ sơn, lại thân thiết với kiếm tu Bắc Câu Lô Châu. Quan viên sáu bộ của nha môn bồi đô cũng từng lăn qua chiến trận, phần lớn đang tuổi sung sức, sắc bén mà giỏi làm việc, tuyệt chẳng phải hạng ngồi không bàn suông.
 
 Trên núi Đồng Diệp Châu có lời đùa chua chát: tùy tiện lấy một quan viên trung tầng ở bồi đô Đại Ly, cũng đủ làm thượng thư sáu bộ của vương triều lớn nơi đây. Đại Ly khi nắm cả Bảo Bình Châu còn xếp cuối mười vương triều lớn Hạo Nhiên. Giờ nhường gần nửa giang sơn, lại được Trung Thổ Thần Châu xếp thứ hai. Cả trên núi lẫn dưới núi đều hầu như không phản đối.
 

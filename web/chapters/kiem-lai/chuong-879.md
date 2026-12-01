@@ -286,7 +286,7 @@ Không cần nghĩ, chỉ cần có một chút vô ý, ở Bắc Nhạc địa 
 
 Trần Linh Quân nâng bát rượu lên, "Hảo hán không đề cập tới dũng khí năm đó, hào tình tráng chí, đều là chuyện đã qua, hai huynh đệ chúng ta hôm nay đều sống không tệ, phải xách một bát.
 
-Cổ Thịnh cùng Trần Linh Quân uống thêm một chén nữa, phát hiện đồ ăn và rượu bên trên quầy không còn nhiều lắm, lập tức xé cổ họng ra, để đồ đệ Tửu Nhi đi sau bếp làm thêm hai món ăn, sau đó lão đạo sĩ cảm khái không thôi, "Đều không đi nói về cảnh giới hiện giờ của Cảnh Thanh lão đệ, chỉ nói mưu lược của Cảnh Thanh lão đệ, lão ca ta đi khắp giang hồ sơn thủy một châu, cũng là tốt nhất trong đời, xuất chúng giỏi, nếu hỏi tốt như thế nào? Ha, phải chú trọng quá."
+Giả Thịnh cùng Trần Linh Quân uống thêm một chén nữa, phát hiện đồ ăn và rượu bên trên quầy không còn nhiều lắm, lập tức xé cổ họng ra, để đồ đệ Tửu Nhi đi sau bếp làm thêm hai món ăn, sau đó lão đạo sĩ cảm khái không thôi, "Đều không đi nói về cảnh giới hiện giờ của Cảnh Thanh lão đệ, chỉ nói mưu lược của Cảnh Thanh lão đệ, lão ca ta đi khắp giang hồ sơn thủy một châu, cũng là tốt nhất trong đời, xuất chúng giỏi, nếu hỏi tốt như thế nào? Ha, phải chú trọng quá."
 
 Trần Linh Quân lập tức rót cho Giả Thịnh một chén rượu, nói tiếp: "Thế nào cho tốt? Lão ca ngươi nói đi, ta là người quá khiêm tốn, luôn thích tự coi nhẹ mình, lão gia nhà ta khuyên ta sửa đổi, ta cũng không thể sửa đổi được, cho nên tương đối khó nhìn thấy ưu điểm trên người mình."
 
@@ -296,7 +296,7 @@ Trần Linh Quân gà con mổ thóc, "Vâng vâng vâng, nhất định phải 
 
 Hắn bĩu môi, cười hê hê nói: "Tào Tình Lãng chính là bởi vì không biết nói chuyện, không phù hợp môn phong Lạc Phách sơn chúng ta, mới có thể bị sung quân Đồng Diệp châu, đáng thương đáng thương, đáng thương."
 
-Cổ Thịnh một tay cầm bát, một tay vân vê râu gật đầu, "Không có học thức, không biết nói chuyện, như vậy sao được. Cảnh Thanh lão đệ, việc này kỳ thật phải trách đệ a, đệ ở trên núi, sao không cùng hắn tâm sự nhiều một chút, đứa nhỏ Tào Tình Lãng này, là mầm móng đọc sách cực kỳ có tuệ căn, bằng không cũng không làm được học sinh đắc ý của sơn chủ, thiếu một chút, chính là đạo lí nhân tình thế thái trong những sách này không dạy, Trần lão đệ chính đệ nói một chút, có phải là sẽ oán đệ hay không?"
+Giả Thịnh một tay cầm bát, một tay vân vê râu gật đầu, "Không có học thức, không biết nói chuyện, như vậy sao được. Cảnh Thanh lão đệ, việc này kỳ thật phải trách đệ a, đệ ở trên núi, sao không cùng hắn tâm sự nhiều một chút, đứa nhỏ Tào Tình Lãng này, là mầm móng đọc sách cực kỳ có tuệ căn, bằng không cũng không làm được học sinh đắc ý của sơn chủ, thiếu một chút, chính là đạo lí nhân tình thế thái trong những sách này không dạy, Trần lão đệ chính đệ nói một chút, có phải là sẽ oán đệ hay không?"
 
 "Ai, nói như vậy, thực oán ta."
 

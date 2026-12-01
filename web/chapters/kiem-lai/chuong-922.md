@@ -286,7 +286,7 @@ Tề Đình Tể nói: "Lục Chi, vậy chúng ta chia nhau ra làm việc?"
 
 Lục Chi nói: "Cảnh giới của ngươi cao, chạy đường xa một chút, đi đến nửa đoạn Tiên trâm thành kia là được rồi."
 
-Tề Đình Tế kiếm quang hóa cầu vồng trong nháy mắt thân tại một chỗ.
+Tề Đình Tể kiếm quang hóa cầu vồng trong nháy mắt thân tại một chỗ.
 
 Trần Bình An trêu ghẹo nói: "Có thể a, quen cửa quen nẻo như vậy?"
 

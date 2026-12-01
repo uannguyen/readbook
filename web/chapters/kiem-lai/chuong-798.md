@@ -20,7 +20,7 @@ Ninh Diêu dường như không quá để ý đến hai người ồn ào, gậ
 
 Niệp Tâm đi tới bên cạnh nàng, nói:
 
-- Triệu Diêu kia uống rượu ở chỗ Trịnh Đại Phong xong thì lập tức rời khỏi thành Phi Thăng. Tề Thú tự mình đưa hắn ra khỏi thành. Hình như Triệu Diêu muốn đi đến tận phía tây, thỉnh giáo Phật pháp với tăng nhân Thủ Tâm tự.
+- Triệu Dao kia uống rượu ở chỗ Trịnh Đại Phong xong thì lập tức rời khỏi thành Phi Thăng. Tề Thú tự mình đưa hắn ra khỏi thành. Hình như Triệu Dao muốn đi đến tận phía tây, thỉnh giáo Phật pháp với tăng nhân Thủ Tâm tự.
 
 Ninh Diêu gật đầu:
 
@@ -104,7 +104,7 @@ Ninh Diêu không muốn nói nhiều về lai lịch Trịnh Đại Phong. Hắ
 
 Niệp Tâm cười:
 
-- Trần Bình An, Trịnh Đại Phong, Triệu Diêu, ta đã gặp ba người, quả thật đều rất cổ quái.
+- Trần Bình An, Trịnh Đại Phong, Triệu Dao, ta đã gặp ba người, quả thật đều rất cổ quái.
 
 Ninh Diêu nói:
 
@@ -118,9 +118,9 @@ Ninh Diêu lắc đầu:
 
 - Ta không cảm thấy các ngươi là người ngoài. Huống chi đại đạo hung hiểm, tìm người trợ giúp để đề phòng vạn nhất, không có gì đáng xấu hổ.
 
-Triệu Diêu mới là người ngoài.
+Triệu Dao mới là người ngoài.
 
-Biết rõ quan hệ giữa nàng và Trần Bình An mà còn đến gặp riêng nàng. Nếu không nể mặt Tề tiên sinh, Ninh Diêu không ngại tiễn Triệu Diêu ra khỏi thành Phi Thăng.
+Biết rõ quan hệ giữa nàng và Trần Bình An mà còn đến gặp riêng nàng. Nếu không nể mặt Tề tiên sinh, Ninh Diêu không ngại tiễn Triệu Dao ra khỏi thành Phi Thăng.
 
 Nàng không tặng người nọ một kiếm khi tiễn khách, cũng có liên quan rất lớn đến việc tâm tình nàng lúc này không tệ. Nửa tòa Kiếm Khí Trường Thành kia vẫn còn, hắn cũng vẫn còn.
 
@@ -356,11 +356,11 @@ Trong cuốn sổ nhỏ năm xưa, Bùi Tiền chia ra rất nhiều phe phái t
 
 Thôi Đông Sơn nói:
 
-- Chuyện nhặt tiền tính sổ tiếp theo phải làm phiền chưởng luật và Vi tiên sinh đi thêm vài bước. Hạ Sàm Sàm dẫn Vân Tử cùng giúp một tay. Được hưởng phúc mà không biết, nằm không hưởng phúc chẳng làm việc, đương nhiên không tốt.
+- Chuyện nhặt tiền tính sổ tiếp theo phải làm phiền chưởng luật và Vi tiên sinh đi thêm vài bước. Hạ Bì dẫn Vân Tử cùng giúp một tay. Được hưởng phúc mà không biết, nằm không hưởng phúc chẳng làm việc, đương nhiên không tốt.
 
-Hạ Tầm nhẹ giọng:
+Hạ Bì nhẹ giọng:
 
-- Đát Hạ lĩnh mệnh.
+- Hạ Bì lĩnh mệnh.
 
 Trần Linh Quân nói:
 
@@ -600,7 +600,7 @@ Phái Tương bất đắc dĩ:
 
 Chu Liễm gật đầu cười:
 
-- Kiếm tiên Tả Hữu, Hỏa Long chân nhân ở Bắc Câu Lô Châu, Lưu Cảnh Long của Thái Huy Kiếm Tông, Thanh Chung phu nhân ở Miểu Thủy, Phù Bình Kiếm Hồ, Tế Độc Linh Nguyên Công Thẩm Lâm, Long Đình hầu Lý Nguyên, tông chủ Ngọc Khuê tông Đồng Diệp Châu Khương Thượng Chân. Ngay cả Bùi Tiền cũng là võ phu Sơn Điên cảnh, còn có Thôi Đông Sơn ở Tiên Nhân cảnh. Về phần chủ nhân cũ của Liên Ngẫu phúc địa, lại là lão quan chủ Quan Đạo quan ở Đông Hải, đại tu sĩ cảnh giới thứ mười bốn... Phái Tương không bị dọa đến hoa dung thất sắc, thật ra đã rất bình thường.
+- Kiếm tiên Tả Hữu, Hỏa Long chân nhân ở Bắc Câu Lô Châu, Lưu Cảnh Long của Thái Huy Kiếm Tông, Thanh Chung phu nhân ở Miểu Thủy, Phù Bình Kiếm Hồ, Đại Độc Linh Nguyên Công Thẩm Lâm, Long Đình hầu Lý Nguyên, tông chủ Ngọc Khuê tông Đồng Diệp Châu Khương Thượng Chân. Ngay cả Bùi Tiền cũng là võ phu Sơn Điên cảnh, còn có Thôi Đông Sơn ở Tiên Nhân cảnh. Về phần chủ nhân cũ của Liên Ngẫu phúc địa, lại là lão quan chủ Quan Đạo quan ở Đông Hải, đại tu sĩ cảnh giới thứ mười bốn... Phái Tương không bị dọa đến hoa dung thất sắc, thật ra đã rất bình thường.
 
 Sắc mặt Phái Tương trắng bệch, hơi thở không đều, bàn tay nhẹ nhàng đặt lên bàn.
 

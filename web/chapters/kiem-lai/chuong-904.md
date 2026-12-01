@@ -484,7 +484,7 @@ Nguyên bản có hi vọng đánh vỡ bậc cửa của đạo thiên đại m
 
 Phiên vương Tống Trường Kính từng đảm nhiệm quan đốc tạo diêu vụ một đoạn thời gian.
 
-Đạo sĩ mù "Cổ Thịnh", người trảm long ba ngàn năm trước.
+Đạo sĩ mù "Giả Thịnh", người trảm long ba ngàn năm trước.
 
 Nguyễn Cung, đệ nhất Chú Kiếm sư Bảo Bình châu.
 
@@ -502,7 +502,7 @@ Mặc kệ ngươi là một đại tu sĩ Phi Thăng cảnh, mặc kệ là đ�
 
 Trong trấn nhỏ, tuổi lớn, tuyệt không dám trêu chọc nửa điểm, tuổi còn trẻ, người ngoài dám sao? Thật ra một dạng không dám.
 
-Thế hệ trẻ tuổi nhất năm đó, trong đó có Trần Bình An, Lưu Tiện Dương, Tống Tập Tân, Mã Khổ Huyền, Lý Bảo Bình, Lý Hòe, Cố Xán, Triệu Diêu, Lâm Thủ Nhất, Tạ Linh, Tô đ**m, Thạch Linh Sơn...
+Thế hệ trẻ tuổi nhất năm đó, trong đó có Trần Bình An, Lưu Tiện Dương, Tống Tập Tân, Mã Khổ Huyền, Lý Bảo Bình, Lý Hòe, Cố Xán, Triệu Dao, Lâm Thủ Nhất, Tạ Linh, Tô đ**m, Thạch Linh Sơn...
 
 Quay đầu lại nhìn, cho dù là dân bản xứ trấn nhỏ, hoặc là những tồn tại như dì Phong, đặt mình trong đó, thật ra cũng là tình cảnh ngắm hoa trong sương mù.
 

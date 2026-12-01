@@ -1,6 +1,6 @@
 # Chương 831: Núi Lạc Phách kính hoa thủy nguyệt
 
-Vào trong ngõ nhỏ, Liễu Thanh Phong và Trần Bình An một đường vừa đi vừa ôn chuyện cũ. Chỉ là so với hai đồng hương Trần Bình An, Triệu Diêu vừa “ôn chuyện”, hai người khách sáo hơn nhiều.
+Vào trong ngõ nhỏ, Liễu Thanh Phong và Trần Bình An một đường vừa đi vừa ôn chuyện cũ. Chỉ là so với hai đồng hương Trần Bình An, Triệu Dao vừa “ôn chuyện”, hai người khách sáo hơn nhiều.
 
 Phần lớn câu chuyện đều xoay quanh phong thổ, nhân tình Thanh Loan quốc, cũng nhắc tới Liễu Thanh Sơn và Sư Tử viên. Đệ đệ Liễu Thanh Phong sau khi thành thân với nữ quan Liễu Bá Kỳ của Sư Đao phòng, bao năm vẫn đi xa, từng qua Đảo Huyền sơn, xem như thăm thân. Trên núi bái sư chẳng khác đầu thai, ân sư Liễu Bá Kỳ chính là nữ quan lớn tuổi từng trấn giữ Đảo Huyền sơn, cùng Khương Vân Sinh và “tiểu đạo đồng” Thanh Thúy thành của Bạch Ngọc Kinh, đối diện kiếm tiên Trương Lộc của Kiếm Khí Trường Thành. Cách một cánh cửa là hai thiên hạ.
 
@@ -10,7 +10,7 @@ Ngồi xuống, hắn cười:
 
 - Trước kia ở đất khách thấy một quyển sơn thủy du ký nào đó, ý nghĩ đầu tiên của ta là Liễu tiên sinh chẳng còn lòng làm quan, phải bán văn kiếm tiền.
 
-Lão lang trung có giao tình cũ với thủy thần sông Trùng Đạm Lý Cẩm là người đứng đầu Từ Tế Thanh Lại ty. Nơi ấy cùng Khảo Công ty Lại bộ của Triệu Diêu và Võ Tuyển ty Binh bộ xưa nay là những nha môn “nhỏ” quyền thế nhất Đại Ly.
+Lão lang trung có giao tình cũ với thủy thần sông Trùng Đạm Lý Cẩm là người đứng đầu Từ Tế Thanh Lại ty. Nơi ấy cùng Khảo Công ty Lại bộ của Triệu Dao và Võ Tuyển ty Binh bộ xưa nay là những nha môn “nhỏ” quyền thế nhất Đại Ly.
 
 Lão từng tham gia cuộc săn sơn thủy được triều đình bố trí kỹ lưỡng, vây một hán tử đội nón đeo đao ở trấn Hồng Chúc. Chỉ tiếc kết cục chẳng có mấy hồi hộp, người ấy một mình đánh cả đám vây bắt.
 
@@ -592,7 +592,7 @@ Vai nó rung một cái, bước nhanh tới, rồi nghiêng người nép rìa 
 
 Qua nàng, nó dồn một hơi cúi đầu chạy. Hoàn hồn đã tới bậc đá, lại chẳng dám quay về chỗ ở, men bậc một mạch lên cao, cuối cùng ngồi đỉnh xoa mặt.
 
-Sầm Uyên Ky leo tới đỉnh, nó đã quay đi. Anh danh một đời hủy trong chốc lát, tiểu gia còn chưa học Ẩn Quan xuống núi đại sát tứ phương.
+Sầm Uyên Cơ leo tới đỉnh, nó đã quay đi. Anh danh một đời hủy trong chốc lát, tiểu gia còn chưa học Ẩn Quan xuống núi đại sát tứ phương.
 
 Nàng ngồi nghỉ, do dự, khẽ hỏi:
 
@@ -604,7 +604,7 @@ Bạch Huyền buồn bã trả lời:
 
 - Nửa đêm mộng du, ngã.
 
-Sầm Uyên Ky cũng buồn bực đứng lên, tiếp tục đi bộ thung xuống núi.
+Sầm Uyên Cơ cũng buồn bực đứng lên, tiếp tục đi bộ thung xuống núi.
 
 Chu Liễm, Ngụy Bách cùng theo ánh trăng về sân đánh cờ, đều nhớ huynh đệ Đại Phong.
 

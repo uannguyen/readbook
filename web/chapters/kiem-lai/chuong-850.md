@@ -368,7 +368,7 @@ Nếu không phải Lễ Thánh lúc trước ở văn miếu lực bài chúng 
 
 A Lương lấy quyền anh vỗ tay nói: "Xong đời rồi, danh tiếng cũng sắp bị Lễ Thánh lão gia chúng ta cướp sạch."
 
-Nữ tử kiếm tu kia gắt gao nhếch môi, lưu bạch, tầm mắt của nàng, trước rơi vào những sơn thần hồ quân bên cạnh năm vị kiếm tu, sau đó lại nhanh chóng đảo qua mấy người Tề Đình Tế.
+Nữ tử kiếm tu kia gắt gao nhếch môi, lưu bạch, tầm mắt của nàng, trước rơi vào những sơn thần hồ quân bên cạnh năm vị kiếm tu, sau đó lại nhanh chóng đảo qua mấy người Tề Đình Tể.
 
 Nếu gia hỏa nào đó nguyện ý mở miệng, nguyện ý khôi phục vài phần phong thái năm đó độc thủ đầu tường, khẳng định sẽ nói một câu "Chúng ta đã có thành ý, lại coi các ngươi ngốc"? Hoặc là hơi hàm súc chút, "Dù sao chúng ta thành ý một sọt, về phần có ngốc hay không tự mình làm"? Khả năng cũng sẽ không, có thể sẽ càng ghê tởm người ta, có thể qua rất lâu mới có thể khiến người ta hồi tưởng lại? Nàng miên man suy nghĩ, dứt khoát tâm thần đắm chìm tiểu thiên địa, bắt đầu tự nói tự
 
@@ -472,7 +472,7 @@ Bởi vì vị thánh nhân Đạo gia kia, từng giúp Tề đình Tể tính 
 
 Vị lão thần tiên Thần Tiêu Thành kia nói đến đây, chỉ lắc đầu, cười mà không nói.
 
-Chỉ là năm đó Tề Đình Tế cũng không quá coi là thật, bình thiên hạ? Man Hoang thiên hạ? Hay là Hạo Nhiên thiên hạ? Chuyện này không cần nghĩ tới.
+Chỉ là năm đó Tề Đình Tể cũng không quá coi là thật, bình thiên hạ? Man Hoang thiên hạ? Hay là Hạo Nhiên thiên hạ? Chuyện này không cần nghĩ tới.
 
 Không hề nghĩ rằng, cuối cùng lại xuất hiện tòa thiên hạ thứ năm.
 
@@ -558,7 +558,7 @@ Tả Hữu nói: "Khuyên ngươi đừng kéo Trần Bình An, cùng đi tiên 
 
 A Lương tủi thân và uất ức nói: "Ta là người như vậy mà, oan uổng ta rồi."
 
-Tả Hữu không nói chuyện, Trần Bình An tiểu tử này tâm tình hình như không tốt lắm, Tề Đình Tế thần du vạn dặm, Lục Chi lại không dám nhìn mình nhiều.
+Tả Hữu không nói chuyện, Trần Bình An tiểu tử này tâm tình hình như không tốt lắm, Tề Đình Tể thần du vạn dặm, Lục Chi lại không dám nhìn mình nhiều.
 
 A Lương đành phải ngồi xổm xuống, tiếp tục uống từng ngụm nhỏ.
 

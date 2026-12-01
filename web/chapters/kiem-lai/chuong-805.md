@@ -336,7 +336,7 @@ Nàng nghe chẳng hiểu. Cãi nhau mà đối thủ nói điều khó nghe nh�
 
 Ba người chỉ đấu võ mồm, hẹn sau này đánh một trận. Đổng Họa Phù xem như thay Trần Bình An nhận lời, cô nương Tuế Trừ cung cũng đồng ý ngay.
 
-Ở Đại Huyền Đô quan bây giờ, Đổng Họa Phù và Yến Trác vô tình hay cố ý tránh nhắc quê nhà. Cùng lắm họ nói chuyện Trữ Diêu, Trần Bình An, Trần Tam Thu và người khác [?]. Họ, cùng Điệp Chướng, Đổng Bất Đắc, Quách Trúc Tửu, Phạm Đại Triệt, mỗi người đã đi một phương. Ngoài Trần Bình An, ít ra ai cũng có bằng hữu ở cạnh.
+Ở Đại Huyền Đô quan bây giờ, Đổng Họa Phù và Yến Trác vô tình hay cố ý tránh nhắc quê nhà. Cùng lắm họ nói chuyện Ninh Diêu, Trần Bình An, Trần Tam Thu và người khác [?]. Họ, cùng Điệp Chướng, Đổng Bất Đắc, Quách Trúc Tửu, Phạm Đại Triệt, mỗi người đã đi một phương. Ngoài Trần Bình An, ít ra ai cũng có bằng hữu ở cạnh.
 
 Đứa trẻ đội mũ hổ, tức Bạch Dã, im lặng hồi lâu rồi hỏi Yến Trác:
 

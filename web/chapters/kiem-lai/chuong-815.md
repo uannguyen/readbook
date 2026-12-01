@@ -314,7 +314,7 @@ Dương Phác bỗng nhỏ giọng nhắc Hàn Giáng Thụ đang nhìn khẩu h
 
 Hàn Giáng Thụ trầm giọng:
 
-- Ta ở đây cũng được. Theo Khương lão tông chủ đến Thần Khuyết phong một chuyến cũng không sao.
+- Ta ở đây cũng được. Theo Khương lão tông chủ đến Thần Cáo phong một chuyến cũng không sao.
 
 Nàng nói với người cha mà nàng tin vẫn đang ẩn trong hư không. Nàng không tìm ra tung tích ông, nhưng cũng chẳng lạ. Nếu nàng tìm được, hai kiếm tiên kia sẽ tìm trước. Điều nàng e sợ hơn là Khương Thượng Chân nổi điên. Hắn từng giao thủ với không ít đại yêu vương tọa giữa đại chiến, há lại không dám giết người. Nàng ngờ phụ thân nương tay với kiếm tiên họ Trần chính vì kiêng con “chó điên” Đồng Diệp châu này.
 

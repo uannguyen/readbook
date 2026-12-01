@@ -18,7 +18,7 @@ Văn Thánh lão tiên sinh che chở đệ tử. Sau khi đại đệ tử Thô
 
 Tề tiên sinh cũng vậy, Tả tiên sinh cũng vậy. Vị tiểu sư đệ do Tề tiên sinh thay thầy nhận vào cửa cũng vậy. Rồi những đệ tử đời thứ ba của văn mạch, về sau ắt cũng sẽ che chở các vãn bối trẻ tuổi hơn.
 
-Nếu không hiểu điều ấy, lúc trước vừa thấy con vượn Bàn Sơn của Chính Dương sơn, Lý Nhị đã sớm tung một quyền. Năm đó lão súc sinh ấy truy sát Trần Bình An và Trữ Diêu, hoành hành ngang ngược, còn giẫm nát nhà tổ của Lý Nhị. Khi ấy hắn chỉ biết ngồi xổm trước cửa thở dài, sợ ra tay sẽ phá quy củ, liên lụy sư phụ, gây phiền phức cho Tề tiên sinh và Nguyễn sư phụ, nên đành nhịn xuống.
+Nếu không hiểu điều ấy, lúc trước vừa thấy con vượn Bàn Sơn của Chính Dương sơn, Lý Nhị đã sớm tung một quyền. Năm đó lão súc sinh ấy truy sát Trần Bình An và Ninh Diêu, hoành hành ngang ngược, còn giẫm nát nhà tổ của Lý Nhị. Khi ấy hắn chỉ biết ngồi xổm trước cửa thở dài, sợ ra tay sẽ phá quy củ, liên lụy sư phụ, gây phiền phức cho Tề tiên sinh và Nguyễn sư phụ, nên đành nhịn xuống.
 
 Vợ hắn vì chuyện ấy mà mắng trời mắng đất, mắng hắn nhiều nhất. Cả nhà bốn người còn phải sang ở nhờ nhà ngoại một thời gian, chịu không ít tủi thân. Trên bàn ăn, mâm gần nhà Lý Nhị chỉ toàn món chay. Lý Hòe muốn đứng lên ghế, gắp một miếng thịt ở tận đầu bàn, cũng bị người ta lải nhải là không có gia giáo. Họ còn chê Hòe Tử học đứng chót lớp, đầu óc giống cả cha lẫn mẹ, đọc sách chẳng có tiền đồ, chi bằng xuống ruộng làm việc, sau này kiếm chân quản sự cho nhà giàu ở ngõ Đào Diệp[?].
 
@@ -290,7 +290,7 @@ Chuyện điên rồ như thế, ai dám làm? Ai làm nổi? Cả Hạo Nhiên 
 
 Những điều ấy hắn đều biết. Sau khi Thôi Sàm và Thôi Đông Sơn tách thần hồn, hai người như chính mình đánh cờ với chính mình, đã cùng tính sẵn các nước ấy. Bởi vậy mấy năm qua hắn bôn ba lao lực, cam lòng bán mạng.
 
-Chỉ riêng việc trong miếu Tề Độc cất giấu một “Tề Tĩnh Xuân” vừa như người không cảnh giới, vừa có sức mạnh cảnh giới thứ mười bốn, Thôi Sàm chưa từng hé nửa chữ.
+Chỉ riêng việc trong miếu Đại Độc cất giấu một “Tề Tĩnh Xuân” vừa như người không cảnh giới, vừa có sức mạnh cảnh giới thứ mười bốn, Thôi Sàm chưa từng hé nửa chữ.
 
 Tề Tĩnh Xuân vừa là sư đệ, vừa là sư bá, lừa cả sư huynh lẫn sư điệt thì cũng thôi. Thôi Sàm, tên khốn ấy, còn lừa luôn chính mình[?].
 
@@ -308,7 +308,7 @@ Thôi Đông Sơn ngồi ngẩn trên lan can. Bầu rượu rỗng đã bị h�
 
 Hắn hiểu rồi. Là Xuân Tự ấn.
 
-Năm ấy Tề Tĩnh Xuân tặng con dấu cho đệ tử Triệu Diêu. Thôi Đông Sơn chặn giữa đường, tiện tay nghiền nát nó, để đạo ý chữ “Xuân” trong dấu tản khắp trời đất[?].
+Năm ấy Tề Tĩnh Xuân tặng con dấu cho đệ tử Triệu Dao. Thôi Đông Sơn chặn giữa đường, tiện tay nghiền nát nó, để đạo ý chữ “Xuân” trong dấu tản khắp trời đất[?].
 
 Năm ấy, vì một người qua đời, thiên thời trên toàn Hạo Nhiên thiên hạ trở nên vô cùng khác lạ.
 
@@ -390,7 +390,7 @@ Hôm nay không có buổi truyền đạo. Trên biển mây vắng bóng ngư�
 
 Sau khi bị Thôi Đông Sơn đánh nát, con dấu chỉ còn trơ lại một chữ “Xuân”.
 
-Lâm Thủ Nhất ngự gió từ miếu Đại Độc ngoài thành Hầu Vệ[?] tới. Hôm nay có lẽ hắn là người duy nhất của Đại Ly được phép đến gần biển mây. Việc hắn tạm giữ chức miếu chúc miếu Tề Độc đã đủ nói lên chuyện đó.
+Lâm Thủ Nhất ngự gió từ miếu Đại Độc ngoài thành Hầu Vệ[?] tới. Hôm nay có lẽ hắn là người duy nhất của Đại Ly được phép đến gần biển mây. Việc hắn tạm giữ chức miếu chúc miếu Đại Độc đã đủ nói lên chuyện đó.
 
 Hắn chắp tay thi lễ, rồi ngồi ngay ngắn trên biển mây cách quốc sư Thôi Sàm không xa, khẽ hỏi:
 

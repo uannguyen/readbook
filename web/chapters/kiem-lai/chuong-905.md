@@ -102,7 +102,7 @@ Lưu Tông cười nói: "Nói thừa, ta sẽ không biết Tào Tình Lãng ki
 
 Triệu Đoan Minh dè dặt nói: "Sư phụ, sau này vào buổi tối, lão nhân gia người đi đường đêm cẩn thận một chút a. Nghe Trần đại ca nói, Hình bộ Triệu thị lang đã bị treo trên cây rồi."
 
-Lão tu sĩ nghe mà mí mắt run lên, ném một thị lang kinh thành lên trên cây? Lưu Tông buồn bực nói: "Hình bộ Triệu Diêu? Hắn không phải đồng hương với Trần Bình An sao, huống hồ còn là người đọc sách cùng văn mạch. Quan hệ rất căng thẳng? Không đến mức đó chứ, lúc trước nghe ngươi nói, Triệu Diêu không phải còn chủ động đến bên này tìm Trần Bình An? Cái này ở trên quan trường là chuyện phạm húy kỵ."
+Lão tu sĩ nghe mà mí mắt run lên, ném một thị lang kinh thành lên trên cây? Lưu Tông buồn bực nói: "Hình bộ Triệu Dao? Hắn không phải đồng hương với Trần Bình An sao, huống hồ còn là người đọc sách cùng văn mạch. Quan hệ rất căng thẳng? Không đến mức đó chứ, lúc trước nghe ngươi nói, Triệu Dao không phải còn chủ động đến bên này tìm Trần Bình An? Cái này ở trên quan trường là chuyện phạm húy kỵ."
 
 Triệu Đoan Minh gật đầu nói: "Đúng vậy, bọn họ nhìn qua quan hệ không tệ, lại có quan hệ giữa sư thúc và sư điệt, cũng quen thuộc như hai người chúng ta và Trần đại ca. Cho nên sư phụ mới phải cẩn thận."
 

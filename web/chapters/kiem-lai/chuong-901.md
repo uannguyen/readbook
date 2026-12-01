@@ -166,7 +166,7 @@ Có câu nói, Trần Bình An một lời nói trúng, bọn họ mười một
 
 Tựa như trận này, cũng không đánh nhau, đã tiêu hao không ít tiền Cốc Vũ.
 
-Bọn họ ít nhất mỗi người một món bán tiên binh không nói, chỉ cần là bọn họ cần tiêu tiền, Lễ bộ Hình bộ chuyên môn bố trí cho bọn họ một kho tài sản tư gia, chỉ cần mở miệng, mặc kệ đòi tiền vật, triều đình Đại Ly đều sẽ cho. Lễ, Hình hai bộ đều có một vị thị lang, tự mình theo dõi việc này, người phụ trách bên Hình bộ, chính là Triệu Diêu.
+Bọn họ ít nhất mỗi người một món bán tiên binh không nói, chỉ cần là bọn họ cần tiêu tiền, Lễ bộ Hình bộ chuyên môn bố trí cho bọn họ một kho tài sản tư gia, chỉ cần mở miệng, mặc kệ đòi tiền vật, triều đình Đại Ly đều sẽ cho. Lễ, Hình hai bộ đều có một vị thị lang, tự mình theo dõi việc này, người phụ trách bên Hình bộ, chính là Triệu Dao.
 
 Hàn Trú Cẩm có chút phiền muộn, thua liền hai trận, cho dù là thua Trần Bình An, khó tránh khỏi vẫn là biệt khuất, "Sai lầm rốt cuộc ở nơi nào? Giống như ngay từ đầu hắn đã biết là cạm bẫy. Chẳng lẽ nói mỗi lần ra ngoài, mỗi đi vài bước, trên đường lớn gặp được người, hắn đều sẽ tính quẻ à?"
 

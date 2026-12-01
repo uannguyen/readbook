@@ -248,7 +248,7 @@ Một người thì thào, quần sơn vang vọng.
 
 Đầu tường bên này, Ngụy Tấn cùng Tào Tuấn khó hiểu, tựa như thành đông đạo chủ Kiếm Khí Trường Thành, lui tới lui, đều phải đến bên này bọn họ đánh tiếng.
 
-Tào Tuấn còn rất vui vẻ, đoạn năm tháng gần đây, có thể nói là thời gian vận chuyển, ở bên cạnh luyện kiếm không nói, liên tiếp gặp một đám đại nhân vật, đầu tiên là gặp đạo sĩ vô danh hình như là cậu của Trần Bình An, sau đó là Ninh Diêu, Tề Đình Tế, Lục Chi, còn có vị Tam chưởng giáo Bạch Ngọc Kinh kia, Lục Trầm thậm chí còn giáp mặt mời mình đi Thanh Minh Thiên Hạ, vào không được hành cung tránh nóng thì làm sao, Tào Tuấn đại gia ta chỉ cần gật đầu, là có thể đi theo Lục chưởng giáo đến Bạch Ngọc Kinh làm khách!
+Tào Tuấn còn rất vui vẻ, đoạn năm tháng gần đây, có thể nói là thời gian vận chuyển, ở bên cạnh luyện kiếm không nói, liên tiếp gặp một đám đại nhân vật, đầu tiên là gặp đạo sĩ vô danh hình như là cậu của Trần Bình An, sau đó là Ninh Diêu, Tề Đình Tể, Lục Chi, còn có vị Tam chưởng giáo Bạch Ngọc Kinh kia, Lục Trầm thậm chí còn giáp mặt mời mình đi Thanh Minh Thiên Hạ, vào không được hành cung tránh nóng thì làm sao, Tào Tuấn đại gia ta chỉ cần gật đầu, là có thể đi theo Lục chưởng giáo đến Bạch Ngọc Kinh làm khách!
 
 Trần Tam Thu và Chuyên Chướng trực tiếp đáp xuống bên cạnh Thiệu Vân Nham.
 
@@ -298,7 +298,7 @@ Hắn là tông chủ, nên phải làm tổ sư khai sơn chưởng luật.
 
 Thành Phi Thăng ngũ sắc trong thiên hạ, không cần nhiều lời, tranh giành cũng không phải là một nơi nhất thời, mà là cả thiên hạ thiên thu vạn năm.
 
-Hạo Nhiên Thiên Hạ, Tề Đình Tế thành lập Long Tượng Kiếm Tông. Lạc Phách Sơn của Trần Bình An cũng là chữ Tông.
+Hạo Nhiên Thiên Hạ, Tề Đình Tể thành lập Long Tượng Kiếm Tông. Lạc Phách Sơn của Trần Bình An cũng là chữ Tông.
 
 Thanh Minh thiên hạ, chỉ nói Đổng Họa Phù và Côn Bằng trong bằng hữu, khẳng định sẽ không cả đời làm đạo quan, tương lai đều phải khai sơn lập phái, đoán chừng sẽ giống như mình và núi non, hai người kết phường. Không muốn kiếm tiền Yến mập mạp, tiêu tiền như nước chảy, lửa đen than đen, thật sự là tuyệt phối.
 

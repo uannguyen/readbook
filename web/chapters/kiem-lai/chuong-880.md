@@ -4,7 +4,7 @@ Hành trình Văn Miếu, cộng thêm chuyến đi Bắc Câu Lô Châu lần n
 
 Nhìn tư thế kia, nghiễm nhiên là Thánh Nhân một phương tọa trấn tiểu thiên địa.
 
-Chu Mễ Hạt cùng đồng tử tóc trắng ngồi sát bên, một người nằm úp sấp ở trên bàn, trừng to mắt, mỏi mắt mong chờ. Một người ốm yếu, đang vội vàng đập hư mặt bàn, một lần lại một lần, lúc trước lên thuyền, bị Ẩn Quan lão tổ tính sổ, nói không phải thích vỗ bàn sao, vậy thì đủ một vạn lần, bằng không đến Lạc Phách Sơn, đệ tử tạp dịch cũng đừng nghĩ.
+Chu Mễ Lạp cùng đồng tử tóc trắng ngồi sát bên, một người nằm úp sấp ở trên bàn, trừng to mắt, mỏi mắt mong chờ. Một người ốm yếu, đang vội vàng đập hư mặt bàn, một lần lại một lần, lúc trước lên thuyền, bị Ẩn Quan lão tổ tính sổ, nói không phải thích vỗ bàn sao, vậy thì đủ một vạn lần, bằng không đến Lạc Phách Sơn, đệ tử tạp dịch cũng đừng nghĩ.
 
 Trần Bình An lấy ra ba món đồ từ trong tay áo, là quà tặng của hai vị đại sơn quân trung thổ ở bên Công Đức Lâm, chúc mừng tiên sinh nhà mình, trong đó Cửu Nghi sơn thần cho một chậu xư bồ, Yên Chi sơn Chu Ngọc Tiên tặng mười hai hộp son phấn, ngoài ra còn có một con chim yến áo đen gấp giấy cực kỳ hiếm thấy.
 

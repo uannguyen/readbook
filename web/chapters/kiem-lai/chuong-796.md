@@ -1,16 +1,16 @@
 # Chương 796: Vấn kiếm cao vị
 
-Đạo kiếm quang lưu ly bảy màu rực rỡ rời khỏi thành Phi Thăng, phá vỡ màn trời, bay thẳng ra khỏi tòa thiên hạ này. Cả thành yên lặng trong chốc lát, rồi lập tức ồ lên. Đèn đuốc khắp nơi sáng rực, từng vị kiếm tu vội vàng rời phòng, ngẩng đầu nhìn trời. Chẳng lẽ Trữ Diêu đã phá cảnh phi thăng?!
+Đạo kiếm quang lưu ly bảy màu rực rỡ rời khỏi thành Phi Thăng, phá vỡ màn trời, bay thẳng ra khỏi tòa thiên hạ này. Cả thành yên lặng trong chốc lát, rồi lập tức ồ lên. Đèn đuốc khắp nơi sáng rực, từng vị kiếm tu vội vàng rời phòng, ngẩng đầu nhìn trời. Chẳng lẽ Ninh Diêu đã phá cảnh phi thăng?!
 
 Ở phủ đệ Trần thị trên phố Thái Tượng, lão kiếm tiên Trần Hi năm xưa nay đổi tên thành Trần Tập, mang dáng vẻ thiếu niên, đang tản bộ trong đêm. Hắn vừa khéo là người đầu tiên phát hiện dị tượng. Thân phận và cảnh giới thật của Trần Tập đều được giấu kín, cho nên phía sau còn có một thị nữ thiếp thân đi theo bảo vệ, làm chút thủ thuật che mắt có cũng được mà không có cũng chẳng sao.
 
 Thật ra mỗi năm ở thành Phi Thăng, Trần Tập lại gần thêm một bước với kiếm tiên khắc chữ Trần Hi năm xưa. Vì vậy nữ kiếm tu làm tử sĩ đi theo sau “thiếu niên” cũng ngày càng cách xa cái chết, càng đến gần chỗ cao của kiếm đạo.
 
-Trần Tập thở dài. Hắn cảm thấy Trữ Diêu tế ra tiên kiếm hơi sớm, e rằng sẽ lưu lại tai họa ngầm. Đợi luyện hóa hoàn toàn rồi dùng kiếm phá bình cảnh Tiên Nhân cảnh, bước vào Phi Thăng cảnh mới là thích hợp nhất.
+Trần Tập thở dài. Hắn cảm thấy Ninh Diêu tế ra tiên kiếm hơi sớm, e rằng sẽ lưu lại tai họa ngầm. Đợi luyện hóa hoàn toàn rồi dùng kiếm phá bình cảnh Tiên Nhân cảnh, bước vào Phi Thăng cảnh mới là thích hợp nhất.
 
-Tuy không hiểu vì sao nàng làm vậy, hắn tin nàng đã mạo hiểm thì tự có lý do. Hắn đương nhiên sẽ không lấy đại nghĩa của thành Phi Thăng ra chỉ trỏ, nói lý với vị ẩn quan tạm thời là nàng. Một là gia chủ Trần thị trước kia, người kế thừa hương khói quan trọng nhất của một mạch Trần Thanh Đô, không đến mức lòng dạ hẹp hòi như vậy. Hai là cảnh giới của hắn bây giờ còn chưa đủ, tìm Trữ Diêu hỏi kiếm sao? Muốn chết à?
+Tuy không hiểu vì sao nàng làm vậy, hắn tin nàng đã mạo hiểm thì tự có lý do. Hắn đương nhiên sẽ không lấy đại nghĩa của thành Phi Thăng ra chỉ trỏ, nói lý với vị ẩn quan tạm thời là nàng. Một là gia chủ Trần thị trước kia, người kế thừa hương khói quan trọng nhất của một mạch Trần Thanh Đô, không đến mức lòng dạ hẹp hòi như vậy. Hai là cảnh giới của hắn bây giờ còn chưa đủ, tìm Ninh Diêu hỏi kiếm sao? Muốn chết à?
 
-Sau đó Trần Tập nhíu mày. Không chỉ hắn và thị nữ, gần như toàn bộ kiếm tu bị dị tượng kinh động đều nhìn thấy Trữ Diêu mặc pháp bào trắng như tuyết, đeo hộp kiếm, ngự kiếm rời khỏi thành, dường như muốn đi xa.
+Sau đó Trần Tập nhíu mày. Không chỉ hắn và thị nữ, gần như toàn bộ kiếm tu bị dị tượng kinh động đều nhìn thấy Ninh Diêu mặc pháp bào trắng như tuyết, đeo hộp kiếm, ngự kiếm rời khỏi thành, dường như muốn đi xa.
 
 Thị nữ trẻ tuổi dung mạo bình thường không nhịn được khẽ nói:
 
@@ -18,15 +18,15 @@ Thị nữ trẻ tuổi dung mạo bình thường không nhịn được khẽ 
 
 Năm xưa các hào phiệt đứng đầu phố Thái Tượng và phố Ngọc Tuyền thường bồi dưỡng vài nữ kiếm thị có tư chất kiếm tiên, đối đãi rất tốt, sau này cũng gả cưới trong gia tộc mình.
 
-Thị nữ tư chất cực tốt này tên là Ngôn Huyên[?], được ban họ Trần. Nàng ngưỡng mộ Trữ Diêu đã lâu, luôn cảm thấy nữ tử thế gian sống được như Trữ Diêu quả thật đã đẹp đến cùng cực.
+Thị nữ tư chất cực tốt này tên là Ngôn Huyên[?], được ban họ Trần. Nàng ngưỡng mộ Ninh Diêu đã lâu, luôn cảm thấy nữ tử thế gian sống được như Ninh Diêu quả thật đã đẹp đến cùng cực.
 
-Lần này Trữ Diêu không báo trước mà đi xa, vẫn mặc pháp bào Kim Lễ, chân đạp trường kiếm. Thanh kiếm trong hộp tên là Kiếm Tiên.
+Lần này Ninh Diêu không báo trước mà đi xa, vẫn mặc pháp bào Kim Lễ, chân đạp trường kiếm. Thanh kiếm trong hộp tên là Kiếm Tiên.
 
 Trước kia Trần Tập vốn có ý tác hợp nàng và Trần Tam Thu thành đạo lữ, chỉ là Trần Tam Thu vẫn nhớ mãi Đổng Bất Đắc, hắn cũng dần bỏ ý định ấy.
 
 Trần Tập vẻ mặt ngưng trọng:
 
-- Trữ Diêu cố ý rời xa thành Phi Thăng, dẫn dụ những tồn tại viễn cổ kia nhân cơ hội vây giết nàng. Nàng muốn tự chém nhân quả, để những đại đạo áp thắng vì nàng mà sinh ra không rơi xuống đầu thành Phi Thăng chút nào.
+- Ninh Diêu cố ý rời xa thành Phi Thăng, dẫn dụ những tồn tại viễn cổ kia nhân cơ hội vây giết nàng. Nàng muốn tự chém nhân quả, để những đại đạo áp thắng vì nàng mà sinh ra không rơi xuống đầu thành Phi Thăng chút nào.
 
 Hắn không ngăn được nàng rời thành, càng không giúp được gì.
 
@@ -36,7 +36,7 @@ Trần Tập tự giễu:
 
 Mấy năm nay hắn cố ý chậm bước phá cảnh, cho nên mới bước vào Nguyên Anh chưa lâu. Nếu sớm bước vào thượng ngũ cảnh, động tĩnh quá lớn, hắn khó mà che giấu thân phận. Nay thân phận sắp bại lộ[?], Trần Tập vẫn muốn chờ thêm mấy năm, ít nhất đợi thân xác này đến tuổi nhược quán rồi xuất đầu lộ diện cũng không muộn. Vừa khéo hắn có thể nhìn những người trẻ như Tề Thú, Cao Dã Hầu trưởng thành. Trong vòng trăm năm, hắn không muốn khôi phục thân phận Trần Hi.
 
-Trần Ngôn kinh ngạc, tò mò không biết đạo kiếm quang kia có phải phi kiếm bản mạng Trảm Tiên mà Trữ Diêu hiếm khi tế ra trong lời đồn hay không.
+Trần Ngôn kinh ngạc, tò mò không biết đạo kiếm quang kia có phải phi kiếm bản mạng Trảm Tiên mà Ninh Diêu hiếm khi tế ra trong lời đồn hay không.
 
 Còn Trần Tập tò mò vị thánh nhân Văn Miếu đang trấn giữ màn trời không ngăn nổi tiên kiếm Thiên Chân, chỉ có thể tránh mũi nhọn, hay là căn bản không muốn ngăn, mặc cho nó đi.
 
@@ -48,11 +48,11 @@ Vị thánh hiền được phối thờ ấy chỉ phụ trách giám sát thi�
 
 Trần Tập đột nhiên cười hỏi:
 
-- Ngôn Huyên, ngươi thấy vị Ẩn Quan đại nhân của chúng ta ở bên Trữ Diêu có dám nói vài câu nặng lời, ra dáng đại lão gia không?
+- Ngôn Huyên, ngươi thấy vị Ẩn Quan đại nhân của chúng ta ở bên Ninh Diêu có dám nói vài câu nặng lời, ra dáng đại lão gia không?
 
 Trần Ngôn suy nghĩ một lát rồi đáp:
 
-- Năm đó ở ngoài cửa Trữ phủ, Trữ Diêu thật ra rất thuận theo Ẩn Quan đại nhân. Còn về đến nhà, nô tỳ đoán đại nhân khó mà có được khí khái anh hùng gì. Nghe nói mỗi lần uống rượu ở cửa hàng nhà mình, đại nhân về đến cửa Trữ phủ đều giống như kẻ trộm. Cũng không biết thật giả, dù sao trên bàn rượu trong thành đều truyền như vậy.
+- Năm đó ở ngoài cửa Trữ phủ, Ninh Diêu thật ra rất thuận theo Ẩn Quan đại nhân. Còn về đến nhà, nô tỳ đoán đại nhân khó mà có được khí khái anh hùng gì. Nghe nói mỗi lần uống rượu ở cửa hàng nhà mình, đại nhân về đến cửa Trữ phủ đều giống như kẻ trộm. Cũng không biết thật giả, dù sao trên bàn rượu trong thành đều truyền như vậy.
 
 - Còn quá đáng hơn là có một tửu quỷ biết làm thơ, vỗ ngực cam đoan tận mắt thấy một đêm Ẩn Quan đại nhân về nhà, gõ cửa nửa ngày không ai mở. Hắn tốt bụng ngồi cùng đại nhân đến sáng, sau này mỗi lần nhớ lại đều đau lòng thay đại nhân.
 
@@ -74,7 +74,7 @@ Trần Tập gật đầu:
 
 - Đúng vậy.
 
-Trữ Diêu một mình ngự kiếm đến tấm bia chữ “Kiếm” lại sừng sững ở phía đông thành Phi Thăng.
+Ninh Diêu một mình ngự kiếm đến tấm bia chữ “Kiếm” lại sừng sững ở phía đông thành Phi Thăng.
 
 Nàng đi nhanh như điện chớp, tựa tiên nhân thi triển thần thông súc địa sơn hà, ngự kiếm xẻ biển mây. Giữa đường nàng xuyên qua một đám mây sấm chớp đan xen, vừa tới gần đã dùng kiếm khí tràn trề quanh thân nghiền nát cả đám mây.
 
@@ -82,7 +82,7 @@ Nàng thu kiếm vào hộp, đáp xuống cạnh bia đá, dựa lưng vào bia
 
 Hơn mười kiếm tu báo cho nhau, không chút do dự ngự kiếm rời đi.
 
-Không lâu sau khi Trữ Diêu tế kiếm Thiên Chân phá màn trời, thánh nhân Nho gia trấn giữ nơi đó đã nhận ra chuyện không ổn. Ông chẳng những không ngăn tiên kiếm đi đến Hạo Nhiên thiên hạ, còn lập tức truyền tin cho Văn Miếu Trung Thổ.
+Không lâu sau khi Ninh Diêu tế kiếm Thiên Chân phá màn trời, thánh nhân Nho gia trấn giữ nơi đó đã nhận ra chuyện không ổn. Ông chẳng những không ngăn tiên kiếm đi đến Hạo Nhiên thiên hạ, còn lập tức truyền tin cho Văn Miếu Trung Thổ.
 
 Khắp tám phương trời đất, dị tượng lan tràn. Đại địa rung chuyển, nhiều nơi đất đá lật tung, từng dãy núi trong nháy mắt ầm ầm sụp đổ. Những tồn tại viễn cổ ẩn nấp đã lâu hiện ra thân hình khổng lồ, như thần linh chịu hình phạt giáng xuống nhân gian, cuối cùng có cơ hội lấy công chuộc tội. Chúng đứng dậy, tùy tiện một chân giẫm đứt sườn núi, tạo thành một hẻm vực.
 
@@ -146,11 +146,11 @@ Hắn cúi đầu nhìn phật bát trên tay. Trong bát là từng đóa sen l
 
 Dù vậy vẫn có bốn con cá lọt lưới đến địa giới tấm bia chữ Kiếm.
 
-Trữ Diêu đã chờ từ lâu. Trước đó bốn phía không có ai, nàng chơi nhảy ô hết lần này đến lần khác, nhưng vẫn chán, bèn ngồi xổm tìm một đống đá nhỏ cỡ tương đương, lật bàn tay bắt đá chơi.
+Ninh Diêu đã chờ từ lâu. Trước đó bốn phía không có ai, nàng chơi nhảy ô hết lần này đến lần khác, nhưng vẫn chán, bèn ngồi xổm tìm một đống đá nhỏ cỡ tương đương, lật bàn tay bắt đá chơi.
 
-Phát hiện tung tích dư nghiệt viễn cổ, nàng lập tức đứng dậy. Kẻ đầu tiên đến gần bia chữ Kiếm dường như có cảm ứng với ba kẻ còn lại, cũng không vội động thủ. Chờ bốn quái vật khổng lồ mỗi kẻ chiếm một phương, vây tấm bia vào giữa, chúng mới chậm rãi tiến về phía chân thân Trữ Diêu tạm thời mất đi tiên kiếm.
+Phát hiện tung tích dư nghiệt viễn cổ, nàng lập tức đứng dậy. Kẻ đầu tiên đến gần bia chữ Kiếm dường như có cảm ứng với ba kẻ còn lại, cũng không vội động thủ. Chờ bốn quái vật khổng lồ mỗi kẻ chiếm một phương, vây tấm bia vào giữa, chúng mới chậm rãi tiến về phía chân thân Ninh Diêu tạm thời mất đi tiên kiếm.
 
-Trữ Diêu mặc cho chúng vây tới, mũi chân khẽ điểm, đá từng viên đá nhỏ bay đi.
+Ninh Diêu mặc cho chúng vây tới, mũi chân khẽ điểm, đá từng viên đá nhỏ bay đi.
 
 Nàng tùy tiện liếc một dư nghiệt viễn cổ: đây là mấy ngàn Trần Bình An mới luyện quyền nhỉ?
 
@@ -160,7 +160,7 @@ Nàng giơ tay, một thanh tiên kiếm ra khỏi vỏ, rời hộp kiếm, rơ
 
 Trảm Tiên đi nhanh vô cùng. Cả bốn dư nghiệt đều như bị những sợi tơ kiếm khí giam tại chỗ, chỉ cần hơi giãy dụa sẽ bị kéo rách vô số vết thương lớn.
 
-Âm thần Trữ Diêu cầm Kiếm Tiên rời đi. Dùng đại thần thông súc địa sơn hà giống đại tu sĩ Phi Thăng cảnh, thân hình nhỏ bé của nàng bỗng xuất hiện trước dư nghiệt cao ngàn trượng, hai tay cầm kiếm chém xéo một đạo kiếm quang.
+Âm thần Ninh Diêu cầm Kiếm Tiên rời đi. Dùng đại thần thông súc địa sơn hà giống đại tu sĩ Phi Thăng cảnh, thân hình nhỏ bé của nàng bỗng xuất hiện trước dư nghiệt cao ngàn trượng, hai tay cầm kiếm chém xéo một đạo kiếm quang.
 
 Cùng lúc đó, kiếm khí nhỏ bé trên mặt đất bốc lên mờ mịt như mây, bao phủ ngàn dặm. Trên trời cao, mây tụ thành biển, trùng trùng điệp điệp chậm rãi hạ xuống.
 
@@ -168,37 +168,37 @@ Không phải tiểu thiên địa, mà là kiếm ý[?].
 
 Một dư nghiệt toàn thân kim quang quanh quẩn, hai tay đập loạn. Thân thể khổng lồ của nó như rơi vào biển mây kiếm khí, dùng hai tay và kim quang điên cuồng chống lại những đạo kiếm quang đã ngưng thành thực chất.
 
-Một kẻ khác bị kiếm quang của âm thần Trữ Diêu chém xéo thành hai nửa. Dung nham màu vàng giống máu tươi của tu sĩ quấn lấy nhau, tự bù đắp vết thương.
+Một kẻ khác bị kiếm quang của âm thần Ninh Diêu chém xéo thành hai nửa. Dung nham màu vàng giống máu tươi của tu sĩ quấn lấy nhau, tự bù đắp vết thương.
 
 Kiếm Tiên chém ra liên tiếp. So với lồng giam kiếm khí của Trảm Tiên ngay ngắn trật tự ở nơi khác, thanh trường kiếm phẩm cấp tiên binh này kéo ra hàng trăm hàng ngàn đạo kiếm quang, chẳng có kết cấu gì đáng nói, thuần túy dùng sát lực to lớn của kiếm tu đối địch.
 
-Trữ Diêu lại hiện ra pháp tướng cao ngàn trượng, khoác pháp bào màu vàng, ngự gió rời bia chữ Kiếm, cầm trường kiếm ngưng tụ từ kiếm khí. Một kiếm gọt đầu dư nghiệt viễn cổ, rồi một kiếm đóng vào giữa đầu. Thần linh mất đầu ngã ngửa, bị pháp tướng giẫm lên ngực. Nàng rung cổ tay, dùng trường kiếm xuyên qua đầu nó rồi đâm xuyên thân thể, nâng thi thể không đầu lên phía trước[?].
+Ninh Diêu lại hiện ra pháp tướng cao ngàn trượng, khoác pháp bào màu vàng, ngự gió rời bia chữ Kiếm, cầm trường kiếm ngưng tụ từ kiếm khí. Một kiếm gọt đầu dư nghiệt viễn cổ, rồi một kiếm đóng vào giữa đầu. Thần linh mất đầu ngã ngửa, bị pháp tướng giẫm lên ngực. Nàng rung cổ tay, dùng trường kiếm xuyên qua đầu nó rồi đâm xuyên thân thể, nâng thi thể không đầu lên phía trước[?].
 
 Một cánh tay dư nghiệt ngã xuống đất bị pháp tướng giẫm lên, cánh tay kia định đánh gãy mắt cá chân nàng. Pháp tướng xoay người túm lấy cổ tay nó, dùng sức kéo rồi thuận tay ném ra xa.
 
-Chân thân Trữ Diêu vẫn đứng tại chỗ. Đại địch thật sự trong trận này không phải bốn dư nghiệt viễn cổ khó giết kia, mà là thiên kiếp đại đạo đang chậm rãi hình thành.
+Chân thân Ninh Diêu vẫn đứng tại chỗ. Đại địch thật sự trong trận này không phải bốn dư nghiệt viễn cổ khó giết kia, mà là thiên kiếp đại đạo đang chậm rãi hình thành.
 
-Chúng muốn nhân lúc tiên kiếm Thiên Chân không ở thiên hạ này, dùng thiên kiếp vốn dành cho tiên nhân phá cảnh để trấn áp Trữ Diêu.
+Chúng muốn nhân lúc tiên kiếm Thiên Chân không ở thiên hạ này, dùng thiên kiếp vốn dành cho tiên nhân phá cảnh để trấn áp Ninh Diêu.
 
 Chân thân nàng như không có chuyện gì, chỉ đứng yên chờ thiên kiếp. Ngay từ đầu nàng đã tính đến tình huống xấu nhất: dù Thiên Chân có thể trở về chiến trường, rất có thể nó sẽ cố ý đi chậm, chờ đại đạo của nàng bị hao tổn, cảnh giới sa sút vì thiên kiếp, rồi tìm cơ hội đổi thân phận từ kiếm thị thành kiếm chủ.
 
-Trữ Diêu không cho rằng kiếm linh tiểu nha đầu kia làm được. Không hổ tên là Thiên Chân, ý nghĩ thật ngây thơ.
+Ninh Diêu không cho rằng kiếm linh tiểu nha đầu kia làm được. Không hổ tên là Thiên Chân, ý nghĩ thật ngây thơ.
 
-Bốn dư nghiệt viễn cổ nhìn như không thể đến gần chân thân nàng, nhưng nàng cũng khó giết sạch chúng. Chúng luôn có thể tro tàn cháy lại: trong phạm vi ngàn dặm xuất hiện vô số dòng sông, khe suối màu vàng lớn nhỏ, rồi chúng lập tức tái tạo kim thân, lần lượt bị Trảm Tiên, biển mây kiếm khí, pháp tướng và âm thần cầm Kiếm Tiên của Trữ Diêu đánh nát.
+Bốn dư nghiệt viễn cổ nhìn như không thể đến gần chân thân nàng, nhưng nàng cũng khó giết sạch chúng. Chúng luôn có thể tro tàn cháy lại: trong phạm vi ngàn dặm xuất hiện vô số dòng sông, khe suối màu vàng lớn nhỏ, rồi chúng lập tức tái tạo kim thân, lần lượt bị Trảm Tiên, biển mây kiếm khí, pháp tướng và âm thần cầm Kiếm Tiên của Ninh Diêu đánh nát.
 
 Đó chính là chỗ khó của kiếm tu. Phi kiếm hay kiếm khí đều có sát lực đứng đầu thiên hạ, nhưng chỉ sợ kiếm đánh vào khoảng không.
 
 Nếu có vài môn thuật pháp thần thông thượng thừa hoặc thủ đoạn ngăn cách thiên địa, giam giữ hay luyện hóa tại chỗ máu vàng tượng trưng cho căn bản đại đạo kia, trận chiến đã sớm kết thúc.
 
-Máu vàng chảy như sông trên mặt đất. Phi kiếm và kiếm khí của Trữ Diêu sắc bén vô cùng, tùy ý cắt nát được nó, nhưng đây là căn bản kim thân thần linh, còn tinh túy hơn linh khí trời đất. Nàng không thể giống như lúc đối địch bình thường, dùng phi kiếm xuyên thủng hồn phách và thân thể đối thủ, để kiếm khí lưu lại trong tiểu thiên địa nhân thân, thuận thế nghiền nát từng khí phủ khiếu huyệt như động thiên phúc địa của tu sĩ.
+Máu vàng chảy như sông trên mặt đất. Phi kiếm và kiếm khí của Ninh Diêu sắc bén vô cùng, tùy ý cắt nát được nó, nhưng đây là căn bản kim thân thần linh, còn tinh túy hơn linh khí trời đất. Nàng không thể giống như lúc đối địch bình thường, dùng phi kiếm xuyên thủng hồn phách và thân thể đối thủ, để kiếm khí lưu lại trong tiểu thiên địa nhân thân, thuận thế nghiền nát từng khí phủ khiếu huyệt như động thiên phúc địa của tu sĩ.
 
-Nhưng nếu không có thiên kiếp đại đạo ngày càng hiển hiện kia, về lâu dài hai bên cứ tiếp tục tiêu hao như vậy, một bên tổn hại kim thân đại đạo, một bên hao tâm thần và linh khí, Trữ Diêu vẫn có phần thắng lớn hơn.
+Nhưng nếu không có thiên kiếp đại đạo ngày càng hiển hiện kia, về lâu dài hai bên cứ tiếp tục tiêu hao như vậy, một bên tổn hại kim thân đại đạo, một bên hao tâm thần và linh khí, Ninh Diêu vẫn có phần thắng lớn hơn.
 
 Máu vàng kia dường như phù hợp với đại đạo trời đất, phi kiếm cũng không thể khiến nó mất đi chút nào. Nhưng mỗi lần dư nghiệt viễn cổ tụ máu tái tạo kim thân, bản thân chúng đều bị hao tổn.
 
-Bốn kẻ này khác hẳn mấy dư nghiệt Trữ Diêu từng giết trước đó. Những kẻ trước không khó đối phó đến vậy.
+Bốn kẻ này khác hẳn mấy dư nghiệt Ninh Diêu từng giết trước đó. Những kẻ trước không khó đối phó đến vậy.
 
-Trữ Diêu ngẩng đầu nhìn, trên trời tựa như có một vầng sáng vàng lơ lửng, giống đôi mắt của thần linh viễn cổ địa vị cao đang nhìn chằm chằm nàng.
+Ninh Diêu ngẩng đầu nhìn, trên trời tựa như có một vầng sáng vàng lơ lửng, giống đôi mắt của thần linh viễn cổ địa vị cao đang nhìn chằm chằm nàng.
 
 Trên mặt đất, bốn dư nghiệt bỗng tự tan ra như tuyết, hóa thành một biển máu vàng. Trong nháy mắt, một vị thần linh kim thân cao vạn trượng đứng sừng sững, sau lưng là một vòng tròn màu vàng giống bảo luân pháp tướng đời sau.
 
@@ -208,7 +208,7 @@ Thần linh nhìn xuống nhân gian.
 
 Kiếm tu hỏi kiếm thiên đình.
 
-Trữ Diêu ngẩng cao đầu, nhìn thẳng vị thần linh cuối cùng không còn che giấu thân phận.
+Ninh Diêu ngẩng cao đầu, nhìn thẳng vị thần linh cuối cùng không còn che giấu thân phận.
 
 Theo ghi chép bí mật của hành cung tránh nóng, trong mười hai thần linh viễn cổ, vị này dưới trướng kẻ mặc giáp một mắt, chấp chưởng thưởng phạt loài giao long và thủy duệ tiên linh trong thiên hạ. Một trong các chức trách của vị thần là cùng một thần linh địa vị cao của Lôi bộ phân biệt phụ trách Hóa Long trì và Trảm Long đài.
 
@@ -218,21 +218,21 @@ Khó trách khó giết như vậy.
 
 Cũng khó trách Bạch Dã trước kia chưa từng xuất kiếm chém giết nó, bởi nó đã được tính là một phần của thiên địa.
 
-Trước cảnh này, không hỏi một kiếm thì đã chẳng phải Trữ Diêu.
+Trước cảnh này, không hỏi một kiếm thì đã chẳng phải Ninh Diêu.
 
 Từ lâu nàng đã không vừa mắt tất cả những tồn tại có liên quan đến chân long, bất kể xa gần, là người hay không phải người, nói chuyện nhiều hay ít.
 
-Phi kiếm bản mạng Trảm Tiên lơ lửng bên vai, âm thần quy khiếu, Trữ Diêu mặc Kim Lễ, cầm Kiếm Tiên trong tay.
+Phi kiếm bản mạng Trảm Tiên lơ lửng bên vai, âm thần quy khiếu, Ninh Diêu mặc Kim Lễ, cầm Kiếm Tiên trong tay.
 
 Nhưng đúng lúc ấy nàng nheo mắt, hơi bất ngờ.
 
 Trước tiên có một đạo kiếm quang phá màn trời, bay về phía dường như gần thành Phi Thăng. Sau đó một đạo kiếm quang trắng như tuyết, hoàn chỉnh hơn, cũng phá màn trời, xuyên thẳng qua gáy thần linh.
 
-Kiếm quang ngày càng rõ, lại là một tiểu cô nương mặc xiêm y trắng như tuyết. Chỉ vừa xuyên qua thần linh, trên áo nàng đã quấn vô số sợi tơ vàng nhỏ bé. Nàng choáng váng như hán tử say rượu, miệng kêu ú ớ[?], lảo đảo lắc lư, cuối cùng cả người cắm đầu xuống đất ngay bên chân Trữ Diêu.
+Kiếm quang ngày càng rõ, lại là một tiểu cô nương mặc xiêm y trắng như tuyết. Chỉ vừa xuyên qua thần linh, trên áo nàng đã quấn vô số sợi tơ vàng nhỏ bé. Nàng choáng váng như hán tử say rượu, miệng kêu ú ớ[?], lảo đảo lắc lư, cuối cùng cả người cắm đầu xuống đất ngay bên chân Ninh Diêu.
 
 Thần linh viễn cổ lại bị tổn hại đại đạo kia lặng lẽ tiêu tán, cứ thế rời đi.
 
-Trữ Diêu không đuổi theo, chuyện đó đợi đến Phi Thăng cảnh rồi tính.
+Ninh Diêu không đuổi theo, chuyện đó đợi đến Phi Thăng cảnh rồi tính.
 
 Nàng cúi người nắm lấy kiếm linh Thiên Chân mang dáng vẻ tiểu cô nương, kéo lên như nhổ củ cải, rồi hỏi:
 
@@ -244,7 +244,7 @@ Tiểu cô nương ngồi xếp bằng trên đất, khoanh hai tay trước ng�
 
 Trong thành Phi Thăng, một nho sĩ trẻ tuổi từ xa tới tìm được Trịnh chưởng quầy đang nói đến nước miếng tung tóe bên cửa hàng. Hắn cung kính chắp tay:
 
-- Triệu Diêu bái kiến Trịnh tiên sinh.
+- Triệu Dao bái kiến Trịnh tiên sinh.
 
 Hôm nay quán rượu làm ăn thịnh vượng, công lao thuộc về Ninh nha đầu tế kiếm đi xa và hai đạo kiếm quang sau đó đột ngột rơi xuống nhân gian, khiến cả thành Phi Thăng xôn xao, khắp nơi đều tìm rượu uống.
 
@@ -252,76 +252,76 @@ Trịnh Đại Phong cười đứng dậy:
 
 - Đáng chúc mừng.
 
-Triệu Diêu gật đầu, không phủ nhận cơ duyên to lớn kia. Hắn dung mạo trẻ tuổi, nhưng tuổi thật đã gần bốn mươi.
+Triệu Dao gật đầu, không phủ nhận cơ duyên to lớn kia. Hắn dung mạo trẻ tuổi, nhưng tuổi thật đã gần bốn mươi.
 
-Khi còn trông cửa ở động thiên Ly Châu, trong đám trẻ, Trịnh Đại Phong coi trọng Triệu Diêu nhất. Lúc Triệu Diêu ngồi xe rời động thiên, hắn còn trò chuyện với thiếu niên vài câu.
+Khi còn trông cửa ở động thiên Ly Châu, trong đám trẻ, Trịnh Đại Phong coi trọng Triệu Dao nhất. Lúc Triệu Dao ngồi xe rời động thiên, hắn còn trò chuyện với thiếu niên vài câu.
 
-Mỗi lần Trịnh Đại Phong đến học thục thỉnh giáo học vấn với Tề tiên sinh, hai người thường đánh cờ. Triệu Diêu đứng bên xem không nói, thỉnh thoảng rót rượu cho Trịnh tiên sinh.
+Mỗi lần Trịnh Đại Phong đến học thục thỉnh giáo học vấn với Tề tiên sinh, hai người thường đánh cờ. Triệu Dao đứng bên xem không nói, thỉnh thoảng rót rượu cho Trịnh tiên sinh.
 
-Trịnh Đại Phong khoác vai Triệu Diêu:
+Trịnh Đại Phong khoác vai Triệu Dao:
 
-- Triệu Diêu à, cô nương xinh đẹp ở đây thì nhiều, đáng tiếc ngươi đến muộn, còn lại cho ngươi không nhiều lắm. Trịnh thúc thúc đã chọn giúp ngươi mấy người, họ tên, nhà ở đâu, bao nhiêu tuổi, tính tình và cảnh giới ra sao đều có cả. Ta soạn thành một quyển sách nhỏ, bán cho bằng hữu phải lấy tiền, riêng tiểu tử ngươi thì thôi.
+- Triệu Dao à, cô nương xinh đẹp ở đây thì nhiều, đáng tiếc ngươi đến muộn, còn lại cho ngươi không nhiều lắm. Trịnh thúc thúc đã chọn giúp ngươi mấy người, họ tên, nhà ở đâu, bao nhiêu tuổi, tính tình và cảnh giới ra sao đều có cả. Ta soạn thành một quyển sách nhỏ, bán cho bằng hữu phải lấy tiền, riêng tiểu tử ngươi thì thôi.
 
 - Khách trong quán ta đều là người tốt, ngươi cứ ngồi đây nhiều hơn. Người đọc sách được yêu thích nhất, nhất là người trẻ tuổi tướng mạo đường đường. Trịnh thúc thúc ta chỉ thiệt ở tuổi tác, bằng không căn bản không đến lượt ngươi.
 
-Triệu Diêu cười khổ:
+Triệu Dao cười khổ:
 
 - Trịnh tiên sinh đừng trêu vãn bối nữa.
 
-Nhiều năm xa quê khiến Triệu Diêu trưởng thành rất nhiều. Năm đó hắn một mình vượt châu đến Trung Thổ Thần Châu, đầu tiên gặp tai họa rồi nhân họa đắc phúc. Trên hòn đảo lẻ loi giữa biển, hắn gặp người đắc ý nhất nhân gian lúc ấy, nhưng không biết thân phận đối phương. Sau đó hắn lên bờ du lịch, cuối cùng dừng chân tại một đạo cung ở Long Hổ sơn, tu tập đạo pháp, mài giũa đạo tâm, không vì cảnh giới mà chỉ để giải tâm kết.
+Nhiều năm xa quê khiến Triệu Dao trưởng thành rất nhiều. Năm đó hắn một mình vượt châu đến Trung Thổ Thần Châu, đầu tiên gặp tai họa rồi nhân họa đắc phúc. Trên hòn đảo lẻ loi giữa biển, hắn gặp người đắc ý nhất nhân gian lúc ấy, nhưng không biết thân phận đối phương. Sau đó hắn lên bờ du lịch, cuối cùng dừng chân tại một đạo cung ở Long Hổ sơn, tu tập đạo pháp, mài giũa đạo tâm, không vì cảnh giới mà chỉ để giải tâm kết.
 
-Nghe nói thiên hạ thứ năm xuất hiện, Triệu Diêu xuống núi, đi một vòng rồi đến thành Phi Thăng. Vì lựa chọn này, nếu muốn trở về quê cũ Bảo Bình Châu, hắn phải đợi hơn tám mươi năm nữa.
+Nghe nói thiên hạ thứ năm xuất hiện, Triệu Dao xuống núi, đi một vòng rồi đến thành Phi Thăng. Vì lựa chọn này, nếu muốn trở về quê cũ Bảo Bình Châu, hắn phải đợi hơn tám mươi năm nữa.
 
 Trịnh Đại Phong nghiêm trang nói:
 
 - Khai chi tán diệp, nối dõi hương hỏa là đại sự, sao có thể đem ra trêu ghẹo?
 
-Triệu Diêu cười không nói.
+Triệu Dao cười không nói.
 
-Trịnh tiên sinh chúc mừng là vì đạo kiếm quang trước đó. Bản thân Triệu Diêu cũng rất bất ngờ.
+Trịnh tiên sinh chúc mừng là vì đạo kiếm quang trước đó. Bản thân Triệu Dao cũng rất bất ngờ.
 
-Thái Bạch, một trong bốn thanh tiên kiếm, được chia thành bốn phần, tặng cho bốn người: Trần Bình An, Lưu Tài, Phỉ Nhiên và Triệu Diêu.
+Thái Bạch, một trong bốn thanh tiên kiếm, được chia thành bốn phần, tặng cho bốn người: Trần Bình An, Lưu Tài, Phỉ Nhiên và Triệu Dao.
 
 Mũi kiếm có sát lực lớn nhất, một đoạn thân kiếm chứa nhiều kiếm khí nhất, chuôi kiếm mang kiếm ý nặng nhất và nửa thân kiếm còn lại mang kiếm thuật của Bạch Dã: bốn người trẻ tuổi mỗi người nhận một phần.
 
-Trịnh đại chưởng quầy dùng mông đẩy hai tửu quỷ quen biết ra, kéo Triệu Diêu ngồi xuống một bàn, gọi hai chén rượu ngon nhất, đương nhiên cũng đắt nhất trong cửa hàng.
+Trịnh đại chưởng quầy dùng mông đẩy hai tửu quỷ quen biết ra, kéo Triệu Dao ngồi xuống một bàn, gọi hai chén rượu ngon nhất, đương nhiên cũng đắt nhất trong cửa hàng.
 
 Hắn nhẹ giọng hỏi:
 
 - Sao lại đến đây? Tiểu tử ngươi thật sự chịu xa quê hơn trăm năm sao?
 
-Triệu Diêu cười:
+Triệu Dao cười:
 
 - Chỉ là tò mò thiên hạ mới này, không có lý do gì đặc biệt. Bây giờ thật ra có hơi hối hận.
 
 Trịnh Đại Phong nhẹ nhàng thở dài. Thôi bỏ đi, chuyện giấu trong lòng người ta, người ngoài đừng cố moi ra[?].
 
-Uống xong một chén rượu, Triệu Diêu đột nhiên quay đầu nhìn nơi xa, đứng dậy tính tiền cáo từ. Trịnh Đại Phong cũng không giữ lại.
+Uống xong một chén rượu, Triệu Dao đột nhiên quay đầu nhìn nơi xa, đứng dậy tính tiền cáo từ. Trịnh Đại Phong cũng không giữ lại.
 
-Triệu Diêu dường như tùy tiện dạo bước đến một con đường lớn.
+Triệu Dao dường như tùy tiện dạo bước đến một con đường lớn.
 
-Trữ Diêu ngự kiếm cực nhanh, còn dùng thủ thuật che mắt, bởi phía sau trường kiếm dưới chân có một tiểu cô nương đang lơ lửng giữa không trung.
+Ninh Diêu ngự kiếm cực nhanh, còn dùng thủ thuật che mắt, bởi phía sau trường kiếm dưới chân có một tiểu cô nương đang lơ lửng giữa không trung.
 
-Đáp xuống trước cửa Trữ phủ, nàng thu kiếm vào hộp, tiểu cô nương dứt khoát đặt mông ngồi xuống đất. Trữ Diêu đi lên bậc thang, chẳng để ý phía sau, tiểu cô nương đành tự đứng dậy đi theo.
+Đáp xuống trước cửa Trữ phủ, nàng thu kiếm vào hộp, tiểu cô nương dứt khoát đặt mông ngồi xuống đất. Ninh Diêu đi lên bậc thang, chẳng để ý phía sau, tiểu cô nương đành tự đứng dậy đi theo.
 
-Triệu Diêu vốn tưởng nàng sẽ nhìn mình một cái để hắn chào hỏi, nào ngờ nàng như hoàn toàn không phát giác, hắn đành lên tiếng:
+Triệu Dao vốn tưởng nàng sẽ nhìn mình một cái để hắn chào hỏi, nào ngờ nàng như hoàn toàn không phát giác, hắn đành lên tiếng:
 
 - Ninh cô nương.
 
-Trữ Diêu dừng bước, quay đầu hỏi:
+Ninh Diêu dừng bước, quay đầu hỏi:
 
 - Ngươi là?
 
 Hắn cười nói:
 
-- Triệu Diêu ở động thiên Ly Châu.
+- Triệu Dao ở động thiên Ly Châu.
 
 - Sau đó?
 
-Trước đó Trữ Diêu thật sự không nhận ra hắn là ai, chỉ coi là tu sĩ Phù Diêu châu từ xa tới. Nhưng nhờ quan hệ với bốn thanh tiên kiếm, nàng đoán người này dường như đã nhận một phần Thái Bạch kiếm, còn nhận thêm một phần truyền thừa kiếm đạo của Bạch Dã. Nhưng chuyện ấy thì sao? Có liên quan gì đến nàng?
+Trước đó Ninh Diêu thật sự không nhận ra hắn là ai, chỉ coi là tu sĩ Phù Diêu châu từ xa tới. Nhưng nhờ quan hệ với bốn thanh tiên kiếm, nàng đoán người này dường như đã nhận một phần Thái Bạch kiếm, còn nhận thêm một phần truyền thừa kiếm đạo của Bạch Dã. Nhưng chuyện ấy thì sao? Có liên quan gì đến nàng?
 
-Đến khi Triệu Diêu tự báo họ tên, nàng mới có chút ấn tượng. Năm đó nàng du lịch động thiên Ly Châu, dưới lầu đền thờ, người này đi theo bên cạnh Tề tiên sinh.
+Đến khi Triệu Dao tự báo họ tên, nàng mới có chút ấn tượng. Năm đó nàng du lịch động thiên Ly Châu, dưới lầu đền thờ, người này đi theo bên cạnh Tề tiên sinh.
 
-Triệu Diêu bị hỏi đến á khẩu. Hắn vừa định gượng nói vài câu khách sáo, đã thấy tiểu cô nương cổ quái không rõ thân phận kia nhếch miệng, liếc xéo hắn rồi đảo mắt xem thường. Cuối cùng nàng kéo tay áo Trữ Diêu, giọng non nớt nói:
+Triệu Dao bị hỏi đến á khẩu. Hắn vừa định gượng nói vài câu khách sáo, đã thấy tiểu cô nương cổ quái không rõ thân phận kia nhếch miệng, liếc xéo hắn rồi đảo mắt xem thường. Cuối cùng nàng kéo tay áo Ninh Diêu, giọng non nớt nói:
 
 - Mẹ, cha thật lợi hại, vừa lấy được một đoạn mũi tiên kiếm Thái Bạch. Mẹ thương lượng với cha một chút, sau này để làm đồ cưới cho con nhé? Con còn nhỏ, không nỡ lấy chồng rời xa cha mẹ, cứ theo tập tục quê cha, để dành trước đi.

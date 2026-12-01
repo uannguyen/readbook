@@ -96,7 +96,7 @@ Không vội đi hướng khách sạn, chỉ vài bước đường xa, đi s�
 
 "Ai vậy, chức quan lớn hay không? Tại sao không để ý đến Trì Hạng và Trì Trì Nhi Nhai?"
 
-"Hắn tên là Triệu Diêu, quan không tính lớn, mới là Hình bộ thị lang kinh thành các ngươi, giống như tòa nhà ngay tại ngõ ý trì hoãn của các ngươi."
+"Hắn tên là Triệu Dao, quan không tính lớn, mới là Hình bộ thị lang kinh thành các ngươi, giống như tòa nhà ngay tại ngõ ý trì hoãn của các ngươi."
 
 "Sợ cái này sao? Đều nói Mã Phân Triệu thị không biết xấu hổ nhất, là lời mắng chửi người quan trường Đại Ly sao, hiển nhiên không phải, khen người mới đúng, nhưng ta nhìn ngươi, treo."
 
@@ -130,7 +130,7 @@ Trăm năm ngắn ngủi, đã vì vương triều Đại Ly chế tạo ra mộ
 
 Triệu Đoan Minh ở góc thò đầu ra ngó, vị Triệu thị lang này trước kia chỉ nhìn xa vài lần, hóa ra lớn lên thật không kiên nhẫn. Nói một câu lương tâm, luận bản lĩnh đánh nhau, đoán chừng một trăm Triệu thị lang cũng đánh không lại một Trần Kiếm Tiên. Nhưng nếu nói về tướng mạo, hai Trần đại ca cũng chưa chắc có thể thắng đối phương.
 
-Triệu Diêu trước tiên chào hỏi một vị quan viên công bộ Đại Ly quen biết, sau đó ngồi xổm bên cạnh giếng nước, nhìn vài lần, lúc này mới đi hướng ngõ nhỏ bên này, chắp tay hành lễ cùng Trần Bình An, mỉm cười nói: "Bái kiến Trần sơn chủ."
+Triệu Dao trước tiên chào hỏi một vị quan viên công bộ Đại Ly quen biết, sau đó ngồi xổm bên cạnh giếng nước, nhìn vài lần, lúc này mới đi hướng ngõ nhỏ bên này, chắp tay hành lễ cùng Trần Bình An, mỉm cười nói: "Bái kiến Trần sơn chủ."
 
 Trần Bình An cười lắc đầu nói: "Đều là đồng hương, khách khí cái gì, gọi sư thúc là được."
 
@@ -142,9 +142,9 @@ Trần Bình An rướn cổ lên, nhìn nhìn hai bên đường. Đi xa một 
 
 Triệu Tuân cười nói:"Yểu điệu thục nữ quân tử hảo cầu, lòng ái mộ của Triệu Tuân đối với Trữ cô nương, Thiên Thanh Nguyệt Bạch, không có gì là không dám thừa nhận, cũng không có gì không dám gặp người, Trần Sơn chủ cũng không cần cố ý như thế."
 
-Trần Bình An cười ha ha, dùng phương ngôn của Ly Châu động thiên, nói với Triệu Diêu những lời mà thiếu niên đánh chết cũng nghe không hiểu, nếu đổi thành hài âm của quan thoại Đại Ly, chính là... đều là ta si nghiêm sóng nghiêm viết tân thiết... Con mẹ nó cái này cùng cái gì đây, Triệu Đoan Minh nghe mà không hiểu ra sao.
+Trần Bình An cười ha ha, dùng phương ngôn của Ly Châu động thiên, nói với Triệu Dao những lời mà thiếu niên đánh chết cũng nghe không hiểu, nếu đổi thành hài âm của quan thoại Đại Ly, chính là... đều là ta si nghiêm sóng nghiêm viết tân thiết... Con mẹ nó cái này cùng cái gì đây, Triệu Đoan Minh nghe mà không hiểu ra sao.
 
-Trữ Diêu buồn cười, nàng biết Trần Bình An đang nói cái gì, bởi vì năm đó từng nghe tiếng địa phương trấn nhỏ, về sau nàng đều sẽ dùng hài âm nhất nhất ghi lại, ví dụ như những lời này, chính là Trần Bình An đang giáo huấn Triệu Diêu, đêm đã khuya, vẫn là ham chơi chơi đùa, cẩn thận một chút.
+Trữ Diêu buồn cười, nàng biết Trần Bình An đang nói cái gì, bởi vì năm đó từng nghe tiếng địa phương trấn nhỏ, về sau nàng đều sẽ dùng hài âm nhất nhất ghi lại, ví dụ như những lời này, chính là Trần Bình An đang giáo huấn Triệu Dao, đêm đã khuya, vẫn là ham chơi chơi đùa, cẩn thận một chút.
 
 Ở quê hương của hai người bọn họ, xem như một câu câu trưởng bối trong nhà mắng chửi bất hảo của vãn bối.
 
@@ -168,9 +168,9 @@ Một người hợp đạo ở Bảo Bình châu, Đồng Diệp châu, Phù Di
 
 Tam Châu Sơn Hà đại địa, cỏ cây sinh sôi, hoa nở càng tươi đẹp, cây khô gặp mùa xuân, thủy vận ngưng tụ, chân núi lấp đầy, ngày hè chói chang, chỗ khô hạn trời giáng cam lâm.
 
-Thiên địa dị tượng này, Trần Bình An hôm nay còn bị Hạo Nhiên Thiên Hạ vô hình "Áp thắng", đương nhiên sẽ cảm giác sớm hơn so với Triệu Diêu.
+Thiên địa dị tượng này, Trần Bình An hôm nay còn bị Hạo Nhiên Thiên Hạ vô hình "Áp thắng", đương nhiên sẽ cảm giác sớm hơn so với Triệu Dao.
 
-Triệu Diêu nhịn nửa ngày, nói: "Trần Bình An, ngươi rốt cuộc so đo cái gì với ta?"
+Triệu Dao nhịn nửa ngày, nói: "Trần Bình An, ngươi rốt cuộc so đo cái gì với ta?"
 
 Trần Bình An nói: "Xem ngươi khó chịu."
 
@@ -186,7 +186,7 @@ Câu này là lời thật lòng. Trần Bình An đến cùng vẫn là hy vọ
 
 Triệu Tuân xua xua tay, xoay người rời đi.
 
-Trần Bình An mở miệng nói: "Triệu Diêu, nói câu ngoài lề, ngươi cùng Lễ bộ quan hệ như thế nào, nếu quan hệ tạm được, ngươi có thể làm một chuyện tương đối tốn sức mà không lấy lòng hay không, ví dụ như để tu sĩ trên núi, lấy thuật pháp tiên gia, thu nạp các nơi của núi sông một châu, ghi lại cho tốt, bởi vì bộ sách có thể khắc lại, nhưng mà lời nói vừa rồi không có, thì thật sự không có. Mà chuyện này, có thể hơi liên quan đến chuyện văn vận một quốc gia, không tính là hoàn toàn bận rộn vô ích, ngươi có nghĩ hay không?"
+Trần Bình An mở miệng nói: "Triệu Dao, nói câu ngoài lề, ngươi cùng Lễ bộ quan hệ như thế nào, nếu quan hệ tạm được, ngươi có thể làm một chuyện tương đối tốn sức mà không lấy lòng hay không, ví dụ như để tu sĩ trên núi, lấy thuật pháp tiên gia, thu nạp các nơi của núi sông một châu, ghi lại cho tốt, bởi vì bộ sách có thể khắc lại, nhưng mà lời nói vừa rồi không có, thì thật sự không có. Mà chuyện này, có thể hơi liên quan đến chuyện văn vận một quốc gia, không tính là hoàn toàn bận rộn vô ích, ngươi có nghĩ hay không?"
 
 Triệu Tuân quay đầu mỉm cười nói:"Triều đình sớm đã bắt tay vào làm rồi, tổng biên soạn quan, chính là ta, tính kiêm sai, có thể lĩnh hai phần bổng lộc."
 
@@ -212,7 +212,7 @@ Thiếu niên im lặng.
 
 Sau đó Trần Bình An cười hỏi một câu: "Triệu Đoan Minh, ngươi cảm thấy tối nay gặp được ta, có tính là một chuyện ngoài ý muốn không lớn không nhỏ không?"
 
-Triệu Đoan Minh gật gật đầu. Vậy thì phải làm a, ẩn quan Kiếm Khí Trường Thành, Trần sơn chủ có thể khiến Tào Tửu Tửu tán gẫu thêm vài câu, đặc biệt là nam nhân của Trữ Diêu, một kẻ có thể khiến cho "Trữ tướng" Triệu Diêu của Đại Ly ăn quả đắng khắp nơi! Trước ngày hôm nay, nằm mơ cũng không cảm thấy mình có thể gặp mặt Trần Bình An, còn có thể tán gẫu thiên thời gian lâu như vậy, cùng nhau cắn đậu phộng uống rượu.
+Triệu Đoan Minh gật gật đầu. Vậy thì phải làm a, ẩn quan Kiếm Khí Trường Thành, Trần sơn chủ có thể khiến Tào Tửu Tửu tán gẫu thêm vài câu, đặc biệt là nam nhân của Trữ Diêu, một kẻ có thể khiến cho "Trữ tướng" Triệu Dao của Đại Ly ăn quả đắng khắp nơi! Trước ngày hôm nay, nằm mơ cũng không cảm thấy mình có thể gặp mặt Trần Bình An, còn có thể tán gẫu thiên thời gian lâu như vậy, cùng nhau cắn đậu phộng uống rượu.
 
 Trần Bình An lại hỏi: "Cái này không phải là một cái ngoài ý muốn sao?"
 
@@ -380,7 +380,7 @@ Trong hoàng cung.
 
 Tống Hòa đột nhiên nói: "Mẫu hậu, không bằng để con đi tìm Trần Bình An đi?"
 
-Phụ nhân cười lạnh nói: "Nói hươu nói vượn! Ngươi tìm hắn có thể tán gẫu cái gì? Hàn huyên khách sáo với hắn, nói ngươi làm ẩn quan kia, thật lâu không thể về quê, thật sự là vất vả? Vẫn là Trần Bình An ngươi hôm nay thành đứng đầu một tông, cứ tiếp tục cố gắng, ra sức nhiều hơn mấy phần cho triều đình Đại Ly? Hay là nói, bệ hạ muốn học theo Triệu Diêu kia, đường đường cửu ngũ chi tôn, lại phải hạ thấp ba phần khí, đi nhận tiểu sư thúc?!"
+Phụ nhân cười lạnh nói: "Nói hươu nói vượn! Ngươi tìm hắn có thể tán gẫu cái gì? Hàn huyên khách sáo với hắn, nói ngươi làm ẩn quan kia, thật lâu không thể về quê, thật sự là vất vả? Vẫn là Trần Bình An ngươi hôm nay thành đứng đầu một tông, cứ tiếp tục cố gắng, ra sức nhiều hơn mấy phần cho triều đình Đại Ly? Hay là nói, bệ hạ muốn học theo Triệu Dao kia, đường đường cửu ngũ chi tôn, lại phải hạ thấp ba phần khí, đi nhận tiểu sư thúc?!"
 
 Tống Hòa muốn nói lại thôi.
 

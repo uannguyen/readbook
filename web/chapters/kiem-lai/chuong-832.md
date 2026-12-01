@@ -164,7 +164,7 @@ Khương Thượng Chân ừ:
 
 Thôi Đông Sơn dùng ô gõ nhẹ vai, cười:
 
-- Cổ Thịnh, Bạch Lao, Trần Trọc Lưu, Cảnh Thanh đại gia nhà ta thật mạng lớn, nhận bao huynh đệ kết bái mà chưa bị chém. Vận ấy nói ra ai tin?
+- Giả Thịnh, Bạch Lao, Trần Trọc Lưu, Cảnh Thanh đại gia nhà ta thật mạng lớn, nhận bao huynh đệ kết bái mà chưa bị chém. Vận ấy nói ra ai tin?
 
 Từ bến Bạch Lộ tới ngọn núi gần nhất của Chính Dương sơn, Thanh Vụ phong, vẫn còn trăm dặm sơn thủy.
 
@@ -502,7 +502,7 @@ Ba thành lớn ở bến đò có phần giống trấn Thanh Lư do Phi Ma tô
 
 Ngoài ra, một Quy Khư giữa Kim Giáp châu và Phù Diêu châu cũng bị Văn miếu nắm giữ.
 
-Ở cửa lớn Man Hoang, Đại thiên sư Long Hổ sơn, Tề Đình Tế, Bùi Bôi, Hỏa Long chân nhân, Hoài Ấm, những cường giả Hạo Nhiên thay nhau đóng giữ hai, ba năm.
+Ở cửa lớn Man Hoang, Đại thiên sư Long Hổ sơn, Tề Đình Tể, Bùi Bôi, Hỏa Long chân nhân, Hoài Ấm, những cường giả Hạo Nhiên thay nhau đóng giữ hai, ba năm.
 
 Một bộ áo đỏ cùng người trẻ áo Nho ngự gió rời đầu tường, đứng trên di chỉ chiến trường phía nam, nhìn từng chữ lớn phía bắc.
 

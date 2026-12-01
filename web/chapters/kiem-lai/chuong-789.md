@@ -449,7 +449,7 @@ Một tiểu đạo đồng đeo kiếm bỗng xuất hiện trên Trích Tinh �
 
 Thiên hạ thứ năm, Phi Thăng thành.
 
-Trữ Diêu đưa tay đỡ mi tâm.
+Ninh Diêu đưa tay đỡ mi tâm.
 
 Bảo Bình châu.
 
@@ -479,9 +479,9 @@ Về sau sứ giả Huỳnh Hoặc của Hỏa Thần liên thủ với Thủy T
 
 Sau đó kiếm thuật rơi xuống nhân gian, chia thành bốn mạch, khi ẩn khi hiện mà lưu truyền. Ngoài nhất mạch Trần Thanh Đô ở Kiếm Khí Trường Thành, còn có nhất mạch Thiên Sư phủ Long Hổ sơn, nhất mạch kiếm tiên Đạo gia Đại Huyền Đô quan và một mạch ở Liên Hoa Phật Quốc.
 
-Thanh tiên kiếm Trần Thanh Đô mang đến Kiếm Khí Trường Thành đã bị tổn hại, không còn thích hợp dốc sức xuất kiếm, cho nên vạn năm qua vẫn chờ chủ nhân xuất hiện. Khổ sở chờ đợi vạn năm, cuối cùng kiếm được Trần Thanh Đô chuyển tặng Trữ Diêu, hay nói đúng hơn là kiếm linh chủ động chọn nàng. Đây cũng là căn nguyên khiến Trữ Diêu có thể một mình dẫn đầu trên đường kiếm đạo ở Kiếm Khí Trường Thành.
+Thanh tiên kiếm Trần Thanh Đô mang đến Kiếm Khí Trường Thành đã bị tổn hại, không còn thích hợp dốc sức xuất kiếm, cho nên vạn năm qua vẫn chờ chủ nhân xuất hiện. Khổ sở chờ đợi vạn năm, cuối cùng kiếm được Trần Thanh Đô chuyển tặng Ninh Diêu, hay nói đúng hơn là kiếm linh chủ động chọn nàng. Đây cũng là căn nguyên khiến Ninh Diêu có thể một mình dẫn đầu trên đường kiếm đạo ở Kiếm Khí Trường Thành.
 
-Bởi vậy khi Trữ Diêu du lịch Ly Châu động thiên, bất chấp cái giá phải trả mở thiên nhãn ở mi tâm, tế ra kiếm này, nàng mới có thể mở mắt nhìn xem mạch kiếm thuật năm xưa mình truyền cho Trần Thanh Đô nơi nhân gian, sau vạn năm sẽ do ai kế thừa.
+Bởi vậy khi Ninh Diêu du lịch Ly Châu động thiên, bất chấp cái giá phải trả mở thiên nhãn ở mi tâm, tế ra kiếm này, nàng mới có thể mở mắt nhìn xem mạch kiếm thuật năm xưa mình truyền cho Trần Thanh Đô nơi nhân gian, sau vạn năm sẽ do ai kế thừa.
 
 Năm ấy nghị sự bên bờ sông, lão tú tài lấy ra bức tranh dòng sông thời gian, nàng chính là người đứng một mình ở nơi xa nhất.
 
