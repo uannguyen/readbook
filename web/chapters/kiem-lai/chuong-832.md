@@ -1,10 +1,10 @@
 # Chương 832: Lấy lại bình tĩnh
 
-Mưa phùn mờ mịt, một chiếc đò tiên gia đi từ nam lên bắc chậm rãi dừng ở bến Bạch Lộ, trong địa giới Chính Dương sơn. Bước xuống là nam tử tuấn tú áo xanh, chân đi giày vải, tay cầm ô giấy dầu có cán làm từ cành quế. Bên cạnh hắn là thiếu niên áo đen, cũng cầm một chiếc ô nhỏ cán trúc bình thường, nhưng mặt ô do sen xanh tiên gia luyện thành. Chính là Chu thủ tịch và Thôi Đông Sơn đã thi triển thuật che mắt.
+Mưa phùn mờ mịt, một chiếc đò tiên gia đi từ nam lên bắc chậm rãi dừng ở bến Bạch Lộ, trong địa giới Chính Dương sơn. Bước xuống là nam tử tuấn tú thanh y, chân đi giày vải, tay cầm ô giấy dầu có cán làm từ cành quế. Bên cạnh hắn là thiếu niên hắc y, cũng cầm một chiếc ô nhỏ cán trúc bình thường, nhưng mặt ô do sen xanh tiên gia luyện thành. Chính là Chu thủ tịch và Thôi Đông Sơn đã thi triển thuật che mắt.
 
-Hai người đều đeo kiếm, đều là di vật từ những bí phủ ở Trung Thổ Thần Châu và Bắc Câu Lô Châu, chưa từng xuất hiện ở Bảo Bình châu. Hai thanh kiếm tiên viễn cổ lần lượt tên “Giáp Ngọ Sinh”, “Thiên Chổi”.[?]
+Hai người đều đeo kiếm, đều là di vật từ những bí phủ ở Trung Thổ Thần Châu và Bắc Câu Lô Châu, chưa từng xuất hiện ở Bảo Bình châu. Hai thanh kiếm tiên viễn cổ lần lượt tên “Giáp Ngọ Sinh”, “Thiên Trửu”.
 
-Phía sau là đám tu sĩ gia phả tới thăm Chính Dương sơn, trò chuyện vui vẻ. Một thanh niên đang kể với nữ tử trẻ dáng thướt tha bên cạnh rằng ân sư mình là chí giao mấy trăm năm với lão tổ kiếm tiên Đỉnh Vân phong. Vị lão tổ ấy từng kề vai chiến đấu cùng kiếm tiên Vũ Dư của Bắc Câu Lô Châu trên chiến trường Lão Long thành, liên thủ chém đại yêu.[?]
+Phía sau là đám tu sĩ gia phả tới thăm Chính Dương sơn, trò chuyện vui vẻ. Một thanh niên đang kể với nữ tử trẻ dáng thướt tha bên cạnh rằng ân sư mình là chí giao mấy trăm năm với lão tổ kiếm tiên Bạt Vân phong. Vị lão tổ ấy từng kề vai chiến đấu cùng Ly kiếm tiên của Bắc Câu Lô Châu trên chiến trường Lão Long thành, liên thủ chém đại yêu.
 
 Thôi Đông Sơn nghe vậy liền vui, dùng tiếng lòng cười hì hì:
 
@@ -70,11 +70,11 @@ Trong nước xuất hiện dị tượng, một luồng lửa như điện vọ
 
 Đó là linh khí thượng đẳng ánh báu lưu chuyển: một cây dùi nhỏ bằng đồng xanh, dài hơn thước, khắc chín con rồng.
 
-Chính là vật bản mệnh của đứa trẻ. Chưa kịp bò lên bờ, nó đã tế dùi nhỏ, đâm thẳng vào thiếu niên áo đen cầm ô sen xanh.
+Chính là vật bản mệnh của đứa trẻ. Chưa kịp bò lên bờ, nó đã tế dùi nhỏ, đâm thẳng vào thiếu niên hắc y cầm ô sen xanh.
 
 Mọi người chỉ thấy thiếu niên cười lớn một tiếng “Đến hay lắm”, bỗng khép ô, hai tay nắm cán như cầm kiếm, lại dùng đao pháp bổ xuống. Nhưng vừa va với dùi nhỏ, khí huyết hắn đã nhộn nhạo, thần hồn bất ổn, mặt lập tức đỏ bừng. Hắn quát giận, khí trầm đan điền, hai chân lún xuống bùn mềm ngấm mưa. Mũi dùi đồng xanh vẫn ghì trên thân ô, đẩy hắn trượt hơn trượng mới đứng vững.
 
-Đứa trẻ đứng bên bờ, hai ngón bắt quyết, trong lòng nhanh chóng niệm chân ngôn đạo quyết, giậm chân hô “Hấp thủy”, vận chuyển linh khí thiên địa trong khí phủ bản mệnh. Giữa ngón tay nó và cây dùi nhỏ như có một sợi ánh vàng nối dẫn. Chín con rồng tinh xảo khắc trên dùi tựa được điểm mắt, lần lượt cựa mình. Chỉ là nó còn quá nhỏ, luyện hóa chưa tinh, động tác không đủ nhanh. Chúng vừa há miệng hút mưa, thiếu niên áo đen đã xoay người, lại được nam tử áo xanh nắm vai kéo đi, mấy lần chuồn chuồn lướt nước liền trốn xa. Hai người không dám đi đường lớn ở bến, chọn bụi lau ven nước, đạp ngọn lau nhấp nhô, trông cũng đẹp mắt.
+Đứa trẻ đứng bên bờ, hai ngón bắt quyết, trong lòng nhanh chóng niệm chân ngôn đạo quyết, giậm chân hô “Hấp thủy”, vận chuyển linh khí thiên địa trong khí phủ bản mệnh. Giữa ngón tay nó và cây dùi nhỏ như có một sợi ánh vàng nối dẫn. Chín con rồng tinh xảo khắc trên dùi tựa được điểm mắt, lần lượt cựa mình. Chỉ là nó còn quá nhỏ, luyện hóa chưa tinh, động tác không đủ nhanh. Chúng vừa há miệng hút mưa, thiếu niên hắc y đã xoay người, lại được nam tử thanh y nắm vai kéo đi, mấy lần chuồn chuồn lướt nước liền trốn xa. Hai người không dám đi đường lớn ở bến, chọn bụi lau ven nước, đạp ngọn lau nhấp nhô, trông cũng đẹp mắt.
 
 Đứa trẻ không chịu tha hai tên khốn, ngón tay di chuyển, nhìn chằm chằm bóng lưng, thầm niệm:
 
@@ -124,11 +124,11 @@ Khương Thượng Chân hỏi:
 
 Dòng dõi dưỡng long thời viễn cổ từng có địa vị tôn quý, người đứng đầu là một trong sáu đại lễ quan Nho gia. Về sau nhánh phụ hỗn tạp. Đến khi thế gian không còn chân long, cái gọi là dưỡng long chỉ còn nuôi thủy duệ sơn trạch, loài cá rắn. Hạo kiếp chân long ba nghìn năm trước ở Hạo Nhiên thiên hạ như lửa cháy thành vạ lây cá dưới ao, kéo cả dòng này vào, cho nên đã không còn tông môn. Những giao long tạp huyết họ nuôi, hóa giao đã là chuyện lên trời, càng đừng nói chân long. Khí vận luyện khí sĩ cả mạch như nước không nguồn, tình cảnh khó xử, hương khói dần tàn, tựa thần linh sơn thủy mất hương hỏa.
 
-Thôi Đông Sơn bóp nát linh quang nhỏ nhoi, kẹp ô xanh dưới nách, dùng hai tay ôm những đốm sáng tản ra, nhẹ xoa rồi nhìn chúng lan trong lòng bàn tay như từng dãy núi.[?] Cảnh tượng ngay lục địa thần tiên Kim Đan, Nguyên Anh cũng chẳng nhìn rõ, vào mắt tiên nhân lại rành rọt. Khương Thượng Chân liếc là thấy, chỉ không hiểu nội tình. Kham dư bói toán là một trong số ít thuật pháp hắn chưa nhập môn, vì chưa từng muốn học thủ đoạn xu cát tị hung.
+Thôi Đông Sơn bóp nát linh quang nhỏ nhoi, kẹp ô xanh dưới nách, dùng hai tay ôm những đốm sáng tản ra, nhẹ xoa rồi nhìn chúng lan trong lòng bàn tay như từng dãy núi. Cảnh tượng ngay lục địa thần tiên Kim Đan, Nguyên Anh cũng chẳng nhìn rõ, vào mắt tiên nhân lại rành rọt. Khương Thượng Chân liếc là thấy, chỉ không hiểu nội tình. Kham dư bói toán là một trong số ít thuật pháp hắn chưa nhập môn, vì chưa từng muốn học thủ đoạn xu cát tị hung.
 
 Thôi Đông Sơn vỗ tay, xóa sạch mọi dấu vết trong lòng bàn tay, cười:
 
-- Gần Thất Lý Lang, trong một sông lớn có lão giao mở thủy phủ, từng được triều đình phong Bạch Long Vương. Tiểu quốc xa xôi ấy mất rồi, nó gần như không lộ mặt. Đương nhiên bối phận kém xa lão giao vạn năm ở nước Hoàng Đình. Nó nhờ văn vận thi từ của hơn nghìn văn nhân thi khách các đời, dựa vào thi từ của họ mà duy trì thêm chút hương hỏa. Tiên phủ Thất Lý Lang cùng cơ duyên đại đạo ấy, coi như sứ giả hương khói do lão giao ngầm nâng đỡ. Dùi nhỏ “Định Phong Ba” là một tín vật. Thật ra sông này thủy vận rất tốt, quản hơn mười nhánh sông, hơn ba mươi dòng nước. Năm xưa mở Đại Độc đổ biển, nếu không chiếu cố lão Khương gia các ngươi, vốn nên chọn sông này làm chặng cuối ra biển. Vậy Long Vương gia cũng thuận thế kiếm được tước hầu Đại Độc.[?]
+- Gần Thất Lý Lang, trong một sông lớn có lão giao mở thủy phủ, từng được triều đình phong Bạch Long Vương. Tiểu quốc xa xôi ấy mất rồi, nó gần như không lộ mặt. Đương nhiên bối phận kém xa lão giao vạn năm ở nước Hoàng Đình. Nó nhờ văn vận thi từ của hơn nghìn văn nhân thi khách các đời, dựa vào thi từ của họ mà duy trì thêm chút hương hỏa. Tiên phủ Thất Lý Lang cùng cơ duyên đại đạo ấy, coi như sứ giả hương khói do lão giao ngầm nâng đỡ. Dùi nhỏ “Định Phong Ba” là một tín vật. Thật ra sông này thủy vận rất tốt, quản hơn mười nhánh sông, hơn ba mươi dòng nước. Năm xưa mở Đại Độc đổ biển, nếu không chiếu cố lão Khương gia các ngươi, vốn nên chọn sông này làm chặng cuối ra biển. Vậy Long Vương gia cũng thuận thế kiếm được tước hầu Đại Độc.
 
 Khương Thượng Chân cười:
 
@@ -144,7 +144,7 @@ Hai người chậm rãi đi. Khương Thượng Chân hỏi:
 
 Thôi Đông Sơn gật đầu:
 
-- Vì tiên sinh thấy có người gửi hy vọng vào Vương Chu, nên cũng bằng lòng hy vọng thêm vài phần. Trước mắt, nàng quả thật chưa khiến người ta thất vọng. Vậy ta học tiên sinh, nhìn thêm nàng vài lần. Thật ra từ khi rời Ly Châu động thiên, Vương Chu quá thuận, đúng nghĩa xuôi gió xuôi nước. Nói chính xác, từ lúc rời giếng xích sắt, nàng chưa chịu khổ mấy. So với tiên sinh bôn ba nhọc nhằn, nàng đúng là nằm hưởng phúc. Trĩ Khuê, Trĩ Khuê, tên chẳng phải đặt không. Đục tường trộm ánh sáng, làm tên trộm nhỏ, trộm khí vận phúc duyên của tiên sinh, trộm long khí Tống Tập Tân, cuối cùng chiếm đại thế, thuận đà đi Độc hóa long. Chỉ sợ nàng cho rằng tất cả đều là mình đáng có. Chẳng hạn Văn miếu chọn bà béo ở hố nước kia nắm thủy vận lục địa,[?] nàng lại thấy bị chia mất nửa khí số mà oán. Lên Phi Thăng cảnh, tưởng thật sự trời đất chẳng ai quản, bắt đầu gây sóng gió.
+- Vì tiên sinh thấy có người gửi hy vọng vào Vương Chu, nên cũng bằng lòng hy vọng thêm vài phần. Trước mắt, nàng quả thật chưa khiến người ta thất vọng. Vậy ta học tiên sinh, nhìn thêm nàng vài lần. Thật ra từ khi rời Ly Châu động thiên, Vương Chu quá thuận, đúng nghĩa xuôi gió xuôi nước. Nói chính xác, từ lúc rời giếng xích sắt, nàng chưa chịu khổ mấy. So với tiên sinh bôn ba nhọc nhằn, nàng đúng là nằm hưởng phúc. Trĩ Khuê, Trĩ Khuê, tên chẳng phải đặt không. Đục tường trộm ánh sáng, làm tên trộm nhỏ, trộm khí vận phúc duyên của tiên sinh, trộm long khí Tống Tập Tân, cuối cùng chiếm đại thế, thuận đà đi Độc hóa long. Chỉ sợ nàng cho rằng tất cả đều là mình đáng có. Chẳng hạn Văn miếu chọn bà béo ở Lục Thủy Khanh nắm thủy vận lục địa, nàng lại thấy bị chia mất nửa khí số mà oán. Lên Phi Thăng cảnh, tưởng thật sự trời đất chẳng ai quản, bắt đầu gây sóng gió.
 
 Khương Thượng Chân hỏi điều then chốt:
 
@@ -174,7 +174,7 @@ Lấy tổ sơn Nhất Tuyến phong làm trung tâm, tám trăm dặm quanh đ�
 
 Quần phong ôm tổ sơn, nhờ đại trận hộ sơn, nơi nơi kiếm khí ngút trời. Thường thấy kiếm tu kết bạn ngự kiếm giữa các đỉnh, khí thế như cầu vồng, kiếm quang kéo dài rạch trời.
 
-Có vị cung phụng hộ sơn thuộc loài vượn Bàn Sơn, tên Viên Chân Trang,[?] gần hai mươi năm qua, Chính Dương sơn lại lần lượt dời ba ngọn núi đổ nát ở phía nam Đại Ly về, dành cho kiếm tiên tông môn khai phong sau này.
+Có vị cung phụng hộ sơn thuộc loài vượn Bàn Sơn, tên Viên Chân Trang, gần hai mươi năm qua, Chính Dương sơn lại lần lượt dời ba ngọn núi đổ nát ở phía nam Đại Ly về, dành cho kiếm tiên tông môn khai phong sau này.
 
 Với triều đình tiểu quốc phiên thuộc, thay vì hao sức sửa căn cơ núi và thủy vận, dựng lại miếu sơn quân, chẳng bằng chọn một ngọn núi nguyên vẹn khác, sắc phong sơn quân mới. Lại nhận được một khoản tiền thần tiên từ Chính Dương sơn, kết hương khói với tông môn kiếm tu như mây. Còn những ngọn núi bề ngoài đổ nát không chịu nổi, tưởng như gân gà giữ chẳng ích gì ấy, thật ra đã tàng phong tụ thủy trăm nghìn năm, nội tình dày.
 
@@ -202,7 +202,7 @@ Long Tuyền kiếm tông của Nguyễn Cung tuy thường bị tu sĩ coi là 
 
 Khương Thượng Chân cười:
 
-- Nguyên Bạch thân thế khá đáng thương, ra ngoài một chuyến, sơn hà đổi dời. Những năm này chẳng thư thả bằng vị Thiệu Pha Tiên ở núi Hôi Mông nhà ta.[?] Tư chất cũng khá, Vi Huỳnh đều thấy. Trước khi tới Thần Cáo phong,[?] Vi Huỳnh vốn định xin người với Chính Dương sơn, bồi dưỡng cho tốt. Tiếc làm người quá hiền, lại tổn thương phi kiếm bản mệnh. Dù tới Thư Giản hồ, e cũng bị Lưu Lão Thành với Lưu Chí Mậu gài chết.
+- Nguyên Bạch thân thế khá đáng thương, ra ngoài một chuyến, sơn hà đổi dời. Những năm này chẳng thư thả bằng vị Thiệu Pha Tiên ở núi Hôi Mông nhà ta. Tư chất cũng khá, Vi Huỳnh đều thấy. Trước khi tới Thần Cáo phong, Vi Huỳnh vốn định xin người với Chính Dương sơn, bồi dưỡng cho tốt. Tiếc làm người quá hiền, lại tổn thương phi kiếm bản mệnh. Dù tới Thư Giản hồ, e cũng bị Lưu Lão Thành với Lưu Chí Mậu gài chết.
 
 Thôi Đông Sơn nói:
 
@@ -272,7 +272,7 @@ Khương Thượng Chân liếc cầu vồng kiếm quang bay từ các đỉnh:
 
 Thôi Đông Sơn lồng hai tay trong tay áo:
 
-- Ta từng thấy ở di chỉ động thiên một cửa hàng thời gian vắng ngắt. Không chưởng quầy, tiểu nhị, vẫn làm cuộc mua bán ép buộc mạnh nhất thế gian.[?]
+- Ta từng thấy ở di chỉ động thiên một cửa hàng thời gian vắng ngắt. Không chưởng quầy, tiểu nhị, vẫn làm cuộc mua bán ép buộc mạnh nhất thế gian.
 
 Khương Thượng Chân tán thưởng:
 
@@ -288,7 +288,7 @@ Thôi Đông Sơn lắc đầu:
 
 Khương Thượng Chân xoa cằm:
 
-- Chỉ nói phong thủy nhân duyên, Văn Thánh nhất mạch các ngươi hơi lạ.
+- Chỉ nói phong thủy nhân duyên, một mạch của Văn Thánh các ngươi hơi lạ.
 
 Thôi Đông Sơn cười:
 
@@ -304,7 +304,7 @@ Thôi Đông Sơn gật đầu:
 
 Tổ sư đường Chính Dương sơn nghị sự. Tông chủ Trúc Hoàng.
 
-Lão tổ Ngọc Phác cảnh Hạ Viễn Thúy. Lão tổ Đào gia Đào Yên Ba. Tổ sư chưởng luật Yến Sờ,[?] cung phụng hộ sơn Viên Chân Trang.
+Lão tổ Ngọc Phác cảnh Hạ Viễn Thúy. Lão tổ Đào gia Đào Yên Ba. Tổ sư chưởng luật Yến Sờ, cung phụng hộ sơn Viên Chân Trang.
 
 Thêm mấy vị phong chủ kiếm tiên của các đỉnh còn lại, ghế đều rất gần phía trước.
 
@@ -362,7 +362,7 @@ Bởi gia tộc ấy là một trong những thế gia thánh nhân hợp nhất
 
 Văn miếu thật ra có mấy bộ gia phả cổ. Vân Lâm Khương thị dời đến Bảo Bình châu, đích thực là hậu duệ thánh nhân.
 
-Vạn năm trước, Lễ Thánh tự định lễ nghi. Tổ tiên Khương thị từng có mấy vị Đại Chúc, trong hệ lễ quan Xuân Quan cùng Đại Sử, Đại Tể đứng vào hàng sáu quan, nắm những lời chúc cổ xưa nhất.[?] Hơn nữa họ Khương vốn là một trong những họ lâu đời nhất Hạo Nhiên.
+Vạn năm trước, Lễ Thánh tự định lễ nghi. Tổ tiên Khương thị từng có mấy vị Đại Chúc, trong 《Đại Lễ Xuân Quan》 cùng Đại Sử, Đại Tể đứng vào hàng sáu quan, nắm giữ những lời chúc cổ xưa nhất. Hơn nữa họ Khương vốn là một trong những họ lâu đời nhất Hạo Nhiên.
 
 Một lão kiếm tiên Bạt Vân phong trầm giọng:
 
@@ -370,11 +370,11 @@ Một lão kiếm tiên Bạt Vân phong trầm giọng:
 
 Chưởng luật Yến Sờ cười khẩy:
 
-- Một Kim Đan viên mãn như ngươi, tưởng ở chiến trường Lão Long thành dính chút tiên khí của Trệ kiếm tiên là cũng thành thượng ngũ cảnh?[?]
+- Một Kim Đan viên mãn như ngươi, tưởng ở chiến trường Lão Long thành dính chút tiên khí của Ly kiếm tiên là cũng thành thượng ngũ cảnh?
 
 Lão kiếm tu quen không khí nghị sự nhà mình, vẫn nói tiếp:
 
-- Các ngươi không thích mạo hiểm, ta dẫn tu sĩ mạch Bạt Vân phong qua Kiếm Khí Trường Thành, tới bến đò ấy giết yêu là được.[?]
+- Các ngươi không thích mạo hiểm, ta dẫn tu sĩ mạch Bạt Vân phong qua Kiếm Khí Trường Thành, tới bến đò ấy giết yêu là được.
 
 Yến Sờ đập tay vịn, giận:
 
@@ -400,7 +400,7 @@ Trúc Hoàng chuyển mắt, hơi nghiêng người về trước, cười:
 
 Trước vị cung phụng hộ sơn này, dù là kiếm tu Nguyên Anh viên mãn, là tông chủ cả núi, hắn vẫn kính cẩn đôi phần.
 
-Lão vượn áo trắng nhếch miệng, lười tựa lưng ghế:
+Lão vượn bạch y nhếch miệng, lười tựa lưng ghế:
 
 - Rèn sắt phải tự cứng. Đợi tông chủ lên thượng ngũ cảnh, phiền toái tự giải. Khi ấy ta mừng tông chủ xong, đi cửa Đại Độc ra biển một chuyến là được.
 
@@ -434,11 +434,11 @@ Hắn chợt hỏi:
 
 Hứa thị Thanh Phong thành mua một long diêu từ Mã gia ngõ Hạnh Hoa. Ngoài ra, trong huyện Hòe Hoàng, phố Phúc Lộc, ngõ Đào Diệp, Chính Dương sơn đều có chút hương khói ngầm.
 
-Nhưng nhiều năm vẫn chẳng có điệp báo hữu ích. Phi Vân sơn của Bắc Nhạc sơn quân Ngụy Bách, nha thự đốc tạo được chuyên tấu, rồi Long Tuyền kiếm tông của Nguyễn Cung đều là những điều kiêng kỵ trong quan trường sơn thủy, họ không dám vươn tay quá dài. Có điều vẫn có niềm vui bất ngờ: thủy thần nương nương sông Trùng Đạm, Diệp Thanh Trúc, hơn mười năm lần lượt gửi mấy mật báo. Nhờ vậy họ biết núi Lạc Phách có mấy võ phu thuần túy cảnh giới không thấp, đại khái rõ quan hệ hương khói với Phi Vân sơn, như bến Ngưu Giác chia phần ra sao. Còn Lưu Tiện Dương ở lò rèn ven sông Long Tu, thân phận kiếm tu Kim Đan giấu rất sâu.
+Nhưng nhiều năm vẫn chẳng có điệp báo hữu ích. Phi Vân sơn của Bắc Nhạc sơn quân Ngụy Bách, nha thự đốc tạo được chuyên tấu, rồi Long Tuyền kiếm tông của Nguyễn Cung đều là những điều kiêng kỵ trong quan trường sơn thủy, họ không dám vươn tay quá dài. Có điều vẫn có niềm vui bất ngờ: thủy thần nương nương sông Xung Đạm, Diệp Thanh Trúc, hơn mười năm lần lượt gửi mấy mật báo. Nhờ vậy họ biết núi Lạc Phách có mấy võ phu thuần túy cảnh giới không thấp, đại khái rõ quan hệ hương khói với Phi Vân sơn, như bến Ngưu Giác chia phần ra sao. Còn Lưu Tiện Dương ở lò rèn ven sông Long Tu, thân phận kiếm tu Kim Đan giấu rất sâu.
 
 Nghị sự hôm nay trọn hai canh giờ. Chỉ tranh mấy phôi kiếm tiên, các đỉnh suýt hỏi kiếm nhau.
 
-Khó khăn thu xếp xong, ngay Trúc Hoàng cũng hơi mệt. Nghị sự tan, kiếm quang lần lượt về quần phong. Hắn giữ riêng lão vượn áo trắng, cùng ra ngoài tổ sư đường ngắm sơn hà một tông.
+Khó khăn thu xếp xong, ngay Trúc Hoàng cũng hơi mệt. Nghị sự tan, kiếm quang lần lượt về quần phong. Hắn giữ riêng lão vượn bạch y, cùng ra ngoài tổ sư đường ngắm sơn hà một tông.
 
 Trúc Hoàng cười:
 
@@ -446,7 +446,7 @@ Trúc Hoàng cười:
 
 Vì cung phụng hộ sơn bên cạnh cũng như tông chủ hắn, chẳng bao lâu đều lên thượng ngũ cảnh.
 
-Viên Chân Trang bình thản gật đầu, chắp tay sau lưng nheo mắt nhìn xa. Lão vượn áo trắng cao lớn bỗng có vẻ hào hùng nghìn xưa.
+Viên Chân Trang bình thản gật đầu, chắp tay sau lưng nheo mắt nhìn xa. Lão vượn bạch y cao lớn bỗng có vẻ hào hùng nghìn xưa.
 
 Trúc Hoàng trêu:
 
@@ -482,7 +482,7 @@ Không riêng nơi này, ngay Đảo Huyền sơn, Giao Long Câu, Vũ Long tôn
 
 Trường Thành chia hai. Phía hướng về sơn hà rộng lớn Man Hoang thiên hạ, hai đoạn tường khắc nhiều chữ lớn.
 
-Tiếc Đổng Tam Canh chém Hà Hoa am chủ, A Lương và Diêu Trùng Đạo liên thủ chém yêu,[?] đều không kịp khắc chữ trên đầu thành. Đại chiến thảm liệt, chẳng còn thời gian.
+Tiếc Đổng Tam Canh chém Hà Hoa am chủ, A Lương và Diêu Trùng Đạo liên thủ chém yêu, đều không kịp khắc chữ trên đầu thành. Đại chiến thảm liệt, chẳng còn thời gian.
 
 Nhưng phía đầu tường bên kia, trên nửa Kiếm Khí Trường Thành cũng khắc không ít chữ lớn, thủ bút thị uy của Giáp Tử trướng. Không rõ vì sao Văn miếu Trung Thổ đến nay vẫn chưa xóa.
 
@@ -504,7 +504,7 @@ Ngoài ra, một Quy Khư giữa Kim Giáp châu và Phù Diêu châu cũng bị
 
 Ở cửa lớn Man Hoang, Đại thiên sư Long Hổ sơn, Tề Đình Tể, Bùi Bôi, Hỏa Long chân nhân, Hoài Ấm, những cường giả Hạo Nhiên thay nhau đóng giữ hai, ba năm.
 
-Một bộ áo đỏ cùng người trẻ áo Nho ngự gió rời đầu tường, đứng trên di chỉ chiến trường phía nam, nhìn từng chữ lớn phía bắc.
+Một bộ áo đỏ cùng người trẻ áo Nho ngự phong rời đầu tường, đứng trên di chỉ chiến trường phía nam, nhìn từng chữ lớn phía bắc.
 
 Đạo pháp, Hạo Nhiên, Tây Thiên.
 
@@ -538,21 +538,21 @@ Lý Bảo Bình và Lý Hòe định đi.
 
 Lão áo vàng thần sắc như thường, trong lòng lại sốt ruột, chẳng giữ phong phạm cao nhân nữa, chủ động hỏi:
 
-- Vị cô nương này họ Lý? Người từng ở Lễ Ký học cung biện luận về đạo thể, đạo học, đạo thống với Nguyên Ương xuất thân Á Thánh nhất mạch?[?]
+- Vị cô nương này họ Lý? Người từng ở Lễ Ký học cung biện luận về đạo thể, đạo học, đạo thống với Nguyên Bàng xuất thân một mạch của Á Thánh?
 
 Lý Bảo Bình nghiêng người, gật đầu:
 
 - Là ta.
 
-Theo lời đồn, trận ấy nàng thua Nguyên Ương.
+Theo lời đồn, trận ấy nàng thua Nguyên Bàng.
 
 Lý Hòe lúc đó có mặt, dù sao cũng nghe không hiểu. Nhưng nhìn người còn trẻ đã soạn ba bộ nghĩa giải ấy, luận đạo nho nhã, thong dong, hắn thấy khá ngứa mắt. Ngược lại, Lý Bảo Bình thường nhíu mày, trầm tư rất lâu, nhiều lần muốn nói rồi thôi, như tự phủ định mình.
 
-Nguyên Ương là một trong mười người trẻ của mấy tòa thiên hạ. Nghe quê ở Thanh Minh thiên hạ, lại thành đích truyền Á Thánh.
+Nguyên Bàng là một trong mười người trẻ của mấy tòa thiên hạ. Nghe quê ở Thanh Minh thiên hạ, lại thành đích truyền Á Thánh.
 
 Lão tiếc nuối:
 
-- Nguyên Ương xuất thân pháp mạch chính thống Nho gia, lại là Á Thánh đích truyền, dám nói Đạo Tổ với Chí Thánh tiên sư “đầu cuối” làm thầy,[?] nói bừa, chẳng ra thể thống.
+- Nguyên Bàng xuất thân pháp mạch chính thống Nho gia, lại là Á Thánh đích truyền, dám nói Đạo Tổ với Chí Thánh tiên sư “làm đầu cuối của nhau”, nói bừa, chẳng ra thể thống.
 
 Lý Bảo Bình cười:
 
@@ -566,21 +566,21 @@ Lão lúng túng. Thật ra chẳng hứng thú với đám người đọc sác
 
 Dù lòng nóng như lửa, mặt vẫn tự nhiên, lão tự báo:
 
-- Lão phu đạo hiệu Long Sơn Công, dã tu sơn trạch Nam Bà Sa châu, đọc chút sách thánh hiền, thật lòng ngưỡng mộ học thức Văn Thánh nhất mạch...
+- Lão phu đạo hiệu Long Sơn Công, dã tu sơn trạch Nam Bà Sa châu, đọc chút sách thánh hiền, thật lòng ngưỡng mộ học thức một mạch của Văn Thánh...
 
 Lý Bảo Bình lập tức cười hỏi:
 
-- Xin hỏi lão tiên sinh, thế nào là “hóa tính thành ngụy”, phân nhóm làm rõ ra sao?[?]
+- Xin hỏi lão tiên sinh, thế nào là “hóa tính khởi ngụy”, thế nào là “minh phân sử quần”?
 
 Long Sơn Công lại hoảng, thấy cô bé khó chơi, đành “nói thật”:
 
-- Không dám giấu, học thuyết thánh nhân các mạch Văn miếu, lão phu quả chỉ biết nửa vời. Nhưng riêng Văn Thánh nhất mạch, từ Văn Thánh lão tiên sinh hợp đạo ba châu đến các vị đích truyền cứu vãn tình thế, ta thật tâm ngưỡng mộ muôn phần, tuyệt không giả.
+- Không dám giấu, học thuyết thánh nhân các mạch Văn miếu, lão phu quả chỉ biết nửa vời. Nhưng riêng một mạch của Văn Thánh, từ Văn Thánh lão tiên sinh hợp đạo ba châu đến các vị đích truyền cứu vãn tình thế, ta thật tâm ngưỡng mộ muôn phần, tuyệt không giả.
 
-Văn Thánh nhất mạch, Tả Hữu, Trần Bình An, Thôi Sàm.
+Một mạch của Văn Thánh: Tả Hữu, Trần Bình An, Thôi Sàm.
 
 Tả Hữu xuất kiếm nơi này, Trần Bình An làm Ẩn Quan.
 
-Sơn hà đảo lộn, Thôi Sàm vượt châu tới đây, tán đạo hạnh cảnh mười bốn, ghép hai thiên địa, thành một “Kiếm Khí Trường Thành” thứ hai, cắt hẳn đường lui Man Hoang. Đại tổ Thác Nguyệt buộc phải chia tâm lực, mở ba Quy Khư trên biển. Bằng không thước đo và cân bằng thời gian của hai thiên địa trong trăm năm cũng đừng mong vá xong.[?] Lễ nhạc vô hình sụp đổ như thế ảnh hưởng phàm phu không lớn, lại hại tất cả tu sĩ hai thiên hạ. Tâm ma nhân kẽ hở quấy phá sẽ như cỏ dại mọc. Đạo tâm tu sĩ có kín không lọt, nhưng trời sập đất nứt, chút không rò lọt ấy sao địch nổi chỗ khuyết của trời đất. Sửa càng muộn, ảnh hưởng thiên thời càng lớn.
+Sơn hà đảo lộn, Thôi Sàm vượt châu tới đây, tán đạo hạnh cảnh mười bốn, ghép hai thiên địa, thành một “Kiếm Khí Trường Thành” thứ hai, cắt hẳn đường lui Man Hoang. Đại tổ Thác Nguyệt buộc phải chia tâm lực, mở ba Quy Khư trên biển. Bằng không khắc độ thời gian và độ lượng hành của hai thiên địa trong trăm năm cũng đừng mong vá xong. Lễ nhạc vô hình sụp đổ như thế ảnh hưởng phàm phu không lớn, lại hại tất cả tu sĩ hai thiên hạ. Tâm ma nhân kẽ hở quấy phá sẽ như cỏ dại mọc. Đạo tâm tu sĩ có kín không lọt, nhưng trời sập đất nứt, chút không rò lọt ấy sao địch nổi chỗ khuyết của trời đất. Sửa càng muộn, ảnh hưởng thiên thời càng lớn.
 
 Lý Hòe thấy chán.
 
@@ -592,7 +592,7 @@ Khóe mắt liếc Thập Vạn Đại Sơn. May lão mù chưa ra, còn cơ h�
 
 Tính lão mù chẳng tốt. Ra tay chưa từng biết nặng nhẹ. Mấu chốt lão chết tiệt ấy mở mắt mù, vạn năm chỉ biết ngang ngược, bắt nạt người nhà trung thành.
 
-Cùng là cảnh mười bốn đếm đầu ngón tay thiên hạ, sao không tới hỏi Trần Thanh Đô thêm mấy kiếm? Sao không đấu tay đôi với Đại tổ Thác Nguyệt? Lão già nhẹ xương chỉ biết khoe cảnh giới với mình. Cứ chờ đi, chó già cũng phải chờ chết, xem ai chịu được ai.[?]
+Cùng là cảnh mười bốn đếm đầu ngón tay thiên hạ, sao không tới hỏi Trần Thanh Đô thêm mấy kiếm? Sao không đấu tay đôi với Đại tổ Thác Nguyệt? Lão già nhẹ xương chỉ biết khoe cảnh giới với mình. Lão điểu đợi chó chết phải không, xem ai chịu được ai.
 
 Lý Bảo Bình dịch bước chắn trước Lý Hòe:
 
@@ -600,11 +600,11 @@ Lý Bảo Bình dịch bước chắn trước Lý Hòe:
 
 Lão vuốt râu cười, ra vẻ bình tĩnh, cắn răng:
 
-- Được, được. Tiểu cô nương tinh mắt. Lão phu quả có chút riêng tư, thấy hai vãn bối trẻ tuổi, căn cốt thanh kỳ, là kỳ tài tu đạo vạn người chọn một, nên muốn nhận làm đệ tử ký danh. Yên tâm, Lý cô nương không cần đổi môn đình. Đời lão phu tu hành, khổ vì mắt cao hơn đầu, chưa nhận đích truyền. Thật tiếc một thân đạo pháp thất truyền, nên muốn tặng các ngươi một phúc duyên.
+- Được, được. Tiểu cô nương tinh mắt. Lão phu quả có chút riêng tư, thấy hai vãn bối trẻ tuổi, căn cốt thanh kỳ, là kỳ tài tu đạo vạn người chọn một, nên muốn nhận làm đệ tử bất ký danh. Yên tâm, Lý cô nương không cần đổi môn đình. Đời lão phu tu hành, khổ vì mắt cao hơn đầu, chưa nhận đích truyền. Thật tiếc một thân đạo pháp thất truyền, nên muốn tặng các ngươi một phúc duyên.
 
 Lý Bảo Bình lắc đầu:
 
-- Ý tốt xin nhận. Bái sư học nghệ thì thôi. Dù chỉ ký danh, vẫn không hợp lễ.
+- Ý tốt xin nhận. Bái sư học nghệ thì thôi. Dù chỉ là đệ tử bất ký danh, vẫn không hợp lễ.
 
 Lão thầm oán, ai thèm ngươi, bé tí đã có khí tượng quân tử, lại là đàn bà.
 
@@ -786,7 +786,7 @@ Mao Tiểu Đông cười:
 
 - Một ngọn núi chứa được mấy kiếm tiên du lịch phương bắc, tuyệt chẳng phải nơi chướng khí. Một người kết bạn với A Lương, được tiên sinh ta kính xưng tiền bối, cần ta lo gì.
 
-Lão mù “liếc” đầu tường. Người đọc sách Văn Thánh nhất mạch con mẹ nó thật biết nói.
+Lão mù “liếc” đầu tường. Người đọc sách thuộc một mạch của Văn Thánh con mẹ nó thật biết nói.
 
 Thu mắt lại, đối diện Lý Hòe thuận mắt vô cùng, lão hiếm hoi hòa nhã:
 
@@ -810,7 +810,7 @@ Lão mù là ai, nó rõ nhất, tuyệt không đùa.
 
 Lý Hòe hỏi:
 
-- Trước chưa làm đích truyền, làm đệ tử ký danh được không?
+- Trước chưa làm đích truyền, làm đệ tử bất ký danh được không?
 
 Lão mù gật đầu:
 
@@ -820,7 +820,7 @@ Lý Hòe thở dài, nhìn lão mù chắp tay sau lưng, rồi nhìn Long Sơn 
 
 Hắn lén nói với Lý Bảo Bình:
 
-- Đợi học được bản lĩnh, ta giúp ngươi đánh sư phụ ký danh này. Dù sao chỉ ký danh, không tính lừa thầy diệt tổ.
+- Đợi học được bản lĩnh, ta giúp ngươi đánh sư phụ bất ký danh này. Dù sao cũng là bất ký danh, không tính lừa thầy diệt tổ.
 
 Nàng cười:
 

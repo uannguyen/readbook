@@ -6,7 +6,7 @@ Vào thành Điều Mục, Trần Bình An không vội dẫn Bùi Tiền và M�
 
 - Linh khí dồi dào hay mỏng manh cũng không khác ngoài biển, nhưng dòng thời gian dường như chảy chậm hơn thiên địa bên ngoài một chút. Chúng ta đừng nấn ná lâu, cố gắng rời nơi này trong một tháng.
 
-Bùi Tiền gật đầu, hiểu ý. Chiếc thuyền mang hình một tòa thành lớn dưới chân này phần nhiều là một mảnh bí cảnh sơn hà vỡ ra từ tiểu động thiên, được cao nhân luyện hóa. Cũng như thủy đàm Ly Thủy của Thanh Chung phu nhân, nó đã thành một tòa tiểu thiên địa.
+Bùi Tiền gật đầu, hiểu ý. Chiếc thuyền mang hình một tòa thành lớn dưới chân này phần nhiều là một mảnh bí cảnh sơn hà vỡ ra từ tiểu động thiên, được cao nhân luyện hóa. Cũng như Lục Thủy Khanh của Thanh Chung phu nhân, nó đã thành một tòa tiểu thiên địa.
 
 Trần Bình An tản khí cơ còn sót lại từ kiếm quyết, thử ném đá dò đường. Kiếm khí tràn ra hơn mười trượng đã bị hắn thu về ngay, không để tiếp tục lan rộng.
 
@@ -40,15 +40,15 @@ Trần Bình An lần đầu nghe cách gọi ấy, tò mò hỏi bằng tiếng
 
 Bùi Tiền sững ra, nhìn sư phụ. Nàng vốn tưởng sư phụ đang khảo học vấn mình. Đợi xác định hắn thật sự chưa biết, nàng mới giải thích những gì chép trong cổ thư.
 
-Mấu chốt nhất là hồn phách người sống bị giam riêng vào thủy lao của văn tự phản chiếu, hoặc sơn ngục núi non trùng điệp[?]. Có điều sách không nói cách phá giải.
+Mấu chốt nhất là hồn phách người sống bị giam riêng vào thủy lao của văn tự phản chiếu, hoặc 《Tù Sơn Phú》 núi non trùng điệp. Có điều sách không nói cách phá giải.
 
 Trần Bình An gật đầu. Vậy cũng hơi giống phi kiếm bản mạng của Phổ Du, chuyển đổi hư thực chỉ trong một ý niệm?
 
-Nhưng trên đời, ngoài Thôi Sàm và Thôi Đông Sơn, còn ai có thể hiển hóa nhiều tâm niệm như vậy? Làm sao chống đỡ được việc bao “cư dân” trong thành tự nói chuyện, tự suy nghĩ? Hay tất cả người bản xứ ở đây đều được tạo nên bằng một thủ đoạn vẽ hình hiển hóa nào đó[?]?
+Nhưng trên đời, ngoài Thôi Sàm và Thôi Đông Sơn, còn ai có thể hiển hóa nhiều tâm niệm như vậy? Làm sao chống đỡ được việc bao “cư dân” trong thành tự nói chuyện, tự suy nghĩ? Hay tất cả người bản xứ ở đây đều bị dùng thủ đoạn của Bạch Chỉ phúc địa?
 
 Tiếc Thôi Đông Sơn không ở bên. Học sinh ấy tới đây, có lẽ chỉ như cá gặp nước.
 
-Những lần đi xa trước kia, bất kể đồng hành với Lục Đài ở Đồng Diệp Châu, hay gặp hắc y thư sinh trong Quỷ Vực cốc, Trần Bình An đều mong vãn bối núi Lạc Phách sau này đừng giống mình, đọc sách ít, chịu thiệt nhiều.
+Những lần đi xa trước kia, bất kể đồng hành với Lục Đài ở Đồng Diệp Châu, hay gặp thư sinh hắc y trong Quỷ Vực cốc, Trần Bình An đều mong vãn bối núi Lạc Phách sau này đừng giống mình, đọc sách ít, chịu thiệt nhiều.
 
 Hắn hy vọng một ngày nào đó, khi xuống núi lịch luyện, nhờ tàng thư nhà mình mà họ nghe rộng biết nhiều, tìm cơ duyên có thể chiếm chút tiên cơ, cũng tránh bớt những biến cố không cần thiết.
 
@@ -56,7 +56,7 @@ Nay xem ra, người dẫn đầu làm được lại là khai sơn đại đệ
 
 Trên đường đời, dường như cứ thêm một chuyện “vốn tưởng” là lại thêm một lần “giờ mới biết”.
 
-Bùi Tiền ngồi xổm xuống, để Mễ Lạp chui khỏi sọt. Tiểu cô nương áo đen ra ngoài chuyến này giữ tôn chỉ giang hồ không lộ vàng bạc, nên không mang đòn gánh vàng nhỏ, chỉ đem một cây trúc trượng xanh.
+Bùi Tiền ngồi xổm xuống, để Mễ Lạp chui khỏi sọt. Tiểu cô nương hắc y ra ngoài chuyến này giữ tôn chỉ giang hồ không lộ vàng bạc, nên không mang đòn gánh vàng nhỏ, chỉ đem một cây trúc trượng xanh.
 
 Trần Bình An và Bùi Tiền bảo vệ nàng ở giữa, cùng bước vào con phố phồn hoa. Người qua lại nói đủ thứ, có người tán gẫu chuyện nhà. Hai người đi ngược chiều đang cãi câu “giáp quang hướng nhật kim lân khai”, ba người Trần Bình An nhường đường cho họ.
 
@@ -94,7 +94,7 @@ Hỏi han xong, không có xung đột, đội kỵ binh quay ngựa tiếp tụ
 
 Tới một hiệu sách, Trần Bình An thấy phần lớn sách bán đều là địa phương chí, bản khắc rất đẹp. Lật hơn mười quyển, toàn là sách cũ của những vương triều cổ trong Hạo Nhiên Thiên Hạ.
 
-Quyển “Y Châu phủ chí” trong tay chia thành cương vực, điển lễ, danh hoạn, trung liệt, văn uyển, võ công... rồi phân theo triều đại, ghi chép cực kỳ tỉ mỉ. Không ít quyển còn kèm các mục thế gia, phường biểu, thủy lợi, nghĩa học, phần mộ.
+Quyển 《Đàm Châu phủ chí》 trong tay chia thành cương vực, điển lễ, danh hoạn, trung liệt, văn uyển, võ công... rồi phân theo triều đại, ghi chép cực kỳ tỉ mỉ. Không ít quyển còn kèm các mục thế gia, phường biểu, thủy lợi, nghĩa học, phần mộ.
 
 Trần Bình An lấy ngón tay vuốt trang giấy, thở dài. Mua thì thôi, biết rõ ném bạc xuống nước. Bởi tất cả trang sách đều là vật hiển hóa từ đạo pháp thần dị nào đó, không có thực chất. Bằng không, chỉ cần giá công bằng, hắn thật không ngại quét sạch một phen, mang về bổ sung cho thư lâu núi Lạc Phách.
 
@@ -114,7 +114,7 @@ Trần Bình An xoa đầu nàng, cười đáp:
 
 Lão chưởng quầy lắc đầu, lẩm bẩm:
 
-- Nói một câu “từ chỗ đến mà tới” cũng được cơ mà[?].
+- Nói một câu “từ nơi đến mà tới” cũng được mà.
 
 Dường như thất vọng quá với đáp án của hắn, lão chẳng nói nữa.
 
@@ -138,7 +138,7 @@ Lão lập tức khom người lấy bút mực trong ngăn tủ, rút một t�
 
 Gấp sách lại, lão giao cho vị khách quen họ Thẩm. Văn sĩ thu vào tay áo, cười lớn rời đi. Tới ngưỡng cửa, hắn bỗng quay đầu, vuốt râu hỏi:
 
-- Tiểu tử, có biết tích thuật hội viên, cách thuật, hư năng nạp âm không[?]?
+- Tiểu tử, có biết Khích Tích thuật, Hội Viên, ngại chi cách thuật, hư năng nạp thanh không?
 
 Trần Bình An cười lắc đầu:
 
@@ -164,7 +164,7 @@ Ai ngờ văn sĩ đã quay lại, vẫn chưa từ bỏ ý định. Hắn lấy
 
 - Người trẻ tuổi, nay là năm thứ mấy theo lịch Đại Diễn? Biết thì ta tặng quyển này cho ngươi.
 
-Trần Bình An mỉm cười, lấy từ chỉ xích vật ra một đồng tiền tiểu thử đã giữ rất lâu. Hắn giơ tay phải, mở lòng bàn tay. Một mặt đồng tiền khắc câu “Thường tiện nhân gian trác ngọc lang”[?].
+Trần Bình An mỉm cười, lấy từ chỉ xích vật ra một đồng tiền tiểu thử đã giữ rất lâu. Hắn giơ tay phải, mở lòng bàn tay. Một mặt đồng tiền khắc câu “Thường tiễn nhân gian trác ngọc lang”.
 
 Sắc mặt Thẩm hiệu khám khẽ đổi. Tay trái Trần Bình An cầm đồng tiền, định lật lại. Văn sĩ vừa thoáng thấy chữ “Tô” mặt sau đã cuống lên, quay mặt, xua tay liên tục:
 
@@ -220,7 +220,7 @@ Lão đạo trở về ghế, bùi ngùi thở dài. Thật ra nhiều hàng xó
 
 Còn hai người bày sạp sát nhau này, dù thế nào, tốt xấu vẫn được ở lại.
 
-Một người từng cưỡi thanh ngưu vân du thiên hạ, mong cầu một bức Ngũ Nhạc Chân Hình đồ tổ tông. Một người từng cưỡi con lừa già gầy yếu, lảo đảo mà đi. Trên lưng lừa là kiếm khách đeo cung lớn; kiếm ba thước, cung sáu quân, đều có thể xuống nước chém giao[?].
+Một người từng cưỡi thanh ngưu vân du thiên hạ, mong cầu một bức Ngũ Nhạc Chân Hình đồ tổ tông. Một người từng cưỡi con lừa già gầy yếu, lảo đảo mà đi. Trên lưng lừa là kiếm khách đeo cung lớn; kiếm ba thước, cung sáu quân, đều có thể xuống nước chém giao.
 
 Trong tiệm binh khí, Trần Bình An cầm một thanh đao có vỏ, rút ra. Đao mảnh dài, sắc bén vô cùng, khắc hai chữ “Tiểu Mi”. Hắn búng ngón tay, thân đao rung mà không phát tiếng, chỉ có ánh đao gợn thành từng lớp như sóng nước.
 
@@ -230,7 +230,7 @@ Chủ tiệm là đại hán khôi ngô, lưng hùm vai gấu, cười nói:
 
 - Rõ ràng đeo kiếm, lại vào tiệm rút đao, kỳ cục.
 
-Một lão nhân áo xanh đang khổ sở cầu khẩn:
+Một lão nhân thanh y đang khổ sở cầu khẩn:
 
 - Bức thư thiếp của tổ tiên nhà ta, thật không thể để người ngoài thấy. Xin thương tình, bán cho ta đi.
 
@@ -242,7 +242,7 @@ Trên đường vang lên tiếng huyên náo. Trần Bình An tra đao vào v�
 
 Hán tử cười:
 
-- Muốn mua thì được, không đắt. Chỉ cần đổi bằng một bát canh ô mai Y Châu, nửa cân bạch khương Đồng Lăng, một ít ngó sen non Đường Sơn.
+- Muốn mua thì được, không đắt. Chỉ cần đổi bằng một bát canh ô mai Trừ Châu, nửa cân bạch khương Đồng Lăng, một ít ngó sen non Thang Sơn.
 
 Trần Bình An cười hỏi:
 
@@ -280,7 +280,7 @@ Trần Bình An lồng hai tay trong tay áo, đứng cạnh xem.
 
 Thiệu Bảo Quyển, thành chủ một nơi khác.
 
-Canh ô mai thành Bản Mạt, bạch khương Đồng Lăng, ngó sen non Đường Sơn.
+Canh ô mai thành Bản Mạt, bạch khương Đồng Lăng, ngó sen non Thang Sơn.
 
 Nghĩa là trên thuyền có ít nhất ba tòa thành.
 
@@ -288,7 +288,7 @@ Thư sinh mỉm cười nhìn hắn.
 
 Trần Bình An lập tức cười, gật đầu xin lỗi, xoay người sang chỗ khác.
 
-Thiệu Bảo Quyển duỗi một ngón tay, đặt lên bức thiếp không chữ mà “viết”. Chủ tiệm cười gật đầu, thu bức thiếp thơm ngát lại, lấy một bức khác. Đầu thiếp viết “Nhi tử phú tính lỗ độn”, cuối thiếp là “Khất bính khứ”[?].
+Thiệu Bảo Quyển duỗi một ngón tay, đặt lên bức thiếp không chữ mà “viết”. Chủ tiệm cười gật đầu, thu bức thiếp thơm ngát lại, lấy một bức khác. Đầu thiếp viết “Nhi tử phú tính lỗ độn”, cuối thiếp là “Khất bính khứ”.
 
 Hán tử giao bức thiếp cho thư sinh:
 
@@ -300,7 +300,7 @@ Lão nhân đầu tiên kinh hãi, sau đó mừng như điên, hai tay đón b�
 
 Thư sinh chỉ nói mình ngưỡng mộ tiên hiền nhà lão đã lâu, nên làm vậy.
 
-Lão nhân cúi đầu lau nước mắt, rồi lấy từ tay áo một túi nhỏ thêu hai chữ “Ba Quang”[?] màu xanh, cùng đoạn dây dài hơn một thước, đã mòn nhiều.
+Lão nhân cúi đầu lau nước mắt, rồi lấy từ tay áo một túi nhỏ thêu hai chữ “Nga Lục”, cùng đoạn dây dài hơn một thước, đã mòn nhiều.
 
 Lão nhẹ giọng cười:
 
@@ -330,7 +330,7 @@ Năm đầu tiên du lịch Bắc Câu Lô Châu, qua sông Diêu Duệ, Trần 
 
 Tại thành Bích Họa phía sau, thần nữ đeo kiếm am hiểu chém giết nhất đã nhanh chóng chủ động nhận một du khách ngoại châu làm chủ.
 
-Mãi về sau, qua cung phụng núi Lạc Phách, tu sĩ Nguyên Anh Phi Ma tông Đỗ Văn Tư, hắn mới được biết một phần bí lục tông môn. Lôi trì trên Tích Tiêu sơn trong Quỷ Vực cốc từng là một tòa tẩy kiếm trì của Đấu Xu viện vỡ ra, xuất xứ từ một phủ trong hai phủ ba ty của Lôi bộ viễn cổ[?].
+Mãi về sau, qua cung phụng núi Lạc Phách, tu sĩ Nguyên Anh Phi Ma tông Đỗ Văn Tư, hắn mới được biết một phần bí lục tông môn. Lôi trì trên Tích Tiêu sơn trong Quỷ Vực cốc từng là một tòa tẩy kiếm trì của Đấu Xu viện vỡ ra, xuất xứ từ Nhất phủ Lưỡng viện Tam ty của Lôi bộ viễn cổ.
 
 Về sau, vị tha hương nhân Lưu Hà Châu cùng thần nữ đeo cổ triện “Xế Điện”, hai chủ tớ tới thăm Mộc Y sơn, đã mang phần tiên duyên ấy đi. Thật ra trước hai người, Trần Bình An đã gặp lôi trì Tích Tiêu sơn, nhưng không mang đi được, chỉ đào chút “roi trúc vàng”.
 
@@ -338,7 +338,7 @@ Thiệu Bảo Quyển cáo từ, Trần Bình An gật đầu đáp lại.
 
 Rời tiệm, hắn thấy lão đạo ngoài kia lớn tiếng hỏi:
 
-- Hậu sinh, hàn mai quê cũ muôn ngàn, có cây nào đã nở hoa chưa?
+- Hậu sinh, hàn mai quê cũ muôn ngàn, có cây hoa đào nào chưa?
 
 Thiệu Bảo Quyển nhìn Trần Bình An vẫn im lặng, rồi xoay người cười:
 
@@ -378,7 +378,7 @@ Thấy Thiệu Bảo Quyển lại muốn nói, Trần Bình An nhíu mày, dùn
 
 Thiệu Bảo Quyển mỉm cười quay đầu, như chỉ đợi câu ấy, lập tức hỏi bằng tiếng lòng:
 
-- Thế nào là ý Tây Lai? Đạo sĩ gánh lậu sao[?]?
+- Thế nào là ý Tây Lai? Đạo sĩ gánh lậu chi sao?
 
 - Ồ?
 

@@ -1,6 +1,6 @@
 # Chương 821: Bạn cũ ngồi đầy bàn
 
-Tuổi trẻ làm sao giữ mãi, thiếu niên nào có thể mãi là thiếu niên. [?]
+Tuổi trẻ làm sao giữ mãi, thiếu niên nào có thể mãi là thiếu niên.
 
 Hán tử lôi thôi kia là Diêu Tiên Chi. Phụ nhân đeo đao là Diêu Lĩnh Chi.
 
@@ -68,13 +68,13 @@ Một lão nhân râu tóc trắng như tuyết nằm trên giường bệnh, h�
 
 Diêu Tiên Chi nhẹ tay nhẹ chân mang ghế đến bên giường cho Trần Bình An, còn mình ngồi ở phía xa.
 
-Trần Bình An lấy mấy lá phù vàng trong tay áo ra dán lên cửa và cửa sổ. Đó là những loại phù thượng phẩm được ghi trong *Đan Thư Chân Tích*. Một loại gọi là phù Quang Âm Độ Khẩu [?], có thể an định tâm thần hồn phách, giảm ảnh hưởng của dòng sông thời gian trôi qua. Bùa này rất hao tốn phù chỉ [?], khi vẽ cũng tiêu hao tâm thần tu sĩ nhiều hơn cả phù công phạt.
+Trần Bình An lấy mấy lá phù vàng trong tay áo ra dán lên cửa và cửa sổ. Đó là những loại phù thượng phẩm được ghi trong *Đan Thư Chân Tích*. Một loại gọi là Độ Khẩu phù, có thể an định tâm thần hồn phách, giảm ảnh hưởng của dòng sông thời gian trôi qua. Bùa này rất hao tốn phù chỉ, khi vẽ cũng tiêu hao tâm thần tu sĩ nhiều hơn cả phù công phạt.
 
 Ngoài ra, trên cửa còn dán một lá “Ngưu Mã tạm nghỉ phù” gần như đã thất truyền. Bùa không ngăn được trâu ngựa tới cửa, nhưng quỷ sai âm minh từ xa nhìn thấy thần phù sẽ tạm dừng bước, làm một loại lễ kính cổ xưa huyền diệu khó giải thích. Quy củ sơn thủy này ngay cả sách vở cất trong tông môn tiên gia bình thường cũng không ghi chép.
 
-Âm dương khác đường, ai đi đường nấy, giống như chim có đường chim, chuột có đường chuột. Tu sĩ nếu chưa mở thiên nhãn hoặc chưa bước vào thượng ngũ cảnh [?], gặp Thổ Địa công, Thành Hoàng gia cũng chẳng có gì lạ. Tu sĩ xuống núi như thần tiên hạ phàm hỏi thổ địa, thậm chí là quy củ bất thành văn của quan trường sơn thủy. Nhưng muốn gặp quan lại âm minh hoàn toàn khác với đám ngày đêm du thần kia lại cực kỳ khó khăn, chẳng khác nào phu tử phàm tục gặp được vật hiếm [?]. Luyện khí sĩ tình cờ gặp phải cũng không xem đó là chuyện tốt.
+Âm dương khác đường, ai đi đường nấy, giống như chim có đường chim, chuột có đường chuột. Tu sĩ nếu chưa mở thiên nhãn hoặc chưa bước vào thượng ngũ cảnh, gặp Thổ Địa công, Thành Hoàng gia cũng chẳng có gì lạ. Tu sĩ xuống núi như thần tiên hạ phàm hỏi thổ địa, thậm chí là quy củ bất thành văn của quan trường sơn thủy. Nhưng muốn gặp quan lại âm minh hoàn toàn khác với đám ngày đêm du thần kia lại cực kỳ khó khăn, chẳng khác nào phu tử phàm tục bắt gặp âm vật. Luyện khí sĩ tình cờ gặp phải cũng không xem đó là chuyện tốt.
 
-Theo ghi chép khó hiểu ở hành cung tránh nóng, người sống dù tu đạo hay không và những quan lại kia đi ở hai bờ của dòng sông thời gian [?], mỗi bên đều có thiên địa đại đạo, nước giếng không phạm nước sông. Trần Bình An đi nhiều nơi, ngoại trừ nhờ Chung Khôi mà mở mang kiến thức ở từ miếu Mai Hà, chưa từng gặp một vị quỷ sai Phong Đô nào khác. Lần gặp ấy cũng không hợp lễ chế; nhờ dòng sông thời gian ngưng trệ [?], hắn mới tận mắt thấy được diện mạo hiếm gặp của tư lại Phong Đô. Bằng không, dù hai bên gần trong gang tấc, vẫn sẽ lướt qua nhau.
+Theo ghi chép khó hiểu ở hành cung tránh nóng, người sống dù tu đạo hay không và những quan lại kia đi ở hai bờ của dòng sông thời gian, mỗi bên đều có thiên địa đại đạo, nước giếng không phạm nước sông. Trần Bình An đi nhiều nơi, ngoại trừ nhờ Chung Khôi mà mở mang kiến thức ở từ miếu Mai Hà, chưa từng gặp một vị quỷ sai Phong Đô nào khác. Lần gặp ấy cũng không hợp lễ chế; nhờ dòng sông thời gian ngưng trệ, hắn mới tận mắt thấy được diện mạo hiếm gặp của tư lại Phong Đô. Bằng không, dù hai bên gần trong gang tấc, vẫn sẽ lướt qua nhau.
 
 Nhiều năm du lịch, bùa vàng hắn cất giữ đều đã dùng hết để vẽ bùa hoặc tặng người khác. Mấy tờ phù chỉ quý hiếm này là hắn tạm mượn của Thôi Đông Sơn trên vân thuyền lúc trước.
 
@@ -92,7 +92,7 @@ Dán phù xong, Trần Bình An lặng lẽ đến bên bàn, đưa tay nhẹ ph
 
 Làm xong, hắn mới ngồi xuống bên giường bệnh.
 
-Ngoài Độ Khẩu phù và Ngưu Mã phù, những lá bùa còn lại tương đối bình thường, đều giúp Diêu lão tướng quân an tâm ngưng khí, làm chậm đôi chút sự mỏi mệt của tâm thần và suy tàn của thân thể. Chẳng hạn Cam Lộ giáp biên phù lấy từng tia khí vận thủy thổ lặng lẽ nuôi dưỡng khí phách lão nhân [?]. Đó là trị ngọn không trị gốc, nhưng cũng chỉ có thể làm vậy. Với tình trạng lão nhân hôm nay, dù tiên nhân như Thôi Đông Sơn thi triển bất cứ thuật pháp thần thông huyền diệu nào, cũng là làm lớn chuyện, được không bù mất.
+Ngoài Độ Khẩu phù và Ngưu Mã phù, những lá bùa còn lại tương đối bình thường, đều giúp Diêu lão tướng quân an tâm ngưng khí, làm chậm đôi chút sự mỏi mệt của tâm thần và suy tàn của thân thể. Chẳng hạn Cam Lộ Tiếp Nhưỡng phù lấy từng tia khí vận thủy thổ lặng lẽ nuôi dưỡng thể phách lão nhân. Đó là trị ngọn không trị gốc, nhưng cũng chỉ có thể làm vậy. Với tình trạng lão nhân hôm nay, dù tiên nhân như Thôi Đông Sơn thi triển bất cứ thuật pháp thần thông huyền diệu nào, cũng là làm lớn chuyện, được không bù mất.
 
 Từ đầu đến cuối, Diêu Tiên Chi không hề nghi ngờ. Hắn tin rằng dù hoàng đế bệ hạ có mặt ở đây cũng sẽ như vậy.
 
@@ -118,9 +118,9 @@ Một lát sau, mí mắt lão nhân khẽ động, vẫn chưa mở ra, giọng
 
 Hắn nghiêng người về phía trước, hai tay nắm bàn tay Diêu lão tướng quân, nhẹ giọng nói:
 
-- Nhiều năm qua, ta vẫn nhớ năm đó cùng Diêu gia gia đi bên bờ Mai Hà, gặp một lão nông thỉnh thoảng làm nghề vớt xác. Lão nói con trai mình vớt người không nên vớt, chẳng bao lâu sau thì mất mạng. Cuối cùng lão nói một câu: “Đáng lẽ nên ngăn nó lại” [?]. Ta nghĩ mãi không hiểu, là vì chuyện đã qua quá lâu, khi kể lại với chúng ta lão mới không còn đau buồn đến thế, hay có lý do nào khác khiến lão tự thuyết phục mình? Hay là dân chúng sống trên đời, có chuyện đau lòng đến đứt ruột đứt gan, ngã xuống hố rồi vẫn phải bò dậy đi tiếp. Chuyện đau lòng khiến người ta ngã xuống không dậy nổi, đến khi chịu đựng qua được thì cũng đã qua rồi. [?]
+- Nhiều năm qua, ta vẫn nhớ năm đó cùng Diêu gia gia đi bên bờ Mai Hà, gặp một lão nông thỉnh thoảng làm nghề vớt xác. Lão nói con trai mình vớt người không nên vớt, chẳng bao lâu sau thì mất mạng. Cuối cùng lão nói một câu: “Đáng lẽ nên ngăn nó lại”. Ta nghĩ mãi không hiểu, là vì chuyện đã qua quá lâu, khi kể lại với chúng ta lão mới không còn đau buồn đến thế, hay có lý do nào khác khiến lão tự thuyết phục mình? Hay là dân chúng sống trên đời, có chuyện đau lòng đến đứt ruột đứt gan, ngã xuống hố rồi vẫn phải bò dậy đi tiếp. Chuyện đau lòng khiến người ta ngã xuống không dậy nổi, đến khi chịu đựng qua được thì cũng đã qua rồi.
 
-Theo tập tục trấn nhỏ quê nhà Trần Bình An, với lão nhân tuổi cao không bệnh không tai [?], ngược lại không cần kiêng kỵ chuyện sinh tử.
+Theo tập tục trấn nhỏ quê nhà Trần Bình An, với lão nhân tuổi cao không bệnh không tai, ngược lại không cần kiêng kỵ chuyện sinh tử.
 
 Lão nhân lẩm bẩm:
 
@@ -128,7 +128,7 @@ Lão nhân lẩm bẩm:
 
 Trần Bình An nhẹ giọng nói:
 
-- Để Diêu gia gia đợi lâu rồi. Nhưng nói thật lòng, ta có thể đến đây cũng không dễ dàng. Có những chuyện muốn đến sẽ không đợi ta chuẩn bị, chẳng thương lượng gì mà ập tới trước mắt, chỉ có thể chịu đựng. Có những chuyện phải đi thì ngăn thế nào cũng không được, cũng chỉ có thể chịu đựng. Không biết nói với ai, không nói thì nghẹn trong lòng, nói nhiều lại càng buồn [?]. Cho nên ta muốn tìm trưởng bối kể khổ vài câu. Ta từ phủ Kim Hoàng chạy tới, Diêu gia gia nhất định phải nghe thêm vài câu đấy. Năm đó một lòng nghĩ đến việc đi đường, đi quá vội. Lần này ta có thể không vội về nhà.
+- Để Diêu gia gia đợi lâu rồi. Nhưng nói thật lòng, ta có thể đến đây cũng không dễ dàng. Có những chuyện muốn đến sẽ không đợi ta chuẩn bị, chẳng thương lượng gì mà ập tới trước mắt, chỉ có thể chịu đựng. Có những chuyện phải đi thì ngăn thế nào cũng không được, cũng chỉ có thể chịu đựng. Không biết nói với ai, không nói thì nghẹn trong lòng, nói nhiều lại càng buồn. Cho nên ta muốn tìm trưởng bối kể khổ vài câu. Ta từ phủ Kim Hoàng chạy tới, Diêu gia gia nhất định phải nghe thêm vài câu đấy. Năm đó một lòng nghĩ đến việc đi đường, đi quá vội. Lần này ta có thể không vội về nhà.
 
 Lão nhân cố sức mở mắt, tầm nhìn mơ hồ thấy nam tử không còn là thiếu niên, trên đầu vẫn cài trâm ngọc. Ho vài tiếng, vẻ mặt lão có thêm vài phần thần thái:
 
@@ -188,11 +188,11 @@ Lão nhân cười:
 
 Diêu Tiên Chi lén nhếch miệng cười.
 
-Chuyện này nếu truyền ra ngoài, trên dưới triều dã e rằng sẽ hăng hái truy hỏi đến cùng. Đám sách tạp lục, diễm sử cung đình được dân gian khắc in không ngớt hẳn càng bán chạy. Những cuốn sách tổn hại đến căn bản triều đình và danh dự Diêu thị ấy còn được không ít người đọc sách ẩn cư giúp sức lưu truyền [?]. Trước khi Diêu Cận Chi xưng đế, nội dung khó coi đã lan khắp triều dã. Sau khi nàng đăng cơ, chúng chỉ hơi thu liễm đôi chút, vẫn như cỏ dại gặp gió xuân, quan phủ nhổ một gốc lại mọc ra một gốc. Ngay cả không ít quan viên biên cương, địa phương cũng lén cất vài quyển.
+Chuyện này nếu truyền ra ngoài, trên dưới triều dã e rằng sẽ hăng hái truy hỏi đến cùng. Đám sách tạp lục, diễm sử cung đình được dân gian khắc in không ngớt hẳn càng bán chạy. Những cuốn sách tổn hại đến căn bản triều đình và danh dự Diêu thị ấy còn được không ít người đọc sách ẩn cư giúp sức lưu truyền. Trước khi Diêu Cận Chi xưng đế, nội dung khó coi đã lan khắp triều dã. Sau khi nàng đăng cơ, chúng chỉ hơi thu liễm đôi chút, vẫn như cỏ dại gặp gió xuân, quan phủ nhổ một gốc lại mọc ra một gốc. Ngay cả không ít quan viên biên cương, địa phương cũng lén cất vài quyển.
 
 Hoàng đế bệ hạ tạm thời không rảnh để ý chuyện ấy. Quân quốc đại sự ngàn đầu vạn mối đều phải chỉnh đốn. Chỉ riêng cải cách quân chế, đặt tổng cộng tám mươi sáu tướng ở các lộ trong nước, đã dấy lên phong ba và vô số lời chỉ trích.
 
-Việc chọn hai mươi bốn vị công thần “khai quốc” càng gặp nhiều trở lực. Văn võ quan viên đủ chiến công tranh thứ tự cao thấp; người chưa được chọn thì tranh một vị trí, kẻ không đủ tư cách khó tránh oán hận, mong hoàng đế đổi hai mươi bốn tướng thành ba mươi sáu. Kẻ mở rộng đến ba mươi sáu vẫn không được chọn thì quan văn mong triều đình phong thêm quốc công, võ tướng lại chuyển sang tranh quyền chỉ huy quân đồn trú ở tám mươi sáu nơi [?]. Ai nấy đều muốn làm tướng vùng biên giới giáp Bắc Tấn, Nam Tề, nắm nhiều binh mã hơn. Sáu tướng ở biên quan Hồ Nhi lộ phía nam, nơi rất có thể lại xảy ra chiến sự, còn có thể kiêm quản năm tướng phụ trách thủy vận đường Mai Hà. Đó đều là những vị trí béo bở.
+Việc chọn hai mươi bốn vị công thần “khai quốc” càng gặp nhiều trở lực. Văn võ quan viên đủ chiến công tranh thứ tự cao thấp; người chưa được chọn thì tranh một vị trí, kẻ không đủ tư cách khó tránh oán hận, mong hoàng đế đổi hai mươi bốn tướng thành ba mươi sáu. Kẻ mở rộng đến ba mươi sáu vẫn không được chọn thì quan văn mong triều đình phong thêm quốc công, võ tướng lại chuyển sang tranh quyền chỉ huy quân đồn trú ở tám mươi sáu nơi. Ai nấy đều muốn làm tướng vùng biên giới giáp Bắc Tấn, Nam Tề, nắm nhiều binh mã hơn. Sáu tướng ở biên quan Hồ Nhi lộ phía nam, nơi rất có thể lại xảy ra chiến sự, còn có thể kiêm quản năm tướng phụ trách thủy vận đường Mai Hà. Đó đều là những vị trí béo bở.
 
 Hoàng đế bệ hạ cũng dường như vẫn do dự có nên mạnh tay xử lý dã sử hay không. Một khi sơ suất sẽ mang tiếng tân đế hà khắc, làm lớn văn tự ngục.
 
@@ -242,7 +242,7 @@ Trần Bình An cười nói:
 
 - Ân oán không nhỏ, nhưng ta vẫn có ấn tượng tốt với Hứa Khinh Chu và Thân quốc công.
 
-Năm đó Trần Bình An kết tử thù với hai vị hoàng tử Đại Tuyền, trước là tam hoàng tử Lưu Mậu, sau là đại hoàng tử Lưu Tông. Lưu Khám là thứ trưởng tử của lão hoàng đế Lưu Trăn; thứ bậc trưởng ấu, đích thứ phân biệt phức tạp [?]. Cuối cùng Lưu Trăn chọn con trưởng rất có danh vọng trong hàng quan văn kế vị. Tam hoàng tử Lưu Mậu đã sớm chuyển sang tu đạo cầu tiên, trong trận chiến lúc trước không lộ diện, chỉ chuyên tâm nghiên cứu thanh từ lục chương ở một đạo quán nhỏ.
+Năm đó Trần Bình An kết tử thù với hai vị hoàng tử Đại Tuyền, trước là tam hoàng tử Lưu Mậu, sau là đại hoàng tử Lưu Tông. Lưu Tông là thứ trưởng tử của lão hoàng đế Lưu Trăn; trưởng ấu có bậc, đích thứ có phân. Cuối cùng Lưu Trăn chọn con trưởng rất có danh vọng trong hàng quan văn kế vị. Tam hoàng tử Lưu Mậu đã sớm chuyển sang tu đạo cầu tiên, trong trận chiến lúc trước không lộ diện, chỉ chuyên tâm nghiên cứu thanh từ lục chương ở một đạo quán nhỏ.
 
 Phiên vương Lưu Tông từng tạm thời giám quốc giữa loạn cục, cuối cùng không thể giữ giang sơn Lưu thị. Sau đại chiến Đồng Diệp Châu, hắn phát động binh biến trong đêm mưa, định đoạt ngọc tỷ truyền quốc từ tay hoàng hậu Diêu Cận Chi. Một cung phụng bí mật hiệu Ma Đao Nhân liên thủ với nữ tử thấp bé đang ăn khuya sau cột hành lang ngăn hắn lại, khiến hắn thất bại trong gang tấc.
 
@@ -252,7 +252,7 @@ Nghe nói phiên vương tóc tai rối bời bị giáp sĩ kéo ra khỏi đ�
 
 Trần Bình An luôn cẩn thận quan sát khí mạch lão tướng quân, thấy tình hình tốt hơn tưởng tượng. Trước đó tuy là hồi quang phản chiếu, nhưng trong sâu xa dường như quốc tộ Đại Tuyền đã có biến hóa vi diệu. Hắn đoán hoặc trong hoàng cung có ngọn đèn tương tự bản mạng đăng, hoặc Khâm Thiên Giám âm thầm dùng thủ đoạn vượt quá quy củ văn miếu, có người thêm dầu cho đèn. Thứ dầu ấy là quốc vận Đại Tuyền hư vô mờ mịt, bất cứ tiên sư hay thần linh sơn thủy nào cũng không cầu được.
 
-Chẳng lẽ Diêu Cận Chi đến đất cũ Diêu gia ở biên quan, lại làm chuyện gì đủ để kéo dài quốc tộ? Chẳng hạn mở rộng biên giới, đạt được thỏa thuận với Bắc Tấn, đưa cả hồ Tùng Châm vào núi sông Đại Tuyền. [?]
+Chẳng lẽ Diêu Cận Chi đến đất cũ Diêu gia ở biên quan, lại làm chuyện gì đủ để kéo dài quốc tộ? Chẳng hạn mở rộng biên giới, đạt được thỏa thuận với Bắc Tấn, đưa cả hồ Tùng Châm vào núi sông Đại Tuyền.
 
 Phụ nhân đeo đao nhẹ nhàng đẩy cửa vào.
 
@@ -384,7 +384,7 @@ Trần Bình An hỏi:
 
 Diêu Tiên Chi cười đáp:
 
-- Không. Vị thủy thần nương nương của chúng ta đã vỡ hơn nửa kim thân, nói mình không còn mặt mũi làm thủy thần, không về Bích Du cung nữa. Ngày nào nàng cũng ở trong phòng của Khâm Thiên Giám [?], không đi đâu, ngóng thư hồi âm từ văn miếu. Nàng nói mình quen Văn Thánh lão gia, cả Tả đại kiếm tiên và một vị tiểu đệ tử của Văn Thánh cũng từng gặp, đều quen biết.
+- Không. Vị thủy thần nương nương của chúng ta đã vỡ hơn nửa kim thân, nói mình không còn mặt mũi làm thủy thần, không về Bích Du cung nữa. Ngày nào nàng cũng ở trong Kiếm phòng của Khâm Thiên Giám, không đi đâu, ngóng thư hồi âm từ văn miếu. Nàng nói mình quen Văn Thánh lão gia, cả Tả đại kiếm tiên và một vị tiểu đệ tử của Văn Thánh cũng từng gặp, đều quen biết.
 
 - Nàng muốn thử gửi thư cho Văn Thánh lão gia đức cao vọng trọng, học vấn thông thiên, lại bình dị gần gũi, hòa ái như người thân, xem có thể nhờ ngài giúp xin thần tiên trên núi một viên thủy đan tốt hơn để cứu mạng Diêu lão tướng quân không. Nàng biết đan dược ở thủy phủ Bích Du cung nhà mình không giúp được hoàng đế bệ hạ và gia gia ta.
 

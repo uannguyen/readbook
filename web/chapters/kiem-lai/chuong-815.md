@@ -1,5 +1,7 @@
 # Chương 815: Quyền của cảnh giới thứ mười một
 
+**Tóm tắt chương:** Hàn Ngọc Thụ ngoài miệng nhận thua nhưng bí mật kéo Trần Bình An vào Ngũ Nhạc Chân Hình Đồ, tiên binh trấn tông của Vạn Dao tông, để tiếp tục cuộc đấu sinh tử. Trong tranh, lão dùng mây sét, núi sông và cấm chế hút linh khí để bào mòn đối thủ, còn Trần Bình An vừa chống đỡ vừa học được đạo quyết phù lục Tam Sơn. Hắn đưa một phần tâm thần Hàn Ngọc Thụ đến đỉnh núi võ đạo kỳ lạ và mượn một quyền của võ phu cảnh giới mười một; quyền ấy diệt sạch hồn phách, Kim Đan và Nguyên Anh của lão. Trần Bình An chịu thương tích thật, thu nhiều trọng bảo rồi cùng Khương Thượng Chân diễn rằng Hàn Ngọc Thụ đã rời đi, để Hàn Giáng Thụ không biết cha mình đã chết. Hắn thắp hương trước phế tích tổ sư đường Thái Bình sơn, quyết thay Hoàng Đình giữ nơi này tám mươi năm và hỏi tin bằng hữu, quê nhà từ Khương Thượng Chân. Hai người xử lý các tu sĩ chiếm núi, cho Hàn Giáng Thụ đi sau khi lập lời thề, đồng thời che kín đầu mối về cái chết của Hàn Ngọc Thụ. Tưởng mọi chuyện đã xong, Trần Bình An lại bất ngờ trúng một quyền vô hình nặng đến suýt mất mạng và phải giao cây trâm giấu bọn trẻ cho Khương Thượng Chân. Cuối chương, Thôi Đông Sơn cưỡng ép vượt châu chạy tới, dù thất khiếu chảy máu vẫn xin tự mình cõng tiên sinh về nhà.
+
 Khương Thượng Chân siết hai tay, nheo mắt, khẽ nói:
 
 - Phải cẩn thận.
@@ -12,11 +14,11 @@ Hàn Ngọc Thụ vừa chắp tay nói lời nhún nhường với Trần Bình
 
 Tổ sư khai sơn Vạn Dao tông thuở trước chỉ là một thiếu niên đốn củi. Hắn tình cờ phá được tầng cấm chế đã lung lay, bước vào phúc địa Tam Sơn vô danh trong lịch sử Hạo Nhiên thiên hạ. Tại ngọn tổ sơn mà sau này hắn lập tông, hắn tìm thấy bức họa cuộn phẩm trật tiên binh ấy, từ đó mới bước lên đường tu hành. Trong phúc địa vốn đủ sức xếp vào hàng thượng đẳng, hắn hô mưa gọi gió, không ngừng hấp thu linh khí đất trời. Có thời gần nửa linh khí phúc địa quy tụ vào người hắn. Nhưng cuối cùng, vị đại tu sĩ Phi Thăng cảnh ấy vẫn bế quan thất bại. Đạo ý và linh khí tích góp cả đời lại trở về phúc địa.
 
-Người có bút lực, khí phách và thần thông vẽ nên ngũ nhạc cùng chín sông tám dòng trên tranh là ai, chẳng ai tra ra. Dưới bức họa chỉ có lạc khoản mang cái tên Tam Sơn Cửu Hầu tiên sinh [?].
+Người có bút lực, khí phách và thần thông vẽ nên ngũ nhạc cùng chín sông tám dòng trên tranh là ai, chẳng ai tra ra. Dưới bức họa chỉ có lạc khoản mang cái tên Tam Sơn Cửu Hầu tiên sinh.
 
 Hàn Giáng Thụ đứng quay mặt về sơn môn Thái Bình sơn, lưng hướng về chiến trường phía xa. Thiên địa nơi ấy bỗng đảo lộn. Sơn hà vạn dặm như bị ai tùy tay gấp lại. Hàn Ngọc Thụ và kiếm tiên áo xanh cùng biến mất, tựa như rơi vào một động thiên phúc địa ngăn cách với bên ngoài.
 
-Đến lúc ấy Hàn Giáng Thụ mới thật sự hiểu cuộc chém giết giữa một tiên nhân và một lục địa kiếm tiên đáng sợ đến đâu. Phụ thân nàng rất ít ra tay trong phúc địa Tam Sơn. Số lần hắn luận đạo với bằng hữu cũ cũng đếm trên đầu ngón tay, lại chẳng bao giờ để người ngoài hay biết. Trong lịch sử Vạn Dao tông, thiên tư của Hàn Ngọc Thụ chỉ kém vị khai sơn tổ sư, nhưng dường như hắn chưa từng rời phúc địa để đi khắp Hạo Nhiên thiên hạ [?].
+Đến lúc ấy Hàn Giáng Thụ mới thật sự hiểu cuộc chém giết giữa một tiên nhân và một lục địa kiếm tiên đáng sợ đến đâu. Phụ thân nàng rất ít ra tay trong phúc địa Tam Sơn. Số lần hắn luận đạo với bằng hữu cũ cũng đếm trên đầu ngón tay, lại chẳng bao giờ để người ngoài hay biết. Trong lịch sử Vạn Dao tông, thiên tư của Hàn Ngọc Thụ chỉ kém vị khai sơn tổ sư, nhưng dường như hắn chưa từng rời phúc địa để đi khắp Hạo Nhiên thiên hạ.
 
 Khương Thượng Chân cảm khái:
 
@@ -38,7 +40,7 @@ Khương Thượng Chân quay sang Dương Phác:
 
 - Ngươi là người đọc sách, dạy ta một câu dọa người đi.
 
-Dương Phác thật sự nghĩ ngợi một lúc, rồi nghiêm túc đáp bằng một câu nói học được trong ổ sơn tặc [?].
+Dương Phác thật sự nghĩ ngợi một lúc, rồi nghiêm túc đáp bằng một câu nói học được trong ổ sơn tặc.
 
 Khương Thượng Chân cười trêu:
 
@@ -58,7 +60,7 @@ Nghĩ đến Ngọc Khuê tông, hắn biết có Vi Huỳnh trấn giữ thì k
 
 Khương Thượng Chân đã tính tìm cớ theo Trần Bình An về Bảo Bình châu.
 
-Dương Phác lại nhớ chuyện năm xưa trong ổ sơn tặc. Bị đánh mắng là khó tránh, nhưng ngoài chuyện ấy, quãng ngày trên núi cũng chẳng quá tệ. Bọn cướp sau cùng chê đứa trẻ ăn quá khỏe. Nhà hắn nghèo đến nỗi không trả nổi tiền chuộc, bọn chúng bèn nhét hắn vào bao tải đem trả. Một lão cướp cởi dây, đá nhẹ vào bao, đùa rằng nghèo suýt mất mạng mà còn mơ công danh, đọc mấy ngày sách đã phát điên, sau này nhiều lắm cũng chỉ đỗ được cử nhân [?].
+Dương Phác lại nhớ chuyện năm xưa trong ổ sơn tặc. Bị đánh mắng là khó tránh, nhưng ngoài chuyện ấy, quãng ngày trên núi cũng chẳng quá tệ. Bọn cướp sau cùng chê đứa trẻ ăn quá khỏe. Nhà hắn nghèo đến nỗi không trả nổi tiền chuộc, bọn chúng bèn nhét hắn vào bao tải đem trả. Một lão cướp cởi dây, đá nhẹ vào bao, đùa rằng nghèo suýt mất mạng mà còn mơ công danh, đọc mấy ngày sách đã phát điên, sau này nhiều lắm cũng chỉ đỗ được cử nhân.
 
 Hắn nhớ rõ mình khi ấy chẳng kén thịt cá. Trên bàn có món gì liền ăn món ấy, đôi đũa chạy nhanh hơn bất cứ người nào trong ổ cướp. Đặc biệt bữa đầu tiên, đứa trẻ đói lâu ngày cứ cúi đầu ăn mãi. Bọn cướp nhìn sức ăn ấy mà hết hứng nuôi con tin, còn nhà hắn thì lấy đâu ra tiền chuộc. Lão cướp đá vào bao tải, nói như cười như mắng. Có lẽ lão cũng chẳng ngờ mấy câu tùy tiện của mình sẽ theo đứa trẻ ấy suốt đời.
 
@@ -76,7 +78,7 @@ Dương Phác lắc đầu:
 
 Dương Phác gật đầu:
 
-- Đọc sách vốn giúp giải điều nghi hoặc. Lấy chuyện xưa hiểu chuyện nay, lấy chuyện xa hiểu chuyện gần, lấy điều trong sách hiểu người ngoài sách [?].
+- Đọc sách vốn giúp giải điều nghi hoặc. Lấy chuyện xưa hiểu chuyện nay, lấy chuyện xa hiểu chuyện gần, lấy điều trong sách hiểu người ngoài sách.
 
 Hàn Giáng Thụ đã vò mẻ chẳng sợ sứt. Nàng nhổ nước bọt về phía Khương Thượng Chân, lạnh giọng mắng hắn tiếng xấu đầy đường, là kẻ tàn nhẫn của Ngọc Khuê tông, là đồ tể Vân Quật phúc địa. Lập được chiến công rồi hắn tưởng mình có thể đổi mặt làm anh hùng sao? Người ta khen trước mặt chỉ vì khách sáo, còn sau lưng nói gì, nàng có thể “giải nghi hoặc” cho hắn.
 
@@ -124,7 +126,7 @@ Hắn cười:
 
 Phạm vi hơn mười dặm quanh áo xanh chằng chịt lưới sét. Trần Bình An dùng ngón cái đẩy thanh đao hẹp Trảm Khám ra khỏi vỏ vài tấc, lại ấn xuống, bộ dạng có chút nhàm chán.
 
-- May thần nữ Tư Vân [?] này chưa có linh trí. Bằng không dám phạm thượng như thế, đã phạm thiên điều, kết cục thê thảm lắm.
+- May thần nữ Tư Vân này chưa có linh trí. Bằng không dám phạm thượng như thế, đã phạm thiên điều, kết cục thê thảm lắm.
 
 Hàn Ngọc Thụ cười nhạo:
 
@@ -188,7 +190,7 @@ Giết người trẻ này có thật đáng để đổi lấy tất cả khôn
 
 Trần Bình An cười như hiểu ra:
 
-- Hàn đạo hữu cùng kẻ núp bóng ở Chính Dương sơn [?] đúng là một đường. Các ngươi có thể để mặc Trần Bình An làm võ phu Lạc Phách sơn, vì tưởng ta khó thành chuyện lớn. Nhưng Ẩn Quan thì không. Ngươi sợ sau này ta tính sổ, nhổ củ cải kéo theo bùn, lôi cả đám các ngươi ra ánh sáng.
+- Hàn đạo hữu cùng kẻ núp bóng ở Chính Dương sơn đúng là một đường. Các ngươi có thể để mặc Trần Bình An làm võ phu Lạc Phách sơn, vì tưởng ta khó thành chuyện lớn. Nhưng Ẩn Quan thì không. Ngươi sợ sau này ta tính sổ, nhổ củ cải kéo theo bùn, lôi cả đám các ngươi ra ánh sáng.
 
 Hàn Ngọc Thụ khôi phục vẻ bình thản:
 
@@ -212,13 +214,13 @@ Hắn dừng bước:
 
 Một cái búng tay, phi kiếm bản mệnh mang theo gợn sóng trở về khiếu huyệt.
 
-Ánh mắt Hàn Ngọc Thụ sáng rực. Trần Bình An có hai phi kiếm bản mệnh, mỗi thanh một thần thông. Thanh trước hóa ra muôn vàn kiếm, thanh này lặng lẽ dựng tiểu thiên địa. Hai thần thông cộng lại đủ cho hắn gần như vô địch cùng cảnh. Hàn Ngọc Thụ còn nhắc kiếm tu Lưu Tài cũng có hai phi kiếm “Tâm Sự” và “Lập Tức” [?], có lẽ vừa khéo khắc chế đôi kiếm ấy. Nhưng miễn Trần Bình An gia nhập phe mình, tử cục hôm nay có thể hóa giải.
+Ánh mắt Hàn Ngọc Thụ sáng rực. Trần Bình An có hai phi kiếm bản mệnh, mỗi thanh một thần thông. Thanh trước hóa ra muôn vàn kiếm, thanh này lặng lẽ dựng tiểu thiên địa. Hai thần thông cộng lại đủ cho hắn gần như vô địch cùng cảnh. Hàn Ngọc Thụ còn nhắc kiếm tu Lưu Tài cũng có hai phi kiếm “Tâm Sự” và “Lập Tức”, có lẽ vừa khéo khắc chế đôi kiếm ấy. Nhưng miễn Trần Bình An gia nhập phe mình, tử cục hôm nay có thể hóa giải.
 
 - Ta đi giang hồ xưa nay thích giảng đạo lý, mọi việc đều có thể bàn. - Trần Bình An gật đầu, bước từng bước lên cao. Hắn nhìn thần linh cổ nơi mây, rồi quay về Hàn Ngọc Thụ. - Hóa ra ngươi đánh cược lớn để thắng lớn. Lôi kéo được ta, chẳng những Lạc Phách sơn từ thù thành bạn, mà ít nhất nửa phần hương khói Kiếm Khí Trường Thành để lại ở Hạo Nhiên sẽ cho các ngươi sử dụng.
 
 Hàn Ngọc Thụ không giấu vẻ tán thưởng. Hắn và đồng bọn đã phí nhiều tâm sức thu thập điệp báo mới xác nhận thân phận thật của Ẩn Quan. Trần Bình An từng che mắt người ở Đảo Huyền sơn và các thuyền vượt châu đến mức không ai nắm được đầu mối. Có người từng nói, đáng sợ không phải chuyện thiếu niên Lạc Phách sơn sống sót ở động thiên Ly Châu, trở thành Ẩn Quan hay đứng trong hàng mười người trẻ. Đáng sợ là hắn đã đi từ bước đầu tiên đến hôm nay bằng cách nào. Vận may, cơ duyên, tính tình và đầu óc, thứ nào cũng đúng chỗ.
 
-Hàn Ngọc Thụ cũng nói mình biết hắn là võ phu đỉnh phong Chỉ cảnh, còn chuyện trên bảng xếp hạng từng ghi hắn ở cảnh chín chỉ thuộc lúc trước [?]. Hắn giả như không biết để có thời gian bàn chuyện. Hắn thật lòng muốn hai người từ nay gọi nhau một tiếng đạo hữu. Với tư chất và địa vị của Trần Bình An, có khi vài năm nữa hắn phải gọi là tiền bối hoặc đại kiếm tiên.
+Hàn Ngọc Thụ cũng nói mình biết hắn là võ phu đỉnh phong Chỉ cảnh, còn chuyện trên bảng xếp hạng từng ghi hắn ở cảnh chín chỉ thuộc lúc trước. Hắn giả như không biết để có thời gian bàn chuyện. Hắn thật lòng muốn hai người từ nay gọi nhau một tiếng đạo hữu. Với tư chất và địa vị của Trần Bình An, có khi vài năm nữa hắn phải gọi là tiền bối hoặc đại kiếm tiên.
 
 Theo Hàn Ngọc Thụ, người trẻ ấy từ động thiên Ly Châu sống sót, rồi đi tới Kiếm Khí Trường Thành, trải qua hết cửa ải này đến cửa ải khác. Bất cứ một chỗ nào kém đi vài phần, hẳn đã không có Ẩn Quan hôm nay. Hắn nói câu “đồng đạo” không chỉ để hạ giọng dụ dỗ. Nếu thật kéo được Trần Bình An vào phe mình, những kẻ đã quen đứng sau màn sẽ có thêm một người biết cả cách đánh cờ lẫn cách sống sót giữa bàn cờ.
 
@@ -258,19 +260,19 @@ Câu hỏi khiến tâm thần Hàn Ngọc Thụ chấn động. Trần Bình An
 
 - Tiên nhân giấy dán, cũng chỉ vậy thôi. - Ánh mắt Trần Bình An mang vẻ thương hại. - So với Văn Hải Chu Mật, thủ đoạn của ngươi kém xa. Ta đưa ngươi đến chỗ tốt.
 
-Ngay sau đó, Hàn Ngọc Thụ rơi vào hai tầng cấm chế, trong đó có tiểu thiên địa kiếm khí của Trần Bình An. Hắn còn chưa kịp kinh ngạc, một phần tâm thần đã bị người trẻ cưỡng ép kéo khỏi thân, đưa tới ngoài một đỉnh núi. Một phần tâm thần khác của Trần Bình An vốn lưu tại đấy. Khi chân thân đưa Hàn Ngọc Thụ tới, nó đã bày sẵn một thế cờ [?]. Trần Bình An chạy như bị kẻ cảnh giới mười bốn truy sát, vẫn trúng một quyền, văng khỏi thiên địa.
+Ngay sau đó, Hàn Ngọc Thụ rơi vào hai tầng cấm chế, trong đó có tiểu thiên địa kiếm khí của Trần Bình An. Hắn còn chưa kịp kinh ngạc, một phần tâm thần đã bị người trẻ cưỡng ép kéo khỏi thân, đưa tới ngoài một đỉnh núi. Một phần tâm thần khác của Trần Bình An vốn lưu tại đấy. Khi chân thân đưa Hàn Ngọc Thụ tới, nó đã bày sẵn một thế cờ. Trần Bình An chạy như bị kẻ cảnh giới mười bốn truy sát, vẫn trúng một quyền, văng khỏi thiên địa.
 
 Hàn Ngọc Thụ vừa biết mình gặp họa, sức nặng như cả Hạo Nhiên thiên hạ đã ép xuống người hắn. Một giọng nói uy nghiêm tựa tiếng chuông làm tan nát tâm thần. Ngoài đỉnh núi, hồn phách, kim đan và nguyên anh của hắn cùng hóa bụi, chỉ còn lại một thân xác. Trong khoảnh khắc cuối, vị tiên nhân nghe bốn chữ đầy khinh miệt:
 
-- Con kiến, còn ngu xuẩn [?].
+- Con kiến, còn ngu xuẩn.
 
-Trong tranh, Trần Bình An cũng bị quyền ấy đánh đến thất khiếu chảy máu, suýt vỡ đầu. Hắn gắng đứng vững rồi nhìn những sợi tơ của phi kiếm Lồng Trung Tước [?] bám trên “Hàn Ngọc Thụ” lần lượt đứt đoạn. Nhân quả và mệnh lý của tiên nhân đều bị một quyền xóa sạch. Trần Bình An biết việc đã thành, bắt đầu tính chuyện đòi tiền.
+Trong tranh, Trần Bình An cũng bị quyền ấy đánh đến thất khiếu chảy máu, suýt vỡ đầu. Hắn gắng đứng vững rồi nhìn những sợi tơ của phi kiếm Lung Trung Tước bám trên “Hàn Ngọc Thụ” lần lượt đứt đoạn. Nhân quả và mệnh lý của tiên nhân đều bị một quyền xóa sạch. Trần Bình An biết việc đã thành, bắt đầu tính chuyện đòi tiền.
 
 Hắn nắm hai trục họa rơi khỏi tay thân xác Hàn Ngọc Thụ, mở chúng ra cách nhau hơn trăm trượng. Nhờ những bí lục từng đọc ở hành cung tránh nóng, kinh nghiệm nghiên cứu Đan Thư Chân Tích và chút lĩnh hội Tam Sơn phù vừa học, hắn vụng về thay chủ nhân vận chuyển khí số ngũ nhạc, giang hà. Nếu mở góc tranh bất cẩn, Hàn Giáng Thụ bên ngoài sẽ phát hiện. Hắn cũng tranh thủ dẫn linh khí vào hai bản mệnh vật sơn thủy và các khí phủ trong người. Những nơi lâu ngày khô hạn cuối cùng được ăn no.
 
-Lần đầu cầm quyền điều khiển một thiên địa lớn như vậy, hắn luống cuống tay chân. Thấy pháp đao ráng xanh từng suýt chém đầu mình từ thân xác Hàn Ngọc Thụ bay ra, hắn vội thu vào tay áo. Một tấm phù lục tổ sơn muốn tự nhập vào tranh cũng bị hắn giữ lại. Những kẻ cùng phe Hàn Ngọc Thụ sau này có diễn toán thiên cơ tìm nguyên nhân cái chết, hắn sẽ để tâm thần họ đâm vào một di tích thiên địa rối bời khí vận của Kiếm Khí Trường Thành và Man Hoang [?]. Lần mò đến Trần Bình An đã khó, muốn hỏi lão đại kiếm tiên lại càng khó.
+Lần đầu cầm quyền điều khiển một thiên địa lớn như vậy, hắn luống cuống tay chân. Thấy pháp đao ráng xanh từng suýt chém đầu mình từ thân xác Hàn Ngọc Thụ bay ra, hắn vội thu vào tay áo. Một tấm phù lục tổ sơn muốn tự nhập vào tranh cũng bị hắn giữ lại. Những kẻ cùng phe Hàn Ngọc Thụ sau này có diễn toán thiên cơ tìm nguyên nhân cái chết, hắn sẽ để tâm thần họ đâm vào một di tích thiên địa rối bời khí vận của Kiếm Khí Trường Thành và Man Hoang. Lần mò đến Trần Bình An đã khó, muốn hỏi lão đại kiếm tiên lại càng khó.
 
-Một vị tiên nhân quả thật giàu có đến mức khiến Bao Phục trai hoa mắt. Chuyện từng luận bàn với Ly Chân đã dạy hắn thấy tốt thì thu [?]. Nhưng hồn phách, kim đan và nguyên anh Hàn Ngọc Thụ đều nát, bảy tám bản mệnh vật cùng các pháp bảo gắn với thân hắn cũng tan theo. Linh khí của chúng ở lại trong tranh, không chảy sang ruộng người ngoài. Vị thần linh ẩn vào trống mây, pháp đao thanh hà, hai tấm sơn thủy phù gốc của tổ sơn Vạn Dao tông, cùng hồ lô màu đỏ tía nuôi tam muội chân hỏa, đều đã vào tay áo Trần Bình An. Hắn chưa dám nhét chúng vào vật gang tấc hay phi kiếm Mười Lăm. Tay áo nặng trĩu, hắn khẽ lắc vai, vừa mừng vừa than: loại “tiên nhân giấy dán” này càng nhiều càng tốt.
+Một vị tiên nhân quả thật giàu có đến mức khiến Bao Phục trai hoa mắt. Chuyện từng luận bàn với Ly Chân đã dạy hắn thấy tốt thì thu. Nhưng hồn phách, kim đan và nguyên anh Hàn Ngọc Thụ đều nát, bảy tám bản mệnh vật cùng các pháp bảo gắn với thân hắn cũng tan theo. Linh khí của chúng ở lại trong tranh, không chảy sang ruộng người ngoài. Vị thần linh ẩn vào trống mây, pháp đao thanh hà, hai tấm sơn thủy phù gốc của tổ sơn Vạn Dao tông, cùng hồ lô màu đỏ tía nuôi tam muội chân hỏa, đều đã vào tay áo Trần Bình An. Hắn chưa dám nhét chúng vào vật gang tấc hay phi kiếm Mười Lăm. Tay áo nặng trĩu, hắn khẽ lắc vai, vừa mừng vừa than: loại “tiên nhân giấy dán” này càng nhiều càng tốt.
 
 Vì sao người trên đỉnh núi để lại bộ xác của Hàn Ngọc Thụ, hắn cũng hiểu. Đối phương đã nghe và nhận lời thỉnh cầu trước đó của hắn. Trần Bình An muốn tự mình chịu một quyền cảnh giới thứ mười một, nhưng không thể bị quyền đánh chết, cũng không thể vì chậm trễ mà chết dưới thuật pháp của Hàn Ngọc Thụ. Vị trên đỉnh núi đã đồng ý cả hai. Nếu người ấy đóng cửa, một tu sĩ Phi Thăng cảnh cũng khó đưa tâm thần Hàn Ngọc Thụ lên đó.
 
@@ -318,7 +320,7 @@ Hàn Giáng Thụ trầm giọng:
 
 Nàng nói với người cha mà nàng tin vẫn đang ẩn trong hư không. Nàng không tìm ra tung tích ông, nhưng cũng chẳng lạ. Nếu nàng tìm được, hai kiếm tiên kia sẽ tìm trước. Điều nàng e sợ hơn là Khương Thượng Chân nổi điên. Hắn từng giao thủ với không ít đại yêu vương tọa giữa đại chiến, há lại không dám giết người. Nàng ngờ phụ thân nương tay với kiếm tiên họ Trần chính vì kiêng con “chó điên” Đồng Diệp châu này.
 
-Trong những kẻ hắn từng giao thủ có Phi, Viên Thủ và một kiếm tiên đại yêu lên ngôi vương tọa [?]. Những cái tên ấy chẳng ai ở Đồng Diệp châu nghe xong còn dám xem thường. Khương Thượng Chân ngoài miệng cười đùa, nhưng một khi đã quyết xuất kiếm, hắn đâu quan tâm đối phương là tổ sư môn phái nào. Hàn Giáng Thụ tự nhủ, nếu cha nàng đã an toàn rời tranh mà vẫn chưa lộ mặt, hẳn là ông cũng đang cân nhắc chính mối họa này.
+Trong những kẻ hắn từng giao thủ có Phỉ Phi, Viên Thủ và kiếm tiên Thụ Thần lên ngôi vương tọa. Những cái tên ấy chẳng ai ở Đồng Diệp châu nghe xong còn dám xem thường. Khương Thượng Chân ngoài miệng cười đùa, nhưng một khi đã quyết xuất kiếm, hắn đâu quan tâm đối phương là tổ sư môn phái nào. Hàn Giáng Thụ tự nhủ, nếu cha nàng đã an toàn rời tranh mà vẫn chưa lộ mặt, hẳn là ông cũng đang cân nhắc chính mối họa này.
 
 Cách Trần Bình An gọi “Khương tông chủ”, lời Khương Thượng Chân xưng bằng hữu, huynh đệ, lại khiến nàng nghĩ đến một tông môn Đạo gia sau lưng kiếm tiên họ Trần, có lẽ còn lớn hơn Ngọc Khuê tông. Những điều nàng tưởng mình biết về Lạc Phách sơn bỗng trở nên đáng ngờ.
 
@@ -348,15 +350,15 @@ Trần Bình An vỗ nhẹ cánh tay hắn, không nói nữa. Khương Thượn
 
 Từng có một chiếc lá liễu chém tiên nhân. Giờ chỉ còn một đoạn lá.
 
-Khương Thượng Chân nhiều năm cố ý ghìm bình cảnh Ngọc Phác cảnh, tránh để Tuân lão nhi vin cớ “người giỏi làm nhiều” bắt hắn gánh việc tông môn. Tư chất của hắn vốn rất tốt. Thời trẻ nhiều người từng xem hắn là chủ nhân tương lai của Cửu Dịch phong [?]. Sau đó ghế ấy rơi vào tay người khác, nên thiên hạ mới có chuyện để cười. Một kẻ vốn chẳng có tư cách, người ta đâu phí công cười hắn.
+Khương Thượng Chân nhiều năm cố ý ghìm bình cảnh Ngọc Phác cảnh, tránh để Tuân lão nhi vin cớ “người giỏi làm nhiều” bắt hắn gánh việc tông môn. Tư chất của hắn vốn rất tốt. Thời trẻ nhiều người từng xem hắn là chủ nhân tương lai của Cửu Dịch phong. Sau đó ghế ấy rơi vào tay người khác, nên thiên hạ mới có chuyện để cười. Một kẻ vốn chẳng có tư cách, người ta đâu phí công cười hắn.
 
-Tuân Uyên giỏi dùng người, nhưng đối với Khương Thượng Chân, một đệ tử không thuộc dòng đích truyền [?], lại rộng tay khác thường, thậm chí mặc hắn chia Vân Quật phúc địa thành từng phần như phiên trấn. Vi Huỳnh nối ngôi tông chủ vẫn kính hắn. Nếu đối địch chính diện, vãn bối ấy chưa chắc có phần thắng. Hắn cũng hiểu nhiều việc Khương Thượng Chân làm, từ những năm ở hồ Thư Giản dựng Chân Cảnh tông tại Bảo Bình châu đến khiến những người như Lưu Lão Thành, Lưu Chí Mậu, Lý Phù Lục không dám làm loạn, đều là nhờ cái tên Khương Thượng Chân vẫn còn trên gia phả Ngọc Khuê tông.
+Tuân Uyên giỏi dùng người, nhưng đối với Khương Thượng Chân, một đệ tử không thuộc dòng đích truyền, lại rộng tay khác thường, thậm chí mặc hắn chia Vân Quật phúc địa thành từng phần như phiên trấn. Vi Huỳnh nối ngôi tông chủ vẫn kính hắn. Nếu đối địch chính diện, vãn bối ấy chưa chắc có phần thắng. Hắn cũng hiểu nhiều việc Khương Thượng Chân làm, từ những năm ở hồ Thư Giản dựng Chân Cảnh tông tại Bảo Bình châu đến khiến những người như Lưu Lão Thành, Lưu Chí Mậu, Lý Phù Cừ không dám làm loạn, đều là nhờ cái tên Khương Thượng Chân vẫn còn trên gia phả Ngọc Khuê tông.
 
 Vi Huỳnh không có khúc mắc, vì hắn đã xem Phi Thăng cảnh là đích mình sẽ tới. Còn Khương Thượng Chân, từ cách nghĩ, cách tiêu tiền, đến quyết định lớn nhỏ, vẫn luôn phóng khoáng như người đi giữa gió.
 
 Trong lúc chiến sự tông môn nguy ngập nhất, hắn đã dùng bí pháp cấm truyền của Ngọc Khuê tông để cưỡng ép lên Phi Thăng cảnh. Cách làm gần với vị cựu tông chủ Đồng Diệp tông, hậu quả cũng tương tự. Sau khi ngã cảnh, trường sinh kiều vững chắc của hắn như bị chặt đoạn ở ngay trước bờ bên kia. Phi Thăng cảnh chỉ còn cách mấy bước, lại là vực sâu khó vượt suốt đời.
 
-Đại cục định xong, hắn lui về Thần Cáo phong, hiếm khi xuất hiện. Một phần vì cần dưỡng thương. Một phần vì Đồng Diệp châu sau chiến tranh quá hỗn loạn. Xưa kia chỉ cần nhận rõ phe địch, xắn tay áo liều mạng. Nay gặp nhau trên đường ai nấy đều cười chắp tay, trong tay áo lại giấu dao để cắt thịt đoạt lợi. Loại người như Hàn Ngọc Thụ thì nấp sau màn bày cờ. Khương Thượng Chân không thích tiếp khách đến tâng bốc chiến công rồi về nhà cười chuyện hắn ngã cảnh, nhưng hắn cũng chẳng thấy oan. Hắn từng bày tiệc ăn mừng tai họa người khác, kể cả lần Đỗ Mậu ngã xuống [?].
+Đại cục định xong, hắn lui về Thần Cáo phong, hiếm khi xuất hiện. Một phần vì cần dưỡng thương. Một phần vì Đồng Diệp châu sau chiến tranh quá hỗn loạn. Xưa kia chỉ cần nhận rõ phe địch, xắn tay áo liều mạng. Nay gặp nhau trên đường ai nấy đều cười chắp tay, trong tay áo lại giấu dao để cắt thịt đoạt lợi. Loại người như Hàn Ngọc Thụ thì nấp sau màn bày cờ. Khương Thượng Chân không thích tiếp khách đến tâng bốc chiến công rồi về nhà cười chuyện hắn ngã cảnh, nhưng hắn cũng chẳng thấy oan. Hắn từng bày tiệc ăn mừng tai họa người khác, kể cả hồi Đỗ Mậu lên ngôi “Ngọc Khuê tông trung hưng lão tổ” năm xưa, cũng là công Khương Thượng Chân bày tiệc trên biển mây đất Đồng Diệp tông chiêu đãi bằng hữu bốn phương.
 
 Hơn nữa, cảnh tượng Đồng Diệp châu sau đại chiến hắn thật sự không nỡ nhìn lâu. Một châu sơn hà từng là bàn cờ. Đến khi tàn cuộc, khắp nơi là nền cũ, mộ hoang và người chết. Ngay Thái Bình sơn dưới chân, hắn đâu nỡ nhìn mãi.
 
@@ -366,7 +368,7 @@ Khương Thượng Chân ngửa đầu:
 
 - Từ ngày đầu lên núi, ta đã xem Phi Thăng cảnh là vật trong tay. Mấy năm nay là quãng thời gian ta tu hành nghiêm túc nhất đời.
 
-Hai người chạm bầu rượu. Hắn nói nếu không nhận được phi kiếm truyền tin của Trần Bình An, dù đại thiên sư Long Hổ sơn tới, hắn cũng chưa chắc chịu gặp. Vốn hắn tính dưỡng thương xong sẽ đến Khu Sơn độ, tìm Từ Quân hỏi kiếm [?].
+Hai người chạm bầu rượu. Hắn nói nếu không nhận được phi kiếm truyền tin của Trần Bình An, dù đại thiên sư Long Hổ sơn tới, hắn cũng chưa chắc chịu gặp. Vốn hắn tính dưỡng thương xong sẽ đến Khu Sơn độ, đánh cờ cùng Quai Nhai, cầm kiếm tìm Từ Quân.
 
 Trần Bình An đứng dậy:
 
@@ -384,7 +386,7 @@ Thái Bình sơn giờ núi sông tan nát, linh khí tản đi. Với một tô
 
 Với loại tông môn có sẵn nơi đứng chân vững vàng, mấy trăm năm bỏ vốn mới thu được một ngọn núi trông coi sẽ là món mua bán quá chậm. Với những kẻ đang tìm đường lập tông thì khác. Danh tiếng cũ của Thái Bình sơn, ranh giới sơn thủy cũ và những miếu thờ có thể dựng lại đều là vốn liếng. Họ chỉ cần tiền, người và đủ kiên nhẫn để chờ khí số từng chút một tụ về. Khương Thượng Chân hiểu vì sao họ kéo đến, cũng hiểu vì sao Trần Bình An không thể nhìn chuyện này như một vụ mua bán.
 
-Tiểu Long Diêu [?] đến vì chiếc gương cổ chứa đạo vận theo lệnh thượng tông Trung Thổ, nhân tiện mong chiếm được địa giới. Kim Đỉnh quan cũng tính toán thế, chỉ là người của họ hôm nay may không gặp Trần Bình An. Khương Thượng Chân từ lần ở Ngẫu Hoa phúc địa đã không muốn thành tử địch của hắn. Sau đó hắn chịu mặt dày đến gần, cũng chẳng chỉ bởi biết Trần Bình An là sư đệ Tả Hữu.
+Tiểu Long Tưu đến vì chiếc gương cổ chứa đạo vận theo lệnh thượng tông Trung Thổ, nhân tiện mong chiếm được địa giới. Kim Đỉnh quan cũng tính toán thế, chỉ là người của họ hôm nay may không gặp Trần Bình An. Khương Thượng Chân từ lần ở Ngẫu Hoa phúc địa đã không muốn thành tử địch của hắn. Sau đó hắn chịu mặt dày đến gần, cũng chẳng chỉ bởi biết Trần Bình An là sư đệ Tả Hữu.
 
 Hàn Ngọc Thụ ít nhiều hiểu chuyện hơn con gái. Hàn Giáng Thụ biết Tả Hữu là đại kiếm tiên, nhưng chưa từng nghĩ vì sao Tả Hữu chịu nhận Trần Bình An làm sư đệ, lại thiên vị người sư đệ ấy đến mức nào. Trên đời, một sự thật thường che khuất nhiều sự thật khác. Khương Thượng Chân được đại thiên sư Long Hổ sơn xem như bằng hữu đâu chỉ vì từng làm tông chủ Ngọc Khuê tông. Tình ấy do chiến công hắn lấy mạng đổi về. Vi Huỳnh hiểu, nên có thể yên tâm nhận lấy tông môn.
 
@@ -418,11 +420,11 @@ Khương Thượng Chân cười lớn, giơ ngón cái với hắn. Đúng là 
 
 Hàn Giáng Thụ cũng tỉnh, ôm đầu quát hỏi “Khương lão tặc” đã làm gì mình. Khương Thượng Chân cười bảo gọi “Khương tiểu tặc” nghe thân thiết hơn. Dương Phác giờ đã quen, cứ yên lặng uống rượu.
 
-Khương Thượng Chân bảo nàng muốn đi thì trước hết phải lập lời thề theo cách hắn dạy. Nàng biết tính hắn, không dám mặc cả. Hắn truyền một môn bí pháp thề bằng tâm [?] có gốc ở Đồng Diệp tông. Hàn Giáng Thụ làm theo. Hắn mới giơ tay cho nàng đi, lại dùng tiếng lòng dặn cha nàng bị thương nặng, nghe hắn khuyên nên đã sang Trung Thổ thần châu theo một phong thư mật của bằng hữu. Hắn cố ý nhắc “bằng hữu” ấy, hỏi Hàn tông chủ có chỗ dựa ở Trung Thổ hay không, phải chăng Vạn Dao tông nhờ đại thụ đó mới dám nhòm ngó Thái Bình sơn.
+Khương Thượng Chân bảo nàng muốn đi thì trước hết phải lập lời thề theo cách hắn dạy. Nàng biết tính hắn, không dám mặc cả. Hắn truyền một môn bí pháp thề bằng tâm có gốc ở Đồng Diệp tông. Hàn Giáng Thụ làm theo. Hắn mới giơ tay cho nàng đi, lại dùng tiếng lòng dặn cha nàng bị thương nặng, nghe hắn khuyên nên đã sang Trung Thổ thần châu theo một phong thư mật của bằng hữu. Hắn cố ý nhắc “bằng hữu” ấy, hỏi Hàn tông chủ có chỗ dựa ở Trung Thổ hay không, phải chăng Vạn Dao tông nhờ đại thụ đó mới dám nhòm ngó Thái Bình sơn.
 
 Hàn Giáng Thụ cau mày suy tính, hừ lạnh. Nàng độn thổ mấy trăm dặm, lặn vào một con sông, rồi từ ngoài ngàn dặm mới ngự gió đi thẳng về cửa phúc địa Tam Sơn ở Đông Hải Đồng Diệp châu. Nàng cần bàn kín với các tổ sư. Khương Thượng Chân nhìn chuỗi thuật chạy trốn màu mè ấy, đưa tay đỡ trán. Giáng Thụ tỷ tỷ lại có chút đáng yêu.
 
-Trên đỉnh Thái Bình sơn, Trần Bình An đứng trước nền tổ sư đường đã san phẳng, thắp ba nén hương sơn thủy giữa không trung. Hắn chờ hương cháy hết mới đi đến vách núi. Trăng sáng lên từ biển, sông lớn chảy từ trời [?]. Hắn tự nhủ hương hỏa tổ sư đường Thái Bình sơn phải được tiếp nối. Trong tám mươi năm tới, hắn sẽ thay kiếm tu Hoàng Đình giữ ngọn núi này. Hắn còn phải đến thư viện Đại Phục, nơi lần trước cố ý đi vòng tránh qua.
+Trên đỉnh Thái Bình sơn, Trần Bình An đứng trước nền tổ sư đường đã san phẳng, thắp ba nén hương sơn thủy giữa không trung. Hắn chờ hương cháy hết mới đi đến vách núi. Trăng sáng lên từ biển, sông lớn chảy từ trời. Hắn tự nhủ hương hỏa tổ sư đường Thái Bình sơn phải được tiếp nối. Trong tám mươi năm tới, hắn sẽ thay kiếm tu Hoàng Đình giữ ngọn núi này. Hắn còn phải đến thư viện Đại Phục, nơi lần trước cố ý đi vòng tránh qua.
 
 Hắn xuống núi, để Hàn Giáng Thụ đi xa. Hắn cũng không giấu một luồng kiếm ý trong khí phủ nàng để theo dấu. Khương Thượng Chân có thể phối hợp lá liễu, lừa nàng dẫn vào phúc địa Tam Sơn, nhưng làm thế chỉ đánh động kẻ đứng sau. Rất có thể trong cả Vạn Dao tông chỉ Hàn Ngọc Thụ đủ tư cách bước vào phe ấy, còn giấu cả con gái.
 
@@ -434,11 +436,11 @@ Trần Bình An chắp tay trong ống áo:
 
 - Ngươi từ đâu đến? Kể rõ một chút. Có ngày ta sẽ đến làm khách.
 
-Tu sĩ không dám giấu. Hắn tên Đới Hao, là nội đình cung phụng [?] của vương triều Ngu thị, địa vị không cao trong nhóm ấy nhưng quyền lớn hơn cung phụng bên ngoài. Hồi Man Hoang xâm lấn, lão hoàng đế cùng thái tử trốn vào bí cảnh nhỏ là trọng bảo sư môn hắn, mang theo mấy ngàn hoàng thân và tiên sư gia phả. Một hoàng tử thứ bị bỏ lại, mặc long bào giữ nước. Về sau vị tân đế ấy còn nhận tu sĩ Yêu tộc làm “cha hoàng đế”, tự hạ mình thành “con hoàng đế”. Đám mưu sĩ Giáp Tử trướng đã sớm bày kế [?], khiến từ triều đình đến giang hồ, lễ nhạc sụp đổ, lòng người bị bóc trần trong mấy năm ngắn ngủi.
+Tu sĩ không dám giấu. Hắn tên Đới Hao, là nội mạc cung phụng của vương triều Ngu thị, địa vị trong nội mạc không cao nhưng quyền lớn hơn ngoại mạc cung phụng và khách khanh. Hồi Man Hoang xâm lấn, lão hoàng đế cùng thái tử trốn vào bí cảnh nhỏ là trọng bảo sư môn hắn, mang theo mấy ngàn hoàng thân và tiên sư gia phả. Một hoàng tử thứ bị bỏ lại, mặc long bào giữ nước. Về sau vị tân đế ấy còn nhận tu sĩ Yêu tộc làm “cha hoàng đế”, tự hạ mình thành “con hoàng đế”. Đám mưu sĩ Giáp Tử trướng đã sớm bày kế, khiến từ triều đình đến giang hồ, lễ nhạc sụp đổ, lòng người bị bóc trần trong mấy năm ngắn ngủi.
 
 Chiến tranh qua đi, lão hoàng đế cùng thái tử từ bí cảnh trở về, thuận thế thu lại sơn hà cũ, ban mấy chiếu tự nhận lỗi. Ngu thị và sư môn Đới Hao lại dựa vào một đại môn phái từ phương bắc, chẳng mấy năm đã phồn thịnh. Đới Hao vừa kể vừa dò sắc mặt Trần Bình An, thấy hắn vẫn cười mới tạm yên lòng.
 
-- Bí cảnh của sư môn ngươi có bốn cảnh nổi tiếng: giếng Lục Châu, đầm Gọi Rồng, chợ núi Bạch Ngọc và cây treo kiếm, đúng chứ? - Trần Bình An hỏi. - Kể kỹ cho ta nghe. Ta thích nhất chuyện núi sông và kỳ nhân. Tổ sư Cao Thái Thư [?] của ngươi cũng là một Kim Đan sắp phá cảnh? Một nhà hai Kim Đan, quả là tiên gia hào phiệt, đủ sức nâng đỡ quốc vận Ngu thị.
+- Bí cảnh của sư môn ngươi có bốn cảnh nổi tiếng: giếng Lục Châu, đầm Gọi Rồng, chợ núi Bạch Ngọc và cây treo kiếm, đúng chứ? - Trần Bình An hỏi. - Kể kỹ cho ta nghe. Ta thích nhất chuyện núi sông và kỳ nhân. Tổ sư Cao Thái Thư của ngươi cũng là một Kim Đan sắp phá cảnh? Một nhà hai Kim Đan, quả là tiên gia hào phiệt, đủ sức nâng đỡ quốc vận Ngu thị.
 
 Đới Hao cười gượng. Trước đây hắn cũng từng nghĩ thế. Ở Ngu thị, hắn chỉ dưới vị hộ quốc chân nhân giấu tu vi và một đại tướng quân võ phu Viễn Du cảnh. Nhưng sau chiến tranh, tu sĩ Đồng Diệp châu gặp người ngoài châu phải tự hạ mình một cảnh, gặp người Bảo Bình hay Bắc Câu Lô càng phải hạ hai cảnh mới biết mình đứng đâu.
 
@@ -446,25 +448,25 @@ Tiên gia Đồng Diệp châu vốn thưa thớt so với diện tích sơn hà
 
 Bốn cảnh sư môn hắn thực ra rất giỏi kiếm tiền. Giếng Lục Châu được đồn giúp nữ tử giữ dung nhan. Đầm Gọi Rồng nuôi giống gần với giao long, chứ không có chân long. Chợ núi Bạch Ngọc nằm giữa vách đá trắng, có ba mươi sáu động lớn nhỏ và hồ tuyết ngàn năm trên đỉnh. Sư môn tự gọi nơi đó là Bạch Ngọc động thiên, dù chẳng thuộc ba mươi sáu tiểu động thiên thật. Trong chợ có cung điện ngọc nửa thật nửa ảo. Trăm năm một lần hiện cơ duyên, khi là bảo vật, khi là bí tịch, để đích truyền tranh lấy.
 
-Cây treo kiếm càng chỉ là chuyện được thổi phồng. Một kiếm tu Nguyên Anh trẻ tuổi từng say rượu nghỉ ở đó, ngắm chợ núi và tiện tay treo bội kiếm lên cây. Khi vị ấy lên thượng ngũ cảnh, tổ sư Cao Thái Thư [?] đọc công báo, lập tức dựng bia “hệ kiếm” dưới gốc cây.
+Cây treo kiếm càng chỉ là chuyện được thổi phồng. Một kiếm tu Nguyên Anh trẻ tuổi từng say rượu nghỉ ở đó, ngắm chợ núi và tiện tay treo bội kiếm lên cây. Khi vị ấy lên thượng ngũ cảnh, tổ sư Cao Thái Thư đọc công báo, lập tức dựng bia “hệ kiếm” dưới gốc cây.
 
 Trần Bình An hỏi giếng Lục Châu có thật giúp trú nhan. Đới Hao nhỏ giọng thú nhận chỉ là chiêu buôn bán. Họ năm nào cũng chở tuyết hồ về đổ vào giếng, nghiền hoa cỏ cho nước có màu, rồi mời nữ tu nổi tiếng cùng hoàng hậu Ngu thị nói lời tốt. Trần Bình An nghe xong gật gù, tựa như rất tán thưởng.
 
-Hắn chợt hỏi: Ngu thị cách đây xa, Hầu gia Lão Long thành mà họ dựa vào cũng chỉ là một vọng tộc, chẳng phải tông môn đỉnh cao. Bằng đâu sư môn Đới Hao dám tới Thái Bình sơn tranh đất với Vạn Dao tông và Tiểu Long Diêu [?]? Đới Hao vội đổ cho tổ sư, bảo mình chỉ tuân lệnh. Hắn lại giải thích Hầu gia có một người đọc sách chiến công hiển hách, giờ là quân tử thư viện Quan Hồ, có thể sẽ làm phó sơn trưởng thư viện ở Đồng Diệp châu [?]. Người ấy tuy không thân với gia tộc, Ngu thị vẫn không dám xem nhẹ quan hệ này.
+Hắn chợt hỏi: Ngu thị cách đây xa, Hầu gia Lão Long thành mà họ dựa vào cũng chỉ là một vọng tộc, chẳng phải tông môn đỉnh cao. Bằng đâu sư môn Đới Hao dám tới Thái Bình sơn tranh đất với Vạn Dao tông và Tiểu Long Tưu? Đới Hao vội đổ cho tổ sư, bảo mình chỉ tuân lệnh. Hắn lại giải thích Hầu gia có một người đọc sách chiến công hiển hách, giờ là quân tử thư viện Quan Hồ, có thể sẽ làm phó sơn trưởng thư viện ở Đồng Diệp châu. Người ấy tuy không thân với gia tộc, Ngu thị vẫn không dám xem nhẹ quan hệ này.
 
 Trần Bình An cười rằng tu sĩ Đồng Diệp châu giờ còn phải dò cả tin nhỏ bên Bảo Bình châu. Đới Hao chỉ biết thở dài: Bảo Bình châu hôm nay quả thật khó lường.
 
 - Chuyện hôm nay, ngươi cứ xem như chưa xảy ra. Biết đâu sau này ta đến sư môn ngươi bái phỏng. Đới đạo hữu kể nhiều chuyện, ta được lợi không ít.
 
-Đới Hao cúi người thật thấp, nói được thần tiên hạ phàm hỏi chuyện là phúc đức đời trước. Trần Bình An vỗ vai hắn, dặn về nhà phải nhớ điều gì không được nói thì đánh chết cũng không nói, tùy tiện bịa cớ qua ải. Còn vị Nguyên Anh của Tiểu Long Diêu [?], hắn sẽ giúp “hòa giải”, bảo đảm không để đối phương ghi thù.
+Đới Hao cúi người thật thấp, nói được thần tiên hạ phàm hỏi chuyện là phúc đức đời trước. Trần Bình An vỗ vai hắn, dặn về nhà phải nhớ điều gì không được nói thì đánh chết cũng không nói, tùy tiện bịa cớ qua ải. Còn vị Nguyên Anh của Tiểu Long Tưu, hắn sẽ giúp “hòa giải”, bảo đảm không để đối phương ghi thù.
 
 Đới Hao càng nghe càng căng thẳng. Hắn và vị Nguyên Anh kia vốn giao tình không tệ, thường cùng xem cảnh trăng trong gương hoa trong nước. Cần gì hòa giải? Nhưng Trần Bình An vừa liếc, hắn lập tức cảm ơn đến “cảm động rơi nước mắt”.
 
-Thấy ánh mắt vẫn không ổn, Đới Hao hiểu ý. Hắn lấy một thỏi mực cổ dâng bằng hai tay. Tên mực là “Nguyệt Hạ Tùng đạo nhân mặc” [?]. Đêm trăng trên mặt mực có tiểu đạo nhân xuất hiện, tự xưng “Hắc Tùng sứ giả, Mặc Tinh thần tử” [?]. Vật ấy vốn từ cung đình một vương triều Trung Thổ, xưa chỉ ban cho văn quan trẻ có tài của Hàn Lâm viện.
+Thấy ánh mắt vẫn không ổn, Đới Hao hiểu ý. Hắn lấy một thỏi mực cổ dâng bằng hai tay. Tên mực là “Nguyệt Hạ Tùng đạo nhân mặc”. Đêm trăng trên mặt mực có tiểu đạo nhân xuất hiện, tự xưng “Hắc Tùng sứ giả, Mặc Tinh thần tử”. Vật ấy vốn từ cung đình một vương triều Trung Thổ, xưa chỉ ban cho văn quan trẻ có tài của Hàn Lâm viện.
 
 Trần Bình An nhận mực, phẩy tay cho hắn đi. Đới Hao cố giữ vẻ bình tĩnh, ngự gió mỗi lúc một nhanh, chớp mắt đã mất hút. Trần Bình An siết tay, định bóp nát thỏi mực. Khương Thượng Chân bảo không cần thì bán cho mình. Trần Bình An mỉm cười, thu nó vào tay áo.
 
-Thấy hắn đã mệt, Khương Thượng Chân chủ động đi xử lý vị Nguyên Anh Tiểu Long Diêu [?]. Hắn làm việc còn cẩn thận hơn Trần Bình An, nên Trần Bình An gật đầu, về bậc thang sơn môn ngồi xuống. Hắn bắt đầu hiểu thêm giấc mộng vấn tâm thứ hai của Thôi Sàm [?].
+Thấy hắn đã mệt, Khương Thượng Chân chủ động đi xử lý vị Nguyên Anh Tiểu Long Tưu. Hắn làm việc còn cẩn thận hơn Trần Bình An, nên Trần Bình An gật đầu, về bậc thang sơn môn ngồi xuống. Hắn bắt đầu hiểu thêm giấc mộng vấn tâm thứ hai của Thôi Sàm.
 
 Dương Phác cầm bầu rượu rỗng, đứng lên cáo từ về thư viện. Trần Bình An đứng dậy ôm quyền, xin thứ lỗi không tiễn xa. Rồi hắn đưa thỏi mực vừa nhận cho Dương Phác:
 
@@ -472,11 +474,11 @@ Dương Phác cầm bầu rượu rỗng, đứng lên cáo từ về thư việ
 
 Dương Phác nhìn bầu rượu, lại nhìn thỏi mực, nhận lấy và thi lễ.
 
-Khương Thượng Chân trở lại, ném cho Trần Bình An một hòn đá đen. Đừng xem thường, vật ấy có lai lịch từ xưa [?], chỉ vì chủ nhân không biết giá nên dùng vào chuyện xem cảnh trăng trong gương. Có nó, người ta xem được cảnh trăng trong gương khắp một châu [?]. Nếu Tuân lão nhi còn sống, hẳn phải tranh một phen. Tuân Uyên còn nhờ hắn chuyển lời: năm ấy lão làm việc chưa chu toàn, nhưng vẫn không cho rằng mình sai.
+Khương Thượng Chân trở lại, ném cho Trần Bình An một hòn đá đen. Đừng xem thường, vật ấy là một khối đá của Diễm Dự Đôi năm xưa, chỉ vì chủ nhân không biết giá nên dùng vào chuyện xem cảnh trăng trong gương. Có nó, người ta xem được cảnh trăng trong gương khắp một châu. Nếu Tuân lão nhi còn sống, hẳn phải tranh một phen. Tuân Uyên còn nhờ hắn chuyển lời: năm ấy lão làm việc chưa chu toàn, nhưng vẫn không cho rằng mình sai.
 
 Trần Bình An nói hắn hiểu. Ân oán riêng không cản được việc hắn kính Tuân tiền bối là một hào kiệt. Khương Thượng Chân bảo một câu ấy đã đủ. Tuân lão nhi ngoài mặt không biết xấu hổ, thật ra coi trọng thể diện nhất, chỉ vì làm tông chủ nên nhiều chuyện chẳng theo ý mình.
 
-Trần Bình An hỏi Tả sư huynh. Khương Thượng Chân chưa có tin chắc. Có người nói Tả Hữu và kiếm tu cảnh mười bốn Tiêu Tiêu [?] qua một cửa Quy Khư trên biển sang Man Hoang hỏi kiếm. Lại có người bảo hai vị phá màn trời, tới chiến trường cổ ngoài trời. Chỉ biết đến nay Tả Hữu chưa về.
+Trần Bình An hỏi Tả sư huynh. Khương Thượng Chân chưa có tin chắc. Có người nói Tả Hữu và kiếm tu cảnh mười bốn Tiêu Tiêu qua một cửa Quy Khư trên biển sang Man Hoang hỏi kiếm. Lại có người bảo hai vị phá màn trời, tới chiến trường cổ ngoài trời. Chỉ biết đến nay Tả Hữu chưa về.
 
 Hắn lại hỏi thủy thần Mai Hà và Thanh Hổ cung ở Thiên Khuyết phong. Thanh Hổ cung đã dời tổ sư đường sang Bảo Bình châu, trở thành cung phụng Đại Ly, phát triển rất khá. Có vị bạn cũ suýt chẳng muốn về nam nữa. Còn thành Thận Cảnh của Đại Tuyền và Mai Hà nương nương, Khương Thượng Chân bảo hắn tự đi xem, nhất định không thất vọng. Trần Bình An nhẹ người.
 
@@ -484,11 +486,11 @@ Khương Thượng Chân chủ động nhắc đến Văn Hải Chu Mật từng
 
 - Đáng sợ thật. Ta chẳng thấy rõ mà vẫn thấy đáng sợ. Đại trận Bảo Bình châu năm ấy khép lại, chẳng ai biết bên trong xảy ra gì. Văn miếu đã xem chuyện ấy là đại cấm kỵ. Chỉ những người như Phù Lục Vu Huyền và đại thiên sư mới biết chân tướng. Cựu tông chủ Ngọc Khuê tông chúng ta cũng chưa đủ tư cách.
 
-Trần Bình An đỡ trán. Trong ba giấc mơ ở Tạo Hóa quật, có một giấc mơ về người đầu tiên khai thiên, người sau đó lên trời, rồi những người phía sau, từ vài người thành vài chục người [?]. Giấc mơ lặp lại mà hắn chẳng nhìn rõ, cũng chẳng nhớ nổi một gương mặt. Hắn nén đau hỏi Lạc Phách sơn và địa giới Bắc Nhạc. Khương Thượng Chân trấn an núi sông đều bình an, bằng không hắn đã chạy về quê Trần Bình An từ lâu. Trần Bình An ngồi xuống, mu bàn tay áp trán.
+Trần Bình An đỡ trán. Trong ba giấc mơ ở Tạo Hóa quật, có một giấc mơ về người đầu tiên khai thiên, người sau đó lên trời, rồi những người phía sau, từ vài người thành vài chục người. Giấc mơ lặp lại mà hắn chẳng nhìn rõ, cũng chẳng nhớ nổi một gương mặt. Hắn nén đau hỏi Lạc Phách sơn và địa giới Bắc Nhạc. Khương Thượng Chân trấn an núi sông đều bình an, bằng không hắn đã chạy về quê Trần Bình An từ lâu. Trần Bình An ngồi xuống, mu bàn tay áp trán.
 
 Khương Thượng Chân ngồi bên, cười hỏi hắn có biết cô nương Yêu tộc tên Xa Nguyệt không. Cô gái mặt tròn, áo bông giày vải, tính tình thật thà, có lẽ là Yêu tộc hiếm hoi được Hạo Nhiên thành tâm đón nhận. Hắn mong được gặp lại nàng.
 
-Sau đại chiến, người ta đều nói hai lớp thiên tài tu sĩ liên tiếp xuất hiện. Linh khí và khí số của Hạo Nhiên, Man Hoang cùng những thiên hạ bị cuốn vào chiến tranh đã đảo lộn. Lớp đầu ít người, nổi bật là mười người trẻ tuổi và mười người dự khuyết của các thiên hạ, cùng những kiếm tiên trẻ do Ninh Diêu dẫn đầu, đối ứng với Bách Kiếm Tiên Thác Nguyệt sơn. Lớp sau không còn quá trẻ. Họ từng ẩn tu, che giấu cảnh giới, hoặc chưa có danh, rồi nổi lên giữa loạn thế như sao nối thành dải. Tân tông chủ Ngọc Khuê tông Vi Huỳnh là một ví dụ, đã phá vào Tiên Nhân cảnh giữa những trận chém giết. Còn có các kiếm tiên Từ Quân, Từ Sưởng [?] ở Khu Sơn độ và bên Lưu thị Ngai Ngai châu. Người hiếu sự bắt đầu gom điệp báo, công báo các châu, xếp tên và đoán xem họ sẽ đi đến đâu.
+Sau đại chiến, người ta đều nói hai lớp thiên tài tu sĩ liên tiếp xuất hiện. Linh khí và khí số của Hạo Nhiên, Man Hoang cùng những thiên hạ bị cuốn vào chiến tranh đã đảo lộn. Lớp đầu ít người, nổi bật là mười người trẻ tuổi và mười người dự khuyết của các thiên hạ, cùng những kiếm tiên trẻ do Ninh Diêu dẫn đầu, đối ứng với Bách Kiếm Tiên Thác Nguyệt sơn. Lớp sau không còn quá trẻ. Họ từng ẩn tu, che giấu cảnh giới, hoặc chưa có danh, rồi nổi lên giữa loạn thế như sao nối thành dải. Tân tông chủ Ngọc Khuê tông Vi Huỳnh là một ví dụ, đã phá vào Tiên Nhân cảnh giữa những trận chém giết. Còn có các kiếm tiên Từ Quân, Từ Sường ở Khu Sơn độ và bên Lưu thị Ngai Ngai châu. Người hiếu sự bắt đầu gom điệp báo, công báo các châu, xếp tên và đoán xem họ sẽ đi đến đâu.
 
 Trần Bình An lắc đầu:
 

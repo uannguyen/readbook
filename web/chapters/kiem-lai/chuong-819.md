@@ -28,7 +28,7 @@ Trần Bình An trêu:
 
 - Ta thấy ngươi cũng không kém.
 
-- Nếu chỉ có một mình con đến gõ cửa, bên này không mở cửa cũng chẳng sao. Nhưng sư phụ đã đích thân tới, Diệp Vân Vân ít nhất nên ra mặt. Bà ấy mới dừng ở võ phu chỉ cảnh[?] mà khí lượng đã không lớn.
+- Nếu chỉ có một mình con đến gõ cửa, bên này không mở cửa cũng chẳng sao. Nhưng sư phụ đã đích thân tới, Diệp Vân Vân ít nhất nên ra mặt. Bà ấy mới dừng ở võ phu chỉ cảnh mà khí lượng đã không lớn.
 
 - Ra ngoài rồi mới biết trời cao đất rộng. Đừng quá coi trọng mình.
 
@@ -42,13 +42,13 @@ Trần Bình An cảm ơn nàng rồi đi theo lối nhỏ xuyên rừng trúc. 
 
 Duyên với bậc trưởng bối, quả thật không tự nhiên rơi từ trên trời xuống.
 
-Khoảng sân rộng đến mức có thể dùng làm diễn võ trường. Tiết Hoài đang luận bàn với Quách Bạch Chỉ. Tiết Hoài là võ phu Viễn Du cảnh, nên chủ động áp xuống một cảnh. Quách Bạch Chỉ chừng hai mươi tuổi, vừa vào Kim Thân cảnh không lâu, nhưng đều từng phá cảnh với tư chất “mạnh nhất” ở cảnh giới thứ sáu và thứ bảy[?]. Vì vậy trận luận bàn này không thể nói ai bắt nạt ai.
+Khoảng sân rộng đến mức có thể dùng làm diễn võ trường. Tiết Hoài đang luận bàn với Quách Bạch Lục. Tiết Hoài là võ phu Viễn Du cảnh, nên chủ động áp xuống một cảnh. Quách Bạch Lục chừng hai mươi tuổi, vừa vào Kim Thân cảnh không lâu, nhưng đều từng phá cảnh với tư chất “mạnh nhất” ở cảnh giới thứ sáu và thứ bảy. Vì vậy trận luận bàn này không thể nói ai bắt nạt ai.
 
-Diệp Vân Vân đứng dưới mái hiên, chỉ điểm hai người ra quyền. Bên cạnh bà là Diệp Dĩ Nguy, một nữ tu trẻ của Bồ Sơn Diệp thị. Nàng mặc váy Tương Thủy Long Nữ tiên y, cổ tay đeo chuỗi minh châu luyện từ ngọc trai ở Tứ Thủy Hố[?]. Khó trách Khương Thượng Chân có quan hệ tốt với Vân Thảo đường.
+Diệp Vân Vân đứng dưới mái hiên, chỉ điểm hai người ra quyền. Bên cạnh bà là Diệp Toàn Cơ, một nữ tu trẻ của Bồ Sơn Diệp thị. Nàng mặc váy Tương Thủy Long Nữ tiên y, cổ tay đeo chuỗi minh châu luyện từ ngọc trai ở Lục Thủy Khanh. Khó trách Khương Thượng Chân có quan hệ tốt với Vân Thảo đường.
 
 Trần Bình An đứng ở cửa sân ôm quyền hành lễ. Diệp Vân Vân cũng ôm quyền đáp lại. Hắn không vòng qua hai người đang giao đấu để đi vào mái hiên, chỉ khẽ giơ tay, ý bảo bà cứ tiếp tục dạy quyền cho hai vãn bối. Diệp Vân Vân gật đầu, không khách khí với “Tào Mạt”. Bà cũng chẳng cho rằng chỉ nhìn một trận là người ngoài có thể trộm hết quyền pháp Bồ Sơn.
 
-Bùi Tiền không nhìn kỹ trận đấu, ánh mắt đặt nhiều hơn lên phong cảnh. Trần Bình An thì chẳng cố tránh. Cơ hội khó được, nhìn hai người ra quyền có thể đoán ít nhiều về quyền lý của Võ thánh Ngô Cầu[?] và Vân Thảo đường.
+Bùi Tiền không nhìn kỹ trận đấu, ánh mắt đặt nhiều hơn lên phong cảnh. Trần Bình An thì chẳng cố tránh. Cơ hội khó được, nhìn hai người ra quyền có thể đoán ít nhiều về quyền lý của Võ thánh Ngô Cầu và Vân Thảo đường.
 
 Dĩ nhiên đó cũng nhờ cảnh giới của hắn đã cao. Nếu là Trần Bình An thuở mới học quyền, chừng ba hay năm cảnh, có lẽ còn phải mặt dày xin đối phương đánh chậm lại, bằng không hắn xem cũng chẳng hiểu.
 
@@ -60,7 +60,7 @@ Hắn truyền âm cho Bùi Tiền:
 
 Bùi Tiền hiểu ngay. Trần Bình An cười hỏi:
 
-- Nếu để ngươi áp cảnh, cùng Quách Bạch Chỉ hỏi quyền thì sao?
+- Nếu để ngươi áp cảnh, cùng Quách Bạch Lục hỏi quyền thì sao?
 
 - Một quyền là ngã. Tính Thần Nhân Lôi Cổ thức thành một quyền ấy. Đổi sang quyền chiêu khác, có lẽ phải hai ba quyền.
 
@@ -68,7 +68,7 @@ Thấy sư phụ định nói gì, nàng vội bổ sung:
 
 - Con nói là áp xuống cảnh giới thứ sáu. Con không hề khinh thường đích truyền của Võ thánh đâu. Muốn khinh thường thì phải áp xuống cảnh giới thứ năm.
 
-Trần Bình An vẫn mỉm cười, vẻ mặt hết sức ung dung. Thật ra ý hắn là muốn Bùi Tiền áp về Kim Thân cảnh, luận bàn cùng cảnh với Quách Bạch Chỉ.
+Trần Bình An vẫn mỉm cười, vẻ mặt hết sức ung dung. Thật ra ý hắn là muốn Bùi Tiền áp về Kim Thân cảnh, luận bàn cùng cảnh với Quách Bạch Lục.
 
 Chuyện này quả khó nói tiếp.
 
@@ -80,7 +80,7 @@ Bùi Tiền cảm thán:
 
 Trần Bình An giữ nụ cười:
 
-- Vậy cứ cố gắng tiếp, không thì cần sư phụ làm gì. Ngươi cũng không cần cố tình tránh nhìn quyền pháp của họ. Làm vậy lại như tự nhận trong lòng có ý trộm quyền. Cứ quang minh chính đại mà xem, Diệp Vân Vân sẽ không để bụng. Biết đâu sau này Quách Bạch Chỉ còn chủ động lên núi Lạc Phách, tìm “Trịnh Tiền” hỏi quyền.
+- Vậy cứ cố gắng tiếp, không thì cần sư phụ làm gì. Ngươi cũng không cần cố tình tránh nhìn quyền pháp của họ. Làm vậy lại như tự nhận trong lòng có ý trộm quyền. Cứ quang minh chính đại mà xem, Diệp Vân Vân sẽ không để bụng. Biết đâu sau này Quách Bạch Lục còn chủ động lên núi Lạc Phách, tìm “Trịnh Tiền” hỏi quyền.
 
 Bùi Tiền gãi đầu.
 
@@ -88,27 +88,27 @@ Quyền pháp Vân Thảo đường huyền diệu, bước quyền thung tựa 
 
 Họ còn giỏi “đổi quyền”: tự mình đánh hai ba quyền, chỉ để đổi lấy một quyền của đối phương trúng vào người. Đó gần như là “đạo tiếp khách” riêng của võ phu Vân Thảo đường. Nếu liều mạng giữa người cùng cảnh, Bồ Sơn có tiếng “một quyền định sinh tử”.
 
-Bởi vậy Khương Thượng Chân mới dặn Diệp Vân Vân chớ tùy tiện luận bàn với Võ thánh Ngô Cầu[?]. Quyền của vị Võ thánh ấy nặng đến mức gần như chẳng có võ đức; quyền cước Diệp Vân Vân cũng không nhẹ, tàn nhẫn chẳng kém.
+Bởi vậy Khương Thượng Chân mới dặn Diệp Vân Vân chớ tùy tiện luận bàn với Võ thánh Ngô Cầu. Quyền của vị Võ thánh ấy nặng đến mức gần như chẳng có võ đức; quyền cước Diệp Vân Vân cũng không nhẹ, tàn nhẫn chẳng kém.
 
-Võ phu chỉ cảnh Vương Nhật Khải[?] ở Bắc Câu Lô Châu từng nói Bái A Hương của Lôi Công miếu đánh quyền như cô nương, còn Diệp Vân Vân của Vân Thảo đường đánh như đàn ông. A Hương không gả cho Hoàng Y Vân[?] thật đáng tiếc.
+Võ phu chỉ cảnh Vương Phó Kỳ ở Bắc Câu Lô Châu từng nói Bái A Hương của Lôi Công miếu đánh quyền như cô nương, còn Diệp Vân Vân của Vân Thảo đường đánh như đàn ông. A Hương không gả cho Hoàng Y Vân thật đáng tiếc.
 
 Bùi Tiền nhìn kỹ hơn một chút, cố nhịn mấy lần, cuối cùng vẫn truyền âm cho sư phụ:
 
-- Quách Bạch Chỉ ra quyền đẹp, đối địch cũng lão luyện, nhưng chịu đòn nặng không tốt. Theo cách nói của sư phụ, nàng ấy mới học được nửa phần quyền. Nếu trong trận sinh tử mà hơi rơi vào thế yếu, sẽ phiền toái lớn. Tiết Hoài thì quyền quá cứng, ngay cả lúc áp cảnh cũng để lộ sơ hở khắp nơi, quyền ý vì thế ngưng trệ. Sư phụ, Võ thánh Ngô Cầu và Diệp Vân Vân dạy quyền chưa hết lòng sao?
+- Quách Bạch Lục ra quyền đẹp, đối địch cũng lão luyện, nhưng chịu đòn nặng không tốt. Theo cách nói của sư phụ, hắn mới học được nửa phần quyền. Nếu trong trận sinh tử mà hơi rơi vào thế yếu, sẽ phiền toái lớn. Tiết Hoài thì quyền quá cứng, ngay cả lúc áp cảnh cũng để lộ sơ hở khắp nơi, quyền ý vì thế ngưng trệ. Sư phụ, Võ thánh Ngô Cầu và Diệp Vân Vân dạy quyền chưa hết lòng sao?
 
 - Xem nhiều, nói ít.
 
 Bùi Tiền “ồ” một tiếng.
 
-Quách Bạch Chỉ là khai sơn đại đệ tử của Ngô Cầu, rất có thể cũng là đệ tử quan môn, được chân truyền quyền pháp. Tiết Hoài cũng được Diệp Vân Vân coi trọng. Hai người hỏi quyền chừng nửa nén hương nhưng thật sự chạm quyền chỉ ba lần. Quyền lộ đều chất phác, tự nhiên, không có những thế đẹp mắt kiểu giang hồ, chẳng nhảy nhót hay cố tình kéo xa, càng không hò hét lấy khí thế. Người ngoài xem náo nhiệt hẳn sẽ thấy nhạt nhẽo. Nếu đem mỗi hai bộ quyền giá ấy mở võ quán, bảo đảm làm ăn ế ẩm.
+Quách Bạch Lục là khai sơn đại đệ tử của Ngô Cầu, rất có thể cũng là đệ tử quan môn, được chân truyền quyền pháp. Tiết Hoài cũng được Diệp Vân Vân coi trọng. Hai người hỏi quyền chừng nửa nén hương nhưng thật sự chạm quyền chỉ ba lần. Quyền lộ đều chất phác, tự nhiên, không có những thế đẹp mắt kiểu giang hồ, chẳng nhảy nhót hay cố tình kéo xa, càng không hò hét lấy khí thế. Người ngoài xem náo nhiệt hẳn sẽ thấy nhạt nhẽo. Nếu đem mỗi hai bộ quyền giá ấy mở võ quán, bảo đảm làm ăn ế ẩm.
 
 Diệp Vân Vân lên tiếng:
 
 - Nghỉ một nén nhang. Lát nữa Tiết Hoài không cần áp cảnh.
 
-Tiết Hoài và Quách Bạch Chỉ cùng lui một bước, ôm quyền với nhau.
+Tiết Hoài và Quách Bạch Lục cùng lui một bước, ôm quyền với nhau.
 
-Chủ khách vào đại sảnh an tọa, hai võ phu trẻ vẫn ở ngoài sân. Diệp Dĩ Nguy dâng trà Vân Thủy Độ. Tên nghe như trà vụn, nhưng hương vị rất ngon, thuộc hàng mười thứ danh trà trên núi Đồng Diệp châu.
+Chủ khách vào đại sảnh an tọa, hai võ phu trẻ vẫn ở ngoài sân. Diệp Toàn Cơ dâng trà Lạn Thằng ở Vân Thủy Độ. Tên nghe như trà vụn, nhưng hương vị rất ngon, thuộc hàng mười thứ danh trà trên núi Đồng Diệp châu.
 
 Bùi Tiền định đứng sau lưng sư phụ, bị Trần Bình An bảo ngồi. Hắn nhìn nàng ngồi ngay ngắn, bất giác nhớ tiểu cô nương đen như than năm nào: hễ nằm được thì không ngồi, ngồi được thì chẳng đứng. Mỗi lần nghỉ chân đi xa, thấy bàn ghế là chạy đến giành chỗ trước. Thuở ấy nàng nhỏ đến mức ngồi trên ghế mà hai chân còn chưa chạm đất.
 
@@ -124,7 +124,7 @@ Thấy Tào Mạt áo xanh dáng vẻ như người đọc sách, bà không ti�
 
 Lục Ung, vị lão Nguyên Anh của Thanh Hổ cung, nay đã là đại tông sư luyện đan nổi danh. Tọa Vong đan là một trong những bản lĩnh giữ nhà của ông. Đan giúp tu sĩ tĩnh tâm dưỡng thần, bồi bổ tâm khiếu, trừ những tai họa ngầm nhỏ bé trong cơ thể. Nhưng luyện đan rất khó, tốn nhiều thiên tài địa bảo, lại đòi hỏi thiên thời địa lợi và linh khí riêng có của Thanh Cảnh sơn. Năm xưa tổ sư đường Đồng Diệp tông thưởng cho Địa tiên có công, thỉnh thoảng mới có mấy viên.
 
-Võ phu không phải không dùng được, nhưng Lục Ung từng nói với một “Trần công tử” rằng đem Tọa Vong đan cho đám võ phu chỉ biết đứt đầu lộ[?] chẳng khác nào trâu nhai mẫu đơn. Riêng với những người đang đứng trước ngưỡng cửa võ đạo ở Bồ Sơn, một lò đan ấy lại là than sưởi giữa ngày tuyết.
+Võ phu không phải không dùng được, nhưng Lục Ung từng nói với một “Trần công tử” rằng đem Tọa Vong đan cho đám võ phu chỉ biết đoạn đầu lộ chẳng khác nào trâu nhai mẫu đơn. Riêng với những người đang đứng trước ngưỡng cửa võ đạo ở Bồ Sơn, một lò đan ấy lại là than sưởi giữa ngày tuyết.
 
 Vì vậy Tào Mạt đúng là biết làm người. Nếu đôi bên vốn không có hiềm khích, Diệp Vân Vân sẽ lập tức hỏi giá. Tọa Vong đan có tiền cũng khó mua, dù đắt mấy bà cũng muốn mua càng nhiều càng tốt. Nhưng Thanh Hổ cung trước nay chỉ đem đan dược ấy làm nhân tình với những tông môn lớn như Đồng Diệp tông hay Thái Bình sơn, chưa tới lượt Bồ Sơn. Huống chi Lục Ung còn nổi tiếng là Địa tiên xem nhẹ võ phu thuần túy nhất một châu.
 
@@ -132,7 +132,7 @@ Trần Bình An nâng chén trà, cười:
 
 - Tiền bối hiểu lầm rồi. Là vãn bối chưa nói rõ. Vãn bối chỉ dám bảo đảm Lục lão thần tiên sẽ bán cho Vân Thảo đường theo giá Thanh Hổ cung không lời cũng không lỗ. Bây giờ ta còn chẳng biết họ có sẵn Tọa Vong đan hay không. Nhưng chỉ cần đan ra lò, Lục lão thần tiên sẽ báo cho Bồ Sơn trước. Mua hay không, xin để Vân Thảo đường tự quyết.
 
-Mắt Diệp Dĩ Nguy sáng lên. Nếu gia pháp Bồ Sơn không nghiêm, nàng đã lên tiếng khuyên tổ sư nãi nãi nhận lời.
+Mắt Diệp Toàn Cơ sáng lên. Nếu gia pháp Bồ Sơn không nghiêm, nàng đã lên tiếng khuyên tổ sư nãi nãi nhận lời.
 
 Bùi Tiền trông như đang ngồi ngẩn ra, thật ra luôn chú ý thần sắc và lời nói của sư phụ. Sư phụ xử sự quả lão luyện, tiến lui đều có đường. Diệp Vân Vân mà vui vẻ nhận lễ ngay, hắn hẳn sẽ thuận nước đẩy thuyền tặng không đan dược. Nếu bà khách sáo, hắn đổi thành một vụ mua bán có tình hương hỏa của ba bên nối lại. Nếu đến thế bà vẫn không nhận, hôm nay hắn đã chủ động tới tạ lỗi, cũng có thể dừng ở đó.
 
@@ -166,7 +166,7 @@ Trần Bình An lắc đầu:
 
 Diệp Vân Vân đích thân tiễn họ qua cửa nguyệt động. Nếu Tào Mạt không khéo léo xin dừng bước, bà còn định đưa đến tận cổng phủ.
 
-Trên đường trở vào, Diệp Dĩ Nguy truyền âm:
+Trên đường trở vào, Diệp Toàn Cơ truyền âm:
 
 - Tổ sư nãi nãi, Tào tiên sinh có tính tình rất tốt. Lúc con pha trà, hắn cũng gật đầu cảm ơn.
 
@@ -178,19 +178,19 @@ Diệp Vân Vân đáp:
 
 Bà còn nửa câu không tiện nói với vãn bối: Tào Mạt này quá thông minh.
 
-Diệp Dĩ Nguy vẫn không tin hẳn:
+Diệp Toàn Cơ vẫn không tin hẳn:
 
 - Hắn có thật sự giúp chúng ta mua được một lò Tọa Vong đan ở Thiên Khuyết phong không? Nhân tình này đâu nhỏ. Lục lão cung chủ vì chuyện xưa mà rất ghét võ phu.
 
 Sự huyền diệu của Tọa Vong đan còn ở chỗ nó như đặt hai môn thần trấn cửa tâm của tu sĩ, giúp trừ tà tránh uế. Khi luyện khí sĩ tọa vong nhập định, tâm thần chìm vào tiểu thiên địa, đan dược còn tựa một bộ pháp bào lông vũ khoác lên người Địa tiên Kim Đan, Nguyên Anh. Bởi thế nó có mỹ danh “Vũ Y hoàn”.
 
-Chuyện Lục Ung ghét võ phu cũng có nguyên do. Năm xưa một chân nhân Thanh Hổ cung đang hộ đạo cho đệ tử xuống núi thì bị võ phu Viễn Du cảnh đánh trọng thương, Kim Đan vỡ nát, đại đạo đoạn tuyệt. Về sau sư phụ của võ phu ấy lại bị Võ thánh Ngô Cầu[?] đánh trọng thương, cần Tọa Vong đan giữ mạng. Tên võ phu đích thân tới Thanh Hổ cung cúi đầu cầu thuốc, Lục Ung chỉ đóng cửa không gặp. Vị sư phụ chỉ cảnh[?] cầm cự mười năm rồi chết. Nếu có vài lò Tọa Vong đan, lão có thể sống thêm năm sáu năm nữa. Ân oán trên núi xoay chuyển chẳng khác phong thủy; người ngoài xem chuyện cười thì cứ lén xem, có bật cười cũng đừng quá lớn tiếng.
+Chuyện Lục Ung ghét võ phu cũng có nguyên do. Năm xưa một chân nhân Thanh Hổ cung đang hộ đạo cho đệ tử xuống núi thì bị võ phu Viễn Du cảnh đánh trọng thương, Kim Đan vỡ nát, đại đạo đoạn tuyệt. Về sau sư phụ của võ phu ấy lại bị Võ thánh Ngô Cầu đánh trọng thương, cần Tọa Vong đan giữ mạng. Tên võ phu đích thân tới Thanh Hổ cung cúi đầu cầu thuốc, Lục Ung chỉ đóng cửa không gặp. Vị võ phu chỉ cảnh ấy cầm cự mười năm rồi chết. Nếu có vài lò Tọa Vong đan, lão có thể sống thêm năm sáu năm nữa. Ân oán trên núi xoay chuyển chẳng khác phong thủy; người ngoài xem chuyện cười thì cứ lén xem, có bật cười cũng đừng quá lớn tiếng.
 
 Diệp Vân Vân gật đầu:
 
 - Tào Mạt đã dám mở miệng, Lục Ung hơn nửa sẽ nhận lời.
 
-Diệp Dĩ Nguy cười khẽ:
+Diệp Toàn Cơ cười khẽ:
 
 - Tào tiên sinh vừa nhìn đã biết xuất thân hào môn thế tộc. Cử chỉ, lời nói đều phong lưu.
 
@@ -200,7 +200,7 @@ Diệp Vân Vân hiếm khi trêu một vãn bối:
 
 Bà là chủ một ngọn núi, đâu phải võ si chỉ biết học quyền. Bồ Sơn hưng thịnh đến nay, bản lĩnh xử thế của bà không thể kém.
 
-Diệp Dĩ Nguy đỏ mặt, hỏi lại:
+Diệp Toàn Cơ đỏ mặt, hỏi lại:
 
 - Tổ sư nãi nãi cả đời chưa từng gặp nam tử nào khiến mình động lòng sao?
 
@@ -274,13 +274,13 @@ Lô Ưng vuốt râu, khẽ gật:
 
 - Tào khách khanh quả là người có tính tình.
 
-Thì ra kẻ này chạy tới vì danh tiếng Kim Đỉnh quan của hắn. Dọc đường Lô Ưng đã gặp quá nhiều người như vậy: tiên sư gia phả, đế vương tướng tướng, hào kiệt giang hồ. Phần lớn đều chiều ý hắn. Quách Bạch Chỉ và người Vân Thảo đường khá an phận, riêng Bạch Long động luôn gây chuyện, cũng nhờ thế Lô Ưng có thêm dịp ra mặt.
+Thì ra kẻ này chạy tới vì danh tiếng Kim Đỉnh quan của hắn. Dọc đường Lô Ưng đã gặp quá nhiều người như vậy: tiên sư gia phả, đế vương tướng tướng, hào kiệt giang hồ. Phần lớn đều chiều ý hắn. Quách Bạch Lục và người Vân Thảo đường khá an phận, riêng Bạch Long động luôn gây chuyện, cũng nhờ thế Lô Ưng có thêm dịp ra mặt.
 
 Tại thành Thận Cảnh, Mã Lân Sĩ từng chọc vào một gã thô lỗ què chân cụt tay, ngồi uống rượu cùng đám hán tử nồng mùi phân ngựa. Ai ngờ người ấy lại là em trai nữ đế Đại Tuyền. Vào Vân Quật phúc địa, cũng Mã Lân Sĩ gây họa khiến Vưu Kỳ bị một nhóc tự xưng “vô địch tiểu thần quyền” đánh ngất. Vưu Kỳ vừa đòi về sư môn vừa lén gửi phi kiếm báo tin Bạch Long động. Lô Ưng chỉ xem náo nhiệt giải khuây.
 
 Khách khanh trên núi vốn tản mạn hơn cung phụng. Cái tên trước mặt tự xưng đủ thứ khách khanh, lại đều ở hàng nhì hàng ba, khiến Lô Ưng chẳng muốn kết giao. Ngược lại thiếu niên áo trắng từng ngồi trên lan can hôm ấy có thể là Địa tiên của một tông môn nào đó, hành sự còn ngang hơn dã tu, dám thi triển định thân thuật ngay trong Vân Quật phúc địa. Lô Ưng cũng ghi thù Chu Phì, nhưng không dám làm liều.
 
-Đồng Diệp châu bây giờ như vũng nước đục, vô số mãnh long qua sông. Vạn Dao tông từ phúc địa Tam Sơn đến, hai cha con Hàn Ngọc Thụ, tiên nhân Hàn Giáng Thụ[?] và Đỗ lão quan chủ[?] đều không thể xem thường. Nhưng trong tu sĩ bản thổ, Lô Ưng thật sự chẳng mấy ai lọt mắt.
+Đồng Diệp châu bây giờ như vũng nước đục, vô số mãnh long qua sông. Vạn Dao tông từ phúc địa Tam Sơn đến, hai cha con Hàn Ngọc Thụ Tiên Nhân cảnh, Hàn Giáng Thụ Ngọc Phác cảnh và Đỗ lão quan chủ đều không thể xem thường. Nhưng trong tu sĩ bản thổ, Lô Ưng thật sự chẳng mấy ai lọt mắt.
 
 Hắn dần mất kiên nhẫn. Kẻ áo xanh còn liếc vào cổng như muốn được mời vào nhà. Lô Ưng cười lạnh, âm thầm vận thần thông Nguyên Anh để nhìn xuyên lớp chướng nhãn pháp. Hắn chẳng quan tâm hành động ấy có phạm kỵ hay không, chỉ muốn đo cân lượng Tào Mạt.
 
@@ -316,7 +316,7 @@ Lô Ưng trêu đùa mỹ nhân phù lục mấy câu rồi trở vào phòng, b
 
 Ban nãy hắn dùng một bí thuật thần đạo từ tiên phủ cổ để soi chân tướng dưới chướng nhãn pháp. Vốn chỉ định chọc giận Tào Mạt, đo xem hắn có phải Kim Đan, tiện thể xem khuôn mặt thật của nữ tử đi cùng. Món thần thông này bình thường hắn giấu rất kỹ. Nó chẳng giúp nhiều trong giao đấu, bởi trên núi gia phả, cảnh giới và pháp bảo quan trọng hơn mặt mũi. Huống chi cơ duyên hắn lấy được trong tiên phủ cổ ấy dính tới cái chết của hơn mười đích truyền thuộc hai tông môn. Lô Ưng chưa từng dám để lộ, dù ở trước thiếu niên áo trắng hay Chu Phì.
 
-Nào ngờ một cái nhìn lại thấy đại họa. Năm xưa hắn từng liếc thấy một bức họa trên bàn của Thiệu Uyên Nhiên, lúc ấy là Kim Đan trẻ tuổi Kim Đỉnh quan. Trên tranh có hai tên: Trần Ẩn, Trần Bình An. Thấy sắc mặt Thiệu Uyên Nhiên đổi khác, Lô Ưng dò hỏi một phen. Đối phương chỉ nói nhân vật này lai lịch khó lường, từng gây sóng gió ở Đại Tuyền. Thành Thận Cảnh bị vây mà vẫn còn nguyên, dường như cũng liên quan đến hắn[?]. Thiệu Uyên Nhiên không bắt Lô Ưng thề giữ kín, chỉ nói hai cái tên kia có thể đều là giả; thân phận thật rất có thể là Phỉ Nhiên, kẻ đứng đầu đám Bách Kiếm Tiên trẻ tuổi ở Thác Nguyệt sơn, Man Hoang thiên hạ[?]. Chừng ấy đã đủ khiến Lô Ưng không dám hé lời.
+Nào ngờ một cái nhìn lại thấy đại họa. Năm xưa hắn từng liếc thấy một bức họa trên bàn của Thiệu Uyên Nhiên, lúc ấy là Kim Đan trẻ tuổi Kim Đỉnh quan. Trên tranh có hai tên: Trần Ẩn, Trần Bình An. Thấy sắc mặt Thiệu Uyên Nhiên đổi khác, Lô Ưng dò hỏi một phen. Đối phương chỉ nói nhân vật này lai lịch khó lường, từng gây sóng gió ở Đại Tuyền. Thành Thận Cảnh bị vây mà vẫn còn nguyên, dường như cũng liên quan đến hắn. Thiệu Uyên Nhiên không bắt Lô Ưng thề giữ kín, chỉ nói hai cái tên kia có thể đều là giả; thân phận thật rất có thể là Phỉ Nhiên, kẻ đứng đầu đám Bách Kiếm Tiên trẻ tuổi ở Thác Nguyệt sơn, Man Hoang thiên hạ. Chừng ấy đã đủ khiến Lô Ưng không dám hé lời.
 
 Lô Ưng thở hắt ra, rồi lại toát mồ hôi. Phỉ Nhiên, Trần Ẩn, Trần Bình An, Tào Mạt, cung phụng Khương thị, khách khanh Ngọc Khuê tông... Vì sao Đại Tuyền và Ngọc Khuê tông đều hiểm đến vậy mà rốt cuộc vẫn đứng vững? Chẳng lẽ vì kẻ ấy?
 
@@ -372,7 +372,7 @@ Hắn trừng mắt. Nàng vội nói:
 
 - Con nhớ rồi, lần sau nhất định chú ý.
 
-Trong lòng Bùi Tiền vẫn nghĩ, cho dù đứng yên chịu sát chiêu của một Nguyên Anh như Lô Ưng, nàng có thể bị thương, nhưng sau đó hai ba quyền đánh chết hắn cũng chẳng khó. Không phải nàng xem thường tu sĩ Hạo Nhiên, chỉ là thể phách họ, kể cả Ngọc Phác cảnh[?], có khi còn mỏng như giấy. Kẻ kia chịu một hai quyền đã nằm thẳng giả chết, còn lừa nàng mất tiền[?]. Dĩ nhiên nàng chẳng dám nói ý ấy với sư phụ, kẻo lại được ăn hạt dẻ.
+Trong lòng Bùi Tiền vẫn nghĩ, cho dù đứng yên chịu sát chiêu của một Nguyên Anh như Lô Ưng, nàng có thể bị thương, nhưng sau đó hai ba quyền đánh chết hắn cũng chẳng khó. Không phải nàng xem thường tu sĩ Hạo Nhiên, chỉ là thể phách họ, kể cả Ngọc Phác cảnh, có khi còn mỏng như giấy. Kẻ kia chịu một hai quyền đã nằm thẳng giả chết, còn lừa nàng mất tiền. Dĩ nhiên nàng chẳng dám nói ý ấy với sư phụ, kẻo lại được ăn hạt dẻ.
 
 Bùi Tiền nhìn quanh. Đây là một tiểu thiên địa ngập kiếm khí. Sư phụ nàng đã là kiếm tiên.
 
@@ -386,7 +386,7 @@ Trần Bình An cũng chẳng ngại hắn tin mình là Phỉ Nhiên. Tốt nh�
 
 Khoảng nửa canh giờ sau, Lô Ưng từ xa dùng định thân thuật giữ mỹ nhân phù lục canh cửa, tự mình tiễn Tào Mạt ra cổng. Trước mặt người ngoài, lão cung phụng vẫn hòa khí mà hơi kiêu ngạo, như vị tiền bối vừa khích lệ vãn bối vài câu. Hai bên cáo biệt.
 
-Khương Thượng Chân lấy ra một chiếc đò ngang riêng, thân đò trắng như mây. Nó được luyện bằng ánh trăng phúc địa và mây trắng, đi đêm rất nhanh, phẩm trật chẳng kém thuyền rồng “Lật Mặc” của núi Lạc Phách. Hắn không theo đò lên bắc, định ở Vân Quật phúc địa thêm mấy tháng, chờ ba mươi sáu vị hoa thần lên đài bình chọn son phấn[?] rồi tới Thiên Khuyết phong hội ngộ.
+Khương Thượng Chân lấy ra một chiếc đò ngang riêng, thân đò trắng như mây. Nó được luyện bằng ánh trăng phúc địa và mây trắng, đi đêm rất nhanh, phẩm trật chẳng kém thuyền rồng “Lật Mặc” của núi Lạc Phách. Hắn không theo đò lên bắc, định ở Vân Quật phúc địa thêm mấy tháng, chờ ba mươi sáu vị hoa thần lên đài bình chọn Yên Chi đài rồi tới Thiên Khuyết phong hội ngộ.
 
 Bạch Huyền vui nhất. Chu Phì vừa giàu vừa hào phóng, cho hắn ở riêng một gian phòng. Bằng hữu như thế thật đáng kết giao.
 
@@ -416,7 +416,7 @@ Bạch Huyền nói khẽ:
 
 - Sư phụ ngươi là nữ?
 
-- Ừ. Nàng chẳng đẹp, lại hay mắng. Hồi nhỏ ta ham chơi, bị mắng là bỏ nhà đi, lang thang phố Thái Tượng với phố Ngọc Tuyền. Khi ấy còn trách sư phụ nghèo, nghĩ nếu có kiếm tiên giàu nhận mình làm đồ đệ, đâu cần chịu khổ thế. Tiền đáng là gì.
+- Ừ. Nàng chẳng đẹp, lại hay mắng. Hồi nhỏ ta ham chơi, bị mắng là bỏ nhà đi, lang thang phố Thái Tượng với phố Ngọc Hốt. Khi ấy còn trách sư phụ nghèo, nghĩ nếu có kiếm tiên giàu nhận mình làm đồ đệ, đâu cần chịu khổ thế. Tiền đáng là gì.
 
 “Hồi nhỏ” là cách hắn nói. Thật ra Bạch Huyền bây giờ cũng còn là một đứa trẻ. Chỉ có điều trẻ con nào cũng nghĩ mình lớn rồi, như người già nào cũng sợ mình quá già.
 
@@ -432,7 +432,7 @@ Bởi vậy Bạch Huyền mới sợ nữ quỷ mặt đầy máu.
 
 Hắn nói nhỏ:
 
-- Trận ấy không thắng, nhưng chúng ta cũng không thua. Ta cảm kích Trần Bình An lắm. Nhờ hắn, sư phụ và sư tổ của ta không chết vô ích[?].
+- Trận ấy không thắng, nhưng chúng ta cũng không thua. Ta cảm kích Trần Bình An lắm. Nhờ hắn, sư phụ và sư tổ của ta không chết vô ích.
 
 Thôi Đông Sơn hỏi:
 
@@ -462,7 +462,7 @@ Hắn gật đầu:
 
 - Lễ gặp mặt.
 
-Dòng chữ bên hông ấn là “Tâm thiện là phong thủy tốt nhất”, mặt ấn khắc “Thanh Cảnh”[?]. Hắn lấy từ vật gang tấc ra một chồng sách mua ở chợ Khu Sơn Độ:
+Dòng chữ bên hông ấn là “Tâm thiện là phong thủy tốt nhất”, mặt ấn khắc “Thanh Cảnh”. Hắn lấy từ vật gang tấc ra một chồng sách mua ở chợ Khu Sơn Độ:
 
 - Về phòng chép sách đi.
 
@@ -498,7 +498,7 @@ Thôi Đông Sơn đi dạo trên lan can, Bạch Huyền chắp tay theo sau, p
 
 - Tiên sinh và đại sư tỷ cứ đi làm khách, con đò giao cho ta!
 
-Bạch Huyền cõng trúc kiếm. Nạp Lan Ngọc Điệp và Diêu Tiểu Nghiên phấn khởi, chưa từng được tới phủ sơn thần. Trần Bình An lấy một chiếc phù thuyền, định dẫn Bùi Tiền cùng hai cô bé đi. Hà Cô và Vu Tà Hồi[?] cũng chạy tới xin theo.
+Bạch Huyền cõng trúc kiếm. Nạp Lan Ngọc Điệp và Diêu Tiểu Nghiên phấn khởi, chưa từng được tới phủ sơn thần. Trần Bình An lấy một chiếc phù thuyền, định dẫn Bùi Tiền cùng hai cô bé đi. Hà Cô và Vu Tà Hồi cũng chạy tới xin theo.
 
 Bạch Huyền lắc đầu thở dài:
 
@@ -542,13 +542,13 @@ Bạch Huyền lén truyền âm hỏi Nạp Lan Ngọc Điệp:
 
 - Rốt cuộc Bùi Tiền ở võ phu mấy cảnh? Chúng ta là đồng hương, ngươi đừng giấu ta.
 
-- Tỷ ấy chưa từng nói. Tiểu Nghiên hỏi mãi ở Vân Cấp phong, tỷ ấy chỉ cười, cuối cùng mới bảo nếu cùng sư phụ hỏi quyền, chừng một trăm Bùi Tiền mới miễn cưỡng ngang tay[?].
+- Tỷ ấy chưa từng nói. Tiểu Nghiên hỏi mãi ở Vân Cấp phong, tỷ ấy chỉ cười, cuối cùng mới bảo nếu cùng sư phụ hỏi quyền, chừng một trăm Bùi Tiền mới miễn cưỡng ngang tay.
 
 Bạch Huyền nhìn nữ tử kia với vẻ thương hại. Là khai sơn đại đệ tử của Ẩn Quan đại nhân mà thiên phú xem ra cũng bình thường.
 
 Cách phủ Kim Hoàng hơn trăm dặm, phù thuyền đáp xuống, mọi người đi bộ. Bạch Huyền lại thắc mắc:
 
-- Tào sư phụ, đi bộ mệt như vậy, chẳng có tiên khí. Cẩn thận tới cổng phủ bị từ chối. Phủ quân nghe là đại quan có nhà riêng. Thôi lão ca từng nói, ở Hạo Nhiên, đến người gác cửa quan tam phẩm cũng có khí thế như nhà tể tướng[?].
+- Tào sư phụ, đi bộ mệt như vậy, chẳng có tiên khí. Cẩn thận tới cổng phủ bị từ chối. Phủ quân nghe là đại quan có nhà riêng. Thôi lão ca từng nói, ở Hạo Nhiên, đến người gác cửa quan tam phẩm cũng có khí thế như nhà tể tướng.
 
 Nạp Lan Ngọc Điệp lườm hắn:
 
@@ -564,11 +564,11 @@ Bạch Huyền liếc cả bọn:
 
 Trần Bình An chỉ cười lắc đầu.
 
-Bùi Tiền lấy Hành Sơn trượng[?], cây gậy trúc xanh, từ trong túi ra. Gần nơi này, năm xưa nàng lần đầu được nhận phù lục: một tấm Bảo Tháp Trấn Yêu phù, một tấm Dương Khí Thiêu Đăng phù. Ban đầu sư phụ cho mượn để nàng có gan hơn, về sau mới tặng hẳn.
+Bùi Tiền lấy Hành Sơn trượng, cây trượng trúc xanh, từ trong túi ra. Gần nơi này, năm xưa nàng lần đầu được nhận phù lục: một tấm Bảo Tháp Trấn Yêu phù, một tấm Dương Khí Thiêu Đăng phù. Ban đầu sư phụ cho mượn để nàng có gan hơn, về sau mới tặng hẳn.
 
 Nàng truyền âm:
 
-- Sư phụ, ở Kim Giáp châu con đã gặp vị phù lục vu tiên[?].
+- Sư phụ, ở Kim Giáp châu con đã gặp vị phù lục Vu tiên.
 
 - Vị lão thần tiên được cho là độc chiếm một đạo phù lục ấy?
 
@@ -578,7 +578,7 @@ Bùi Tiền ngượng ngùng gật đầu:
 
 Trần Bình An cảm thán:
 
-- Tiền bối quả có tiên khí vô song. Chắc đã hợp đạo tinh hà, bước vào cảnh giới thứ mười bốn[?].
+- Tiền bối quả có tiên khí vô song. Chắc đã hợp đạo tinh hà, bước vào cảnh giới thứ mười bốn.
 
 Đường núi hơn trăm dặm chẳng đáng kể với họ. Đường nay rộng và dễ đi hơn nhiều so với lần Trần Bình An đến, nhìn qua đã biết quan phủ cho tu sửa. Tới cây cầu đá vòm bắc qua khe suối, hắn ngồi xổm xem tấm bia ranh giới mới dựng, khẽ nhíu mày.
 
@@ -620,17 +620,17 @@ Bên hành đình, lão tu sĩ Quan Hải cảnh tên Quách Nghi Loan tới c�
 
 - Lưu tướng quân thật dễ nói chuyện, bảo cho đi là cho đi.
 
-Võ tướng là Lưu Khám, mới ngoài hai mươi mà đã giữ phẩm hàm chính ngũ phẩm. Hắn còn là tuần kiểm sơn thủy ngũ phương lâm thời của Bắc Tấn. Trong địa giới Bắc Nhạc[?] của quốc gia, từ các thần linh dưới sơn quân tới thành hoàng, văn võ miếu ở châu quận huyện, đều phải chịu hắn quản chế. Hắn xuất thân đại tộc Bắc Tấn nhưng nhờ quân công mà lên. Gia tộc hắn đã diệt trong đại kiếp một châu. Hắn và tân đế từng cùng vượt hoạn nạn; còn có lời đồn muội muội hoàng đế, nay gả sang nước khác, từng có chuyện tình với hắn.
+Võ tướng là Lưu Huy, mới ngoài hai mươi mà đã giữ phẩm hàm chính ngũ phẩm. Hắn còn là tuần kiểm sơn thủy ngũ phương lâm thời của Bắc Tấn. Trong địa giới Bắc Nhạc của quốc gia, từ các thần linh dưới sơn quân tới thành hoàng, văn võ miếu ở châu quận huyện, đều phải chịu hắn quản chế. Hắn xuất thân đại tộc Bắc Tấn nhưng nhờ quân công mà lên. Gia tộc hắn đã diệt trong đại kiếp một châu. Hắn và tân đế từng cùng vượt hoạn nạn; còn có lời đồn muội muội hoàng đế, nay gả sang nước khác, từng có chuyện tình với hắn.
 
-Lưu Khám thản nhiên:
+Lưu Huy thản nhiên:
 
 - Lỡ xé rách mặt với Đại Tuyền mà phải đánh trận thật, Quách tiên sư có khi còn dễ nói hơn ta.
 
 Quách Nghi Loan sa mặt, quay vào đình tiếp tục thổ nạp.
 
-Sơn thủy gia phả của phủ Kim Hoàng đã chuyển sang Đại Tuyền, nhưng phủ lại nằm trên bản đồ Bắc Tấn. Nói lý thì Đại Tuyền và Kim Hoàng phủ không có phần thắng, dù mang chuyện tới thư viện Đại Phục[?] cho sơn trưởng phân xử. Điều rắc rối nhất là hồ Tùng Châm rộng tám trăm dặm, hai nước vẫn chưa định được ranh nước.
+Sơn thủy gia phả của phủ Kim Hoàng đã chuyển sang Đại Tuyền, nhưng phủ lại nằm trên bản đồ Bắc Tấn. Nói lý thì Đại Tuyền và Kim Hoàng phủ không có phần thắng, dù mang chuyện tới thư viện Đại Phục cho sơn trưởng phân xử. Điều rắc rối nhất là hồ Tùng Châm rộng tám trăm dặm, hai nước vẫn chưa định được ranh nước.
 
-Hoàng đế Bắc Tấn muốn phủ Kim Hoàng dời về phía bắc, tốt nhất lấy luôn cả hồ. Nếu Đại Tuyền ỷ thế hiếp người, họ sẽ đến thư viện đòi công đạo. Điểm cuối Bắc Tấn chịu nhượng là chia hồ, để thủy phủ của hồ quân giữ chừng một phần tư mặt nước[?]. Hai nước cãi nhau nhiều năm. Triều đình Đại Tuyền rất cứng rắn, quan trẻ và võ tướng biên ải đã có kẻ đòi cho Bắc Tấn nghe tiếng vó ngựa.
+Hoàng đế Bắc Tấn muốn phủ Kim Hoàng dời về phía bắc, tốt nhất lấy luôn cả hồ. Nếu Đại Tuyền ỷ thế hiếp người, họ sẽ đến thư viện đòi công đạo. Điểm cuối Bắc Tấn chịu nhượng là chia hồ, để thủy phủ của hồ quân giữ chừng một phần tư mặt nước. Hai nước cãi nhau nhiều năm. Triều đình Đại Tuyền rất cứng rắn, quan trẻ và võ tướng biên ải đã có kẻ đòi cho Bắc Tấn nghe tiếng vó ngựa.
 
 Nữ quỷ quay đầu nhìn khách:
 
@@ -656,7 +656,7 @@ Nàng vuốt tay áo, kẹp ra một con cá trắm đen dài hơn tấc. Nàng 
 
 Nó mang tin tới cổng phủ Kim Hoàng. Lão môn phòng xuất thân sơn tinh lập tức bẩm báo. Phủ quân Trịnh Tố mặc pháp bào vàng nghe xong, lại dùng phi kiếm truyền tin do Đại Tuyền ban tặng báo cho thê tử Liễu Ấu Dung, vị hồ quân hiện nay.
 
-Năm xưa nếu không có vị khách qua đường dùng một phù một kiếm chặn giết dâm từ thủy thần hồ Tùng Châm[?], tai họa sẽ khó lường. Trịnh Tố chỉ kể chuyện ấy với vợ và vài tâm phúc. Hôm nay ông đích thân ra cổng, kiên nhẫn chờ “thiếu niên tiên sư” có ân với phủ. Gương mặt phủ quân lộ vẻ mừng hiếm thấy mấy năm qua.
+Năm xưa nếu không có vị khách qua đường dùng một phù một kiếm chặn giết thủy thần dâm từ ở hồ Tùng Châm, tai họa sẽ khó lường. Trịnh Tố chỉ kể chuyện ấy với vợ và vài tâm phúc. Hôm nay ông đích thân ra cổng, kiên nhẫn chờ “thiếu niên tiên sư” có ân với phủ. Gương mặt phủ quân lộ vẻ mừng hiếm thấy mấy năm qua.
 
 Trên đường, Bùi Tiền bỗng gọi:
 

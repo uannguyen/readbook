@@ -1,5 +1,7 @@
 # Chương 824: Không đúng
 
+**Tóm tắt chương:** Trần Bình An xuất hiện ở Thiên Cung tự, phá tiểu thiên địa của Bùi Sàm rồi đưa trận hỏi kiếm ra ngoài núi để tránh liên lụy người trong chùa. Bùi Sàm áp cảnh giới xuống Tiên Nhân, lần lượt dùng bốn phi kiếm bản mạng; Trần Bình An kết hợp Chim Trong Lồng, kiếm trận phù lục và quyền pháp để chống đỡ, chịu thương nặng nhưng giữ được mạng. Sau trận, hắn hỏi thẳng Bùi Sàm có liên quan đến Man Hoang hay không và biết lão ở đây vì một ước định gắn với Lục Đài; những manh mối rải rác khiến hắn càng nghi có người đứng sau sắp đặt cuộc gặp này. Trong lúc ấy, Thôi Đông Sơn dùng hình ảnh người con đã chết để ép Thân quốc công Cao Thích Chân đối diện với chuyện cũ. Trở về thành Thận Cảnh, thầy trò giúp Diêu gia dùng phù lục giữ Diêu lão tướng quân ngủ yên, chờ đan dược có thể kéo dài tuổi thọ; Diêu Tiên Chi quyết định tiếp tục làm phủ doãn. Trần Bình An lên thuyền mây gặp lại Bùi Tiền và Khương Thượng Chân, còn Thôi Đông Sơn rời đi Trung Thổ Thần Châu. Cuối chương, Tiểu Mễ Lạp ở núi Lạc Phách kể rằng nàng ngày ngày đi lùi để mong thời gian quay lại, đưa sơn chủ về nhà; ngay sau lưng nàng vang lên tiếng Trần Bình An.
+
 Trong tiểu thiên địa yên tĩnh không có mưa làm phiền, phía trên đầu Bùi Sàm và Thôi Đông Sơn bỗng xuất hiện một điểm sáng trắng như mặt trời treo giữa đêm. Ngay sau đó, một luồng kiếm quang trắng như tuyết chém xuống. Kiếm quang tuy nhỏ bé, thanh thế lại giống như thác nước khổng lồ từ trời đổ xuống nhân gian.
 
 Tiểu thiên địa do kiếm khí của Bùi Sàm tạo thành vỡ tan. Vách ngăn thiên địa chung quanh giống như một tấm gương lưu ly rơi xuống đất, thoáng chốc đã vỡ vụn. Mưa lớn lại trút xuống, màn mưa phủ khắp Thiên Cung tự, sấm mùa xuân rung chuyển, chớp giật không ngừng.
@@ -34,11 +36,11 @@ Nếu tối nay Bùi Sàm và tiên sinh chỉ trao đổi một kiếm rồi d�
 
 Trong những trang sử cũ ghi chép chuyện kiếm tiên phong lưu của Hạo Nhiên Thiên Hạ, Bùi Sàm từng đại diện cho kiếm thuật cao nhất nhân gian. Đây cũng là một trong những nguyên nhân lớn nhất khiến Tả Hữu ra biển thăm tiên hơn trăm năm. Chưa thật sự đánh một trận với Bùi Sàm, phân rõ ai thứ nhất ai thứ hai, lời khen kiếm thuật Tả Hữu đứng đầu thiên hạ vẫn chỉ là hư danh.
 
-Cách màn mưa đen kịt dài mấy dặm, Trần Bình An ngưng thần nín thở, thu lại những tâm niệm hỗn tạp, cố gắng hợp làm một, nhìn thẳng về phía vị kiếm tiên thuộc một trong Hạo Nhiên tam tuyệt. Lão giấu mình quá sâu; năm xưa hắn hoàn toàn không nghĩ xa hơn, chỉ xem lão là một tùy tùng bên cạnh Thân quốc công. Khó trách lão có thể đi cùng người kia, hóa ra là người đồng đạo.[?]
+Cách màn mưa đen kịt dài mấy dặm, Trần Bình An ngưng thần nín thở, thu lại những tâm niệm hỗn tạp, cố gắng hợp làm một, nhìn thẳng về phía vị kiếm tiên thuộc một trong Hạo Nhiên tam tuyệt. Lão giấu mình quá sâu; năm xưa hắn hoàn toàn không nghĩ xa hơn, chỉ xem lão là một tùy tùng bên cạnh Thân quốc công. Khó trách lão có thể đi cùng người kia, hóa ra là người đồng đạo.
 
 Lúc này Trần Bình An không dám dời mắt, như trước khi hỏi quyền nghe quyền, cẩn thận quan sát khí cơ lưu chuyển trên người lão nhân. Hắn mỉm cười nói:
 
-- Có khó đối phó hay không, tiên sinh biết rõ.[?]
+- Có khó đối phó hay không, tiên sinh biết rõ.
 
 Nếu không khó đối phó, kiếm bằng cán ô đã chẳng thể phá tiểu thiên địa Chim Trong Lồng, một kiếm đóng hắn lên tường. Nếu không bị Trần Bình An đánh trúng bằng một quyền, cán ô kia đã đâm vào ngực hắn.
 
@@ -98,7 +100,7 @@ Một kiếm trước rực rỡ chói mắt, nhưng lão xuất kiếm cực k�
 
 Trường kiếm ngưng tụ từ nước mưa trong tay Bùi Sàm đã gãy làm hai. Rốt cuộc chỉ là vật tầm thường, không sánh được thanh kiếm cổ quái sắc bén vô cùng của đối phương. Nhưng hai đoạn kiếm gãy được kiếm khí dẫn dắt, tự nối lại như cũ, trở thành một thanh trường kiếm trong suốt.
 
-Lão tò mò không biết vật gì trong thiên hạ có thể luyện thành vỏ kiếm chứa mũi kiếm Thái Bạch. Một khối Trảm Long Đài lớn miễn cưỡng làm được, nhưng quá cồng kềnh, phẩm trật cũng không đủ. Hơn nữa mũi kiếm Thái Bạch nào cần Trảm Long Đài mài giũa? Giống như đại tu sĩ Phi Thăng cảnh cần vài đồng tiền tuyết hoa bổ sung linh khí vậy.[?]
+Lão tò mò không biết vật gì trong thiên hạ có thể luyện thành vỏ kiếm chứa mũi kiếm Thái Bạch. Một khối Trảm Long Đài lớn miễn cưỡng làm được, nhưng quá cồng kềnh, phẩm trật cũng không đủ. Hơn nữa mũi kiếm Thái Bạch nào cần Trảm Long Đài mài giũa? Giống như đại tu sĩ Phi Thăng cảnh cần vài đồng tiền tuyết hoa bổ sung linh khí vậy.
 
 Bùi Sàm nói:
 
@@ -108,7 +110,7 @@ Lão đột nhiên bật cười. Người trẻ tuổi này có chút không ph
 
 Trong tiểu thiên địa tựa như có người đi tảo mộ, rải giấy vàng khắp nơi. Hơn một ngàn tám trăm tấm phù lục giấy vàng được Trần Bình An dựa vào ưu thế thiên thời, trong nháy mắt dùng kiếm khí lần lượt điểm mắt phù đảm, linh quang rạng rỡ.
 
-Màn trời như treo một dải ngân hà, sau đó chợt chìm xuống. Kiếm khí và phù lục dẫn dắt lẫn nhau, tạo thành một bức đồ án tinh tượng phức tạp như của Khâm Thiên Giám.[?]
+Màn trời như treo một dải ngân hà, sau đó chợt chìm xuống. Kiếm khí và phù lục dẫn dắt lẫn nhau, tạo thành một bức đồ án tinh tượng phức tạp như của Khâm Thiên Giám.
 
 Trần Bình An ẩn thân, dùng tâm ý khống chế kiếm trận hung hăng đập về phía lão nhân cầm kiếm trên đỉnh núi.
 
@@ -116,7 +118,7 @@ Thật ra hắn đang đứng dưới chân ngọn núi ấy. Nhưng trong Chim 
 
 Nếu Bùi Sàm phát hiện dấu vết, bỏ mặc kiếm trận, tìm được nơi hắn ẩn thân rồi dùng một kiếm phá vạn pháp, mở thiên địa, vượt qua dòng sông thời gian mà áp chế Chim Trong Lồng, khoảng cách từ chân núi đến đỉnh núi vẫn cho Trần Bình An chỗ tránh kiếm.
 
-Đồng thời, hắn còn giữ lại mấy tâm niệm ở những nơi khác, tựa từng âm thần viễn du hư vô, ẩn sau màn ngưng thần quan sát lão xuất kiếm. Hắn tính rằng chỉ dựa vào gợn sóng tâm niệm nhỏ bé ấy, dù lão tìm đến cũng sẽ xuất kiếm hụt.[?]
+Đồng thời, hắn còn giữ lại mấy tâm niệm ở những nơi khác, tựa từng âm thần viễn du hư vô, ẩn sau màn ngưng thần quan sát lão xuất kiếm. Hắn tính rằng chỉ dựa vào gợn sóng tâm niệm nhỏ bé ấy, dù lão tìm đến cũng sẽ xuất kiếm hụt.
 
 Nếu không từng được Tông Sư cho ăn nhiều quyền, lại gặp vô số kiếm tiên ở Kiếm Khí Trường Thành, bất cứ kiếm tu bình thường nào đứng trước danh hiệu Bùi Sàm cũng đã tự yếu đi vài phần, chẳng cần lão thật sự xuất kiếm.
 
@@ -134,11 +136,11 @@ Chỉ là quá hoa mỹ, chất liệu lá bùa quá kém, phẩm trật phù l�
 
 Tinh hà rơi xuống, mặt hồ nâng lên, hai bên va chạm.
 
-Ở Kiếm Khí Trường Thành, kiếm tu Tề Thú có một phi kiếm bản mạng tên là Khiêu Châu, có hy vọng trở thành tiên binh. Một khi kiếm ý và linh khí của hắn đủ chống đỡ ba ngàn sáu trăm thanh Khiêu Châu, hắn có thể nghiệm chứng lời tiên đoán của vị thánh nhân Đạo gia ở Bạch Ngọc Kinh: “Ngồi giữ tinh hà, mưa rơi nhân gian”. Năm đó trên đầu tường, Trần Bình An từng dùng phù lục kết trận với phi kiếm, tăng uy thế công phạt cho Tề Thú. Tốn chút tiền mà giống như thêm được một thần thông bản mạng cho phi kiếm.[?]
+Ở Kiếm Khí Trường Thành, kiếm tu Tề Thú có một phi kiếm bản mạng tên là Khiêu Châu, có hy vọng trở thành tiên binh. Một khi kiếm ý và linh khí của hắn đủ chống đỡ ba ngàn sáu trăm thanh Khiêu Châu, hắn có thể nghiệm chứng lời tiên đoán của vị thánh nhân Đạo gia ở Bạch Ngọc Kinh: “Ngồi giữ tinh hà, mưa rơi nhân gian”. Năm đó trên đầu tường, Trần Bình An từng dùng phù lục kết trận với phi kiếm, tăng uy thế công phạt cho Tề Thú. Tốn chút tiền mà giống như thêm được một thần thông bản mạng cho phi kiếm.
 
 Trên đường đi thuyền, ngoài việc cẩn thận luyện mũi kiếm Thái Bạch thành kiếm, luyện mảnh áo bào xám thành vỏ kiếm, chế tạo một thanh bội kiếm, Trần Bình An chưa từng lười biếng vẽ bùa hay luyện quyền.
 
-Vì mang tên thật của đại yêu, hắn luôn bị đại đạo Hạo Nhiên Thiên Hạ áp chế, tỉnh ngủ cũng phải luyện quyền, không được lười một khắc. Do đó vẽ bùa trở thành chuyện quan trọng nhất ngoài luyện kiếm.[?]
+Vì mang tên thật của đại yêu, hắn luôn bị đại đạo Hạo Nhiên Thiên Hạ áp chế, tỉnh ngủ cũng phải luyện quyền, không được lười một khắc. Do đó vẽ bùa trở thành chuyện quan trọng nhất ngoài luyện kiếm.
 
 Vốn dĩ kiếm trận phù lục này là một phần lễ gặp mặt hắn định tặng Chính Dương sơn hoặc Thanh Phong thành sau này.
 
@@ -172,11 +174,11 @@ Tiểu thiên địa do thần thông phi kiếm giam giữ đã dần biến th
 
 Một kiếm đầu tiên của người trẻ tuổi, mười hai kiếm chồng làm một, không phải ngông cuồng muốn dọa vị kiếm tiên từng đứng đầu Hạo Nhiên, cũng không phải khoe khoang kiếm thuật, mà nhằm nhanh chóng tiêu hao linh khí trong tiểu thiên địa. Hắn không dựa vào thân phận chủ nhân thiên địa để nuốt sạch linh khí ngay khi tế phi kiếm, là vì cẩn thận. Theo Bùi Sàm, đó là lựa chọn sáng suốt.
 
-Bằng không, Trần Bình An sẽ chủ động nhận trước một kiếm của lão. Lão chẳng ngại để một sợi kiếm ý tinh túy men theo kinh mạch trong tiểu thiên địa ấy, gặp cửa gõ cửa, vượt núi băng sông, chớp mắt đi trăm ngàn dặm.[?]
+Bằng không, Trần Bình An sẽ chủ động nhận trước một kiếm của lão. Lão chẳng ngại để một sợi kiếm ý tinh túy men theo kinh mạch trong tiểu thiên địa ấy, gặp cửa gõ cửa, vượt núi băng sông, chớp mắt đi trăm ngàn dặm.
 
 Kiếm tu đứng đầu trong bốn loại người khó dây dưa trên núi, mắt cao hơn đỉnh, cho rằng luyện khí sĩ trong thiên hạ chỉ có hai loại: kiếm tu và tất cả những người còn lại. Nhưng kiếm tu chung quy vẫn là luyện khí sĩ, cũng cần linh khí thiên địa, lúc chém giết sẽ cố gắng dùng linh khí bên ngoài thân.
 
-Bùi Sàm không phải người đắc ý nhất nhân gian mà lão từng truyền dạy mấy chiêu kiếm thuật. Lão không thể hợp đạo cảnh giới thứ mười bốn, cũng không thể như Bạch Dã, chẳng cần ngâm thơ mà linh khí thiên địa đã cuồn cuộn không dứt. Lão vẫn tiếc Bạch Dã không phải kiếm tu thật sự, chỉ cầm Thái Bạch mà không ôn dưỡng phi kiếm bản mạng. Bằng không, lão không cho rằng Văn Hải tâm cao khí ngạo kia có thể mưu tính thành công.[?]
+Mà Bùi Sàm rốt cuộc cũng không phải vị Nhân Gian Tối Đắc Ý từng được lão truyền dạy mấy chiêu kiếm thuật kia. Lão không thể hợp đạo cảnh giới thứ mười bốn, cũng không thể như Bạch Dã, chẳng cần ngâm thơ mà linh khí thiên địa đã cuồn cuộn không dứt. Lão vẫn tiếc Bạch Dã không phải kiếm tu thật sự, chỉ cầm Thái Bạch mà không ôn dưỡng phi kiếm bản mạng. Bằng không, lão không cho rằng Văn Hải tâm cao khí ngạo kia có thể mưu tính thành công.
 
 Trần Bình An dưới chân núi chợt lóe rồi biến mất. Trong thiên địa như vang lên từng trận tiếng thông reo, kiếm khí mênh mông mang ý vị cổ xưa của cây tùng khắp thiên hạ xuất hiện ở nơi hắn vừa đứng, rồi đuổi theo hắn vượt qua núi sông.
 
@@ -202,7 +204,7 @@ Kiếm quang nổ tung, pháp bào thanh sam rách nát. Trên mặt người tr
 
 Trần Bình An rốt cuộc dừng lại, tay trái cầm vỏ kiếm, ngón cái đặt trên chuôi, khom người xuống. Tay phải vốn nên cầm kiếm vẫn ôm vết thương nơi bụng đã cầm máu, máu tươi lại chảy ra giữa kẽ ngón tay.
 
-Kiếm tâm chỉ thủy, quyền ý sừng sững. Cũng coi như một bố cục kỳ lạ gắn bó với sơn thủy. Kiếm tu có thể dung nhập quyền ý lớn lao của võ phu Chỉ cảnh vào kiếm thuật quả thật không thường thấy.[?]
+Kiếm tâm chỉ thủy, quyền ý sừng sững. Cũng coi như một bố cục kỳ lạ gắn bó với sơn thủy. Kiếm tu có thể dung nhập quyền ý lớn lao của võ phu Chỉ cảnh vào kiếm thuật quả thật không thường thấy.
 
 Bùi Sàm hoàn toàn không định thừa thắng xông lên, bởi không cần thiết. Tốt xấu gì cũng nên cho người trẻ tuổi cơ hội thở dốc.
 
@@ -214,7 +216,7 @@ Trần Bình An cũng đã hiểu vì sao mình dễ dàng bị tìm ra tung tí
 
 Để không chiếm tiện nghi, khi tế phi kiếm “Cổ Thúy”, Bùi Sàm cố ý áp chế cảnh giới xuống Tiên Nhân cảnh.
 
-Người trẻ tuổi tương kế tựu kế, cố ý tách trường kiếm và vỏ kiếm, chỉ cầm vỏ tới gần chém xuống, cuối cùng biến nguy cơ thành một cơ hội dù không thật sự tốt đẹp.[?]
+Người trẻ tuổi tương kế tựu kế, cố ý tách trường kiếm và vỏ kiếm, chỉ cầm vỏ tới gần chém xuống, cuối cùng biến nguy cơ thành một cơ hội dù không thật sự tốt đẹp.
 
 Hai người đối diện. Trần Bình An đạp một chân xuống đất, hơn nửa ngọn núi bị san bằng. Hắn cầm kiếm mà không rút khỏi vỏ, chủ động tiến đến tiếp kiếm thứ ba.
 
@@ -238,7 +240,7 @@ Bùi Sàm chậm rãi bay xuống khe suối, phi kiếm do Tỉnh Để Nguyệ
 
 Không chỉ nước trong khe, toàn bộ hơi nước trong tiểu thiên địa Chim Trong Lồng đều bị giam trong tay lão. Đây chính là thần thông thiên phú của một phi kiếm bản mạng khác, tên là Thủy Tiên.
 
-Nó cho phép lão như thủy quỷ trong dòng sông thời gian, tùy ý đi lại giữa những bến đò do mình bố trí. Nhưng thần thông này tiêu hao linh khí và tâm thần rất lớn, lại đặc biệt kiêng kỵ tiểu thiên địa như Chim Trong Lồng. Chẳng qua cảnh giới người trẻ tuổi không đủ, thiên địa chưa đủ kiên cố, nhìn như không có sơ hở nhưng vẫn có khe hở để lợi dụng.[?]
+Nó cho phép lão như thủy quỷ trong dòng sông thời gian, tùy ý đi lại giữa những bến đò do mình bố trí. Nhưng thần thông này tiêu hao linh khí và tâm thần rất lớn, lại đặc biệt kiêng kỵ tiểu thiên địa như Chim Trong Lồng. Chẳng qua cảnh giới người trẻ tuổi không đủ, thiên địa chưa đủ kiên cố, nhìn như không có sơ hở nhưng vẫn có khe hở để lợi dụng.
 
 Bùi Sàm bước ra một bước, chân thân lưu tại chỗ, âm thần xuất khiếu bơi tới một bến đò thời gian. Lão lấy hai ngón tay làm kiếm, nhẹ nhàng đâm về phía sau lưng bóng thanh sam dưới chân núi.
 
@@ -252,7 +254,7 @@ Từng luồng kiếm quang thẳng tắp lần lượt xuất hiện trong thi�
 
 Âm thần của Bùi Sàm ở bến đò không nhịn được cảm thán. Xem ra hắn đã quen đi lại trong dòng sông thời gian, nếu không chẳng thể tránh một kiếm này. Kiếm đầu tiên hình như chính là mười hai kiếm chồng lên nhau lúc trước?
 
-Tại ba cửa ra dòng sông thời gian đã định trước bằng tâm thần, âm thần lão đưa ra mười hai đạo chỉ kiếm. Kiếm tu trẻ tuổi dám bày thủ đoạn phân tán tâm niệm trước mặt lão, lão cũng học theo để đáp lễ. Khiếu huyệt bản mạng chứa vật ngũ hành của hắn, cộng thêm khí phủ Trữ Quân sơn, vừa vặn để lão nhẹ nhàng gõ cửa mỗi nơi một lần.[?]
+Tại ba cửa ra dòng sông thời gian đã định trước bằng tâm thần, âm thần lão đưa ra mười hai đạo chỉ kiếm. Kiếm tu trẻ tuổi dám bày thủ đoạn phân tán tâm niệm trước mặt lão, lão cũng học theo để đáp lễ. Khiếu huyệt bản mạng chứa vật ngũ hành của hắn, cộng thêm khí phủ Trữ Quân sơn, vừa vặn để lão nhẹ nhàng gõ cửa mỗi nơi một lần.
 
 Từ đầu đến cuối lão vẫn áp chế cảnh giới ở Tiên Nhân cảnh, thật ra cũng đủ bắt nạt một vãn bối. Người trẻ tuổi dựa vào tiểu thiên địa phi kiếm, thân thể võ phu Chỉ cảnh, sự quen thuộc với dòng sông thời gian cùng trường kiếm tiên binh sắc bén trong tay trái, đại khái đã cứu mình ba lần.
 
@@ -318,7 +320,7 @@ Lão đột nhiên nói:
 
 Trần Bình An hỏi lại:
 
-- Vì sao tiền bối lại ở cùng người đứng đầu Bách kiếm tiên của Thác Nguyệt sơn?[?]
+- Vì sao tiền bối lại ở cùng người đứng đầu Bách kiếm tiên của Thác Nguyệt sơn?
 
 - Chẳng lẽ ngươi không tò mò vì sao Phỉ Nhiên để ta xuất kiếm sau khi ngươi đọc mật thư? Nếu mọi mưu đồ đã bại lộ, giết hay không giết Long Châu đạo nhân còn khác gì nhau? Ta thật sự hơi kỳ lạ, hai người rốt cuộc có quan hệ gì?
 
@@ -342,7 +344,7 @@ Trước cửa chùa, hắn đã dặn Thôi Đông Sơn lưu ý cây trâm bạ
 
 Bởi vậy khi thiên địa bị ngăn cách, Thôi Đông Sơn sẽ lập tức dùng phi kiếm truyền tin cho Khương Thượng Chân. Nội dung mật tín hẳn không nhiều, đại khái là “Mau đến hỏi kiếm Bùi Sàm”.
 
-Khi đó nếu Trần Bình An còn sức đánh, hắn có thể ra khỏi trâm ngọc do Đông Sơn giữ, liên thủ với Đông Sơn và Khương Thượng Chân. Cho dù trọng thương, hắn vẫn chừa cho mình một đường sống.[?]
+Khi đó nếu Trần Bình An còn sức đánh, hắn có thể ra khỏi trâm ngọc do Đông Sơn giữ, liên thủ với Đông Sơn và Khương Thượng Chân. Cho dù trọng thương, hắn vẫn chừa cho mình một đường sống.
 
 Trận hỏi kiếm vừa rồi tuy cực kỳ nguy hiểm nhưng chưa tính là hung hiểm thật sự. Trần Bình An chỉ sợ vạn nhất Bùi Sàm là quân cờ Văn Hải Chu Mật để lại ở Đồng Diệp châu, hoặc cùng một giuộc với tiên nhân Hàn Ngọc Thụ, không quan tâm gì khác, trực tiếp dùng toàn lực kiếm tu Phi Thăng cảnh chém giết hắn.
 
@@ -364,21 +366,21 @@ Một vãn bối thức thời như vậy ngược lại khiến lão có chút 
 
 Trần Bình An nói tiếp:
 
-- Ta biết Lục Đài chính là kiếm tu Lưu Tài, một trong mười người trẻ tuổi. Có người muốn nhằm vào ta, thủ đoạn lại cực kỳ khéo léo, sẽ không để ta chịu thiệt. Cho nên không sao, ta có thể chờ. Không phải chờ Lưu Tài, mà chờ người đứng sau màn.[?]
+- Ta biết Lục Đài chính là kiếm tu Lưu Tài, một trong mười người trẻ tuổi. Có người muốn nhằm vào ta, thủ đoạn lại cực kỳ khéo léo, sẽ không để ta chịu thiệt. Cho nên không sao, ta có thể chờ. Không phải chờ Lưu Tài, mà chờ người đứng sau màn.
 
 Chỉ kiếm thuật của Kính Tâm trai Ngẫu Hoa phúc địa vốn là việc nhỏ. Nhưng việc nhỏ nối tiếp việc nhỏ, cộng thêm câu “một trong những sư phụ của Lục Đài”, manh mối dần rõ ràng, cuối cùng được Trần Bình An nối thành một đường.
 
-Vương triều Đại Tuyền, Hoán Sa phu nhân, nữ đế Diêu Cận Chi có vẻ quyến rũ trời sinh. Ở Trung Thổ Thần Châu, nơi Bạch Dã và kiếm tiên Bùi Sàm cùng xuất thân, cũng có Thiên Cung tự, từng lưu truyền điển cố hoàng hậu cầu mưa. Chính Bùi Sàm cũng để lại một điển cố ở ngôi chùa ấy.[?]
+Vương triều Đại Tuyền, Hoán Sa phu nhân, nữ đế Diêu Cận Chi có vẻ quyến rũ trời sinh. Ở Trung Thổ Thần Châu, nơi Bạch Dã và kiếm tiên Bùi Sàm cùng xuất thân, cũng có Thiên Cung tự, từng lưu truyền điển cố hoàng hậu cầu mưa. Chính Bùi Sàm cũng để lại một điển cố ở ngôi chùa ấy.
 
-Năm xưa tại trấn nhỏ quê nhà, vì một chiếc lá hòe rơi xuống mà Trần Bình An chọn gặp Diêu Nhi đình. Trước khi lạc vào Ngẫu Hoa phúc địa ở Đồng Diệp châu, hắn đã dạo một vòng bí cảnh kỳ lạ giống phúc địa giấy trắng. Ở Phi Ưng bảo, hán tử dùng chướng nhãn pháp quả thật từng lộ diện, đi ngang qua khi hắn ra cửa. Lúc ấy Trần Bình An chỉ thấy hơi kỳ lạ, không suy nghĩ sâu; cho dù có nghĩ, khi đó hắn cũng không thể nghĩ xa đến vậy.
+Năm xưa tại trấn nhỏ quê nhà, vì một chiếc lá hòe rơi xuống mà Trần Bình An chọn gặp họ Diêu thì dừng. Trước khi lạc vào Ngẫu Hoa phúc địa ở Đồng Diệp châu, hắn đã dạo một vòng bí cảnh kỳ lạ giống phúc địa giấy trắng. Ở Phi Ưng bảo, hán tử dùng chướng nhãn pháp quả thật từng lộ diện, đi ngang qua khi hắn ra cửa. Lúc ấy Trần Bình An chỉ thấy hơi kỳ lạ, không suy nghĩ sâu; cho dù có nghĩ, khi đó hắn cũng không thể nghĩ xa đến vậy.
 
 Giống như Bùi Sàm, sự tồn tại của Thiên Cung tự là một lời chào hỏi, một lời nhắc nhở không hẳn là nhắc nhở. Hán tử năm trẻ tặng hắn xâu mứt quả dường như đã chôn sẵn rất nhiều đầu mối, chỉ xem hắn có muốn nghĩ thêm vài bước, có tăng trí nhớ, có tin những chuyện vạn nhất khó tưởng tượng kia thật sự có thể xuất hiện khắp nơi hay không.
 
 Năm xưa đi cùng Lục Đài, Lục Đài từng chê hồ lô dưỡng kiếm của hắn, cười nói bản thân có một hồ lô dưỡng kiếm cấp bậc lão tổ tông. Vì vậy sau khi nghe chuyện mười người trẻ tuổi, Trần Bình An mới liên hệ hắn với kiếm tu Lưu Tài.
 
-Lục thị, kiếm thuật Bùi Sàm, vương triều Đại Tuyền ở Đồng Diệp châu cách lối vào đạo quán không xa, Diêu Cận Chi sau khi cầu mưa ở Thiên Cung tự thuận lợi xưng đế: tất cả đều là những manh mối nhỏ rải rác.[?]
+Lục Đài, kiếm thuật Bùi Sàm, vương triều Đại Tuyền ở Đồng Diệp châu cách lối vào Quan Đạo quán không xa, Diêu Cận Chi sau khi cầu mưa ở Thiên Cung tự thuận lợi xưng đế: tất cả đều là những manh mối nhỏ rải rác.
 
-Giống như khi đọc một quyển truyện giang hồ năm ấy, Lý Hòe chỉ hứng thú với những trận chém giết kinh tâm động phách, còn tiểu Bảo Bình lại thích những nhân vật nhỏ không nói được một câu cùng núi sông, chim bay khuyên khách trong sách. Cả hai đều được. Nhưng đọc sách có thể tùy tính, còn trên đường đời ngoài sách, nhất là khi lên núi tu hành, Trần Bình An không thể không mở to mắt, sợ bỏ sót một chữ.[?]
+Giống như khi đọc một quyển truyện giang hồ năm ấy, Lý Hòe chỉ hứng thú với những trận chém giết kinh tâm động phách, còn tiểu Bảo Bình lại thích những nhân vật nhỏ không nói được một câu cùng núi sông, chim bay khuyên khách trong sách. Cả hai đều được. Nhưng đọc sách có thể tùy tính, còn trên đường đời ngoài sách, nhất là khi lên núi tu hành, Trần Bình An không thể không mở to mắt, sợ bỏ sót một chữ.
 
 Bùi Sàm đột nhiên hỏi:
 
@@ -440,7 +442,7 @@ Cao Thích Chân lắc đầu, xoay người vào phòng ngồi. Thôi Đông S�
 
 - Lão Cao quả thật nên đến chùa này chữa tâm bệnh.
 
-Hắn đặt hai tay lên tay vịn, lắc chiếc ghế cho nó dịch chuyển từng chút. Tương truyền kiếm thuật Bùi Sàm có thể ném kiếm vào mây, kiếm quang xuyên không rơi xuống châu khác, tranh sáng cùng nhật nguyệt, khiến người ta hướng tới.[?]
+Hắn đặt hai tay lên tay vịn, lắc chiếc ghế cho nó dịch chuyển từng chút. Tương truyền kiếm thuật Bùi Sàm có thể ném kiếm vào mây, kiếm quang xuyên không rơi xuống châu khác, tranh sáng cùng nhật nguyệt, khiến người ta hướng tới.
 
 Cao Thích Chân nói:
 
@@ -568,7 +570,7 @@ Cao Thích Chân âm trầm nghiến răng:
 
 - Trần Bình An gì chứ, hắn chính là Phỉ Nhiên!
 
-Hắn có phải Phỉ Nhiên hay không, đối với hai cha con ngươi hôm nay còn quan trọng sao? Ngay cả một người cũng không giữ được, còn muốn cầu nhiều hơn. Uổng công lão cố ý để Trần Bình An không thu tiểu thiên địa, hai bên tản bộ nói chuyện lâu như vậy.[?]
+Hắn có phải Phỉ Nhiên hay không, đối với hai cha con ngươi hôm nay còn quan trọng sao? Ngay cả một người cũng không giữ được, còn muốn cầu nhiều hơn. Uổng công lão cố ý để Trần Bình An không thu tiểu thiên địa, hai bên tản bộ nói chuyện lâu như vậy.
 
 Bùi Sàm thở dài, lui một bước rồi biến mất, chỉ để lại một câu:
 
@@ -592,7 +594,7 @@ Trăm phương ngàn kế làm người bụng đầy ý xấu, kết quả lạ
 
 Lưu Mậu chưa từng nói ra tâm tình ấy. Ngay cả năm xưa bị Lưu Trăn, người trên danh nghĩa là phụ hoàng, thật ra là huynh trưởng, qua cầu rút ván, một đạo chỉ đuổi đến Hoàng Hoa quan hoang phế, hắn cũng chưa từng nản lòng như vậy. Hắn còn nghĩ sau khi huynh trưởng ngồi vững long ỷ, sớm muộn sẽ nhớ đến chỗ hữu dụng của mình.
 
-Sau đó huynh trưởng làm hoàng đế chưa mấy năm đã lén vét sạch quốc khố bỏ trốn. Vì sao không mang Diêu Cận Chi theo? Theo lời Phỉ Nhiên năm ấy, dường như hai người trông như được tác hợp, thật ra mệnh xung khắc. Vậy rốt cuộc năm xưa ai đã bóp méo, che giấu mệnh số? Cao nhân Diêu thị, Lưu Khám hay Thân quốc công Cao Thích Chân? Chuyện này trở nên rất thú vị.[?]
+Sau đó huynh trưởng làm hoàng đế chưa mấy năm đã lén vét sạch quốc khố bỏ trốn. Vì sao không mang Diêu Cận Chi theo? Theo lời Phỉ Nhiên năm ấy, dường như hai người trông như được tác hợp, thật ra mệnh xung khắc. Vậy rốt cuộc năm xưa ai đã bóp méo, che giấu mệnh số? Cao nhân Diêu thị, Lưu Tông hay Thân quốc công Cao Thích Chân? Chuyện này trở nên rất thú vị.
 
 Mặc kệ phi kiếm có nghe hiểu hay không, hắn nói “Yên tâm, ta không chạy”, rồi đẩy cửa sổ gọi:
 
@@ -638,11 +640,11 @@ Diêu Tiên Chi ngẩng đầu, sắc mặt âm trầm:
 
 Lưu Mậu mỉm cười:
 
-- Đạo làm người xử thế nơi quan trường, hoàng đế bệ hạ có thể dạy ngươi, với sự thông minh của nàng nhất định cũng dạy được. Chẳng qua nàng quá bận, ngươi lại bị thương cụt tay què chân, tuổi hai người xấp xỉ. Một phủ doãn quản việc tuần phòng kinh thành như ngươi tuy làm việc bất lợi, hoàng đế bệ hạ vẫn rất yên tâm.[?]
+- Đạo làm người xử thế nơi quan trường, hoàng đế bệ hạ có thể dạy ngươi, với sự thông minh của nàng nhất định cũng dạy được. Chẳng qua nàng quá bận, ngươi lại bị thương cụt tay què chân, tuổi hai người xấp xỉ. Một phủ doãn quản việc tuần phòng kinh thành như ngươi tuy làm việc bất lợi, hoàng đế bệ hạ vẫn rất yên tâm.
 
 - Đừng trừng ta. Diêu Cận Chi chưa chắc nghĩ như vậy, nàng làm theo trực giác, căn bản không cần nghĩ nhiều. Như năm đó tiên đế Lưu Trăn chết thế nào, gia gia các ngươi bị ám sát ra sao, nàng cũng không cần suy nghĩ nhiều. Vận may luôn tốt, trực giác cũng luôn đúng, đó là số mệnh.
 
-- Còn Diêu Lĩnh Chi, nàng dạy ngươi không bằng không dạy. Ở cùng hào kiệt giang hồ còn được, đến quan trường cũng mù như nhau. Nữ nhân này là người tốt, chỉ hơi ngốc, đáng tiếc ánh mắt chọn nam nhân không tốt. Nàng gả cho một gối thêu hoa làm ăn theo ý khí thư sinh, nghe nói có túi da đẹp, còn là Thám hoa lang?[?]
+- Còn Diêu Lĩnh Chi, nàng dạy ngươi không bằng không dạy. Ở cùng hào kiệt giang hồ còn được, đến quan trường cũng mù như nhau. Nữ nhân này là người tốt, chỉ hơi ngốc, đáng tiếc ánh mắt chọn nam nhân không tốt. Nàng gả cho một gối thêu hoa làm ăn theo ý khí thư sinh, nghe nói có túi da đẹp, còn là Thám hoa lang?
 
 - Hắn theo Lý Tích Linh gây chuyện, cố ý khắp nơi nhằm vào ngươi để cầu danh, giành một chỗ trong đám thanh lưu. Ngu không? Hại Lý Tích Linh chẳng dám trọng dụng hắn. Người Lý Tích Linh cần là người nhà đứng bên cạnh Diêu phủ doãn. Như vậy khi ngươi thôi chức, chỉ cần hắn hết sức tiến cử, tiểu tử kia mà từ chối được thì ta thua.
 
@@ -654,7 +656,7 @@ Hắn giơ bầu rượu, mặt đầy ý cười. Diêu Tiên Chi ngừng uốn
 
 Lưu Mậu nhếch môi, kéo đạo bào mộc mạc:
 
-- Phủ doãn? Trần tiên sinh ngươi ngưỡng mộ xưng hô với ta thế nào? Tam hoàng tử điện hạ. Ngươi sao so được với quận vương nhất phẩm? Văn thần, võ tướng, giang hồ, ta đều có một phần. Trước lần rời kinh đến Kim Hoàng phủ Bắc Tấn, ai mất ba năm dẫn người nam bắc, đứng sau giúp Đại Tuyền biên soạn bộ địa chí Nguyên Trinh mười hai năm hơn bốn trăm quyển?
+- Phủ doãn? Trần tiên sinh ngươi ngưỡng mộ xưng hô với ta thế nào? Tam hoàng tử điện hạ. Ngươi sao so được với quận vương nhất phẩm? Văn thần, võ tướng, giang hồ, ta đều có một phần. Trước lần rời kinh đến Kim Hoàng phủ Bắc Tấn, ai mất ba năm dẫn người nam bắc, đứng sau giúp Đại Tuyền biên soạn bộ 《Nguyên Trinh thập nhị niên Đại Bộ Quát Địa Chí》 nhiều tới bốn trăm quyển?
 
 Hắn giơ bầu rượu về phía cửa sổ, lặng lẽ uống một ngụm, như kính chính mình năm xưa. Tam hoàng tử ngày ấy tinh thông thuật tính, mê kham dư, từng ước hẹn với huynh trưởng sau này phiên vương Lưu Mậu nhất định biên soạn cho Đại Tuyền những bộ sách lớn truyền đời.
 
@@ -670,7 +672,7 @@ Hán tử râu ria lôi thôi trước mắt từng là một thiếu niên ánh
 
 Diêu Tiên Chi chợt nói:
 
-- Trên đường đến, Trần tiên sinh hỏi chuyện trước đây của ngươi. Hắn nói bộ sách ấy biên soạn rất tốt, còn bảo không tin là bút tích Lưu Mậu.[?]
+- Trên đường đến, Trần tiên sinh hỏi chuyện trước đây của ngươi. Hắn nói bộ sách ấy biên soạn rất tốt, còn bảo không tin là bút tích Lưu Mậu.
 
 Lưu Mậu bật cười, ngửa đầu uống rượu. Người si tình trên đời sợ nhất đang vui vẻ uống rượu, bất cẩn lại nhớ đến một người; cũng sợ một ngày đột nhiên nghĩ thông một đạo lý nào đó.
 
@@ -758,11 +760,11 @@ Ngoài Hoàng Hoa quan, Trần Bình An định đi bộ trở về. Diêu Tiên
 
 Vừa đến cửa Diêu phủ, thiếu niên áo trắng đã xuất hiện cạnh Trần Bình An, cười nói bằng tiếng lòng:
 
-- Tiên sinh, cuối cùng học sinh đã thấy chỗ người kia cao minh. Rất nhiều chi tiết ngay cả Lưu Mậu cũng không nhớ, đúng là trí nhớ của Tả hộ pháp ngõ Kỵ Long.[?]
+- Tiên sinh, cuối cùng học sinh đã thấy chỗ người kia cao minh. Rất nhiều chi tiết ngay cả Lưu Mậu cũng không nhớ, đúng là trí nhớ của Tả hộ pháp ngõ Kỵ Long.
 
 - Sau đó ta đến thủy lao gặp Lưu Tông. Ta dùng chướng nhãn pháp ở hành lang, vừa làm bộ làm tịch vừa đánh rắm, hắn thiếu chút nữa trợn lòi mắt chó. Sau này gặp cô nương ngưỡng mộ, ái tình hẳn cũng giảm đi nhiều. Đáng tiếc, nhân gian lại thiếu mất nửa phần si tình.
 
-- Đương nhiên học sinh không dám chậm trễ chính sự, đã lấy ngọc tỷ truyền quốc từ Lưu Khám, lén đặt ở một nơi trong Hoàng Hoa quan.
+- Đương nhiên học sinh không dám chậm trễ chính sự, đã lấy ngọc tỷ truyền quốc từ Lưu Tông, lén đặt ở một nơi trong Hoàng Hoa quan.
 
 Trần Bình An day mi tâm. Ngoài vết thương đau đớn, hành động của hắn cũng khiến người ta đau đầu:
 
@@ -792,7 +794,7 @@ Thôi Đông Sơn cười nheo mắt. Diêu Tiên Chi không biết họ nói g�
 
 Nghĩ tới Bùi Tiền, hắn không nhịn được đảo mắt. Trên đời lại có tiểu cô nương thông minh lanh lợi đến thế, lời nói cử chỉ đều đầy tâm nhãn. Năm ấy nàng mới bé tí đã lừa đám lão lại, bộ khoái giàu kinh nghiệm giang hồ ở trấn Hồ Nhi xoay quanh. Trên đường đi về phía bắc, Diêu Tiên Chi cũng chịu thiệt không ít, thiếu chút nữa tin Trần tiên sinh là cha nàng, chỉ vì có điều khó nói nên tạm thời không tiện công khai quan hệ.
 
-Còn có lần tiểu than đen xem tay, xem tướng cho hắn, nói nàng số khổ vì trời sinh mở thiên nhãn, thường thấy dạ du thần và quỷ mị dạo phố, sơn thần cưới vợ phải tránh người sống. Tuổi còn nhỏ đã có thể qua cầu tiên, nhưng phải mang một đồng tiền tiên gia mới qua cầu không uống bát canh kia.[?]
+Còn có lần tiểu than đen xem tay, xem tướng cho hắn, nói nàng số khổ vì trời sinh mở thiên nhãn, thường thấy dạ du thần và quỷ mị dạo phố, sơn thần cưới vợ phải tránh người sống. Tuổi còn nhỏ đã có thể qua Quá Tiên kiều, nhưng phải mang một đồng tiền tiên gia mới qua cầu không uống bát canh kia.
 
 Nàng nói vòng này nối vòng khác. Nếu không phải Trần tiên sinh nhéo tai kéo nàng đi, để nàng đứng xa khoanh tay chịu mắng mà đôi mắt vẫn đảo liên hồi, Diêu Tiên Chi suýt nữa đã gật đầu như gà mổ thóc, lấy hết tiền tích cóp trả công xem bói.
 
@@ -802,7 +804,7 @@ Nghĩ lại vẫn thấy kinh hãi, hắn bị một tiểu cô nương lừa xo
 
 Hắn nói thẳng với Diêu Tiên Chi:
 
-- Phù lục của ta và tiên sinh có thể khiến lão tướng quân ngủ mà không tổn thương nguyên khí. Trong một năm rưỡi, nhiều nhất hai năm, Diêu phủ không cần lo lão ngủ say. Nếu trong thời gian ấy chờ được đan dược đủ phẩm trật, sau khi tỉnh lão có thể thêm khoảng nửa năm tuổi thọ, nhiều nhất bảy tháng, ít nhất năm tháng.[?]
+- Phù lục của ta và tiên sinh có thể khiến lão tướng quân ngủ mà không tổn thương nguyên khí. Trong một năm rưỡi, nhiều nhất hai năm, Diêu phủ không cần lo lão ngủ say. Nếu trong thời gian ấy chờ được đan dược đủ phẩm trật, sau khi tỉnh lão có thể thêm khoảng nửa năm tuổi thọ, nhiều nhất bảy tháng, ít nhất năm tháng.
 
 - Nhưng đan dược có đưa đến được hay không, tiên sinh và ta đều không dám chắc. Nói trước, Diêu gia phải tự bỏ tiền mua, không thiếu một văn. Không phải chúng ta không nỡ tiêu tiền, đây là quy củ, cũng tốt cho lão tướng quân.
 
@@ -824,7 +826,7 @@ Trần Bình An mỉm cười gật đầu. Nhìn nam tử thanh sam với nụ 
 
 Diêu Tiên Chi gật đầu. Trần Bình An nói:
 
-- Ta phải về Kim Hoàng phủ, sau đó đi phía bắc đến Thiên Cơ phong, có lẽ sẽ không qua thành Thận Cảnh nữa. Đợi Diêu gia gia tỉnh lại, ta nhất định đến thêm một chuyến. Khi ấy tiểu tử ngươi tốt xấu cũng cạo râu đi, vốn tướng mạo đoan chính, lại tự giày vò thành bộ dạng muốn ăn đòn.
+- Ta phải về Kim Hoàng phủ, sau đó đi phía bắc đến Thiên Khuyết phong, có lẽ sẽ không qua thành Thận Cảnh nữa. Đợi Diêu gia gia tỉnh lại, ta nhất định đến thêm một chuyến. Khi ấy tiểu tử ngươi tốt xấu cũng cạo râu đi, vốn tướng mạo đoan chính, lại tự giày vò thành bộ dạng muốn ăn đòn.
 
 - Năm đó tướng mạo ta thật ra không kém Trần tiên sinh bao nhiêu.
 
@@ -954,7 +956,7 @@ Bùi Tiền lại đứng dậy, ánh mắt chân thành ôm quyền cáo từ. 
 
 Trần Bình An bất đắc dĩ:
 
-- Vừa phải thôi, Bùi Tiền không mắc bẫy này đâu.[?]
+- Vừa phải thôi, Bùi Tiền không mắc bẫy này đâu.
 
 Khương Thượng Chân vẫn tiếp tục:
 
@@ -978,7 +980,7 @@ Nàng căng khuôn mặt nhỏ, hét một tiếng rồi xoay tròn trên từng
 
 Tiểu cô nương chạy về bờ, khiêng đòn gánh vàng nhỏ, tay cầm gậy leo núi, nghênh ngang đi xuống chân núi trông cửa.
 
-Bây giờ Tiểu Mễ Lạp một mình tuần núi. Ngoài việc kiên trì đi ra, cùng người giữ cửa sau khi tuần núi về nhà, mong mình là người đầu tiên nhìn thấy sơn chủ người tốt, nàng còn thêm một việc quan trọng: sau khi trông cửa xong, nửa đêm chạy đến tổ sư đường Tễ Sắc phong, rồi đi giật lùi về chỗ ở ngủ. Nàng đã làm như vậy hơn nửa năm.[?]
+Bây giờ Tiểu Mễ Lạp một mình tuần núi. Ngoài việc kiên trì đi ra, cùng người giữ cửa sau khi tuần núi về nhà, mong mình là người đầu tiên nhìn thấy sơn chủ người tốt, nàng còn thêm một việc quan trọng: sau khi trông cửa xong, nửa đêm chạy đến tổ sư đường Tễ Sắc phong, rồi đi giật lùi về chỗ ở ngủ. Nàng đã làm như vậy hơn nửa năm.
 
 Hôm nay ngồi ghế nhỏ trông cửa xong, thấy trời tối đen, nàng đặt ghế về chỗ cũ rồi chạy tới Tễ Sắc phong. Khi nàng lùi đến bậc thang, Trần Linh Quân đang ngồi xổm ngẩn người tò mò hỏi:
 
@@ -998,7 +1000,7 @@ Trần Linh Quân ngẩn người, cười hỏi:
 
 Nàng dùng tay cầm gậy gãi đầu:
 
-- Ta cảm thấy thế nào cũng có ích.[?]
+- Một mình ta hình như chẳng có ích gì lớn cả.
 
 Hắn cất hạt dưa, đến bên nàng:
 
@@ -1018,7 +1020,7 @@ Nàng gãi đầu cười hắc hắc, đại khái cảm thấy Cảnh Thanh s�
 
 Tiểu Mễ Lạp liên tiếp gọi Cảnh Thanh, rồi ghé lên bàn đá, cau mày lẩm bẩm:
 
-- Có phải sơn chủ người tốt cảm thấy hữu hộ pháp trên núi chúng ta chẳng có tác dụng gì, hơi mất mặt, nên không vui về nhà? Ta nghĩ mãi, sơn chủ người tốt đều rất thích mỗi người các ngươi. Cảnh Thanh, nếu ngươi theo ta đi thêm vài ngày vẫn không có tác dụng, ta sẽ về hồ Câm. Nói không chừng ta vừa về nhà, sơn chủ người tốt cũng theo đó về nhà, đúng không?[?]
+- Có phải sơn chủ người tốt cảm thấy hữu hộ pháp trên núi chúng ta chẳng có tác dụng gì, hơi mất mặt, nên không vui về nhà? Ta nghĩ mãi, sơn chủ người tốt đều rất thích mỗi người các ngươi. Cảnh Thanh, nếu ngươi theo ta đi thêm vài ngày vẫn không có tác dụng, ta sẽ về hồ Câm. Nói không chừng ta vừa về nhà, sơn chủ người tốt cũng theo đó về nhà, đúng không?
 
 Một trận gió mát lặng lẽ thổi qua Lạc Phách sơn. Sau lưng Tiểu Mễ Lạp, một giọng nói ôn hòa vang lên:
 

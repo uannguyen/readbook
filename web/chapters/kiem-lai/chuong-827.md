@@ -1,10 +1,12 @@
 # Chương 827: Trên đỉnh Tễ Sắc
 
+**Tóm tắt chương:** Ở miếu Đại Độc, Trần Bình An và Tống Tập Tân nhắc lại ân oán thuở ở ngõ Nê Bình; Tống nhận lỗi chuyện cũ, còn Trần Bình An nói giữa họ vốn không có tử thù. Hai người cũng bàn đến triều đình Đại Ly, khả năng Vương Chu được đưa vào miếu Đại Độc và những thủ đoạn có thể nhắm vào Văn Thánh nhất mạch; Trần Bình An khẳng định mình cùng núi Lạc Phách sẽ đứng ra ứng đối. Tin Ẩn Quan trở về lan tới các kiếm tiên từng gắn bó với Kiếm Khí Trường Thành: Lục Chi nhận lời làm khách khanh cho Tề Đình Tể, Tạ Tùng Hoa dẫn hai đệ tử đến Bảo Bình châu, còn Mễ Dụ chuẩn bị rời Thải Tước phủ về núi. Trần Bình An gặp Vương Chu ở miếu nhưng cả hai chỉ trao đổi hai câu, không ai trả lời câu hỏi của đối phương. Khi thuyền tới bến Ngưu Giác, hắn rời đoàn để quỳ trước mộ cha mẹ, đắp đất và kể rằng mình vẫn bình an, rồi về căn nhà cũ ở ngõ Nê Bình ngủ một giấc dài. Tỉnh dậy, hắn cùng Bùi Tiền lên Tễ Sắc phong, được Noãn Thụ, Tiểu Mễ Lạp và đông đảo người nhà, bằng hữu đón về. Chương khép lại khi Trần Bình An dẫn mọi người bước vào tổ sư đường, thắp hương trước tranh Văn Thánh, Tề Tĩnh Xuân và Thôi Thành; núi Lạc Phách sắp công khai thân phận Ẩn Quan của sơn chủ.
+
 Tống Tập Tân đứng một lát rồi lặng lẽ xoay người bỏ đi. Đúng như hắn nói, hai người cùng lứa làm hàng xóm ở ngõ Nê Bình bao nhiêu năm, thật ra chẳng có mấy chuyện để hàn huyên. Từ nhỏ đã nhìn nhau không thuận mắt, chưa từng là người chung đường. Chỉ e chính họ cũng không ngờ, hai thiếu niên từng cách nhau một bức tường, một “con riêng của đốc tạo quan” lớn tiếng đọc sách, một học đồ lò gốm dựng tai nghe trộm, về sau lại đi đến bước này. Xa hơn nữa, một người áo cơm không lo, bên cạnh có tỳ nữ lo liệu việc nhà; một người thường xuyên đói bụng, chân trần giày cỏ, đôi khi còn giúp hàng xóm gánh nước. Cuối cùng, một người trở thành phiên vương quyền thế của vương triều lớn thứ hai Hạo Nhiên thiên hạ, một người trở thành Ẩn Quan của Kiếm Khí Trường Thành.
 
 Tống Tập Tân không nhịn được ngẩng nhìn sắc trời. Không biết ánh nắng và ánh trăng từng chiếu xuống ngõ Nê Bình năm ấy, có cảm thấy chuyến đi xa đến nhân gian này cũng khá hay không?
 
-Hắn chậm rãi bước đi, không chào Trần Bình An. Người kia vốn giống một ngọn cỏ dại mọc trong ruộng lúa, khách qua đường chẳng buồn nhìn thêm. Chỉ vì là hàng xóm, giao tiếp chừng mười năm, cả tuổi thơ và thời thiếu niên đều để lại nơi tòa nhà cùng con ngõ nhỏ hẹp ấy, Tống Tập Tân đã nhìn đến phát chán. Mãi đến hôm nay, mới dần thấy ngọn cỏ giữa đám cỏ rậm kia có vẻ khác thường.[?]
+Hắn chậm rãi bước đi, không chào Trần Bình An. Người kia vốn giống một ngọn cỏ dại mọc trong ruộng lúa, khách qua đường chẳng buồn nhìn thêm. Chỉ vì là hàng xóm, giao tiếp chừng mười năm, cả tuổi thơ và thời thiếu niên đều để lại nơi tòa nhà cùng con ngõ nhỏ hẹp ấy, Tống Tập Tân đã nhìn đến phát chán. Mãi đến hôm nay, mới dần thấy ngọn cỏ giữa đám cỏ rậm kia có vẻ khác thường.
 
 Nhưng có liên quan gì tới hắn?
 
@@ -48,7 +50,7 @@ Tống Tập Tân theo bản năng xoa cổ:
 
 Năm xưa Tống Tập Tân từng bịa ra một chuyện phong thủy, lừa Trần Bình An vào long diêu làm học đồ kiếm sống, khiến hắn phá một lời thề. Sau khi biết chân tướng, Trần Bình An suýt bóp chết Tống Tập Tân ngay trong ngõ Nê Bình. Thiếu niên da ngăm gầy nhẳng như cây trúc ấy có sức tay lớn đến kinh người. Tống Tập Tân sống trong nhung lụa, chẳng khác một quý công tử, đã đi một vòng trước quỷ môn quan. Sau đó, trong lòng hắn ấm ức rất nhiều năm.
 
-Chỉ là nhìn lại, dù năm ấy Trần Bình An quyết tâm giết người, hắn cũng chẳng chết được. Đám tử sĩ tình báo Đại Ly phụ trách theo dõi ngõ Nê Bình thật ra đang lén nhìn ở gần đó. Trước khi quốc thế Đại Ly hưng thịnh, trước khi hoàng thúc Tống Trường Kính dẫn hắn đến cây cầu có mái che thắp hương, vị hoàng tử từng có tên “Tống Mục” đứng trước “Tống Hòa” trong gia phả Tông Nhân phủ, rồi lại bị xóa tên, tuyệt đối không thể chết.[?]
+Chỉ là nhìn lại, dù năm ấy Trần Bình An quyết tâm giết người, hắn cũng chẳng chết được. Đám tử sĩ tình báo Đại Ly phụ trách theo dõi ngõ Nê Bình thật ra đang lén nhìn ở gần đó. Trước khi quốc thế Đại Ly hưng thịnh, trước khi hoàng thúc Tống Trường Kính dẫn hắn đến cây cầu có mái che thắp hương, vị hoàng tử năm xưa trong gia phả Tông Nhân phủ từng bị sửa từ “Tống Hòa” thành “Tống Mục”, rồi lại bị xóa tên, tuyệt đối không thể chết.
 
 Trần Bình An gật đầu:
 
@@ -224,7 +226,7 @@ Cánh tay Trần Bình An khẽ rung, hất tay hắn ra:
 
 Ngón cái tay phải Trần Bình An đã lặng lẽ đặt lên chuôi kiếm:
 
-- Ngươi đừng quên tay phải dâng hương, chân trái bước ra.[?]
+- Ngươi đừng quên tay phải dâng hương, chân trái bước ra.
 
 Tống Tập Tân cười, bước chân trái qua ngưỡng, ra khỏi miếu Đại Độc. Xuống bậc thang, hắn xoay lại nhìn đôi câu đối.
 
@@ -260,7 +262,7 @@ Im lặng một lát, nhớ ra một việc, vẻ mặt hắn nghiêm lại:
 
 Trần Bình An nghĩ một lát, gật đầu:
 
-- Nếu không đoán sai, hẳn là Văn miếu Trung Thổ chủ trì, có luyện khí sĩ Âm Dương gia và Thuật gia đi cùng, đang định lại thước đo thời gian, cũng như chiều dài, trọng lượng, dung tích. Đây là việc lớn hàng đầu sau đại chiến. Phải có người đi khắp sơn hà cửu châu, mới tiện chế lại những trọng khí do Lễ Thánh dùng để xác định chuẩn mực.[?] Ai đâm đầu vào lúc này, chẳng phải tìm chết sao? Ngồi tù mấy năm trong Văn miếu đã coi như Văn miếu rất nói lý rồi.
+- Nếu không đoán sai, hẳn là Văn miếu Trung Thổ chủ trì, có luyện khí sĩ Âm Dương gia và Thuật gia đi cùng, đang định lại thước đo thời gian, cũng như chiều dài, trọng lượng, dung tích. Đây là việc lớn hàng đầu sau đại chiến. Phải có người đi khắp sơn hà cửu châu, mới tiện chế lại những trọng khí do Lễ Thánh dùng để xác định chuẩn mực. Ai đâm đầu vào lúc này, chẳng phải tìm chết sao? Ngồi tù mấy năm trong Văn miếu đã coi như Văn miếu rất nói lý rồi.
 
 Thiên thời Hạo Nhiên thiên hạ hiện nay không ổn định. Ngoài ảnh hưởng từ trận chiến với Man Hoang thiên hạ, còn có một số chỗ “khuyết thiếu” trong thiên đạo của chính Hạo Nhiên. Vì vậy Trần Bình An mới đoán những trọng khí dùng để xác định chuẩn đo lường đã xuất hiện sai lệch. Với chúng, chỉ sai một chút cũng chẳng khác sai hoàn toàn. Ai có thể gây ra tổn hại đại đạo như thế, không cần đoán: Đại tổ núi Thác Nguyệt cùng Văn Hải Chu Mật. Những đại yêu vương tọa khác đều không làm nổi.
 
@@ -276,7 +278,7 @@ Hai người xoay lại, chậm rãi đi. Trần Bình An hỏi:
 
 Xa Nguyệt, Thuần Thanh, Hứa Bạch. Một người trong danh sách trẻ tuổi của thiên hạ, hai người thuộc danh sách dự khuyết.
 
-Mã Khổ Huyền làm việc quái đản, nhưng ít nhất không khoác lác. Vậy ba người kia chắc chắn đã chịu thiệt trong tay hắn. Xa Nguyệt dường như không giỏi chém giết. Còn Thuần Thanh ở Trúc Hải động thiên và thiếu niên được ví với Khương thái công kia, Trần Bình An chưa tiếp xúc, khó nói. Nhưng theo những bản sơn thủy công báo từng truyền tới đầu tường năm đó, hai người sau còn quá trẻ, lại chưa quen đi giang hồ, thua Mã Khổ Huyền thật ra chẳng lạ.
+Mã Khổ Huyền làm việc quái đản, nhưng ít nhất không khoác lác. Vậy ba người kia chắc chắn đã chịu thiệt trong tay hắn. Xa Nguyệt dường như không giỏi chém giết. Còn Thuần Thanh ở Trúc Hải động thiên và thiếu niên được ví với Khương thái công kia, Trần Bình An chưa tiếp xúc, khó nói. Nhưng theo những bản sơn thủy đệ báo từng truyền tới đầu tường năm đó, hai người sau còn quá trẻ, lại chưa quen đi giang hồ, thua Mã Khổ Huyền thật ra chẳng lạ.
 
 Tống Tập Tân đáp:
 
@@ -292,7 +294,7 @@ Tống Tập Tân hỏi:
 
 Trần Bình An gật đầu:
 
-- Đã đuổi Dư Thời Vụ đi rồi.[?]
+- Đã đẩy Dư Thời Vụ đi chỗ khác rồi.
 
 Tống Tập Tân nghi hoặc:
 
@@ -378,7 +380,7 @@ Không một tiếng động, hắn mang theo kiếm, cùng Mã Khổ Huyền �
 
 Hai lần giao thủ trước, Trần Bình An luôn im lặng như người câm, Mã Khổ Huyền lại thích nói mãi không ngừng. Thói quen này không tốt, tin rằng sau hôm nay hắn chắc chắn sẽ sửa.
 
-Trong Tước Trong Lồng, Mã Khổ Huyền đứng giữa kiếm khí mênh mông đan khắp thiên địa, nheo mắt nhìn. Nơi màn trời bỗng có một đốm sáng.
+Trong Lung Trung Tước, Mã Khổ Huyền đứng giữa kiếm khí mênh mông đan khắp thiên địa, nheo mắt nhìn. Nơi màn trời bỗng có một đốm sáng.
 
 Hắn vẫn bất động, đối diện hạt kiếm quang kia. Thiên địa rung chuyển, từng vị thần linh kim thân dần đứng sừng sững. Có những kim thân pháp tướng thật, cũng có vật do hắn quan tưởng, tổng cộng mười hai vị.
 
@@ -392,7 +394,7 @@ Một kiếm chém thẳng xuống. Kiếm quang vốn thẳng tắp lần lư�
 
 Mã Khổ Huyền cười khẩy, thân hình hạt cải trực tiếp hóa hư vô.
 
-Nhưng sau khi hắn tiêu tán, tiểu thiên địa kiếm khí của Tước Trong Lồng lại bắt đầu tự nới rộng. Bởi một di chỉ viễn cổ hiện ra, giữa tinh hà mênh mông xoáy chuyển.
+Nhưng sau khi hắn tiêu tán, tiểu thiên địa kiếm khí của Lung Trung Tước lại bắt đầu tự nới rộng. Bởi một di chỉ viễn cổ hiện ra, giữa tinh hà mênh mông xoáy chuyển.
 
 Thấp thoáng trong tinh hà rực rỡ là bốn tòa thiên môn cao ngất, mỗi tòa trấn một phương.
 
@@ -400,7 +402,7 @@ Giữa vòng xoáy tinh hà có một sợi tơ vàng vô cùng nổi bật.
 
 Phía đông hai bên, mặt trời treo cao, kéo theo một dải bảy màu xoắn ốc.
 
-Trước trận đại chiến quét qua hai tòa thiên hạ, hai tòa Phi Thăng đài, một là phường “Lỗ Bàng Giải” vẫn khá nguyên vẹn ở Ly Châu động thiên,[?] một là tòa trong động thiên Man Hoang đã bị núi Thác Nguyệt cắt đứt từ lâu, đều dẫn tới “Thiên Đình” mà ngay cả tổ sư Tam giáo cũng không thể phá hết cấm chế. Bởi cấm chế sơn thủy nơi ấy lấy hàng nghìn hàng vạn ngôi sao làm nền. Chúng đều do một bộ hài cốt thần linh phân hóa, lại đan cài với một “chân tướng” nào đó do đại đạo của dòng sông thời gian hiển hóa.
+Trước trận đại chiến quét qua hai tòa thiên hạ, hai tòa Phi Thăng đài, một là phường “Bàng Giải” vẫn khá nguyên vẹn ở Ly Châu động thiên, một là tòa trong động thiên Man Hoang đã bị núi Thác Nguyệt cắt đứt từ lâu, đều dẫn tới “Thiên Đình” mà ngay cả tổ sư Tam giáo cũng không thể phá hết cấm chế. Bởi cấm chế sơn thủy nơi ấy lấy hàng nghìn hàng vạn ngôi sao làm nền. Chúng đều do một bộ hài cốt thần linh phân hóa, lại đan cài với một “chân tướng” nào đó do đại đạo của dòng sông thời gian hiển hóa.
 
 Nếu bàn về trận pháp, di chỉ Thiên Đình chính là nguồn gốc trận pháp của mấy tòa thiên hạ.
 
@@ -416,7 +418,7 @@ Bạch Ngọc Kinh trấn áp Hóa Ngoại Thiên Ma, Phật quốc phương tâ
 
 Suốt vạn năm ở mấy tòa thiên hạ về sau, một số thần linh địa vị cao chuyển thế làm người, bản thân cũng là cuộc tranh đại đạo để “chặn đường”. Cho dù thần linh mới nổi lên trong di chỉ, cũng cố không để chúng chiếm những thần vị then chốt, nhất là mấy thần vị chí cao.
 
-Lễ Thánh, các thánh hiền Văn miếu, một nhóm nhỏ đại tu sĩ Phi Thăng cảnh, thêm tổ sư Chư Tử Bách Gia đã hợp nhất với đạo của mình, sẽ đợi Lễ Thánh “mở cửa”, dùng các loại đại đạo hiển hóa mới giết được những thần linh mới ấy. Đó là cuộc tranh đấu tiêu hao lẫn nhau giữa đại đạo cũ và mới. Vì vậy, tổ sư Chư Tử Bách Gia gần như đều lấy học vấn chứng đạo, nhưng rất ít hiện thân ở Hạo Nhiên thiên hạ. Họ cần “ăn no” một lần ở Hạo Nhiên, rồi theo lệ cũ tới thiên ngoại.[?]
+Lễ Thánh, các thánh hiền Văn miếu, một nhóm nhỏ đại tu sĩ Phi Thăng cảnh, thêm tổ sư Chư Tử Bách Gia đã hợp nhất với đạo của mình, sẽ đợi Lễ Thánh “mở cửa”, dùng các loại đại đạo hiển hóa mới giết được những thần linh mới ấy. Đó là cuộc tranh đấu tiêu hao lẫn nhau giữa đại đạo cũ và mới. Vì vậy, tổ sư Chư Tử Bách Gia gần như đều lấy học vấn chứng đạo, nhưng rất ít hiện thân ở Hạo Nhiên thiên hạ. Họ cần “ăn no” một lần ở Hạo Nhiên, rồi theo lệ cũ tới thiên ngoại.
 
 Cho nên năm ấy ở Kiếm Khí Trường Thành, cả A Lương lẫn sư huynh Tả Hữu đều vô cùng kính trọng Lễ Thánh.
 
@@ -670,7 +672,7 @@ Nàng chỉ thị nữ cao gầy:
 
 - Ngươi đi. Ba chúng ta, chỉ có ngươi đọc được vài quyển sách, nói thêm mấy câu với người đọc sách được...
 
-Thị nữ hơi lúng túng. Có đánh chết cũng chẳng dám nói, chỉ lẩm bẩm trong lòng mấy câu dạy bảo ân cần, là ân cần.[?]
+Thị nữ hơi lúng túng. Có đánh chết cũng chẳng dám nói, chỉ lẩm bẩm trong lòng mấy câu truân truân giáo hối, là truân truân.
 
 Vi Úy bỗng đứng dậy, mặt lập tức tươi như hoa:
 
@@ -788,7 +790,7 @@ Nam Bà Sa châu, trên ngọn núi ven biển chẳng có gì nổi bật, th�
 
 Ba gian nhà tranh liền nhau, lại có ba tu sĩ thượng ngũ cảnh, trong đó hai người là kiếm tiên.
 
-Lục Chi, kiếm tiên Xuân Phiên trai Thiệu Vân Nham, và Dục Nhan phu nhân ở hoa viên Đảo Huyền sơn.
+Lục Chi, kiếm tiên Xuân Phiên trai Thiệu Vân Nham, và Dục Nhan phu nhân ở Mai Hoa viên tử Đảo Huyền sơn.
 
 Sau khi có người tế kiếm tại núi Thái Bình ở Đồng Diệp châu, Lục Chi đứng dậy ra khỏi nhà, nheo mắt nhìn về đông nam xa xôi.
 
@@ -846,7 +848,7 @@ Lục Chi thản nhiên:
 
 - Các ngươi lên đường ngay.
 
-Dục Nhan oán thán mãi. Nàng thật không muốn gặp Ẩn Quan đại nhân. Lần trước mất cả hoa viên, lần này thì sao?
+Dục Nhan oán thán mãi. Nàng thật không muốn gặp Ẩn Quan đại nhân. Lần trước mất cả tòa Mai Hoa viên tử, lần này thì sao?
 
 Thiệu Vân Nham hít sâu. Nếu họ biết Ẩn Quan rốt cuộc về Hạo Nhiên, vậy Tạ Tùng Hoa ở Ngai Ngai châu, Tống Sính ở Kim Giáp châu, Ly Thải ở Bắc Câu Lô Châu... tất cả kiếm tiên Hạo Nhiên từng đến Kiếm Khí Trường Thành, qua trận tế kiếm núi Thái Bình, đều biết tin.
 
@@ -930,7 +932,7 @@ Thải Tước phủ, quán trà dưới chân núi.
 
 Vũ Quân bất đắc dĩ:
 
-- Dư Mễ,[?] ngươi thu liễm một chút được không?
+- Dư Mễ, ngươi thu liễm một chút được không?
 
 Kiếm tu Kim Đan mang tên Dư Mễ ấy đã làm khách khanh ký danh Thải Tước phủ nhiều năm. Hắn ngáp, tủi thân:
 
@@ -996,7 +998,7 @@ Ly Thải xua tay:
 
 Mễ Dụ cười:
 
-- Nhất Bính kiếm tiên có điều chưa biết. Có vài cô nương, chỉ nhìn ánh mắt, ta đã biết các nàng có ý với ta hay không.
+- Ly kiếm tiên có điều chưa biết. Có vài cô nương, chỉ nhìn ánh mắt, ta đã biết các nàng có ý với ta hay không.
 
 Ly Thải chậc chậc:
 
@@ -1038,7 +1040,7 @@ Hắn hỏi ngược:
 
 Kết quả cả hai đều không trả lời.
 
-Vương Chu trở về nơi “nước chảy bèo trôi”, tiếp tục bế quan.[?]
+Vương Chu trở về dòng nước Đại Độc, tiếp tục bế quan.
 
 Đò mây chậm rãi dừng ở bến núi Ngưu Giác.
 
@@ -1050,7 +1052,7 @@ Trần Bình An lại rời thuyền sớm.
 
 Rồi lấy từng túi nhỏ ra, bắt đầu đắp đất lên mộ.
 
-Nam tử áo xanh đã ba mươi tám, ba mươi chín tuổi,[?] rót một bầu rượu trước mộ, quỳ một gối, cúi lưng, cúi đầu, lặng lẽ nói trong lòng.
+Nam tử áo xanh đã tuổi bất hoặc, rót một bầu rượu trước mộ, quỳ một gối, cúi lưng, cúi đầu, lặng lẽ nói trong lòng.
 
 Cuối cùng hắn run giọng, nhăn mặt, nhẹ cười:
 
@@ -1094,7 +1096,7 @@ Trần Bình An cười nheo mắt, mỗi tay đặt lên một cái đầu nh�
 
 - Đi, lên núi thôi.
 
-Áo xanh hiện trên bậc đá cao nhất của lối Ngọc Trâm,[?] mới thấy ngoài tổ sư đường Tễ Sắc phong có tới mấy chục người: học trò, đệ tử, cung phụng, khách khanh, cả những đích truyền của họ.
+Nam tử áo xanh đầu cài trâm ngọc hiện ra trên bậc đá cao nhất, mới thấy ngoài tổ sư đường Tễ Sắc phong có tới mấy chục người: học trò, đệ tử, cung phụng, khách khanh, cả những đích truyền của họ.
 
 So với lần đầu ở tổ sư đường, nhiều hơn quá nhiều.
 
@@ -1130,19 +1132,19 @@ Tưởng Khứ, Trương Gia Trinh. Triệu Thụ Hạ, Triệu Loan.
 
 Sầm Uyên Cơ, Nguyên Bảo, Nguyên Lai. A Man, tên thật Chu Tuấn Thần.
 
-Kiếm tu Tiên Nhân cảnh Khương Thượng Chân, võ phu Viễn Du cảnh đỉnh phong Chủng Thu. Kiếm tu cảnh giới viên mãn Mễ Dụ,[?] kiếm tu Nguyên Anh Thôi Ngôi.
+Kiếm tu Tiên Nhân cảnh Khương Thượng Chân, võ phu Viễn Du cảnh đỉnh phong Chủng Thu. Kiếm tu bình cảnh Ngọc Phác cảnh Mễ Dụ, kiếm tu Nguyên Anh Thôi Ngôi.
 
 Cung phụng ký danh, đạo nhân mù Giả Thịnh, Triệu Đăng Cao, Điền Tửu Nhi. Tu sĩ Bắc Câu Lô Châu Đỗ Văn Tư, kiếm tu Kim Đan Bàng Lan Khê.
 
-Chủ Hồ quốc Phái Tương, thủy giao Nguyên Anh Hạ cô nương,[?] Vân Tử ở Kỳ Đôn sơn.
+Chủ Hồ quốc Phái Tương, thủy giao Nguyên Anh Hạ Bì, Vân Tử ở Kỳ Đôn sơn.
 
-Chín phôi kiếm tiên: Hà Cô, Vu Tà,[?] Trình Triêu Lộ, Nạp Lan Ngọc Điệp, Diêu Tiểu Nghiên, Ngu Thanh Chương, Hạ Hương Đình, Bạch Huyền, Tôn Xuân Vương.
+Chín phôi kiếm tiên: Hà Cô, Vu Tà Hồi, Trình Triêu Lộ, Nạp Lan Ngọc Điệp, Diêu Tiểu Nghiên, Ngu Thanh Chương, Hạ Hương Đình, Bạch Huyền, Tôn Xuân Vương.
 
 Khách xem lễ.
 
 Lưu Tiện Dương. Lý Nhị, Lý Liễu, Hàn Trừng Giang. Lâm Thủ Nhất, Vu Lộc, Tạ Tạ, Đổng Thủy Tỉnh.
 
-Bắc Nhạc sơn quân Ngụy Bách, Lưu Cảnh Long của Thái Huy kiếm tông cùng đệ tử Bạch Thủ. Đại đệ tử khai sơn Long Tuyền kiếm tông Đổng Cốc, Lưu Trọng Nhuận ở Ngao Ngư Bối. Phạm Nhị thành Lão Long, Quế phu nhân và đệ tử Kim Túc. Tôn Gia Thụ. Đích truyền Phù Bình kiếm hồ Trần Lý, Cao Ấu Thanh. Kiếm tiên Xuân Phiên trai Thiệu Vân Nham, Dục Nhan phu nhân Đảo Huyền sơn. Lý Phù Cừ, Chu Thải Chân của Chân Cảnh tông Thư Giản hồ. Thần Tài Phi Ma tông Vi Vũ Tùng, phủ chủ Thải Tước phủ Tôn Thanh và đệ tử Liễu Côi Bảo. Từ Hạnh Tửu của Vân Thượng thành, cung phụng ký danh Hoàn Vân. Kiếm tiên Ngai Ngai châu Tạ Tùng Hoa cùng đệ tử Cử Hình, Triêu Mộ. Đại kiếm tiên Ngụy Tấn miếu Phong Tuyết. Viên Linh Điện của Chỉ Huyền phong. Kiếm tu Nguyên Anh Kim Ô cung Liễu Chất Thanh. Khổ Phu, Lâm Bích Phu ở Trung Thổ Thần Châu,[?] Lâm Quân Bích của vương triều Thiệu Nguyên.
+Bắc Nhạc sơn quân Ngụy Bách, Lưu Cảnh Long của Thái Huy kiếm tông cùng đệ tử Bạch Thủ. Đại đệ tử khai sơn Long Tuyền kiếm tông Đổng Cốc, Lưu Trọng Nhuận ở Ngao Ngư Bối. Phạm Nhị thành Lão Long, Quế phu nhân và đệ tử Kim Túc. Tôn Gia Thụ. Đích truyền Phù Bình kiếm hồ Trần Lý, Cao Ấu Thanh. Kiếm tiên Xuân Phiên trai Thiệu Vân Nham, Dục Nhan phu nhân Đảo Huyền sơn. Lý Phù Cừ, Chu Thải Chân của Chân Cảnh tông Thư Giản hồ. Thần Tài Phi Ma tông Vi Vũ Tùng, phủ chủ Thải Tước phủ Tôn Thanh và đệ tử Liễu Côi Bảo. Từ Hạnh Tửu của Vân Thượng thành, cung phụng ký danh Hoàn Vân. Kiếm tiên Ngai Ngai châu Tạ Tùng Hoa cùng đệ tử Cử Hình, Triêu Mộ. Đại kiếm tiên Ngụy Tấn miếu Phong Tuyết. Viên Linh Điện của Chỉ Huyền phong. Kiếm tu Nguyên Anh Kim Ô cung Liễu Chất Thanh. Úc Dận Phu ở Trung Thổ Thần Châu, Lâm Quân Bích của vương triều Thiệu Nguyên.
 
 Hôm nay trong tổ sư đường Tễ Sắc phong, kiếm tu rất nhiều, võ phu rất nhiều.
 

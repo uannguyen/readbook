@@ -2,11 +2,11 @@
 
 Thiệu Bảo Quyển cười nói:
 
-- Gió thu sông Vị, người nguyện mắc câu.
+- Thu phong sông Vị, người nguyện mắc câu.
 
 Trần Bình An hỏi:
 
-- Vậy nơi này chính là đường Huy Dương[?]?
+- Vậy nơi này chính là đường Lễ Dương?
 
 Thiệu Bảo Quyển gật đầu:
 
@@ -14,7 +14,7 @@ Thiệu Bảo Quyển gật đầu:
 
 Người đời sau, dù một lòng hướng Phật, cẩn thận đọc công án Phật môn, thường cũng chẳng để tâm tới một địa danh không quan trọng như thế.
 
-Trần Bình An chợt hiểu. Huyện Hu Dị cũng có một nơi tên Mộng Khê, chẳng trách Thẩm hiệu khám tới đây dạo chơi, xem ra còn là khách quen của hiệu sách chuyên bán phủ chí.
+Trần Bình An chợt hiểu. Huyện Lễ cũng có một nơi tên Mộng Khê, chẳng trách Thẩm hiệu khám tới đây dạo chơi, xem ra còn là khách quen của hiệu sách chuyên bán phủ chí.
 
 Vị ấy hẳn cũng như Thiệu Bảo Quyển, không phải người bản xứ thành này, chỉ nhờ sinh sau mà chiếm hết tiên cơ, nên thích đi khắp nơi tìm kiếm. Như Thiệu Bảo Quyển, chỉ một lát đã thu được vài món bảo vật. Ắt hẳn trong những thành khác còn cơ duyên đợi hắn lấy “đá núi khác có thể mài ngọc”, lần lượt tìm tới, thu vào túi.
 
@@ -26,9 +26,9 @@ Trần Bình An trái lại không quá để ý lão đạo gầy khô đang nh
 
 Cũng như một kiếm tu Trung Thổ tới du lịch Kiếm Khí Trường Thành, đối diện với hắn khi đã giữ chức Ẩn Quan, thắng bại chênh lệch chẳng nằm ở cảnh giới cao thấp, mà ở thiên thời địa lợi.
 
-Tăng nhân định mua bánh điểm tâm hiển nhiên cũng thấy Trần Bình An. Ông không nói chuyện với bà lão nữa, lại nhấc gánh “Thanh Long sớ sao”[?], từng chữ đều do mình tự viết, hỏi:
+Tăng nhân định mua bánh điểm tâm hiển nhiên cũng thấy Trần Bình An. Ông không nói chuyện với bà lão nữa, lại nhấc gánh “Thanh Long sớ sao”, từng chữ đều do mình tự viết, hỏi:
 
-- Nhìn ngươi cũng là người quê phương bắc. Cùng xuống nam gặp đám dưới chân ấy chăng[?]?
+- Nhìn ngươi cũng là người quê phương bắc. Cùng xuống nam gặp đám dưới chân ấy chăng?
 
 Thiệu Bảo Quyển im lặng, trong lòng hơi ngạc nhiên. Mới gặp, tăng nhân đã đánh giá người này là “người quê phương bắc”.
 
@@ -40,11 +40,11 @@ Trần Bình An chắp hai tay, thi lễ với tăng nhân được đời sau g
 
 - Chi bằng cho nợ trước sáu mươi gậy.
 
-Theo sách sử Hạo Nhiên Thiên Hạ, tăng nhân sẽ dừng chân ở Long Đàm, đốt hết một gánh kinh thư tự tay chép, rồi nói lời “không còn nghi đầu lưỡi lão hòa thượng khắp thiên hạ”[?]. Sau này ông kết am trên đỉnh núi, lời lẽ kinh thế hãi tục, quát Phật mắng Tổ mà vẫn có đạo lý, không thể cứ lấy ba mươi gậy của công án thiền môn mà xét.
+Theo sách sử Hạo Nhiên Thiên Hạ, tăng nhân sẽ dừng chân ở Long Đàm, đốt hết một gánh kinh thư tự tay chép, rồi nói lời “không còn nghi đầu lưỡi lão hòa thượng khắp thiên hạ”. Sau này ông kết am trên đỉnh núi, lời lẽ kinh thế hãi tục, quát Phật mắng Tổ mà vẫn có đạo lý, không thể cứ lấy ba mươi gậy của công án thiền môn mà xét.
 
 Bên hiệu sách, lão chưởng quầy tựa cửa, đứng xa xem náo nhiệt.
 
-Người xứ khác lên thuyền rồi tới Điều Mục không nhiều, phần lớn đều xuống ở thành Xưng Lượng hoặc thành Bản Mạt[?]. Hết năm này qua năm khác, dân bản xứ đã thấy quá nhiều khách như ruồi mất đầu, đâm loạn khắp nơi. Kiếm khách áo xanh hôm nay thận trọng từng lời từng bước, hoàn toàn như đã tính sẵn, có chuẩn bị mà tới, thật hiếm gặp.
+Người xứ khác lên thuyền rồi tới Điều Mục không nhiều, phần lớn đều xuống ở thành Thôi Xao hoặc thành Bản Mạt. Hết năm này qua năm khác, dân bản xứ đã thấy quá nhiều khách như ruồi mất đầu, đâm loạn khắp nơi. Kiếm khách thanh y hôm nay thận trọng từng lời từng bước, hoàn toàn như đã tính sẵn, có chuẩn bị mà tới, thật hiếm gặp.
 
 Còn Thiệu Bảo Quyển phúc duyên sâu dày kia là ngoại lệ trong ngoại lệ.
 
@@ -52,27 +52,27 @@ Chưởng quầy hơi thu mắt, liếc tiệm binh khí. Đỗ tú tài cũng �
 
 Xem ra Ngũ Tùng tiên sinh đã nhờ Thiệu Bảo Quyển điền đầy đủ nội dung “Hoa Khí Huân Nhân thiếp”. Vậy Đỗ tú tài sắp có thể cầm bức thiếp tới thành Bạch Nhãn, đổi lấy một phần cơ duyên mong mỏi. Trên thuyền, giữa các thành, một câu nói, một việc, một món đồ, xưa nay vẫn vậy. Đến được đây vốn chẳng dễ, có được lại càng khó.
 
-Lão chưởng quầy hơi lạ. Ánh mắt Đỗ tú tài dường như nhiều lần dừng trên trường kiếm sau lưng vị khách áo xanh. Chẳng lẽ cố nhân? Tuyệt đối không thể, người trẻ tuổi kia không giống.
+Lão chưởng quầy hơi lạ. Ánh mắt Đỗ tú tài dường như nhiều lần dừng trên trường kiếm sau lưng vị khách thanh y. Chẳng lẽ cố nhân? Tuyệt đối không thể, người trẻ tuổi kia không giống.
 
-Kỳ lạ. Trước khi lên thuyền, Đỗ tú tài từng là luyện sư hạng nhất Hạo Nhiên Thiên Hạ, khí thế “xích diễm tử yên”[?], uy phong lắm. Nghe nói cả vùng núi Đồng Lăng gần quê cũng bị hắn luyện mất hơn nửa. Trường kiếm dù phẩm trật bán tiên binh, hiếm thanh nào lọt pháp nhãn hắn.
+Kỳ lạ. Trước khi lên thuyền, Đỗ tú tài từng là luyện sư hạng nhất Hạo Nhiên Thiên Hạ, quát ra điện đỏ nổi khói tía, uy phong lắm. Nghe nói cả vùng núi Đồng Lăng gần quê cũng bị hắn luyện mất hơn nửa. Trường kiếm dù phẩm trật bán tiên binh, hiếm thanh nào lọt pháp nhãn hắn.
 
-Vì khai sơn rèn luyện, hắn còn gây một chuyện cười lớn, được đưa vào hồ sơ thành Điều Mục. Theo một mục trong “Thiên Hoang Đường”[?], gần quê Đỗ tú tài từng có phủ thủy thần Nguyên Thủy. Binh tôm tướng cua ở sông lớn ấy được khen là “hùng kiện nhất Hạo Nhiên Thiên Hạ”. Kết quả, bị Ngũ Tùng tiên sinh luyện nấu mất gần nửa, thủy phủ khổ không kể xiết, đành tới Văn Miếu kêu oan.
+Vì khai sơn rèn luyện, hắn còn gây một chuyện cười lớn, được đưa vào hồ sơ thành Điều Mục. Theo một mục trong 《Hoang Đường thiên》, gần quê Đỗ tú tài từng có phủ Thủy thần Hu Di. Binh tôm tướng cua ở sông lớn ấy được khen là “hùng kiện nhất Hạo Nhiên Thiên Hạ”. Kết quả, bị Ngũ Tùng tiên sinh luyện nấu mất gần nửa, thủy phủ khổ không kể xiết, đành tới Văn Miếu kêu oan.
 
 Trường kiếm khách ngoại hương mang theo, chẳng lẽ là di vật một tiên nhân Đỗ tú tài quen thuở trẻ?
 
 Tăng nhân trên phố hơi nghi hoặc, vẫn chắp tay đáp lễ. Trước khi bước đi, ông bỗng hỏi Trần Bình An:
 
-- Từ hang hốc nghĩa học nhảy ra, lại cõng thư sinh đi ngược về sao[?]?
+- Từ hang hốc nghĩa học nhảy ra, tăng nhân lại mang khí thư sinh sao?
 
 Trần Bình An chỉ có thể nghẹn lời.
 
 Tăng nhân lắc đầu, gánh đồ đi khỏi thành. Nhưng sắp lướt qua vai hắn, ông bỗng dừng, quay đầu hỏi tiếp:
 
-- Vì sao mọi con mắt thấy rõ muôn việc, lại không thể nhìn thẳng chính nó[?]?
+- Vì sao mọi con mắt soi thấu mảy lông, lại không nhìn thẳng mặt mình?
 
 Trần Bình An đáp:
 
-- Chỉ đợi thiền đăng soi một lượt, long tượng mười phương nghìn đời, ấn mở chính nhãn, đốt sạch mắt hoa[?].
+- Chỉ đợi thiền đăng soi một lượt, long tượng mười phương nghìn đời, ấn mở chính nhãn, đốt tan nẻo tối tăm.
 
 Tăng nhân khẽ nhíu mày.
 
@@ -100,7 +100,7 @@ Thiệu Bảo Quyển mỉm cười:
 
 Trần Bình An nheo mắt hỏi:
 
-- Sao, Thiệu thành chủ khí phách thật lớn, muốn gom đủ gậy Đức Sơn, tiếng quát Lâm Tế, bánh Vân Môn, trà Triệu Châu[?]?
+- Sao, Thiệu thành chủ khí phách thật lớn, muốn gom đủ gậy Đức Sơn, tiếng quát Lâm Tế, bánh Vân Môn, trà Triệu Châu?
 
 Thiệu Bảo Quyển bất đắc dĩ:
 
@@ -150,17 +150,17 @@ Liếc lá phướn “Muốn được Trường Sinh quyết, trước qua tiê
 
 Rồi Bùi Tiền dùng trúc trượng vạch một vòng quanh sọt, nhẹ nhàng cắm xuống. Trượng xuyên đất hơn một tấc, dễ như cắt đậu phụ. Nàng buông tay, từng tia khí cơ như kiếm khí quanh quẩn, cùng tòa lôi trì vàng tựa một kiếm trận bỏ túi, bảo vệ chiếc sọt.
 
-Nàng khẽ phất tay áo, tay phải lặng lẽ nắm một con dao rọc giấy bằng trúc vàng, vốn là chỉ xích vật được tặng trước kia[?]. Thu tay lại, dao về trong tay áo, tay trái đã có thêm một cây thiết côn cực nặng.
+Nàng khẽ phất tay áo, tay phải lặng lẽ nắm một con dao rọc giấy bằng trúc vàng, vốn là chỉ xích vật do Úc Phán Thủy tặng trước kia. Thu tay lại, dao về trong tay áo, tay trái đã có thêm một cây thiết côn cực nặng.
 
 Bùi Tiền hơi khom mình, bày Bạch Viên Bối Kiếm thuật, khẽ xoay cổ tay cho trường côn vẽ một vòng, cuối cùng nhẹ chạm một đầu xuống đất. Từng gợn lan ra, mặt đường như có vô số vân nước, tầng tầng dập dờn.
 
-Ở Lôi Công miếu, phủ Mã Hồ Ngai Ngai Châu, nàng đã chia món thiết thương phù lục phẩm trật bán tiên binh được tặng thành ba phần[?]. Hai đầu thương sắc bén như lưỡi đao bị bẻ ra, cuối cùng thành hai đao một côn.
+Ở Lôi Công miếu, phủ Mã Hồ Ngai Ngai Châu, nàng đã chia món thiết thương phù lục phẩm trật bán tiên binh do Vu Huyền tặng thành ba phần. Hai đầu thương sắc bén như lưỡi đao bị bẻ ra, cuối cùng thành hai đao một côn.
 
 Hán tử râu quai nón nhìn nàng dùng trượng như kiếm vẽ phù, khẽ gật đầu, không giấu tán thưởng.
 
 Lão đạo nhìn ra điều khác vị hàng xóm khách buôn lang bạt ấy, tấm tắc:
 
-- Tiểu cô nương trông tuổi chẳng lớn, chút thuật pháp chưa nói, tay chân cũng có sức đấy. Học quyền cước với ai? Hay là hậu sinh họ Vương ở Câu Lô Châu, Ngô Sán Đồng Diệp Châu[?]? Nghe nói ngày nay phong cảnh dưới núi rất tốt, võ sĩ đông, núi này cao còn núi khác cao hơn. Chỉ tiếc một nữ tử giành trước. Ngươi với bà nương ấy có nguồn gốc võ học gì không?
+- Tiểu cô nương trông tuổi chẳng lớn, chút thuật pháp chưa nói, tay chân cũng có sức đấy. Học quyền cước với ai? Hay là hậu sinh Vương Phó Kỳ ở Câu Lô Châu, Ngô Cầu ở Đồng Diệp Châu? Nghe nói ngày nay phong cảnh dưới núi rất tốt, võ sĩ đông, núi này cao còn núi khác cao hơn. Chỉ tiếc một nữ tử giành trước. Ngươi với bà nương ấy có nguồn gốc võ học gì không?
 
 Bùi Tiền đáp:
 
@@ -172,7 +172,7 @@ Hán tử ngồi đất hơi cười:
 
 Lão đạo quay người, giậm chân mắng:
 
-- Trong thành Điểm Tình của Không Động phu nhân, có kẻ ngày ngày soi gương, hô hào “đầu đỡ đuôi, ai làm côn bằng”[?], là nói cho ai nghe? Ngươi còn mặt mũi chê bần đạo không ưa? Mười vạn giáp binh của ngươi để ăn không sao? Đừng quên, vẫn nhờ bần đạo rải đậu thành binh, cắt giấy thành tướng, gom thêm cho ngươi hơn vạn người, mới đủ con số mười vạn. Đồ vô lương tâm...
+- Trong thành Điểm Tình của Không Động phu nhân, có kẻ ngày ngày soi gương, hô hào “Cái đầu cổ đẹp thế này, ai đáng chém đây?”, là nói cho ai nghe? Ngươi còn mặt mũi chê bần đạo không ưa? Mười vạn giáp binh của ngươi để ăn không sao? Đừng quên, vẫn nhờ bần đạo rải đậu thành binh, cắt giấy thành tướng, gom thêm cho ngươi hơn vạn người, mới đủ con số mười vạn. Đồ vô lương tâm...
 
 Hán tử râu đỏ như quai nón ngồi hẳn xuống đất, cười:
 
@@ -194,13 +194,13 @@ Hán tử kéo góc vải, dịch sạp xa lão hết mức, bất đắc dĩ:
 
 - So đo với ta làm gì, tìm nhầm người rồi thì phải?
 
-Bấy giờ Phong quân mới nhớ, quay nhìn khách áo xanh đeo kiếm, hỏi:
+Bấy giờ Phong quân mới nhớ, quay nhìn khách thanh y đeo kiếm, hỏi:
 
-- Kẻ gánh lậu trên đường, không phải lừa trọc thì là đạo sĩ, đúng không[?]? Nói thẳng với bần đạo, tiểu tử ngươi chỉ cần nói một câu thật lòng!
+- Kẻ gánh lậu chi trên đường, không phải lừa trọc thì là đạo sĩ, đúng không? Nói thẳng với bần đạo, tiểu tử ngươi chỉ cần nói một câu thật lòng!
 
 Trần Bình An cười:
 
-- Đạo pháp có lẽ vô lậu. Vậy trên đường có đạo sĩ gánh lậu, trách ta làm gì[?]?
+- Đạo pháp có lẽ vô lậu. Vậy trên đường có đạo sĩ gánh lậu chi, trách ta làm gì?
 
 Lão đạo giậm chân, tức đến bật cười:
 
@@ -218,9 +218,9 @@ Chỉ trong khoảnh khắc, hắn phát hiện mình đang ở một nơi non x
 
 Bên cạnh không còn đường phố Điều Mục. Trên sơn đạo chỉ có lão đạo cưỡi trâu xanh, mang hành lý, đeo một hàng ống trúc va nhau lanh canh, từ phía trước đi tới.
 
-Nhìn con trâu, thần sắc Trần Bình An hơi hoảng hốt, ngẩn ra hồi lâu. Nếu nhớ không nhầm, năm đó Triệu Dao rời Ly Châu động thiên chính là ngồi xe ván gỗ do trâu kéo. Thiếu niên áo xanh, trâu xanh dẫn đường. Nghe nói còn có một hán tử đánh xe vẻ chất phác.
+Nhìn con trâu, thần sắc Trần Bình An hơi hoảng hốt, ngẩn ra hồi lâu. Nếu nhớ không nhầm, năm đó Triệu Dao rời Ly Châu động thiên chính là ngồi xe ván gỗ do trâu kéo. Thiếu niên thanh y, trâu xanh dẫn đường. Nghe nói còn có một hán tử đánh xe vẻ chất phác.
 
-Hắn lại nhớ viên tướng tuần thành cầm trường kích, lúc trước đã nói câu rất vô lý: “Không được tự tiện phi thăng.” Chẳng lẽ Thanh Ngưu đạo sĩ trước mặt, ở trong biệt hữu động thiên, có thể dùng tư thái quỷ quyệt của hoạt thần tiên, tạm mượn cảnh giới hư ảo nào đó[?]?
+Hắn lại nhớ viên tướng tuần thành cầm trường kích, lúc trước đã nói câu rất vô lý: “Không được tự tiện phi thăng.” Chẳng lẽ Thanh Ngưu đạo sĩ trước mặt, ở trong biệt hữu động thiên, có thể dùng tư thái quỷ quyệt của hoạt thần tiên, tạm mượn cảnh giới hư ảo nào đó?
 
 Trên phố, Thiệu Bảo Quyển hiểu ý cười. Dạ Hàng thuyền quá nhiều cổ quái. Mặc Trần Bình An ngươi trời sinh cẩn thận, dù giữ được thuyền vạn năm, cũng phải lật trong con mương này.
 

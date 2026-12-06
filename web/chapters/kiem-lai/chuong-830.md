@@ -8,7 +8,7 @@ Lúc qua cầu đá vòm, Lưu Tiện Dương cười hỏi:
 
 Trần Bình An gật đầu:
 
-- Trước kia ở đây có cây cầu mái che. Chiều xuống, người ra hóng mát, tản bộ, nói chuyện rất đông, chỉ kém dưới tán hòe già. Bên cây hòe thì người già trẻ nhỏ nhiều, bên này nhiều trai tráng, cô nương cũng nhiều.
+- Trước kia ở đây có tòa lang kiều. Chiều xuống, người ra hóng mát, tản bộ, nói chuyện rất đông, chỉ kém dưới tán hòe già. Bên cây hòe thì người già trẻ nhỏ nhiều, bên này nhiều trai tráng, cô nương cũng nhiều.
 
 Lưu Tiện Dương xoa má, tiếc rẻ:
 
@@ -28,7 +28,7 @@ Trần Bình An cười:
 
 - Nay nàng dùng tên giả Dư Thiến Nguyệt? Cũng có dụng tâm đấy.
 
-Xa Nguyệt, Dư Thiến Nguyệt. Tâm tư Trần Bình An khẽ động. Ý nghĩ vừa lóe lên, hắn đã thần du vạn dặm, tựa gió xuân lật sách, nhanh chóng giở lại bao tâm niệm.
+Xa Nguyệt, Dư Thiến Nguyệt. Tâm tư Trần Bình An khẽ động. Ý nghĩ vừa lóe lên, hắn đã thần du vạn dặm, tựa xuân phong lật sách, nhanh chóng giở lại bao tâm niệm.
 
 Lưu Tiện Dương gật đầu:
 
@@ -70,7 +70,7 @@ Trên đường đời, tu sĩ hay người phàm đều có một niềm tin n�
 
 Cắt đứt hoàn toàn cảm ứng tâm thần giữa Trần Bình An và nàng là một trong những điểm mấu chốt của giấc mộng thứ tư do Thôi Sàm sắp đặt sau Tạo Hóa quật.
 
-Ở Thái Bình sơn, Trần Bình An vất vả lắm mới nhờ Khương Thượng Chân, người “tu chân ngã” trong “cảnh mộng”, mà tin được đó là thật[?]. Kết quả trở về quê ở Bảo Bình Châu, hắn lại khó tránh khỏi mơ hồ.
+Ở Thái Bình sơn, Trần Bình An vất vả lắm mới nhờ câu “Thái Bình sơn tu chân ngã” của Khương Thượng Chân mà nghiệm chứng “cảnh mộng” là thật. Kết quả trở về quê ở Bảo Bình Châu, hắn lại khó tránh khỏi mơ hồ.
 
 Bởi suốt dọc đường, từ Kiếm Khí Trường Thành, Tạo Hóa quật, Khu Sơn độ, Thái Bình sơn, Vân Quật phúc địa, Thận Cảnh thành tới Thiên Khuyết phong... Càng đi về bắc, nhất là khi đã lên thuyền vượt châu, tới địa giới Nam Nhạc Bảo Bình Châu, hắn vẫn không có lấy một tia cảm ứng tâm thần.
 
@@ -114,9 +114,9 @@ Trần Bình An khẽ nhíu mày:
 
 - Có lẽ còn phải tính thêm Hoàng Hà của Phong Lôi viên.
 
-Lý Đoàn Cảnh Phong Lôi viên, nữ tử tổ sư Chính Dương sơn. Ngụy Tấn Phong Tuyết miếu, Hạ Tiểu Lương Thần Cáo tông.
+Lý Đoàn Cảnh của Phong Lôi viên, nữ tử tổ sư Chính Dương sơn. Ngụy Tấn của Phong Tuyết miếu, Hạ Tiểu Lương của Thần Cáo tông.
 
-Lưu Tiện Dương Long Tuyền Kiếm tông, Vương Chu ngõ Nê Bình. Lưu Bá Kiều Phong Lôi viên, tiên tử Tô Giá Chính Dương sơn.
+Lưu Tiện Dương của Long Tuyền Kiếm tông, ngõ Vương Chu Nê Bình. Lưu Bá Kiều của Phong Lôi viên, tiên tử Tô Giá Chính Dương sơn.
 
 Nếu Ngụy Tấn không gặp A Lương, không tới Kiếm Khí Trường Thành; nếu Lưu Tiện Dương không theo Trần thị thuần nho cầu học phương xa, chỉ ở lại một châu, có lẽ thật sự sẽ bị kẻ sau màn đùa trong lòng bàn tay, như Lý Đoàn Cảnh.
 
@@ -130,7 +130,7 @@ Lý Đoàn Cảnh của Phong Lôi viên binh giải hơn hai mươi năm, Chín
 
 Lý Đoàn Cảnh, Ngô Đề Kinh.
 
-Có phải Chính Dương sơn đang nhắc Hoàng Hà rằng “ta là nửa Lý Đoàn Cảnh”[?]?
+Có phải Chính Dương sơn đang nhắc Hoàng Hà của Phong Lôi viên rằng “ta là nửa Lý Đoàn Cảnh”?
 
 Kẻ trốn sau màn ấy vẫn giữ tác phong cũ, thật đủ ghê tởm.
 
@@ -140,7 +140,7 @@ Vốn Trần Bình An định để “Chu thủ tịch” xuống núi một ch
 
 Nhưng vừa nghĩ đến “Ngô Đề Kinh”, lại nghĩ tới bằng hữu Lưu Bá Kiều, hắn lập tức đổi ý. Trần Bình An lấy hộp kiếm ra, trực tiếp phi kiếm truyền tin tới kiếm phòng mới dựng trên Tễ Sắc phong núi Lạc Phách, bảo Khương Thượng Chân và Thôi Đông Sơn ngay bây giờ để mắt tới động tĩnh người ấy. Tuyệt đối không cho phụ nhân có ghế gần cuối tổ sư đường kia lén chuồn mất. Có điều, núi Lạc Phách tạm thời chỉ cần theo dõi, chưa vội ra tay.
 
-Gia phả tổ sư đường Chính Dương sơn cùng gia phả từ đường Thanh Phong thành, hắn đều đã đọc mấy lượt. Nhất là Chính Dương sơn, từ “Ngưu Mao”, một trong bảy hồ lô dưỡng kiếm lão tổ tông, đến chuyện tiên tử gia phả đổi đạo lữ[?], rồi thiếu niên Ngô Đề Kinh lên núi tu hành... Thật ra manh mối không ít, đủ để hắn khoanh vào tên phụ nhân Điền Uyển trong gia phả tổ sư đường.
+Gia phả tổ sư đường Chính Dương sơn cùng gia phả từ đường Thanh Phong thành, hắn đều đã đọc mấy lượt. Nhất là Chính Dương sơn, từ “Ngưu Mao”, một trong bảy hồ lô dưỡng kiếm lão tổ tông, đến chuyện tiên tử Tô Giá đổi gia phả, rồi thiếu niên kiếm tiên Ngô Đề Kinh lên núi tu hành... Thật ra manh mối không ít, đủ để hắn khoanh vào tên phụ nhân Điền Uyển trong gia phả tổ sư đường.
 
 Cộng thêm tin Cố Xán từng hỏi được từ Sài Bá Phù, việc Hứa thị Thanh Phong thành thông gia với Thượng Trụ quốc Viên thị, cùng mưu đồ văn vận Hồ quốc, rất có thể Điền Uyển, nữ tử ngồi gần cuối tổ sư đường Chính Dương sơn, xưa nay luôn nhún nhường nhẫn nhịn, chính là người bí mật truyền đạo cho phụ nhân Hứa thị Thanh Phong thành.
 
@@ -162,13 +162,13 @@ Trần Bình An lồng hai tay trong tay áo, bỗng nhảy vọt sang bờ bên
 
 Tới một vách đá lồi lõm, Lưu Tiện Dương tìm “chỗ ngồi” quen thuộc, ngồi xuống. Trần Bình An ngồi cạnh. Giữa hai người còn một hõm đá, là bảo tọa của con sên nhỏ năm nào.
 
-Long Châu nổi tiếng thủy vận hưng thịnh trong vương triều Đại Ly. Bốn dòng sông Thiết Phù, Trùng Đạm, Tú Hoa, Ngọc Dịch; thủy thần Thiết Phù là Dương Hoa, thủy thần Trùng Đạm là Lý Cẩm, thủy thần Ngọc Dịch là Diệp Thanh Trúc. Một vị chính thần giang thủy hạng đầu, ba vị thần linh giang thủy hạng nhất[?]. Lưu vực bốn sông rất rộng, không chỉ giới hạn ở Long Châu, nhưng miếu của bốn vị thủy thần đều xây trong địa giới này.
+Long Châu nổi tiếng thủy vận hưng thịnh trong vương triều Đại Ly. Bốn dòng sông Thiết Phù, Xung Đạm, Tú Hoa, Ngọc Dịch; thủy thần Thiết Phù là Dương Hoa, thủy thần Xung Đạm là Lý Cẩm, thủy thần Ngọc Dịch là Diệp Thanh Trúc. Một vị chính thần giang thủy bậc đầu, ba vị thần linh giang thủy thứ một bậc. Lưu vực bốn sông rất rộng, không chỉ giới hạn ở Long Châu, nhưng miếu của bốn vị thủy thần đều xây trong địa giới này.
 
 Lưu Tiện Dương nói:
 
 - Mã Lan Hoa ở sông Long Tu từ hà bà thăng lên hà bá, mấy năm nay vẫn không dựng miếu, đắp tượng kim thân. Trước kia bà ấy oán lắm. Sau đại chiến, từ miền trung Bảo Bình Châu trở về nam, hàng nghìn dòng sông hoặc bị phá hủy, hoặc bị ép đổi dòng, bà ấy lại bắt đầu thầm mừng. Cảm thấy thăng làm hà bá mà an ổn thế này, thật ra cũng chẳng tệ.
 
-Chân Châu sơn là nơi Chân Long năm xưa dùng để “ngậm châu”[?]. Bởi vậy sông Long Tu quả thật là râu rồng đúng như tên. Hai sợi râu, một hiện một ẩn. Sợi ẩn nằm dưới đường chính trấn nhỏ, đi qua phường con cua, giếng Thiết Tỏa, cây hòe già, kéo mãi về phía cổng rào phía đông.
+Chân Châu sơn là nơi chứa “viên Ly Châu” mà Chân Long năm xưa từng ngậm. Bởi vậy sông Long Tu quả thật là râu rồng đúng như tên. Hai sợi râu, một hiện một ẩn. Sợi ẩn nằm dưới đường chính trấn nhỏ, đi qua phường con cua, giếng Thiết Tỏa, cây hòe già, kéo mãi về phía cổng rào phía đông.
 
 Trước khi Mã Lan Hoa ở ngõ Hạnh Hoa được thăng thần vị, hà bá, hà bà như nàng, cũng như thổ địa công dưới quyền thành hoàng các nơi, chỉ là tiểu lại trọc lưu trong chốn quan trường sơn thủy. Trong gia phả kim ngọc triều đình, rất khó được thăng phẩm, nâng tượng thần lên cao.
 
@@ -204,17 +204,17 @@ Lưu Tiện Dương do dự một chút, hỏi:
 
 Trần Bình An đáp:
 
-- Mùng năm tháng năm[?].
+- Mùng năm tháng năm.
 
 Lưu Tiện Dương ừ một tiếng, ném hòn đá xuống đầm sâu:
 
-- Giữa trưa mùng năm tháng năm, mặt trời trên cao, dương khí cực thịnh. Lễ tế ở ngoại thành là đại lễ báo đáp trời, lấy mặt trời làm chủ, phối với mặt trăng[?].
+- Vào giờ Ngọ ngày Bính Ngọ tháng năm, khi ngày dài nhất trong thiên hạ, dương khí cực thịnh, lễ tế ở ngoại thành là đại lễ báo đáp trời, lấy mặt trời làm chủ, phối với mặt trăng.
 
 Hắn nói tiếp:
 
-- Bất kể là Tống Hòa hay Tống Mục, ở chỗ này vẫn chỉ có Tống Tập Tân ngõ Nê Bình, biệt hiệu Tống Chuyển Sài. Ở Nam Bà Sa Châu, ta từng hỏi một vị Hứa phu tử chuyên giải nghĩa chữ. Chữ “đế” kia thật ra liên quan tới củi bó, còn có dương toại luyện thành từ gương, dùng nó lấy lửa trời. Ở thời viễn cổ, quy cách cực cao[?].
+- Bất kể là Tống Hòa hay Tống Mục, ở chỗ này vẫn chỉ có ngõ Tống Tập Tân Nê Bình, biệt hiệu Tống Bàn Sài. Ở Nam Bà Sa Châu, ta từng thỉnh giáo một vị Hứa phu tử về 《Thuyết Văn Giải Tự》, nói chữ “đế” kia thật ra liên quan tới củi bó, còn có dương toại luyện thành từ gương, dùng nó lấy lửa từ trời, thời viễn cổ quy cách cực cao.
 
-- Cái tên Tống Tập Tân chắc chắn không phải do đốc tạo quan Tống Dục Chương đặt, mà là bút tích quốc sư Đại Ly. Chỉ là phiên vương Tống Mục hiện nay có lẽ vẫn chưa hiểu, từ đầu hắn đã là quân cờ bỏ. Mượn cây cầu mái che ô uế do Tống Dục Chương tự tay trông coi xây dựng để giúp quốc vận Đại Ly khởi sắc[?], một hoàng tử đã được ghi là chết trong gia phả Tông Nhân phủ như Tống Mục, vốn là thứ Đại Ly Tống thị dùng xong sẽ bỏ.
+- Cái tên Tống Tập Tân chắc chắn không phải do đốc tạo quan Tống Dục Chương đặt, mà là bút tích quốc sư Đại Ly. Chỉ là phiên vương Tống Mục hiện nay có lẽ vẫn chưa hiểu, từ đầu hắn đã là quân cờ bỏ. Mượn tòa lang kiều ô uế do Tống Dục Chương tự tay trông coi xây dựng để giúp quốc vận Đại Ly khởi sắc, một hoàng tử đã được ghi là chết trong gia phả Tông Nhân phủ như Tống Mục, vốn là thứ Đại Ly Tống thị dùng xong sẽ bỏ.
 
 Mùng năm tháng năm, chuyển củi, dương toại.
 
@@ -244,7 +244,7 @@ Sau lưng hắn, ngoài một nhóm tu sĩ do thần linh chuyển thế đi the
 
 Bởi thế, giai đoạn cuối chiến tranh, thế công Man Hoang mới tỏ ra không có phép tắc, ba tuyến cùng tiến, như hũ đã vỡ thì chẳng sợ sứt thêm.
 
-Đại tổ Thác Nguyệt sơn mới chịu bỏ toàn bộ tu vi, cảnh giới, cũng phải khuấy loạn dòng thời gian hai tòa thiên hạ cùng mọi “thước đo, quả cân”. Theo một ý nghĩa nào đó, chính là “đại đạo thiên thời” của hai bên đâm thẳng vào nhau[?].
+Đại tổ Thác Nguyệt sơn mới chịu bỏ toàn bộ tu vi, cảnh giới, cũng phải khuấy loạn dòng thời gian hai tòa thiên hạ cùng mọi “thước đo, quả cân”. Theo một ý nghĩa nào đó, chính là “đại đạo thiên thời” của hai bên đâm thẳng vào nhau.
 
 Lưu Tiện Dương thở dài:
 
@@ -278,7 +278,7 @@ Tề tiên sinh đã mất, nhân gian không còn Tú Hổ. Dương lão nhân 
 
 Vạn năm sau, lại một trận tranh đấu nước lửa, Lý Liễu vẫn thua. Lần này, nàng trực tiếp mất hết thần tính. Hơn nữa, trong trận đại đạo chi tranh lặng lẽ đến bất ngờ ấy, thật ra nàng chưa từng ra tay.
 
-Ngay lúc Nguyễn Tú tìm đến, Lý Liễu cũng chẳng nói, chẳng hỏi gì. Nàng chỉ nhìn nữ tử áo xanh dường như đã bóc tách hết nhân tính, chọn lấy thần tính Lý Liễu ra khỏi nàng[?]. Ánh mắt nàng nhìn Nguyễn Tú có chút thương hại.
+Ngay lúc Nguyễn Tú tìm đến, Lý Liễu cũng chẳng nói, chẳng hỏi gì. Lý Liễu — người đã chọn bóc tách toàn bộ thần tính khỏi thân mình — khi ấy chỉ nhìn nữ tử thanh y dường như đã bóc tách hết nhân tính, ánh mắt nhìn Nguyễn Tú có chút thương hại.
 
 Trước kia, trên vách đá khắc bốn chữ “Thiên khai thần tú”, hai người từng có một cuộc nói chuyện chẳng vui.
 
@@ -288,7 +288,7 @@ Lý Liễu “không biết làm người” lại thật sự trở thành ngư
 
 Lưu Tiện Dương nói:
 
-- Chuyện hỏi kiếm hai nơi, không thể để mình ngươi nổi bật. Ngươi đi Thanh Phong thành. Chuyện bộ Tuyền Tử giáp tổ truyền của ta, Thanh Phong thành tuy có hiềm nghi ép mua ép bán, nhưng dù sao chính miệng ta đã đồng ý, ta cũng không đòi lại. Chỉ cần nói rõ đạo lý là đủ. Giảng đạo lý ngươi giỏi, ta không giỏi. Dù sao vì Hồ quốc, ngươi đã kết oán sâu với Hứa thị, ngươi tới đó thích hợp hơn. Ta đi Chính Dương sơn hỏi kiếm là được.
+- Chuyện hỏi kiếm hai nơi, không thể để mình ngươi nổi bật. Ngươi đi Thanh Phong thành. Chuyện bộ Hầu Tử giáp tổ truyền của ta, Thanh Phong thành tuy có hiềm nghi ép mua ép bán, nhưng dù sao chính miệng ta đã đồng ý, ta cũng không đòi lại. Chỉ cần nói rõ đạo lý là đủ. Giảng đạo lý ngươi giỏi, ta không giỏi. Dù sao vì Hồ quốc, ngươi đã kết oán sâu với Hứa thị, ngươi tới đó thích hợp hơn. Ta đi Chính Dương sơn hỏi kiếm là được.
 
 Trần Bình An cười:
 
@@ -330,7 +330,7 @@ Trần Bình An chẳng buồn nhìn, đi vào trấn nhỏ, men một đường
 
 Phụ nhân thấy hắn tới làm khách, cứ thở dài, chỉ nói: Sao giờ mới tới, sao giờ mới tới.
 
-Trên bàn cơm, hai vợ chồng ngồi chủ vị. Hàn Trừng Giang tự nhiên ngồi cạnh Lý Liễu. Vị khách áo xanh ngồi đúng chỗ của Lý Hòe.
+Trên bàn cơm, hai vợ chồng ngồi chủ vị. Hàn Trừng Giang tự nhiên ngồi cạnh Lý Liễu. Vị khách thanh y ngồi đúng chỗ của Lý Hòe.
 
 Hàn Trừng Giang bỗng thấy có gì đó không ổn.
 
@@ -372,7 +372,7 @@ Chân Châu sơn cách nhà Lý Nhị không xa.
 
 Trần Bình An tới chân núi, chậm rãi đi lên đỉnh ngọn núi không lớn ấy, từ cao trông bóng đêm trấn nhỏ. Đèn đuốc phố Phúc Lộc và ngõ Đào Diệp nối thành một dải; những nơi khác ánh đèn lờ mờ, lấm tấm.
 
-Sau đó hắn ngự phong đi xa, tới châu thành một chuyến. Không trình văn điệp, hắn vào thành tìm Đổng Thủy Tỉnh. Thật ra không dễ tìm. Rẽ trái rẽ phải, cuối cùng mới đến một tòa viện nhỏ nơi hẻo lánh trong thành.
+Sau đó hắn ngự phong đi xa, tới châu thành một chuyến. Đêm không giới nghiêm, trình văn điệp xong, hắn vào thành tìm Đổng Thủy Tỉnh. Thật ra không dễ tìm. Rẽ trái rẽ phải, cuối cùng mới đến một tòa viện nhỏ nơi hẻo lánh trong thành.
 
 Đổng Thủy Tỉnh đã đứng chờ trước cửa. Nay hắn mời hai địa tiên xuất thân quân ngũ làm cung phụng, khách khanh, thực chất là tùy tùng bên mình.
 
@@ -388,9 +388,9 @@ Người từng làm đốc tạo quan Tào Canh Tâm và quận thủ Viên Ch�
 
 Hơn mười việc làm ăn trong tay Đổng Thủy Tỉnh hiện nay, bất kể lớn nhỏ, đều không bắt mắt.
 
-Ngoài mấy con phố lớn trong châu thành, gần hai trăm nhà cửa, cửa hiệu, ba khách điếm tiên gia trong Long Châu, đều là sản nghiệp mang tên vị Đổng Bán Thành này. Còn có hai bến đò tiên gia, một ở đường lớn Long Châu[?], một trong địa giới Nam Nhạc, thật ra cũng thuộc về hắn, chỉ là không thấy tên Đổng Thủy Tỉnh trên đó.
+Ngoài mấy con phố lớn trong châu thành, gần hai trăm nhà cửa, cửa hiệu, ba khách điếm tiên gia trong Long Châu, đều là sản nghiệp mang tên vị Đổng Bán Thành này. Còn có hai bến đò tiên gia, một bên Tẩu Long đạo, một trong địa giới Nam Nhạc, thật ra cũng thuộc về hắn, chỉ là không thấy tên Đổng Thủy Tỉnh trên đó.
 
-Một tôn chỉ lớn trong cách làm ăn của hắn là giúp bằng hữu kiếm chút bạc. Tiền thần tiên giao dưới gầm bàn, đồng thời lại rất sạch sẽ[?].
+Một tôn chỉ lớn trong cách làm ăn của hắn là giúp bằng hữu kiếm ít bạc, tiền thần tiên vừa ở dưới gầm bàn, vừa rất sạch sẽ.
 
 Vào phòng, Đổng Thủy Tỉnh cười hỏi:
 
@@ -474,13 +474,13 @@ Chủ nhà Đổng Thủy Tỉnh vào thư phòng tránh hiềm nghi, nhường 
 
 Trần Bình An đành tự ra mở cửa.
 
-Lễ bộ thượng thư bồi đô Đại Ly Liễu Thanh Phong[?], được công nhận là trợ thủ đắc lực nhất giúp hoàng đế và phiên vương Tống Mục.
+Lễ bộ lão thượng thư bồi đô Đại Ly, Liễu Thanh Phong. Lão nhân này được công nhận là trợ thủ đắc lực nhất giúp hoàng đế bệ hạ kiềm chế phiên vương Tống Mục.
 
 Vị người đọc sách đã lớn tuổi, quê Thanh Loan quốc, thân hình gầy gò, da bọc xương, nhưng mắt vẫn sáng rực.
 
 Lại bộ khảo công ty lang trung kinh thành Đại Ly, Triệu Dao. Quê hắn chính là Ly Châu động thiên.
 
-Còn một lang trung của Từ Tế Thanh Lại ty thuộc Lễ bộ kinh thành, tư lịch rất sâu, phụ trách toàn bộ chuyện phong chính thần linh Đại Ly[?].
+Còn một lang trung của Từ Tế Thanh Lại ty thuộc Lễ bộ kinh thành, tư lịch rất sâu, phụ trách toàn bộ Niêm Can lang của Đại Ly.
 
 Trần Bình An nhìn lão thư sinh gần đất xa trời đứng giữa ba người, chắp tay:
 
@@ -522,4 +522,4 @@ Lão lang trung đành giả ngốc. Ôn chuyện cần gì xắn tay áo, vung 
 
 Một lát sau, Trần Bình An một mình từ ngõ quay lại, tinh thần sảng khoái, cười bảo Triệu lang trung đã cáo từ, đi ngủ trước rồi.
 
-Trong châu thành, có một thư sinh áo xanh mặt mày bầm dập treo trên cành cây, quả thật đang ngủ mê man.
+Trong châu thành, có một thư sinh thanh y mặt mày bầm dập treo trên cành cây, quả thật đang ngủ mê man.

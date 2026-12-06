@@ -1,5 +1,7 @@
 # Chương 829: Lão tử bà sa
 
+**Tóm tắt chương:** Sau lễ thăng tông môn, Trần Bình An để mỗi phủ cử một hai người cùng mình đi đáp lễ, tránh kéo cả đoàn quấy rầy khách. Hắn lần lượt gặp Long Tuyền Kiếm tông, Quế phu nhân, bằng hữu ở Bắc Câu Lô châu và nhiều người từng gắn bó với Kiếm Khí Trường Thành; những cuộc chuyện trò vừa nhắc tình cũ vừa nối các mối quan hệ cho núi Lạc Phách. Với khách từ phố Xuân Lộ, hắn biết giao tình và việc buôn bán gần đây đã lẫn vào nhau, nên dự định tự tới đó giải quyết. Gặp Lý Nhị, hắn hẹn hỏi quyền sau khi tới Thái Bình sơn phá cảnh, còn Lý Nhị kể chuyện hôn sự của Lý Liễu khiến hắn vừa bất ngờ vừa khó xử. Khách khứa dần rời núi, Thôi Ngôi dẫn chín mầm kiếm tiên lên Bái Kiếm đài, Tùy Hữu Biên chuẩn bị cho hạ tông, những người còn lại trở về nhịp sống thường ngày. Trần Bình An tới tiệm rèn trả nửa thành nguyệt phách cho Xa Nguyệt, nhưng nàng nhất quyết coi đó là quà mừng tông môn; Lưu Tiện Dương trở về đúng lúc, hai bằng hữu lại ngồi uống rượu. Cuối chương, khi nói tới chuyện cũ với Cố Xán và các mối thù quê nhà, Trần Bình An chọn mình đi Chính Dương sơn, nơi có nhiều kiếm tiên.
+
 Lúc Trần Bình An còn ngồi ngủ gật trong tổ sư đường, mọi người ngoài cửa đã im lặng chờ sơn chủ hiện thân.
 
 Với tu sĩ, nghỉ ngơi ngủ say là chuyện quan trọng hàng đầu. Đời người chẳng qua chỉ có hai việc tỉnh và ngủ, một đời, lúc đến tỉnh lại, lúc đi ngủ say.

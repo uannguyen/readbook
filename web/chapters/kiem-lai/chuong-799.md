@@ -1,14 +1,16 @@
 # Chương 799: Bày trận phía trước
 
+**Tóm tắt chương:** Tại Nam Nhạc, hai lão tổ binh gia quan sát thế trận phòng thủ của Đại Ly và khen tài điều binh, tính toán nguồn lực của Thôi Sàm. Hứa Bạch thắc mắc vì sao tu sĩ Bảo Bình châu không bỏ chạy; Khương lão tổ giải thích rằng luật quân nghiêm ngặt, các thế lực giám sát lẫn nhau, nhưng quan trọng hơn là mọi người tin trận này vẫn có thể đánh. Ông còn cho rằng Thôi Sàm đã tính đến khả năng tuần thú sứ Tô Cao Sơn chết trận để danh vị và gia tộc của hắn được ghi nhận về sau. Dưới núi, Tô Cao Sơn chỉ huy ba mươi vạn kỵ quân cùng các bộ trận, tuyên bố muốn mở đường cho con cháu hàn tộc. Chương cũng điểm qua những người đang giữ Nam Nhạc; đáng chú ý là cuộc gặp giữa kiếm tu bạch cốt Bồ Nhương và vị tăng nhân từng có tình cảm với nàng. Ở cuối chương, Thanh Phong thành và Chính Dương sơn bàn chuyện đối phó núi Lạc Phách, Bàn Sơn lão viên còn đòi đánh nát nửa ngọn núi. Họ không biết nhiều người có liên hệ với Lạc Phách đã có mặt trên chiến trường, Trịnh Tiền ở ngay gần đó, còn Thôi Đông Sơn đang nghe lén ngoài tường.
+
 Trên đỉnh Nam Nhạc của Bảo Bình châu, bên ngoài thần từ sơn quân, người ta tạm dựng một dãy nhà thô sơ giống như hành cung và quân trướng. Văn võ bí thư lang Đại Ly cùng võ tướng các nước phiên thuộc vội vã qua lại như nước chảy. Mỗi người đều đeo một miếng ngọc bội làm văn điệp thông hành tạm thời, chính là kiểu ngọc bội Lão Long Bố Vũ của Phù gia Lão Long thành.
 
-Ở một nơi tương đối yên tĩnh, bốn người già trẻ dựa lan can nhìn về chiến trường phía nam. Bọn họ đều đến từ Trung Thổ Thần Châu. Một lão giả cầm hai viên giáp hoàn binh gia xoay nhẹ trong tay, giống như võ phu tiểu quốc chơi thiết cầu, tay kia cầm một tấm vải[?], cười nói:
+Ở một nơi tương đối yên tĩnh, bốn người già trẻ dựa lan can nhìn về chiến trường phía nam. Bọn họ đều đến từ Trung Thổ Thần Châu. Một lão giả cầm hai viên giáp hoàn binh gia xoay nhẹ trong tay, giống như võ phu tiểu quốc chơi thiết cầu, tay kia cầm Bố Vũ bội, cười nói:
 
 - Tú Hổ giỏi thật, kiếm tiền lẫn tiết kiệm tiền đều là hảo thủ. Khương lão nhi, chuyện tiết kiệm tiền, ngươi học được chưa? Trước đó ngươi và ta tính sơ qua, trong ngoài chiến trường Đại Ly có khoảng ba ngàn sáu trăm việc lớn nhỏ, phần nhiều liên quan đến kiếm tiền, tiêu tiền, còn việc tiết kiệm tiền chỉ có hai trăm bảy mươi ba. Những chuyện nhỏ như ngọc bội này mới thật sự cho thấy công phu của Tú Hổ. Sau này ngươi truyền đạo thụ nghiệp ở tổ sơn, có thể nhấn mạnh chuyện ấy.
 
 Một lão nhân khác được gọi là Khương lão nhân, mặc áo gai vải thô, bên hông buộc một giỏ cá nhỏ, gật đầu. Lão nhìn cách bố trí tầng tầng lớp lớp trên chiến trường phía xa, cảm khái:
 
-- Tiến công có trận thế, phòng thủ có người trấn giữ, ngang dọc đan xen, chằng chịt mà có trật tự, đều hợp binh lý. Ngoài ra còn có việc tích trữ của cải cho quốc gia, là binh pháp nằm ngoài binh thư. Cả hai chuyện hợp tung liên hoành[?] đều thấy được vài dấu vết quen thuộc, mạch lạc rõ ràng. Xem ra Tú Hổ quả nhiên rất tôn sùng Úy lão đệ. Khó trách người ta nói khi còn trẻ, trên đường du học Tú Hổ đã lật đi lật lại ba quyển sách đến mức nát bươm, trong đó có binh thư của lão đệ.
+- Tiến công có trận thế, phòng thủ có người trấn giữ, ngang dọc đan xen, chằng chịt mà có trật tự, đều hợp binh lý. Ngoài ra còn có hai chuyện nằm ngoài binh thư nhưng trong binh pháp là tích trữ nhân tài cho quốc gia và hợp tung liên hoành, đều thấy được vài dấu vết quen thuộc, mạch lạc rõ ràng. Xem ra Tú Hổ quả nhiên rất tôn sùng Úy lão đệ. Khó trách người ta nói khi còn trẻ, trên đường du học Tú Hổ đã lật đi lật lại ba quyển sách đến mức nát bươm, trong đó có binh thư của lão đệ.
 
 Lão giả họ Úy vuốt râu cười:
 
@@ -22,7 +24,7 @@ Lão thành tâm bổ sung:
 
 Hai lão nhân đều đến từ tổ đình binh gia Trung Thổ Thần Châu. Theo quy củ, đó là thượng tông của miếu Phong Tuyết và Chân Võ sơn. Tòa tổ sơn có quan hệ sâu xa với võ vận ấy cũng là chính tông binh gia trong thiên hạ. Hai lão nhân họ Khương và họ Úy đương nhiên xứng đáng được gọi là lão tổ binh gia. Chẳng qua bọn họ chỉ có thể xem là hai vị tổ sư trung hưng, bởi cuốn hoàng lịch cũ của binh gia còn có rất nhiều trang giấy trắng.
 
-Bên cạnh hai lão nhân là một nam một nữ trẻ tuổi. Nam tử tên Hứa Bạch, tinh thông cờ[?], được gọi là “thiếu niên Khương thái công” và “Hứa Tiên”.
+Bên cạnh hai lão nhân là một nam một nữ trẻ tuổi. Nam tử tên Hứa Bạch, tinh thông cờ tướng, được gọi là “thiếu niên Khương thái công” và “Hứa Tiên”.
 
 Thiếu nữ tên Thuần Thanh, mặc trường bào xanh đan bằng những sợi trúc dày đặc. Nàng tết tóc thành một bím, vòng qua vai buông trước ngực, bên hông đeo đao trúc và kiếm trúc. Thuần Thanh đến từ Trúc Hải động thiên, là đệ tử đích truyền duy nhất của Thanh Thần sơn phu nhân, vừa là đệ tử khai sơn vừa là quan môn đệ tử.
 
@@ -58,13 +60,13 @@ Khi còn trẻ, nho sĩ Thôi Sàm thật ra có chút “ân oán” với Trú
 
 Hứa Bạch đột nhiên mở to mắt.
 
-Một thiếu niên áo trắng từ xa ngự gió[?] đến, nhìn như thong thả mà thật ra nhanh như chớp. Đỉnh Nam Nhạc đề phòng nghiêm ngặt lại đã quen với chuyện này, cố ý làm như không thấy hắn. Hứa Bạch lập tức nhớ ra thân phận đối phương, một nhân vật lai lịch mờ mịt khó lường, mang rất nhiều danh hiệu. Hắn không chỉ là người đứng đầu mạng lưới gián điệp phía nam Đại Ly, còn là đốc tạo sứ đứng sau màn ở miền trung Đại Ly cùng một con đường lớn[?]. Trên người không có chức quan Đại Ly nào, hắn lại là nhân vật vô cùng quan trọng, địa vị siêu nhiên.
+Một thiếu niên bạch y từ xa bơi lội giữa không trung mà tới, nhìn như thong thả mà thật ra nhanh như chớp. Đỉnh Nam Nhạc đề phòng nghiêm ngặt lại đã quen với chuyện này, cố ý làm như không thấy hắn. Hứa Bạch lập tức nhớ ra thân phận đối phương, một nhân vật lai lịch mờ mịt khó lường, mang rất nhiều danh hiệu. Hắn không chỉ là người đứng đầu mạng lưới gián điệp phía nam Đại Ly, còn là đốc tạo sứ đứng sau màn của tòa bồi đô miền trung Đại Ly và một con Đại Độc. Trên người không có chức quan Đại Ly nào, hắn lại là nhân vật vô cùng quan trọng, địa vị siêu nhiên.
 
-Thiếu niên dạo đến bên cạnh bốn người, làm ra vẻ kinh ngạc chẳng chút thành ý:
+Thiếu niên vừa bơi lội giữa không trung vừa tiến đến bên cạnh bốn người, làm ra vẻ kinh ngạc chẳng chút thành ý:
 
-- Này này này, đây chẳng phải Khương lão nhân nhà ta, người biểu diễn vô địch[?] đó sao? Vẫn ăn mặc mộc mạc như vậy, đến đây câu cá à? Không thành vấn đề, một hồ nước lớn như thế, cá tôm gì mà không có. Có một bà dì tên Phi Phi Phi, chính là cá lớn, lại có Úy lão tổ giúp kéo lưới, bắt một Phi Phi còn không dễ như trở bàn tay sao? Chỉ sợ giỏ cá nhỏ bên hông Khương lão nhi không chứa nổi...
+- Này này này, đây chẳng phải Khương lão nhi nhà ta, người cờ tướng thật vô địch đó sao? Vẫn ăn mặc mộc mạc như vậy, đến đây câu cá à? Không thành vấn đề, một hồ nước lớn như thế, cá tôm gì mà không có. Có một bà dì tên Phi Phi, chính là cá lớn, lại có Úy lão tổ giúp kéo lưới, bắt một Phi Phi còn không dễ như trở bàn tay sao? Chỉ sợ giỏ cá nhỏ bên hông Khương lão nhi không chứa nổi...
 
-Một lão nho sĩ tóc mai bạc trắng đột nhiên xuất hiện, đặt một tay lên đầu Thôi Đông Sơn, không cho hắn nói tiếp. Thiếu niên áo trắng ầm một tiếng ngã xuống đất, giả vờ tức giận quát lên, làm động tác cá chép bật dậy nhưng không đứng nổi, nhảy nhót mấy cái rồi lại lăn trên đất mấy vòng. Giống như võ sĩ vụng về nhất trong võ quán giang hồ, hắn khéo quá hóa vụng, cuối cùng đành hậm hực bò dậy.
+Một lão nho sĩ tóc mai bạc trắng đột nhiên xuất hiện, đặt một tay lên đầu Thôi Đông Sơn, không cho hắn nói tiếp. Thiếu niên bạch y ầm một tiếng ngã xuống đất, giả vờ tức giận quát lên, làm động tác cá chép bật dậy nhưng không đứng nổi, nhảy nhót mấy cái rồi lại lăn trên đất mấy vòng. Giống như võ sĩ vụng về nhất trong võ quán giang hồ, hắn khéo quá hóa vụng, cuối cùng đành hậm hực bò dậy.
 
 Hứa Bạch luôn giữ quy củ hành lễ, thấy vậy hơi khó hiểu. Đại Ly Tú Hổ dường như không thi triển thuật pháp cấm chế gì, sao thiếu niên kia lại chật vật như thế?
 
@@ -90,23 +92,23 @@ Hắn xuất thân hàn tộc vương triều Đại Ly, trước đây nhờ ch
 
 Tám mươi vạn bộ tốt chia thành năm đại trận. Các phương trận nhìn như cách nhau mấy chục dặm, nhưng đối với trận chiến và chiến trường này, chút khoảng cách ấy hoàn toàn có thể bỏ qua.
 
-Khoảng tám mươi vạn bộ tốt trọng giáp được điều động từ các nước phiên thuộc lớn ở phía nam Bảo Bình châu, vùng đất cũ của vương triều Bạch Sương. Tùy vị trí đóng quân của từng phương trận, sĩ tốt mặc sơn văn ngũ nhạc giáp có màu sắc khác nhau, tương ứng với ngũ sắc sơn hà xã tắc của Hạo Nhiên thiên hạ. Đất năm màu đều lấy từ các ngọn núi và núi phụ thuộc[?] của các nước phiên thuộc.
+Khoảng tám mươi vạn bộ tốt trọng giáp được điều động từ các nước phiên thuộc lớn ở phía nam Bảo Bình châu, vùng đất cũ của vương triều Bạch Sương. Tùy vị trí đóng quân của từng phương trận, sĩ tốt mặc sơn văn ngũ nhạc giáp có màu sắc khác nhau, tương ứng với ngũ sắc sơn hà xã tắc của Hạo Nhiên thiên hạ. Đất năm màu đều lấy từ các ngọn núi và núi Trữ Quân của các nước phiên thuộc.
 
-Trước đó, dưới sự giám sát của biên quân Đại Ly, hàng ngàn tinh quái giỏi dời núi lấp đầm, khôi lỗi Mặc gia và phù lục lực sĩ hợp sức khai đục các dãy núi lớn nhỏ. Nha môn Đại Ly cùng công bộ các nước phiên thuộc thống nhất điều phối, huy động vô số dân phu, dưới sự dẫn dắt của tu sĩ trên núi ngày đêm đúc sơn văn ngũ nhạc giáp.
+Năm xưa, với điều kiện không làm tổn hại đến quốc thế long mạch và khí số sơn hà, dưới sự giám sát của biên quân Đại Ly, hàng ngàn tinh quái giỏi dời núi lấp đầm, khôi lỗi Mặc gia và phù lục lực sĩ hợp sức khai đục các dãy núi lớn nhỏ. Nha môn Đại Ly cùng công bộ các nước phiên thuộc thống nhất điều phối, huy động vô số dân phu, dưới sự dẫn dắt của tu sĩ trên núi ngày đêm đúc sơn văn ngũ nhạc giáp.
 
-Ba mươi vạn kỵ quân chia làm năm đội, ba đội nhẹ, hai đội nặng, đóng giữa các bộ trận, cùng năm đại trận bộ tốt tạo thành thế núi sông nương tựa.
+Ba mươi vạn kỵ quân chia làm năm đội, ba đội nhẹ, hai đội nặng, đóng giữa các bộ trận, cùng năm đại trận bộ tốt tạo thành thế sơn hà nương tựa.
 
 Đại tướng quân Tô Cao Sơn ở giữa đại quân, tay cầm thiết thương.
 
 Ba mươi năm chinh chiến, từ một tiểu tốt biên quân vô danh, hắn đã trở thành võ quan phẩm cấp cao nhất của một châu cũng là một nước.
 
-Tô Cao Sơn ngồi trên lưng ngựa, quay đầu nhìn lại. Đáng tiếc núi cao Nam Nhạc che khuất tầm mắt, bằng không nhìn thẳng về phương bắc, núi sông tươi đẹp sẽ thu hết vào đáy mắt. Trong ngoài nơi tầm mắt nhìn tới đều là lãnh thổ Đại Ly. Một kẻ thất phu sống đến hôm nay có thể nói là gặp được cơ hội tốt nhất, chết cũng xứng đáng[?].
+Tô Cao Sơn ngồi trên lưng ngựa, quay đầu nhìn lại. Đáng tiếc núi cao Nam Nhạc che khuất tầm mắt, bằng không nhìn thẳng về phương bắc, sơn hà tươi đẹp sẽ thu hết vào đáy mắt. Trong ngoài nơi tầm mắt nhìn tới đều là lãnh thổ Đại Ly. Một kẻ thất phu sống đến hôm nay có thể nói là sinh phùng kỳ thời hết mực, chết được đúng chỗ hết mực.
 
 Tô Cao Sơn một tay vỗ nhẹ chuôi đao, một tay nâng mũ giáp. Vị tuần thú sứ duy nhất xuất thân hàn tộc trong biên quân Đại Ly ánh mắt kiên nghị, trầm giọng nói:
 
 - Để Tô mỗ mở ra một con đường lớn cho tất cả con cháu hàn tộc đời sau.
 
-Phía trước kỵ quân và bộ quân còn có một tuyến cự mã trận. Tám vạn thanh niên trai tráng tinh nhuệ, sức lực kinh người được tập kết từ biên quân các nước phiên thuộc. Ở tuyến thứ hai phía sau, bọn họ cầm trảm mã đao to lớn, đã ký quân lệnh trạng với triều đình nước mình, nhận làm tử sĩ, bày trận chống ngựa chém ngựa chưa từng có[?].
+Phía trước kỵ quân và bộ quân còn có một tuyến cự mã trận. Tám vạn thanh niên trai tráng tinh nhuệ, sức lực kinh người được tập kết từ biên quân các nước phiên thuộc. Ở tuyến thứ hai phía sau, bọn họ cầm trảm mã đao to lớn, đã ký quân lệnh trạng với triều đình nước mình, nhận làm tử sĩ, dựng nên hàng cọc cự mã trảm mã xưa nay chưa từng có.
 
 Giữa kỵ binh, bộ binh và đao trận là đại trận tu sĩ trên núi Bảo Bình châu, cùng mười hai vạn cung nỏ thủ và một vạn hai ngàn xe bắn đá, đại khái bày thành hình vòng cung. Riêng sàng nỏ đã có ba ngàn chiếc, mỗi mũi tên lớn như thiết thương, lao đi như sấm đánh, thanh thế không kém phi kiếm của kiếm tu trung ngũ cảnh chưa tới Địa tiên.
 
@@ -114,25 +116,25 @@ Trên chiến tuyến này, tu sĩ binh gia của hai tổ đình Bảo Bình ch
 
 Mã Khổ Huyền, một trong mười người trẻ tuổi dự khuyết, cũng ở chiến trường này, sắc lệnh cho mười mấy vị thần linh tổ đình Chân Võ sơn hiện ra, sóng vai sừng sững hai bên.
 
-Nữ tông chủ Phi Ma tông, Tự Trì tiên sư Trúc Tuyền, đeo thanh đao có khắc dòng hịch văn: “Hách hách thiên uy, chấn sát vạn quỷ”.
+Nữ tông chủ Phi Ma tông, Quắc Trì tiên sư Trúc Tuyền, đeo thanh đao có khắc dòng hịch văn: “Hách hách thiên uy, chấn sát vạn quỷ”.
 
-Nàng đứng sóng vai với kiếm tu bạch cốt của Quỷ Trát cốc ở bãi xương trắng, kiếm khách Bồ Phản[?]. Người sau vóc dáng thon dài, mặc pháp bào đen nhánh, thi triển thủ thuật che mắt cho xương trắng mọc thịt, lần đầu khôi phục dung mạo lúc còn sống, hóa ra là một nữ tử trẻ tuổi anh khí bừng bừng.
+Nàng đứng sóng vai với kiếm tu bạch cốt của Quỷ Vực cốc ở bãi Hài Cốt, kiếm khách Bồ Nhương. Người sau vóc dáng thon dài, mặc pháp bào đen nhánh, thi triển thủ thuật che mắt cho xương trắng mọc thịt, lần đầu khôi phục dung mạo lúc còn sống, hóa ra là một nữ tử trẻ tuổi anh khí bừng bừng.
 
 Trúc Tuyền cười nói:
 
-- Bồ Phản, thì ra ngươi đẹp như vậy. Mỹ nhân, đại mỹ nhân! Con lừa trọc ở Đại Viên Nguyệt Tự kia chẳng lẽ bị mù? Nếu còn sống trở về quê, ta phải đòi lại công bằng cho ngươi. Ngươi không nỡ mắng hắn, ta là người ngoài, tùy tiện tìm cớ mắng hắn vài câu, khiến tên ngốc ấy càng thêm không hiểu chuyện gì.
+- Bồ Nhương, thì ra ngươi đẹp như vậy. Mỹ nhân, đại mỹ nhân! Con lừa trọc ở Đại Viên Nguyệt Tự kia chẳng lẽ bị mù? Nếu còn sống trở về quê, ta phải đòi lại công bằng cho ngươi. Ngươi không nỡ mắng hắn, ta là người ngoài, tùy tiện tìm cớ mắng hắn vài câu, khiến tên ngốc ấy càng thêm không hiểu chuyện gì.
 
-Trúc Tuyền vừa dứt lời, một tăng nhân và một đạo nhân đeo thái bình bài của Hình bộ Đại Ly cùng ngự gió tới, lần lượt đáp xuống bên cạnh Trúc Tuyền và Bồ Phản.
+Trúc Tuyền vừa dứt lời, một tăng nhân và một đạo nhân đeo thái bình bài của Hình bộ Đại Ly cùng ngự phong tới, lần lượt đáp xuống bên cạnh Trúc Tuyền và Bồ Nhương.
 
 Đó là một vị chân nhân của Tiểu Huyền Đô Quan, cùng tăng nhân Đại Viên Nguyệt Tự không cởi được khúc mắc, không thể thành Phật.
 
-Tăng nhân đứng bên cạnh Bồ Phản. Nàng đã thu lại thủ thuật che mắt, một lần nữa dùng khuôn mặt bạch cốt gặp người.
+Tăng nhân đứng bên cạnh Bồ Nhương. Nàng đã thu lại thủ thuật che mắt, một lần nữa dùng khuôn mặt bạch cốt gặp người.
 
 Tăng nhân chỉ quay sang nhìn nàng, nhẹ giọng nói:
 
-- Người thành Phật thì thành Phật, người thương khanh thì thương khanh. Nếu vì thế mà không thành Phật được, nhất định có chỗ sai, vậy thì chỉ có thể là Phật Như Lai của ta sai[?].
+- Người thành Phật thì thành Phật, người thương khanh thì thương khanh. Nếu vì thế mà không thành Phật được, nhất định có chỗ sai, vậy thì đành phụ Phật Như Lai của ta.
 
-Bồ Phản chỉ quay đầu nhìn rồi xoay người, đưa lưng về phía tăng nhân, giống như không dám gặp hắn.
+Bồ Nhương chỉ quay đầu nhìn rồi xoay người, đưa lưng về phía tăng nhân, giống như không dám gặp hắn.
 
 Trúc Tuyền giậm chân nói:
 
@@ -144,7 +146,7 @@ Lão chân nhân cười nói:
 
 Trúc Tuyền đặt một tay lên chuôi đao, ngẩng cao đầu nhìn về phía nam, cười nhạo:
 
-- Đánh rắm! Lão nương ta, Ly Thải và Bồ Phản, nữ tử Bắc Câu Lô Châu chúng ta, bất kể có phải kiếm tu hay không, là người hay quỷ, bản thân đã là phong cảnh!
+- Đánh rắm! Lão nương ta, Ly Thải và Bồ Nhương, nữ tử Bắc Câu Lô Châu chúng ta, bất kể có phải kiếm tu hay không, là người hay quỷ, bản thân đã là phong cảnh!
 
 Một nhóm lớn tu sĩ đóng trên mấy ngọn núi của dãy Nam Nhạc. Phần lớn luyện khí sĩ cảnh giới thấp ở trên tổ sơn Nam Nhạc, từ chân núi kéo dài đến sườn núi. Linh khí trời đất nồng đậm đến mức ngưng tụ thành hơi nước mênh mông, khiến một số luyện khí sĩ hạ ngũ cảnh giống như say rượu.
 
@@ -160,11 +162,11 @@ Phía sau Cao Thừa còn có một đứa nhỏ. Nó nhìn bóng lưng hắn, g
 
 Cao Thừa làm như không nghe thấy.
 
-Trên ngọn núi phụ thuộc Nam Nhạc, hai võ phu thập cảnh Lý Nhị và Vương Phó Kỳ Ngọc[?] đứng sóng vai. Ngoài ra còn có sơn trưởng Chu Mật đến từ Bắc Câu Lô Châu, trùng tên trùng họ với đại yêu vương tọa Văn Hải Chu Mật[?]. Vì thế Chu sơn trưởng ném lại thư viện một câu “nhịn con mẹ nó không nổi”, rồi dẫn một nhóm lớn nho sinh cùng xuống phía nam, đến Bảo Bình châu. Nhưng sau đó Chu Mật để đệ tử thư viện ở lại miền trung trông nom[?], một mình tiếp tục xuống nam. Hôm nay hắn cùng bằng hữu Lý Nhị và lão mãng phu Vương[?] trấn giữ ngọn núi phụ thuộc Nam Nhạc.
+Trên núi Trữ Quân Nam Nhạc, hai võ phu thập cảnh Lý Nhị và Vương Phó Kỳ đứng sóng vai. Ngoài ra còn có sơn trưởng Thư viện Ngư Phù Chu Mật đến từ Bắc Câu Lô Châu, trùng tên trùng họ với đại yêu vương tọa Văn Hải Chu Mật. Vì thế Chu sơn trưởng ném lại thư viện một câu “nhịn con mẹ nó không nổi”, rồi dẫn một nhóm lớn nho sinh cùng xuống phía nam, đến Bảo Bình châu. Nhưng sau đó Chu Mật để đệ tử thư viện ở lại bồi đô miền trung, một mình tiếp tục xuống nam. Hôm nay hắn cùng bằng hữu Lý Nhị và lão mãng phu Vương Phó Kỳ trấn giữ núi Trữ Quân Nam Nhạc.
 
-Trên ngọn núi này có một phủ đệ tiên gia ở vị trí chỉ thấp hơn thần từ trên đỉnh núi. Mấy gia tộc lớn của Lão Long thành tạm trú tại đây, ngoài Phù gia còn có Tôn gia, Phạm gia. Mấy vị đại kiếm tiên, lão kiếm tiên và thành chủ Thanh Phong thành Hứa Hồn cũng ở trong những viện riêng thanh tĩnh. Thiếu thành chủ Lão Long thành Phù Nam Hoa đang ôn chuyện với Nguyên Anh tổ sư Thái Kim Giản của Vân Hà sơn.
+Trên núi Trữ Quân Nam Nhạc này có một phủ đệ tiên gia ở vị trí chỉ thấp hơn thần từ trên đỉnh núi. Mấy gia tộc lớn của Lão Long thành tạm trú tại đây, ngoài Phù gia còn có Tôn gia, Phạm gia. Mấy vị đại kiếm tiên, lão kiếm tiên của Chính Dương sơn và thành chủ Thanh Phong thành Hứa Hồn cũng ở trong những viện riêng thanh tĩnh. Thiếu thành chủ Lão Long thành Phù Nam Hoa đang ôn chuyện với Nguyên Anh tổ sư Thái Kim Giản của Vân Hà sơn.
 
-Mấy thế gia vọng tộc Lão Long thành đều đã dời khỏi thành, nhưng tổn thất vẫn không thể tính hết. May mà trước đại chiến, bọn họ có mấy tuyến buôn bán, tích góp vốn liếng không ít. Tuy thương gân động cốt, vẫn chưa đến mức không gượng dậy nổi. Chỉ cần Bảo Bình châu giữ được, mọi chuyện đều dễ nói. Đây vốn là một canh bạc lớn, hoặc thắng lớn, hoặc thua sạch; hơn nữa Đại Ly cũng không để Lão Long thành từ chối[?].
+Mấy thế gia vọng tộc Lão Long thành đều đã dời khỏi thành, nhưng tổn thất vẫn không thể tính hết. May mà trước đại chiến, bọn họ có mấy tuyến buôn bán, tích góp vốn liếng không ít. Tuy thương gân động cốt, vẫn chưa đến mức không gượng dậy nổi. Chỉ cần Bảo Bình châu giữ được, mọi chuyện đều dễ nói. Đây vốn là một canh bạc lớn, hoặc thắng lớn, hoặc thua sạch; hơn nữa Đại Ly cũng chẳng để Lão Long thành không đồng ý.
 
 Huống chi Phù gia Lão Long thành dẫn đầu, biểu hiện tận hết sức lực, mấy dòng họ lớn phụ thuộc tự nhiên chỉ có thể đánh rớt răng nuốt máu, ngày thường còn phải gượng cười tỏ vẻ thản nhiên, không dám lộ chút oán khí. Dù sao nếu thật sự thắng trận đại chiến này, cũng sẽ được một vốn bốn lời.
 
@@ -172,7 +174,7 @@ Mấy chiếc độ thuyền vượt châu của Lão Long thành, trong đó c�
 
 Vợ chồng Hứa Hồn cùng con trưởng Hứa Bân Tiên đang bí mật nghị sự với lão tổ Đào gia, hộ sơn cung phụng và nữ tử Đào Tử của Chính Dương sơn.
 
-Thành chủ Hứa Hồn hôm nay đã là tu sĩ binh gia Ngọc Phác cảnh, trên người khoác giáp hạt. Trước kia có một đạo cô phong tư trác tuyệt vân du qua Thanh Phong thành, đích thân đặt tên cho con trai trưởng của hắn là Hứa Bân Tiên, ngụ ý “sơn nhân văn võ song toàn”.
+Thành chủ Hứa Hồn hôm nay đã là tu sĩ binh gia Ngọc Phác cảnh, trên người khoác Hầu Tử giáp. Trước kia có một đạo cô phong tư trác tuyệt vân du qua Thanh Phong thành, đích thân đặt tên cho con trai trưởng của hắn là Hứa Bân Tiên, ngụ ý “sơn nhân văn võ song toàn”.
 
 Quan hệ giữa Chính Dương sơn và Thanh Phong thành không chỉ đơn giản là đồng minh. Mấy người ngồi trong thư phòng càng có quan hệ chặt chẽ, vinh nhục cùng chung.
 
@@ -202,7 +204,7 @@ Cho nên dù Lão Long thành đã thành phế tích chiến trường, tạm t
 
 Trận này, dù chết thêm bao nhiêu người, rốt cuộc cũng không phải chịu uất ức. Có thể đánh, hoàn toàn có thể đánh!
 
-Còn Đồng Diệp châu kia, đúng là một cục diện rối nát, vừa đánh đã vỡ. Uổng công năm xưa người Bảo Bình châu coi nhà mình nghèo hèn, luôn cảm thấy người hàng xóm nhà cao cửa rộng phía nam vô cùng ghê gớm. Sơn thủy đệ báo thường truyền nhau rằng Kim Đan Đồng Diệp châu có thể giết Nguyên Anh Bảo Bình châu, thật sự có rất nhiều luyện khí sĩ tin không chút nghi ngờ. Kết quả mới biết núi sông nhà mình mới có cốt khí, có khí phách lớn.
+Còn Đồng Diệp châu kia, đúng là một cục diện rối nát, vừa đánh đã vỡ. Uổng công năm xưa người Bảo Bình châu coi nhà mình nghèo hèn, luôn cảm thấy người hàng xóm nhà cao cửa rộng phía nam vô cùng ghê gớm. Sơn thủy để báo thường truyền nhau rằng Kim Đan Đồng Diệp châu có thể giết Nguyên Anh Bảo Bình châu, thật sự có rất nhiều luyện khí sĩ tin không chút nghi ngờ. Kết quả mới biết sơn hà nhà mình mới có cốt khí, có khí phách lớn.
 
 Nhưng đối với Thanh Phong thành hiện nay, một nửa nguồn tài nguyên bị cắt đứt khó hiểu, ngay cả manh mối tương đối rõ ràng cũng không tìm được, tự nhiên chẳng ai có tâm tình tốt.
 
@@ -226,9 +228,9 @@ Hứa Bân Tiên cười nói:
 
 - Hình như bọn họ cho quân đội Đại Ly một chiếc độ thuyền rồng, cũng coi như xuất lực? Giả nhân giả nghĩa, làm ăn lâu dài thì phải biết thu mua lòng người, thủ đoạn cũng khá đấy. Nhờ ánh sáng của Ngụy đại sơn quân Phi Vân sơn, lại dựa vào bến đò Ngưu Giác sơn mà ôm đùi tiên gia Bắc Câu Lô Châu như Phi Ma tông, phố Xuân Lộ. Hôm nay Lạc Phách sơn đã thành địa chủ lớn nhất địa giới Ly Châu cũ, số núi phụ thuộc còn vượt cả Long Tuyền kiếm tông.
 
-Bàn Sơn lão viên của Chính Dương sơn mặc áo trắng, thân hình khôi ngô, hai tay ôm ngực, cười khẩy:
+Bàn Sơn lão viên của Chính Dương sơn mặc bạch y, thân hình khôi ngô, hai tay ôm ngực, cười khẩy:
 
-- Đúng là gặp vận gặp thời, để tiểu tử kia thành danh đắc thế[?].
+- Đúng là gặp vận gặp thời, khiến tiểu tử kia thành danh đắc thế.
 
 Hứa Bân Tiên không nhịn được nói:
 
@@ -238,7 +240,7 @@ Phụ nhân Hứa thị rụt rè:
 
 - Chỉ là không hiểu sơn chủ trẻ tuổi kia vì sao nhiều năm như vậy vẫn không có tin tức.
 
-Lão viên áo trắng nhếch miệng:
+Lão viên bạch y nhếch miệng:
 
 - Một tiện chủng ngõ Nê Bình, chưa đến ba mươi năm có thể gây được bao nhiêu sóng gió? Ta cầu hắn đến báo thù đấy. Trước kia ta ở Chính Dương sơn, hắn không dám đến thì thôi, hôm nay ta đã rời núi mà hắn vẫn trốn tránh. Thứ nhát gan sợ phiền phức ấy không xứng để Hứa phu nhân nhắc tên, lỡ nghe thấy cũng bẩn tai.
 
@@ -252,19 +254,19 @@ Lão viên cười lớn, đan hai bàn tay vào nhau, nhẹ nhàng xoa:
 
 Có một vị kiếm tiên phong lưu, không biết là Ngọc Phác cảnh hay Tiên Nhân cảnh, dung mạo trung niên cực kỳ anh tuấn. Người này đột nhiên xuất hiện, tự xưng là sơn trạch dã tu đến từ Bắc Câu Lô Châu. Hắn từng xuất kiếm ở chiến trường Lão Long thành, kiếm thuật cao tuyệt khiến người ta than thở, chiến công cực lớn, giết yêu như chém dưa thái rau, đặc biệt thích nhắm vào kiếm tu Địa tiên của Man Hoang thiên hạ.
 
-Thôi Ngôi ở Bái Kiếm đài sau khi đi qua Phi Thăng đài đã phá bình cảnh Kim Đan, trở thành kiếm tu Nguyên Anh. Hắn tạm tuyên bố với bên ngoài là khách khanh núi Thái tử của Phi Vân sơn, đến vùng duyên hải thuộc Đông Nhạc phụ trách một chiến trường, xuất kiếm cực nhanh, giết rất nhiều yêu tộc. Vân Lâm Khương thị muốn mời hắn làm cung phụng gia tộc, nhưng hắn dùng tên giả từ chối.
+Thôi Ngôi ở Bái Kiếm đài sau khi đi qua Phi Thăng đài đã phá bình cảnh Kim Đan, trở thành kiếm tu Nguyên Anh. Hắn tạm tuyên bố với bên ngoài là khách khanh núi Trữ Quân của Phi Vân sơn, đến vùng duyên hải thuộc Đông Nhạc phụ trách một chiến trường, xuất kiếm cực nhanh, giết rất nhiều yêu tộc. Vân Lâm Khương thị muốn mời hắn làm cung phụng gia tộc, nhưng hắn dùng tên giả từ chối.
 
 Võ phu đỉnh phong Viễn Du cảnh Chủng Thu lấy thân phận võ phu Bắc Câu Lô Châu, ở địa giới Tây Nhạc Bảo Bình châu đã mấy năm, trở thành thượng khách của lão tổ miếu Phong Tuyết.
 
-Cũng ở chiến trường Lão Long thành, nghe nói có một nữ kiếm tu họ Tùy, tiên sư gia phả Chân Cảnh tông ở Thư Giản hồ, xuất kiếm sát phạt quyết đoán, đối địch tâm ngoan thủ lạt. Mấu chốt là nàng phong tư trác tuyệt, nghiêng nước nghiêng thành. Nghe nói ngay cả hai nữ tông chủ Bắc Câu Lô Châu là Trử Thải và Trúc Tuyền cũng nhìn nàng bằng con mắt khác.
+Cũng ở chiến trường Lão Long thành, nghe nói có một nữ kiếm tu họ Tùy, tiên sư phổ điệp Chân Cảnh tông ở Thư Giản hồ, xuất kiếm sát phạt quyết đoán, đối địch tâm ngoan thủ lạt. Mấu chốt là nàng phong tư trác tuyệt, nghiêng nước nghiêng thành. Nghe nói ngay cả hai nữ tông chủ Bắc Câu Lô Châu là Ly Thải và Trúc Tuyền cũng nhìn nàng bằng con mắt khác.
 
 Những người này nếu không phải sơn trạch dã tu thì cũng đến từ Bắc Câu Lô Châu, thoạt nhìn quả thật chẳng có quan hệ gì với Lạc Phách sơn.
 
-Một nữ võ phu tên Trịnh Tiền cũng vừa đến núi phụ thuộc Nam Nhạc, tìm tiền bối Lý Nhị từng giúp nàng luyện quyền.
+Một nữ võ phu tên Trịnh Tiền cũng vừa đến núi Trữ Quân Nam Nhạc, tìm tiền bối Lý Nhị từng giúp nàng luyện quyền.
 
 Thật ra nàng ở rất gần mấy người đương gia Thanh Phong thành và Chính Dương sơn.
 
-Bên ngoài phủ đệ tiên gia, một thiếu niên áo trắng lén lút ngồi xổm dưới chân tường, áp tai vào tường, cọ cọ mặt, nhỏ giọng tán thưởng:
+Bên ngoài phủ đệ tiên gia, một thiếu niên bạch y lén lút ngồi xổm dưới chân tường, áp tai vào tường, cọ cọ mặt, nhỏ giọng tán thưởng:
 
 - Không nói đạo hạnh quyền cước, chỉ nói gan dạ, mấy vương tọa Viên Thủ cộng lại cũng không lớn bằng ngươi. Phải công nhận ngươi xứng đáng là Bàn Sơn lão tổ! Cũng đúng, trên đời có mấy cường giả đáng để tiên sinh và sư nương của ta liên thủ đối địch, còn phải liều mạng chứ.
 

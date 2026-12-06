@@ -10,7 +10,7 @@ Trần Bình An giữ vành nón, đưa tay vuốt cằm. Sơn thủy trận ph�
 
 Có lẽ tông môn sở hữu chiếc thuyền này phần lớn là nữ tu? Nếu không, trên vách màu lẽ ra nên vẽ thêm Vũ Sư, Lôi Quân, Vân Bá. Có những vị thần ấy, trận pháp hẳn còn hiệu nghiệm hơn.
 
-Vũ Long tông đã thành phế tích, tu sĩ chết gần hết. Chẳng lẽ Vân Thiêm[?], chủ nhân Thủy Tinh cung trên núi Đảo Huyền năm xưa, không ở lại ba châu tự lập môn hộ mà dẫn người quay về dựng lại tông môn? Chiếc thuyền này do Vân Khanh[?] gặp cơ duyên lấy được, hay mua lại từ ai? Cũng có thể nó đến từ Nam Bà Sa châu, thậm chí Phù Diêu châu xa hơn, nên mới đi ngang hải vực này. Trần Bình An nhanh chóng điểm qua các tông môn và độ thuyền vượt châu của hai châu ấy. Trước kia ở Xuân Phiên trai, hắn từng đối mặt bàn giao công việc với không ít quản sự độ thuyền, cũng chẳng xa lạ gì họ.
+Vũ Long tông đã thành phế tích, tu sĩ chết gần hết. Chẳng lẽ Vân Thiêm, chủ nhân Thủy Tinh cung trên núi Đảo Huyền năm xưa, không ở lại ba châu tự lập môn hộ mà dẫn người quay về dựng lại tông môn? Chiếc thuyền này do Vân Thiêm gặp cơ duyên lấy được, hay mua lại từ ai? Cũng có thể nó đến từ Nam Bà Sa châu, thậm chí Phù Diêu châu xa hơn, nên mới đi ngang hải vực này. Trần Bình An nhanh chóng điểm qua các tông môn và độ thuyền vượt châu của hai châu ấy. Trước kia ở Xuân Phiên trai, hắn từng đối mặt bàn giao công việc với không ít quản sự độ thuyền, cũng chẳng xa lạ gì họ.
 
 Hắn do dự có nên điều khiển phù thuyền đến gần chiếc độ thuyền đang đi không nhanh kia. Điều hắn lo nhất là lũ trẻ chưa từng trải, lên thuyền rồi xảy ra tranh chấp với tiên sư nơi ấy. Hắn chẳng sợ gây phiền toái, chỉ sợ mình không biết nặng nhẹ, đến lúc ra tay lại không kịp thu tay.
 
@@ -22,7 +22,7 @@ Thấy Tào sư phụ ngẩn người, Hà Cô hỏi:
 
 - Nghĩ gì vậy? Thấy nữ tử xinh đẹp liền nhìn đến mất hồn rồi à?
 
-Vu Tà Tà tiếp lời:
+Vu Tà Hồi tiếp lời:
 
 - Nếu ta lớn thêm mấy tuổi, chắc cũng động lòng. Chuyện thường tình thôi. Tào sư phụ nhìn thêm vài lần thì có gì đáng trách, dù sao tay cũng chẳng sờ lên người tỷ tỷ ấy.
 
@@ -34,7 +34,7 @@ Nạp Lan Ngọc Điệp lập tức lấy giấy bút ra, hà hơi lên đầu 
 
 Nạp Lan Ngọc Điệp. Họ Nạp Lan. Một suy đoán nhỏ trong lòng được xác nhận, ý nghĩ của hắn lại bay xa ngàn dặm. Có lẽ chỉ tâm niệm mới không chịu sự trói buộc của dòng sông thời gian.
 
-Vị nữ tiên Tiên Nhân cảnh hóa cầu vồng bay đến lúc trước, hẳn đang phụ trách tuần tra hải vực Vũ Long tông. Trần Bình An chỉ nhìn túi thơm rực rỡ bên hông và khí tượng như nắng sớm trên người nàng, đã đoán được lai lịch. Nàng đến từ Lưu Hà châu, là chủ nhân phúc địa Tùng Khuyết[?], rất giỏi luyện hóa mây tía trong trời đất. Nghe nói nàng với Thái Hà Nguyên Quân Lý Mậu thuộc một mạch địa phong ở Bắc Câu Lô châu là bằng hữu thân thiết.
+Vị nữ tiên Tiên Nhân cảnh hóa cầu vồng bay đến lúc trước, hẳn đang phụ trách tuần tra hải vực Vũ Long tông. Trần Bình An chỉ nhìn túi thơm rực rỡ bên hông và khí tượng như nắng sớm trên người nàng, đã đoán được lai lịch. Nàng đến từ Lưu Hà châu, là nữ tiên Thông Thiến, chủ nhân Tùng Ải phúc địa, rất giỏi luyện hóa các sắc mây ráng trong trời đất. Nghe nói nàng với Thái Hà Nguyên Quân Lý Dư thuộc một mạch Bát Địa phong ở Bắc Câu Lô châu là bằng hữu thân thiết.
 
 Thiên hạ đã thái bình rồi sao? Hình như là vậy.
 
@@ -52,13 +52,13 @@ Trần Bình An dặn:
 
 - Ngoài hai điều ta đã nói, lên thuyền rồi các ngươi nhớ giấu thân phận kiếm tu. Chỉ cần không chủ động gây chuyện, chẳng có gì phải e dè. Muốn ở trong phòng luyện kiếm thì luyện kiếm, muốn ra ngoài ngắm cảnh thì cứ đi.
 
-Hắn điều khiển phù thuyền lao đi như một vệt sét, thoáng chốc vượt hơn trăm dặm, đuổi kịp chiếc lâu thuyền với những dải lụa bay trong mây. Hai chiếc thuyền dừng cách nhau hơn trăm trượng. Trần Bình An dùng nhã ngôn Đại Độ châu của Trung Thổ Thần châu cất tiếng hỏi:
+Hắn điều khiển phù thuyền lao đi như một vệt sét, thoáng chốc vượt hơn trăm dặm, đuổi kịp chiếc lâu thuyền với những dải lụa bay trong mây. Hai chiếc thuyền dừng cách nhau hơn trăm trượng. Trần Bình An dùng Đại Nhã ngôn của Trung Thổ Thần châu cất tiếng hỏi:
 
 - Có thể cho chúng ta lên thuyền không?
 
 Bên kia không đáp. Mấy luyện khí sĩ đang ngắm cảnh trên boong lập tức trở về chỗ ở, chẳng cần ai nhắc.
 
-Hơi nước dâng lên dọc lan can, cao hơn một trượng. Khi mây mù tan, hàng nghìn thanh trường kiếm bằng trúc xanh hiện ra. Thân kiếm xanh biếc óng ánh, đều có sắc văn đan thư nối thành phù lục, kết một đạo trảm yêu. Đáng nói hơn, số trúc dùng để luyện kiếm đến từ Trúc Hải động thiên[?], trời sinh mang đạo ý, có thể áp thắng quỷ mị núi sông và tinh quái hồ đầm. Dù không phải trúc từ mấy cây tổ ở Thanh Thần sơn, chừng ấy thanh phù kiếm đã có giá trên trời. Chẳng phải độ thuyền nào cũng mua nổi, huống chi còn luyện thành một kiếm trận hiếm có. Trúc Hải động thiên vốn rất ít bán trúc xanh ra ngoài. Trúc trên núi dù già chết, ra hoa rồi hóa bùn, họ cũng không tùy tiện đem bán.
+Hơi nước dâng lên dọc lan can, cao hơn một trượng. Khi mây mù tan, hàng nghìn thanh trường kiếm bằng trúc xanh hiện ra. Thân kiếm xanh biếc óng ánh, đều có sắc văn đan thư thuộc nhánh Trảm Yêu của phù lục nhất đạo. Đáng nói hơn, số trúc dùng để luyện kiếm đến từ Trúc Hải động thiên, trời sinh mang đạo ý, có thể áp thắng quỷ mị núi sông và tinh quái hồ đầm. Dù không phải trúc từ mấy cây tổ ở Thanh Thần sơn, chừng ấy thanh phù kiếm đã có giá trên trời. Chẳng phải độ thuyền nào cũng mua nổi, huống chi còn luyện thành một kiếm trận hiếm có. Trúc Hải động thiên vốn rất ít bán trúc xanh ra ngoài. Trúc trên núi dù già chết, ra hoa rồi hóa bùn, họ cũng không tùy tiện đem bán.
 
 Vậy chỉ còn một khả năng. Vị phu nhân Thanh Thần sơn chưa từng rời động thiên, chưa từng lộ diện ở Hạo Nhiên thiên hạ, đã chủ động đưa một lượng lớn trúc xanh cho Văn Miếu Trung Thổ, có lẽ còn là tặng không. Tương lai có dịp, Trần Bình An nhất định phải đến Trúc Hải động thiên một chuyến.
 
@@ -78,7 +78,7 @@ Hà Cô thở dài:
 
 - Chẳng bá đạo chút nào.
 
-Vu Tà Tà gật đầu:
+Vu Tà Hồi gật đầu:
 
 - Thật uất ức.
 
@@ -102,7 +102,7 @@ Hắn lại cười bổ sung:
 
 - Thà giết lầm còn hơn bỏ sót thì tổn âm đức lắm. Chúng ta đều là tiên sư có gia phả hẳn hoi, đừng học thói sơn trạch dã tu.
 
-Vị long nữ trong tranh dường như nhận được sắc lệnh của quản sự, lập tức vung hai kiếm. Kiếm quang xé màn đêm rồi thu lại ngay. Nàng cúi nhìn mũi kiếm, thấy hai giọt máu ngưng thành hạt châu. Một giọt từ lòng bàn tay, một giọt từ mi tâm người đội nón. Mũi kiếm khẽ rung. Một nữ tử áo màu mang khí tức địa chích dùng bí thuật gom máu lại kiểm tra. Không phát hiện điều gì khác thường, hai người cầm kiếm trúc hơi cúi đầu với khách. Đối phương chịu giao máu cho luyện khí sĩ kiểm tra, thành ý đã hơn hẳn việc xuất trình văn điệp thông quan.
+Vị long nữ trong tranh dường như nhận được sắc lệnh của quản sự, lập tức vung hai kiếm. Kiếm quang xé màn đêm rồi thu lại ngay. Nàng cúi nhìn mũi kiếm, thấy hai giọt máu ngưng thành hạt châu. Một giọt từ lòng bàn tay, một giọt từ mi tâm người đội nón. Mũi kiếm khẽ rung. Một nữ tử váy màu dáng vẻ thủy tiên, mang khí tức Địa Kỳ dùng bí thuật gom máu lại kiểm tra. Không phát hiện điều gì khác thường, hai người cầm kiếm trúc hơi cúi đầu với khách. Đối phương chịu giao máu cho luyện khí sĩ kiểm tra, thành ý đã hơn hẳn việc xuất trình văn điệp thông quan.
 
 Trần Bình An vẫy tay, thu hai giọt máu trở về lòng bàn tay.
 
@@ -112,7 +112,7 @@ Sắc mặt quản sự dịu xuống:
 
 Trần Bình An dùng tiếng lòng đáp:
 
-- Nghe nói vị tiền bối ở Lưu Hà châu thông trang[?] đạo pháp vô biên, đã giết gần hết yêu tộc quấy nhiễu, hải vực Vũ Long tông bây giờ trời yên biển lặng. Ta mang vãn bối sư môn ra biển dạo Lô Hoa đảo, xem dọc đường có cơ duyên nào không. Còn sư môn ta, chẳng nhắc cũng được. Người đi thiên hạ thứ năm, người ở lại, chẳng còn mấy vị trưởng bối.
+- Nghe nói tiền bối Thông Thiến ở Lưu Hà châu đạo pháp vô biên, đã giết gần hết yêu tộc quấy nhiễu, hải vực Vũ Long tông bây giờ trời yên biển lặng. Ta mang vãn bối sư môn ra biển dạo Lô Hoa đảo, xem dọc đường có cơ duyên nào không. Còn sư môn ta, chẳng nhắc cũng được. Người đi thiên hạ thứ năm, người ở lại, chẳng còn mấy vị trưởng bối.
 
 Quản sự lập tức cảnh giác. Hóa ra là một Nguyên Anh tu sĩ giả làm võ phu thuần túy! Hắn đoán người này quá nửa đến từ Đồng Diệp châu. Có thể là tu sĩ binh gia, cũng có thể là kiếm tu. Bằng không thể phách đâu cứng cỏi như tông sư võ đạo.
 
@@ -120,11 +120,11 @@ Tiếng lòng kia xuyên qua hai tầng sơn thủy cấm chế trên thuyền m
 
 Trần Bình An vỗ nhẹ thanh sam. Từng đợt sương xanh tỏa ra từ pháp bào. Hắn chủ động bỏ bớt thuật che mắt, để lộ chất liệu áo tơ trúc của Thanh Thần sơn.
 
-Lưu U Châu từng mặc loại áo này khi đi Quế Hoa đảo đến Viên Nhựu phủ[?]. Pháp bào tơ trúc còn có mỹ danh “cảnh thanh lương”, “chốn tránh nóng”. Luyện khí sĩ tu hành pháp môn mộc hoặc thủy rất chuộng nó, chẳng kém lòng ham thích phương thốn vật và chỉ xích vật của tu sĩ trong thiên hạ.
+Lưu U Châu từng mặc loại áo này khi từ Quế Hoa đảo đến phủ Viên Nhu. Pháp bào tơ trúc còn có mỹ danh “cảnh thanh lương”, “chốn tránh nóng”. Luyện khí sĩ tu hành pháp môn mộc hoặc thủy rất chuộng nó, chẳng kém lòng ham thích phương thốn vật và chỉ xích vật của tu sĩ trong thiên hạ.
 
 Chưa từng có tu sĩ Yêu tộc nào mặc áo trúc Thanh Thần sơn. Trừ phi là đại yêu Tiên Nhân cảnh có đạo pháp cực cao. Nhưng hiện giờ chiếc gương lớn đang treo trên trời. Yêu tộc thượng ngũ cảnh, nhất là Tiên Nhân cảnh, hễ rời đáy biển thì khó giấu được khí tức. Đó là một chiếc gương soi yêu trong truyền thuyết.
 
-Nếu đến cả đại yêu Phi Thăng cảnh cũng giấu được tung tích mà tìm đến, độ thuyền Thải Y chỉ còn cách nhận xui. Họ sẽ liều chết một trận. Song chỉ cần đại yêu lộ diện, ắt có người giết nó, vì nhiều tu sĩ đang trấn giữ đất cũ Vũ Long tông. Ngoài nữ tiên từ Lưu Hà châu[?] và nữ kiếm tiên Tống Sính của Kim Giáp châu, còn có một vị Phi Thăng cảnh Trung Thổ Thần châu tự mình canh giữ Giao Long câu.
+Nếu đến cả đại yêu Phi Thăng cảnh cũng giấu được tung tích mà tìm đến, độ thuyền Thải Y chỉ còn cách nhận xui. Họ sẽ liều chết một trận. Song chỉ cần đại yêu lộ diện, ắt có người giết nó, vì nhiều tu sĩ đang trấn giữ đất cũ Vũ Long tông. Ngoài tiên nhân Thông Thiến từ Lưu Hà châu và nữ kiếm tiên Tống Sính của Kim Giáp châu, còn có một vị Phi Thăng cảnh Trung Thổ Thần châu tự mình canh giữ Giao Long câu.
 
 Quản sự ôm quyền:
 
@@ -148,7 +148,7 @@ Trần Bình An kết kiếm quyết bằng hai ngón tay, vận chuyển vật 
 
 Điểm đến của chiếc thuyền là một bến đò tiên gia ở cực nam Đồng Diệp châu, cách Ngọc Khuê tông không quá xa.
 
-Về phòng, Trần Bình An gọi một bình rượu tiên gia chỉ độ thuyền Thải Y mới có. Uống nửa bình, hắn lấy ngón tay chấm rượu viết lên mặt bàn một hàng chữ: “Biển yên, gió thuận, mùa màng tốt tươi.”[?]
+Về phòng, Trần Bình An gọi một bình rượu tiên gia chỉ độ thuyền Thải Y mới có. Uống nửa bình, hắn lấy ngón tay chấm rượu viết lên mặt bàn một hàng chữ: “Sông trong biển lặng, thời hòa năm được mùa.”
 
 Lần trước đến Đồng Diệp châu, hắn ngồi trên một con Thôn Bảo kình có mấy tòa bí cảnh. Bây giờ Đảo Huyền sơn đã không còn, Lục Đài đang ở đâu cũng chẳng rõ.
 
@@ -172,13 +172,13 @@ Trước đó, hắn hỏi mua mấy tờ sơn thủy công báo, độ thuyền
 
 Rõ ràng họ thấy hắn là tu sĩ Đồng Diệp châu nên bắt nạt. Danh tiếng của tu sĩ châu này trong Hạo Nhiên chín châu e đã nát bét.
 
-Không đến bãi hái ngọc trai tiêu tiền, trên độ thuyền vẫn có trò vui khác. Thuyền dừng đúng trên một thủy mạch. Dưới biển có thứ cá Tứ Thủy[?], có thể thả câu, may mắn thì gặp thủy duệ quý hiếm. Muốn hưởng thú câu cá phải thuê cần câu trúc xanh do tiên gia chế tạo, nửa canh giờ một đồng tiền tiểu thử.
+Không đến bãi hái ngọc trai tiêu tiền, trên độ thuyền vẫn có trò vui khác. Thuyền dừng đúng trên một thủy mạch. Dưới biển có thứ cá Lễ Thủy, có thể thả câu, may mắn thì gặp thủy duệ quý hiếm. Muốn hưởng thú câu cá phải thuê cần câu trúc xanh do tiên gia chế tạo, nửa canh giờ một đồng tiền tiểu thử.
 
 Thấy bên lan can đã có vài người ngồi câu, Trần Bình An cũng trả một đồng, cầm cần câu ngồi xuống. Dây câu rất dài. May mà độ thuyền còn cho kèm một bình sứ đựng mồi. Nếu đến mồi cũng thu tiền, vụ mua bán này thật quá đáng.
 
 Hắn nhớ đến Thôi Đông Sơn. Trước kia học trò ấy thường nói những câu không đầu không cuối, bảo rằng giấy trắng mực đen chứa ý vị thâm sâu, mỗi chữ viết đều là một cái bóng. Bao năm qua Trần Bình An vẫn chẳng hiểu được cớ gì, chỉ cảm thấy lời ấy quả thực sâu xa.
 
-Hắn ngẩng nhìn màn trời. Gió tuyết mỗi lúc một lớn. Mặt đất cách trời bao nhiêu nghìn vạn dặm, mặt trời mặt trăng treo trên ấy, khoảng cách đến đất cũng chẳng rõ là bao xa[?]. Bỗng hắn muốn lên màn trời nhìn một lần. Ngự gió, ngự kiếm, hay ngồi phù thuyền đều được. Nghĩ đến lũ trẻ còn ở đây, hắn tạm gác ý định.
+Hắn ngẩng nhìn màn trời. Gió tuyết mỗi lúc một lớn. Mặt đất cách trời bao nhiêu nghìn vạn dặm, mặt trời mặt trăng treo trên ấy, cách mặt đất cũng chẳng rõ bao nhiêu nghìn vạn dặm. Bỗng hắn muốn lên màn trời nhìn một lần. Ngự gió, ngự kiếm, hay ngồi phù thuyền đều được. Nghĩ đến lũ trẻ còn ở đây, hắn tạm gác ý định.
 
 Ngoài chiếc cần câu, hắn chú ý nhiều hơn đến lời các tu sĩ xung quanh. Tiếc rằng họ chỉ nói việc vặt, không nhắc gì đến thế cuộc thiên hạ.
 
@@ -190,9 +190,9 @@ Bởi vậy hắn sợ từ lúc bước khỏi Tạo Hóa quật trên Lô Hoa 
 
 Ở giữa trời đất mênh mông mà nghĩ đến chuyện ấy, giống người uống rượu ngon đến lưng chừng say, chưa gục hẳn nhưng cũng chẳng còn tỉnh táo. Bỗng có kẻ đứng cạnh cười hỏi đã say chưa, còn uống tiếp được không. Làm sao không thấy ngậm ngùi cho được?
 
-Sư huynh Thôi Sàm làm được chuyện như vậy. Huống hồ vị Đại Ly quốc sư được gọi là “Hạo Nhiên Tam Cẩm Tú”[?] ấy còn có thể làm hơn thế. Thôi Sàm và Thôi Đông Sơn đều giỏi gom những tâm niệm đã phân tán. Khi buông ra, tâm niệm hóa thành ngàn vạn. Thu về, tất cả lại như chỉ một người đang trò chuyện. Trần Bình An sợ rằng một khắc nào đó, đám người bên cạnh sẽ dừng hết, nhập lại thành một vị nho sĩ áo xanh, tóc mai trắng tuyết, rồi cùng gọi hắn một tiếng sư huynh. Đánh thì đánh không lại, mắng cũng chẳng dám, oán thầm vài câu còn bị nhìn thấu. Bất ngờ như vậy ai chịu nổi?
+Sư huynh Thôi Sàm làm được chuyện như vậy. Huống hồ vị Đại Ly quốc sư được gọi là “Hạo Nhiên Tam Cẩm Tú” ấy còn có thể làm hơn thế. Thôi Sàm và Thôi Đông Sơn đều giỏi gom những tâm niệm đã phân tán. Khi buông ra, tâm niệm hóa thành ngàn vạn. Thu về, tất cả lại như chỉ một người đang trò chuyện. Trần Bình An sợ rằng một khắc nào đó, đám người bên cạnh sẽ dừng hết, nhập lại thành một vị nho sĩ áo xanh, tóc mai trắng tuyết, rồi cùng gọi hắn một tiếng sư huynh. Đánh thì đánh không lại, mắng cũng chẳng dám, oán thầm vài câu còn bị nhìn thấu. Bất ngờ như vậy ai chịu nổi?
 
-Có tu sĩ bỗng cười lớn, nhấc mạnh cần câu. Hắn câu được một con cá đỏ lớn bằng chậu, có bốn mắt sáu chân, trên mình bám minh châu. Người ấy gỡ sáu hạt châu rồi thả con cá Tứ Thủy[?] về biển. Một nữ tu của độ thuyền mặc váy màu nước Tương lập tức đến mua, trả một đồng tiền tiểu thử. Tu sĩ tươi cười rạng rỡ, vỗ tay với bằng hữu. Người kia chúc hắn mở hàng đại cát, chuyến đi Đồng Diệp châu chắc sẽ gặp niềm vui bất ngờ.
+Có tu sĩ bỗng cười lớn, nhấc mạnh cần câu. Hắn câu được một con cá đỏ lớn bằng chậu, có bốn mắt sáu chân, trên mình bám minh châu. Người ấy gỡ sáu hạt châu rồi thả con cá Lễ Thủy về biển. Một nữ tu của độ thuyền mặc váy màu nước Tương lập tức đến mua, trả một đồng tiền tiểu thử. Tu sĩ tươi cười rạng rỡ, vỗ tay với bằng hữu. Người kia chúc hắn mở hàng đại cát, chuyến đi Đồng Diệp châu chắc sẽ gặp niềm vui bất ngờ.
 
 Cần câu của Trần Bình An vẫn im lìm. Hắn chẳng bận tâm. Vận may quá tốt đôi khi lại khiến hắn chột dạ.
 
@@ -202,13 +202,13 @@ Trần Bình An quay đầu. Quản sự mặc áo đen, đội mũ cao đã đ�
 
 Người ấy tự giới thiệu:
 
-- Ta là Hoàng Lân, cung phụng của Ô Tôn lan[?].
+- Ta là Hoàng Lân, thứ tịch cung phụng của Ô Tôn lan.
 
 Trần Bình An ngạc nhiên:
 
 - Ô Tôn lan ở Kim Giáp châu? Từ bao giờ lại có nam tử làm cung phụng?
 
-Ô Tôn lan làm ra hơn mười loại giấy viết thư tiên gia, từ lâu đã nổi danh trong các tiên phủ và nhà quyền quý ở Trung Thổ Thần châu, tiền của thu về như nước. Hai loại giấy Xuân Thụ tiên và Đoàn Hoa tiên năm xưa còn bán đến tận Đảo Huyền sơn. Cũng như những món váy tiên y của long nữ hay minh châu trong lòng bàn tay[?], vật gì lọt vào mắt nữ tiên sư, khuê tú nhà giàu thì chẳng lo không bán được. Đàn ông có khi xem một đồng tiền to như cối xay, song với người mình mến lại chịu vung tiền như rác. Núi Lạc Phách nhà hắn dường như thiếu những món nhỏ xinh như thế.
+Ô Tôn lan làm ra hơn mười loại giấy viết thư tiên gia, từ lâu đã nổi danh trong các tiên phủ và nhà quyền quý ở Trung Thổ Thần châu, tiền của thu về như nước. Hai loại giấy Xuân Thụ tiên và Đoàn Hoa tiên năm xưa còn bán đến tận Đảo Huyền sơn. Cũng như những món váy tiên y của long nữ hay ly châu vờn trăng sáng trong tay, vật gì lọt vào mắt nữ tiên sư, khuê tú nhà giàu thì chẳng lo không bán được. Đàn ông có khi xem một đồng tiền to như cối xay, song với người mình mến lại chịu vung tiền như rác. Núi Lạc Phách nhà hắn dường như thiếu những món nhỏ xinh như thế.
 
 Hoàng Lân chỉ đáp:
 
@@ -232,7 +232,7 @@ Có lẽ một con đại thận dưới đáy biển đang nhả khí, hóa th�
 
 Trần Bình An thầm cảm thán. Người đời nói thần vật càng già càng linh, quả không sai.
 
-Hải thị bình thường chỉ là cảnh ảo có thể đi xuyên qua. Nơi này khác hẳn. Linh khí vận chuyển bên trong khiến cái giả gần thành thật. Độ thuyền Thải Y lập tức đổi hướng. Nhưng vòng hơn trăm dặm rồi, hải thị vẫn chặn trước mặt. Có một địa tiên muốn tới tìm hiểu, Hoàng Lân vội ngăn lại. Con đại thận này ẩn rất sâu, ngay cả vị tiên nhân truy tìm nó suốt mấy tháng cũng chưa phát hiện hành tung[?]. Hơn nữa, nó đang rơi vào cảnh “đạo tán”, như một tu sĩ Ngọc Phác cảnh sắp hồn phi phách tán, đạo khí trong người không giữ được mà tràn ra. Phá Chướng phù thông thường không thể mở lối qua hải thị ấy. Yêu vật bây giờ lộ hung tính, có thể muốn trước khi đạo tiêu cùng độ thuyền liều đến cá chết lưới rách.
+Hải thị bình thường chỉ là cảnh ảo có thể đi xuyên qua. Nơi này khác hẳn. Linh khí vận chuyển bên trong khiến cái giả gần thành thật. Độ thuyền Thải Y lập tức đổi hướng. Nhưng vòng hơn trăm dặm rồi, hải thị vẫn chặn trước mặt. Có một địa tiên muốn tới tìm hiểu, Hoàng Lân vội ngăn lại. Con đại thận này ẩn rất sâu, ngay cả tiên nhân Thông Thiến truy tìm nó suốt mấy tháng cũng chưa phát hiện hành tung. Hơn nữa, nó đang rơi vào cảnh “đạo tán”, như một tu sĩ Ngọc Phác cảnh sắp hồn phi phách tán, đạo khí trong người không giữ được mà tràn ra. Phá Chướng phù thông thường không thể mở lối qua hải thị ấy. Yêu vật bây giờ lộ hung tính, có thể muốn trước khi đạo tiêu cùng độ thuyền liều đến cá chết lưới rách.
 
 Những nữ tử vẽ trên vách thuyền lại hiện thân. Kiếm trận trúc xanh mở ra, phù kiếm như mưa phá tan từng lớp chướng khí, khiến độ thuyền trông như một chiếc thuyền bằng kiếm.
 
@@ -240,17 +240,17 @@ Trước mũi thuyền bỗng hiện ra một tòa cung điện đồ sộ trong
 
 Con đại thận đã thôi che giấu, thật sự muốn giết người. Không rõ Thải Y còn cầm cự được đến khi vị tiên nhân kia đến cứu hay không.
 
-Trần Bình An hơi nhíu mày. Theo phép giải tự của thánh hiền, chữ “hồng” được giải như hai con giao long, nên có bộ trùng bên cạnh[?]. Hắn chăm chú nhìn. Trong vệt cầu vồng trắng quả có hai đường chính phụ, là một đôi hồng nghê trống mái. Người xưa xem hồng nghê là thứ dâm khí của trời đất, giống cóc trên cung trăng thời thượng cổ thuộc tinh quang của nguyệt phách[?].
+Trần Bình An hơi nhíu mày. Theo phép giải tự của thánh hiền, chữ “hồng” được giải như hai con giao long, nên có bộ trùng bên cạnh. Hắn chăm chú nhìn. Trong vệt cầu vồng trắng quả có hai đường chính phụ, là một đôi hồng nghê trống mái. Người xưa xem hồng nghê là thứ dâm khí của trời đất, giống cóc trên cung trăng thời thượng cổ thuộc tinh quang của nguyệt phách.
 
 Hoàng Lân đứng ở đầu thuyền, hiện ra pháp tướng nho sĩ áo dài cao trăm trượng. Chân thân hắn dùng ngón tay rạch lòng bàn tay, lấy máu bản mệnh làm mực viết phù. Hắn viết chữ trên tay, pháp tướng trên cao cũng nâng một bàn tay, trong lòng bàn tay hiện ra lá phù vàng. Vừa ngưng thần viết sắc văn, Hoàng Lân vừa cất giọng đọc:
 
-- Tiên quan sắc Lục Đinh, nghệ thủy thần giao thận[?].
+- Tiên quan sắc Lục Đinh, hịch thủy thần giao thận.
 
 Mười chữ lớn trong lòng bàn tay pháp tướng sáng lên, lời vừa ra, pháp đã theo. Ánh vàng chảy khắp bốn phương. Chướng khí mây mù trong mấy dặm như tuyết gặp nắng, tan đi từng mảng.
 
 Hoàng Lân lại rạch tay, trầm giọng đọc tiếp:
 
-- Cầm mệnh thiên tử xa xôi, nước phải tự giam cầm![?]
+- Viễn trì Thiên tử lệnh, thủy vật phải tự giam cầm!
 
 Trong lòng bàn tay pháp tướng, từng vầng sáng như mặt trời chồng lên nhau. Ánh vàng bừng nở, rồi mưa lớn trút xuống, tựa một nồi nước sôi đổ giữa trời tuyết.
 
@@ -260,7 +260,7 @@ Một hành khách vượt châu là kiếm tu Kim Đan đang ở bình cảnh b
 
 - Ta giúp Hoàng đạo hữu một tay trảm yêu!
 
-Kiếm thuật của người này khá lạ. Hắn đứng trên đài ngắm cảnh, bước theo cương bộ, hai tay kết kiếm quyết, thở nhẹ ra một hơi. Từ miệng hắn bay ra một viên kiếm hoàn sáng lấp lánh. Kiếm hoàn vừa rời thuyền trăm trượng, từ ba tấc biến thành cự kiếm đen khắc hoa văn hình mũi khoan của tiên gia[?]. Kiếm tu tiếp tục bước không ngừng, dưới chân kết thành Bắc Đẩu phù trận. Một con cá trắm đen hiện trên mặt nước. Hắn đặt chân lên sống lưng cá, hoàn tất kiếm quyết, miệng ngâm một bài thơ về người cưỡi cá lên trời và kiếm Ỷ Thiên chém cá lớn[?].
+Kiếm thuật của người này khá lạ. Hắn đứng trên đài ngắm cảnh, bước theo cương bộ, hai tay kết kiếm quyết, thở nhẹ ra một hơi. Từ miệng hắn bay ra một viên kiếm hoàn sáng lấp lánh. Kiếm hoàn vừa rời thuyền trăm trượng, từ ba tấc biến thành cự kiếm đen khắc Mặc Lục tiên gia. Kiếm tu tiếp tục bước không ngừng, dưới chân kết thành Bắc Đẩu phù trận. Một con cá trắm đen hiện trên mặt nước. Hắn đặt chân lên sống lưng cá, hoàn tất kiếm quyết, miệng ngâm một bài thơ về người cưỡi cá lên trời và kiếm Ỷ Thiên chém cá lớn.
 
 Phi kiếm bản mệnh phóng thẳng về cung điện cùng cầu vồng trắng. Kiếm quang dệt nên một thần tướng mặc giáp vàng, cầm cự kiếm đen có điện sáng quấn quanh. Thần tướng và phi kiếm cùng chém xuống, muốn xé đôi cầu vồng và cả thận lâu.
 
@@ -272,7 +272,7 @@ Trần Bình An sớm đã dồn thêm lực xuống bàn chân, giữ hai căn 
 
 Trong khi mọi người tìm bóng dáng khổng lồ của con yêu trong ảo cảnh, hắn nhìn thẳng một góc trời phía đông nam hải thị.
 
-Hắn giơ tay trái, vận chuyển Thủy Tự ấn. Năm đạo lôi lực tụ trong Tạo Hóa chưởng. Hắn không dùng trọn bộ lôi pháp, chỉ chọn thủy pháp thiên lôi “Lôi Trí Vũ”[?] trong đó, chuyên trấn áp giao long, rắn độc và ác thận có thể gọi mây giăng mưa, khuấy sóng gió trong thủy phủ.
+Hắn giơ tay trái, vận chuyển Thủy Tự ấn. Năm đạo lôi lực tụ trong Tạo Hóa chưởng. Hắn không dùng trọn bộ lôi pháp, chỉ chọn thủy pháp thiên lôi “dịch lôi trí vũ” trong đó, chuyên trấn áp giao long, rắn độc và ác thận có thể gọi mây giăng mưa, khuấy sóng gió trong thủy phủ.
 
 Cổ tay vừa xoay, viên thủy lôi nhỏ bằng hạt châu đã lao đi nhanh hơn phi kiếm bản mệnh của vị kiếm tu Kim Đan. Không ai trên thuyền kịp nhìn thấy. Lúc đầu nó không hiện chút khí tượng, sau đó xé thẳng một đường, cuối cùng mới nổ vang như thiên lôi giáng kiếp. Mọi người đều tưởng đó là thần thông của Hoàng Lân.
 
@@ -332,9 +332,9 @@ Hà Cô thấp giọng hỏi:
 
 - Tào sư phụ, kiếm quang sắc bén khi nãy trong hải thị, có phải... đúng không?
 
-Hà Cô là đứa cao nhất, bên hông đeo đoản kiếm “Nô Đọc Sách”[?] được rèn rất tốt. Thanh kiếm ấy hẳn không phải sản phẩm của Kiếm phường, có lẽ do gia đình hoặc sư môn truyền lại. Người truyền kiếm ấy dường như mang oán khí không nhỏ với Hạo Nhiên thiên hạ[?].
+Hà Cô là đứa cao nhất, bên hông đeo đoản kiếm “Độc Thư Tỳ” được rèn rất tốt. Thanh kiếm ấy hẳn không phải sản phẩm của Kiếm phường, có lẽ do gia đình hoặc sư môn truyền lại. Người truyền kiếm ấy dường như mang oán khí không nhỏ với Hạo Nhiên thiên hạ.
 
-Vu Tà Tà hiếm khi nói được một câu nghiêm chỉnh:
+Vu Tà Hồi hiếm khi nói được một câu nghiêm chỉnh:
 
 - Thật kinh tâm động phách.
 
@@ -342,7 +342,7 @@ Trần Bình An đáp gọn:
 
 - Không phải.
 
-Hắn không nhận công lao về mình, cũng không muốn nhận lầm thân phận vị thần tướng kia[?]. Diêu Tiểu Nghiên có chút tiếc nuối.
+Hắn không nhận công lao về mình, cũng không muốn nhận lầm thân phận vị thần tướng kia. Diêu Tiểu Nghiên có chút tiếc nuối.
 
 Trần Bình An nói tiếp:
 
@@ -388,7 +388,7 @@ Cô bé lập tức ghi câu ấy xuống giấy. Trần Bình An bất đắc d
 
 Hắn nói tiếp:
 
-- Vì thế dưới núi ở quê ta có câu “truyền đồ trước truyền thuốc, không có phương thuốc thì đừng truyền hết nghề”[?]. Còn có câu về học võ khiến nhà giàu hao của, người luyện võ có thể tiêu hết gia tài ba đời[?]. Đều là lời giang hồ truyền rộng, hẳn có đạo lý.
+- Vì thế dưới núi ở quê ta có câu “truyền đồ trước truyền thuốc, không có phương thuốc thì đừng truyền hết nghề”. Còn có câu về học võ khiến nhà giàu hao của, người luyện võ có thể tiêu hết gia tài ba đời. Đều là lời giang hồ truyền rộng, hẳn có đạo lý.
 
 - Trình Triêu Lộ, nếu ngươi thật muốn học quyền, ta sẽ dạy. Nhưng trước hết phải học đi cọc, đứng cọc, rất buồn tẻ. Nếu một ngày thấy mình chẳng còn sức luyện, cũng đừng miễn cưỡng, càng không phải sợ ta mắng. Chuyên tâm luyện kiếm là được.
 
@@ -418,13 +418,13 @@ Từ đó đường đi bình yên. Độ thuyền Thải Y vượt qua trùng t
 
 Cuối cùng, một đêm nọ, độ thuyền đáp xuống cực nam Đồng Diệp châu. Bến đò tiên gia vừa dựng lại từ đống đổ nát ấy nằm trên đất Du Châu cũ của một vương triều đã tan.
 
-Núi sông vẫn đó mà cố quốc chẳng còn, cỏ cây trong thành mọc sâu giữa mùa xuân[?].
+Núi sông vẫn đó mà cố quốc chẳng còn, cỏ cây trong thành mọc sâu giữa mùa xuân.
 
-Cổ nhân từng nói, nhớ người chẳng thấy người, xuống Du Châu[?].
+Cổ nhân từng nói, nhớ người chẳng thấy người, xuống Du Châu.
 
 Trần Bình An rời cửa sổ, ngồi lại bên bàn, nhìn ngọn đèn đến ngẩn ngơ.
 
-Người phàm chẳng được trường sinh. Đời người ba vạn sáu nghìn ngày, mỗi đêm đều có thể thắp đuốc mà đi[?].
+Người phàm chẳng được trường sinh. Đời người ba vạn sáu nghìn ngày, mỗi đêm đều có thể thắp đuốc mà đi.
 
 Tiếng gõ cửa vang lên. Tiểu cô nương bên ngoài hớn hở gọi:
 

@@ -1,293 +1,211 @@
-# Chương 843: Kiếm chém mười bốn
+# Chương 843: Kiếm chém cảnh giới mười bốn
 
-Hạ Ngô Sương bị nhốt trong kiếm trận, đã là chim trong lồng, cũng đưa thân vào một chỗ vô pháp có thể khắc chế Luyện khí sĩ nhất, không nghĩ tới Trần Bình An còn có thể bày trận, lúc trước phối hợp cùng Khương Thượng Chân một đoạn lá liễu, có thể chiếm hết tiên cơ ở bên một vị tu sĩ cảnh giới thứ mười bốn, khiến Ngô Sương hạ xuống rất là bất ngờ.
+**Tóm tắt chương:** Ngô Sương Hàng tiếp tục chống kiếm trận của Trần Bình An, vừa dựng thêm tiểu thiên địa vừa quan sát các tầng trận để tìm chỗ ba người núi Lạc Phách cài bẫy. Hắn nhận ra Tinh Tú đồ, Sưu Sơn trận và hình bóng trong Quán Tước lâu hợp thành thế Tam Tài, còn chính hắn bị chọn làm chữ “người” trong trận. Ninh Diêu xuất kiếm từ xa chém đôi tiểu thiên địa, phá hai kiếm thị do hắn tạo ra, trong khi Trần Bình An cùng Khương Thượng Chân giữ chân các thanh tiên kiếm mô phỏng. Thôi Đông Sơn dốc sức bóp vỡ tượng sứ mang hình Ngô Sương Hàng, kích hoạt những lớp Tam Tài, Ngũ Hành và Thất Tinh đã giấu phía sau trận đầu. Trần Bình An xông lên chém hai mươi mốt kiếm, Khương Thượng Chân chém âm thần, còn Ninh Diêu tung kiếm kết liễu hồn phách đối thủ. Cả bốn trở lại thành Điều Mục trong tình trạng hao tổn, nhưng Ngô Sương Hàng vẫn bình yên ngồi uống trà ở cửa quán: trận sinh tử ấy là điều kiện để hắn chịu ngồi xuống thương lượng. Hắn nói đạo mà mình hợp liên quan đến người có tình được thành quyến thuộc, còn Thiên Nhiên, Hóa Ngoại thiên ma mà Trần Bình An che chở, chính là đạo lữ của hắn. Ngô Sương Hàng muốn nàng có nơi nương tựa trước mối đe dọa từ Dư Đấu, rồi mở đầu cuộc nói chuyện bằng lời nhắc mỗi người đều có một Thư Giản hồ.
 
-Nắm đấm một vị võ phu thập cảnh đánh ra từ phía sau, quyền cước đều giống như phi kiếm công phạt, đối với bất cứ một vị tu sĩ đỉnh núi nào mà nói, phân lượng đều không nhẹ.
+Ngô Sương Hàng đã bị nhốt trong kiếm trận, lại rơi vào một vùng đất không có đạo pháp, nơi khắc chế luyện khí sĩ ghê gớm nhất. Hắn không ngờ Trần Bình An còn có thể bày trận. Trước đó, Trần Bình An phối hợp với một đoạn lá liễu của Khương Thượng Chân, giành hết tiên cơ ngay trước mặt một tu sĩ cảnh giới mười bốn, khiến hắn không khỏi bất ngờ.
 
-Trình độ cứng cỏi của Luyện khí sĩ, trước sau là chỗ yếu hại, trừ phi là hợp đạo thiên thời, địa lợi cảnh giới thứ mười bốn, mới xem như thật sự thoát thai hoán cốt, trường sinh cửu thị. Hợp đạo nhân hòa, tương đối mà nói, càng nhiều là ở một đường sát lực, theo đuổi cực hạn, cất bước bước lên một bậc thang lớn.
+Một quyền của võ phu thập cảnh từ phía sau đánh tới. Quyền cước cũng như phi kiếm công phạt, đối với bất cứ tu sĩ đỉnh cao nào, sức nặng ấy cũng chẳng thể xem thường.
 
-Võ phu thuần túy, giữa cửu cảnh cùng thập cảnh, tồn tại một lạch trời khó có thể vượt qua. Người lên núi tu đạo, Phi Thăng cảnh muốn chen thân thập tứ cảnh, càng là khó lên trời.
+Thể phách của luyện khí sĩ trước sau vẫn là điểm yếu. Trừ phi lên cảnh giới mười bốn nhờ hợp đạo thiên thời hoặc địa lợi, mới thật sự thoát thai hoán cốt, trường sinh lâu dài. Hợp đạo nhân hòa thì thiên về sát lực hơn, theo đuổi cực hạn để bước lên một bậc thang lớn.
 
-Ngô Sương thu hồi thanh sam kiếm khách giằng co cùng Trữ Diêu, sóng vai mà đứng cùng "Trữ Diêu", một trái một phải đứng ở bên cạnh Ngô Sương hạ xuống, Ngô Sương đem bốn thanh kiếm mô phỏng kiếm đều giao cho bọn họ, "Trần Bình An" lưng quá trắng, cầm vạn pháp trong tay. "Trữ Diêu" hộp kiếm "cầm thiên chân, cầm đạo tạng trong tay. Song phương được Ngô Sương hàng thụ ý, tìm đúng cơ hội, đánh nát tiểu thiên địa, ít nhất cũng phải phá vỡ cấm chế của tiểu thiên địa này.
+Giữa võ phu cửu cảnh và thập cảnh là một lạch trời khó vượt. Phi Thăng cảnh muốn bước vào cảnh giới mười bốn còn khó hơn lên trời.
 
-Về phần tòa kiếm trận kia, đương nhiên là Ngô Sương Hàng tự mình lĩnh kiếm.
+Ngô Sương Hàng thu hồi kiếm khách áo xanh đang đối đầu với Ninh Diêu. Kiếm khách ấy cùng “Ninh Diêu” đứng hai bên hắn. Bốn thanh tiên kiếm mô phỏng được hắn giao cho hai người: “Trần Bình An” đeo Thái Bạch, cầm Vạn Pháp; “Ninh Diêu” mang hộp kiếm, cầm Thiên Chân và Đạo Tàng. Theo ý hắn, hai người sẽ tìm thời cơ đánh vỡ tiểu thiên địa, ít nhất cũng phải phá cấm chế nơi này.
 
-Đặt mình vào một tòa vô pháp chi địa, mỗi một lần thi triển thuật pháp thần thông, liền đều cần tiêu hao linh khí. Ngô Sương hàng cũng không ngoại lệ.
+Còn kiếm trận kia, đương nhiên Ngô Sương Hàng tự mình nhận kiếm.
 
-Dù sao Hợp Đạo giống như Bạch cũng như vậy, chỉ cần trong lòng có bài thơ, là có thể xuất kiếm không ngừng, quá mức không thể tưởng tượng.
+Ở vùng đất không có đạo pháp, mỗi lần dùng thần thông đều phải tiêu hao linh khí. Ngay cả Ngô Sương Hàng cũng không ngoại lệ. Kẻ hợp đạo như Bạch Dã, chỉ cần trong lòng còn thơ là có thể xuất kiếm mãi không thôi, quả thực quá khó tin.
 
-Ngàn vạn phi kiếm bắn tới.
+Hàng ngàn hàng vạn phi kiếm lao tới. Ngô Sương Hàng khép hai ngón tay, bấm quyết. Quanh hắn hiện ra những ngôi sao, rõ ràng hắn vừa nhìn đã học, mô phỏng Tinh Tú đồ của Thôi Đông Sơn. Giữa các ngôi sao có tơ mảnh nối liền; quần tinh vận chuyển đúng phép, đạo ý tràn đầy. Hắn lại điểm hai cái trong không trung, thêm mặt trời và mặt trăng. Nhật nguyệt tinh tú tuần hoàn không nghỉ, thành một đại trận giữa trời tròn.
 
-Hai ngón tay Ngô Sương Hàng khép lại bấm quyết, như thần linh sừng sững, bên người hiện ra từng ngôi sao, đúng là hiện học hiện dùng, khắc lại bức Tinh Tú đồ kia của Thôi Đông Sơn. Quần tinh vờn quanh, giữa lẫn nhau có từng sợi tơ như ẩn như hiện dẫn dắt, đấu chuyển tinh di, vận chuyển có trật tự, đạo ý tràn trề, Ngô Sương giáng xuống hai ngón tay lăng không điểm hai lần, thêm ra hai vầng Nhật Nguyệt, nhật nguyệt tinh tú, cứ như vậy tuần hoàn không thôi, hình thành một đại trận nơi thiên viên.
+Phi kiếm dày đặc tựa hàng vạn kiếm tu cùng ngự kiếm qua trời, đánh về phía kẻ đứng giữa quần tinh như thần linh. Thế công liên miên, sao ảo vỡ nát rồi lại khôi phục theo ý Ngô Sương Hàng. Hắn ngẩng đầu nhìn, có lẽ thấy khó thể phá kiếm trận ngay, bèn nâng tay. Trong lòng bàn tay xuất hiện một nắm hạt giống cây cỏ. Hắn nghiêng tay cho chúng rơi xuống một tầng sóng biếc dưới chân mình và hai kiếm thị. Hạt giống chạm “mặt nước” kêu leng keng, mỗi hạt gây một vòng gợn khí cơ màu vàng giữa vùng đất không có đạo pháp.
 
-Phi kiếm rậm rạp chằng chịt, tựa như ngàn vạn kiếm tu, dắt tay nhau ngự kiếm lướt qua bầu trời, công phạt Ngô Sương giống như thần linh ở giữa kia.
+Dựng tiểu thiên địa đối với hắn dễ như trở bàn tay. Một cây quế mọc lên, trăng tròn treo trên cành, dưới gốc có thần linh cầm búa đẽo quế: cảnh Nguyệt cung thuở xưa. Một cây đào khác phủ đầy diều phù lục vàng óng, là thủ đoạn của vị đạo nhân Đại Huyền Đô quan. Những đóa sen cao thấp, lớn nhỏ không đều lại mang cảnh sắc Liên Hoa tiểu động thiên.
 
-Phi kiếm thế công liên miên không dứt, từng ngôi sao hư tướng theo đó vỡ nát, lại ở dưới Ngô Sương hàng khống chế, khôi phục như lúc ban đầu. Ngô Sương ngẩng đầu nhìn lại, đại khái là cảm thấy chưa chắc có thể lập tức kiếm trận, lại nâng tay, nơi lòng bàn tay chất đầy một đống lớn hạt giống hoa mộc, bàn tay nghiêng, từng hạt giống từ lòng bàn tay rơi xuống, chỗ Ngô Sương hàng và hai vị "Kiếm thị" lơ lửng, xuất hiện một tầng gợn nước xanh biếc, những hạt giống kia như rơi vào trong nước, leng keng rung động, đúng là ở chỗ vô pháp, tạo nên từng vòng gợn sóng khí cơ màu vàng.
+Mỗi phi kiếm Tỉnh Trung Nguyệt vỡ ra đều để lại một chuỗi chữ vàng do Thôi Đông Sơn vẽ: khi là thơ văn thánh hiền, khi là Ngũ Nhạc chân hình đồ của các vương triều, khi là những bản Bạch Trạch Sưu Sơn đồ trong sử sách. Phi kiếm đi trước như đại quân áp cảnh, phù lục theo sau mở đường. Chúng xé một lối qua Tinh Tú thiên địa, rồi tiến vào giữa những đóa sen.
 
-Loại hoạt động này của tiểu thiên địa, Ngô Sương Hàng hạ bút thành văn, một gốc cây quế, đầu cành treo trăng tròn, dưới cây có thần linh cầm búa làm hình quế, là cảnh tượng viễn cổ Nguyệt cung. Một cây hoa đào, cành cây treo đầy con diều phù lục, ánh vàng dạt dào, là thủ đoạn của vị đạo nhân nào đó của Đại Huyền Đô quan, từng cây hoa sen đình đình ngọc lập, cao thấp không bằng phẳng, lớn nhỏ xa xa, là thắng cảnh của liên hoa tiểu động thiên.
+Diều vàng trên cây đào lần lượt bay lên. Mỗi con hóa thành một đạo nhân áo xanh mờ ảo, mặt mũi không rõ, cầm phất trần vàng đứng nơi màn trời. Một người giữ một cửa ải, phất trần quét qua là vô số mũi kiếm quay đầu, đâm vào kiếm trận phía sau. Thần tướng Nguyệt cung cao lớn, mắt vàng nhìn khắp nơi, thỉnh thoảng ném búa phá nát cả một dòng kiếm trận như ngân hà. Có lúc chiếc búa còn xuyên qua cấm chế, tìm thẳng đến chân thân Trần Bình An. Mấy lần hắn tránh không kịp, đành hiện pháp tướng cao ngàn trượng khoác pháp bào đỏ thắm, một chưởng đập tan cự phủ.
 
-Mỗi một thanh phi kiếm Tỉnh Trung Nguyệt diễn biến ra sau khi vỡ nát, liền có một chuỗi văn tự màu vàng lơ lửng tại chỗ, đều là chữ viết phù lục Thôi Đông Sơn vẽ, hoặc là thánh hiền thi thiên, hoặc là một vài bức Ngũ nhạc chân hình đồ của vương triều khác nhau, hoặc là từng phiên bản Bạch Trạch Sưu Sơn Đồ trên lịch sử. Mỗi khi phi kiếm cùng phù văn đẩy về phía trước, như đại quân áp cảnh, lấy kiếm trận mở đường, lại lấy phù lục lót đường, mang Tinh Tú thiên địa phá vỡ một con đường, sẽ lược đi một khe hở của những đóa hoa sen, trên cây gỗ mỗi một con diều màu vàng sau khi bay ra khỏi cành, là một vị đạo nhân áo xanh thân hình mờ mịt, khuôn mặt mơ hồ, cầm một cây phất trần màu vàng, treo ở chỗ màn trời, một người giữ quan ải, phất trần một cái, có thể xoay chuyển vô số mũi kiếm của kiếm trận trường hà, cùng kiếm trận sau lưng đụng vào nhau.
+Phi kiếm quá nhiều, kiếm trận chồng lớp vô tận trên trời như đại quân đang chờ lệnh. Ngô Sương Hàng không lạ gì thần thông của phi kiếm bản mạng khi chủ nhân chiếm thiên thời địa lợi. Điều khiến hắn bất ngờ là Trần Bình An điều khiển phi kiếm bản mạng thứ hai đến mức ấy. Tiểu thiên địa của mình giúp giảm hao tổn linh khí, nhưng tinh khí thần vẫn bị mài mòn dữ dội. Vị Ẩn Quan trẻ tuổi này không chỉ có thể phách võ phu thập cảnh; đạo tâm trên đường tu hành cũng không hề bỏ lại. Một kiếm tu Ngọc Phác cảnh thường đã sớm choáng váng khi khống chế chừng ấy phi kiếm.
 
-Nam tử khôi ngô tư thái Quế thần tướng của Nguyệt Cung kia, một đôi mắt màu vàng, tầm mắt chung quanh du duệ, ở một thời khắc nào đó sẽ ném ra búa trong tay, đập nát từng tòa kiếm trận mênh mông cuồn cuộn như ngân hà không nói, ngẫu nhiên còn có thể chợt lóe rồi biến mất, bỏ qua kiếm trận cấm chế, lao thẳng đến chân thân Trần Bình An, Trần Bình An phát hiện mình thế mà nhiều lần tránh né không kịp, đành phải hiện ra một pháp tướng, một bộ pháp bào đỏ tươi, thân cao ngàn trượng, một chưởng ấn nát thanh cự phủ kia.
+Chiếc búa của thần tướng cây quế sát lực không lớn. Công dụng duy nhất của nó là tìm người. Đó là Ngọc Phủ phù do chính Ngô Sương Hàng tạo ra, một loại đại phù nổi tiếng trên núi, chẳng khác nào Sơn Thủy Phá Chướng phù do tu sĩ Phi Thăng cảnh thi triển. Hắn giao chiến thường như vậy: thuật pháp và phù lục đều điểm đến là dừng, dùng rất “tiết kiệm” để thăm dò, xác định sự thật, lại không mắc sai sót.
 
-Phi kiếm thật sự quá nhiều, kiếm trận tầng tầng lớp lớp, vô cùng vô tận treo ở trên trời, như đại quân tập kết, vận sức chờ phát động, Ngô Sương hàng lâm có chút bất ngờ, trong đó có một thanh phi kiếm bản mạng thần thông gây nên, Trần Bình An chiếm thiên thời địa lợi, cũng không có gì lạ, chỉ là khống chế thanh phi kiếm bản mạng thứ hai, Trần Bình An ở trong tiểu thiên địa nhà mình, tuy nói không cần tiêu hao quá nhiều linh khí, nhưng mà đối với tinh khí thần của một vị tu sĩ mài mòn tuyệt đối không ít, cái này ý nghĩa vị ẩn quan trẻ tuổi này, không chỉ là dựa vào thể phách của võ phu cảnh giới Chỉ Huyễn, lên núi tu hành, chuyện đạo tâm phù cũng chưa rơi xuống. Bằng không một vị kiếm tu Ngọc Phác Cảnh, khống chế nhiều phi kiếm như thế, sớm nên đầu váng mắt hoa.
+Ngô Sương Hàng đứng trên lá sen lớn bằng một tòa thành. Tinh Tú thiên địa đã mất gần nửa, nhưng then chốt đại trận vẫn còn. Diều giấy trên cây đào gần như sạch hết, ánh trăng cây quế dần tối, hơn nửa lá sen bị lấy ra cản kiếm trận rồi lần lượt tan dưới dòng phi kiếm. Trên màn trời, chữ vàng của thánh hiền, Ngũ Nhạc và Sưu Sơn đồ chiếm quá nửa bầu trời. Hắn vẫn chẳng lo. Muốn dựa vào một kiếm trận và vùng đất không có đạo pháp để vét cạn linh khí, ép hắn dùng hết pháp bảo, đối phương nghĩ quá dễ dàng.
 
-Thanh búa của quế quế kia, sát lực không lớn, diệu dụng duy nhất, không trọng sát phạt lực đạo, chuyên môn dùng để tìm người. Thật ra là một tấm Ngọc Phủ Phù Ngô Sương hàng tự chế, là một tấm đại phù được công nhận trên núi, giống như là một vị đại tu sĩ Phi Thăng cảnh bên trong Sơn Thủy Phá Chướng Phù. Ngô Sương Hàng chém giết với người khác, phần lớn là như thế, mỗi một đạo thuật pháp, mỗi một tấm phù lục, đều điểm đến là dừng, cực kỳ "Kiết kiệm", tràn ngập ý tứ thăm dò, khám nghiệm chân tướng chính xác không nói, khó nhất là có thể không xuất hiện sai sót.
+Hắn vươn tay lấy thanh Thái Bạch mô phỏng từ kiếm khách áo xanh, rồi lại thấy kiếm ý còn quá nhẹ. Cuộc luận đạo này đôi bên đều có chỗ cần, cũng đều có thu hoạch ngoài dự liệu. Thôi Đông Sơn và hai người kia mượn tiểu thiên địa đối phó hắn; hắn nhân cơ hội hoàn thiện kiếm ý của hai thanh kiếm mô phỏng Thiên Chân và Thái Bạch. Những gì hắn thấy trong kiếm trận, từ phi kiếm Tỉnh Trung Nguyệt cho đến chữ vàng do Thôi Đông Sơn vẽ, đều là thứ có thể đem về nghiền ngẫm. Một vị tu sĩ cảnh giới mười bốn vẫn muốn tìm hiểu kiếm thuật của Bạch Dã, nên đâu thể bỏ qua cơ hội quan sát sát lực của Ninh Diêu và thủ đoạn của ba người trẻ tuổi trước mắt. Chỉ cần lấy được chút tinh túy cũng đã là lợi ích khó lường.
 
-Ngô Sương Hàng đứng ở phía trên một lá sen lớn như thành trì, tiểu thiên địa Tinh Túc đã mất đi non nửa địa bàn, chỉ có điều đầu mối then chốt của đại trận vẫn còn nguyên vẹn, nhưng diều giấy cây đào đã bị mài mòn hầu như không còn, ánh trăng trên cây quế cũng dần dần ảm đạm không ánh sáng, hơn phân nửa lá sen đều đã cầm đi ngăn cản kiếm trận, lại bị phi kiếm giang hà quấy nát từng cái. Trong màn trời, văn chương chữ vàng của các đời thánh hiền, Ngũ Nhạc sừng sững, một vài bức Sưu Sơn Đồ đã chiếm cứ hơn nửa tấm màn.
+Bạch Dã vốn chẳng phải kiếm tu. Vậy kiếm thuật của Bạch Dã rốt cuộc cao đến đâu?
 
-Ngô Sương Hàng đối với cái này không lo lắng chút nào, chỉ bằng một tòa kiếm trận cùng vô pháp chi địa, đã muốn để cho linh khí của hắn khô kiệt, hoặc là pháp bảo ra hết, đối phương vẫn là quá mức si tâm vọng tưởng.
+Trận đánh ở Phù Diêu châu và trận bên Đại Độc Bảo Bình châu nay đã được tu sĩ đỉnh cao xem là hai bước ngoặt lớn của cả trên núi lẫn dưới núi.
 
-Ngô Sương Hàng khẽ vươn tay, từ thanh sam kiếm khách một bên lấy lại Thái Bạch kiếm giả, suy nghĩ một chút, kiếm ý vẫn là quá nhẹ.
+Giữa kiếm trận sát khí bốn bề, Ngô Sương Hàng vẫn phân hai phần tâm thần du ngoạn hai động phủ trong tiểu thiên địa của chính mình. Dùng phép thác bi trên núi, hắn lưu lại hai bức tranh: Tinh Tú đồ của Thôi Đông Sơn và Thái Bình Sưu Sơn đồ của Khương Thượng Chân. Cảnh vật trong tranh dừng ở một khoảnh khắc như dòng thời gian ngưng lại.
 
-Lần này luận bàn đạo pháp với mấy người kia, theo như nhu cầu, đều cho ngoài ý muốn.
+Ở bức đầu, Thôi Đông Sơn vừa xuất hiện phía nam gian phòng thứ bảy. Hắn lấy ngón tay vẽ phù, viết sáu chữ “Tuế Tuế Trừ Cung Ngô Sương Hàng”[?]. Sau đó, thần linh áo đen và năm thần nữ áo vàng lần lượt cầm mỗi người một chữ. Ngô Sương Hàng đến cỗ xe tuần thiên, đứng cạnh một thiên quan áo vàng, nhìn chữ triện “Sương” trong lòng bàn tay nàng. Hắn trầm ngâm: thiếu niên áo trắng muốn động tay vào mệnh lý của mình chăng? Chữ “Ngô”[?] có nghĩa gì trong Thuyết Văn Giải Tự, trong sách cổ lại có câu nào tương ứng? Thôi Đông Sơn chọn thủy tú[?] làm chỗ hiện thân chắc chắn có dụng ý. Nhưng muốn chỉ dựa vào chút thiên thời vận đạo ấy để phá khí số một tu sĩ cảnh giới mười bốn thì quá xem thường hắn. Tú Hổ Thôi Sàm sẽ không tính toán nông cạn như vậy.
 
-Đám người Thôi Đông Sơn cộng thêm tiểu thiên địa, Ngô Sương mượn cơ hội này, hoàn thiện kiếm ý ngây thơ, Thái Bạch hai thanh kiếm mô phỏng trong đó, chỉ cần kiếm lấy một chút ích lợi, đều là lợi ích to lớn không thể đo lường.
+Tâm thần hắn rơi xuống mấy ngàn vạn dặm, đứng nơi Thôi Đông Sơn từng đứng. Dưới chân là ranh giới hai sao Ngưu, Đẩu; trên trời tiếp giáp hai tinh tú[?]. Hắn nhìn hồi lâu, cảm thấy có dấu vết mà vẫn không tìm ra đầu mối.
 
-Bạch Dã, cũng không phải kiếm tu.
+Phần tâm thần còn lại ở động phủ khác đứng bên sứ giả Cự Linh đang giẫm núi, cầm ma kính. Tia sáng từ kính ngưng giữa trời như cầu vồng trắng. Hắn đi vòng quanh ma kính thất truyền, rồi tới bên nữ tử bốn đầu lâu[?], đứng trên dải băng rộng như khe suối, quan sát núi sông.
 
-Bạch Dã kiếm thuật như thế nào?
+Với người ở cảnh giới của họ, quyền đánh nát non sông, pháp bảo che trời hay dời sông lấp biển chỉ là tiểu đạo. Một luyện khí sĩ Tiên Nhân cảnh bình thường, hoặc võ phu cửu cảnh, vào trận này căn bản không có cơ hội ra tay; có ra tay cũng chẳng ích gì.
 
-Chiến dịch Phù Diêu châu, chiến dịch cùng Bảo Bình châu Đại Độc, hôm nay đã bị tu sĩ đỉnh núi coi là trận đại chiến trên núi, dưới núi hai bước ngoặt lớn.
+Ngô Sương Hàng phất tay áo, xóa hơn nửa đỉnh núi khỏi bức tranh. Màu sắc sơn hà thay đổi qua mấy lượt, cuối cùng chỉ còn mấy ngọn núi có chân vững chắc. Nhìn kỹ, hắn thấy Khương Thượng Chân đã âm thầm cắt bỏ dấu vết, giữ lại thân núi rồi luyện núi thành ấn, như vài con dấu chưa khắc chữ. Hắn cười lạnh, lật ngược mấy ngọn núi. Hai ngọn có dấu khắc rất nhạt, chữ nhỏ như đầu muỗi lại được che bởi một lớp cấm chế. Xóa lớp ấy đi, hắn mới đọc ra “Tuế Trừ cung” và “Ngô Sương Hàng”.
 
-Ngô Sương Hàng tuy hãm sâu khốn cảnh, một tòa kiếm trận khí thế bàng bạc, sát khí tứ phía, nhưng hắn vẫn phân ra hai viên tâm thần, du lãm hai tòa động phủ trong tiểu thiên địa nhân thân, lấy thác bi thuật trên núi khắc lại hai bức họa quyển, chính là bức Tinh Tú đồ kia của Thôi Đông Sơn, cùng một bức Thái Bình Sưu Sơn đồ của Khương Thượng Chân, bức họa cuộn tròn thiên địa định dạng ở một thời khắc nào đó, giống như dòng sông thời gian dừng lại, Ngô Sương Hàng tâm thần phân biệt du lịch trong đó, bức họa thứ nhất, dừng lại ở sau khi Thôi Đông Sơn hiện thân phía nam phòng thứ bảy, dưới chân là trụ cột, vừa mới lấy chỉ vẽ phù, viết xong sáu chữ "Tuổi tuổi trừ cung Ngô Sương Hàng", sau đó thần linh áo đen cùng năm vị thần nữ áo vàng, lần lượt cầm trong tay một chữ.
+Hắn thu trận đồ, cầm hai ngọn núi trong tay như hai viên đá cảnh, ghép vào Tinh Tú đồ, xóa các tinh tú thừa, rồi đặt núi vào vị trí. Ngón tay hắn hóa thành dòng sông, bên bờ dựng hai đình. Khi hắn viết biển cho hai đình[?], sông núi chung quanh bừng sống như tranh rồng được điểm mắt. Cảnh “lạc hà cùng cô vụ, thu thủy chung trường thiên” mở ra. Hắn lại dựng một lầu cao lợp ngói lưu ly xanh bên sông. Tú Hổ đã bắt chước bút tích Tô Tử, sửa ba chữ trên biển vàng thành “Quán Tước lâu”. Ngô Sương Hàng bước đến dưới thềm; trên lầu có bóng một nam tử mơ hồ, tựa vị đế tử trong sách.
 
-Ngô Sương hàng tới trên xe ngựa tuần thiên kia, đứng ở bên cạnh một vị thiên quan áo vàng, nhìn chữ cổ triện "Sương" trong lòng bàn tay nàng nâng lên, Ngô Sương hàng lâm trầm tư, tâm thần nhanh chóng xoay chuyển, thiếu niên áo trắng kia là muốn động chút tay chân ở trên chuyện mệnh lý của mình? Nguyễn Cung đã là tên sao, ở trong thuyết văn giải tự cũng có ý bi thống, 《 Huyền Tiệm Thiên 》 cũng có lời " lặp đi lặp lại, 《 Chuyển kỳ đạo 》, Thôi Đông Sơn lựa chọn hành nghề thủy túc làm nơi hiện thân, khẳng định không phải tùy ý mà làm. Chẳng qua muốn bằng chút thiên thời vận đạo câu kết mệnh lý ấy, liền muốn phá hư khí số người cùng với một vị tu sĩ cảnh giới mười bốn? Có phải quá mức phù du lay cây hay không? Tú Hổ Thôi Sàm, tâm tư tính kế, tuyệt sẽ không nông cạn như thế.
+Tinh Tú đồ ở trời, Sưu Sơn trận dưới đất. Vậy còn một trận Tam Tài gồm trời, đất và người? Quả nhiên tầng tầng cảnh tượng không chỉ để phô bày. Ba tiểu thiên địa được khảm mắt trận vào nhau ở chỗ then chốt.
 
-Ngô Sương hạ xuống suy nghĩ một chút, tâm thần của giới chỉ biến thành thân hình, một cái chợt rơi xuống, không biết mấy ngàn vạn dặm, đứng ở chỗ lúc trước Thôi Đông Sơn đứng, Ngô Sương cúi đầu nhìn lại, dựa theo phân chia thiên tượng địa lý, dưới chân chính là phân chia ngưu đẩu nhị tinh, trên trời giáp với tinh tú hai sao, Ngô Sương hàng đứng ở nơi xa, thật lâu không dịch bước, giống như có một chút dấu vết để lại, lại rất khó nhấc đầu sợi tóc.
+Ngô Sương Hàng bật cười. Chỗ thú vị nhất là chữ “người” để đủ tam tài ấy chính là bản thân hắn. Suýt nữa hắn đã mắc bẫy: chỗ tối nhất lại ở ngay dưới đèn. Nếu cứ để ba người kia lần theo mạch này, lấy từng lớp thủ đoạn che mắt, góp từng chút ưu thế, có lẽ hắn thật sẽ bị giam trong đó, hao mòn đạo hạnh không ít.
 
-Ở trong động phủ nơi khác, Ngô Sương hạ một hạt giới tử tâm thần khác, đang đứng ở bên cạnh vị Cự Linh sứ giả chân đạp núi cao, cầm trong tay ma kính, sau khi bức họa dừng lại, kính quang như phi kiếm, ở trên không trung dựng lên một đạo bạch hồng đọng lại, Ngô Sương hàng đem cái ma kính thác bi thất truyền đã lâu kia đi qua, tầm mắt chếch đi, dịch bước đi đến bên cạnh nữ tử mang màu gương mặt bốn cái đầu lâu, đứng ở phía trên một dải băng lớn như khe nước, quan sát núi sông.
+Thảo nào con thủy giao trước đó ẩn trong ánh kính lại hóa thành kiếm quang của Khương Thượng Chân, toan cắn thủng pháp bào hắn. May mà hắn phát giác. Nếu nó hút được chỉ một giọt máu, bóng đế tử trong Quán Tước lâu hẳn sẽ rõ hơn, giống chân tướng của hắn hơn. Ba người trẻ tuổi của Hạo Nhiên thiên hạ này đúng là nghĩ gì cũng dám, làm gì cũng dám.
 
-Đối với người tu đạo cảnh giới như bọn họ mà nói, cái gì quyền toái sơn hà, dời sông lấp biển, cái gì pháp bảo công phạt che khuất bầu trời, đều là tiểu đạo.
+Một nửa Hạo Nhiên Tú Hổ; tông chủ Ngọc Khuê tông từng xoay chuyển cục diện Đồng Diệp châu; vị Ẩn Quan cuối cùng của Kiếm Khí Trường Thành. Danh bất hư truyền.
 
-Một Luyện khí sĩ Tiên Nhân cảnh tầm thường, hoặc là võ phu thuần túy cửu cảnh, ở trong trận chém giết này, căn bản không có cơ hội ra tay, hoặc là nói ra tay không có ý nghĩa.
+Ngô Sương Hàng nhớ đến lời Tôn đạo nhân của Huyền Đô quan. Lão thích nói nhăng, nhưng đôi khi cũng có lời vàng ngọc: thấy hậu sinh thuận mắt và có tiền đồ, bậc tiền bối đừng tiếc mấy lời chỉ điểm; sau này uống rượu sẽ chẳng lo thiếu bằng hữu. Muốn nổi danh thì nên nổi danh sớm, đánh người khác càng nên chạy sớm[?].
 
-Ngô Sương Hàng khẽ nhíu mày, nhẹ nhàng phất tay áo, phất đi hơn phân nửa đỉnh núi, bức họa màu sắc biến thành tô tô vẽ, sau nhiều lần phất tay áo thay đổi màu sắc sông núi, cuối cùng chỉ để lại vài ngọn núi cao chân núi vững chắc, Ngô Sương Hàng nhìn kỹ, quả nhiên đều bị Khương Thượng Chân lặng lẽ động tay chân, cắt đi rất nhiều dấu vết, chỉ lưu lại bản thể núi cao, đồng thời lại luyện sơn làm ấn, tựa như mấy con dấu chưa khắc chữ, Ngô Sương Hàng cười lạnh một tiếng, lật bàn tay, treo ngược mấy ngọn núi, tên này, hai ngọn, dấu vết nhàn nhạt, vách đá không khắc bảng sách, thập phần âm hiểm, chẳng những văn tự nhỏ như chữ cực nhỏ, còn thi triển một tầng chướng nhãn pháp cấm chế, sau khi bị Ngô Sương hàng xóa đi, tra ra manh mối, phân biệt khắc có "uếi Trừ cung" cùng "Ngô Sương hàng".
+Dù chỉ là tâm cảnh hư ảo của mình, hắn cũng không tùy tiện vào lầu. Thôi Đông Sơn chưa thật sự dốc sức; Trần Bình An và Khương Thượng Chân ra tay nhiều hơn, hóa ra là để che giấu mưu tính này.
 
-Ngô Sương hạ xuống triệt hồi trận đồ lục soát tranh vẽ, hai tay bắt lấy hai ngọn núi, nâng hai ngọn núi lên trong lòng bàn tay, như hai thanh đá bỏ túi cung cấp, lại hợp hai làm một với tinh thần Tinh Túc Đồ, lại phất tay áo đánh tan nhiều tinh tú dư thừa, dời núi lại thả núi, nhẹ nhàng vung lên, đỉnh núi bỏ túi trong tay, dựng sừng sững ở trong hai ngọn núi trận đồ, Ngô Sương Hàng sau đó giơ tay hóa thành một dòng sông, lại dựng hai đình, khi Ngô Sương Hàng lấy ngón tay làm bút, viết hai tấm biển áp giang, cột sơn mạch phụ cận như bị một bức rồng vẽ rồng điểm mắt nhìn chăm chú., Nhất thời sống lại, nhất thời Lạc Hà cô vụ, thu thủy trường thiên, phong cảnh hợp lòng người, không chỉ như thế, Ngô Sương hàng tâm niệm sở động, cuối cùng bên bờ sông lớn, còn dựng lên một tòa lầu các hùng vĩ ngói lưu ly màu xanh ngọc, Tú Hổ kia rõ ràng là bắt chước bút tích Tô Tử, bóp méo đề tự trên tấm biển màu vàng, biến thành ba chữ Quán Tước lâu, Ngô Sương bước ra một bước, đi tới dưới bậc thang lầu các, ngẩng đầu nhìn lại, có một vị nam tử hình dung mơ hồ, tựa như đế tử trong sách kia.
+Hắn thu tâm thần giới tử, quay đầu nhìn. Cuối màn trời xuất hiện một sợi chỉ vàng. Ngô Sương Hàng nâng Thái Bạch mô phỏng, lá sen dưới chân chợt nghiêng. Một đạo kiếm quang đến trong chớp mắt, chém Tinh Tú thiên địa của hắn làm đôi! Thanh kiếm mô phỏng trong tay cũng đứt. Kiếm quang lướt qua, pháp bào hắn phát ra những tiếng rách rất nhỏ. Hắn lắc cổ tay, thanh kiếm lại nguyên vẹn.
 
-Tinh Túc Đồ trên trời, lục soát sơn trận trên mặt đất.
+Là Ninh Diêu xuất kiếm. Từ rất xa, nàng quét một kiếm ngang trời, cắt đôi tiểu thiên địa. Kiếm thứ hai mới chỉ là tia sáng ở chân trời, khi tới Tinh Tú thiên địa đã thành cả ngân hà kiếm khí. Ngô Sương Hàng rút ngắn sơn hà, khó khăn tránh được mũi nhọn, nhưng hai kiếm thị nam nữ đều bị đánh nát. Hắn thu phần khí vận còn sót của “Ninh Diêu” và “Trần Bình An” vào tay áo, tự mình điều khiển bốn thanh kiếm tiên mô phỏng. Nhìn Thái Bạch, hắn lắc đầu: vẫn chưa ngưng được tinh túy kiếm ý của Thiên Chân[?].
 
-Đó chính là một tòa Tam Tài trận thiên địa nhân tề tụ?
+Trước đó Khương Thượng Chân đã nhắc phu nhân sơn chủ tốt nhất ít xuất kiếm, kẻo bị hắn đánh cắp kiếm ý. Ninh Diêu chỉ bảo không cần lo.
 
-Quả nhiên, lăn qua lăn lại nhiều động tĩnh như vậy, cũng không phải thiên địa hoa mỹ trùng điệp đơn giản như vậy, mà là ba tòa tiểu thiên địa ở trên vị trí mấu chốt nào đó, giấu diếm huyền cơ khảm nạm mắt trận lẫn nhau.
+Nhân lúc Tinh Tú thiên địa sắp tan, Khương Thượng Chân đến cạnh Trần Bình An, vỗ vai hắn, trầm giọng:
 
-Ngô Sương Hàng hiểu ý cười, trận này không tầm thường, chỗ thú vị nhất, vẫn là "người" bổ sung đủ thiên địa nhân tam tài này, lại là mình. Thiếu chút nữa đã mắc bẫy, dưới đèn tối đen.
+- Bảo trọng.
 
-Một khi bị ba người kia men theo mạch lạc này, lấy thủ đoạn tầng tầng lớp lớp làm chướng nhãn pháp, không ngừng tích góp từng chút ưu thế, nói không chừng Ngô Sương Hàng thật sự muốn ở chỗ này quỷ đả tường, bị rút gân lột da, làm hao mòn đạo hạnh rất nhiều.
+Có vợ là chuyện tốt. Nhưng có người vợ như thế, Trần Bình An đời này đừng mong đi uống rượu hoa.
 
-Khó trách thủy giao lúc trước ẩn nấp trong kính quang, sẽ che giấu thành một luồng kiếm quang của Khương Thượng Chân, đáng tiếc sau khi bị Ngô Sương hàng nhận thấy được dị tượng, ý đồ cắn phá pháp bào không có kết quả, bằng không nếu thật bị nó hấp thu dù chỉ là một giọt máu, phỏng chừng vị đế tử trong các của " Quán Tước Lâu" kia, hình tượng sẽ rõ ràng hơn rất nhiều, càng tiếp cận chân tướng Ngô Sương hàng bản thân. Ba người trẻ tuổi của Hạo Nhiên Thiên Hạ, dùng bất cứ thủ đoạn tồi tệ nào, nghĩ hay là thật dám nghĩ, làm càng dám làm.
+Khương Thượng Chân lại hỏi bằng tiếng lòng:
 
-Một nửa Hạo Nhiên Tú Hổ, một tông chủ Ngọc Khuê Tông xoay chuyển tình thế ở Đồng Diệp Châu, một ẩn quan cuối cùng của Kiếm Khí Trường Thành.
+- Sao rồi? Còn cách Tỉnh Trung Nguyệt bao xa?
 
-Danh bất hư truyền.
+Trần Bình An nhếch miệng:
 
-Mình muốn nổi danh thì phải sớm, đánh người khác càng phải chạy sớm.
+- Vẫn còn chút chênh lệch.
 
-Trên đường tu hành, nhìn thấy những hậu sinh có tiền đồ lại thuận mắt, làm tiền bối, cũng không nên keo kiệt chút nước bọt này, tranh thủ thời gian chỉ điểm vài câu, về sau uống rượu sẽ không lo nữa.
+Hắn đâu định đánh một trận uổng công. Ngoài việc theo kế hoạch cùng Thôi Đông Sơn, Khương Thượng Chân, hắn còn dùng tiểu thiên địa của Ngô Sương Hàng như trảm long đài để mài giũa phi kiếm Tỉnh Trung Nguyệt.
 
-Huyền Đô Quan Tôn đạo nhân thích nói hưu nói vượn, nhưng vẫn nói qua vài câu lời vàng ngọc.
+Khương Thượng Chân muốn nói lại thôi. Trần Bình An cười:
 
-Thậm chí Ngô Sương Hàng còn không tự tiện đi vào trong lầu các, dù chỉ là tâm cảnh của mình hư ảo, Ngô Sương Hàng cũng không có khinh suất làm việc.
+- Muốn giết một kẻ cảnh giới mười bốn, sao có thể không trả giá?
 
-Thôi Đông Sơn vẫn chưa thật sự ra sức, phần nhiều là Trần Bình An và Khương Thượng Chân đang ra tay, thì ra là đang vụng trộm mưu tính việc này.
+Hai luồng kiếm quang chợt tới, hai người lập tức biến mất. Trần Bình An phát hiện bên mình có Ngọc Phủ phù. Hai thanh kiếm mô phỏng Thái Bạch và Vạn Pháp bám sát như bóng; có lẽ đó là chiếc búa của thần tướng cây quế hóa thành. Lá phù sát lực thường thôi, nhưng bám riết không buông. Hắn nói bằng tiếng lòng với Khương Thượng Chân:
 
-Thu hồi Tâm Thần Giới Tử, Ngô Sương quay đầu nhìn lại.
+- Ngươi cứ làm việc của mình. Để hai thanh tiên kiếm này cho ta.
 
-Phía cuối màn trời xa xa, xuất hiện một sợi dây nhỏ màu vàng.
+Cơ hội hiếm có, hắn muốn tiện thể rèn thể phách võ phu. Bù được chút nào hay chút ấy.
 
-Ngô Sương Hàng giơ kiếm Thái Bạch trong tay lên, lá sen dưới chân nghiêng một cái.
+Trước khi ba người liên thủ bày cục, họ đã cân nhắc cái giá phải trả ở núi Lạc Phách. Trần Bình An có thể mất một trong hai phi kiếm bản mạng, Chim Trong Lồng hoặc Tỉnh Trung Nguyệt. Một Đoạn Lá Liễu của Khương Thượng Chân có thể rơi cảnh giới, thậm chí gãy hẳn. Thôi Đông Sơn có thể mất bộ da xác Tiên Nhân cảnh. Võ đạo thập cảnh của Trần Bình An cũng có thể sa sút. Thậm chí còn phải trả cái giá lớn hơn.
 
-Một đạo kiếm quang thoáng qua liền tới, trực tiếp bổ ra toàn bộ tinh tú thiên địa mà Ngô Sương giáng xuống, một chém làm hai!
+Họ đã xét đến cả trường hợp một người phải trả giá bằng mạng sống. Không ai có thể chắc chắn một trận pháp chồng lớp sẽ giữ chân được tu sĩ cảnh giới mười bốn, càng không thể chắc hai người còn lại đủ sức kéo người còn lại ra khỏi tay hắn. Bởi vậy, trước lúc giao chiến, họ phải nói rõ mình sẵn lòng gánh điều gì. Cuối cùng Trần Bình An đặt ra quy củ: nếu một người được hai người kia cứu, người ấy phải sẵn lòng gánh phần nguy hiểm cuối cùng. Giả như ba người hợp sức vẫn không xoay nổi một phần vạn đường sống, người đó phải liều mạng với đối thủ, đổi lấy cơ hội để hai người còn lại giữ được đại đạo tu hành. Thôi Đông Sơn và Khương Thượng Chân đều không phản đối.
 
-Ngay cả thanh kiếm phảng kia trong tay Ngô Sương cũng bị chém đứt.
+Ngô Sương Hàng để một tay sau lưng, hai ngón tay kia như gảy dây đàn. Giữa thiên địa vang một tiếng đàn không dây. Sau lưng hắn hiện thiên nhân pháp tướng, như âm thần xuất khiếu, cầm hai thanh kiếm mô phỏng Đạo Tàng và Thiên Chân, chém một kiếm đáp lễ Ninh Diêu.
 
-Đạo kiếm quang kia lóe lên một cái rồi biến mất ngay bên cạnh Ngô Sương, một thân pháp bào bay phất phới, vậy mà xuất hiện từng đợt tiếng xé tơ lụa rất nhỏ.
+Trần Bình An vừa tránh Thái Bạch và Vạn Pháp thì bị thiên lôi bất ngờ bổ trúng. Ngay sau đó, hắn chụp lấy hai mũi kiếm. Thân hình bị đẩy lùi hàng trăm ngàn trượng; lòng bàn tay nát máu, kiếm khí rạch đầy mặt, buộc hắn phải nheo mắt. Đà lui vẫn chẳng chậm, hai mũi kiếm từ từ xuyên qua hai bàn tay.
 
-Ngô Sương Hàng rung cổ tay, Thái Bạch kiếm trong tay một lần nữa khôi phục hoàn chỉnh.
+Ngô Sương Hàng lại gảy cây đàn vô hình, cười nói:
 
-Là Trữ Diêu xuất kiếm.
+- Tiểu tử ngươi giấu tài giỏi thật. Thể phách võ phu đến mức này, còn cần dựng pháp tướng Ngọc Phác cảnh làm gì?
 
-Nàng ở chỗ cực xa một kiếm quét ngang, lại cắt ngang tiểu thiên địa.
+Trần Bình An vừa ghì hai kiếm vừa chịu thiên lôi do âm đàn dẫn tới. Ngô Sương Hàng móc hai ngón tay vào một dây vô hình rồi buông. Trần Bình An như bị gậy quét ngang bụng, người gập xuống, hai tay trượt về trước, mũi kiếm đã gần sát mắt.
 
-Kiếm thứ hai của Trữ Diêu, một tia kiếm quang ở nơi rất xa, đợi đến khi trong tinh tú thiên địa, chính là một đầu kiếm khí tinh hà nhìn mà than thở.
+Pháp tướng thiên nhân cảnh giới mười bốn dù sao cũng không cầm tiên kiếm thật. Trước câu hỏi bằng kiếm của Ninh Diêu, kiếm tu Phi Thăng cảnh, nó dần rơi xuống thế dưới.
 
-Ngô Sương hạ súc địa sơn hà, sớm có dự liệu, khó khăn lắm mới tránh thoát đạo kiếm quang phong mang vô cùng kia, nhưng mà hai vị nam nữ đeo kiếm cũng đã bị kiếm quang nổ nát.
+Ngô Sương Hàng cười:
 
-Ngô Sương hàng thay đổi chủ ý, tạm thời thu hồi khí vận còn sót lại của hai vị con rối kiếm thị "Trữ Diêu" cùng "Trần Bình An", thu vào trong tay áo, tự mình khống chế bốn thanh kiếm giả tạo tiên kia.
+- Hoa nở.
 
-Liếc mắt nhìn Thái Bạch mô phỏng kiếm, Ngô Sương Hàng lắc đầu, vẫn như cũ không thể ngưng tụ thanh kiếm ý tinh túy ngây thơ kia.
+Thiên nhân pháp tướng sau lưng lập tức phân ra trăm ngàn bóng, rải khắp trời, bóng nào cũng cầm song kiếm. Kiếm khí đổ xuống như thác, đồng loạt đánh về phía Ninh Diêu.
 
-Trên thực tế lúc trước Khương Thượng Chân thông báo với phu nhân sơn chủ tốt nhất là ít xuất kiếm, cẩn thận bị tên kia đánh cắp kiếm ý.
+Tay kia của hắn vẫn bấm quyết tính toán. Bất chợt một sợi dây đàn vô hình đứt. Trên đầu ngón tay rịn một giọt máu. Sắc mặt Ngô Sương Hàng nghiêm lại. Với thuật thôi diễn của hắn, vậy mà vẫn chẳng tìm thấy dấu vết nào.
 
-Trữ Diêu chỉ đáp lại một câu, không cần lo lắng.
+Trong một tòa lầu, Thôi Đông Sơn ngồi xổm, chưa trực tiếp giao chiến mà đã thê thảm hơn hai người kia. Bảy khiếu hắn rỉ máu, miệng không ngừng mắng. Trước mặt hắn đứng một tượng sứ hình Ngô Sương Hàng. Quanh tượng, hắn dốc sức sắp đặt thế phong thủy tốt đến không thể tốt hơn: Cách Long thuật, mở tam sơn lập hướng, dẫn thủy về, địa bàn thiên tinh, bốn mươi tám thế thuận nghịch sơn gia, lục độ Phật gia, đại kỳ Chu thiên Đạo gia, hai trăm bốn mươi bốn thế ngũ hành cát hung... Tất cả đều dành cho “Ngô đại cung chủ”.
 
-Thừa dịp lúc Ngô Sương hàng tòa tinh tú thiên địa kia sắp sửa tan vỡ, Khương Thượng Chân hiện thân, vỗ vỗ bả vai Trần Bình An, trầm giọng nói: "Bảo trọng."
+Chẳng lẽ họ chỉ dựng Tinh Tú đồ, Sưu Sơn trận rồi lấy đế tử trên lầu làm Tam Tài trận? Nói đùa. Vậy là coi thường cảnh giới mười bốn của Ngô Sương Hàng, cũng xem thường Thôi Đông Sơn, tiên sinh của hắn và Chu thủ tịch.
 
-Có vợ đương nhiên là chuyện tốt, nhưng mà có một người vợ như vậy, ít nhất đời này Trần Bình An ngươi uống hoa tửu thì đừng nghĩ.
+Trước đó, ngoài Chim Trong Lồng, Thôi Đông Sơn và Khương Thượng Chân đã ném pháp bảo xuống như mưa. Họ muốn chồng Ngũ Hành trận lên Tam Tài trận, rồi chồng thêm Thất Tinh trận. Tam Tài trận tương đối dễ lộ, vừa là lớp che mắt, vừa là một trận thật.
 
-Khương Thượng Chân đồng thời dùng tiếng lòng nói: "Sao? Còn cách Tỉnh Thượng Nguyệt bao nhiêu?"
+Trong ngũ hành: kim là Chim Trong Lồng của Trần Bình An; thủy là đầm lớn Cổ Thục của Thôi Đông Sơn; mộc là vùng bóng liễu của Khương Thượng Chân; hỏa là núi lửa do Thôi Đông Sơn bày, mang tên Lò Luyện Đan Lão Quân; thổ là Ngũ Nhạc chân hình đồ ẩn bởi Tỉnh Trung Nguyệt và Một Đoạn Lá Liễu[?]. Tam tài, ngũ hành, thất tinh, trận lồng vào trận. Thêm hai vị trí ẩn của Phụ Bật song ẩn[?] mới đủ thế Thất Tinh. Bắc Đẩu chủ chết!
 
-Trần Bình An nhếch nhếch miệng, "Còn có chút chênh lệch."
+Mấu chốt nhất là tượng sứ Ngô Sương Hàng do Thôi Đông Sơn liều mạng tạo ra. Bỏ mặc máu trên mặt, hắn xòe năm ngón như móc câu, ấn lên đầu tượng:
 
-Đánh không thể đánh không. Trần Bình An trừ làm chính sự, theo từng bước với Thôi Đông Sơn và Khương Thượng Chân, thật ra cũng đang dùng tiểu thiên địa Ngô Sương hàng kia, coi là đá mài kiếm tương tự đài Trảm Long, dùng để mài kiếm tinh mịn trăng trong giếng.
+- Vỡ cho lão tử!
 
-Khương Thượng Chân muốn nói lại thôi.
+Hắn ghì đầu tượng từng chút. Tượng xuất hiện dấu đại đạo sụp đổ, còn bộ da xác tiên nhân giao long Cổ Thục của chính hắn cũng nứt khắp nơi. Tượng sứ vỡ tan, Thôi Đông Sơn bị hất ngửa, rơi vào vũng máu.
 
-Trần Bình An cười nói: "Muốn giết cảnh giới thứ mười bốn, không trả giá thì sao được."
+Cũng lúc ấy, vô số tiểu thiên địa chồng lớp hợp thành một. Bốn thanh tiên kiếm mô phỏng và thiên nhân pháp tướng đều bị ép lùi về bên Ngô Sương Hàng. Tầng trời và mặt đất như cùng khép lại, những pháp tướng vừa tung hoành đều mất chỗ thi triển. Trước đó, hắn lần lượt hóa giải từng đạo kiếm, từng lá phù, từng lớp cảnh tượng, nhưng các lớp trận đã cùng phát động một lúc. Đây mới là đại đạo ma luyện[?] thật sự, nghiền ép một tu sĩ cảnh giới mười bốn. Cả các tiểu thiên địa lẫn Ngô Sương Hàng đều nhỏ như hạt cải.
 
-Hai đạo kiếm quang chợt lóe mà tới, Khương Thượng Chân cùng Trần Bình An đồng thời biến mất tại chỗ.
+Trần Bình An mặc pháp bào đỏ thắm. Thể phách võ phu thập cảnh mang vô số tên thật đại yêu khiến lưng hắn còng xuống. Từ ngày rời Kiếm Khí Trường Thành về quê, đây là lần đầu hắn không cố ưỡn thẳng lưng, hoàn toàn lộ khí thế của thập cảnh Khí Thịnh. Hắn đưa tay cầm trường kiếm Dạ Du.
 
-Không ngờ Trần Bình An phát hiện bên người mình có một tấm phù lục vẽ ngọc phủ, Thái Bạch, Vạn Pháp hai thanh kiếm mô phỏng, như ảnh tùy hình, hẳn là do thanh 《 quế nhân cự phủ biến thành, phù lục này, sát lực bình thường, nhưng phiền toái lớn nhất chính là âm hồn không tiêu tan, Trần Bình An nói tiếng lòng với Khương Thượng Chân: "Ngươi làm việc của ngươi đi, không cần phải để ý tới ta. Ta sẽ gặp hai thanh tiên kiếm này."
+Cho ta đi trước. Lấy một kiếm Khai Sơn khi còn trẻ[?], thêm Thần Nhân Lôi Cổ thức. Chém được mấy kiếm thì chém. Hắn hóa cầu vồng mà đi, phong thái kiếm tiên.
 
-Cơ hội khó được, thuận tiện ngay cả thể phách võ phu cũng run lên.
+Khương Thượng Chân và Ninh Diêu mỗi người đứng một phía. Kiếm tu Tiên Nhân cảnh áo xanh, chân mang giày vải, trước mặt lơ lửng nguyên một lá liễu. Nó hút cạn linh khí trên người Khương Thượng Chân như cá voi nuốt nước. Hắn không tiếc cạn sạch kiếm khí, không tiếc phi kiếm bản mạng rơi cảnh giới, thậm chí gãy nát.
 
-Có thể bù đắp lại một chút thì hay chút đó.
+Ninh Diêu cầm kiếm đứng giữa trời. Nàng đưa ngón tay lên giữa mày, khẽ lau qua. Thanh tiên kiếm Thiên Chân trong tay, đến giờ mới như được tháo xiềng, bước vào kiếm cảnh đỉnh cao.
 
-Cho dù là ba người liên thủ thiết lập cục diện, ở trên Lạc Phách Sơn, thật ra đã cân nhắc qua hậu quả nặng nhẹ.
+Hai mươi mốt kiếm của Trần Bình An hợp nhất, chém chân thân và thiên nhân pháp tướng Ngô Sương Hàng. Phi kiếm Khương Thượng Chân chém đầu âm thần. Một kiếm của Ninh Diêu chém sạch hồn phách hắn.
 
-Cái giá phải trả có thể là Trần Bình An mất đi thanh phi kiếm bản mạng nào đó, hoặc là chim trong lồng, hoặc là Tỉnh Trung Nguyệt.
+Trời đất sáng tỏ. Bốn người trở về thành trên Dạ Hàng thuyền. Thôi Đông Sơn loạng choạng ở cửa quán trọ; hai bên tóc Khương Thượng Chân trắng như tuyết. Ninh Diêu một tay cầm kiếm, một tay đỡ Trần Bình An.
 
-Có thể là một đoạn lá liễu, phi kiếm phẩm trật hạ cảnh. Có thể là Thôi Đông Sơn mất đi một bộ da xác Tiên Nhân cảnh.
+Thôi Đông Sơn phun một ngụm máu, mắng:
 
-Thậm chí nhiều hơn, ví dụ như võ phu chỉ cảnh của Trần Bình An, cũng có thể hạ cảnh.
+- Mẹ kiếp, trên đời sao có kẻ hợp đạo kiểu này!
 
-Hoặc là, nhất định phải có người trả giá lớn hơn nữa.
+Khương Thượng Chân vuốt cằm, cười khổ:
 
-Trên Lạc Phách Sơn, Trần Bình An cuối cùng định ra một quy củ, vô luận là ai được hai người còn lại cứu, như vậy người này phải có giác ngộ, ví dụ như ba người liên thủ đều nhất định không thay đổi được một phần vạn lớn nhất kia, vậy để người này đến cùng sinh tử đại địch như kiếm thuật Bùi Sàm, để đổi mạng, để cam đoan hai người còn lại tu hành đại đạo, không đến mức hoàn toàn đoạn tuyệt. Thôi Đông Sơn cùng Khương Thượng Chân, đối với điều này lúc ấy đều không có dị nghị.
+- Được rồi, phải làm lại lần nữa.
 
-Ngô Sương Hàng một tay để sau lưng, một tay hai ngón giống như đang vân vê một sợi dây đàn, trong thiên địa vang lên một âm thanh không có dây.
+Trần Bình An hít sâu, nhìn cửa quán trọ. Ngô Sương Hàng đang tựa vào cửa, một tay nâng chén trà, một tay cầm nắp. Tu sĩ cảnh giới mười bốn không hề hấn gì, mỉm cười với cả bốn:
 
-Một pho tượng thiên nhân tướng phía sau, giống như âm thần xuất khiếu đi xa, cầm đạo tạng trong tay, ngây thơ hai thanh kiếm mô phỏng, một kiếm chém tới, trả lễ Trữ Diêu.
+- Nếu các ngươi thật có thể giết một kẻ cảnh giới mười bốn, mới đủ tư cách bàn chuyện làm ăn với ta.
 
-Trần Bình An vừa mới tránh thoát được Thái Bạch, hai đạo kiếm quang Vạn Pháp, bị một đạo thiên lôi không chút dấu hiệu bổ trúng, ngay sau đó, hai tay Trần Bình An nắm lấy mũi kiếm phỏng chế kiếm, thân hình trượt ra trăm ngàn trượng, kiếm quang nở rộ, hai tay huyết nhục mơ hồ, kiếm khí kích động, cả khuôn mặt đều bị cắt ra vết kiếm tinh mịn, không thể không nheo mắt lại, không dám nhìn thẳng vào kiếm quang này, thế lùi của Trần Bình An vẫn không thể chậm lại chút nào, mũi kiếm chậm rãi từ lòng bàn tay đâm ra.
+Trần Bình An đứng thẳng, kéo Ninh Diêu lại rồi khoát tay ra hiệu Khương Thượng Chân và Thôi Đông Sơn đừng vội. Ngô Sương Hàng gõ nhẹ nắp chén, lại dựng tiểu thiên địa, ngăn hoàn toàn sự dò xét từ Dạ Hàng thuyền.
 
-Ngô Sương Hàng lại k*ch th*ch đàn cổ vô hình càng thêm vô hình kia, "Tiểu tử thật có thể giấu dốt, có thể phách võ phu này, còn cần giũ giũ Ngọc Phác pháp tướng gì đó."
+Trần Bình An hỏi:
 
-Một bên nắm chặt hai thanh kiếm mô phỏng, một bên chỉ có thể mặc cho âm thanh không dây dẫn phát thiên lôi nện vào người.
+- Là nàng ấy?
 
-Hai ngón tay Ngô Sương Hàng gấp khúc, kéo lên một sợi dây, nhẹ nhàng buông ngón tay ra, Trần Bình An tựa như bị một côn quét ngang bụng, cả người không thể không cong lại, hai tay theo đó hướng về phía trước trượt đi, mũi kiếm hai thanh kiếm mô phỏng đã gần ngay trước mắt.
+Ngô Sương Hàng gật đầu, nhìn hai người trẻ tuổi:
 
-Một pháp tướng thiên nhân hợp nhất cảnh giới thứ mười bốn, dù sao không phải cầm tiên kiếm chân chính, cùng với Vấn Kiếm của kiếm tu Phi Thăng cảnh Trữ Diêu kia, đã rơi xuống hạ phong.
+- Những đôi đạo lữ như các ngươi hiếm lắm. Hãy trân trọng nhau.
 
-Ngô Sương Hàng cười nói: "Hoa nở."
+- Đại đạo của ngươi không hao tổn chút nào sao?
 
-Vị Thiên Nhân Tương sau lưng nháy mắt biến ảo ra trăm ngàn, lơ lửng các nơi, đều cầm song kiếm, một hồi vấn kiếm, kiếm khí như thác đổ, mãnh liệt trút xuống Trữ Diêu một người một kiếm kia.
+Thôi Đông Sơn trầm ngâm, giấu hai tay trong tay áo. Ngô Sương Hàng chỉ cười.
 
-Ngô Sương Hàng một tay bấm niệm pháp quyết, kỳ thật vẫn luôn tính toán không ngừng.
+Đạo mà hắn hợp vào chỉ gói trong một câu: người có tình cuối cùng thành quyến thuộc. Người hắn hợp đạo là Hóa Ngoại Thiên Ma tên Thiên Nhiên, đạo lữ, cũng là người hắn thương. Đại đạo chịu tổn hại, dĩ nhiên có, nhưng tổn hại ấy ở trên người nàng. Có hắn ở đây, nàng muốn gì hắn đều có thể cho.
 
-Bỗng nhiên, Ngô Sương Hàng đúng là không cẩn thận giật đứt một sợi dây cung, Ngô Sương Hàng giơ tay lên, ngón tay chảy ra một giọt máu tươi.
+Trần Bình An hỏi:
 
-Thần sắc Ngô Sương Hàng trở nên ngưng trọng, chỉ là trong lòng đại chấn, lấy Thôi Diễn Thuật của Ngô Sương Hàng, vậy mà vẫn như cũ không có dấu vết để tìm.
+- Ngươi muốn gì?
 
-Thiếu niên áo trắng vẫn coi như bàng quan, ngồi xổm trong một chỗ lầu các, vẫn chưa thật sự giao thủ với Ngô Sương kia, thế mà so với Trần Bình An và Khương Thượng Chân kia còn thảm hại hơn, bộ dáng thất khiếu đổ máu thê thảm, ở bên kia hùng hùng hổ hổ, một người sứ "Ngô Sương Hàng" đứng sững trước người hắn, ở xung quanh người này, Thôi Đông Sơn tỉ mỉ bày trận, chế tạo cho nó một tòa trận pháp phong thuỷ cực tốt, tốt đến không thể tốt hơn nữa, cái gì Cách Long thuật, khai tam sơn lập hướng, quay về đường thủy, cái gì địa bàn thiên tinh, thuận nghịch sơn gia bốn mươi tám ván, pháp môn Phật gia sáu độ, đạo gia Chu thiên đại kỳ, tái sinh ngũ hành cát hung hai trăm bốn mươi bốn ván... Toàn bộ đều dùng cho vị Ngô đại cung chủ, Ngô lão thần tiên này.
+Ngô Sương Hàng ngẩng nhìn màn trời rồi thu mắt về, nụ cười ấm hơn:
 
-Chỉ là một tòa Tinh Túc Đồ, Sưu Sơn Trận và Thiên Địa Nhân Tam Tài Trận của đế tử Ngô Sương Hàng trong Các?
+- Ta chưa từng tin có ai thật sự vô địch. Chuyện tình cảm cũ này, hay chúng ta ngồi xuống nói chậm rãi?
 
-Nói đùa gì vậy, Ngô Sương ngươi không khỏi quá coi thường Thập Tứ cảnh của mình. Cũng quá xem thường Thôi đại gia và tiên sinh nhà ta cùng với Chu thủ tịch.
+Trần Bình An gật đầu. Cả nhóm vào phòng hắn. Ngô Sương Hàng ngồi một mình gần cửa sổ. Trần Bình An và Ninh Diêu ngồi chung ghế dài. Khương Thượng Chân vừa ngồi xuống, Thôi Đông Sơn đã đứng sau bóp vai đấm lưng, chua chát:
 
-Lúc trước Thôi Đông Sơn và Khương Thượng Chân ở ngoài lồng chim trong lòng đất cùng dưới bóng cây, vẫn cần pháp bảo đáp xuống như mưa, ý đồ cái gì, là trên Tam Tài trận, chồng lên Ngũ Hành trận, càng là lại chồng thêm Thất Tinh trận ở trên Ngũ Hành trận.
+- Chu thủ tịch vất vả quá. Tóc bạc mọc nhanh như măng sau mưa, ta nhìn mà xót.
 
-Một tòa Tam Tài trận tương đối dễ dàng phát hiện, vừa là chướng nhãn pháp, cũng không phải chướng nhãn pháp.
+Khương Thượng Chân chỉ lên thái dương, cười rạng rỡ:
 
-Ngũ hành chi kim, chim trong lồng của Trần Bình An, nước, Cổ Thục đại trạch của Thôi Đông Sơn. Mộc, Khương Thượng Chân liễu ấm địa. Lửa, là một quần núi lửa lớn Thôi Đông Sơn tự mình bày trận, trận pháp tên là Lão Quân luyện đan lô. Đất, lấy một cây Tỉnh Trung Nguyệt, Khương Thượng Chân một đoạn lá liễu làm Ngũ nhạc chân hình đồ của thuật che giấu.
+- Thôi lão đệ không hiểu. Đây gọi là phong vị đàn ông. Hiểu chưa?
 
-Tam tài ngũ hành thất tinh, từng trận trùng điệp.
+Ngô Sương Hàng nhìn họ, nói:
 
-Cộng thêm hai tòa trận pháp ẩn nấp của Phụ Bật Song Ẩn, chính là Thất t*nh h**n chỉnh hiện lên hai ẩn.
+- Đời ta gặp nhiều chuyện bất ngờ, nhưng hiếm khi thật sự bị dồn vào đường cùng. Các ngươi làm được. Song nếu không có Ninh Diêu ở đây, kết cục của ba người các ngươi đã khác.
 
-Bắc Đẩu chú tử!
+Trần Bình An hỏi:
 
-Trong đó mấu chốt nhất, chính là Thôi Đông Sơn liều mạng chế tạo ra món đồ sứ Ngô Sương này!
+- Ngươi muốn có một trận sinh tử, đồng thời chắc chắn có người bảo vệ đạo lữ của ngươi?
 
-Thôi Đông Sơn bất chấp mặt đầy vết máu, năm ngón tay như móc câu, đè lại đầu người sứ Ngô Sương kia, "Cho lão tử nát!"
+Ngô Sương Hàng gật đầu:
 
-Thôi Đông Sơn đè chặt cái đầu kia, từng chút từng chút một, xuất hiện dấu hiệu đại đạo sụp đổ, Thôi Đông Sơn một bộ thể xác tiên nhân giao long cổ Thục, thế mà theo đó xuất hiện vô số vết nứt.
+- Đạo lão nhị là tử thù của ta. Ở Thanh Minh thiên hạ, kẻ được gọi là “chân vô địch” ấy có thể chém cả ta lẫn Thiên Nhiên. Năm xưa nàng rời Tuế Trừ cung, đó là vụ làm ăn đầu tiên giữa ta và Tôn đạo nhân Huyền Đô quan. Hôm nay với ngươi là vụ thứ hai. Bằng không, nàng ngốc như vậy, sao thoát khỏi tay ta được? Nếu vừa gặp ta mà ngươi đã chắp tay dâng nàng, ta sẽ chẳng vừa mắt. Nàng ở Hạo Nhiên, lại có ngươi che chở, ta yên tâm hơn.
 
-Khi người sứ bỗng nhiên vỡ vụn, Thôi Đông Sơn bay rớt ra ngoài, ngã ngửa ra sau, ngã xuống trong vũng máu.
+Trần Bình An lặng im.
 
-Cùng lúc đó, đông đảo tiểu thiên địa, trùng trùng điệp điệp, hợp lại làm một.
+Bỗng Ngô Sương Hàng nói một câu lạ lùng:
 
-Bốn thanh tiên kiếm mô phỏng kiếm, một tôn Thiên Nhân Tướng, đều bị ép lui về bên cạnh Ngô Sương.
-
-Đây mới là Đại Đạo Ma Nghĩ chân chính, nghiền ép một vị cảnh giới thứ mười bốn.
-
-Tất cả tiểu thiên địa, cộng thêm Ngô Sương giáng xuống, đều nhỏ như một hạt cải.
-
-Trần Bình An, mặc một bộ pháp bào đỏ tươi, võ phu thập cảnh có thể phách mang theo vô số tên thật đại yêu, thân hình hoàn toàn còng xuống, khi hắn không cố ý sống lưng thẳng tắp nữa, rốt cuộc sau khi từ Kiếm Khí Trường Thành về quê, lần đầu tiên hoàn toàn hiển lộ cảnh giới thập cảnh khí thịnh, đưa tay cầm trường kiếm dạo đêm.
-
-Cho ta đi trước.
-
-Lấy một kiếm lúc thiếu niên kiếm Khai Tuệ sơn, thêm Thần Nhân Lôi Cổ Thức.
-
-Có thể đâm mấy kiếm là mấy kiếm.
-
-Hóa thành cầu vồng bay đi.
-
-Phong thái của Kiếm Tiên.
-
-Khương Thượng Chân cùng Trữ Diêu chia ra đứng ở một phương.
-
-Một bộ áo dài thanh sam, kiếm tu Tiên Nhân cảnh chân giẫm giày vải, trước người lơ lửng một mảnh lá liễu hoàn chỉnh, giống như cá voi nuốt trôi, triệt để hấp thu sạch sẽ linh khí trên người Khương Thượng Chân, không tiếc cạn kiếm, không tiếc khiến phi kiếm bản mạng rơi xuống cảnh giới, thậm chí còn bị bẻ gẫy.
-
-Trữ Diêu cầm kiếm lơ lửng trên không, vươn một ngón tay, để ở mi tâm, nhẹ nhàng lau một cái, tiên kiếm trong tay ngây thơ, thẳng đến giờ khắc này, như được đại xá, mới chính thức tễ thân đỉnh phong kiếm cảnh.
-
-Trần Bình An hai mươi mốt kiếm hợp nhất, kiếm trảm thập tứ cảnh Ngô Sương Hàng Chân Thân và Thiên Nhân Tướng.
-
-Phi kiếm của Khương Thượng Chân chém xuống đầu lâu của Âm Thần.
-
-Trữ Diêu một kiếm chém hết hồn phách Ngô Sương hàng.
-
-Trời đất sáng tỏ.
-
-Bốn người trở về mục thành hàng hải đêm.
-
-Thôi Đông Sơn lảo đảo đứng ở cửa quán trọ, hai mái tóc Khương Thượng Chân trắng như tuyết, Trữ Diêu một tay cầm kiếm, một tay đỡ Trần Bình An.
-
-Thôi Đông Sơn phun ra một ngụm máu, mắng mẹ kiếp, trên đời này không có người hợp đạo như vậy!
-
-Khương Thượng Chân xoa xoa cằm, cười khổ nói: "Được rồi, còn phải làm thêm lần nữa."
-
-Trần Bình An hít sâu một hơi, nhìn về phía cửa chính quán trọ bên kia, một người một tay nâng chén trà, Ngô Sương một tay cầm nắp chén hàng, Thập Tứ cảnh lông tóc không tổn hao gì cứ như vậy nghiêng người dựa vào cửa lớn, ý cười đầy mặt nhìn phía bốn người, chậm rãi nói: "Nếu thật sự có thể giết Thập Tứ cảnh, vậy thì có tư cách làm ăn cùng ta."
-
-Trần Bình An sau khi đứng thẳng người, trước giữ chặt Trữ Diêu, lại khoát tay áo, ý bảo Khương Thượng Chân và Thôi Đông Sơn đều không cần sốt ruột.
-
-Ngô Sương hạ tay vân vê nắp chén, nhẹ nhàng va chạm một cái, lại khởi tiểu thiên địa, hoàn toàn ngăn cách sự dò xét của một chiếc thuyền hàng đêm.
-
-Trần Bình An hỏi: "Là nàng?"
-
-Ngô Sương Hàng mỉm cười gật đầu, nhìn người trẻ tuổi này, lại nhìn nữ tử bên cạnh hắn, nói: "Rất ít có quyến lữ như các ngươi, hảo hảo quý trọng."
-
-Trần Bình An nghi hoặc nói: "Ngươi không tổn hại nửa điểm đại đạo?"
-
-Thôi Đông Sơn trầm tư không nói, hai tay giấu trong áo.
-
-Ngô Sương Hàng cười không nói lời nào.
-
-Mười bốn cảnh giới Hợp Đạo mà Ngô Sương giáng xuống, đại đạo ở đâu, thật ra tôn chỉ chỉ có một câu, người hữu tình cuối cùng cũng thành quyến thuộc.
-
-Hợp đạo, chính là Hóa Ngoại Thiên Ma tên thật là thiên nhiên kia, là đạo lữ của hắn, là người trong lòng hắn.
-
-Về phần tổn hại đại đạo, đương nhiên sẽ có, bất quá là ở trên người vị đạo lữ kia của hắn. Nhưng là không có vấn đề, có hắn ở đây, nàng muốn cái gì, hắn đều có thể cho.
-
-Trần Bình An hỏi: "Mưu đồ cái gì?"
-
-Ngô Sương Hàng cười cười, ngửa đầu nhìn phía màn trời, sau đó thu hồi tầm mắt, nụ cười càng thêm ấm áp, "Ta cũng không cảm thấy có cái gì là chân vô địch. Về phần tình yêu và vân vân bên trong này, lão Hoàng Lịch, chúng ta không bằng... Ngồi xuống chậm rãi tán gẫu?"
-
-Trần Bình An gật gật đầu.
-
-Đoàn người đi tới phòng Trần Bình An.
-
-Ngô Sương Hàng ngồi một mình ở vị trí gần cửa sổ, Trần Bình An và Trữ Diêu ngồi trên một băng ghế dài, sau khi Khương Thượng Chân ngồi xuống, Thôi Đông Sơn đứng ở bên cạnh hắn, vừa giúp Khương Thượng Chân bóp vai đấm lưng, vừa chua xót nói: "Khổ cực Chu thủ tịch, mái tóc trắng này lớn lên không khác măng mọc sau mưa, ta nhìn mà đau lòng."
-
-Khương Thượng Chân duỗi ngón tay để lên thái dương, tươi cười xán lạn nói: "Thôi lão đệ ngươi không hiểu, cái này gọi là hương vị nam nhân, không hiểu được, biết hay không?"
-
-Ngô Sương hàng nhìn những... người trẻ tuổi này, cười nói: "Đời này ta gặp được rất nhiều ngoài ý muốn, nhưng mà hầu như không có thân hãm vạn nhất. Mấy người các ngươi, rất có thể. Chẳng qua nếu như không có Trữ Diêu ở đây, ba người các ngươi, hiện tại đã không phải kết cục này."
-
-Trần Bình An hỏi: "Là muốn có một hồi sinh tử đại chiến? Hơn nữa phải cam đoan có người bảo vệ đạo lữ của ngươi?"
-
-Ngô Sương gật đầu nói: "Chính là Đạo lão nhị kia, ta cùng hắn có một mối tử thù. Tại Thanh Minh Thiên Hạ, vị này gọi là chân vô địch, có thể chém ta lại chém thiên nhiên, cho nên năm đó nàng rời khỏi Tuế Trừ Cung, là bút mua bán đầu tiên của ta cùng với Huyền Đô Quan đạo nhân kia, hôm nay cùng ngươi, là bút thứ hai. Bằng không nàng ta đần như vậy, làm sao thoát khỏi lòng bàn tay của ta? Tiểu tử ngươi nếu như thấy ta, liền đem hai tay dâng tặng, liền rất không hợp khẩu vị của ta. Nàng thân ở Hạo Nhiên, lại có ngươi che chở, ta liền tương đối yên tâm."
-
-Trần Bình An im lặng không lên tiếng.
-
-Ngô Sương Hàng đột nhiên nói một câu kỳ quái, "Trần Bình An, không chỉ có ngươi, thật ra mỗi người chúng ta đều có một tòa Thư Giản hồ."
+- Trần Bình An, chẳng riêng ngươi. Thật ra mỗi người chúng ta đều có một Thư Giản hồ.

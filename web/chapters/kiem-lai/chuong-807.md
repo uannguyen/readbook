@@ -1,5 +1,7 @@
 # Chương 807: Thiên hạ cẩn thận củi lửa
 
+**Tóm tắt chương:** Trương Sơn Phong ghé võ quán thăm Từ Viễn Hà; hai bằng hữu uống rượu, nhắc Trần Bình An và tiếc quãng đời giang hồ ba người từng cùng trải qua. Ở trấn nhỏ, Xa Nguyệt bị ném tới Bảo Bình châu, gặp Lưu Tiện Dương bên sông rồi dùng tên giả Dư Thiến Nguyệt để tránh lộ thân phận. Nàng hỏi đường tới núi Lạc Phách vì muốn tránh Trần Bình An, nhưng lại vô tình đến đúng sơn môn ấy và được Hạt Gạo Nhỏ vui vẻ giới thiệu chủ núi họ Trần. Tại Thanh Minh, Ngô Sương Hàng tới Đại Huyền Đô quan đòi mượn nửa bộ sổ nhân duyên của Tào Tổ để tìm đạo lữ đã trốn khỏi tâm hồ mình; Liễu Thất muốn bảo vệ bằng hữu, còn Tôn đạo trưởng ra mặt khi vị cung chủ gây sức ép trước cửa. Bạch Dã đồng ý sau này cùng Ngô Sương Hàng tới Hạo Nhiên, nhờ vậy cuộc giằng co tạm lắng và Tào Tổ được cùng mọi người lên đường. Ở cửa hàng thợ rèn, Lưu Tiện Dương buồn vì quá tuổi để có tên trên bảng người trẻ, rồi trò chuyện với Nguyễn Tú về tuổi thơ và hai chữ “Đế”, “Tân” từng được một phu tử giải nghĩa. Cuối chương, Nguyễn Tú nhớ cuộc tranh chấp thủy hỏa thời viễn cổ, nhìn lên trời nhắc “người cầm kiếm”; hình ảnh gương Dương Toại lấy lửa trời khiến câu nhắc “cẩn thận củi lửa” mang thêm một tầng ý nghĩa.
+
 Lúc hoàng hôn, một đạo sĩ trẻ tuổi đến trước cửa võ quán ở huyện Tiên Du, quận Thanh Nguyên, một nước nhỏ nơi góc Bảo Bình châu. Hắn tự xưng là bằng hữu của Từ quán chủ.
 
 Đạo sĩ mang giày vải đế ngàn lớp, dáng vẻ sạch sẽ, tay cầm gậy trúc xanh để đi đường. Sau lưng hắn đeo hộp kiếm, lộ ra chuôi hai thanh kiếm, một thanh bằng gỗ đào, bên người còn có tay nải. Đệ tử giữ cửa từng nghe người kể chuyện nói rằng các đạo sĩ tu hành trên núi, dù có xuất thân từ Thiên Sư phủ Long Hổ sơn hay không, phần nhiều đều thích đeo kiếm gỗ đào khi xuống núi.
@@ -26,7 +28,7 @@ Từ Viễn Hà ôm Trương Sơn Phong, vỗ lưng hắn mấy cái rồi lùi 
 
 Trương Sơn Phong nhất thời không nói nên lời. Trên núi, sư phụ và các sư huynh hắn dung mạo chẳng đổi. Người trước mắt sống lưng vẫn thẳng, nhưng tóc mai đã bạc, bộ râu quai nón cũng cạo đi. Hắn suýt không nhận ra vị hào hiệp đang tuổi tráng niên năm nào. Bất giác Từ đại ca đã quá năm mươi, còn hắn vẫn mang dáng vẻ trẻ tuổi.
 
-Đó là khác biệt giữa võ phu dưới núi và luyện khí sĩ trên núi. Võ phu thuần túy bước vào ba cảnh luyện khí[?] có lẽ còn giữ được dung nhan phần nào, nhưng nếu mãi không đến Kim Thân cảnh thì cũng sẽ già đi như người thường.
+Đó là khác biệt giữa võ phu dưới núi và luyện khí sĩ trên núi. Võ phu thuần túy nếu bước vào Luyện Khí tam cảnh có lẽ còn giữ được dung nhan phần nào, nhưng nếu mãi không đến Kim Thân cảnh thì cũng sẽ già đi như người thường.
 
 Trương Sơn Phong thu lại tâm tư, ôm quyền:
 
@@ -46,17 +48,17 @@ Nói đến đó, ông lại bật cười:
 
 - Đều còn trẻ cả!
 
-Sau khi về quê, Từ Viễn Hà mở võ quán này. Từ gia vốn là vọng tộc[?] địa phương, nhưng ông thuộc chi thứ, lại xa nhà quá lâu, xem như tự lập môn hộ. Võ quán quy mô nhỏ, đệ tử thân truyền rồi đến đồ tôn cũng chẳng có ai đặc biệt nổi bật. Danh tiếng trong giang hồ vì thế bình thường.
+Sau khi về quê, Từ Viễn Hà mở võ quán này. Từ gia vốn là vọng tộc địa phương, nhưng ông thuộc chi thứ, lại xa nhà quá lâu, xem như tự lập môn hộ. Võ quán quy mô nhỏ, đệ tử thân truyền rồi đến đồ tôn cũng chẳng có ai đặc biệt nổi bật. Danh tiếng trong giang hồ vì thế bình thường.
 
 Trong mắt người để tâm, võ quán lại có chỗ khác thường. Có lời đồn Từ sư phụ quyền pháp không mấy tinh thông nhưng quen vài vị tiên sư, trước kia còn tích được chút tình nghĩa với quan trường. Từ Viễn Hà nghe mà bực mình. Tình nghĩa với triều đình cái quái gì? Còn quyền pháp không tinh ư? Dù sao lão tử cũng là võ phu cảnh giới thứ sáu!
 
 Cũng khó trách người ngoài đoán già đoán non. Từ ngày về quê, ông chưa từng khoe cảnh giới. Cả chuyện phá cảnh thành võ phu cảnh giới thứ sáu cũng không nhắc. Ở một nước nhỏ như quê ông, tu vi ấy đủ làm danh túc giang hồ. Nếu chịu giao thiệp với tông môn và triều đình, thậm chí có thể đứng đầu võ lâm một nước. Nhưng nơi càng nhỏ, ân oán càng lắm, nhân tình đúng sai càng phiền. Nước cạn dễ nổi sóng.
 
-Từ Viễn Hà lặng lẽ viết cuốn “Sơn Thủy Du Ký”, thêm bớt sửa chữa mãi, vẫn chưa tìm được tập san “Thư Thương”[?]. Hào khí một đời dần mài trong rượu, để lại cho những năm tháng giang hồ đã qua. Chỉ lúc gặp lại bằng hữu chân chính, vị đao khách từng một mình vượt ngàn núi vạn sông mới thật lòng muốn uống.
+Từ Viễn Hà lặng lẽ viết cuốn “Sơn Thủy Du Ký”, thêm bớt sửa chữa mãi, vẫn chưa tìm nhà buôn sách để in ra. Hào khí một đời dần mài trong rượu, để lại cho những năm tháng giang hồ đã qua. Chỉ lúc gặp lại bằng hữu chân chính, vị đao khách từng một mình vượt ngàn núi vạn sông mới thật lòng muốn uống.
 
 Đệ tử mang rượu đến bàn còn thấy lạ. Mấy năm gần đây sư phụ hiếm khi uống, có uống cũng chỉ nhấp vài chén, thường ngày thích trà hơn.
 
-Trương Sơn Phong có mang theo trà làm quà, mua ở bến tiên gia An Cát[?]. Gần bến có chùa Kim Quang Tự, trồng loại trà lá trắng như ngọc, gân lá xanh biếc, giá cũng không đắt. Nhận món quà, Từ Viễn Hà cười không khép miệng, nói thật khéo, bây giờ ông thích uống trà. Quê ông gần huyện An Khê, nơi cũng có trà ngon dưới núi, nhà có chút của cải đều mua nổi. Ngày nào Trần Bình An đến, cứ để hắn tự chọn trà An Cát hay An Khê, loại nào cũng tốt.
+Trương Sơn Phong có mang theo trà làm quà, mua ở bến tiên gia An Cát. Gần bến có chùa Kim Quang Tự, trồng loại trà lá trắng như ngọc, gân lá xanh biếc, giá cũng không đắt. Nhận món quà, Từ Viễn Hà cười không khép miệng, nói thật khéo, bây giờ ông thích uống trà. Quê ông gần huyện An Khê, nơi cũng có trà ngon dưới núi, nhà có chút của cải đều mua nổi. Ngày nào Trần Bình An đến, cứ để hắn tự chọn trà An Cát hay An Khê, loại nào cũng tốt.
 
 Nhớ năm xưa, về tướng mạo, tửu lượng, quyền pháp hay học vấn, Trần Bình An đều chẳng tranh hơn thua với Từ Viễn Hà và Trương Sơn Phong. Chỉ riêng chuyện tên tuổi, hắn nhất quyết nói tên mình hay nhất.
 
@@ -72,9 +74,9 @@ Bày đặt hào kiệt bàn rượu! Không khuyên bằng hữu uống, rượ
 
 Rồi Từ Viễn Hà say, Trương Sơn Phong cũng say.
 
-Nghe vài chuyện trên núi từ Trương Sơn Phong, Từ Viễn Hà cảm khái rằng Kiếm Khí Trường Thành đúng là nơi ân oán phân minh, có thù báo thù, tuyệt không phải chỗ chứa những chuyện bẩn thỉu[?]. Trương Sơn Phong nâng bát, nói hắn có thể cùng Từ đại ca đi một chuyến[?].
+Nghe vài chuyện trên núi từ Trương Sơn Phong, Từ Viễn Hà cảm khái rằng Kiếm Khí Trường Thành đúng là nơi ân oán phân minh, có thù báo thù, tuyệt không phải chỗ chứa những chuyện bẩn thỉu. Trương Sơn Phong nâng bát, nói có thể cạn một chén với Từ đại ca.
 
-Một lúc sau, Trương Sơn Phong hỏi năm nay Trần Bình An bao nhiêu tuổi. Từ Viễn Hà say khướt lắc đầu, nói không nhớ, trước đó chúng ta cũng có thể đi một người[?].
+Một lúc sau, Trương Sơn Phong hỏi năm nay Trần Bình An bao nhiêu tuổi. Từ Viễn Hà say khướt lắc đầu, nói không nhớ, trước tiên hai ta cũng có thể cạn một chén.
 
 Vị hào hiệp râu quai nón năm xưa gục hẳn bên bàn rượu, nhìn ra cửa, lẩm bẩm:
 
@@ -104,7 +106,7 @@ Lưu Tiện Dương tưởng nàng là tiên tử từ châu khác đến. Gần
 
 Cô nương giật mình. Nàng lại đến đúng nơi mình không muốn đặt chân nhất.
 
-Nàng chính là Xa Nguyệt[?]. Trước đó ở bến Đào Diệp thuộc Đồng Diệp châu, không hiểu sao nàng bị một người thu vào tay áo. Khi còn đang nấu một nồi gạo tiên gia trong khoảng trời đất nơi tay áo, nàng lại bị ném ra trên một ngọn núi xa lạ. Nàng chỉ kịp hỏi có trả lại nồi cơm cho mình không, nhưng chẳng ai đáp. Đành đi theo đường núi, nàng dạo qua trấn nhỏ phồn hoa nơi ba dòng sông gặp nhau rồi đến đây. Trên ngọn núi gần đó, ánh trăng dường như tự nhiên tụ dày hơn nơi khác, không phải do pháp thuật hút linh khí, nên nàng muốn xem thử.
+Nàng chính là Xa Nguyệt. Trước đó ở bến Đào Diệp thuộc Đồng Diệp châu, không hiểu sao nàng bị một người thu vào tay áo. Khi còn đang nấu một nồi gạo tiên gia trong khoảng trời đất nơi tay áo, nàng lại bị ném ra trên một ngọn núi xa lạ. Nàng chỉ kịp hỏi có trả lại nồi cơm cho mình không, nhưng chẳng ai đáp. Đành đi theo đường núi, nàng dạo qua trấn nhỏ phồn hoa nơi ba dòng sông gặp nhau rồi đến đây. Trên ngọn núi gần đó, ánh trăng dường như tự nhiên tụ dày hơn nơi khác, không phải do pháp thuật hút linh khí, nên nàng muốn xem thử.
 
 Xa Nguyệt nói:
 
@@ -134,19 +136,19 @@ Xa Nguyệt lắc đầu. Hắn đành dừng bước. Nhưng nàng bỗng quay 
 
 Từ cửa hàng thợ rèn bên sông đến núi Lạc Phách của Trần Bình An, quả thực chẳng tính là gần. Xa Nguyệt thở phào. Nàng không để Lưu Tiện Dương đi cùng, định tự vào trấn. Trên người có cả tiền thần tiên lẫn vàng bạc, không nói được phương ngôn thì cứ trả dư tiền. Riêng cửa hàng Áp Tuế ở ngõ Kỵ Long, nàng tuyệt đối không ghé. Còn ngọn núi ánh trăng kia, nàng vẫn muốn đứng xa nhìn một lần.
 
-Lưu Tiện Dương không dây dưa, chỉ nhắc nàng ở Long Châu đừng tùy tiện ngự gió. Quy củ ấy do vị sư phụ thợ rèn tính tình bảo thủ của hắn đặt ra. Xa Nguyệt thật lòng cảm ơn. Nàng cũng chẳng dám manh động. Long Châu nhỏ mà linh khí quá dồi dào, lại tụ tập nhiều thần linh hương khói cường thịnh. Nếu ở Đồng Diệp châu, chỉ cần đôi bên không xâm phạm, nàng chẳng sợ ai, trừ hạng đầu óc khác thường như Khương Thượng Chân. Nhưng ở Bảo Bình châu, nơi nào cũng có điều cổ quái. Nếu không mang huyết thống yêu tộc thuần túy[?], nàng thà đứng im chỗ bị ném xuống, không đi đâu nữa.
+Lưu Tiện Dương không dây dưa, chỉ nhắc nàng ở Long Châu đừng tùy tiện ngự gió. Quy củ ấy do vị sư phụ thợ rèn tính tình bảo thủ của hắn đặt ra. Xa Nguyệt thật lòng cảm ơn. Nàng cũng chẳng dám manh động. Long Châu nhỏ mà linh khí quá dồi dào, lại tụ tập nhiều thần linh hương khói cường thịnh. Nếu ở Đồng Diệp châu, chỉ cần đôi bên không xâm phạm, nàng chẳng sợ ai, trừ hạng đầu óc khác thường như Khương Thượng Chân. Nhưng ở Bảo Bình châu, nơi nào cũng có điều cổ quái. Nếu không mang huyết thống yêu tộc thuần túy, nàng thà đứng im chỗ bị ném xuống, không đi đâu nữa.
 
 Lưu Tiện Dương trở về cửa hàng, ngả mình trên ghế trúc dưới mái hiên, tiếp tục mơ màng thần du vạn dặm.
 
 Xa Nguyệt dạo qua huyện thành, rồi đi về ngọn núi tràn ánh trăng. Ngay trước sơn môn, nàng gặp một tiểu thủy quái khiến mình vừa nhìn đã thích. Tiểu cô nương áo đen ngồi trên ghế trúc nhỏ dưới cổng, cạnh đó dựng đòn gánh vàng và gậy trúc xanh. Cả người lẫn đồ đạc tựa như cùng làm môn thần.
 
-Tiểu cô nương ấy là Chu Mễ Lạp, thường được gọi là Hạt Gạo Nhỏ[?]. Mỗi sáng chiều nàng đều tự đi tuần núi hai vòng, còn tranh thủ ra sơn môn canh cửa. Dư Mễ đã đi Bắc Câu Lô châu, Bùi Tiền về rồi lại xuống núi. Hạt Gạo Nhỏ dường như chẳng còn ai để làm môn thần cùng. Nàng nhờ Cảnh Thanh đến các ngọn núi phụ thuộc Hôi Mông, Hoàng Hồ, chọn mỗi nơi một cây hoa cỏ đem về trồng trên núi Lạc Phách.
+Tiểu cô nương ấy là Chu Mễ Lạp, thường được gọi là Hạt Gạo Nhỏ. Mỗi sáng chiều nàng đều tự đi tuần núi hai vòng, còn tranh thủ ra sơn môn canh cửa. Dư Mễ đã đi Bắc Câu Lô châu, Bùi Tiền về rồi lại xuống núi. Hạt Gạo Nhỏ dường như chẳng còn ai để làm môn thần cùng. Nàng nhờ Cảnh Thanh đến các ngọn núi phụ thuộc Hôi Mông, Hoàng Hồ, chọn mỗi nơi một cây hoa cỏ đem về trồng trên núi Lạc Phách.
 
 Nàng thường nghĩ, tại sao mây trắng không tu hành vẫn bay được? Nước suối chạy mãi có mệt không? Gió thổi qua ngọn cây, lá có thức giấc không? Cá ăn hoa sen, núi sông bình yên, thế đạo thuận hòa, quốc thái dân an.
 
 Nhưng dạo này nàng có một nỗi buồn chẳng muốn kể cho Noãn Thụ tỷ tỷ. Một tiểu nhân hương khói khi đến điểm danh đã tức giận kể rằng có kẻ chê cung phụng hộ sơn của núi Lạc Phách chỉ là tiểu thủy quái Động Phủ cảnh. Hạt Gạo Nhỏ khi ấy chỉ gãi mặt, bảo cảnh giới mình vốn không cao. Gặp Noãn Thụ và Cảnh Thanh, nàng vẫn ríu rít như cũ. Chỉ lúc ở một mình, nàng thôi lầm bầm, thường ngồi vò đầu bứt tai.
 
-Trước kia nàng còn tìm đầu bếp già đòi so quyền, nói mình học tuyệt thế quyền pháp từ Bùi Tiền, đối phương cao lớn hơn thì phải nhường ba chiêu. Vừa giao thủ xong, nàng đã chạy đi làm việc. Giờ nàng hay ngắm những hũ sứ trắng đựng tiền, của nàng, của Bùi Tiền, của Noãn Thụ, mỗi người một hũ. Long diêu[?] Long Châu không còn chỉ làm đồ cống cho hoàng gia Đại Ly, đã có tiếng khắp dân gian. Trước kia nàng đếm ngày bằng đầu ngón tay, giờ lại đếm năm. Nàng tập viết chữ, cắt giấy đỏ làm câu đối xuân, viết những tờ “Xuân hạ thu đông, bốn mùa bình an” rồi dán lên từng hũ.
+Trước kia nàng còn tìm đầu bếp già đòi so quyền, nói mình học tuyệt thế quyền pháp từ Bùi Tiền, đối phương cao lớn hơn thì phải nhường ba chiêu. Vừa giao thủ xong, nàng đã chạy đi làm việc. Giờ nàng hay ngắm những hũ sứ trắng đựng tiền, của nàng, của Bùi Tiền, của Noãn Thụ, mỗi người một hũ. Lò gốm Long Châu không còn chỉ làm đồ cống cho hoàng gia Đại Ly, đã có tiếng khắp dân gian. Trước kia nàng đếm ngày bằng đầu ngón tay, giờ lại đếm năm. Nàng tập viết chữ, cắt giấy đỏ làm câu đối xuân, viết những tờ “Xuân hạ thu đông, bốn mùa bình an” rồi dán lên từng hũ.
 
 Đang ngồi một mình lo buồn, nàng trông thấy vị tỷ tỷ mặt tròn đến trước cửa núi. Xa Nguyệt đổi ý, đứng xa hỏi:
 
@@ -182,7 +184,7 @@ Nữ đại kiếm tiên Lục Chi của Kiếm Khí Trường Thành ném tờ 
 
 Thiệu Vân Nham quen gọi Lục Chi là “tiên sinh”. Trần Thuần An cũng xưng hô với nữ kiếm tiên như vậy.
 
-Bên cạnh Lục Chi, cựu chủ vườn Mai Hoa trên núi Đảo Huyền là Dục Nhan phu nhân[?] đội mũ che mặt, những năm này luôn đi theo như tỳ nữ. Nàng cười khẽ:
+Bên cạnh Lục Chi, cựu chủ vườn Mai Hoa trên núi Đảo Huyền là Dục Nhan phu nhân đội mũ che mặt, những năm này luôn đi theo như tỳ nữ. Nàng cười khẽ:
 
 - Trên đời có người thông minh thì có kẻ ngốc, chuyện thường thôi. Chỉ là kẻ ngốc nhiều quá, chẳng có bản lĩnh gì ngoài khiến người ta ghê tởm.
 
@@ -190,7 +192,7 @@ Nàng vốn chẳng có chút thiện cảm nào với Hạo Nhiên thiên hạ,
 
 - Ẩn Quan đại nhân từng bảo người dễ bị một chiếc lá che mắt nhất lại là người đọc nhiều sách. Ta nhớ vườn Mai Hoa của phu nhân cũng cất không ít sách?
 
-Phu nhân im bặt. Xuân Phiên trai, vườn Mai Hoa và nơi của Viên Nhựu Phủ[?] năm xưa đều giao cho vị Ẩn Quan trẻ tuổi, vì thế khi Kiếm Khí Trường Thành thất thủ đã bị vét sạch, hủy thành vỏ rỗng. Chỉ riêng Thủy Tinh cung núi Đảo Huyền không có giao tình với Kiếm Khí Trường Thành, bị tiểu đạo đồng Khương Vân Sinh đẩy xuống biển, cuối cùng rơi vào tay một đại yêu.
+Phu nhân im bặt. Xuân Phiên trai, vườn Mai Hoa và phủ Viên Nhu năm xưa đều giao cho vị Ẩn Quan trẻ tuổi, vì thế khi Kiếm Khí Trường Thành thất thủ đã bị vét sạch, hủy thành vỏ rỗng. Chỉ riêng Thủy Tinh cung núi Đảo Huyền không có giao tình với Kiếm Khí Trường Thành, bị tiểu đạo đồng Khương Vân Sinh đẩy xuống biển, cuối cùng rơi vào tay một đại yêu.
 
 Thiệu Vân Nham và phu nhân từ lâu đã bất hòa. Trước đây hắn không hiểu vì sao hành cung tránh nóng lại xếp mình ở bên Lục Chi. Giờ thì rõ, nếu để mặc phu nhân ngày nào cũng nói những lời cực đoan có vẻ hợp lý, lâu dần sẽ gây chuyện. Phu nhân chẳng định cố ý châm ngòi, nhưng nhiều lúc không nhịn được. Nghe Thiệu Vân Nham nhắc bóng gió, nàng cũng lo. Nàng thật sự sợ vị Ẩn Quan trẻ tuổi tay cứng lòng đen ấy.
 
@@ -200,25 +202,25 @@ Phu nhân vội đổi đề tài:
 
 - Chắc đã thôi nghĩ đến thiên hạ thứ năm, muốn tích thêm công đức để khai tông lập phái ở Hạo Nhiên. Chuyện tốt.
 
-Thiệu Vân Nham nói Trần Tam Thu và Điệp Chướng cũng đã du lịch đến đây. Chưa có chiến sự, hai người chưa kịp gặp Lục Chi, đã đi thăm tông môn Đại Ly Thủy[?] trước.
+Thiệu Vân Nham nói Trần Tam Thu và Điệp Chướng cũng đã du lịch đến đây. Chưa có chiến sự, hai người chưa kịp gặp Lục Chi, đã đi thăm tông môn Đại Nhương Thủy trước.
 
 - Trên chiến trường, hai ngươi cố chăm sóc Trần Tam Thu và Điệp Chướng, - Lục Chi dặn. - Có lẽ ta sẽ không để mắt tới họ được.
 
 Thiệu Vân Nham gật đầu, phu nhân cúi người nhận lời.
 
-Những kiếm tu Kiếm Khí Trường Thành rời quê đến Hạo Nhiên, ngoài Xi Thải[?], Bồ Hòa và một số kiếm tiên cùng đệ tử đích truyền du lịch, phần đông còn trẻ. Đám trẻ chưa lớn, các sư phụ truyền đạo lại vẫn liên tục xuất kiếm sau khi rời Trường Thành. Bắc Câu Lô châu có một kiếm tiên[?], Kim Giáp châu có Tống Sính, Lưu Hà châu có Bồ Hòa, Ngai Ngai châu có Tạ Tùng Hoa. Tên những kiếm tiên ấy xuất hiện trên chiến trường ở khắp nơi, không chỉ ở một châu.
+Những kiếm tu Kiếm Khí Trường Thành rời quê đến Hạo Nhiên, ngoài Ly Thải, Bồ Hòa và một số kiếm tiên cùng đệ tử đích truyền du lịch, phần đông còn trẻ. Đám trẻ chưa lớn, các sư phụ truyền đạo lại vẫn liên tục xuất kiếm sau khi rời Trường Thành. Bắc Câu Lô châu có Ly Thải, Kim Giáp châu có Tống Sính, Lưu Hà châu có Bồ Hòa, Ngai Ngai châu có Tạ Tùng Hoa. Tên những kiếm tiên ấy xuất hiện trên chiến trường ở khắp nơi, không chỉ ở một châu.
 
-Người có thể rời Kiếm Khí Trường Thành rốt cuộc lại trở về chiến trường, chỉ đổi từ Trường Thành sang các châu Hạo Nhiên, gần như chẳng ai chịu đứng ngoài nhìn đại thế sụp đổ. Tề Đình Tể từng chuyển chiến Phù Diêu châu, Kim Giáp châu rồi mới tới Nam Bà Sa. Mễ Dụ xuất kiếm ở Lão Long thành. Trần Tam Thu và Điệp Chướng cũng tìm tới tiền tuyến[?]. Có người còn cùng Thôi Sàm rời núi Lạc Phách đi về phòng tuyến Đông Nhạc[?]. Mỗi người một con đường, nhưng rốt cuộc đều chọn chiến trường.
+Người có thể rời Kiếm Khí Trường Thành rốt cuộc lại trở về chiến trường, chỉ đổi từ Trường Thành sang các châu Hạo Nhiên, gần như chẳng ai chịu đứng ngoài nhìn đại thế sụp đổ. Tề Đình Tể từng chuyển chiến Phù Diêu châu, Kim Giáp châu rồi mới tới Nam Bà Sa. Mễ Dụ xuất kiếm ở Lão Long thành. Ngoài ra trong hàng kiếm tu Địa tiên còn có Trần Tam Thu và Điệp Chướng cùng từ Trung Thổ Thần Châu tới Nam Bà Sa châu, và Thôi Ngôi rời núi Lạc Phách đi về chiến tuyến Đông Nhạc. Mỗi người một con đường, nhưng rốt cuộc đều chọn chiến trường.
 
 Ở Nam Bà Sa châu có Lục Chi trấn thủ. Chuyện các kiếm tu Kiếm Khí Trường Thành tiếp tục chiến đấu cho Hạo Nhiên thật đáng để người ta nghĩ kỹ.
 
-Nguyên Thanh Thục, kiếm tiên Nam Bà Sa châu, đã bỏ mình tại Kiếm Khí Trường Thành. Bởi vậy, từ Lục Chi và Thiệu Vân Nham đến Tạ Tùng Hoa, Trần Tam Thu và Điệp Chướng, nhiều người vừa đến đây đều đi thăm tông môn cũ của nàng là Đại Ly Thủy[?]. Khai sơn tổ sư tông môn ấy tên Long Trừng, người quận Phụng Tiết. Tương truyền ông từng tìm được hộp đá dưới nước Tứ Phương[?], có thần nhân canh giữ. Trong hộp có năm cổ ấn khắc thứ chữ đời sau không còn dùng. Long Trừng giữ một ấn, đem bốn ấn còn lại vượt châu tặng Văn miếu dù khi ấy mới ở Quan Hải cảnh. Sau đó chúng được một vị phó giáo chủ đưa đến Trấn Hải lâu Nam Bà Sa châu[?].
+Nguyên Thanh Thục, kiếm tiên Nam Bà Sa châu, đã bỏ mình tại Kiếm Khí Trường Thành. Bởi vậy, từ Lục Chi và Thiệu Vân Nham đến Tạ Tùng Hoa, Trần Tam Thu và Điệp Chướng, nhiều người vừa đến đây đều đi thăm tông môn cũ của nàng là Đại Nhương Thủy. Khai sơn tổ sư tông môn ấy tên Long Trừng, người quận Phụng Tiết. Tương truyền ông từng tìm được hộp đá dưới sông Nhương Thủy, có thần nhân canh giữ. Trong hộp có năm cổ ấn khắc thứ chữ đời sau không còn dùng. Long Trừng giữ một ấn, đem bốn ấn còn lại vượt châu tặng Văn miếu dù khi ấy mới ở Quan Hải cảnh. Sau đó chúng được một vị phó giáo chủ đưa đến Trấn Hải lâu Nam Bà Sa châu.
 
 Lục Chi chợt hỏi:
 
 - Nguyên Thanh Thục viết gì trên thẻ Vô Sự ở cửa hàng rượu?
 
-Thiệu Vân Nham lắc đầu, nói mình chưa để ý. Phu nhân liếc hắn rồi đáp rằng mình biết, trên thẻ viết: “Thiên hạ nơi này biết ta, Nguyên Thanh Thục, là kiếm tiên”[?].
+Thiệu Vân Nham lắc đầu, nói mình chưa để ý. Phu nhân liếc hắn rồi đáp rằng mình biết, trên thẻ viết: “Thiên hạ nơi này biết ta, Nguyên Thanh Thục, là kiếm tiên”.
 
 Lục Chi nhìn thẳng nàng:
 
@@ -246,7 +248,7 @@ Tôn đạo trưởng tức giận:
 
 - Con chó Lục Trầm đúng là miếng kẹo da trâu, gỡ mãi không ra!
 
-Nữ đạo quan[?] bên cạnh nghe mà đau đầu. Lão quan chủ dặn nàng:
+Nữ quan Xuân Huy bên cạnh nghe mà đau đầu. Lão quan chủ dặn nàng:
 
 - Đi nói ta không ở đây. Ta đang cùng sư phụ hắn nắm tay trò chuyện vui vẻ. Không tin thì để hắn tự xông vào, đấu thơ với Bạch Tiên, đấu từ với Tô Tử. Hắn thắng, ta sẽ dập đầu ba cái ngoài Bạch Ngọc Kinh, tiếng còn vang hơn trống trời. Bần đạo nói là làm, thiên hạ đều biết...
 
@@ -260,33 +262,33 @@ Nữ đạo quan[?] bên cạnh nghe mà đau đầu. Lão quan chủ dặn nàn
 
 - Chỉ Lục Trầm thì dễ. Nhưng hắn còn dẫn theo một tên oan gia thích vu người tốt, chuyện này khó rồi.
 
-Ở Thanh Minh thiên hạ, ngoài Bạch Ngọc Kinh, Đại Huyền Đô quan và Tuế Trừ cung[?], những tông môn hàng đầu đếm trên đầu ngón tay. Cung chủ Tuế Trừ là Ngô Sương Hàng vừa xuất quan sau nhiều năm bế quan sinh tử. Mấy trăm năm không hỏi thế sự, hắn đã rơi khỏi danh sách mười người mới nhất Thanh Minh[?]. Lần này hắn giấu hết khí tượng, chủ động đến Đại Huyền Đô quan.
+Ở Thanh Minh thiên hạ, ngoài Bạch Ngọc Kinh, Đại Huyền Đô quan và Tuế Trừ cung, những tông môn hàng đầu đếm trên đầu ngón tay. Cung chủ Tuế Trừ là Ngô Sương Hàng vừa xuất quan sau nhiều năm bế quan sinh tử. Mấy trăm năm không hỏi thế sự, hắn đã rơi khỏi danh sách mười người mới nhất Thanh Minh. Lần này hắn giấu hết khí tượng, chủ động đến Đại Huyền Đô quan.
 
 Tôn đạo trưởng thật sự đau đầu. Tính Ngô Sương Hàng quá quái, lúc tốt thì tốt vô cùng, lúc xấu thì cứng đầu vô cùng. Người khiến Tôn Hoài Trung thấy khó xử, ít nhất phải rất giỏi đánh nhau. Bằng không với “tính tốt” của lão quan chủ, ông đã dạy hắn làm người từ lâu.
 
 Ông hỏi nữ đạo quan:
 
-- Trạch Nhiên[?], sư phụ ngươi chép Hoàng Đình kinh một trăm lần đến đâu rồi?
+- Trạm Nhiên, sư phụ ngươi chép Hoàng Đình kinh một trăm lần đến đâu rồi?
 
 - Quan chủ, ta còn chưa kịp bẩm báo mà.
 
-- Đường đường Tiên Nhân cảnh, suốt ngày mày mò tiền đồng, cỏ cây và đoán mộng. Ngô cung chủ đến cửa mà không tính ra trước? Người ngoài còn bảo sư phụ ngươi đã “cảm mà thông, chuẩn cùng trời đất”[?], hiểu bộ kinh ấy đến mức chỉ hắn và Trâu Tử cộng Lục Trầm mới tính là hai người[?]. Bản lĩnh chẳng lớn, khẩu khí quá lớn! Hại ta mỗi lần gặp sư điệt của hắn cứ như gặp sư huynh, chỉ muốn chắp tay hành lễ!
+- Đường đường Tiên Nhân cảnh, suốt ngày mày mò tiền đồng, cỏ cây và đoán mộng. Ngô cung chủ đến cửa mà không tính ra trước? Người ngoài còn bảo sư phụ ngươi đã “cảm mà thông, chuẩn cùng trời đất”, hiểu bộ kinh ấy đến mức chỉ hắn và Trâu Tử cộng Lục Trầm mới tính là hai người. Bản lĩnh chẳng lớn, khẩu khí quá lớn! Hại ta mỗi lần gặp sư điệt của hắn cứ như gặp sư huynh, chỉ muốn chắp tay hành lễ!
 
 Nữ đạo quan đành lặng im. Người ông mắng là ân sư nàng, người đang mắng lại là quan chủ. Đạo quán nhà mình vốn có môn phong ấy. Nào phải sư phụ nàng tự khoe. Những lời tán dương quá mức ấy đều do lão quan chủ uống say rồi nói với bằng hữu. Sư phụ nàng xưa nay thận trọng, nghe xong còn toát mồ hôi.
 
 Sau đó, mỗi lần vị sư phụ ấy ra khỏi đạo quán, đường đi đều lắm chuyện. Có tin Lục Trầm nói muốn thỉnh giáo ông, còn cố ý nhờ người chờ ngoài địa giới đạo quan, để hễ ông đi xa là gặp chút phiền toái không lớn không nhỏ.
 
-Sư phụ nữ đạo quan đặc biệt giỏi chiêm mộng. Nơi tu đạo treo cuộn tranh ghi những giấc mộng xấu của thiên tử, chư hầu, đại phu và dân thường[?], tương truyền lấy từ lời một người đọc sách tên Giả Sinh ở Hạo Nhiên. Nàng đọc từ nhỏ, chẳng hiểu vì sao sư phụ coi trọng đến thế. Chỉ thấy câu thiên tử gặp ác mộng thì sửa đạo, đại phu gặp ác mộng thì sửa quan[?] khá hợp phong thổ Thanh Minh.
+Sư phụ nữ đạo quan đặc biệt giỏi chiêm mộng. Nơi tu đạo treo cuộn tranh ghi những giấc mộng xấu của thiên tử, chư hầu, đại phu và dân thường, tương truyền lấy từ lời một người đọc sách tên Giả Sinh ở Hạo Nhiên. Nàng đọc từ nhỏ, chẳng hiểu vì sao sư phụ coi trọng đến thế. Chỉ thấy câu thiên tử gặp ác mộng thì sửa đạo, đại phu gặp ác mộng thì sửa quan khá hợp phong thổ Thanh Minh.
 
 Đột nhiên một tiếng nói phá qua mấy tầng cấm chế, vang lên trong lòng mọi người:
 
 - Tôn quan chủ có ở đây hay không cũng chẳng sao. Ta đến tìm Liễu Thất và Tào Tổ.
 
-Tôn đạo trưởng cười nhạt. Quả nhiên chẳng coi người đứng thứ năm ra gì[?].
+Tôn đạo trưởng cười nhạt. Quả nhiên chẳng coi người đứng thứ năm ra gì.
 
 Liễu Thất khéo léo từ chối Tôn đạo trưởng và Tô Tử đi cùng. Hắn chỉ cáo từ bằng hữu Tào Tổ rồi ra gặp cung chủ Tuế Trừ. Ngô Sương Hàng trông như nam tử trung niên bình thường, nhưng trong mắt tu sĩ thượng ngũ cảnh, sau lưng hắn có một pháp tướng cao bằng người, mờ ảo chồng lên chân thân, hơi lệch đi. Pháp tướng không rõ mặt, mặc áo đỏ, quấn khăn tím, đứng giữa mây mù.
 
-Rõ ràng hắn đã đặt một chân vào cảnh giới mười bốn, song vẫn chưa thật sự bước qua. Theo lẽ thường hắn nên ở Tuế Trừ cung tiếp tục bế quan. Hắn đã đích thân đến, ắt có chuyện lớn. Đường tu đạo của hắn vốn đầy những chuyện truyền kỳ, đến mức một người trẻ tuổi họ Ngô trong danh sách dự khuyết cũng được thơm lây danh tiếng “Đại Tiểu Ngô”[?].
+Rõ ràng hắn đã đặt một chân vào cảnh giới mười bốn, song vẫn chưa thật sự bước qua. Theo lẽ thường hắn nên ở Tuế Trừ cung tiếp tục bế quan. Hắn đã đích thân đến, ắt có chuyện lớn. Đường tu đạo của hắn vốn đầy những chuyện truyền kỳ, đến mức một người trẻ tuổi họ Ngô trong danh sách dự khuyết cũng được thơm lây danh tiếng “Đại Tiểu Ngô”.
 
 Ngô Sương Hàng nói thẳng:
 
@@ -294,7 +296,7 @@ Ngô Sương Hàng nói thẳng:
 
 Hắn đã tìm ra nơi đạo lữ lẩn trốn, một phần nhờ tự suy diễn, một phần nhờ tin tức từ khách điếm Quán Tước trên núi Đảo Huyền. Đạo lữ ấy vừa do tâm ma hắn sinh ra, vừa là một Hóa Ngoại thiên ma bị hắn bắt từ ngoài trời rồi nhốt trong tâm hồ. Hắn dùng thần thông trái lẽ thường để giữ nàng “sống” trong lòng mình. Lúc hắn bế quan sinh tử, định phá cảnh, nàng chờ cơ hội đã lâu, cuối cùng thoát đi, nấp trong tay áo một đạo nhân Đại Huyền Đô quan, theo người ấy tới Hạo Nhiên thiên hạ.
 
-Có thể hình dung Ngô Sương Hàng nghĩ gì về đạo quan. Tôn quan chủ đứng trước hắn cứ bó tay bó chân, có lẽ cũng hơi chột dạ. Còn chuyện lão quan chủ mượn một nghiên mực[?] chưa trả, trong mắt cung chủ nắm đại động thiên và hai phúc địa thì đáng kể gì.
+Có thể hình dung Ngô Sương Hàng nghĩ gì về đạo quan. Tôn quan chủ đứng trước hắn cứ bó tay bó chân, có lẽ cũng hơi chột dạ. Còn chuyện lão quan chủ mượn một nghiên mực chưa trả, trong mắt cung chủ nắm đại động thiên và hai phúc địa thì đáng kể gì.
 
 Lục Trầm ở bên giơ cả hai tay:
 
@@ -308,13 +310,13 @@ Liễu Thất lắc đầu:
 
 Nếu giao nửa bộ sổ ấy, Tào Tổ sẽ thành tù nhân Tuế Trừ cung. Liễu Thất là Phi Thăng cảnh chân chính, còn bằng hữu Tào Tổ thì khác. Thọ mệnh Tào Tổ đã gần cạn, tu vi thực tế trước chuyến đi chỉ ở Ngọc Phác cảnh, thậm chí chưa tới Tiên Nhân cảnh. Liễu Thất lấy được sổ nhân duyên rồi trao nửa bộ hợp đại đạo cho hắn. Nhờ luyện hóa, Tào Tổ mới bước lên Tiên Nhân cảnh. Khi cùng vượt màn trời sang Thanh Minh, Liễu Thất giấu chân thân hắn trong tay áo, khiến người ngoài tưởng hắn đã Phi Thăng. Liễu Thất còn tạo từ bài phúc địa cho bằng hữu mượn văn vận tu hành, mong sau này thật sự bước vào Phi Thăng cảnh.
 
-Còn bản lĩnh giao chiến của Liễu Thất chẳng hề thấp trong hàng Phi Thăng cảnh mấy tòa thiên hạ. Hắn là người đầu tiên thật sự hiểu hết huyền diệu của “Lưu Nhân cảnh”[?], chỉ vì thiên hạ mê tài làm từ của hắn hơn. Nếu tự luyện hóa nửa bộ sổ nhân duyên, có khi hắn đã thành cảnh giới mười bốn. Hợp đạo đâu dễ. Tô Tử vì Bạch Tiên đi trước mà đại đạo bị chặn, dừng ở Phi Thăng cảnh, chỉ là ông vốn rộng lòng, xem nhẹ chuyện ấy.
+Còn bản lĩnh giao chiến của Liễu Thất chẳng hề thấp trong hàng Phi Thăng cảnh mấy tòa thiên hạ. Hắn là người đầu tiên thật sự hiểu hết huyền diệu của “Lưu Nhân cảnh”, chỉ vì thiên hạ mê tài làm từ của hắn hơn. Nếu tự luyện hóa nửa bộ sổ nhân duyên, có khi hắn đã thành cảnh giới mười bốn. Hợp đạo đâu dễ. Tô Tử vì Bạch Tiên đi trước mà đại đạo bị chặn, dừng ở Phi Thăng cảnh, chỉ là ông vốn rộng lòng, xem nhẹ chuyện ấy.
 
 Ngô Sương Hàng nhấn mạnh:
 
 - Ta nói “mượn”. Ta chẳng giống một người thích mượn mà không trả.
 
-Kẻ ấy hôm nay sơ ý, mai chối nợ, ngày kia còn trở mặt mắng người cho mình mượn vu oan[?]. Năm xưa Ngô Sương Hàng từng đối chất Tôn quan chủ. Lão đạo trưởng phẫn uất, nhảy dựng ở Tuế Trừ cung, bảo mình là nhất quan chi chủ, có đạo pháp có danh tiếng, sao có thể là hạng ấy. Ngô Sương Hàng đáp ngay rằng đúng là thế. Hai người bèn ra Thiên Ngoại thiên đánh một trận. Bên ngoài cứ đồn họ tranh đại đạo, kỳ thực nguyên do chẳng phức tạp đến vậy.
+Kẻ ấy hôm nay sơ ý, mai chối nợ, ngày kia còn trở mặt mắng người cho mình mượn vu oan. Năm xưa Ngô Sương Hàng từng đối chất Tôn quan chủ. Lão đạo trưởng phẫn uất, nhảy dựng ở Tuế Trừ cung, bảo mình là nhất quan chi chủ, có đạo pháp có danh tiếng, sao có thể là hạng ấy. Ngô Sương Hàng đáp ngay rằng đúng là thế. Hai người bèn ra Thiên Ngoại thiên đánh một trận. Bên ngoài cứ đồn họ tranh đại đạo, kỳ thực nguyên do chẳng phức tạp đến vậy.
 
 Liễu Thất vẫn lắc đầu:
 
@@ -334,7 +336,7 @@ Tào Tổ bỗng lên tiếng:
 
 - Ta ở lại là được.
 
-Lục Trầm ở một bên khe khẽ cảm thán một câu về quân tử thế tục[?].
+Lục Trầm ở một bên khe khẽ cảm thán: “Thế tục chi quân tử, khởi bất bi tai.”
 
 Tôn đạo trưởng rốt cuộc bước ra cửa, bên cạnh là Đổng Họa Phù lẽ ra đang luyện kiếm tại thành Thần Tiêu của Bạch Ngọc Kinh. Lão quan chủ chịu hết nổi Ngô Sương Hàng đứng trước cửa nhà mình thị uy. Muốn đánh thì đánh một trận. Lục Trầm cũng ở đây, vốn có bổn phận trấn giữ Thiên Ngoại thiên, có hắn đỡ sức thì khỏi phải phá màn trời thêm.
 
@@ -344,7 +346,7 @@ Nào ngờ Lục Trầm đột ngột ném một cuộn tranh qua tường đạ
 
 - Không học, - Đổng Họa Phù đáp.
 
-Lục Trầm đã biến mất. Tôn đạo trưởng khoát tay bảo nữ đạo quan đừng lo, cuộn tranh không có trò bịp gì. Ông gỡ dây, mở ra, rồi cười mắng. Đó là một bức “Pháp đồ vỏ ốc”[?] chẳng biết Lục Trầm kiếm đâu về. Đổng Họa Phù rướn cổ đọc mấy hàng chữ dài nói về kẻ ở trong vỏ ốc mà dựng đạo tràng, bày tiệc thịnh soạn, chủ khách ngồi lộn xộn, người xem lại lấy làm đắc ý[?].
+Lục Trầm đã biến mất. Tôn đạo trưởng khoát tay bảo nữ đạo quan đừng lo, cuộn tranh không có trò bịp gì. Ông gỡ dây, mở ra, rồi cười mắng. Đó là một bức 《Loa Xác Tác Pháp Đồ》 chẳng biết Lục Trầm kiếm đâu về. Đổng Họa Phù rướn cổ đọc mấy hàng chữ dài nói về kẻ ở trong vỏ ốc mà dựng đạo tràng, bày tiệc thịnh soạn, chủ khách ngồi lộn xộn, người xem lại lấy làm đắc ý.
 
 Trong cửa có một đứa bé đội mũ đầu hổ, chỉ nhìn Ngô Sương Hàng. Cung chủ nhìn hắn, bỗng cười lớn:
 
@@ -374,17 +376,17 @@ Tôn đạo trưởng ghé tai Bạch Dã:
 
 - Khi trước Tào Nguyên Sủng ngưỡng mộ ngươi, giờ Ngô cung chủ ngưỡng mộ Tô Tử. Sao ta thấy ngươi thua nửa phần? Cảnh giới Ngô cung chủ cao hơn mà.
 
-Bạch Dã quay đầu trở về chỗ tu đạo. Ngô Sương Hàng cùng Tô Tử và hai người nữa[?] thong thả đi về màn trời. Tô Tử thu lại “Điểm Tô” và “Thư Đồng Trác Ngọc”[?]. Liễu Thất thì giấu Tào Tổ vào tay áo, rõ ràng vẫn chưa tin Ngô cung chủ.
+Bạch Dã quay đầu trở về chỗ tu đạo. Ngô Sương Hàng cùng ba người Tô Tử, Liễu Thất, Tào Tổ thong thả đi về màn trời. Tô Tử thu lại thị nữ Điểm Tô và thư đồng Trác Ngọc. Liễu Thất thì giấu Tào Tổ vào tay áo, rõ ràng vẫn chưa tin Ngô cung chủ.
 
 Bên hồ ngoài thảo đường, Bạch Dã cùng lão quan chủ chậm rãi đi dạo. Hắn nói:
 
 - Quan chủ đâu cần phiền phức như vậy.
 
-Hồ nước quanh rừng đào và ngọn núi nhỏ xa xa tựa một khu vườn có núi giả, kỳ thực là sơn hà thu nhỏ do thần thông Tôn đạo trưởng tạo nên. Nước rất sâu, núi rất cao. Một con hươu trắng do thanh kiếm quý hóa thành đứng canh nơi vách núi, trên mình khoác pháp bào xanh. Hồ gọi đầm Hoa Đào, kiếm khắc “Bạch Lộc”, áo mang tên “Thanh Nhai”. Mọi thứ như chỉ vì câu thơ nói thả hươu trắng ở vách xanh, khi muốn sẽ cưỡi đi thăm danh sơn[?].
+Hồ nước quanh rừng đào và ngọn núi nhỏ xa xa tựa một khu vườn có núi giả, kỳ thực là sơn hà thu nhỏ do thần thông Tôn đạo trưởng tạo nên. Nước rất sâu, núi rất cao. Một con hươu trắng do thanh kiếm quý hóa thành đứng canh nơi vách núi, trên mình khoác pháp bào xanh. Hồ gọi đầm Hoa Đào, kiếm khắc “Bạch Lộc”, áo mang tên “Thanh Nhai”. Mọi thứ như chỉ vì câu thơ nói thả hươu trắng ở vách xanh, khi muốn sẽ cưỡi đi thăm danh sơn.
 
 Lão quan chủ đáp:
 
-- Trời đất rộng, năm tháng tu đạo dài. Người khiến bần đạo kính trọng chẳng còn mấy. Người được yêu mến như Ngô Sương Hàng ngưỡng mộ Tô Tử, hay như Tào Nguyên Sủng ngưỡng mộ ngươi[?], còn được bao nhiêu? Bạch Dã, ngươi chẳng cần nghĩ nhiều. Thích thì nhận, không thích cứ để đó. Bần đạo chỉ có chút tư tâm, muốn nhân gian này đẹp hơn thôi.
+- Trời đất rộng, năm tháng tu đạo dài. Người khiến bần đạo kính trọng chẳng còn mấy. Người được yêu mến như Ngô Sương Hàng ngưỡng mộ Tô Tử, hay như Tào Nguyên Sủng ngưỡng mộ ngươi, còn được bao nhiêu? Bạch Dã, ngươi chẳng cần nghĩ nhiều. Thích thì nhận, không thích cứ để đó. Bần đạo chỉ có chút tư tâm, muốn nhân gian này đẹp hơn thôi.
 
 Cùng ngày ấy, Nguyễn Tú dẫn Đổng Cốc, Từ Tiểu Kiều và Tạ Linh rời tổ sơn Long Tuyền kiếm tông, đến cửa hàng thợ rèn bên sông Long Tu. Gặp Lưu Tiện Dương xong, Đổng Cốc và Từ Tiểu Kiều sẽ đến bến Ngưu Giác, đi thuyền Trường Xuân cung về vùng núi cũ gần kinh thành Đại Ly. Tạ Linh thì đi tìm lão tổ nhà mình, thiên quân Đạo gia Tạ Thực ở Bắc Câu Lô châu.
 
@@ -410,11 +412,11 @@ Tạ Linh chỉ mỉm cười ngồi xuống, hai tay đặt lên gối, dáng v
 
 Lưu Tiện Dương cúi đầu lật báo lần nữa, vẫn không thấy tên mình, bèn mắng thầm. Hắn vừa đúng bốn mươi mốt tuổi. Lớn hơn Trần Bình An hai tuổi, lúc trẻ hắn thích khai tuổi mụ cho ra vẻ trưởng thành. Giờ lại chỉ muốn tính tuổi tròn. Hắn đâu phải hơi để ý hư danh. Hắn rất để ý!
 
-“Ta vất vả dựa bản lĩnh thật mới có cảnh giới hôm nay. Đám biên báo mù mắt kia, vì sao so đo một hai tuổi? Bảng mười người và mười người dự khuyết trước kia còn từng có đến mười một cái tên[?], thêm Lưu đại gia vài nét bút thì mất tiền của các ngươi sao?”
+“Ta vất vả dựa bản lĩnh thật mới có cảnh giới hôm nay. Đám biên báo mù mắt kia, vì sao so đo một hai tuổi? Bảng mười người và mười người dự khuyết trước kia còn từng có đến mười một cái tên, thêm Lưu đại gia vài nét bút thì mất tiền của các ngươi sao?”
 
 Nhưng hắn cũng biết, dù đủ tuổi, Nguyễn sư phụ khó lòng dùng thân phận thủ tịch cung phụng Đại Ly để nâng tên hắn lên bảng. Hắn chẳng trách sư phụ. Chuyện khác khoan nói, nhân phẩm Nguyễn Cung thật sự không chê được. Kiếm thuật Lưu Tiện Dương luyện quá kỳ quái. Nguyễn Cung từng bảo trước khi vào thượng ngũ cảnh thì đừng vội nổi danh, sớm muộn gì cũng sẽ có, phúc muộn càng tốt.
 
-Nguyễn Cung xuất thân miếu Phong Tuyết, là thánh nhân Binh gia và thủ tịch cung phụng hoàng gia, nhưng tu vi vẫn chỉ Ngọc Phác cảnh. Sau khi thiết kỵ Đại Ly nam hạ, Bảo Bình châu có thêm biết bao cao nhân và thế lực, vậy mà từ hai đời hoàng đế, quốc sư Thôi Sàm đến thượng trụ quốc, tuần thú sứ, không ai dị nghị danh hiệu thủ tịch của ông. Sơn quân Ngụy Bách, các sơn trưởng thư viện Lâm Lộc, nhất là người núi Lạc Phách từ đầu bếp già đến Bùi Tiền, đều rất mực kính trọng ông. Trần Linh Quân gặp ông cứ như chuột gặp mèo[?].
+Nguyễn Cung xuất thân miếu Phong Tuyết, là thánh nhân Binh gia và thủ tịch cung phụng hoàng gia, nhưng tu vi vẫn chỉ Ngọc Phác cảnh. Sau khi thiết kỵ Đại Ly nam hạ, Bảo Bình châu có thêm biết bao cao nhân và thế lực, vậy mà từ hai đời hoàng đế, quốc sư Thôi Sàm đến thượng trụ quốc, tuần thú sứ, không ai dị nghị danh hiệu thủ tịch của ông. Sơn quân Ngụy Bách, các sơn trưởng thư viện Lâm Lộc, nhất là người núi Lạc Phách từ đầu bếp già đến Bùi Tiền, đều rất mực kính trọng ông. Trần Linh Quân gặp ông cứ như chuột gặp mèo.
 
 Lưu Tiện Dương gấp tờ báo, nghiêm trang nói với Tạ Linh:
 
@@ -424,11 +426,11 @@ Tạ Linh gật đầu, rất tán thành. Đổng Cốc và Từ Tiểu Kiều 
 
 - Nghĩ trái với Lưu sư đệ.
 
-Hắn thở dài, ngả ra ghế. Trong trấn nhỏ, họ Hứa thành Thanh Phong đã mua được một lò rồng của họ Mã ngõ Hạnh Hoa. Lô Chính Thuần kết đạo lữ với tiên tử Quỳnh Chi phong, còn từng áo gấm về quê. Ngay cả Tống Chuyển Sài[?] cũng thành phiên vương Đại Ly. Biết tìm ai phân xử đây?
+Hắn thở dài, ngả ra ghế. Trong trấn nhỏ, họ Hứa thành Thanh Phong đã mua được một lò rồng của họ Mã ngõ Hạnh Hoa. Lô Chính Thuần kết đạo lữ với tiên tử Quỳnh Chi phong, còn từng áo gấm về quê. Ngay cả Tống Bàn Sài cũng thành phiên vương Đại Ly. Biết tìm ai phân xử đây?
 
 Nguyễn Tú rời dốc đá, bước qua cầu vòm tới bờ sông. Tạ Linh lập tức đứng dậy trò chuyện với nàng vài câu rồi ngự gió đi. Trên đường tới đây, Tú Tú tỷ vừa truyền riêng cho hắn một môn kiếm thuật chẳng rõ nguồn gốc, khiến hắn mừng rỡ. Hắn tưởng nàng vốn lạnh nhạt với vạn vật, chỉ đối với mình hơi khác.
 
-Kỳ thực Nguyễn Tú đã dạy Đổng Cốc pháp môn luyện thể yêu tộc viễn cổ, dạy Từ Tiểu Kiều thuật sắc thần[?] và tâm quyết luyện kiếm. Lúc đang ngự gió, nàng chợt nghĩ đừng quá thiên vị, bèn tiện tay chọn một môn kiếm thuật tuy phẩm bậc không cao nhưng hợp Tạ Linh. Đổng Cốc và Từ Tiểu Kiều cũng cáo từ.
+Kỳ thực Nguyễn Tú đã dạy Đổng Cốc pháp môn luyện thể yêu tộc viễn cổ, dạy Từ Tiểu Kiều thuật sắc thần và tâm quyết luyện kiếm. Lúc đang ngự gió, nàng chợt nghĩ đừng quá thiên vị, bèn tiện tay chọn một môn kiếm thuật tuy phẩm bậc không cao nhưng hợp Tạ Linh. Đổng Cốc và Từ Tiểu Kiều cũng cáo từ.
 
 Nguyễn Tú lấy một chiếc ghế trong nhà ra ngồi, khẽ nói:
 
@@ -454,19 +456,19 @@ Nữ tử áo xanh vẫn buộc một bím tóc đuôi ngựa, nhiều năm ch�
 
 Lưu Tiện Dương chợt hỏi:
 
-- Năm ấy Tống Bàn Sài[?] bị tưởng là con riêng của Đốc tạo quan. Cái tên Tống Tập Tân hình như do Tống Dục Chương đặt giúp?
+- Năm ấy Tống Bàn Sài bị tưởng là con riêng của Đốc tạo quan. Cái tên Tống Tập Tân hình như do Tống Dục Chương đặt giúp?
 
 - Không rõ.
 
 Nguyễn Tú chưa bao giờ hứng thú chuyện ấy.
 
-Lưu Tiện Dương dùng mũi chân viết chữ “Đế” xuống đất:
+Lưu Tiện Dương dùng mũi chân viết chữ “Đế” xuống đất, rồi viết thêm chữ “Tân”:
 
 - Khi học ở Nam Bà Sa châu, ta hay đem rượu đến hỏi Hứa phu tử, một người cũng từ nơi khác đến. Ông ấy giỏi giải chữ, có gì biết đều nói. Ta học lỏm được chút ít. Hồi đó chẳng hiểu gì mà dám hỏi đủ thứ. Ta còn nhờ ông giải chữ đoán mệnh cho ta, Trần Bình An và Tống Tập Tân. Ai ngờ ông tìm tận nguồn gốc, nói một thôi một hồi. Ta nghe chỉ hiểu nửa vời, cũng không để tâm.
 
-Theo vị phu tử ấy, chỉ nhìn chữ tượng hình để giải chữ “Đế” thì người đời sau khó hiểu. Ông dùng rượu viết một chữ chỉ cây chổi[?], giải từ bó củi rồi dẫn đến việc tế tự và gương Dương Toại lấy lửa. Học vấn ông uyên bác, còn giảng về đống củi dùng trong tế lễ. Nếu có gương cổ Dương Toại mượn ánh mặt trời lấy lửa, thời viễn cổ người ta dùng trong nghi thức tế trời, một trong những lễ lớn nhất.
+Theo vị phu tử ấy, chỉ nhìn chữ tượng hình để giải chữ “Đế” thì người đời sau khó hiểu. Ông dùng rượu viết chữ “Trửu”, giải từ bó củi rồi dẫn đến việc tế tự và gương Dương Toại lấy lửa. Học vấn ông uyên bác, còn giảng về đống củi dùng trong tế lễ. Nếu có gương cổ Dương Toại mượn ánh mặt trời lấy lửa, thời viễn cổ người ta dùng trong nghi thức tế trời, một trong những lễ lớn nhất.
 
-Lễ cử hành giữa trưa mùng năm tháng năm, lúc dương khí cực thịnh, ở ngoại ô báo đáp trời, lấy mặt trời làm chủ, mặt trăng làm phối[?]. Hứa phu tử kể hai bằng hữu họ Vương, họ Trịnh cũng từng chú giải chuyện ấy. Mấy người tranh luận dữ dội mấy năm trước, sau sách đều bị cấm, ít còn lưu truyền. Ông bảo rốt cuộc đó chỉ là học vấn trên giấy của kẻ đọc sách nhàn rỗi.
+Lễ cử hành giữa trưa mùng năm tháng năm, lúc dương khí cực thịnh, ở ngoại ô báo đáp trời, lấy mặt trời làm chủ, mặt trăng làm phối. Hứa phu tử kể hai bằng hữu họ Vương, họ Trịnh cũng từng chú giải chuyện ấy. Mấy người tranh luận dữ dội mấy năm trước, sau sách đều bị cấm, ít còn lưu truyền. Ông bảo rốt cuộc đó chỉ là học vấn trên giấy của kẻ đọc sách nhàn rỗi.
 
 Lưu Tiện Dương thầm thở dài. Mùng năm tháng năm. Lưu Tiện Dương, Tống Tập Tân.
 
@@ -490,7 +492,7 @@ Nàng im lặng rất lâu, bỗng ngước lên màn trời, vẻ mặt lạnh 
 
 Khác với Lý Liễu sinh ra đã biết, về sau nàng còn sẽ khác hơn nữa. Nguyễn Tú khẽ lắc cổ tay, nơi ấy có một con rồng lửa đang ngủ say.
 
-Mùng năm tháng năm, chọn lòng sông luyện gương Dương Toại, lấy lửa trời, đại luyện ngũ hành, chiếu khắp thiên hạ[?].
+Mùng năm tháng năm, chọn lòng sông luyện gương Dương Toại, lấy lửa trời, đại luyện ngũ hành, chiếu khắp thiên hạ.
 
 Phu canh gõ mõ tuần đêm để nhắc nhân gian, trời hanh vật khô, cẩn thận củi lửa.
 

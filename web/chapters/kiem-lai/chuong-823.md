@@ -42,7 +42,7 @@ Sau đó, trên một ngọn núi hiểm trở, rừng sâu hoang vắng, cách 
 
 Khi ấy Trần Bình An không nghĩ nhiều. Về sau làm tiên sinh phòng thu chi ở Thư Giản hồ, trong một lần đi xa, hắn gặp một tăng nhân áo trắng ngồi ngay ngắn trong hang đá ở Mai Dứu quốc, lại nhìn thấy một con tâm viên trèo lên vách đá. Không ngờ con tinh quái nhỏ trong núi năm xưa lại liên quan đến một mối duyên pháp.
 
-Trần Bình An từng thỉnh giáo Phật pháp với vị tăng nhân ở Bảo Bình Châu. Ngoài chỉ điểm chỗ sai, tăng nhân còn nhắc đến “Đồng Diệp Châu biệt Ngưu Đầu nhất mạch”[?]. Sau đó Trần Bình An cố ý tìm hiểu Ngưu Đầu thiền, tuy kiến thức chỉ nửa vời, nhưng lời tăng nhân nói về văn tự chướng khiến hắn được lợi không ít.
+Trần Bình An từng thỉnh giáo Phật pháp với vị tăng nhân ở Bảo Bình Châu. Ngoài chỉ điểm chỗ sai, tăng nhân còn nhắc đến “Đồng Diệp Châu biệt xuất Ngưu Đầu nhất mạch”. Sau đó Trần Bình An cố ý tìm hiểu Ngưu Đầu thiền, tuy kiến thức chỉ nửa vời, nhưng lời tăng nhân nói về văn tự chướng khiến hắn được lợi không ít.
 
 Một đạo nhân trẻ tuổi đi ra khỏi sương phòng tu hành thanh tịnh. Hắn đội viễn du quan, tay cầm phất trần, chân đi giày mây, chỉ liếc Diêu Tiên Chi một cái rồi nhìn thẳng nam tử mặc trường sam xanh. Một lát sau, dường như nhận ra thân phận đối phương, hắn thoải mái cười, hất phất trần, chắp tay:
 
@@ -76,7 +76,7 @@ Ngoại trừ tiên đế, huynh trưởng hắn, lâm trận bỏ chạy sang t
 
 Cũng dựa vào cơ nghiệp tổ tiên ấy, phiên vương Lưu Tông có công giám quốc mới có thể bệnh liệt giường, Lưu Mậu mới có thể ăn nhờ ở đậu, giữ một đạo quán nhỏ sống tương đối yên ổn.
 
-Mỗi dịp lễ tết, thanh từ lục chương, tam quan thư và phù lục đều được đưa vào hoàng cung thành Thận Cảnh đúng hạn, đủ số. Nghe nói mấy lão thần nhớ triều cũ mỗi khi thấy những thứ ấy đều không nhịn được rơi lệ. Còn có lão nhân tuổi già không kiêng dè, lúc uống say nói với bạn cũ rằng dù chỉ để nhìn phù lục thêm một năm cũng phải sống thêm một năm.
+Mỗi dịp lễ tết, thanh từ lục chương, tam quan thủ thư và phù lục đều được đưa vào hoàng cung thành Thận Cảnh đúng hạn, đủ số. Nghe nói mấy lão thần nhớ triều cũ mỗi khi thấy những thứ ấy đều không nhịn được rơi lệ. Còn có lão nhân tuổi già không kiêng dè, lúc uống say nói với bạn cũ rằng dù chỉ để nhìn phù lục thêm một năm cũng phải sống thêm một năm.
 
 Đây chính là đạo lý danh chính ngôn thuận, sự thành mà thánh hiền Nho gia vẫn hết lòng khuyên nhủ.
 
@@ -108,7 +108,7 @@ Lưu Mậu cười gật đầu:
 
 Tiểu đạo đồng thấy hai vị khách thì vội chắp tay chào. Hôm nay đạo quán thật kỳ lạ, đã đến hai nhóm khách. Trước là hai người già, bây giờ lại là hai người trẻ tuổi.
 
-Trần Bình An cười gật đầu đáp, không hiểu sao nhớ đến thiếu niên ở sát phòng thu chi trên đảo Thanh Hạp.
+Trần Bình An cười gật đầu đáp, không hiểu sao nhớ đến thiếu niên Tằng Dịch ở sát phòng thu chi trên đảo Thanh Hạp.
 
 Tiểu đạo đồng do dự, nhỏ giọng hỏi:
 
@@ -144,15 +144,15 @@ Khó trách vừa rồi Lưu Mậu nói tiên sinh hùng hổ dọa người. H�
 
 Trần Bình An đi vòng ra sau án, gật đầu:
 
-- Chữ tốt. Nhìn chữ như nghe tiếng oanh trắng ca hót[?]. Chờ tam hoàng tử bước vào thượng ngũ cảnh, nói không chừng văn vận thật sự dẫn đến dị tượng, có một đàn oanh trắng từ trên giấy sinh ra, vỗ cánh bay cao, từ đó tự do tự tại.
+- Chữ tốt. Nhìn chữ như nghe tiếng oanh non hót líu lo. Chờ tam hoàng tử bước vào thượng ngũ cảnh, nói không chừng văn vận thật sự dẫn đến dị tượng, có một đàn oanh trắng từ trên giấy sinh ra, vỗ cánh bay cao, từ đó tự do tự tại.
 
 Lưu Mậu lắc đầu, chỉ coi là lời nói đùa. Thượng ngũ cảnh, đời này hắn đừng hòng mơ tới. Vất vả tu hành hai mươi năm, hắn vẫn chỉ là tu sĩ Quan Hải cảnh.
 
-Hai cây bút lông gà chuyên dùng chép kinh, gần đầu bút khắc hai chữ nhỏ “Thanh U” và “Minh Tịnh”, là bút nổi tiếng của Đại Tuyền[?]. Trên giá còn đặt một cây bút lông dài khắc “Bách nhị sự tập, kỹ giáp thiên hạ”[?], vừa nhìn đã biết là bút do danh gia chế tác. Ngoài mấy bộ sách quý, có lẽ đây là vật đáng tiền nhất trong phòng.
+Hai cây bút kê cự chuyên dùng chép kinh, gần đầu bút khắc hai chữ nhỏ “Thanh U” và “Minh Tịnh”. Bút kê cự của vương triều Đại Tuyền vốn nổi tiếng lâu đời. Trên giá còn đặt một cây bút lông dài khắc “Bách nhị sự tập, kỹ giáp thiên hạ”, vừa nhìn đã biết là bút do danh gia chế tác. Ngoài mấy bộ sách quý, có lẽ đây là vật đáng tiền nhất trong phòng.
 
-Trần Bình An liếc bộ Hoàng Đình kinh, không nhịn được lật mấy trang. Giấy ngọc, truyền thừa rõ ràng, dấu tàng thư và hoa áp hơn mười cái đều còn nguyên. Đây là bản tụ trân của Vũ Lâm điện Nam Tề[?]. Bộ kinh này địa vị cao trong Đạo gia, thuộc Động Huyền bộ, được khen là “ba ngàn chân ngôn, nhắm thẳng Kim Đan”, văn nhân nhã sĩ dưới núi cũng rất tôn sùng.
+Trần Bình An liếc bộ Hoàng Đình kinh, không nhịn được lật mấy trang. Giấy ngọc, truyền thừa rõ ràng, dấu tàng thư và hoa áp hơn mười cái đều còn nguyên. Đây là bản tụ trân của Vũ Lâm điện Nam Tề. Bộ kinh này địa vị cao trong Đạo gia, thuộc Động Huyền bộ, được khen là “ba ngàn chân ngôn, nhắm thẳng Kim Đan”, văn nhân nhã sĩ dưới núi cũng rất tôn sùng.
 
-Ngoài linh khí luyện khí sĩ có thể lấy dùng, còn có “thuần vật”[?] quý giá ở dưới núi. Trong đó người ta rất coi trọng bản khắc, bản quý và bản duy nhất của sách, thậm chí được tu sĩ ưa chuộng hơn đồ sứ tranh chữ. Nhiều bản hiếm trên đời được tính tiền theo từng trang. Không xuất thân từ nhà đọc sách, khó mà tưởng tượng hai tờ giấy cùng văn tự, một tờ không đáng một đồng, tờ kia lại bán được mấy chục lượng bạc.
+Ngoài linh khí luyện khí sĩ có thể lấy dùng, còn có “tục vật” quý giá ở dưới núi. Trong đó người ta rất coi trọng bản khắc, bản quý và bản duy nhất của sách, thậm chí được tu sĩ ưa chuộng hơn đồ sứ tranh chữ. Nhiều bản hiếm trên đời được tính tiền theo từng trang. Không xuất thân từ nhà đọc sách, khó mà tưởng tượng hai tờ giấy cùng văn tự, một tờ không đáng một đồng, tờ kia lại bán được mấy chục lượng bạc.
 
 Trần Bình An nói:
 
@@ -174,7 +174,7 @@ Thấy người trẻ tuổi áo xanh giống văn sĩ chỉ cười không nói
 
 - Trần kiếm tiên hôm nay không phải khách quý của Thần Cáo phong, Kim Đỉnh quán hoặc Thanh Hổ cung sao? Cho dù đến thành Thận Cảnh, thế nào cũng không nên tới Hoàng Hoa quán. Giữa chúng ta không có gì để ôn chuyện. Chẳng lẽ đây là ý của hoàng đế bệ hạ?
 
-- Nếu là ý bệ hạ, vậy thật sự lo xa rồi. Bần đạo tự biết mình như con bọ ngựa, không lay nổi cây lớn[?], bởi vô tâm cũng vô lực. Đại cục đã định, một nước thái bình, thiên hạ trở lại yên ổn, bần đạo là tu sĩ càng hiểu thiên mệnh không thể trái.
+- Nếu là ý bệ hạ, vậy thật sự lo xa rồi. Bần đạo tự biết mình là con tỳ phù, không lay nổi cây lớn, bởi vô tâm cũng vô lực. Đại cục đã định, một nước thái bình, thiên hạ trở lại yên ổn, bần đạo là tu sĩ càng hiểu thiên mệnh không thể trái.
 
 - Trần kiếm tiên dù không tin đạo nhân Long Châu, ít nhất cũng nên tin ánh mắt của mình. Lưu Mậu chưa bao giờ là người thật sự thông minh, nhưng không đến mức ngu xuẩn như châu chấu đá xe, đối địch với đại thế. Đúng không?
 
@@ -216,7 +216,7 @@ Lưu Mậu rất bất đắc dĩ.
 
 Trần Bình An phất tay áo, đặt ngón tay lên án thư:
 
-- Sau khi tuyết tan, lòng người nóng như lửa. Dù cứu hỏa không khó, trước khi dập tắt, tổn thất vẫn là tổn thất. Nước dùng để dập lửa cũng hao tổn vô hình, phải dùng rất nhiều công đức hương khói tình đổi lấy[?]. Ta cần cù làm Bao Phục trai, kiếm đều là tiền vất vả, tiền lương tâm!
+- Sau khi tuyết tan, lòng người nóng như lửa. Dù cứu hỏa không khó, trước khi dập tắt, tổn thất vẫn là tổn thất. Nước dùng để dập lửa cũng hao tổn vô hình, phải dùng một khoản lớn công đức hương khói tình đổi lấy. Ta cần cù làm Bao Phục trai, kiếm đều là tiền vất vả, tiền lương tâm!
 
 Lưu Mậu bất đắc dĩ:
 
@@ -230,7 +230,7 @@ Trần Bình An xoay người, cầm bút chấm mực, tiếp tục chép kinh 
 
 Vừa viết, hắn vừa ngẩng đầu cười nhìn Lưu Mậu. Dù phân tâm, nét bút vẫn như mây trôi nước chảy:
 
-- Nhưng thật ra muốn viết cũng được, ta có thể làm thay. Bắt chước chữ, đừng nói giống mười phần về hình, ngay cả thần thái giống tám chín phần cũng không khó. Vẽ bùa hay viết bảo lục, mười năm, hai mươi năm, trước khi rời Hoàng Hoa quán tối nay ta đều có thể giúp. Ta học chép sách viết chữ sớm hơn luyện kiếm nhiều.
+- Nhưng thật ra muốn viết cũng được, ta có thể làm thay. Bắt chước chữ, đừng nói giống mười phần về hình, ngay cả thần thái giống tám chín phần cũng không khó. Vẽ bùa hay viết bảo cáo, mười năm, hai mươi năm, trước khi rời Hoàng Hoa quán tối nay ta đều có thể giúp. Ta học chép sách viết chữ sớm hơn luyện kiếm nhiều.
 
 Lưu Mậu cười khổ:
 
@@ -288,7 +288,7 @@ Trần Bình An phất tay áo, một ống bút rỗng trên bàn bay về phí
 
 Trần Bình An đi về phía giá sách:
 
-- Ta nhớ quân chủ một nước mỗi tháng giêng đều dùng một cây bút vàng nạm ngọc khai bút đón năm mới[?]. Ống bút rỗng này có phải thiếu thứ gì không?
+- Ta nhớ quân chủ một nước mỗi tháng giêng đều khai phong một cây ngự bút vàng nạm ngọc để tiễn cũ đón mới. Ống bút rỗng này có phải thiếu thứ gì không?
 
 Lưu Mậu lạnh nhạt:
 
@@ -318,17 +318,17 @@ Hắn thu quyển Thiên Tượng Liệt Tinh Đồ vào tay áo. Sách liên qu
 
 Trong phòng không gió, sách trên giá vẫn lật rất nhanh. Trần Bình An dừng trước giá, dùng hai ngón tay ấn lên một quyển cổ thư, khiến nó ngừng lại. Đây là bản quý ít lưu truyền dưới núi, cho dù ở tiên gia trên núi cũng phần nhiều bị phủ bụi.
 
-Bởi học vấn trong sách quá cao thâm khó hiểu, lại không phải pháp môn luyện khí có thể dựa vào, sách trở thành vật trang trí của các nhà tàng thư đời sau. Thật giả của bộ điển tịch Đạo gia này từng khiến hai vị phó giáo chủ Văn Miếu gửi thư tranh cãi liên tục. Nhưng người đời sau phần nhiều coi đó là sách giả mượn danh.
+Bởi bộ 《Hạt Quan Tử》 này lời lẽ cao diệu nhưng “lớn mà không thiết thực”, học vấn trong sách quá cao thâm khó hiểu, lại không phải pháp môn luyện khí có thể dựa vào, nên trở thành vật trang trí của các nhà tàng thư đời sau. Thật giả của bộ điển tịch Đạo gia này từng khiến hai vị phó giáo chủ Văn Miếu gửi thư tranh cãi liên tục. Nhưng người đời sau phần nhiều coi đó là sách giả mượn danh.
 
 Lưu Mậu nhìn sang, khẽ thở dài:
 
-- Khóc lóc như nhau, hân hoan tương trợ, quái điệp tương chỉ[?].
+- Khóc lóc cùng thương, hân hoan tương trợ, quái điệp tương chỉ.
 
 Trần Bình An cười nhạo:
 
 - Trong sách chẳng phải cũng dạy quân chủ các ngươi thuật trị nước sao? Tam hoàng tử sao không học cho tốt? Cho nên kẻ có tiền đọc nhiều sách chưa chắc đã tốt, đạo lý hiểu được càng nhiều, đạo lý thật sự biết lại càng ít.
 
-Hắn bỗng im lặng. Trên giá có mấy quyển đặt liền nhau: Hải Đảo toán kinh, Phép toán tế thảo, Sổ sách cửu chương[?]... Đều là loại có rất nhiều chú giải, đã được lật xem kỹ.
+Hắn bỗng im lặng. Trên giá có mấy quyển đặt liền nhau: Hải Đảo Toán Kinh, Toán Pháp Tế Thảo, Số Thư Cửu Chương... Đều là loại có rất nhiều chú giải, đã được lật xem kỹ.
 
 Trần Bình An thật không ngờ Lưu Mậu lại say mê thuật tính. Vừa rồi hắn liếc mấy chỗ đầy những con số, nhìn như lọt vào sương mù, chẳng khác gì xem thiên thư. Có thể thấy công phu của Lưu Mậu không cạn, cao hơn bản lĩnh tu hành phá cảnh nhiều.
 
@@ -358,7 +358,7 @@ Lưu Mậu cười lạnh:
 
 Trần Bình An phất tay qua các bộ sách, tùy ý luyện hóa từng chữ, nói:
 
-- Thật ra phải cảm tạ Văn Miếu cấm sơn thủy công báo năm năm. Bằng không thanh danh hôm nay của ta đã hoàn toàn nát bét.
+- Thật ra phải cảm tạ Văn Miếu cấm sơn thủy đệ báo năm năm. Bằng không thanh danh hôm nay của ta đã hoàn toàn nát bét.
 
 Lưu Mậu nhíu mày:
 
@@ -370,7 +370,7 @@ Trần Bình An chậm rãi đi, từng chữ luyện hóa được lại nhanh 
 
 - Quên rồi.
 
-- Có thể ta nhớ nhầm, lời ấy nói với Lưu Khám.
+- Có thể ta nhớ nhầm, lời ấy nói với Lưu Tông.
 
 Hắn gật đầu, lại hỏi:
 
@@ -440,17 +440,17 @@ Không đợi đối phương trả lời, hắn nói tiếp:
 
 - Nhưng đó mới là chỗ lợi hại của Phỉ Nhiên. Không vội, chờ ngươi nói xong ta sẽ cho biết chân tướng. Về tính kế lòng người, vị đại kiếm tiên Phỉ Nhiên của chúng ta cao hơn ngươi mấy cảnh giới.
 
-Lưu Mậu tiếp tục. Đại khái là hoàng hậu Đại Tuyền Diêu Cận Chi liên thủ phiên vương Lưu Tông, phái Thân quốc công Cao Thích Chân bí mật liên hệ yêu tộc kiếm tiên Chiếu Bình phong, Phỉ Nhiên của Quý Dậu trướng[?], rồi cấu kết Mậu Tử trướng đóng ở kinh thành Nam Tề, lập minh ước tại bến Đào Diệp.
+Lưu Mậu tiếp tục. Đại khái là hoàng hậu Đại Tuyền Diêu Cận Chi liên thủ phiên vương Lưu Tông, phái Thân quốc công Cao Thích Chân bí mật liên hệ yêu tộc kiếm tiên Chiếu Bình phong, Phỉ Nhiên của Quý Dậu trướng, rồi cấu kết Mậu Tý quân trướng đóng ở kinh thành Nam Tề, lập minh ước tại bến Đào Diệp.
 
 Hai tín vật khế ước, một là ngọc tỷ truyền quốc của Đại Tuyền Lưu thị, một là ấn tàng thư của Văn Hải Chu Mật. Người cầm ấn, kiếm khách áo xanh chèo thuyền một mình ở bến Đào Diệp, họ Trần tên Bình An. Từ hai mươi năm trước hắn đã bí mật lót đường cho mưu tính này.
 
 Binh bộ thượng thư Diêu Trấn, gia chủ Diêu thị, không tiếc mười sáu vạn kỵ quân tinh nhuệ và ba mươi mốt vạn quân địa phương của Đại Tuyền Lưu thị chết trận, tạm lấy lòng quân dân cho gia tộc, trả giá cho Diêu Cận Chi xưng đế. Chuyện này trở thành bậc thang soán vị của Diêu thị.
 
-Thành Thận Cảnh được giữ nguyên vẹn làm nơi đặt hạ tông của đệ tử quan môn Văn Hải Chu Mật[?], đồng thời trở thành một trong những nơi bố trí ở Đồng Diệp Châu.
+Thành Thận Cảnh được giữ nguyên vẹn làm nơi quan đạo cho Chu Thanh Cao, đệ tử quan môn của Văn Hải Chu Mật, đồng thời trở thành một trong những bồi đô của Man Hoang thiên hạ đặt ở Đồng Diệp Châu.
 
 Trần Bình An gật đầu tán thưởng:
 
-- Nếu ngươi thật sự làm được, lão tử sẽ ăn cả đống bùn đất[?]. Hay cho Phỉ Nhiên huynh, uổng công năm đó ta khách khí với hắn như vậy. Hắn muốn gặp lại ta đến thế sao?
+- Nếu ngươi thật sự làm được, lão tử sẽ dính đầy một đũng quần bùn đất mất. Hay cho Phỉ Nhiên huynh, uổng công năm đó ta khách khí với hắn như vậy. Hắn muốn gặp lại ta đến thế sao?
 
 Văn Miếu Trung Thổ sẽ vì một người trẻ tuổi xuất thân Văn Thánh nhất mạch mà chuyên môn chiêu cáo thiên hạ, giải thích làm sáng tỏ sao? Cứ giải thích đi.
 
@@ -462,7 +462,7 @@ Cho nên vụ mua bán này với Trần Bình An chỉ có thiệt ít hay thi�
 
 Chỗ lòng người quỷ vực đáng sợ nhất là dù tiên sinh, sư huynh và tam sư huynh Lưu Thập Lục không để tâm, Trần Bình An vẫn mong Văn Thánh nhất mạch khai chi tán diệp nhất. Một khi hắn để tâm, hoặc vì thế hành động, sẽ rút dây động rừng đến cả văn mạch, từ tiên sinh, sư huynh đến mọi người ở tổ sư đường Lạc Phách sơn, Tễ Sắc phong.
 
-Chuyện còn có thể liên lụy Hạo Nhiên thiên hạ và thành Phi Thăng ở thiên hạ thứ năm, kéo theo những cuộc tranh đấu ngấm ngầm khác[?].
+Chuyện còn có thể liên lụy Hạo Nhiên thiên hạ và thành Phi Thăng ở thiên hạ thứ năm, kéo theo một cuộc Tam Tứ chi tranh ngầm cuộn sóng.
 
 Vụ mua bán có cũng được không cũng được này, Phỉ Nhiên chẳng mất gì. Nếu Ẩn Quan đại nhân thật sự sống sót trở về Hạo Nhiên, thiệt hại nhiều ít đều tùy vận khí và tạo hóa của Trần Bình An. Vì thế trận “vấn kiếm” này, Phỉ Nhiên đã sớm về Man Hoang chắc chắn không thua.
 
@@ -480,11 +480,11 @@ Lưu Mậu lắc đầu, bật cười:
 
 Trần Bình An nhảy xuống đất. Tàng thư ấn? Phỉ Nhiên ngươi luyện kiếm mà học đòi văn vẻ, chẳng lẽ học theo ta?
 
-Hắn lại đi tới giá sách. Vừa rồi tùy tiện luyện chữ không thu hoạch gì, nhưng giờ hơi do dự. Mấy bộ sách kia hơn mười quyển, nội dung hắn sớm thuộc lòng, đặc biệt thiên thứ mười “Thái Hồng” nói “thiên địa nhân sự, ba cái lại một”[?]. Hắn từng đọc nhiều lần ở Kiếm Khí Trường Thành vì tôn chỉ có chỗ tương đồng với Âm Dương gia Lục thị Trung Thổ. Quyển hắn thích nhất, văn tự ít nhất chỉ một trăm ba mươi lăm chữ, tên là Dạ Hành.
+Hắn lại đi tới giá sách. Vừa rồi tùy tiện luyện chữ không thu hoạch gì, nhưng giờ hơi do dự. Mấy bộ sách kia hơn mười quyển, nội dung hắn sớm thuộc lòng, ngoài Độ Lượng thiên, đặc biệt là thiên thứ mười “Thái Hồng” nói “thiên địa nhân sự, tam giả phục nhất”. Hắn từng đọc nhiều lần ở Kiếm Khí Trường Thành vì tôn chỉ có chỗ tương đồng với Âm Dương gia Lục thị Trung Thổ. Quyển hắn thích nhất, văn tự ít nhất chỉ một trăm ba mươi lăm chữ, tên là Dạ Hành.
 
 Sau khi về quê, trên đò mây của Khương Thượng Chân, hắn còn khắc trọn thiên ấy lên thẻ tre.
 
-Lúc sách tự lật trang, hắn từng thấy một dấu riêng ở khoảng trắng trong thiên Dạ Hành, ấn văn hoa điểu: “Chồn chúc kẻ dạ du, cẩn thận hỏa chúc thủ”[?]. Khi ấy hắn tưởng của Lưu Mậu hoặc một người tàng thư trước kia nên không để ý, còn cảm thấy sau này có thể tham khảo lời khắc trên ấn.
+Lúc sách tự lật trang, hắn từng thấy một dấu riêng ở khoảng trắng trong thiên Dạ Hành, ấn văn hoa điểu: “Bỉnh chúc dạ du giả, tiểu tâm hỏa chúc thủ”. Khi ấy hắn tưởng của Lưu Mậu hoặc một người tàng thư trước kia nên không để ý, còn cảm thấy sau này có thể tham khảo lời khắc trên ấn.
 
 Trần Bình An rút sách, lật đến thiên Dạ Hành, chậm rãi suy nghĩ.
 
@@ -494,11 +494,11 @@ Nói chính xác hơn, giống như người đồng đạo Phỉ Nhiên trướ
 
 Đặt mình vào hoàn cảnh của đối phương, Trần Bình An cảm thấy mình cũng sẽ vì Phỉ Nhiên mà bày một màn “tiễn biệt tẩy trần”, khiến người buồn nôn đến chết.
 
-Hiển nhiên Phỉ Nhiên đặt cược rằng Trần Bình An về quê sẽ đến thẳng Lạc Phách sơn ở Bảo Bình Châu. Hắn cũng không tính đến Văn Miếu cấm sơn thủy công báo. Bằng không Lưu Mậu đã sớm phát tán tin tức trên núi, đặt mình vào thế bất bại, không những sống sót mà còn được thư viện Đại Phục che chở. Trước khi chân tướng rõ ràng, tính mạng hắn không lo, dù vươn cổ cho Diêu Cận Chi giết, nữ đế Đại Tuyền cũng không dám hạ đao.
+Hiển nhiên Phỉ Nhiên đặt cược rằng Trần Bình An về quê sẽ đến thẳng Lạc Phách sơn ở Bảo Bình Châu. Hắn cũng không tính đến Văn Miếu cấm sơn thủy đệ báo. Bằng không Lưu Mậu đã sớm phát tán tin tức trên núi, đặt mình vào thế bất bại, không những sống sót mà còn được thư viện Đại Phục che chở. Trước khi chân tướng rõ ràng, tính mạng hắn không lo, dù vươn cổ cho Diêu Cận Chi giết, nữ đế Đại Tuyền cũng không dám hạ đao.
 
 Chỉ là Lưu Mậu rốt cuộc xem nhẹ tính toán của Phỉ Nhiên, không rõ Trần Bình An là vị Ẩn Quan cuối cùng của Kiếm Khí Trường Thành, càng không rõ hắn là đệ tử quan môn của Văn Thánh nhất mạch.
 
-Phỉ Nhiên chưa chắc không muốn lấy mạng Trần Bình An, có thể rất muốn, đáng tiếc không làm được. Vì vậy hắn chỉ mượn lòng người cuồn cuộn trong thiên hạ, động tay chân trên một chữ “danh” mà Ẩn Quan coi trọng[?].
+Phỉ Nhiên chưa chắc không muốn lấy mạng Trần Bình An, có thể rất muốn, đáng tiếc không làm được. Vì vậy hắn chỉ mượn lòng người cuộn trào trong thiên hạ, nhắm vào một chữ “danh” của Trần Bình An để giở trò.
 
 Từ các vương triều phục quốc ở Đồng Diệp Châu đỏ mắt với Đại Tuyền, những người đọc sách trong ngoài triều bất mãn với nữ đế Diêu thị, đến tu sĩ chín châu Hạo Nhiên xem náo nhiệt không ngại chuyện lớn, thậm chí đệ tử Nho gia Á Thánh nhất mạch, đều sẽ hữu ý vô ý góp sức.
 
@@ -518,17 +518,17 @@ Câu áp chót viết: “Ta là Mộc Kịch của Giáp Thân trướng, mong 
 
 Một con dấu chậm rãi hiện lên từ thiên Dạ Hành. Dường như sợ Trần Bình An không chạm vào, nó tự xoay tròn để hắn thấy rõ chữ triện.
 
-Trần Bình An liếc một cái, sắc mặt âm trầm. Bên cạnh khắc rất nhiều chữ: “Sách tích trữ ba trăm vạn, trời đông giá rét ta tự tiêu khiển. Năm nào cũng ăn no chữ thần tiên, không uổng đời này làm mọt sách.”[?]
+Trần Bình An liếc một cái, sắc mặt âm trầm. Bên cạnh khắc rất nhiều chữ: “Sách tích trữ ba trăm vạn, trời đông giá rét ta tự tiêu khiển. Năm nào cũng ăn no chữ thần tiên, không uổng đời này làm mọt sách.”
 
-Lạc khoản: “Lão mọt sách bụng đói không no”[?].
+Lạc khoản: “Lão mọt sách bụng đói không no”.
 
-Mẹ nó, đây là ấn tàng thư tư nhân, tự xưng có ba trăm vạn quyển sách!
+Mẹ nó, đây chính là ấn tàng thư tư nhân của Văn Hải Chu Mật, kẻ tự xưng cất giữ ba trăm vạn quyển sách!
 
 Câu cuối thư hơi khó hiểu: “Người cầm đuốc soi đường đêm cho kẻ khác dễ bị bỏng tay, từ xưa đã vậy, thương thay quân tử. Người cầm ấn hôm nay cũng thế. Ẩn Quan đại nhân cẩn thận phi kiếm, ba, hai, một.”
 
 Thiên Cung tự mưa lớn xối xả.
 
-Cao Thích Chân cúi nhìn những nét chữ gầy yếu trên giấy. Nét ngang viết bằng bút lông cực mảnh lại có vẻ rất mạnh mẽ[?].
+Cao Thích Chân cúi nhìn chữ “bệnh” lớn trên giấy, được quét ngang bằng ngọn bút kê cự cực mảnh, trái lại lộ vẻ rất có khí lực.
 
 Lão thở dài, nhẹ giọng:
 
@@ -578,7 +578,7 @@ Lão quản gia lắc đầu:
 
 - Một quốc công gia sớm đã nổi danh, cả đời chưa từng nếm khổ. Khi ta gặp, ngươi đang tuổi chí lớn hăng hái, nhưng vẫn luôn coi người là người. Trong mắt ta, đó chính là Phật tâm. Có những việc lão gia không để ý, coi là lẽ đương nhiên, người ngoài mới thấy đáng quý.
 
-- Vì thế nhiều năm qua ta lặng lẽ thay lão gia ngăn rất nhiều... quỷ trên đường đêm. Không cần nói những chuyện này với lão gia. Nói ra thì thiền tâm không còn yên tĩnh[?], có lẽ ta phải rời quốc công phủ, mà ta luôn sợ phiền phức.
+- Vì thế nhiều năm qua ta lặng lẽ thay lão gia ngăn rất nhiều... quỷ trên đường đêm. Không cần nói những chuyện này với lão gia. Nói ra rồi, lại thành bất định thiền, hữu hệ chu, có lẽ ta phải rời quốc công phủ, mà ta luôn sợ phiền phức.
 
 Cao Thích Chân nghi hoặc:
 
@@ -620,17 +620,17 @@ Hình như bên ấy xảy ra biến cố khiến lão tạm thời đổi ý:
 
 Bùi Văn Nguyệt quay lưng về phía Thân quốc công, lắc đầu:
 
-- Dù Diêu Cận Chi còn giấu hậu thủ có quan hệ rất lớn với Ngọc Khuê tông, khi ấy nàng cánh chim chưa đủ, tâm tính chưa đủ, thủ đoạn chưa đủ tàn nhẫn, chỉ bị Lưu Mậu làm chim sẻ phía sau chờ thời[?].
+- Dù Diêu Cận Chi còn giấu hậu thủ có quan hệ rất lớn với Ngọc Khuê tông, khi ấy nàng cánh chim chưa đủ, tâm tính chưa đủ, thủ đoạn chưa đủ tàn nhẫn, chỉ bị Lưu Mậu làm hoàng tước rình sau lưng.
 
-- Năm đó ở bến Đào Diệp, ta cùng lão gia đi gặp vị... Trần Ẩn kia. Hắn dùng tiếng lòng nói với ta vài câu. Ta đáp ứng hắn một việc: hắn muốn đặt cược sau khi bảo vệ thành Thận Cảnh và Diêu thị, có người sẽ vẽ rắn thêm chân, tự tìm phiền phức hay không[?]. Bây giờ xem ra một người quá thông minh quả nhiên... có bệnh.
+- Năm đó ở bến Đào Diệp, ta cùng lão gia đi gặp vị... Trần Ẩn kia. Hắn dùng tiếng lòng nói với ta vài câu. Ta đáp ứng hắn một việc: hắn muốn đặt cược sau khi bảo vệ thành Thận Cảnh và Diêu thị, có người sẽ vẽ rắn thêm chân, tự tìm phiền phức hay không. Bây giờ xem ra một người quá thông minh quả nhiên... có bệnh.
 
 - Đương nhiên đây đều là tính kế của Trần Ẩn, chuyện gọi là vẽ rắn thêm chân chưa chắc đã đúng. Nhưng với ta thì không sao, dù gì cũng không phải giết người.
 
-Cao Thích Chân hơi biến sắc. Khó trách trong đêm mưa năm ấy, Lưu Mậu không nội ứng ngoại hợp mà chọn khoanh tay đứng nhìn. Ban đầu lão tưởng hắn cân nhắc giữa huynh trưởng Lưu Khám và Diêu Cận Chi, sợ dù giúp huynh trưởng lên ngôi, rơi vào tay Lưu Khám cũng chẳng có kết cục tốt, nên chọn phía sau. Nay xem ra là thời cơ chưa tới?
+Cao Thích Chân hơi biến sắc. Khó trách trong đêm mưa năm ấy, Lưu Mậu không nội ứng ngoại hợp mà chọn khoanh tay đứng nhìn. Ban đầu lão tưởng hắn cân nhắc giữa huynh trưởng Lưu Tông và Diêu Cận Chi, sợ dù giúp huynh trưởng lên ngôi, rơi vào tay Lưu Tông cũng chẳng có kết cục tốt, nên chọn phía sau. Nay xem ra là thời cơ chưa tới?
 
 Bùi Văn Nguyệt thần sắc bình thản, nhưng lời tiếp theo khiến lão quốc công bất cẩn để một giọt mực rơi trên giấy:
 
-- Đi đêm nhiều dễ gặp quỷ là lời người xưa bởi đạo lý trong đó rất lớn. Lão gia nghĩ không sai, một khi long ỷ của nàng vì Thân quốc công phủ mà lung lay, lão gia sẽ chết, càng đừng nói Lưu Mậu lén lút không nên việc. Nhưng trong quốc công phủ vẫn sẽ có một Cao Thích Chân, trong đạo quán vẫn sẽ có một Lưu Mậu say mê luyện đan cầu tiên, thần không biết quỷ không hay[?]. Đến ngày hai người đáng chết, ta sẽ rời thành Thận Cảnh, đổi chỗ trông coi việc thứ hai.
+- Đi đêm nhiều dễ gặp quỷ là lời người xưa bởi đạo lý trong đó rất lớn. Lão gia nghĩ không sai, một khi long ỷ của nàng vì Thân quốc công phủ mà lung lay, lão gia sẽ chết, càng đừng nói Lưu Mậu lén lút không nên việc. Nhưng trong quốc công phủ vẫn sẽ có một Cao Thích Chân, trong đạo quán vẫn sẽ có một Lưu Mậu say mê luyện đan cầu tiên, thần không biết quỷ không hay. Đến ngày hai người đáng chết, ta sẽ rời thành Thận Cảnh, đổi chỗ trông coi việc thứ hai.
 
 Lão quản gia lắc đầu cười:
 
@@ -664,7 +664,7 @@ Lão giả họ Bùi nói tiếp:
 
 Người hộ đạo lớn nhất trên đời rốt cuộc là chính tu sĩ. Không những hộ đạo nhiều nhất mà còn lâu nhất. Ngoài đạo tâm, đời người có quá nhiều điều bất trắc.
 
-Thần tiên khó cứu người muốn chết[?].
+Thần tiên khó cứu người muốn chết.
 
 Cao Thích Chân vẫn nhìn bóng lưng lão quản gia. Lão nhân nói:
 

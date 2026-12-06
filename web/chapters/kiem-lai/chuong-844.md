@@ -1,607 +1,538 @@
-# Chương 844: Có quy có củ chính là quốc sĩ
+# Chương 844: Có quy củ mới là quốc sĩ
 
-Ngô Sương Hàng nâng chén trà cổ sơ trong tay lên, hắn nhẹ nhàng nhấp một ngụm trà, nhìn phía Trần Bình An, mỉm cười nói: "Ẩn Quan đại nhân cứ ra giá, trước tiên nói nghe một chút, không cần lo lắng sẽ bị ta cảm thấy là sư tử ngoạm, Ngô mỗ cùng đạo lữ, chính là hai cái mạng, như thế nào chào giá trên trời cũng không quá đáng."
+Ngô Sương Hàng nâng chén trà cổ, nhấp một ngụm rồi nhìn Trần Bình An, mỉm cười:
 
-Thôi Đông Sơn cười nhạo nói: "Cường mua ép bán, không phải cao nhân tác phong chứ?"
+- Ẩn Quan đại nhân cứ ra giá. Cứ nói trước cho ta nghe, không cần sợ ta cho là sư tử ngoạm. Đây là hai mạng người, ta và đạo lữ của ta. Ra giá cao đến đâu cũng chẳng quá đáng.
 
-Ngô Sương gật đầu nói: "Đúng là có hiềm nghi như vậy, chỉ có điều liên quan đến tính mạng của bản thân, thì không phải do ta chú ý đến khí độ thần tiên gì nữa."
+Thôi Đông Sơn cười nhạt:
 
-Khương Thượng Chân cảm thán nói: "Thật là thẳng thắn thành khẩn. Ngô lão thần tiên đến cùng là đại tu sĩ cảnh giới mười bốn, lời nói hành động nhất trí, quang minh lỗi lạc."
+- Ép người mua bán, đâu phải phong thái cao nhân?
 
-Ngô Sương Hàng mỉm cười nói: "Đều bị mấy người các ngươi chém chết một lần, bị thêm mấy câu quái dị, vấn đề không lớn."
+Ngô Sương Hàng gật đầu:
 
-Đại đạo chi tranh, tuyệt đối là phải phân ra cái đại đạo tranh đấu ngươi chết ta sống, Khương Thượng Chân tức giận không nhẹ, chỉ muốn đứng dậy nói vài câu, hai tay Thôi Đông Sơn đè đầu vai, dùng sức ấn trở về, thầm oán nói: "Sao vậy, đánh cũng đánh không lại, tiết kiệm chút khí lực, đợi lát nữa nếu đàm phán không được, dập đầu cầu xin tha thứ với Ngô lão thần tiên, còn phải giao cho ngươi vị thủ tịch cung phụng này."
+- Đúng là có phần như vậy. Nhưng chuyện liên quan tới tính mạng, ta cũng chẳng còn tâm trí giữ khí độ thần tiên.
 
-Trần Bình An sau khi ngồi xuống lấy ra một cái bình sứ, hai tay bôi lên thuốc cao bí chế của hiệu thuốc bắc Dương gia, băng bó thành thạo, lại kẹp ra mấy tấm Bạch Cốt Sinh Nhục phù, cuối cùng hai tay lồng trong tay áo, lúc này mới nói: "Xin mời tiền bối lật xem lịch cũ, sau khi nghe xong, vãn bối mới quyết định."
+Khương Thượng Chân cảm thán:
 
-Ngô Sương Hàng nhìn người trẻ tuổi thủy chung khí định thần nhàn này, cười hỏi: "Một kiếm cuối cùng kia của ngươi, làm sao chém ra?"
+- Thật thẳng thắn. Ngô lão thần tiên quả không hổ là đại tu sĩ cảnh giới mười bốn, nói sao làm vậy, quang minh lỗi lạc.
 
-Nếu đổi thành một kiếm Trữ Diêu đưa ra, Ngô Sương giáng xuống cũng không kỳ quái, nhưng một vị kiếm tu Ngọc Phác cảnh, cầm trường kiếm trong tay, chỉ là một nửa thanh tiên kiếm phẩm cấp, lại có thể trực tiếp chém ra chân thân của mình, thiên nhân tướng?
+Ngô Sương Hàng mỉm cười:
 
-Trần Bình An nói: "Chưa nói tới cái gì thượng thừa kiếm chiêu, chỉ là nhảy về phía trước, xuất kiếm chém lung tung, nhưng phương pháp vận chuyển, kiếm khí Thập Bát Đình đến từ Kiếm Khí Trường Thành, lại thêm chút quyền pháp, tên là Thần Nhân Lôi Cổ Thức."
+- Đã bị các ngươi chém chết một lần, nghe thêm mấy lời châm chọc cũng không sao.
 
-Ở đây học cái gì chính là cái gì Ngô Sương hàng bên này, cố ý che đậy, ý nghĩa không lớn, đã như vậy, còn không bằng thẳng thắn thẳng thắn thành khẩn vài phần.
+Lời ấy làm Khương Thượng Chân nổi giận. Tranh đại đạo vốn là tranh sống chết, hắn vừa định đứng dậy nói vài câu, Thôi Đông Sơn đã đặt hai tay lên vai, ấn hắn ngồi xuống:
 
-Ngô Sương Hàng cười gật đầu, giơ tay khép lại hai ngón, nhẹ nhàng quét một cái, trên bàn xuất hiện mười tám hạt giới tử kiếm khí, cũng không phải là thẳng tắp, vị trí huyền đình, vừa vặn phù hợp mười tám tòa khí phủ thân người tiểu thiên địa, nối liền với nhau, kiếm quang thoáng nở rộ, bàn như đại địa, kiếm khí như tinh thần, Ngô Sương hàng tựa như từ hư không tạo ra một tụ trân tinh hà, một bàn tay khác của Ngô Sương Hàng bỗng nhiên nắm tay, chậm rãi đẩy ra, lắc đầu, như là không quá hài lòng, mấy lần biến hóa quỹ tích rất nhỏ, cuối cùng đưa ra một quyền, hồn nhiên thiên thành, sau khi kiếm khí kín đáo nối tiếp, chính là một thanh trường kiếm huyền đình, hoặc là mười tám quyền chồng chất hoàn chỉnh.
+- Làm gì vậy? Đánh không lại thì giữ sức đi. Lát nữa thương lượng bất thành, còn phải trông vào vị thủ tịch cung phụng ngươi dập đầu xin Ngô lão thần tiên tha mạng.
 
-Ngô Sương Hàng xoay cổ tay, thu bức "bức họa" vừa là kiếm phổ vừa là quyền phổ này vào trong tay áo, không chút nào che giấu thần sắc tán thưởng của mình, gật đầu cười nói: "Quyền là hiếu quyền, đáng tiếc ta không phải võ phu thuần túy, học không được hết, thiếu một phần thần ý căn bản."
+Trần Bình An ngồi xuống, lấy bình sứ ra. Hắn bôi cao thuốc bí truyền của tiệm thuốc Dương gia lên hai tay, băng bó thuần thục, rồi lấy thêm mấy lá Bạch Cốt Sinh Nhục phù. Xong xuôi, hắn giấu hai tay trong tay áo, nói:
 
-Ngô Sương Hàng hơi cân nhắc, từ trong tay áo lấy ra một tấm phù lục màu xanh, nhẹ nhàng đẩy, bay về phía Trần Bình An, "Coi như là một phần bồi thường nho nhỏ cho việc trừ cung tuổi tác."
+- Xin tiền bối kể lại chuyện cũ trước. Nghe xong, vãn bối mới quyết định.
 
-Trần Bình An lắc đầu nói: "Vô công bất thụ lộc, tiền bối bằng bản lãnh học lén kiếm pháp quyền ý, vãn bối bịt mũi nhận là được."
+Nhìn người trẻ tuổi từ đầu đến cuối vẫn bình tĩnh ấy, Ngô Sương Hàng hỏi:
 
-Ngô Sương Hàng mỉm cười nói: "Là một tấm Thái Thanh Khinh Thân Phù, còn có tên là Bảo Lục cử hình giữa ban ngày, lại được Thanh Minh đạo quan gọi là Thượng Thi Giải Phù, là tác phẩm đắc ý của ta, thoát thai từ Thái Huyền Thanh Sinh Phù do Đạo tổ tự tay chế tạo. Hoàn toàn xứng đáng với ngọc phủ phù của Nguyệt Cung lúc trước."
+- Kiếm cuối cùng của ngươi, rốt cuộc chém ra thế nào?
 
-Trần Bình An nghe vậy thờ ơ, vẫn nhã nhặn từ chối.
+Nếu đó là một kiếm của Ninh Diêu, Ngô Sương Hàng chẳng thấy lạ. Nhưng Trần Bình An chỉ là kiếm tu Ngọc Phác cảnh, trường kiếm trong tay cũng chỉ mang nửa đoạn tiên kiếm. Vậy mà một kiếm ấy lại chém trúng chân thân thiên nhân tướng của hắn.
 
-Tấm Khinh Thân Cử Hình Phù này, nếu là hôm nay một vụ mua bán cuối cùng thành công, Trần Bình An đừng nói một tấm, cho dù Ngô Sương hàng cho ra một xấp lớn, cũng thu được không chút do dự, ai đến cũng không cự tuyệt. Nhưng mà Ngô Sương Hàng người này tính tình khó dò, Thiên Hiểu không biết nói trở mặt liền trở mặt, nếu là ở trên một tấm phù lục động tay chân, sau đó bản thân thoải mái nhận lấy, không phải tìm đường chết thì là cái gì.
+Trần Bình An đáp:
 
-Thấy Ẩn Quan trẻ tuổi không biết điều, Ngô Sương Hàng cũng không tức giận, nhưng cũng không thu hồi tấm phù lục "Chất liệu rễ Thanh Từ Lục Chương", nhẹ nhàng bay xuống ở trên mặt bàn trước người Trần Bình An.
+- Chẳng phải kiếm chiêu cao siêu gì. Ta chỉ nhảy tới, vung kiếm chém. Cách vận chuyển kiếm khí là Thập Bát Đình học ở Kiếm Khí Trường Thành, lại thêm một chút quyền pháp Thần Nhân Lôi Cổ thức.
 
-Thôi Đông Sơn đứng ở phía sau Khương Thượng Chân, kiễng gót chân, dùng sức nhìn lá bùa quý hiếm lưu chuyển bảo quang trên bàn, phương pháp vẽ bùa có thể học trộm vài phần, giấy bùa lại khó thay thế, bởi vì chất liệu lá bùa đó, cực tốt cực quý, giá trị liên thành không nói, chủ yếu vẫn là có tiền cũng không mua được, ở Thanh Minh thiên hạ kia, là tiên nhân lầu mười hai năm thành Bạch Ngọc Kinh, chuyên môn dùng để mời thần hàng thật sự.
+Trước mặt Ngô Sương Hàng, che giấu phương pháp cũng vô ích. Trần Bình An thà nói thẳng.
 
-Ngô Sương quay đầu nhìn về phía Ngọc Khuê Tông "Lão" tông chủ tóc mai trắng như tuyết, cười sang sảng nói: "Ngươi ta có thể tính là người trong đồng đạo."
+Ngô Sương Hàng gật đầu, khép hai ngón tay, nhẹ nhàng quét qua mặt bàn. Mười tám hạt kiếm khí nhỏ như hạt cải hiện ra, lơ lửng ở những vị trí vừa khớp mười tám khí phủ trong tiểu thiên địa thân người. Chúng không xếp thành đường thẳng, nhưng khí cơ lại nối liền. Kiếm quang lóe sáng, mặt bàn như mặt đất, kiếm khí như sao trời, hóa thành một dải ngân hà thu nhỏ.
 
-Hai bên đều mến nữ tử, đều không phải là tuyệt sắc gì trong nữ tử trên núi. Đối với tu sĩ như bọn họ mà nói, sắc đẹp dạng gì không thể có?
+Tay kia của Ngô Sương Hàng nắm lại, chậm rãi đẩy ra một quyền. Hắn lắc đầu, sửa đi sửa lại mấy quỹ tích rất nhỏ, cuối cùng mới đánh ra một quyền tự nhiên như trời sinh. Mười tám đạo kiếm khí nối nhau kín kẽ, vừa như một thanh trường kiếm lơ lửng, vừa như mười tám quyền thế chồng lên nhau.
 
-Khương Thượng Chân giơ tay ôm quyền, nhẹ nhàng lay động, cười đùa tí tửng nói: "Quá khen quá khen."
+Ngô Sương Hàng xoay cổ tay, thu bức họa vừa là kiếm phổ vừa là quyền phổ vào tay áo. Hắn không giấu vẻ tán thưởng:
 
-Chỗ ngồi của năm người trong phòng cũng rất thú vị.
+- Quyền hay. Đáng tiếc ta không phải võ phu thuần túy, học được chiêu thức mà thiếu mất thần ý căn bản.
 
-Ngô Sương hạ lưng về phía cửa sổ, trên bàn rượu mặt hướng đại môn vi tôn.
+Suy nghĩ một lát, hắn lấy ra một lá bùa xanh, đẩy nhẹ về phía Trần Bình An:
 
-Trong đoàn người Trần Bình An, sau khi Ngô Sương hàng lâm vào phòng trước, Trần Bình An tuy cảnh giới thấp nhất, đồng thời còn bị thương không nhẹ, chỉ đứng sau Thôi Đông Sơn một thân thể lột xác nứt vỡ, lại vẫn ngồi ở trên băng ghế bên tay trái Ngô Sương hàng lâm. Cho nên vị trí cách Ngô Sương hàng gần nhất.
+- Coi như chút bồi thường của Tuế Trừ cung.
 
-Trữ Diêu giống như hộ đạo, lựa chọn ngồi ở một bên Trần Bình An.
+Trần Bình An lắc đầu:
 
-Khương Thượng Chân giành trước ngồi ở bên phải Ngô Sương hàng, như vậy, đã mang Ngô Sương hàng ghế đối diện, nhường cho thiếu niên áo trắng bị thương nặng nhất, cách Ngô Sương xa nhất. Chỉ là Thôi Đông Sơn lại không ngồi xuống, mà là đứng ở phía sau Khương Thượng Chân.
+- Vô công bất thụ lộc. Tiền bối có bản lĩnh nhìn một lần đã học được kiếm pháp và quyền ý, vãn bối đành chịu.
 
-Ngoại trừ Ngô Sương hàng ngoại nhân này.
+- Đây là Thái Thanh Khinh Thân phù, còn gọi là Bạch Nhật Cử Hình Bảo Lục[?]. Đạo quan Thanh Minh gọi nó là Thượng Thi Giải phù. Nó là tác phẩm đắc ý của ta, thoát thai từ Thái Huyền Thanh Sinh phù do Đạo Tổ đích thân chế tác, không hề kém Ngọc Phủ phù của Nguyệt cung lúc trước.
 
-Trong phòng có bốn người một bàn, kỳ thật đều đang suy nghĩ cho người bên ngoài.
+Trần Bình An vẫn khách sáo từ chối. Nếu cuối cùng hai bên làm xong cuộc mua bán này, đừng nói một lá, Ngô Sương Hàng đưa cả xấp hắn cũng nhận. Nhưng tính tình người này khó đoán, có thể trở mặt bất cứ lúc nào. Ai biết hắn có giở trò trên lá bùa hay không? Giờ nhận lấy khác nào tự tìm đường chết.
 
-Lạc Phách Sơn, rất không khí. Giữa một đôi thần tiên đạo lữ tuổi còn trẻ, giữa tiên sinh cùng học sinh, giữa tông chủ cùng cung phụng, thế mà không có ngoại lệ, đều có thể phó thác sinh tử.
+Ngô Sương Hàng không giận, cũng không thu lại. Lá bùa làm bằng chất liệu quý hiếm[?] nhẹ nhàng đáp xuống bàn trước mặt Trần Bình An. Thôi Đông Sơn đứng sau Khương Thượng Chân, kiễng chân nhìn bảo quang trên mặt bùa. Cách vẽ có thể học lỏm đôi chút; chất liệu giấy lại khó lòng thay thế. Thứ giấy ấy ở Thanh Minh thiên hạ, ngay cả tiên nhân năm thành mười hai lầu của Bạch Ngọc Kinh cũng dùng để mời chân thần giáng thế. Có tiền chưa chắc đã mua được.
 
-Tự nhiên đi theo bên cạnh những người này, là thích hợp nhất.
+Ngô Sương Hàng quay sang vị “lão” tông chủ Ngọc Khuê tông có hai bên tóc mai trắng như tuyết:
 
-Đây cũng là lý do vì sao lúc Ngô Sương Hàng hiện thân, không che giấu sát tâm của mình chút nào, hoàn toàn không có nửa điểm ý tứ muốn ngồi xuống thương lượng.
+- Ta và ngươi cũng xem như người đồng đạo.
 
-Cũng là vì chuyện nghiệm chứng, Trần Bình An đối với một vụ mua bán, một ước định, xem đến cùng nặng bao nhiêu, Trần Bình An rốt cuộc nguyện ý trả giá lớn bao nhiêu để thực hiện ước định.
+Cả hai đều yêu một nữ tử chẳng được xem là tuyệt sắc trong mắt người trên núi. Với tu sĩ như họ, dung mạo đẹp đến đâu mà chẳng thể tìm được?
 
-"Trên bàn rượu, cái gì hiếm có nhất?"
+Khương Thượng Chân ôm quyền, cười hì hì:
 
-Ngô Sương Hàng tự hỏi tự đáp: "Một bàn tửu khách, đều không chướng mắt."
+- Quá khen, quá khen.
 
-Trần Bình An vừa muốn mở miệng nói chuyện, Ngô Sương hướng về phía cửa phòng hất hất cằm, "Ngươi có thể rời khỏi trước một chuyến, để đệ tử của ngươi cùng tiểu thủy quái kia đều yên tâm, chúng ta lại nói chuyện làm ăn. Bằng không ngươi cũng rất khó chân chính an tâm."
+Chỗ ngồi của năm người trong phòng cũng có dụng ý. Ngô Sương Hàng ngồi quay lưng về cửa sổ, hướng mặt về cửa chính, chiếm ghế chủ trên bàn rượu. Trần Bình An tuy cảnh giới thấp nhất, thương thế chỉ nhẹ hơn Thôi Đông Sơn với thân xác tiên nhân lột xác nứt vỡ, vẫn ngồi bên tay trái, gần Ngô Sương Hàng nhất. Ninh Diêu ngồi cạnh Trần Bình An như hộ đạo cho hắn. Khương Thượng Chân tranh ngồi phía bên phải, để lại ghế đối diện, xa Ngô Sương Hàng nhất cho Thôi Đông Sơn. Nhưng thiếu niên áo trắng lại không ngồi, chỉ đứng sau Khương Thượng Chân.
 
-Trần Bình An gật gật đầu, đi phòng Trữ Diêu bên kia, nói cho Bùi Tiền không sao, chỉ là bảo Bùi Tiền không vội kêu tỉnh hạt gạo nhỏ ngủ say kia.
+Bốn người, trừ vị khách Ngô Sương Hàng, đều nghĩ cho người khác. Đó chính là không khí núi Lạc Phách. Giữa đôi đạo lữ trẻ tuổi, giữa tiên sinh và học trò, giữa tông chủ và cung phụng, ai cũng có thể giao phó tính mạng cho nhau. Thiên Nhiên đi theo họ, quả thực là lựa chọn thích hợp nhất.
 
-Phát hiện Bùi Tiền vẫn lo lắng không thôi, hai ngón tay Trần Bình An cong lên gõ hạt dẻ, Bùi Tiền cười cười, ngồi trở lại chỗ cũ, xoa xoa đầu hạt gạo.
+Vì thế khi xuất hiện, Ngô Sương Hàng mới không hề che giấu sát ý, cũng chẳng định ngồi xuống thương lượng. Hắn muốn thử xem Trần Bình An coi trọng một cuộc mua bán, một lời hẹn đến đâu, sẵn lòng trả giá bao nhiêu để giữ lời.
 
-Trần Bình An bước chân thong thả, đi ở trong hành lang, đồng tử tóc trắng tên thật là thiên nhiên kia đã không biết tung tích, khẳng định là bị Ngô Sương hàng ẩn nấp.
+- Trên bàn rượu, điều gì hiếm gặp nhất?
 
-Ngô Sương Hàng mỉm cười, đối với chuyện này xem như đã sáng tỏ, quay đầu nói với Khương Thượng Chân: "Khó trách ngươi bỏ ra vốn gốc, đổ thuật và đổ vận đều tốt đến không biên giới."
+Ngô Sương Hàng tự hỏi rồi tự đáp:
 
-Khương Thượng Chân xách một vò rượu màu trăng do phúc địa Vân Quật nhà mình ủ, đang ngẩng đầu uống thả cửa, lau khóe miệng, cười nói: "Ngô lão thần tiên cảnh giới cao, nói cái gì thì là cái đó."
+- Cả bàn khách rượu, không ai khiến người kia thấy chướng mắt.
 
-Đợi Trần Bình An trở về chỗ ngồi bên này, Ngô Sương Hàng nhẹ nhàng dập đầu một cái mặt bàn, ba chữ triện văn dưới đáy không thể bước đi trên mặt bàn hóa thành ánh sáng vàng, nháy mắt trải ra như hoa nước vân văn trên mặt bàn, trong khoảnh khắc, đoàn người Trần Bình An đã đặt mình ở tầng cao nhất của một tòa Quán Tước lâu, chỉ có bốn cột hành lang chống đỡ đỉnh Tảo Tỉnh Lưu Ly, không có cửa sổ che lấp tầm nhìn, trước người Trần Bình An vẫn lơ lửng tấm phù lục xanh biếc kia, Khương Thượng Chân đứng dựa lan can, hai ngón tay cầm bầu rượu, nhẹ nhàng lay động, ánh trăng cùng mùi rượu cùng nhau bị lắc lư mà ra, tiêu tán giữa thiên địa.
+Trần Bình An định nói, Ngô Sương Hàng đã hất cằm về cửa phòng:
 
-Thôi Đông Sơn nhảy lên, đứng ở trên lan can, hai tay áo trắng như tuyết bị gió trời thổi phất, chậm rãi phiêu đãng.
+- Ngươi cứ sang trấn an đồ đệ và con thủy quái nhỏ của ngươi trước đã. Rồi chúng ta mới bàn chuyện làm ăn. Chưa làm vậy, ngươi cũng chẳng yên lòng.
 
-Ngô Sương Hàng chậm rãi đi đến một bên khác bạch ngọc lan khô, dưới mái hiên treo một chuỗi ngựa, gió thổi mà động, leng keng thùng thùng, chập chờn xuất trận trận ánh sáng màu vàng, lắng nghe, đúng là tiếng hát nữ tử, uyển chuyển thanh lệ.
+Trần Bình An gật đầu, sang phòng Ninh Diêu, nói với Bùi Tiền rằng mọi việc đều ổn, không cần vội đánh thức Chu Mễ Lạp đang ngủ say. Thấy nàng vẫn lo, hắn cong ngón tay gõ nhẹ lên đầu. Bùi Tiền mỉm cười, ngồi lại vuốt đầu Chu Mễ Lạp.
 
-Ngô Sương hàng thu hồi chén trà, hai tay chắp sau, nhìn ra xa xa, chỉ chỉ một ngọn núi cao, đình đài lầu các, cung khuyết điện quan, xây dựng dựa vào núi, san sát nối tiếp nhau, "Từ chân núi đến đỉnh núi, tổng cộng một trăm lẻ tám tòa phủ đệ, ta ở lúc chen thân Động Phủ cảnh, đã từng có một ý tưởng, về sau nếu do ta làm cung chủ đương tuế trừ cung, năm đó trừ cung phải có một trăm lẻ tám vị đích truyền tổ sư đường, đích truyền lại chuyển, phân biệt chiếm cứ một, mỗi người cảnh giới không thấp, mỗi người đạo pháp không tầm thường. Đáng tiếc đến nay chưa thành sự, phủ đệ dễ tìm, kiếm tiền dễ kiếm, lòng người lại như nước chảy, nhiều tông môn tu sĩ tư chất vô cùng tốt, luôn không quản được tâm tư, ngại này hiềm nghi, không phải phủ đệ, chính là vị trí thấp, cho nên đều thành khách qua đường."
+Đi thong thả qua hành lang, Trần Bình An nhận ra đồng tử tóc trắng tên thật Thiên Nhiên đã biến mất. Hẳn Ngô Sương Hàng đã giấu nàng đi.
 
-Ngô Sương Hàng nở nụ cười: "Năm Trừ Cung bị người ta nói thành là thiếu niên quật, ta liền vui lòng nhận. Vừa vặn lấy ra nhắc nhở tu sĩ Trừ Cung, thiếu niên khí phách đáng quý nhất, không nên bị thế đạo tiêu hao hầu như không còn."
+Ngô Sương Hàng nhìn theo hắn, hiểu ra phần nào, quay sang Khương Thượng Chân:
 
-Cả đời tu hành quá chăm chỉ, không dám có nửa điểm lười biếng, cho nên thường thiếu nợ đọc sách.
+- Thảo nào ngươi dám bỏ vốn lớn. Khả năng đánh cược lẫn vận may của ngươi đều tốt đến vô lý.
 
-Trên núi thỉnh thoảng không có việc gì, dâng hương nhàn nhã xem Ngọc Khê Thi, trước mỗi lần Ngô Sương Hàng xuống núi giết người, sẽ lật lại Tô Tử Từ để trợ hứng.
+Khương Thượng Chân đang xách vò rượu do phúc địa Vân Quật nhà mình ủ. Hắn uống một ngụm lớn, lau miệng, cười:
 
-Trần Bình An đột nhiên hỏi: "Chưởng quầy khách sạn Quán Tước Đảo Huyền sơn, tên thật là gì?"
+- Ngô lão thần tiên cảnh giới cao, tiền bối nói gì cũng đúng.
 
-Ngô Sương Hàng nói: "Không đề cập tới tên thật, bằng không Tiểu Bạch sẽ không quá vui vẻ. Về phần ở trên gia phả trừ kim ngọc của ta, hắn gọi Bạch Lạc, lên lên xuống xuống cái chữ Lạc kia."
+Khi Trần Bình An trở lại, Ngô Sương Hàng gõ nhẹ chén trà xuống mặt bàn. Ba chữ triện dưới đáy chén hóa thành ánh vàng, lan như vân nước. Trong khoảnh khắc, cả nhóm đã đứng trên tầng cao nhất Quán Tước lâu. Bốn cột hành lang chống mái lưu ly, bốn phía không cửa sổ che tầm mắt. Lá bùa xanh vẫn lơ lửng trước Trần Bình An. Khương Thượng Chân tựa lan can, hai ngón tay lắc bầu rượu; ánh trăng và hương rượu cùng tan giữa trời. Thôi Đông Sơn nhảy lên lan can, tay áo trắng phất phơ trong gió.
 
-Trần Bình An trong lòng chấn động không thôi, đè thấp tiếng nói, hỏi một vấn đề nhìn như mười phần dư thừa: "Lên lên xuống xuống lên xuống xuống?"
+Ngô Sương Hàng bước tới bên lan can bạch ngọc. Dưới mái hiên treo một dãy chuông gió[?], gió thổi thành tiếng leng keng, ánh vàng chập chờn, lẫn trong đó là tiếng nữ tử hát dịu dàng. Hắn cất chén trà, chắp tay sau lưng, chỉ ngọn núi xa nơi cung điện, lầu gác nối nhau từ chân lên đỉnh:
 
-Ngô Sương Hàng cười gật đầu, "Thật ra Tiểu Bạch cũng ở trên thuyền hàng dạ, nhưng không ở trong thành Thùy Mục, vẫn luôn du đãng bên kia thành Thùy Củng, quá nửa là muốn tìm tên mặt dài kia gây phiền toái. Cho nên lúc đó ngươi từ chối đề nghị của Tiểu Bạch, là lựa chọn rất sáng suốt, bằng không Phi Thăng thành và tòa thiên hạ thứ năm sẽ đại động can qua, chưa chắc tất cả đều là chuyện xấu đối với kiếm tu Phi Thăng thành, nói không chừng còn có thể trong vòng trăm năm, thế như chẻ tre, có thể lấy lực một thành, đối kháng thế lực ba giáo, còn không rơi xuống hạ phong. Chỉ là kể từ đó, những bố cục lâu dài ổn định hành cung nghỉ mát, một phần đại nghiệp thiên thu giúp thành Phi Thăng sừng sững không ngã, chỉ sợ sẽ thất bại trong gang tấc."
+- Tất cả có một trăm lẻ tám phủ đệ. Khi vừa bước vào Động Phủ cảnh, ta đã nghĩ, nếu mai sau làm cung chủ Tuế Trừ cung, Tổ Sư đường phải có một trăm lẻ tám vị đích truyền, mỗi người ở một phủ đệ, cảnh giới và đạo pháp đều không tầm thường. Đáng tiếc đến nay vẫn chưa thành. Phủ đệ dễ kiếm, tiền dễ kiếm, lòng người thì như nước chảy. Không ít tu sĩ có tư chất tốt cứ tính toán được mất, hiềm phủ đệ nhỏ, chê thứ bậc thấp, rồi lần lượt thành khách qua đường.
 
-Trần Bình An có chút không biết nói gì để chống đỡ, thế cho nên một người không nhịn được, ngay trước mặt Trữ Diêu, đều phải lấy ra một bầu rượu, sau khi uống sảng khoái một ngụm rượu, mới có thể áp chế sự sợ hãi.
+Hắn cười:
 
-Lúc ấy từ chối mua bán của chưởng quầy quán trọ kia, thật ra Trần Bình An thật sự không nghĩ nhiều, chỉ là đơn thuần không hy vọng bên thành Phi Thăng tự nhiên xảy ra chuyện, phiêu lưu đã là kỳ ngộ, kỳ ngộ cũng sẽ là phiêu lưu, đạo lý này thật sự quá đơn giản. Một chưởng quầy trẻ tuổi ẩn nhẫn mấy trăm năm ở Đảo Huyền sơn, hay là người thủ thành trừ cung năm đó, hoàn toàn không biết gốc không biết ngọn, Trần Bình An không tin được.
+- Người ta gọi Tuế Trừ cung là hang thiếu niên, ta vui lòng nhận. Ta dùng cái tên ấy nhắc môn nhân rằng khí phách thiếu niên quý nhất, chớ để thế đạo mài mòn.
 
-Trữ Diêu có điều đoán, nhưng không dám xác định, ánh mắt hỏi Trần Bình An.
+Ngô Sương Hàng cả đời tu hành chăm chỉ, chẳng dám lười biếng, nên thường thấy mình còn thiếu việc đọc sách. Khi rảnh trên núi, hắn thắp hương rồi nhàn nhã đọc thơ Ngọc Khê[?]. Mỗi lần xuống núi giết người, hắn còn giở từ Tô Tử ra đọc cho thêm hứng.
 
-Trần Bình An gật gật đầu, bất đắc dĩ nói: "Chính là người kia."
+Trần Bình An bỗng hỏi:
 
-Tùy tiện kiểm tra ký ức, chuyện cũ rõ ràng trước mắt, mở ở quán trọ nhỏ cuối một ngõ nhỏ của Đảo Huyền sơn, Trần Bình An nhớ rõ mỗi lần qua bên kia đặt chân, thấy người trẻ tuổi đứng ở phía sau quầy, giống như đều lười biếng, mà chưởng quầy trẻ tuổi mỗi lần nói chuyện với Trần Bình An, đều vẻ mặt ý cười, hết sức hòa khí sinh tài.
+- Chưởng quầy quán trọ Quán Tước ở Đảo Huyền sơn, tên thật là gì?
 
-Ngô Sương Hàng một câu nói toạc ra thiên cơ, "Thật ra năm đó Tiểu Bạch nhìn ngươi rất thuận mắt, liền thuận tay giúp ngươi "Che giấu" một phần võ vận khí, chồng lên nhau, cho nên ở bên Hoàng Lương Phúc Địa, mới có thể trực tiếp dọa sợ con chim sẻ kia. Yên tâm, việc này không có tính toán gì, thuần túy là Tiểu Bạch cảm thấy người muốn tìm tìm không được, tiền cũng không kiếm được mấy người, cuộc sống trôi qua quá nhàm chán. Sau đó ngươi làm Ẩn Quan, Tiểu Bạch vẫn rất vui mừng, ở bên ta, nói ánh mắt nhìn người của hắn không kém."
+- Không nhắc tên thật, Tiểu Bạch sẽ không vui. Trên gia phả kim ngọc Tuế Trừ cung của ta, hắn tên Bạch Lạc, chữ Lạc trong “lên lên xuống xuống”[?].
 
-Trần Bình An lại uống hớp rượu.
+Trần Bình An chấn động. Hắn hạ giọng, hỏi lại câu nghe có vẻ thừa:
 
-Quế phu nhân năm đó bảo mình đặt chân ở khách sạn Quán Tước? Có phải nàng sớm phát hiện hay không?
+- Lên lên xuống xuống, lên xuống xuống[?]?
 
-Hạo Nhiên Thiên Hạ, tổ đình binh gia Trung Thổ có tòa võ miếu, có võ miếu Thập Triết kia bồi tự.
+Ngô Sương Hàng gật đầu:
 
-Nhưng cho dù là người đọc sách hậu thế Hạo Nhiên, đối với cái này cũng có nhiều chê trách, đối với người của Phó Tự, thì có dị nghị, đối với Võ miếu mười mấy người, ít nhất là một nửa chọn lựa, càng có dị nghị, cảm thấy căn bản không nên chọn vào trong đó, đối với binh gia đại gia bồi tự sau này không ngừng bổ sung, tăng thêm bảy mươi hai danh tướng, chia làm trên điện mười người cùng hai mươi hai người hai mươi lăm người., Cùng hưởng thụ hương khói, càng làm cho không ít người đời sau đều cho là đúng, mỗi người đều chấp nhận ý kiến của mình, ồn ào đến lợi hại. Hơn nữa trong lúc này còn có một vụ án, văn miếu Trung Thổ bên kia không ngừng có thánh hiền nho gia tuyên bố, đưa ra lẽ ra nên "người lấy công nghiệp không tỳ vết", điều này khiến cho không ít danh tướng chiến công mệt mỏi lại giết chóc quá nặng, hoặc là bị hạ thấp thần vị, hoặc là trực tiếp bị trừ bỏ thần vị. Điều này khiến cho một người nào đó trong võ miếu Thập Triết, thần vị từ chủ điện dời ra, chuyển đi một trong hai mùa.
+- Tiểu Bạch cũng ở trên Dạ Hàng thuyền, nhưng không ở thành Thùy Mục, cứ quanh quẩn bên thành Thùy Củng, chắc muốn tìm tên mặt dài kia gây chuyện. Năm ấy ngươi từ chối đề nghị của hắn là sáng suốt. Nếu nhận lời, Phi Thăng thành và thiên hạ thứ năm sẽ dấy lên sóng gió. Chưa chắc đó là điều xấu cho kiếm tu Phi Thăng thành; có khi trong trăm năm họ còn có thể lấy sức một thành chống lại thế lực ba giáo. Nhưng những sắp đặt lâu dài của hành cung tránh nóng, giúp Phi Thăng thành đứng vững ngàn năm, e sẽ đổ vỡ ngay trước khi thành.
 
-Vốn dĩ người này muốn mất cả tư cách bồi tự hai dật, cuối cùng nghe đồn là văn miếu có hai người cùng nhau khóc lóc om sòm lăn lộn, mới bác bỏ đề nghị kia, lấy biện pháp hòa giải rút khỏi chủ điện, nhưng mà ở lại hai hào, chỉ là đứng hàng danh tướng hạng bốn.
+Trần Bình An không biết nói gì, ngay trước mặt Ninh Diêu cũng phải lấy bầu rượu ra uống một ngụm mới nén được cơn sợ. Năm ấy hắn không nghĩ sâu xa đến vậy. Hắn chỉ không muốn Phi Thăng thành tự nhiên gặp biến cố. Hiểm nguy có thể thành cơ duyên, cơ duyên cũng có thể hóa hiểm nguy. Một chưởng quầy trẻ tuổi nhẫn nhịn mấy trăm năm ở Đảo Huyền sơn, lại từng là người giữ thành của Tuế Trừ cung, lai lịch chẳng rõ, hắn không tin được.
 
-Cái này vẫn như cũ khiến tu sĩ binh gia đời sau ôm lấy bất bình, nói văn miếu sàng chọn ra những kẻ gọi là danh tướng, mưu sĩ quá nhiều, chỉ tính là tài năng của Vương Tá, lại tuyệt đối không phải cái gì, trong bảy mươi hai người, ít nhất một nửa xách giày cho người nọ cũng không xứng, còn lại một nửa, lại có một nửa cho người nọ dắt ngựa cũng không xứng, còn lại một nửa, đều không có mặt mũi cùng người nọ chen thân mười Triết võ miếu.
+Ninh Diêu dường như đoán ra điều gì, đưa mắt hỏi. Trần Bình An gật đầu bất đắc dĩ:
 
-Chưởng quỹ khách sạn Quán Tước gì đó, người thủ thành năm nào, Tiểu Bạch gì đó trong Thanh Minh thiên hạ.
+- Chính là người đó.
 
-Cái gì mà Bạch Lạc.
+Quán trọ nhỏ ở cuối con ngõ Đảo Huyền sơn hiện rõ trong trí nhớ hắn. Chàng chưởng quầy sau quầy thường có vẻ biếng nhác, nhưng lần nào gặp Trần Bình An cũng cười hòa nhã, trông như người chỉ mong làm ăn phát tài.
 
-Là Bạch Khởi kia!
+Ngô Sương Hàng nói thẳng:
 
-Về phần người này làm sao đi Thanh Minh Thiên Hạ, lại như thế nào thành phụ tá đắc lực của Ngô Sương, đại khái liền là trời mới biết.
+- Tiểu Bạch vốn thấy ngươi thuận mắt nên tiện tay giúp ngươi giấu đi một phần võ vận, tích lũy lại. Bởi thế ở Hoàng Lương phúc địa, ngươi mới dọa được con chim sẻ kia. Yên tâm, hắn không tính toán gì. Hắn tìm không ra người muốn tìm, kiếm cũng chẳng được bao tiền, cuộc sống quá buồn chán thôi. Sau này ngươi làm Ẩn Quan, hắn mừng lắm, còn bảo với ta mắt nhìn người của hắn không tệ.
 
-Trần Bình An cũng không muốn hỏi nhiều một câu.
+Trần Bình An lại uống một ngụm rượu. Quế phu nhân năm xưa bảo hắn ở quán trọ Quán Tước, liệu bà đã sớm nhận ra điều gì?
 
-Ngô Sương hàng nói: "Rất nhiều mua dây buộc mình, là bất đắc dĩ."
+Ở Trung Thổ Hạo Nhiên thiên hạ, tổ đình Binh gia có một tòa võ miếu, thờ Võ miếu Thập Triết. Việc chọn người phối hưởng hương khói từ lâu đã gây tranh cãi. Hậu thế không ngừng bàn tán về những người được vào chủ điện, cả bảy mươi hai danh tướng thêm về sau cũng vậy. Có người cho rằng quá nửa trong số ấy chẳng xứng đáng. Văn miếu lại từng nêu nguyên tắc công nghiệp phải không tì vết, khiến những danh tướng có chiến công nhưng sát phạt quá nặng bị hạ thần vị, thậm chí xóa tên. Một vị trong Thập Triết bị dời khỏi chủ điện, chuyển sang hàng phối tự bên ngoài. Nghe nói còn có hai người ở Văn miếu làm ầm lên, vị ấy mới giữ được tư cách phối tự, dù chỉ xếp hàng thứ tư[?].
 
-Là đối với trận chém giết lúc trước, định luận cái quan.
 
-Từng tòa tiểu thiên địa chồng chất lên nhau, vừa để có thể chém giết Ngô Sương Hàng hắn, lại có thể khiến Ngô Sương yên tâm thi triển tu vi cảnh giới thứ mười bốn, căn bản không cần lo lắng khí tượng hợp đạo, bị văn miếu cảm giác.
+Thế mà tu sĩ Binh gia đời sau vẫn bất bình. Theo họ, trong số những danh tướng và mưu sĩ được chọn, quá nhiều người chỉ giỏi giúp vua trị nước, đâu xứng là danh tướng. Trong bảy mươi hai người, một nửa không xứng xách giày cho người nọ; một nửa số còn lại không xứng dắt ngựa; số cuối cùng cũng chẳng đủ tư cách cùng người ấy đứng trong Thập Triết.
 
-Ngô Sương Hàng tiếp tục nói: "Các ngươi hẳn là rất rõ ràng, cuối cùng ta không lựa chọn ngọc đá cùng vỡ, không phải ta hoàn toàn không có sức hoàn thủ, bằng không trừ Trữ Diêu, ba người các ngươi, giết người có thể thành, nhưng các ngươi đều là đại đạo hao tổn, thì xa xa không phải như vậy."
+Chưởng quầy quán trọ Quán Tước, người giữ thành xưa kia của Tuế Trừ cung, Tiểu Bạch ở Thanh Minh thiên hạ, Bạch Lạc... Tất cả chỉ là một người: Bạch Khởi.
 
-Trần Bình An nói: "Chỉ nhiêu đó thôi sao?"
+Hắn đến Thanh Minh thiên hạ bằng cách nào, rồi trở thành cánh tay đắc lực của Ngô Sương Hàng ra sao, Trần Bình An không biết, cũng chẳng muốn hỏi.
 
-Không nói một đoạn mũi kiếm Thái Bạch đã gần như thoát ly thân kiếm Dạ Du, muốn một lần nữa luyện chế như lúc ban đầu, hao phí thời gian không nói, nói không chừng còn muốn Trần Bình An nện vào một tòa núi vàng núi bạc, không nói một thân thương thế của Trần Bình An hiện tại, núi sông nơi tiểu thiên địa chấn động, Trần Bình An sau khi chém giết với người ta, cần sử dụng số lần cao thuốc của hiệu thuốc bắc Dương gia, có thể đếm được trên đầu ngón tay. Những thứ này cũng không cần nói, phẩm cấp phi kiếm của Khương Thượng Chân đã ngã cảnh, Thôi Đông Sơn lại ngay cả một bộ túi da tiên nhân lột xác cũng không còn, lúc này nhìn như vân đạm phong khinh, thực ra bị thương rất nặng, nếu không phải Thôi Đông Sơn thuật pháp huyền diệu, đổi thành Luyện khí sĩ Tiên Nhân cảnh bình thường, đã sớm nửa chết nửa sống, có thể giữ được thượng ngũ cảnh hay không cũng khó nói.
+Ngô Sương Hàng nói:
 
-Ngô Sương Hàng cười nói: "Những thứ này đều không cần lo lắng, ta biết nặng nhẹ."
+- Nhiều chuyện tự trói tay mình, cũng là bất đắc dĩ.
 
-Thôi Đông Sơn nếu không giãy thoát gông xiềng túi da này, còn làm sao chen thân Phi Thăng cảnh? Ngô Sương Hàng dám khẳng định, thiếu niên áo trắng làm nửa con Tú Hổ, mấy năm nay thật ra bản thân vẫn luôn tìm kiếm một vị kiếm tu, phải là khởi bước Phi Thăng cảnh, hơn nữa phải là đáng tin cậy, kiếm thuật cực cao, ví dụ như A Lương quan hệ thân cận cùng Văn Thánh nhất mạch? Tả Hữu đồng môn mới có thể yên tâm, để đối phương xuất kiếm, đánh vỡ lao lung.
+Đó là lời hắn kết lại trận chém giết vừa rồi. Những tiểu thiên địa chồng lên nhau vừa giúp đối phương có thể chém hắn, vừa cho hắn yên tâm vận dụng tu vi cảnh giới mười bốn mà không sợ khí tượng hợp đạo bị Văn miếu phát hiện.
 
-Về phần một đoạn phi kiếm lá liền hạ cảnh, đương nhiên tổn thất thật lớn, chẳng qua chỉ cần Khương Thượng Chân tiến thân Phi Thăng cảnh, hai chuyện này đều sẽ giải quyết dễ dàng.
+ - Các ngươi hẳn đã hiểu, cuối cùng ta không chọn ngọc đá cùng tan không có nghĩa ta hết sức chống trả. Ngoại trừ Ninh Diêu, ba người còn lại dù giết được ta cũng sẽ tổn thương đại đạo nặng hơn nhiều.
 
-Chỉ có điều những chuyện này trong lòng biết rõ ràng, nói ra miệng liền tương đối sát phong cảnh, Ngô Sương Hàng cũng không cảm thấy buôn bán với những người trẻ tuổi này, cần mình trả tiền ngay tại chỗ như thế.
+Trần Bình An hỏi:
 
-Huống chi bốn người liên thủ, một người đắp nặn người sứ vỡ sứ, ba người hợp lực chém cảnh giới thứ mười bốn, hành động vĩ đại như vậy, cho dù Ngô Sương hàng chính là người bị chém, hắn cũng cảm thấy cực kỳ thú vị.
+- Chỉ vậy thôi sao?
 
-Sẽ để cho Ngô Sương có chút chờ mong trăm năm sau.
+Nửa đoạn mũi tiên kiếm Thái Bạch đã gần rời khỏi thân kiếm Dạ Du, muốn luyện lại như cũ không biết tốn bao lâu, bao nhiêu tiền. Còn thương thế trên người Trần Bình An, núi sông trong tiểu thiên địa đều chấn động; trước nay sau một trận đánh, hắn hiếm khi phải dùng đến cao thuốc tiệm Dương gia như hôm nay. Nhưng những thứ ấy cũng chưa phải tất cả. Phẩm cấp phi kiếm của Khương Thượng Chân đã tụt một cảnh. Thôi Đông Sơn mất cả lớp vỏ tiên nhân lột xác, nhìn có vẻ thản nhiên nhưng thương thế rất nặng. Nếu là một tu sĩ Tiên Nhân cảnh bình thường, e đã nửa sống nửa chết, giữ được thượng ngũ cảnh cũng khó.
 
-Chỉ là không biết trăm năm ngàn năm sau, đám người trẻ tuổi đều đã Phi Thăng cảnh, như vậy chính là Tứ Phi Thăng, trong đó có ba kiếm tu?
+ - Những thứ đó không cần lo, ta biết chừng mực, - Ngô Sương Hàng cười.
 
-Có thể là người đời sau nói đến việc này, sẽ nói một câu như vậy hay không.
+Hắn thừa biết nếu không thoát khỏi chiếc lồng của lớp vỏ ấy, Thôi Đông Sơn khó lòng bước vào Phi Thăng cảnh. Hẳn thiếu niên áo trắng, nửa thân Tú Hổ này, bấy lâu vẫn tìm một kiếm tu Phi Thăng cảnh đáng tin, kiếm thuật đủ cao để chém vỡ lao tù. A Lương hay đồng môn Tả Hữu của Văn Thánh nhất mạch đều là người có thể giao phó việc đó. Phi kiếm của Khương Thượng Chân tụt phẩm cấp tất nhiên là tổn thất lớn, nhưng khi hắn bước vào Phi Thăng cảnh, chuyện này sẽ dễ giải quyết hơn.
 
-Tuế Trừ cung từng có người tên là Ngô Sương hàng, một người dốc sức chiến đấu với Trần Bình An, Trữ Diêu, Khương Thượng Chân, Thôi Đông Sơn?
+Những điều ai cũng hiểu ấy, Ngô Sương Hàng không nói thẳng. Khi mua bán với người trẻ tuổi, hắn chẳng thấy cần phải trả ngay từng khoản trước mặt họ. Vả lại, bốn người đã liên thủ, một người đập vỡ thân người sứ, ba người cùng chém một tu sĩ cảnh giới mười bốn. Là người bị chém, hắn vẫn thấy chuyện ấy thú vị. Hắn thậm chí mong trăm năm sau, ngàn năm sau, khi cả bốn đều đã Phi Thăng, trong đó có ba kiếm tu, người đời sẽ kể: năm xưa Tuế Trừ cung có Ngô Sương Hàng một mình giao chiến cùng Trần Bình An, Ninh Diêu, Khương Thượng Chân, Thôi Đông Sơn. Nghe cũng oai phong.
 
-Tráng hán.
+Hắn bật cười, hiếm hoi lấy một bầu rượu ra uống, rồi chậm rãi kể chuyện xưa:
 
-Ngô Sương Hàng cười lớn một tiếng, phá lệ lấy ra một bầu rượu, uống sảng khoái, bắt đầu êm tai nói ra một ít lão hoàng lịch, "Sau khi Tuế Trừ Cung có ta, rất khác nhau, không đến trăm năm thời gian, rất nhanh đã quật khởi, phải biết rằng lúc ta lúc ấy mới là Kim Đan cảnh, cũng đã là một tiên sinh tài thần gia của một phòng thu chi tông môn, đợi đến khi chen thân Nguyên Anh, lại kiêm chức chưởng luật, đương nhiên, cái này cùng Tuế Trừ Cung lúc ấy chỉ là đỉnh núi hạng hai, quan hệ không nhỏ. Nhưng các ngươi hẳn đã lật qua hồ sơ bí mật, một tu sĩ Kim Đan Phù Lục, trong quá trình bắt đôi chém giết, chém giết một vị Nguyên Anh kiếm tu, cùng với Nguyên Anh, lúc đó từng đánh chết hai vị Ngọc Phác Cảnh, không phải là ta tự khen, không phải ai cũng có thể làm được."
+ - Từ khi có ta, Tuế Trừ cung thay đổi hẳn, chưa đầy trăm năm đã quật khởi. Khi ấy ta mới Kim Đan cảnh mà đã là người giữ sổ sách, lo tiền bạc của tông môn. Lên Nguyên Anh, ta kiêm luôn chưởng luật. Dĩ nhiên cũng vì Tuế Trừ cung thuở đó chỉ là một đỉnh núi hạng hai. Nhưng hẳn các ngươi đã xem hồ sơ: một phù tu Kim Đan như ta từng giết một kiếm tu Nguyên Anh; lên Nguyên Anh lại giết hai tu sĩ Ngọc Phác. Chẳng phải khoe khoang, việc ấy đâu phải ai cũng làm được.
 
-"Ta trời sinh tính cẩn thận, trên đường tu hành có một ít ngoài ý muốn, nhìn như hung hiểm, thật ra đều không tính là gì, nhưng ta như thế, không ý nghĩa người bên cạnh cũng là như thế, cho nên có nữ tử, ở trong quá trình xuống núi rèn luyện, ta đã ngộ sát hai vị Luyện khí sĩ, hai người đều là quan viên đạo điệp của triều đình thế tục, trong quá trình chém giết, còn hại hơn mười mấy người vô tội phàm tục, món nợ này coi như ở trên đầu nàng, cái này thật ra không tính là quá phận. Cho nên ta không thể không đi một chuyến dưới chân núi, giúp đỡ nàng chu toàn khắp nơi, vốn các phương diện đều đã bị ta dẹp yên, người thiết lập phía sau màn, đều bị ta tìm hiểu nguồn gốc tìm được rồi."
+Hắn vốn cẩn thận. Những lần ngoài ý muốn trên đường tu hành, nhìn nguy hiểm nhưng đối với hắn đều chưa đến nỗi. Người bên cạnh hắn thì không như vậy.
 
-Nữ tử kia, chính là đạo lữ Ngô Sương hàng trên núi, tại tuế trừ cung, nàng là một nữ tử tư chất tu hành rất bình thường, dung mạo cũng rất bình thường.
+ - Năm đó có một nữ tử xuống núi rèn luyện, ngộ sát hai luyện khí sĩ có đạo điệp của triều đình, trong lúc giao tranh còn khiến hơn mười dân thường vô tội chết theo. Món nợ ấy tính lên đầu nàng cũng không oan. Ta đành xuống núi dàn xếp. Các phía đã gần thu xếp ổn thỏa, kẻ đứng sau bày cục ta cũng lần theo manh mối mà tìm ra.
 
-Đó là một bố cục do tu sĩ trên núi thiết trí, đương nhiên là nhằm vào Ngô Sương hàng, một nữ tử tư sắc thường thường, tư chất tu hành càng không tính là quá tốt, còn không đáng người phía sau màn hưng sư động chúng như thế.
+Nữ tử ấy là đạo lữ của Ngô Sương Hàng. Ở Tuế Trừ cung, nàng chỉ là một tu sĩ tư chất bình thường, dung mạo cũng chẳng nổi bật. Bố cục ấy rõ ràng nhằm vào hắn; không ai hao tâm tổn sức như vậy chỉ vì nàng. Nhưng càng truy xét, hắn càng động tới Bạch Ngọc Kinh, cuối cùng chọc phải Nhị chưởng giáo Dư Đấu, người được gọi là vô địch. Ngay kẻ giăng bẫy có lẽ cũng không ngờ cuộc vui lại lớn đến vậy. Khi ấy Ngô Sương Hàng mới là Nguyên Anh.
 
-Rút dây động rừng, cuối cùng Ngô Sương Hàng chọc Bạch Ngọc Kinh Nhị chưởng giáo, thực sự là dư đấu vô địch. Ngay cả người bố cục phía sau màn, cũng cảm thấy là một niềm vui ngoài ý muốn.
+Dư Đấu cai quản Bạch Ngọc Kinh một trăm năm, cuối cùng đưa cho hắn hai con đường. Hoặc đánh trống trời, rồi bị Dư Đấu đánh chết. Hoặc giao nữ tử ấy ra chịu đạo luật, hồn phi phách tán; Ngô Sương Hàng đứng nhìn thì có thể sống.
 
-Mà lúc đó Ngô Sương hàng, mới là một vị tu sĩ Nguyên Anh cảnh.
+Ngô Sương Hàng bỗng kể sang chuyện khác:
 
-Đạo lão nhị chưởng quản Bạch Ngọc Kinh một trăm năm, cuối cùng cho Ngô Sương Hàng một lựa chọn, hoặc là gõ trống trời, lại bị dư đấu của hắn đánh chết.
+ - Tam chưởng giáo của chúng ta lúc rảnh cũng từng bày một ván vấn tâm cho tiểu sư đệ. Chỉ vướng một chỗ rất nhỏ trong đạo tâm, thiếu niên ấy mãi không khiến vị sư huynh kia vừa lòng. Nếu vượt qua, hắn có thể nhận một phần tiên duyên, một bước lên Ngọc Phác cảnh. Giả như trên tâm cảnh hắn quyết đoán hơn ngươi một bậc, rồi vẫn làm việc giống ngươi, tự chuốc lấy phiền phức, Lục Trầm sẽ nhìn hắn bằng con mắt khác.
 
-Hoặc là giao nữ tử kia ra, dựa theo đạo luật, hồn phi phách tán. Ngô Sương Hàng ngươi chỉ cần khoanh tay đứng nhìn, liền có thể không cần chết.
+Trần Bình An hỏi:
 
-Ngô Sương Hàng đột nhiên nói ra một câu ngoài đề: "Vị Tam chưởng giáo kia của chúng ta trong lúc rảnh rỗi, cũng thiết trí một vấn tâm cục cho tiểu sư đệ của hắn, chỉ là chỗ rất nhỏ của đạo tâm, thủy chung không có làm cho vị tiểu sư huynh này hài lòng. Bằng không thiếu niên kia, lúc ấy có thể đạt được một cọc tiên duyên, có thể một bước lên trời, chen thân Ngọc Phác cảnh. Nếu như hắn có thể ở trên tâm cảnh không dây dưa dài dòng, so với ngươi thắng được một bậc, sau đó lại cùng ngươi làm chuyện đồng dạng, nhìn như tự tìm phiền toái, làm chút ít chuyện dư thừa, Lục Trầm liền nguyện ý liếc mắt cao nhìn hắn một cái."
+ - Người mang đạo hiệu Sơn Thanh?
 
-Trần Bình An nói: "Là đạo hiệu Sơn Thanh kia?"
+Hắn cũng thuộc mười người trẻ tuổi nổi bật của các thiên hạ. Ngô Sương Hàng chỉ cười, nâng bầu rượu chỉ Ninh Diêu. Nàng lúc này mới thuận miệng nói:
 
-Cùng là một trong mười người trẻ tuổi của vài tòa thiên hạ.
+ - Hắn làm việc chẳng ra sao. Ta chém mấy kiếm, hắn phải tránh đi bế quan mấy năm.
 
-Ngô Sương Hàng cười cầm bầu rượu lên, chỉ chỉ cô gái bên cạnh Trần Bình An.
+Khương Thượng Chân nãy giờ vểnh tai nghe, lập tức thì thầm:
 
-Trữ Diêu thẳng đến giờ phút này, mới thuận miệng nói, "Người này hành sự, không quá địa đạo, bị ta chém mấy kiếm, tránh đi bế quan vài năm."
+ - Bảo trọng, bảo trọng.
 
-Khương Thượng Chân vẫn luôn vểnh tai nghe lén đến đây, lập tức nhỏ giọng lặp lại hai chữ: "Bảo trọng, bảo trọng."
+Ngô Sương Hàng tựa lan can, nhấp một ngụm rượu rồi thôi, nheo mắt nhìn sơn thủy Tuế Trừ cung phía xa:
 
-Ngô Sương Hàng dựa chéo vào lan can, chỉ là uống một ngụm, rồi không uống rượu nữa, nheo mắt nhìn về phía từng chỗ sơn thủy hình thắng của Trừ cung phương xa, mỉm cười nói: "Phải biết rằng, trước khi sự kiện đó phát sinh, ta được coi là tu sĩ đạo môn có khí tượng thánh hiền nho gia nhất của Thanh Minh Thiên Hạ, hơn nữa còn có hy vọng luyện ra một hai chữ bản mạng, bởi vì ta tin tưởng vững chắc tất cả mọi chuyện thế gian, không phải rõ ràng, đúng sai rõ ràng, trắng đen rõ ràng."
+ - Trước chuyện đó, ở Thanh Minh thiên hạ, người ta coi ta là tu sĩ Đạo môn có khí tượng của thánh hiền Nho gia nhất. Ta thậm chí có hy vọng luyện thành một hai chữ bản mệnh. Bởi ta tin mọi chuyện thế gian đều có ranh giới rạch ròi, đúng sai rõ ràng, trắng đen phân minh.
 
-Sơn thủy vẫn còn đó, người đã là khách qua đường.
+Núi sông vẫn đó, người xưa đã hóa khách qua đường. Vì thế hắn mới nói: trong lòng mỗi người đều có một hồ Thư Giản.
 
-Cho nên trước khi Ngô Sương hàng mới nói câu kia.
+Với Khương Thượng Chân, có lẽ đó là người con gái yếu đuối tên Hành Vu, năm này qua năm khác vẫn quẩn quanh trong lòng. Cũng có thể là Tổ Sư đường Thần Cương phong từng đông vui, nay vắng bóng người, không còn tiếng mắng hay tiếng ghế đổ.
 
-Trong lòng mỗi người đều có một tòa Thư Giản hồ.
+Với Thôi Đông Sơn, có thể là một tiên sinh dạy học túng thiếu, đầy bụng chữ nghĩa mà vẫn phải chịu đói, dẫn thiếu niên mới quen đi qua phố hẹp ngõ nhỏ, giữa tiếng gà chó và khói bếp. Hoặc là người đọc sách trẻ tuổi năm xưa còn thay thầy giảng bài trong trường tư; ngoảnh đi ngoảnh lại, học trò dưới trướng đã rời đi, chẳng ai quay đầu.
 
-Có lẽ Khương Thượng Chân sẽ có một nữ tử yếu đuối như Hành Vu, duyên dáng yêu kiều, năm này qua năm khác bồi hồi không đi.
+Với vị lão kiếm tiên từ Bà Sa châu về quê, đó có thể là sân nhà họ Tào ở ngõ Nê Bình. Trong trận mưa lớn, ngoảnh đầu như thấy người mẹ cầm chổi đứng bên giếng trời. Khoảng sân bốn phía nước mưa chảy về ấy chính là một hồ Thư Giản, khiến lão kiếm tiên sống cả ngàn năm, lòng cứng như sắt, vẫn mờ mắt gọi khẽ: “Mẹ ơi, mẹ ngốc của con.”
 
-Có thể là Tổ Sư đường của Thần Cương Phong, từ lúc náo nhiệt trước kia, trở nên không một bóng người, không còn một câu mắng, cũng không có người ngã ghế.
+Có khi hồ Thư Giản chỉ là bãi tha ma làng quê, nơi một tiểu cô nương hoạt bát, đã là quỷ mà vẫn sợ quỷ, từng ở đó. Nàng rời khỏi nhân gian rồi, một kiếm khách trở lại chốn cũ không đến nỗi đau đứt ruột, nhưng suốt một đêm ngồi một mình, không dám uống rượu.
 
-Có thể Thôi Đông Sơn trong lòng Thư Giản hồ, sẽ có tiên sinh dạy học trong túi ngượng ngùng, có một bụng học vấn, vẫn như cũ đói bụng, mang theo thiếu niên lần đầu gặp mặt, cùng nhau đi qua phố hẹp ngõ nhỏ tiếng gà gáy chó sủa, khói bếp lượn lờ.
+Nó cũng có thể là bóng người giữ sổ sách cô độc cúi xuống vốc nước rửa mặt bên hồ. Hoặc là một thiếu niên trên bàn rượu giữa đường xa, bảo rằng mình còn quá nhỏ. Hoặc là nữ tử theo cả tòa thành đi xa, tựa vầng trăng đầy nước mắt, nhìn về người trên đầu tường. Người ấy đã mất cả khuôn mặt lẫn thân xác, vậy mà dường như vẫn cười, ra sức vẫy tay, bảo người có cảnh giới, kiếm thuật cao hơn mình đừng lo, cũng đừng tự trách.
 
-Có thể là năm đó ở trường tư, có một người đọc sách trẻ tuổi hăng hái, một khắc trước còn đang thay thầy dạy học, chớp mắt sau, mấy người nghe giảng bài dưới trướng đều đã đi xa, không quay đầu lại.
+Trên lầu im phăng phắc. Mỗi người theo đuổi một ý nghĩ. Trận đối đầu sống chết vừa hóa thành cuộc trò chuyện, thậm chí có cơ hội làm ăn, lập minh ước, nhưng dưới vẻ ôn hòa ấy, cung vẫn giương, nước ngầm vẫn chảy. Hai phía có thể lại phân sinh tử bất cứ lúc nào, không cần tranh cãi hay trợn mắt mới xảy ra chuyện.
 
-Có thể là một vị lão kiếm tiên Bà Sa châu đi xa về quê, ở trong nhà tổ Tào gia ngõ Nê Bình, quay đầu nhìn lại, giống như thấy được phụ nhân cầm chổi trong tay. Ở trong trời mưa to đó, chỗ giếng trời nhỏ bốn nước quy đường kia, chính là một hồ Thư Giản, dạy trực giáo một vị lão kiếm tiên sống trăm ngàn năm sớm đã thiết thạch tâm địa, khi quay đầu cũng phải tầm mắt mơ hồ, nhẹ giọng lẩm bẩm, mẫu thân, mẫu thân ngốc ơi.
+Ngô Sương Hàng thu lại suy nghĩ, chỉ lá bùa xanh, nói với Trần Bình An:
 
-Một chỗ Thư Giản hồ, có thể chỉ là bãi tha ma hương dã tầm thường kia, từng có một tiểu cô nương hoạt bát đáng yêu, là quỷ lại sợ quỷ nhất, ở sau khi nàng hoàn toàn rời khỏi nhân gian, lại có thể khiến một kiếm khách lại du ngoạn cố địa, không đến mức đau lòng như thế nào giật thót tim gan, chỉ là một đêm ngồi một mình, không dám uống rượu.
+ - Cảnh giới mười bốn của ta hợp đạo nhân hòa. Chỉ cần ta và đạo lữ Thiên Nhiên không cùng bị giết một lúc, cả hai sẽ không chết. Đại đạo tổn hại bao nhiêu, khôi phục cảnh giới thế nào, đó là căn bản của ta, ta không thể nói rõ. Nhưng trận luận bàn hôm nay khiến các ngươi chịu tổn thất, ta sẽ bồi thường từng món. Chẳng hạn lá Thi Giải phù này, nó có thể giúp một Địa tiên thọ mệnh sắp tận, vô vọng vào thượng ngũ cảnh, chuyển thành quỷ tiên, thậm chí có cơ hội bước vào Ngọc Phác. Sau đó có đắp kim thân, chuyển sang làm thần linh sơn thủy hay đi lại từ đầu trên con đường khác, tùy ngươi định đoạt. Bản thân chất liệu lá bùa đã rất quý. Coi như bồi thường thương thế của ngươi.
 
-Có thể là một vị tiên sinh phòng thu chi lẻ loi, ở bên hồ vốc nước rửa mặt. Có thể là thiếu niên nào đó thời điểm sớm hơn, ở trên một bàn rượu trên đường xa, nói mình tuổi còn quá nhỏ.
+Trần Bình An lúc ấy mới vẫy tay thu bùa vào tay áo.
 
-Có thể là một vị nữ tử theo thành đi xa, tựa như trăng trên trời, mặt đầy nước mắt, nhìn trên đầu tường kia, một người trong lòng ngay cả khuôn mặt, thân hình thể phách đều đã mất đi, vẫn như cũ như có nét mặt tươi cười, dùng sức phất tay cáo biệt cùng nàng, để cho cô gái rõ ràng cảnh giới cao hơn, kiếm thuật cao hơn kia tuyệt đối không nên lo lắng, càng không nên áy náy.
+Ngô Sương Hàng nói tiếp:
 
-Lầu một yên lặng.
+- Khương Thượng Chân và Thôi tiên sinh xuất hiện đột ngột là nhờ Tam Sơn phù. Cách vẽ không sai, chỉ tiếc giấy bùa quá kém, chịu không nổi nhiều đạo ý. Thành ra chuyến Tam Sơn Viễn Du giúp ích cho thần hồn ba người các ngươi chẳng được bao nhiêu.
 
-Ai cũng có tâm tư riêng.
+Hắn lại lấy ra bốn lá Hàng Chân Thanh Lục[?], thứ ngay cả ở Bạch Ngọc Kinh cũng hiếm, vung tay đưa cho Khương Thượng Chân và Thôi Đông Sơn. Ở Hạo Nhiên thiên hạ, những đạo môn hạ tông thuộc ba mạch Bạch Ngọc Kinh như Thần Cáo tông Bảo Bình châu hay Thái Bình sơn Đồng Diệp châu, hễ có người bước lên Thiên Quân đều đốt loại phù ấy để kính mời chưởng giáo tổ sư. Chừng đó đủ thấy nó quý giá ra sao.
 
-Lúc trước song phương giằng co, nhìn như từ sinh tử đối mặt, biến thành chuyện trò vui vẻ, thậm chí có hi vọng thành mua bán, ký kết minh ước, nhưng kỳ thật vẫn giương cung bạt kiếm, dòng nước ngầm cuồn cuộn, song phương tùy thời đều phải tiếp tục phân sinh tử, cũng không cần một lời không hợp, không cần ai trợn mắt nhìn nhau, sẽ chết người.
+Thấy vẻ mặt Trần Bình An, Ngô Sương Hàng cười:
 
-Ngô Sương thu hồi một chút suy nghĩ, chỉ chỉ tấm phù lục màu xanh, nói với Trần Bình An: "Hợp đạo nhân hòa cảnh giới thứ mười bốn của ta, chỉ cần ta cùng đạo lữ thiên nhiên, không đồng thời bị giết, thì hai người đều không chết. Về phần đại đạo trong đó tổn hại bao nhiêu, cùng với phương pháp khôi phục cảnh giới của ta, quá mức đề cập đại đạo căn bản, sẽ không nói rõ với ngươi. Về một hồi luận bàn hôm nay, mấy người các ngươi tổn hại, ta tự sẽ bồi thường từng cái một, ví dụ như tấm phù lục Thi Giải này, trừ có thể khiến một vị Địa tiên vô vọng thượng ngũ cảnh mệnh không còn bao lâu, chuyển thành quỷ tiên chi tư, còn có thể chen thân Ngọc Phác Cảnh, sau đó có đắp nặn kim thân hay không, chuyển đi đảm nhiệm sơn thủy thần linh, từ đoạn đầu lộ sửa đạo, đổi đường tiếp tục lên cao, ngươi đều có thể tùy ý. Hơn nữa phù lục này quý trọng, còn ở bản thân chất liệu lá bùa. Đây là bồi thường đối với thể phách bị thương."
+- Chỉ vậy thôi.
 
-Trần Bình An lúc này mới ngoắc tay thu phù lục vào trong tay áo.
+Trần Bình An cũng cười. Đại tu sĩ cảnh giới mười bốn mà keo kiệt đến thế, ai tin nổi?
 
-Ngô Sương hàng tiếp tục nói: "Khương Thượng Chân cùng Thôi tiên sinh, sở dĩ có thể đột ngột hiện thân, đều là lấy ra tấm Tam Sơn Phù kia, phương pháp vẽ bùa, cũng không vấn đề, đáng tiếc vẫn là vấn đề kia, chất liệu phù lục quá kém, không chịu nổi quá nhiều đạo ý, cho nên Tam Sơn Viễn Du có ích lợi đối với thần hồn ba người các ngươi, thật sự quá nhỏ."
+- Trên người ta thật sự chỉ có năm lá. Tổ Sư đường Tuế Trừ cung còn ba lá nữa, hay ngươi theo ta về lấy?
 
-Ngô Sương Hàng lại lấy ra bốn tấm "Hàng Chân Thanh Lục Nhiêm" mà Bạch Ngọc Kinh cũng không dễ nhìn thấy, nhẹ nhàng vung tay áo, ném cho Khương Thượng Chân và Thôi Đông Sơn.
+Hắn thấy rõ ý nghĩ của Trần Bình An, bèn trêu:
 
-Ở Hạo Nhiên Thiên Hạ, toàn bộ đạo môn hạ tông ba mạch Bạch Ngọc Kinh, ví dụ Bảo Bình châu Thần Cáo tông, Đồng Diệp châu Thái Bình sơn, mỗi lần có người chen thân thiên quân, đều sẽ thiêu đốt phù lục này, mời ba vị chưởng giáo tổ sư tự tôn kính của mỗi bên. Trình độ quý giá của nó có thể thấy được phần nào.
+- Ngươi là bằng hữu vong niên với Tôn đạo trưởng. Tam chưởng giáo Bạch Ngọc Kinh gặp ngươi có khi còn muốn ôn chuyện. Mấy năm trước tới Huyền Đô quan, dọc đường hắn nhắc ngươi mãi. Có hai vị bằng hữu như thế, khắp Thanh Minh thiên hạ, chỗ nào ngươi chẳng thể ghé?
 
-Hạ xuống Ngô Sương thoáng nhìn sắc mặt Trần Bình An kia, cười nói: "Chỉ như vậy mà thôi."
+Trần Bình An hỏi Tôn đạo trưởng có khỏe không. Ngô Sương Hàng gật đầu:
 
-Trần Bình An cười ha ha, lừa quỷ à. Đại tu sĩ thập tứ cảnh keo kiệt như thế không nhiều.
+- Vui vẻ lắm.
 
-"Trên người ta thật sự cũng chỉ có năm tấm này, bất quá trong tổ sư đường Trừu Cung còn có ba tấm, không bằng ngươi theo ta cùng đi lấy?"
+Nhớ ra điều gì, hắn khẽ rung hai tay áo. Một vỏ kiếm và cây trượng trúc xanh “Hành Khí Minh” cùng hiện ra, lần lượt bay tới Khương Thượng Chân, Thôi Đông Sơn.
 
-Ngô Sương Hàng mỉm cười, nhìn thấu tâm tư của Trần Bình An, trêu ghẹo nói: "Dù sao ngươi cùng Tôn đạo trưởng cũng là bạn vong niên, nói không chừng vị Tam chưởng giáo Bạch Ngọc Kinh kia của chúng ta nhìn thấy ngươi, còn muốn cùng ngươi ôn chuyện vài phần. Mấy năm trước cùng nhau đi xa Huyền Đô quan, hắn một đường lải nhải ngươi không ít. Có hai vị bằng hữu như vậy, đừng nói là ta năm đó trừ cung, ở đâu không thể đi dạo Thanh Minh Thiên Hạ."
+- Vỏ kiếm luyện từ trảm long đài, tự nó cũng là một tòa phù trận. Ta đã gỡ hết ba mươi sáu tầng cấm chế. Nó vừa đủ ôn dưỡng đoạn phi kiếm Lá Liễu của ngươi. Chưa chắc nâng được phẩm cấp, nhưng coi như quà mừng Khương tông chủ vào Phi Thăng cảnh. Còn cây trượng trúc này là quà gặp mặt Thôi tiên sinh. Công dụng của nó, ngươi tự tìm hiểu.
 
-Trần Bình An hỏi: "Tôn đạo trưởng có khỏe không?"
+Thôi Đông Sơn cầm trượng, Khương Thượng Chân cầm vỏ kiếm. Hai người nhìn nhau cười, thầm nghĩ nếu khi nãy thật sự giết được Ngô Sương Hàng rồi lấy hết bảo vật của hắn, cả đời này e đã giàu đến vô pháp vô thiên.
 
-Ngô Sương Hàng gật đầu nói: "Rất vui vẻ."
+Ngô Sương Hàng lại nói với Ninh Diêu:
 
-Ngô Sương Hàng giống như nhớ tới một chuyện, rung hai tay áo, nháy mắt lại có hai bảo vật hiện thế, một thanh vỏ kiếm, cùng với cây trượng trúc xanh lục "Hành Khí Minh" kia, lại ném cho Khương Thượng Chân cùng Thôi Đông Sơn, "Vỏ kiếm là Trảm Long đài luyện hóa mà thành, vỏ kiếm lại là một tòa phù trận, ta đã thu hồi toàn bộ ba mươi sáu tầng cấm chế, vừa lúc có thể ôn dưỡng một đoạn lá liễu, tăng lên phẩm cấp phi kiếm không làm được, coi như là chúc mừng Khương tông chủ chen thân Phi Thăng cảnh."
+- Sau khi trở về, ta sẽ ban pháp chỉ cho môn nhân Tuế Trừ cung ở thiên hạ thứ năm. Một lần này, họ sẽ dốc sức giúp Phi Thăng thành, kể cả phải bỏ mạng.
 
-"Cây Hành Sơn trượng này, tặng cho Thôi tiên sinh làm quà gặp mặt. Trong đó có nhiều tác dụng kỳ diệu, Thôi tiên sinh có thể tự mình suy nghĩ."
+Dù sao Tuế Trừ cung vẫn là “hang thiếu niên”. Một đồng minh như vậy, nhìn khắp các thiên hạ cũng hiếm. Ninh Diêu lên tiếng cảm ơn.
 
-Thôi Đông Sơn tiếp lấy Lục Trúc trượng, Khương Thượng Chân nắm chặt vỏ kiếm, hai người nhìn nhau cười, trước kia thật muốn làm thịt Ngô Sương hàng, hai chúng ta chẳng phải phát tài, từ nay về sau xa hoa đến vô pháp vô thiên?!
+Ngô Sương Hàng kể rằng khi Thiên Nhiên nương nhờ trong tâm cảnh Ninh Diêu ở Kiếm Khí Trường Thành, nàng đã gặp ba người. Người đầu tiên là kẻ làm cuộc mua bán với hắn. Đổi thành người khác không thể đưa nàng đi, mà có đưa đi cũng đã quá muộn. Nàng còn nói muốn luận bàn đạo pháp với người ấy, rồi bị dọa đến chết khiếp, đến nay vẫn còn nhát gan.
 
-Ngô Sương Hàng lại nói với Trữ Diêu: "Sau khi hồi hương, ta sẽ hạ xuống một đạo pháp chỉ cho đệ tử trong môn phái tòa thiên hạ thứ năm, để bọn họ vì Phi Thăng thành dốc sức một lần, không tiếc sinh tử."
+Trần Bình An gật đầu:
 
-Dù sao cũng là thiếu niên kia quật.
+- Sư đệ Tôn đạo trưởng.
 
-Một đồng minh như vậy, nhìn khắp thiên hạ, tuyệt đối là hiếm có.
+Pháp tượng Ngũ Hành mộc trạch của vị đạo nhân trung niên ấy được luyện từ cây đào tổ của Đại Huyền Đô quan. Ngũ Nhạc sơn căn của Trần Bình An cũng do luyện gạch xanh của đạo quan mà thành. Trong đó có đạo ý làm nền móng cho một mạch kiếm tiên nơi Đại Huyền Đô quan. Vị đạo nhân kia là sư đệ của quán chủ Tôn Hoài Trung, cũng là sư phụ của Tống Mao Lư, người được gọi là “thiên cổ nhất nhân”.
 
-Trữ Diêu nói một tiếng cảm ơn.
+- Hình như nàng còn gặp một lão nhân mang giày rơm, đeo dao chẻ củi, cứ đi mãi khắp nơi, - Ngô Sương Hàng nói.
 
-Ngô Sương Hàng nói: "Tự nhiên ở Kiếm Khí Trường Thành, làm khách ở tâm cảnh của ngươi, trước sau gặp ba người, trong đó người thứ nhất chính là người buôn bán với ta, đổi thành người khác, không mang đi được thiên nhiên, mặc dù mang đi, cũng quá mức lạc hậu. Cho nên ở Kiếm Khí Trường Thành bên kia, tự nhiên thấy được hắn, còn nói muốn luận bàn đạo pháp với nàng, đương nhiên sẽ bị dọa cho chết khiếp, cho tới bây giờ nàng vẫn còn nhát gan."
+Hắn biến ra một cây phất trần, quét thành vòng tròn, tay kia nắm quyền dựng lên:
 
-Trần Bình An gật đầu nói: "Là sư đệ Tôn đạo trưởng."
+- Đi lấy kinh, giày rơm bỏ lại dọc đường. Rốt cuộc ngươi tìm thứ gì[?]?
 
-Ngũ hành mộc trạch, tượng thần của đạo nhân trung niên, là một gốc cây đào tổ tông của Đại Huyền Đô quan mà thành, mà Ngũ nhạc sơn căn của Trần Bình An, là luyện hóa gạch xanh của đạo quan mà thành, trong đó ẩn chứa đạo ý, cũng là nền móng của Kiếm Tiên nhất mạch của Đại Huyền Đô Quan.
+Trần Bình An hơi ngạc nhiên, rồi đáp ngay:
 
-Vị đạo nhân trung niên này là du khách xa có khuôn mặt, là sư đệ của Quán chủ Đô Quán Đại Huyền Tôn Hoài Trung, cũng là vị sư phụ "Thiên Cổ Nhất Nhân" Tống Mao Lư kia.
+- Tìm chỗ an thân lập mệnh chăng? Mà trên đường đời, ai chưa từng bỏ lại đôi giày rơm?
 
-"Hình như nàng còn gặp một người già nua nặng nề, đi giày rơm, treo sài đao, một mực hành tẩu bốn phương."
+Ngô Sương Hàng trao phất trần cho hắn:
 
-Ngô Sương Hàng bỗng nhiên biến ra một cây phất trần, phất phất tay vẽ hình tròn, lại một tay dựng thẳng quyền, cười nói: "Thỉnh kinh chỉ là giày rơm bỏ không, không biết ngươi đang tìm cái gì."
+- Ở quê nhà, ta từng cùng Lục Trầm đi thăm các bậc tôn túc, nhưng hiểu Phật pháp cũng chỉ sơ sơ. Mong sau này ngươi thật lòng học Thiền, đừng trốn Thiền.
 
-Trần Bình An hơi hơi kinh ngạc, vẫn gọn gàng dứt khoát nói: "Không phải là tìm nơi an thân lập mệnh, huống chi đi đường nơi nào không giày rơm bỏ đi."
+Cây phất trần xem thì nhẹ, vào tay lại nặng đến mức Trần Bình An nghiêng cả vai, suýt không nhận nổi. Ngô Sương Hàng bất chợt hỏi:
 
-Ngô Sương hạ xuống cùng Trần Bình An đưa qua phất tử, cười nói: "Ta ở quê nhà, từng cùng Lục Trầm đi khắp tôn túc, nhưng chỉ có thể coi như là hơi thông hiểu Phật pháp. Hi vọng tiểu tử ngươi về sau thành tâm học thiền, đừng trốn thiền."
+- Mười đại đệ tử của Phật Đà, mỗi người đều có một sở trường đứng đầu. La Hầu La, đệ nhất về mật hạnh, rốt cuộc lấy gì làm đầu?
 
-Trần Bình An sau khi tiếp nhận phất trần, thế mà trực tiếp nghiêng lệch đầu vai một cái, thiếu chút nữa không thể tiếp được cây phất nhẹ nhàng ở trong tay Ngô Sương Hàng.
+Trần Bình An thành thật đáp:
 
-Ngô Sương Hàng đột nhiên hỏi: "Thập đại đệ tử của Phật Đà đều có đệ nhất. Xin hỏi đệ nhất La Hầu La tôn giả của Mật Hành lấy cái gì làm đệ nhất?"
+- Lần đầu đọc công án ấy, ta cũng không hiểu vì sao vị tăng nhân kia đáp “không biết”. Về sau hỏi một vị tăng trên núi, ta mới hiểu.
 
-Trần Bình An không cố ý nói lời thật lòng: "Năm đó lần đầu tiên đọc được vụ án Phật môn này trong sách, thật ra cũng không biết vị tăng nhân kia vì sao phải đáp "không biết". Sau đó sau khi hỏi một vị tăng nhân trên núi, mới biết đáp án."
+Đã là mật hạnh, hỏi người ngoài làm sao biết? Tất nhiên chỉ có thể đáp không biết. Đạo lý trên trang sách thật đơn giản, nhưng trong đời có biết bao điều, muốn nhận ra chính mình không biết đã khó vô cùng.
 
-Nếu là Mật Hành, người bên ngoài nghe hỏi như thế, làm sao có thể trả lời? Đương nhiên là không biết.
+Ngô Sương Hàng hỏi tiếp một hơi: thế nào là Vô Phùng tháp, thế nào là người trong tháp; cắt Cát Đằng, mang Tây Quy ý, đoạt cảnh đoạt người ra sao; vì sao lão tăng quát một tiếng mà chỉ một người giật mình; tại sao hạ giọng, che miệng, dựng ngón tay, giơ gậy; thế nào là mặt thật, là kiếm Định Loạn khi dựng trượng mà thiếu Bạch Trạch đồ khi hạ trượng; “đao người sống, kiếm người sống” tham cứu thế nào; thế nào là Tam Huyền Tam Yếu; làm sao chặn đầu lưỡi lão hòa thượng trong thiên hạ, chặn cả việc hướng lên trên[?]? Hết câu này đến câu khác, như không định cho người nghe kịp thở.
 
-Trên sách nói toạc ra đạo lý, hình như rất đơn giản. Chỉ tiếc cuộc đời có nhiều điểm mấu chốt, quá khó để biết được một điều mà mình không biết.
+Trần Bình An thở dài:
 
-Ngô Sương Hàng lại liên tiếp hỏi: "Như thế nào là Vô Phùng Tháp, làm sao là người trong tháp? Làm sao đánh Cát Đằng đi? Làm sao chỉ mang Tây Quy Ý? Làm sao đoạt cảnh lại đoạt người? Vì sao lão tăng vừa quát, chỉ có tăng nhân kinh đảo, chính là cái gọi là tuấn gia tử? Vì sao phải thấp giọng, vì sao phải che miệng không nói? Vì sao phải bóp quyền dựng ngón tay, quát gậy? Làm sao là đồng thời từ biệt? Làm sao là khuôn mặt thật sự? Vì sao dựng gậy có Định Loạn Kiếm, phóng trượng liền không có Bạch Trạch Đồ? Lại làm người sống kiếm người sống đao, làm sao tham? Vì sao đoạn phải đoạn thứ nhất, là quan không cho châm, xe ngựa tư thông? Cái gì gọi là Tam Huyền Tam muốn? Làm sao tọa đoạn đầu lưỡi lão hòa thượng thiên hạ? Làm sao tọa đoạn chuyện hướng lên trên?!"
+- Trong sách đều có ghi. Nếu chỉ học thuộc, ta có thể cho ra hơn ba trăm câu trả lời.
 
-Trần Bình An thở dài, vẫn là thành thật đáp: "Trên sách đều có ghi chép, nếu ta chỉ là học thuộc lòng, những vấn đề này, ta có thể nói ra hơn ba trăm đáp án."
+Dọc đường xa hắn chưa từng ngừng đọc. Chỉ riêng câu “ý Tổ sư từ Tây sang là gì”, hắn đã ghi nhớ, sắp xếp gần trăm cách đáp. Có người biết chín mươi trong trăm điển cố mà vẫn chẳng dám nói mình biết; có người chỉ biết hai, ba đã tưởng mình hiểu hết.
 
-Trên đường xa, đọc sách không ngừng, chỉ là hỏi "Ý đồ của tổ sư Tây Lai như thế nào", Trần Bình An liền nhớ kỹ từng cái, tập hợp sửa sang lại gần hơn trăm đáp án.
+Cuối cùng Ngô Sương Hàng cười hỏi:
 
-Tỷ như một trăm điển cố, khả năng có người biết chín mươi người, cũng không dám nói mình biết. Nhưng có người chỉ biết hai ba cái, đã cảm giác mình cũng biết.
+- Vậy thế nào là Lạc Phách cảnh? Gia phong núi Lạc Phách của ngươi ra sao? Đang ở núi nhà, hẳn ngươi phải biết.
 
-Ngô Sương giáng xuống cuối cùng cười hỏi: "Như vậy làm sao là Lạc Phách cảnh? Như thế nào là gia phong nghèo túng? Đang ở trong núi nhà mình, ngươi cũng nên hiểu chứ?"
+Trần Bình An nghĩ một lát:
 
-Trần Bình An do dự một chút, đáp: "Trước đi chân trần. Đồng thời may vá giày rơm, tự mình đi giày, cũng nguyện ý đưa cho người qua đường, người ngoài không muốn nhận, chúng ta cũng không bắt buộc, dù sao thật muốn so đo, người người sớm đã đi giày của nhau."
+- Trước hết là đi chân trần. Rồi tự vá đôi giày rơm, tự mang lấy, cũng sẵn lòng đưa giày cho người qua đường. Họ không nhận, ta không ép. Nếu xét đến cùng, chẳng phải ai cũng đã đi giày của người khác sao?
 
-Ngô Sương Hàng lắc đầu, tựa hồ rất không hài lòng, "Trước? Ý tứ hoàn toàn không còn, may mà vừa rồi ta còn lo lắng ngươi sẽ chạy trốn."
+Ngô Sương Hàng lắc đầu, không hài lòng:
 
-Trữ Diêu một tay chống lan can quai hàm, cô chỉ là im lặng, nhìn Trần Bình An.
+- “Trước hết” ư? Thêm hai chữ ấy, ý vị đã mất sạch. Uổng công lúc nãy ta lo ngươi sẽ trốn Thiền.
 
-Không cảm thấy hắn đang ở trong trận vấn đáp của Ngô Sương, đã rơi xuống hạ phong. Ngô Sương hàng này hôm nay bao nhiêu tuổi rồi, Trần Bình An làm sao so được.
+Ninh Diêu chống cằm nhìn Trần Bình An, không cho rằng hắn thua trong cuộc vấn đáp. Ngô Sương Hàng lớn tuổi đến mức nào, so sao được với hắn. Thôi Đông Sơn ngồi trên lan can ngắm sông núi Tuế Trừ cung, cảm thán thời gian như tên, nhật nguyệt trôi nhanh, tuổi trẻ chẳng còn mấy chốc. Khương Thượng Chân nằm nhoài bên cạnh, tiếp lời rằng thiếu niên qua khe như bóng ngựa trắng, thoắt cái tóc đã bạc.
 
-Thôi Đông Sơn ngồi ở trên lan can, "Thiếu niên quật" này quanh thân cung, non sông tươi đẹp, phong cảnh bao la, nhìn mà khiến người ta thổn thức không thôi: "Thời gian như tên, nhật nguyệt như di chuyển càng ít năm."
+Ngô Sương Hàng hỏi điều hắn tò mò nhất: vì sao Trần Bình An tự nhiên thấy gần gũi Phật môn. Trần Bình An đáp:
 
-Khương Thượng Chân nằm nhoài trên lan can, gật đầu nói: "Huống chi thiếu niên cưỡi bạch câu qua khe, bất giác đầu bạc."
+- Ở trấn nhỏ quê ta có bốn tấm biển nơi cổng chào. Khi nhỏ nghe người ta đọc, ta chỉ hiểu nổi bốn chữ “chớ cầu bên ngoài”. Miễn cưỡng làm theo được, mà làm rồi thấy có ích.
 
-Ngô Sương Hàng cười hỏi: "Hiện tại ta chỉ tò mò một chuyện, vì sao ngươi lại thiên nhiên thân cận với Phật môn?"
+Ngô Sương Hàng cười, thi triển thần thông. Chỉ hắn và Trần Bình An rời Quán Tước lâu, đến trước Tổ Sư đường trên đỉnh núi. Lần đầu tiên hắn nghiêm mặt, lấy ra một lá bùa:
 
-Trần Bình An nói: "Quê nhà trấn nhỏ, có bốn tấm biển đền thờ, khi còn bé nghe người ta nói nội dung, cảm thấy chỉ có đạo lý "Mạc hướng ngoại cầu", nghe hiểu được, miễn cưỡng làm được, làm được còn hữu dụng."
+- Nếu vạn nhất ở Hạo Nhiên thiên hạ ngươi cũng không thể bảo vệ Thiên Nhiên, khiến cả hai chúng ta cùng bị kiếm chém, hãy dùng lá bùa này cho nàng.
 
-Ngô Sương Hàng cười cười, vận chuyển thần thông, ngay sau đó chỉ có hắn và Trần Bình An rời khỏi Quán Tước lâu, đi tới bên ngoài Tổ Sư Đường, Cung ở đỉnh núi.
+- Ta đồng ý.
 
-Đây là lần đầu tiên Ngô Sương Hàng toát ra thần sắc nghiêm túc, lấy ra một lá bùa, nghiêm mặt nói: "Nếu như vạn nhất, ngay cả ngươi ở Hạo Nhiên Thiên Hạ, cũng không thể bảo vệ thiên nhiên, bị đồng thời kiếm trảm hai người, vậy ngươi liền sử dụng lá bùa này đối với nàng."
+Ngô Sương Hàng ngạc nhiên:
 
-Trần Bình An gật gật đầu, "Ta đồng ý."
+- Ngươi không hỏi vì sao ta chẳng sợ ngươi dùng nó cho người khác?
 
-Ngô Sương Hàng nghi hoặc nói: "Ngươi không hỏi ta, vì sao không lo lắng ngươi dùng phù này ở trên người người khác?"
+Đó chính là Thái Huyền Thanh Sinh phù do Đạo Tổ tự tay chế tác.
 
-Chính là tấm Thái Huyền Thanh Sinh Phù do Đạo Tổ tự mình chế ra.
+- Có những việc chỉ mình ta làm được, người khác không làm nổi. Tiền bối cứ yên tâm.
 
-Trần Bình An nói: "Có một số việc, thực sự cũng chỉ có ta làm được, người khác không làm được, tiền bối có thể yên tâm."
+Ngô Sương Hàng gật đầu, bảo hắn cất bùa:
 
-Ngô Sương Hàng cười gật đầu, để Trần Bình An cất kỹ tấm phù lục, "Ngươi nguyện ý ôm lấy phiền toái lớn như vậy, xem ra oán niệm của ngươi đối với tiên nhân Bạch Ngọc Kinh kia, cũng không nhỏ nha."
+- Dám nhận phiền phức lớn vậy, xem ra ngươi cũng oán một vị tiên nhân Bạch Ngọc Kinh chẳng ít.
 
-Trần Bình An nói: "Thật ra bên trong Bạch Ngọc Kinh cũng có tiền bối ta rất kính nể."
+Trần Bình An đáp rằng Bạch Ngọc Kinh vẫn có bậc tiền bối hắn hết sức kính trọng. Ngô Sương Hàng chắp tay nhìn mây, rồi chỉ tảng đá giữa sông gần Quán Tước lâu:
 
-Ngô Sương Hàng chắp hai tay sau lưng, nhìn mây trôi ngoài núi, sau đó chỉ vào một tảng đá lớn giữa sông gần Quán Tước lâu, "Phúc Long thạch bên kia, về sau chỉ cần ngươi làm khách thanh minh thiên hạ, còn có bản lĩnh trở về quê, có thể mang đi."
+- Tảng Phục Long thạch[?] kia, sau này ngươi tới Thanh Minh thiên hạ, nếu còn có bản lĩnh quay về quê, cứ mang đi.
 
-Trần Bình An nhìn Hiết Long thạch, khóe mắt thuận tiện liếc Quán Tước lâu.
+Trần Bình An nhìn tảng đá, khóe mắt lại liếc Quán Tước lâu. Ngô Sương Hàng bật cười:
 
-Ngô Sương tấm tắc xưng kỳ nói: "Lục Trầm nói không sai, quả nhiên giống ta, trộm không đi không khí."
+- Lục Trầm nói đúng, quả giống ta. Không trộm được thì không chịu[?].
 
-Ngô Sương Hàng đột nhiên nói: "Tiểu Bạch ở Trường Bình Đình bên kia, trò chuyện với thành chủ Thùy Củng Thành rất vui vẻ, sau đó hẹn đi đánh một người tên là Cao Tích, hình như còn muốn mời một người tên là Lương Hàn uống rượu, ta đối với lịch sử Hạo Nhiên của các ngươi không biết nhiều, hai người kia, có lai lịch gì?"
+Ngô Sương Hàng chợt kể:
 
-Trần Bình An suy nghĩ một chút, nói: "Hạo Nhiên Thiên Hạ bên này, nhân tuyển Võ miếu, các đại vương triều, có thể tự mình sàng chọn. Cao Tích ngoại trừ nịnh thừa quân chủ, đương nhiên cũng là theo Phong Văn miếu, cùng mấy đồng liêu quyết định chọn người bồi tự Võ miếu, cuối cùng chỉ lấy công nghiệp thủy chung không tỳ vết. Lương Chu Hàn cảm thấy việc này không ổn, cảm thấy trên đời này không có thánh hiền thập toàn thập mỹ, cảm thấy quá mức hà khắc cổ nhân, giống như không đồng ý. Đây khẳng định là một phen bình thứ ngôn luận, đáng tiếc không được hoàng đế lúc đó tiếp thu."
+- Tiểu Bạch ở đình Trường Bình, trò chuyện rất hợp với thành chủ thành Thùy Củng. Họ hẹn đi đánh một người tên Cao Tích, còn muốn mời Lương Hàn uống rượu. Ta không rành sử Hạo Nhiên của các ngươi. Hai người ấy là ai?
 
-Ngô Sương cúi đầu nói: "Chỉ Hà Nhân Hùng, ai không mệt. Đúng là lời bình thứ cho một người đọc sách.
+Trần Bình An nghĩ một lát:
 
-Trần Bình An có chút bất đắc dĩ, nếu tiền bối đều biết, còn hỏi cái quái gì?
+- Ở Hạo Nhiên, các vương triều có thể tự chọn người thờ trong Võ miếu. Cao Tích nịnh vua, cùng đồng liêu theo chủ trương của Văn miếu, chỉ nhận người có công nghiệp suốt đời không tì vết[?]. Lương Chu Hàn[?] không đồng ý. Ông ấy cho rằng trên đời làm gì có thánh hiền hoàn mỹ, cứ khắt khe với cổ nhân như thế là quá đáng. Lời bình ấy tiếc là không được hoàng đế đương thời tiếp nhận.
 
-Ngô Sương Hàng nhìn trường kiếm Trần Bình An đeo trên lưng, nói: "Nếu ngươi dám yên tâm, ta sẽ giúp ngươi luyện hóa một hai. Trước khi ta rời khỏi Hạo Nhiên Thiên Hạ, còn có thể cởi bỏ cấm chế thiên nhiên này, đến lúc đó chiến lực của nàng, cũng không phải một vị Phi Thăng cảnh tầm thường có thể so sánh. Tương lai trên đường tu hành, ngươi lại gặp phải một ít ngoài ý muốn không lớn không nhỏ, ngươi có thể tạm mượn trường kiếm cho nàng."
+Ngô Sương Hàng cúi đầu nhắc một câu bình về anh hùng và lỗi lầm[?], rồi nói đó đúng là lời của người đọc sách. Trần Bình An bất đắc dĩ: đã biết rồi còn hỏi hắn làm gì?
 
-Thật ra, việc tu sĩ đỉnh núi thật sự so đấu chỉ có hai cái, là sát lực cao nhất hoặc là phi kiếm, cùng với bản lĩnh chạy trốn cao thấp.
+Ngô Sương Hàng nhìn thanh kiếm trên lưng Trần Bình An:
 
-Đây cũng là nguyên nhân vì sao Ngô Sương Hàng muốn luyện ra bốn thanh kiếm mô phỏng.
+- Nếu ngươi yên tâm, ta giúp ngươi luyện hóa đôi chút. Trước khi rời Hạo Nhiên, ta cũng có thể giải cấm chế trên người Thiên Nhiên. Khi ấy nàng sẽ mạnh hơn một Phi Thăng cảnh tầm thường. Sau này ngươi gặp chuyện không lớn không nhỏ, có thể tạm cho nàng mượn kiếm.
 
-Hơn nữa bản lĩnh áp đáy hòm của Ngô Sương còn có mấy món.
+Tu sĩ đứng trên đỉnh núi thật ra đọ nhau ở hai điểm: sát lực cao nhất, như phi kiếm, và bản lĩnh chạy thoát. Bởi vậy Ngô Sương Hàng mới muốn luyện bốn thanh kiếm phỏng theo tiên kiếm; ngoài ra hắn còn mấy món tuyệt kỹ giấu đáy hòm. Trần Bình An thành tâm ôm quyền cảm ơn, gọi một tiếng tiền bối.
 
-Trần Bình An ôm quyền cảm ơn, một tiếng tiền bối, cực kỳ thành tâm.
+ - Thanh kiếm trên lưng tên gì? - Ngô Sương Hàng hỏi.
 
-Ngô Sương hạ hỏi: "Lưng đeo trường kiếm, tên là gì?"
+ - Dạ Du.
 
-Trần Bình An nói: "Dạ du."
+ - Tên hay.
 
-Ngô Sương gật đầu nói: "Tên rất hay."
+Im lặng một lát, Ngô Sương Hàng cười hỏi có muốn trở về không. Trần Bình An không phản đối. Tiểu thiên địa tan đi, cả nhóm cùng trở lại phòng quán trọ. Hắn gật đầu với ba người kia, ý bảo mình không sao.
 
-Trầm mặc một lát, Ngô Sương Hàng cười hỏi: "Vậy trở về?"
+Khương Thượng Chân hỏi:
 
-Trần Bình An không có dị nghị.
+ - Vị “bà dì” ở Chính Dương sơn kia, chúng ta theo dõi vất vả nửa ngày, chẳng lẽ cứ để nàng chạy?
 
-Tiểu thiên địa cứ như vậy tiêu tán, mọi người cùng nhau trở về trong phòng khách sạn.
+Thôi Đông Sơn lập tức hỏi có nên quay về không. Trần Bình An nói hai người vất vả rồi. Một vị thủ tịch cung phụng đấm ngực, một học trò giậm chân, cùng bày bộ dạng đau lòng. Rồi cả hai phá lên cười, vỗ tay đánh bốp: quả là tâm ý tương thông, hết sức biết ủng hộ nhau.
 
-Trần Bình An cùng ba người gật gật đầu, tỏ ý không sao.
+Họ định vê Tam Sơn phù để về một đỉnh núi vắng gần Chính Dương sơn. Trần Bình An ho khẽ. Thôi Đông Sơn hiểu ý, nhìn Ngô lão thần tiên bằng ánh mắt đáng thương. Khương Thượng Chân vẽ bùa xấu đến mức còn thua cả sơn chủ. Thôi Đông Sơn và Trần Bình An vừa đánh nhau xong, thần khí đều cạn, khó tự vẽ Tam Sơn phù.
 
-Khương Thượng Chân hỏi: "Bà dì Chính Dương sơn kia, cũng không thể vất vả nhìn chằm chằm nửa ngày, cứ để nàng chạy đi như vậy chứ?"
+Ngô Sương Hàng cười:
 
-Thôi Đông Sơn cười nói: "Vậy nhanh trở về?"
+ - Vậy xin Thôi tiên sinh vẽ ba ngọn núi trong lòng trước.
 
-Trần Bình An nói: "Vất vả rồi."
+Thôi Đông Sơn gật đầu lia lịa nhưng chẳng động bút. Ngô Sương Hàng cũng không giục. Hắn lại nâng chén uống trà, như thể ba người không vội thì người ngoài như hắn vội làm gì. Trần Bình An cứ ngồi yên. Bút đâu? Chu sa đâu? Giấy bùa đâu? Cả phòng hình như nghèo đến chẳng có món nào. Thôi Đông Sơn ôm ngực ho, Khương Thượng Chân chống tay lên tóc mai trắng. Gừng càng già càng cay.
 
-Kết quả một thủ tịch cung phụng đấm ngực, một học sinh đắc ý giậm chân, không hẹn mà cùng, đều là bộ dạng thương tâm.
+Trần Bình An quay sang hỏi Ninh Diêu có uống rượu không. Nàng bảo được, nhưng chọn loại khác, không uống rượu quế hoa nữa. Hắn nói không thành vấn đề, chỉ có điều rượu nhiều loại, nàng cứ thong thả chọn. Ngô Sương Hàng bật cười:
 
-Sau đó hai người cười ha ha, nâng tay vỗ chưởng, vì hai bên lòng có linh tê ăn ý, ủng hộ lẫn nhau.
+ - Đúng là lên cùng một thuyền giặc, cả ổ trộm.
 
-Hai người muốn vê ra một tấm sơn phù, dựa vào nó trở về một chỗ đỉnh núi yên tĩnh xung quanh Chính Dương sơn.
+Hắn bất đắc dĩ đặt chén xuống, lấy ra bút và giấy bùa. Lại là một lá bùa xanh đậm quý hiếm! Trần Bình An trợn mắt. Quả là vị tiền bối có thể ngồi trò chuyện cùng Tôn đạo trưởng.
 
-Trần Bình An ho khan một tiếng, nhắc nhở.
+Hắn lập tức đứng dậy, một tay chặn lá bùa xanh, tay kia lấy một lá bùa giấy vàng bình thường ném cho Thôi Đông Sơn. Thiếu niên áo trắng nhận “báu vật tiên sinh ban thưởng”, khom lưng cung kính hai tay xin cây bút tiên gia khắc chữ “Sinh Hoa” của Ngô lão thần tiên.
 
-Thôi Đông Sơn lập tức ngầm hiểu, đáng thương nhìn về phía vị Ngô lão thần tiên kia.
+Trên giấy vàng, Thôi Đông Sơn vẽ phác ba ngọn núi, rồi vẩy cây bút Sinh Hoa, ra vẻ mực chưa đủ, bút khô làm sao vẽ được. Khương Thượng Chân thầm mắng hắn, vội mang cây bút quý của mình tới. Ba người đang diễn kịch bỗng cùng sững lại. Thôi Đông Sơn nhìn bút trong tay rồi ngẩng nhìn tiên sinh; Trần Bình An nhìn hắn rồi cúi nhìn lá bùa xanh mình đang giữ.
 
-Khương Thượng Chân dùng thủ đoạn vẽ bùa, vô cùng quỷ họa phù, thậm chí còn không bằng sơn chủ.
+Ngô Sương Hàng cầm giấy vàng vẽ Tam Sơn phù và cây bút Khương Thượng Chân đưa, mỉm cười:
 
-Mà Thôi Đông Sơn và Trần Bình An, lập tức thật sự không có nhiều tâm thần khí lực, đến vẽ Tam Sơn Phù này.
+ - Thôi tiên sinh, Khương tông chủ, chẳng phải các ngươi muốn ta vẽ giúp?
 
-Ngô Sương Hàng cười nói: "Vậy làm phiền Thôi tiên sinh vẽ ra ba ngọn núi trong lòng trước?"
+Hắn ngoắc tay:
 
-Thôi Đông Sơn gật đầu như gà con mổ thóc.
+ - Hai lá.
 
-Thiếu niên áo trắng không có động tĩnh, Ngô Sương Hàng chỉ là cười không nói lời nào, một lần nữa lấy ra chén trà, bắt đầu thảnh thơi uống trà, ba người các ngươi cũng không vội, ta là người ngoài, vội cái gì.
+Hai người đành nộp hai lá bùa xanh chưa kịp ấm tay. Ngô Sương Hàng cất cây bút Khương Thượng Chân vào áo, rồi lại chìa tay. Thôi Đông Sơn phải giao cả bút Sinh Hoa. Không ngờ nhận bút xong, hắn cất luôn hai lá bùa xanh, lại ngoắc Trần Bình An: lá đang nằm dưới tay sơn chủ cũng phải trả.
 
-Trần Bình An lại bất động như núi.
+Trần Bình An bất đắc dĩ:
 
-Bút đâu, đan sa đâu? Lá bùa đâu?
+ - Tiền bối, quá đáng rồi đấy.
 
-Giống như một phòng tất cả đều là nghèo rớt mồng tơi, đều không có.
+ - Lúc trước ai bảo cảnh giới cao thì người ấy nói gì cũng đúng?
 
-Thôi Đông Sơn đưa tay che ngực, ho khan không thôi.
+Khương Thượng Chân nhìn mũi mình, không nói. Ba người định nhặt của hời, chẳng ngờ mất cả vốn, còn phải bù thêm bùa xanh. Thôi Đông Sơn vẫn cố gượng:
 
-Khương Thượng Chân một tay chống đỡ tóc mai trắng như tuyết.
+ - Tiên sinh cứ giữ lá của mình. Ta và Chu thủ tịch còn một lá nữa.
 
-Gừng càng già càng cay.
+Khương Thượng Chân vỗ trán, liền bị Thôi Đông Sơn thúc khuỷu tay. Ngô Sương Hàng cười, rốt cuộc lấy ra hai lá bùa xanh khác. Hắn cầm bút Sinh Hoa, ngưng thần một lát rồi vẽ xong hai lá Tam Sơn phù, tặng Thôi Đông Sơn và Khương Thượng Chân. Hắn còn ném bút Sinh Hoa lại cho thiếu niên áo trắng:
 
-Trần Bình An quay đầu hỏi Trữ Diêu muốn uống rượu hay không, Trữ Diêu nói tốt, chọn một bình, không cần là rượu quế hoa kia nữa, đổi loại khác là được. Trần Bình An nói không thành vấn đề không thành vấn đề, chỉ là rượu chủng loại hơi nhiều, huynh đừng sốt ruột...
+ - Chúc Thôi tiên sinh bút nở hoa, viết thêm vài bài thơ bất hủ.
 
-Ngô Sương Hàng cười ha hả nói: "Một cái thuyền giặc, hay cho ổ tặc."
+Mua bán với người khác là một chuyện; vui vẻ tặng quà lại là chuyện khác. Trần Bình An cảm thán, phen này học được rồi.
 
-Sau khi nói xong, hàng Ngô Sương lắc đầu, hơi có vẻ bất đắc dĩ buông chén trà xuống, xuất ra một cây bút, một tấm phù lục. Con mẹ nó lại là một tấm phù lục " Xanh đậm"...
+Hai người vê bùa, chuẩn bị rời Dạ Hàng thuyền, về đất Bảo Bình châu. Trần Bình An bước đến, đặt tay lên đầu Thôi Đông Sơn, rồi đột ngột ôm Khương Thượng Chân, khẽ đấm sau lưng hắn. Với hai người này, hắn chẳng cần nói nhiều. Khương Thượng Chân hơi lúng túng, do dự rồi ôm lại. Đời hắn dường như chưa từng ôm nam nhân nào; ngay trưởng tử Khương Hành lúc còn bọc tã cũng chưa được người cha này ôm.
 
-Trần Bình An nhìn mà trợn to mắt, khá lắm, không hổ là một vị tiền bối tán gẫu được với Tôn đạo trưởng!
+Trần Bình An lùi hai bước, cười chúc họ thuận buồm xuôi gió. Khương Thượng Chân có điều muốn nói. Thấy sơn chủ nhìn, hắn hạ giọng:
 
-Trần Bình An lấy thế sét đánh không kịp bưng tai đứng lên, trước một bàn tay đè lại tấm phù lục xanh biếc kia, lại lấy ra một lá bùa tầm thường, nhanh chóng ném cho Thôi Đông Sơn. Thôi Đông Sơn tiếp nhận phù lục trân quý tiên sinh ban thưởng, sau đó đứng dậy xoay người cúi đầu, vươn hai tay, rất cung kính vội vàng từ trong tay Ngô lão thần tiên cây bút tiên gia minh văn "Sinh hoa" kia.
+ - Nghe nói ở đây có thành Linh Tê, nữ thành chủ ấy ta đã ngưỡng mộ từ lâu. Sơn chủ có thể giúp chuyển lời đôi câu không? Nói gì cũng được, sơn chủ khéo nói mà.
 
-Ở trên lá bùa giấy vàng kia, Thôi Đông Sơn vẽ ra hình dáng tướng mạo ba ngọn núi, sau đó dùng sức vung bút "Sinh hoa" trong tay, như cây bút lông dưới núi kia, chấm mực không đủ, bút khô cũng không thành.
+Trần Bình An đau đầu. Hắn nhìn Ninh Diêu cầu cứu. Nàng đáp:
 
-Khương Thượng Chân thầm oán Thôi lão đệ một câu, vội vàng lon ton đưa cho Ngô lão thần tiên một cây bút lông trân quý của nhà mình.
+ - Lòng ngay chẳng sợ bóng nghiêng. Chuyện này mà ngươi cũng chột dạ? Chẳng lẽ dọc đường giang hồ còn giấu mấy trăm lượng[?]?
 
-Đột nhiên, ba người hầu như đồng thời sửng sờ ngay tại chỗ, Thôi Đông Sơn nhìn bút lông trong tay, ngẩng đầu nhìn tiên sinh, Trần Bình An nhìn Thôi Đông Sơn, cúi đầu nhìn lá bùa xanh lục trong tay mình.
+Trần Bình An quay lại mỉm cười với Khương Thượng Chân, ánh mắt đầy “cảm kích”. Khương Thượng Chân dò hỏi có nên thôi chuyện này không. Ngô Sương Hàng thảnh thơi uống trà xem kịch, thấy Khương tông chủ quả là người thú vị, rất hợp ý mình.
 
-Ngô Sương Hàng thì lấy ra tấm phù lục tam sơn làm từ giấy vàng, nắm lấy bút lông Khương Thượng Chân đưa tới, mỉm cười nói: "Thôi tiên sinh cùng Khương tông chủ, chẳng lẽ không cần ta hỗ trợ vẽ phù?"
+Thôi Đông Sơn vội chuyển đề tài, nhờ tiên sinh nếu tới thành Thanh Sắc[?], gặp người từng xách đèn leo thang viết chữ trên biển, hãy chuyển lời rằng chữ ông ấy viết thật sự không tệ, đừng cấm con cháu sau này viết biển nữa[?]. Trần Bình An biết hắn nhắc ai, lập tức nhận lời.
 
-Ngô Sương Hàng giơ tay lên, ngoắc một cái, "Hai tấm."
+Khương Thượng Chân cầm bùa, cười bảo vậy xin phiền sơn chủ. Thôi Đông Sơn lấy trượng trúc xanh Hành Khí Minh, chống nhẹ xuống đất:
 
-Khương Thượng Chân và Thôi Đông Sơn ngoan ngoãn đưa qua một lá bùa xanh đậm còn chưa có nóng, Ngô Sương Hàng cầm bút lông trong tay thu vào trong tay áo, lại vẫy vẫy tay.
+ - Tiên sinh bảo trọng, đệ tử đi đây.
 
-Thôi Đông Sơn đành phải giao ra cây bút "Sinh hoa" kia, chưa từng nghĩ Ngô Sương sau khi tiếp nhận bút, thu hai tấm phù lục xanh lục trên bàn vào trong tay áo, vẫy vẫy tay với Trần Bình An.
+Hai bóng người áo trắng, áo xanh thoắt cái biến mất.
 
-Rõ ràng dễ thấy, tấm phù lục an toàn bị Trần Bình An bỏ túi, cũng phải trả lại cho Ngô Sương hắn.
+Ngô Sương Hàng nhìn ra cửa sổ:
 
-Trần Bình An bất đắc dĩ nói: "Tiền bối, cái này quá đáng rồi nhỉ?"
+ - Trời sắp sáng rồi. Ta không quấy các ngươi trò chuyện nữa, còn phải trông quầy.
 
-Ngô Sương hàng nói: "Ai cảnh giới cao ai nói gì là vậy, lúc trước là ai nói?"
+Trần Bình An hỏi khi nào hắn rời Dạ Hàng thuyền để về Tuế Trừ cung. Ngô Sương Hàng bảo tùy tâm tình, biết đâu rời thuyền rồi hắn còn ghé Man Hoang thiên hạ trước.
 
-Khương Thượng Chân mắt nhìn mũi mũi nhìn tâm.
+Sau khi hắn đi, Trần Bình An và Ninh Diêu sang phòng Bùi Tiền. Chu Mễ Lạp vẫn ngủ. Bùi Tiền lay đầu nàng mấy lần, không thấy tỉnh, bèn thử che miệng mũi. Tiểu cô nương cau mày, mơ màng gạt tay nàng ra, có vẻ còn ngủ được lâu. Bùi Tiền đành hô:
 
-Ba người trộm gà không được còn mất nắm thóc, còn bỏ thêm một tấm phù lục xanh biếc vào, nói cho đúng thì hình như là hai tấm.
+ - Mễ Lạp, tuần núi!
 
-Thôi Đông Sơn kiên trì nói: "Tiên sinh, tấm kia của ngài vẫn là giữ đi, ta cùng Chu thủ tịch còn có một tấm đó."
+Nàng lập tức bật dậy, ra sức dụi mắt:
 
-Khương Thượng Chân vỗ trán, kết quả trúng một khuỷu tay của Thôi Đông Sơn.
+ - Có ngay, có ngay!
 
-Ngô Sương Hàng cười cười, khoát tay, một lần nữa lấy ra hai lá phù lục xanh đậm, cầm bút "Sinh hoa", hơi ngưng thần, liền hành văn liền vẽ xong hai lá bùa tam sơn, tặng cho Khương Thượng Chân cùng Thôi Đông Sơn, cuối cùng còn đem cây bút "Sinh hoa" kia ném cho thiếu niên áo trắng, nói: "Cũng chúc Thôi tiên sinh bút pháp tuyệt diệu sinh hoa, viết thêm mấy thiên thơ bất hủ."
+Rồi nàng thấy sơn chủ người tốt, sơn chủ phu nhân và Bùi Tiền đang cười ranh mãnh. Tiểu cô nương áo đen che miệng cười khúc khích. Bùi Tiền quả không lừa nàng: vừa tỉnh dậy đã gặp mọi người.
 
-Làm sao để buôn bán với người khác là một chuyện, tâm tình tốt tặng lễ lại là chuyện khác.
+Ninh Diêu thấy Trần Bình An mệt mỏi, bảo hắn ngủ trước, nàng sẽ trò chuyện với Bùi Tiền và Mễ Lạp. Hắn gật đầu, gục xuống bàn ngủ. Mễ Lạp có lỡ miệng nói gì, hắn cũng mặc; dù sao lòng ngay chẳng sợ bóng nghiêng.
 
-Trần Bình An cảm khái không thôi, học được, học được.
+Ở cửa quán trọ, Ngô Sương Hàng trở lại dáng tiểu nhị trẻ tuổi. Hắn ngồi trên ghế dài, nhón chân, nhắm mắt lắc lư kéo nhị hồ. Thỉnh thoảng mở mắt nhìn sang bên cạnh, nụ cười dịu dàng như thể có một nữ tử ôm tỳ bà ngồi đó, tiếng đàn của nàng hòa cùng nhị hồ. Mong người hữu tình trong thiên hạ rồi sẽ thành đôi.
 
-Thôi Đông Sơn và Khương Thượng Chân đều tự vê phù, muốn rời khỏi tàu hàng đêm, dựa vào đó trở về Bảo Bình châu lục địa.
+Tiếng nhị hồ hơi ồn, Trần Bình An xoa ấn đường tỉnh giấc. Ninh Diêu đưa Bùi Tiền và Mễ Lạp về phòng mình. Hắn bèn cách âm tiếng đàn, cởi giày ngồi xếp bằng trên giường, hô hấp thổ nạp, để tâm thần chìm sâu.
 
-Trần Bình An đứng lên, đi đến bên cạnh bọn họ, một tay đè lên đầu Thôi Đông Sơn, sau đó đột nhiên ôm lấy Khương Thượng Chân, nhẹ nhàng lấy quyền đánh vào sau lưng Khương Thượng Chân.
+Khi tỉnh lại đã hoàng hôn. May mà tiếng nhị hồ đã dứt. Hắn đi tới sảnh quán trọ, thấy Ninh Diêu, Bùi Tiền và Mễ Lạp đang cắn hạt dưa, trên bàn còn đĩa cá khô. Ngô Sương Hàng không kéo đàn nữa mà mở sách làm tiên sinh kể chuyện.
 
-Cùng Thôi Đông Sơn, Khương Thượng Chân, Trần Bình An đều không có gì để nói nhiều.
+Trần Bình An đứng nghe một lát đã toát mồ hôi lạnh. Ngô Sương Hàng kể chuyện nữ hiệp giang hồ hỏi chàng thiếu hiệp tên họ, hẹn khi nào gặp lại; rồi đến hồ mị, diễm quỷ gặp chàng trai giữa đêm sơn dã, nũng nịu hỏi cảnh đẹp thế này mà không vui đùa thì làm gì. Chu Mễ Lạp nhíu mày hỏi “vui đùa” nghĩa là gì. Bùi Tiền bảo không biết. Ninh Diêu liếc người mới tới, cười nói cứ hỏi người trong cuộc.
 
-Khương Thượng Chân thần sắc có chút lúng túng, do dự một chút, ôm lấy Trần Bình An.
+Trần Bình An cười lớn, đường hoàng bước tới:
 
-Đời này hình như còn chưa từng ôm nam nhân.
+ - Bùi Tiền, Mễ Lạp, đi giã ít đậu phộng rang. Ta muốn uống rượu với Ngô đại gia.
 
-Cho dù là trưởng tử Khương Hành, năm đó ở trong tã lót hình như cũng không có đãi ngộ gì, người làm cha như hắn, chưa từng ôm qua.
+ - Nhưng ta đâu uống rượu, - Ngô Sương Hàng nói.
 
-Trần Bình An lui về phía sau hai bước, cười nói: "Cũng xuôi gió xuôi nước."
+Hắn gấp sách lại. Nhiều trang đã được gập góc, hẳn đều là những đoạn “cảnh đẹp đêm lành” kia. Hắn ra cửa tựa nghiêng, để cuốn sơn thủy du ký trên bàn. Trần Bình An ngồi xuống mà như ngồi trên đống lửa, hối hận chẳng biết đến xem náo nhiệt làm gì. Ngô Sương Hàng quay đầu nhìn chiếc bàn, nhớ Tuế Trừ cung năm xưa cũng từng đông vui như thế.
 
-Khương Thượng Chân đột nhiên muốn nói lại thôi.
+Trần Bình An kiếm cớ ra cửa đứng cùng hắn. Hai người mỗi người chiếm một bên cửa, tay áo buông rộng, hệt như hai vị môn thần. Người ngoài nhìn vào, đúng là có vài phần giống nhau.
 
-Trần Bình An có chút nghi hoặc.
+Ngô Sương Hàng hạ giọng:
 
-Khương Thượng Chân đè thấp giọng nói: "Nghe nói bên này có tòa Linh Tê thành, nữ tử thành chủ kia, ta ngưỡng mộ đã lâu, có thể, làm phiền sơn chủ chuyển lời giúp ta, tùy tiện nói chút gì cũng được, sơn chủ nói chuyện khéo léo nhất."
+ - Nếu ta đoán không sai, chẳng bao lâu nữa ngươi sẽ tới Văn miếu Trung Thổ. Có thể đi dưới dạng âm thần xuất khiếu. Đến đó, ngươi mang hai thân phận: đệ tử quan môn mạch Văn Thánh và Ẩn Quan của Kiếm Khí Trường Thành. Ngươi sẽ đứng giữa những nhân vật đứng đầu Hạo Nhiên.
 
-Trần Bình An nghe mà đau cả đầu, Khương đại gia ngươi được thể hiện, sắc mặt hơi tỏ ra khó xử, quay đầu nhìn về phía Trữ Diêu.
+Trần Bình An suy nghĩ:
 
-Trữ Diêu nói: "Thân chính không sợ bóng nghiêng, loại chuyện này cũng chột dạ? Trên giang hồ lộ, ẩn giấu mấy trăm lượng a?"
+ - Bàn cách xử trí Man Hoang thiên hạ?
 
-Trần Bình An thu hồi tầm mắt, mỉm cười với Khương Thượng Chân, tỏ vẻ cảm tạ từ đáy lòng.
+ - Còn gì khác nữa? Có phần giống lần nghị sự bên sông vạn năm trước. Không ngoài dự liệu, ngươi sẽ là người trẻ tuổi nhất.
 
-Khương Thượng Chân thử hỏi: "Vậy... đừng nói chuyện đó nữa?"
+Chí Thánh tiên sư và Lễ Thánh có xuất hiện hay không còn chưa biết. Nhưng chắc chắn sẽ có Á Thánh, Văn Thánh, các vị giáo chủ và phó giáo chủ Văn miếu, Phục Thắng, tế tửu ba đại học cung, sơn trưởng bảy mươi hai thư viện. Phía tu sĩ còn có phù lục Vu Huyền, đại thiên sư núi Long Hổ, Trịnh Cư Trung thành Bạch Đế, Bùi Bôi, Hỏa Long chân nhân, Thanh Chung phu nhân, Lưu Tụ Bảo Ngai Ngai châu, Hoài Ấm, Úc Bộc Thủy... Có thể cả đại thần núi Tuệ, phu nhân Thanh Thần sơn ít lộ diện và các vị tổ sư chư tử bách gia. Kết quả cuộc nghị sự sẽ định hướng tương lai của hai tòa thiên hạ.
 
-Ngô Sương ngồi ở bên kia ung dung uống trà xem náo nhiệt, cảm thấy Khương tông chủ này thật sự là một diệu nhân, rất hợp ý.
+Ngô Sương Hàng tựa cửa, nói:
 
-Thôi Đông Sơn vội vàng hỗ trợ nói sang chuyện khác, nói: "Tiên sinh, nếu rảnh rỗi đi thành thanh sắc kia, gặp tên ngốc hai chân, xách đèn lên thang viết bảng thư, cuối cùng lão tiên sinh sợ tới mức một đêm tóc bạc, nhất định phải giúp học sinh nói với hắn một câu, chữ của hắn, viết thật sự không tệ, không nên con cháu đời sau cấm viết bảng thư."
+ - Có quy củ, mới gọi là quốc sĩ.
 
-Trần Bình An biết Thôi Đông Sơn đang nói ai, không chút do dự đáp ứng.
+ - Không dám nhận, - Trần Bình An đáp.
 
-Khương Thượng Chân cầm phù lục lên, mỉm cười nói: "Vất vả sơn chủ chuyển lời, đi thôi."
+Ngô Sương Hàng cười:
 
-Thôi Đông Sơn lấy ra cây trượng trúc xanh lục "Hành Khí Minh" kia, nhẹ nhàng chống xuống đất, cười to nói: "Tiên sinh bảo trọng, đệ tử đi."
+ - Ta đang nói mình, nói tông môn do ta dựng nên: non xanh nước biếc, hang thiếu niên.
 
-Thiếu niên áo trắng, thư sinh áo xanh, hai thân hình chợt lóe rồi biến mất.
+ - Cũng như Huyền Đô quan của Tôn đạo trưởng, khiến người ta ngưỡng mộ.
 
-Ngô Sương quay đầu nhìn ra ngoài cửa sổ, mỉm cười nói: "Trời sắp sáng rồi."
+ - Bỏ nửa câu đầu thì hay hơn.
 
-Ngô Sương quay đầu lại, đứng lên nói: "Vậy không làm chậm trễ các ngươi nói chuyện phiếm nữa? Ta còn phải đi xem quầy."
+Trần Bình An lắc đầu:
 
-Trần Bình An hỏi: "Khi nào tiền bối rời khỏi đò ngang, trở về Tuế Trừ cung?"
+ - Núi Lạc Phách chúng ta đi giang hồ, môn phong rất ngay thẳng, lấy chữ thành làm đầu.
 
-Ngô Sương Hàng cười nói: "Xem tâm tình đi. Có thể coi như rời đi tàu thuyền hàng đêm, cũng sẽ đi một chuyến Man Hoang Thiên Hạ trước."
+Ngô Sương Hàng xoa cằm:
 
-Sau khi Ngô Sương hàng lâm rời đi, Trần Bình An và Trữ Diêu đi phòng bên kia Bùi Tiền, hạt gạo còn đang ngủ say, Bùi Tiền sau khi sư phụ sư nương ngồi xuống, nhẹ nhàng quơ quơ đầu hạt gạo nhỏ, chưa tỉnh lại, đã đưa tay che miệng mũi tiểu cô nương, hạt gạo nhỏ khẽ nhíu mày, mơ mơ màng màng, vỗ ra bàn tay Bùi Tiền, xem ra còn có thể ngủ thêm một lát, Bùi Tiền chỉ đành nói: "Hạt gạo nhỏ, tuần sơn!"
+ - Tuế Trừ cung của ta hình như chỉ thua núi ngươi ở điểm ấy.
 
-Hạt gạo nhỏ lập tức nhảy dựng lên, dùng sức xoa mắt, hét lên: "Được rồi, được rồi!"
+Trần Bình An không đáp. Phong khí núi Lạc Phách từ đâu mà có, ấy vẫn là một câu đố nho nhỏ, cũng như chẳng ai biết mỗi ngày trong túi Chu Mễ Lạp có bao nhiêu hạt dưa. Sơn chủ bảo do một học trò đắc ý. Thôi Đông Sơn quả quyết là công đại sư tỷ. Bùi Tiền nói mình chỉ học lỏm chút ít từ bàn ăn của lão đầu bếp. Chu Liễm đổ cho tà khí từ núi Phi Vân truyền sang, cản không nổi. Ngụy Bách lại bảo nhờ đánh cờ với huynh đệ Trịnh Đại Phong mà được lợi. Trịnh Đại Phong bao năm trông cửa vất vả, nay ở thiên hạ thứ năm, chẳng có dịp phản bác.
 
-Sau đó thấy được sơn chủ người tốt, sơn chủ phu nhân, còn có Bùi Tiền vẻ mặt cười xấu xa. Tiểu cô nương đồ đen hai tay che ở bên miệng, cười ha ha, Bùi Tiền quả nhiên không gạt người, vừa tỉnh lại, đã nhìn thấy mọi người.
+Ngô Sương Hàng trầm ngâm:
 
-Trữ Diêu nói với Trần Bình An vẻ mặt mỏi mệt: "Ngươi ngủ trước một lát, ta cùng Bùi Tiền tán gẫu một lát với hạt gạo."
+ - Trứng cả thiên hạ cùng đập vào đá, đá vẫn chưa vỡ.
 
-Trần Bình An gật gật đầu, gục xuống bàn ngủ say.
+ - Ta thấy chưa chắc, - Trần Bình An nói.
 
-Về phần hạt gạo nhỏ có nói lỡ miệng cái gì hay không, thật sự là bất chấp, dù sao thân chính không sợ bóng nghiêng.
+Ngô Sương Hàng gật đầu:
 
-Bên kia cửa quán trọ, Ngô Sương vẫn là khuôn mặt tiểu nhị trẻ tuổi hàng, ngồi ở trên băng ghế, kiễng chân, nhắm mắt lại, lắc đầu rung đùi, kéo nhị hồ, ngẫu nhiên mở mắt, ý cười ôn nhu, liếc mắt nhìn lại, giống như bên cạnh có vị nữ tử ôm tỳ bà, ngồi ở một bên, nàng lấy tiếng tỳ bà cùng nhị hồ xướng hòa, nguyện thiên hạ có tình nhân cuối cùng thành quyến thuộc.
+ - Lòng thành đến mức ấy, cũng nên tin đôi chút. Biết câu thánh hiền Nho gia ta thích nhất không?
 
-Trần Bình An rất nhanh xoa ấn đường, tỉnh táo lại, thật sự là tiếng đàn nhị kia có chút ầm ĩ.
+ - Lấy đức báo đức, lấy ngay thẳng báo oán?
 
-Trữ Diêu kéo Bùi Tiền và hạt gạo nhỏ quay về phòng mình, Trần Bình An liền cố ý ngăn cách hai tiếng sáo kia, cởi giày đi lên giường ngồi xếp bằng, bắt đầu hô hấp thổ nạp, tâm thần đắm chìm trong đó.
+ - Đầu óc ngươi mọc kiểu gì, vậy mà đoán trúng?
 
-Đợi cho Trần Bình An tỉnh lại, phát hiện đã là lúc hoàng hôn, may mà không có tiếng vang của Nhị Hồ, Trần Bình An đi giày vào, đi đến sảnh lớn quán trọ bên kia, phát hiện ba người Trữ Diêu đều ở bên đó, mà Ngô Sương Hàng kia đang mở ra một quyển sách, không lôi nhị hồ, bắt đầu làm thuyết thư tiên sinh, Trữ Diêu ba người cắn hạt dưa, trên bàn còn có một đĩa cá khô, đứng đó nghe người ủng hộ.
+Trong phòng, Chu Mễ Lạp chống hai tay lên bàn gọi lớn:
 
-Trần Bình An chỉ đứng tại chỗ, nghe một lát, đã bắt đầu mồ hôi lạnh chảy ròng ròng, Ngô Sương Hàng nói trên sách kia có cái gì mà giang hồ nữ hiệp hỏi thiếu hiệp kia, xin hỏi công tử họ gì tên gì, không biết khi nào mới có thể gặp lại? Còn có diễm quỷ hồ mị nơi sơn dã ngẫu nhiên gặp, vũ mị cười hỏi thiếu niên lang kia, thừa dịp cảnh đẹp đêm khuya, không đùa giỡn thì muốn làm gì?
+ - Sơn chủ, Ngô tiên sinh, cá khô sắp hết rồi!
 
-Nghe đến đó, hạt gạo nhỏ liền cau mày, hỏi Bùi Tiền là ý tứ gì, đùa giỡn là đùa giỡn thế nào, Bùi Tiền nói không biết, Trữ Diêu liếc mắt người nào đó, cười nói có thể hỏi người trong cuộc mà.
+Ngô Sương Hàng ngoảnh lại cười:
 
-Trần Bình An cười ha ha, một thân hạo nhiên khí, bước đi nhanh, "Bùi Tiền, hạt gạo nhỏ, đi đập hạt đậu phộng rang, ta muốn uống một chút với Ngô đại gia."
+ - Không sao, phần của ta cho ngươi.
 
-"Ta lại không uống rượu."
+Trần Bình An cũng cười gật đầu. Mễ Lạp mím môi, gật thật mạnh rồi giơ cả hai ngón cái. Không rõ nàng cảm ơn hay muốn nói: có cá khô thì mọi chuyện đều ổn.
 
-Ngô Sương khép sách lại, rất nhiều trang sách đều có góc ngoặt, ước chừng là "Nhân dịp này cảnh đẹp đêm tốt đẹp" các loại, đều có nhắc nhở.
+Ngô Sương Hàng bỗng cảm thán:
 
-Ngô Sương hàng lâm, đi tới cửa bên kia dựa nghiêng mà đứng, nhưng mà lưu lại bản sơn thủy du ký trên bàn. Trần Bình An sau khi ngồi xuống, như ngồi trên đống lửa, cũng không biết mình đến bên này xem náo nhiệt.
+ - Cả nhà vui vẻ.
 
-Ngô Sương Hàng quay đầu liếc nhìn cái bàn kia.
+Trần Bình An nhẹ giọng tiếp:
 
-Nhớ lại năm đó, tông môn của mình cũng từng náo nhiệt như vậy.
-
-Trần Bình An tùy tiện tìm cái cớ, đi tới bên này cửa chính, cùng Ngô Sương hạ một người một bên làm môn thần.
-
-Hai người đều hai tay áo choàng.
-
-Người bên ngoài nhìn vào, thật đúng là rất giống.
-
-Ngô Sương Hàng nhẹ giọng nói: "Nếu ta không tính sai, ngươi rất nhanh sẽ cần đi văn miếu Trung Thổ một chuyến, vô cùng có khả năng là lấy một loại tư thái âm thần đi xa xuất khiếu. Đến lúc đó ngươi sẽ đồng thời có được hai tầng thân phận, đứng ở giữa một đám đông nhân vật đỉnh Hạo Nhiên Sơn, đệ tử quan môn Văn Thánh nhất mạch, Ẩn Quan Kiếm Khí Trường Thành."
-
-Trần Bình An cân nhắc một lát, "Là thương nghị xử trí thiên hạ Man Hoang như thế nào?"
-
-Ngô Sương gật gật đầu, cười nói: "Bằng không còn có thể là cái gì. Có chút tương tự tràng bên sông nghị sự vạn năm trước. Không có ngoài ý muốn mà nói, ngươi còn có thể là người trẻ tuổi nhất."
-
-Chí Thánh tiên sư, và Lễ Thánh, không biết có thể hiện thân hay không.
-
-Nhưng khẳng định sẽ có Á Thánh, Văn Thánh, chính phó tam giáo chủ Văn Miếu, lão phu tử Phục Thắng, Tam Đại Học Cung Tế Tửu, sơn trưởng bảy mươi hai thư viện, vân vân.
-
-Phù triện ở Huyền, đại thiên sư Long Hổ Sơn, Trịnh Cư ở giữa Bạch Đế thành, Bùi Bôi, Hỏa Long chân nhân, Thanh Chung phu nhân hố nước, Ngai Ngai châu Lưu Tụ Bảo, Hoài Ấm, Úc Bộc Thủy, vân vân.
-
-Có thể còn sẽ có Tuệ Sơn đại thần, Thanh Thần Sơn phu nhân cực ít lộ diện vân vân. Cùng với các tổ sư chư tử bách gia.
-
-Bởi vì kết quả của cuộc nghị sự này sẽ quyết định xu thế tương lai của hai tòa thiên hạ.
-
-Ngô Sương cúi đầu ngửa ra sau, dựa vào cửa lớn, "Có thể quy củ, gọi là quốc sĩ."
-
-Trần Bình An nói: "Không dám nhận."
-
-Ngô Sương Hàng mỉm cười nói: "Là nói chính ta, là nói tòa tông môn ta một tay tạo ra kia, non xanh nước biếc, hang thiếu niên."
-
-Trần Bình An gật đầu nói: "Giống với Huyền Đô quan của Tôn đạo trưởng, làm cho người ta hướng tới."
-
-Ngô Sương Hàng cười nói: "Nếu như bỏ đi nửa câu đầu, thì càng tốt."
-
-Trần Bình An lắc đầu nói: "Lạc Phách sơn chúng ta, hành tẩu giang hồ, môn phong rất chính, chữ thành vào đầu."
-
-Ngô Sương Hàng day day cằm, "Tuổi ta trừ cung, hình như cũng chỉ có điểm ấy so ra kém Lạc Phách Sơn kia của ngươi."
-
-Trần Bình An không đáp lời.
-
-Nơi phát ra không khí Lạc Phách Sơn, vẫn là một câu đố không lớn không nhỏ, tựa như trong túi hạt gạo Châu mễ mỗi ngày, rốt cuộc thả bao nhiêu hạt dưa.
-
-Sơn chủ nói là do một học sinh đắc ý nào đó ban tặng, Thôi Đông Sơn thề son sắt nói là công lao của đại sư tỷ, Bùi Tiền nói là học vấn trên bàn ăn của lão đầu bếp, nó chẳng qua nghe mấy lỗ tai, học chút da lông. Chu Liễm nói là tà khí oai phong truyền lưu tới từ bên Phi Vân Sơn, ngăn cũng ngăn không được, Ngụy Bách nói là chơi cờ với Đại Phong huynh đệ, được lợi rất nhiều.
-
-Trịnh Đại Phong đáng thương nhiều năm trông cửa vất vả, hôm nay thân ở tòa thiên hạ thứ năm, cũng không có cơ hội phản bác cái gì.
-
-Ngô Sương Hàng tự nhủ: "Lấy trứng chọi đá, lấy trứng tận thiên hạ, đá vẫn còn, không thể hủy."
-
-Trần Bình An nói: "Ta thấy chưa chắc."
-
-Ngô Sương gật đầu nói: "Chân thành đến mức phải mở lòng, luôn phải tin một chút."
-
-Hắn lại hỏi: "Biết ta thích nhất nho gia các ngươi câu nào thánh hiền không?"
-
-Trần Bình An thử nói: "Lấy ơn báo đức, lấy thẳng báo oán?"
-
-Ngô Sương chậc chậc nói: "Đầu óc làm sao mà dài? Cái này cũng đoán được?"
-
-Trên bàn trong phòng, hai tay hạt gạo nhỏ chống lên bàn, la lớn: "Sơn chủ, Ngô tiên sinh, cá khô muốn cạn không."
-
-Ngô Sương quay đầu cười nói: "Không có việc gì, phần của ta thuộc về ngươi."
-
-Trần Bình An cũng cười gật đầu phụ họa.
-
-Hạt gạo nhỏ dùng sức mím môi lại gật đầu, giơ hai tay lên, dựng thẳng lên hai ngón tay cái, không biết là đang nói lời cảm tạ, hay là muốn nói sao, cá nhỏ khô, không thành vấn đề.
-
-Ngô Sương Hàng đột nhiên cảm thán nói: "Một nhà hòa lạc."
-
-Trần Bình An nhẹ giọng tiếp lời: " Tức là năm mới."
+ - Ấy là năm mới.

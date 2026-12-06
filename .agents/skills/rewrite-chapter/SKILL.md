@@ -65,6 +65,7 @@ Chỉ đọc một nguồn là bản thô tiếng Việt. Không đọc bản Tr
 - Khôi phục chữ bị che của nguồn ("k*ch th*ch" thành "kích thích").
 - Chỗ không chắc nghĩa thì đánh dấu `[?]` ngay sau cụm đó, đừng tự chế tình tiết. Thà có `[?]` còn hơn đọc trôi mà sai.
 - Giữ dòng tiêu đề `# Chương N: ...`, trừ khi tiêu đề rõ ràng sai.
+- Ngay dưới tiêu đề, thêm một đoạn `**Tóm tắt chương:** ...` khoảng 6–8 câu. Kể cụ thể các tuyến chính, nhân vật, bước ngoặt và kết chương đủ để người đọc quyết định có đọc tiếp hay bỏ qua; ưu tiên tình tiết quan trọng hơn liệt kê nhân vật. Được tiết lộ kết chương; chỉ dựa trên nội dung đã đọc, phân biệt suy đoán của nhân vật với sự thật, không tự suy diễn hay nhận xét chương "hay/dở". Giữ phần truyện nguyên vẹn sau đoạn tóm tắt.
 
 Viết cả chương trong một lần ghi duy nhất vào `web/chapters/<slug>/chuong-<n>.md`, đừng viết từng phần. Claude: dùng Write, trước đó Read file đích với `limit: 1`, nếu không Write bị từ chối và phải gõ lại cả chương. Codex: ghi đè bằng heredoc `cat > file <<'EOF'`, hoặc apply_patch xóa file rồi thêm lại.
 

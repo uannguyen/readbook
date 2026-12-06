@@ -1,5 +1,7 @@
 # Chương 825: Già rồi giang hồ
 
+**Tóm tắt chương:** Nhờ Tam Sơn phù, Trần Bình An vượt nửa châu trở về núi Lạc Phách trong thời gian một nén hương, khiến Chu Mễ Lạp và Trần Linh Quân vừa mừng vừa ngỡ mình nằm mơ. Hắn báo với Chu Liễm, Trường Mệnh và Ngụy Bách rằng mình sẽ về hẳn sau khoảng một tháng cùng Bùi Tiền, Khương Thượng Chân và chín mầm kiếm tiên từ Kiếm Khí Trường Thành. Trần Bình An quyết định để Khương Thượng Chân làm thủ tịch cung phụng, gọi mọi người về nghị sự, đưa Mễ Dụ gia nhập núi Lạc Phách và đề xuất Tào Tình Lãng đứng đầu hạ tông sẽ lập ở Đồng Diệp châu. Sau khi dùng phù trở lại thuyền, hắn tiếp tục hành trình về bắc và ghé miếu sơn thần của Vi Úy, bày cách gây dựng văn vận, hương khói nhưng dặn nàng về lâu dài phải thành tâm bảo hộ người dân. Ở biên giới Sơ Thủy quốc, hắn uống rượu với Tống Phượng Sơn và nhờ Liễu Thiến báo cho Tống lão tiền bối rằng mình chính là Ẩn Quan cuối cùng của Kiếm Khí Trường Thành. Cuối đêm, hắn tới võ quán tìm lại du hiệp râu quai nón Từ Viễn Hà; hai người gặp nhau sau nhiều năm, và Trần Bình An hiếm hoi uống đến say mèm.
+
 Chu Mễ Lạp vểnh tai nghe ngóng. Đợi một lát vẫn không thấy động tĩnh gì, nàng cũng không dám quay đầu, chỉ thở dài, đáng thương nhìn Trần Linh Quân, hạ giọng nói:
 
 - Cảnh Thanh, ta đang nằm mơ đấy. Chắc chắn là ta ngủ gật ở sơn môn, mơ mơ màng màng...
@@ -86,7 +88,7 @@ Trần Bình An cười nói:
 
 - Sau khi rời Kiếm Khí Trường Thành, ta tới Tạo Hóa quật và Đồng Diệp châu trước, không lập tức về núi, bỏ lỡ rất nhiều chuyện. Nguyên nhân khá phức tạp, lần sau về ta sẽ kể. Trên đường tới Đồng Diệp châu cũng xảy ra không ít sóng gió. Chẳng hạn Khương Thượng Chân vì muốn làm thủ tịch cung phụng, ở thành Thận Cảnh của vương triều Đại Tuyền, thiếu chút nữa đã cùng ta và Thôi Đông Sơn hỏi kiếm Bùi Sàm. Chính là Bùi Sàm có kiếm thuật đứng trong Hạo Nhiên tam tuyệt ấy.
 
-- Vì hai chữ thủ tịch mà Khương Thượng Chân thiếu chút nữa mất mạng[?]. Không cho hắn làm thủ tịch thì nói không xuôi. Trên đời tìm đâu ra cung phụng vừa tặng tiền, vừa sẵn sàng liều mạng như vậy? Ta nói trước với các ngươi một tiếng, coi như chuyện này sơn chủ ta tự quyết.
+- Khương Thượng Chân vì hai chữ thủ tịch “ván đã đóng đinh” ấy mà suýt nữa thật sự nằm vào ván đóng đinh rồi. Không cho hắn làm thủ tịch thì nói không xuôi. Trên đời tìm đâu ra cung phụng vừa tặng tiền, vừa sẵn sàng liều mạng như vậy? Ta nói trước với các ngươi một tiếng, coi như chuyện này sơn chủ ta tự quyết.
 
 Trần Bình An nói rất nhanh, vẻ mặt thoải mái. Rốt cuộc hắn cũng không cần dùng tiếng lòng hay tụ âm thành tuyến nữa.
 
@@ -112,7 +114,7 @@ Chu Liễm lập tức gật đầu:
 
 Trần Bình An nhìn sang sơn quân càng thêm phong thần tuấn lãng:
 
-- Làm phiền sơn quân dùng phi kiếm truyền tin cho Mễ Dụ ở Thải Tước phủ. Bảo vị Mễ đại kiếm tiên của chúng ta xóa tên Dư Thước khỏi gia phả Bắc Nhạc, gia nhập Lạc Phách sơn. Lạc Phách sơn sắp được nâng lên thành tông môn, cần một vị kiếm tiên tọa trấn.
+- Làm phiền sơn quân dùng phi kiếm truyền tin cho Mễ Dụ ở Thải Tước phủ. Bảo vị Mễ đại kiếm tiên của chúng ta xóa tên Dư Mễ khỏi gia phả Bắc Nhạc, gia nhập Lạc Phách sơn. Lạc Phách sơn sắp được nâng lên thành tông môn, cần một vị kiếm tiên tọa trấn.
 
 - Ngoài ra ta còn định chọn nơi lập hạ tông ở phía bắc Đồng Diệp châu. Ta đề nghị Tào Tình Lãng làm tông chủ. Nếu mọi người có ý kiến khác thì cùng bàn, chuyện lớn này ta sẽ không tự quyết.
 
@@ -194,7 +196,7 @@ Phù này yêu cầu cực cao với người vận dụng, nhưng chất liệu
 
 Càng về cuối Đan Thư Chân Tích, Lý Hi Thánh chú thích càng nhiều, giảng giải rõ ràng những nghi thức tinh diệu và điều kiêng kỵ của sơn thủy. Lúc vẽ xong ba lá phù ở Diêu phủ, Thôi Đông Sơn cố ý vô tình nhắc rằng bản thân trang sách cũng là vật liệu vẽ phù cực tốt.
 
-Bị tiên sinh răn dạy một trận, hắn bèn lùi một bước, nói tiên sinh có thể luyện chữ, luyện theo những lời chú thích của người đọc sách Lý Hi Thánh. Khi lật sách, Thôi Đông Sơn liếc thấy hơn một ngàn hai trăm chữ, đủ chống đỡ một tòa La Thiên đại tiếu cung phụng một ngàn hai trăm thần vị[?]. Trần Bình An không tỏ ý kiến, muốn đợi về sau hỏi Lý Hi Thánh trước.
+Bị tiên sinh răn dạy một trận, hắn bèn lùi một bước, nói tiên sinh có thể luyện chữ, luyện theo những lời chú thích của người đọc sách Lý Hi Thánh. Khi lật sách, Thôi Đông Sơn liếc thấy hơn một ngàn hai trăm chữ, đủ chống đỡ một tòa La Thiên đại tiếu cung phụng một ngàn hai trăm thần vị. Trần Bình An không tỏ ý kiến, muốn đợi về sau hỏi Lý Hi Thánh trước.
 
 Nếu chỉ vì luyện hơn một ngàn hai trăm chữ mà Lạc Phách sơn có thêm đại trận hộ sơn, Trần Bình An chẳng cần do dự. Nhưng hắn hy vọng sau này Thái Bình sơn trùng kiến cũng có được trận pháp sơn thủy như vậy. Chuyện liên quan đến truyền thừa đạo thống hương khói của lão thiên quân, nữ quan Hoàng Đình và Lý Hi Thánh; hắn chỉ là người bắc cầu, cho nên phải hỏi Lý Hi Thánh trước.
 
@@ -226,15 +228,15 @@ Trần Bình An lắc đầu cười:
 
 - Ngươi không phải võ phu thuần túy, không hiểu được chỗ huyền diệu. Đợi núi sông trong thân thể vững chắc rồi mới dùng phù này mới là phí của trời, ích lợi sẽ nhỏ hơn. Nhưng hai lần còn lại quả thật phải quý trọng.
 
-Tam Sơn phù này Thôi Đông Sơn đương nhiên đã học, Trần Bình An cũng truyền cho Khương Thượng Chân. Vừa là kiếm tu vừa ở Tiên Nhân cảnh, Khương Thượng Chân học được một chút, bèn ở Thanh Hổ cung vẽ ba tấm kim phù, đi một chuyến qua Thái Bình sơn, Chiếu Bình phong và Thiên Cương phong. Hắn thần thanh khí sảng, nói trên đời lại có phù lục ôn dưỡng thần hồn, thật là chuyện kỳ lạ khó tả.
+Tam Sơn phù này Thôi Đông Sơn đương nhiên đã học, Trần Bình An cũng truyền cho Khương Thượng Chân. Vừa là kiếm tu vừa ở Tiên Nhân cảnh, Khương Thượng Chân học được một chút, bèn ở Thanh Hổ cung vẽ ba tấm kim phù, đi một chuyến qua Thái Bình sơn, Chiếu Bình phong và Thiên Khuyết phong. Hắn thần thanh khí sảng, nói trên đời lại có phù lục ôn dưỡng thần hồn, thật là chuyện kỳ lạ khó tả.
 
-Ở Thiên Cương phong, Lục lão thần tiên áo gấm về quê gặp lại Trần công tử và Khương lão tông chủ, hai vị bằng hữu cũ, nước mắt tràn mi, chân thành cảm khái: còn sống, còn có thể gặp lại, vậy sau này trên đời không còn khó khăn nào không vượt qua được.
+Ở Thiên Khuyết phong, Lục lão thần tiên áo gấm về quê gặp lại Trần công tử và Khương lão tông chủ, hai vị bằng hữu cũ, nước mắt tràn mi, chân thành cảm khái: còn sống, còn có thể gặp lại, vậy sau này trên đời không còn khó khăn nào không vượt qua được.
 
 Thanh Hổ cung trên Thiên Khuyết phong gần như chỉ còn phế tích, gia sản đáng giá đã bị dọn sạch. May mà lần chạy nạn tới Bảo Bình châu, Lục Ung nhân họa đắc phúc, thu được tiền thần tiên, danh vọng, công đức được văn miếu ghi nhận và tình hương khói với thiết kỵ Đại Ly. Lục lão thần tiên về nhà muộn, nếu không, trong cuộc minh ước Đào Diệp của vương triều Đại Tuyền, ai làm minh chủ trên núi thật khó nói.
 
-Vừa nghe Trần công tử cần một lò Tọa Vong đan đưa cho Hoàng Y Vân ở Bồ Sơn Vân Thảo đường[?], Lục Ung lập tức vỗ ngực bảo đảm. Thật ra chỉ cần gửi một lá thư đến Thanh Hổ cung, hắn chọn ngày tốt là khai lò. Linh khí sơn thủy cần dùng ở Thanh Cảnh sơn vẫn còn một ít.
+Vừa nghe Trần công tử cần một lò Tọa Vong đan đưa cho Diệp Vân Vân ở Bồ Sơn Vân Thảo đường, Lục Ung lập tức vỗ ngực bảo đảm. Thật ra chỉ cần gửi một lá thư đến Thanh Hổ cung, hắn chọn ngày tốt là khai lò. Linh khí sơn thủy cần dùng ở Thanh Cảnh sơn vẫn còn một ít.
 
-Khương Thượng Chân bắt chéo chân uống trà, nhắc Lục lão ca đừng quên là một lò. Lục Ung chớp mắt, lập tức trách: chỉ một lò sao? Việc tốt phải thành đôi, không luyện hai lò thì gân cốt chưa kịp giãn ra. Hoàng Y Vân đã là bằng hữu của Trần công tử và Khương tông chủ, chính là thượng khách của Thanh Hổ cung. Luyện xong hai lò, hắn sẽ đích thân đưa tới, không để nàng phải đi một chuyến. Bồ Sơn muốn bỏ tiền mua ư? Chẳng lẽ không coi Lục Ung hắn là bằng hữu của hai vị?
+Khương Thượng Chân bắt chéo chân uống trà, nhắc Lục lão ca đừng quên là một lò. Lục Ung chớp mắt, lập tức trách: chỉ một lò sao? Việc tốt phải thành đôi, không luyện hai lò thì gân cốt chưa kịp giãn ra. Diệp Vân Vân đã là bằng hữu của Trần công tử và Khương tông chủ, chính là thượng khách của Thanh Hổ cung. Luyện xong hai lò, hắn sẽ đích thân đưa tới, không để nàng phải đi một chuyến. Bồ Sơn muốn bỏ tiền mua ư? Chẳng lẽ không coi Lục Ung hắn là bằng hữu của hai vị?
 
 Trần Bình An lấy con dấu đã chuẩn bị từ lâu tặng lão thần tiên làm lễ tạ. Lục Ung dùng hai tay nhận lấy, xoay nhẹ trong lòng bàn tay, cảm thán:
 
@@ -276,7 +278,7 @@ Một câu tưởng như khách sáo lại khiến vị lão Nguyên Anh suýt c
 
 Theo ước định, thuyền mây chậm rãi đi về phía đông nam Bảo Bình châu. Khương Thượng Chân đưa Trần Bình An một lá phù điều khiển đại trận trên thuyền. Trước đó hắn dựa vào nó mới có thể chạy tới thành Thận Cảnh, nhưng cách này tiêu hao một khoản tiền rất lớn.
 
-Trần Bình An không định nhận, Khương Thượng Chân liền tiện tay ném phù ra ngoài thuyền, khiến hắn phải bắt lấy[?]. Sau đó hắn nhờ Khương Thượng Chân và Bùi Tiền trông nom độ thuyền cùng bọn trẻ. Đầu đội nón, lưng đeo kiếm, bên hông buộc hồ lô dưỡng kiếm, Trần Bình An hít sâu một hơi, một mình ngự gió tới Thải Y quốc.
+Trần Bình An không định nhận, Khương Thượng Chân liền tiện tay ném phù ra ngoài thuyền, khiến hắn phải bắt lấy. Sau đó hắn nhờ Khương Thượng Chân và Bùi Tiền trông nom độ thuyền cùng bọn trẻ. Đầu đội nón, lưng đeo kiếm, bên hông buộc hồ lô dưỡng kiếm, Trần Bình An hít sâu một hơi, một mình ngự gió tới Thải Y quốc.
 
 Trở lại chốn cũ.
 
@@ -440,7 +442,7 @@ Trần Bình An cười nói:
 
 - Chỉ cần Vi sơn thần còn chút tình hương khói với triều đình Sơ Thủy quốc là được, không cần nhiều. Sau đó chọn kỹ một sĩ tử hàn môn vào kinh dự thi. Văn tài và bản lĩnh làm bài của người này không được quá kém, tốt nhất có cơ hội đỗ tiến sĩ. Đợi hắn thắp hương cầu nguyện, các ngươi âm thầm treo đèn lồng của miếu phía sau hắn, đừng quá tiết kiệm, coi như được ăn cả ngã về không, gom văn vận trong địa giới vào ngọn đèn, giúp hắn đi đêm tới kinh thành.
 
-- Đồng thời Vi sơn thần tới kinh thành thương lượng trước với một vị trọng thần. Người có thể đỗ đồng tiến sĩ thì giúp nâng thành tiến sĩ; người có thứ bậc cao thì đẩy lên đầu nhị giáp; vốn ở đầu nhị giáp thì cắn răng đưa vào ba người nhất giáp. Đến khi hắn hoàn nguyện sẽ rất thành tâm, văn vận nuôi dưỡng miếu sơn thần cũng thuận theo đó mà tới. Nếu lo hắn không đến hoàn nguyện[?], các ngươi có thể báo mộng nhắc trước.
+- Đồng thời Vi sơn thần tới kinh thành thương lượng trước với một vị trọng thần. Người có thể đỗ đồng tiến sĩ thì giúp nâng thành tiến sĩ; người có thứ bậc cao thì đẩy lên đầu nhị giáp; vốn ở đầu nhị giáp thì cắn răng đưa vào ba người nhất giáp. Đến khi hắn hoàn nguyện sẽ rất thành tâm, văn vận nuôi dưỡng miếu sơn thần cũng thuận theo đó mà tới. Nếu lo hắn không biết điều, các ngươi có thể báo mộng nhắc trước.
 
 Nữ tử nghe đến hai mắt sáng lên. Vị kiếm tiên nói từng bước nối tiếp, đang giúp ngôi miếu thoát cảnh ủ rũ. Nhưng nàng bỗng sốt ruột giậm chân:
 
@@ -456,15 +458,15 @@ Trần Bình An đứng dậy:
 
 - Cuối cùng nhờ ngươi chuyển vài lời cho Vi sơn thần. Đường tắt trên quan trường sơn thủy có thể đi một hai lần, không thể đi mãi. Muốn tạo phúc một phương, công đức viên mãn, kim thân không tỳ vết, vẫn phải bỏ công vào bốn chữ “chính bản thanh nguyên”.
 
-- Nhiều việc trông như lỗ vốn, miếu cũng phải thành tâm làm. Chẳng hạn những nhà làm việc thiện trong phố phường không có tiền dư, cả đời không đến miếu thắp hương, các ngươi vẫn nên che chở họ nhiều hơn. Trời, đất và người đều có chỗ riêng của mình[?]. Thần linh sơn thủy được người ta thành tâm kính ngưỡng[?], sao có thể không hiểu đạo lý ấy?
+- Nhiều việc trông như lỗ vốn, miếu cũng phải thành tâm làm. Chẳng hạn những nhà làm việc thiện trong phố phường không có tiền dư, cả đời không đến miếu thắp hương, các ngươi vẫn nên che chở họ nhiều hơn. Trời có thời, đất có của, người có phép trị. Thần linh sơn thủy linh ứng ở chỗ lòng người thành kính, sao có thể không hiểu đạo lý ấy?
 
 Nàng hành lễ, cảm động nói:
 
-- Kiếm tiên tiền bối ân cần dạy bảo, nô tỳ nhất định ghi nhớ trong lòng.
+- Lời đôn đôn giáo hối của kiếm tiên tiền bối, nô tỳ nhất định ghi nhớ trong lòng.
 
-Trần Bình An do dự, cuối cùng không nhịn được sửa lời nàng vừa dùng sai[?]:
+Trần Bình An do dự, cuối cùng không nhịn được sửa lại cho nàng:
 
-- Về sau đọc sách nhiều hơn.
+- Là truân truân giáo hối, chữ truân, về sau đọc sách nhiều hơn.
 
 Nàng đỏ bừng mặt, xấu hổ muốn đào lỗ chui xuống. May mà kiếm tiên trẻ tuổi đã đội nón, thoáng cái biến mất.
 
@@ -472,7 +474,7 @@ Nàng đỏ bừng mặt, xấu hổ muốn đào lỗ chui xuống. May mà ki�
 
 Biết lão tiền bối vẫn khỏe, tuy tiếc không gặp được, thiếu một bữa lẩu uống rượu, Trần Bình An vẫn thở phào. Hắn để lại một lá thư ở phủ sơn thần rồi định đi, không ngờ Tống Phượng Sơn nhất định kéo hắn uống rượu.
 
-Từ chối không được, hắn đành ngồi xuống. Kết quả Trần Bình An càng uống mắt càng sáng, Tống Phượng Sơn mới uống hai chén đã gục xuống bàn bất tỉnh[?]. Trần Bình An hơi áy náy. Liễu Thiến, người từng làm tình báo Đại Ly, nay là sơn thần nương nương, cười giải thích: Tống Phượng Sơn từng khoác lác với gia gia rằng việc khác không dám so, nhưng về tửu lượng thì hai Trần Bình An cũng không bằng hắn.
+Từ chối không được, hắn đành ngồi xuống. Kết quả Trần Bình An càng uống mắt càng sáng, Tống Phượng Sơn hai mái tóc điểm sương đã gục xuống bàn bất tỉnh. Trần Bình An hơi áy náy. Liễu Thiến, người từng làm tình báo Đại Ly, nay là sơn thần nương nương, cười giải thích: Tống Phượng Sơn từng khoác lác với gia gia rằng việc khác không dám so, nhưng về tửu lượng thì hai Trần Bình An cũng không bằng hắn.
 
 Trần Bình An đứng dậy cáo từ, cười nói:
 
@@ -544,7 +546,7 @@ Nay quan thoại Đại Ly thật ra đã trở thành quan thoại của cả m
 
 Nam tử đeo kiếm cười nói:
 
-- Tìm một du hiệp Đại Ly họ Từ.
+- Tìm một du hiệp râu quai nón họ Từ.
 
 Người trẻ tuổi đảo mắt:
 
@@ -560,7 +562,7 @@ Người trẻ tuổi càng thêm tức giận:
 
 - Lúc thì râu quai nón, lúc thì Từ đại ca, rốt cuộc ngươi tìm ai?
 
-May mà tổ sư quán chủ là người từng đọc sách, mấy chục người trong võ quán đều được hun đúc, nếu không lão tử cũng chẳng hiểu được người Đại Ly này đang nói gì.
+May mà tổ sư quán chủ là người từng đọc sách, mấy chục người trong võ quán đều được hun đúc, nếu không lão tử cũng chẳng hiểu “râu quai nón” là đang nói cái gì.
 
 Người nọ cười:
 
@@ -570,7 +572,7 @@ Võ phu trẻ tuổi đứng chắn cửa:
 
 - Ngươi là ai? Ta đã nói tổ sư gia rửa tay chậu vàng, rời khỏi giang hồ rồi!
 
-Cũng không còn cách nào. Nghe sư phụ lén kể, năm xưa tổ sư gia vừa mở quán, luận bàn với người khác chẳng thắng được mấy trận, chỉ kiếm được danh hiệu “Từ đại hiệp ra quyền tất bại”[?]. May mà sư phụ cùng mấy vị sư bá sư thúc có công phu quyền cước khá cứng. Theo lời đồng đạo giang hồ, quyền cước không sắc bén nhưng bản lĩnh chịu đòn rất giỏi. Nhờ vậy võ quán tốt xấu gì cũng dựng được danh tiếng, mấy năm nay làm ăn không tệ.
+Cũng không còn cách nào. Nghe sư phụ lén kể, năm xưa tổ sư gia vừa mở quán, luận bàn với người khác chẳng thắng được mấy trận, chỉ kiếm được danh hiệu “Từ đại hiệp ra quyền tất bại”. May mà sư phụ cùng mấy vị sư bá sư thúc có công phu quyền cước khá cứng. Theo lời đồng đạo giang hồ, quyền cước không sắc bén nhưng bản lĩnh chịu đòn rất giỏi. Nhờ vậy võ quán tốt xấu gì cũng dựng được danh tiếng, mấy năm nay làm ăn không tệ.
 
 Tổ sư gia quyền cước không giỏi, thu đồ đệ cũng bình thường, chỉ riêng tài khoác lác là độc nhất. Lão nói năm xưa lúc còn phong lưu phóng khoáng đi giang hồ gặp hai bằng hữu, mới thật sự học được quyền pháp chân truyền của lão: một quyền nhanh, một quyền chậm. Nếu đến giang hồ nơi này, hai người có thể đánh từ chân núi lên đỉnh núi, đám thần tiên bay qua bay lại cũng không ngăn được.
 
@@ -640,7 +642,7 @@ Bạch Huyền chắp tay sau lưng, lắc đầu:
 
 Bùi Tiền gật đầu:
 
-- Ngươi quả thật rất giống tên đầu bạc kia.
+- Ngươi quả thật rất giống Bạch Thủ kia.
 
 Bạch Huyền cười nhạo:
 

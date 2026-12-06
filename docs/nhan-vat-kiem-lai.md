@@ -296,7 +296,9 @@ Tư Đồ Long Tương có ở ch.686; tên Tư Đồ Long Diệp trong nguồn 
 | Trần Trọc Lưu | — | Ch.793, bằng hữu Trần Linh Quân; giữ tên theo ngữ cảnh |
 | Thiệu Bảo Quyển | — | Ch.833 giới thiệu trực tiếp thành chủ; chưa đối chiếu chữ Hán |
 | Thẩm hiệu khám | Chỉ họ và chức danh, chưa rõ tên đầy đủ | Ch.833, văn sĩ được gọi như vậy; không tự đặt tên đầy đủ |
-| Không Động phu nhân | — | Ch.833 nhắc trực tiếp; chưa đối chiếu chữ Hán |
+| Không Động phu nhân | Ngô Giáng Tiên | Ch.837 nêu trực tiếp tên thật; chưa đối chiếu chữ Hán |
+| Chu Tố | Chu Thù là tên dùng ở thành Điều Mục | Ch.837 nêu trực tiếp hai tên cùng một người; chưa đối chiếu chữ Hán |
+| Vạn Quần | — | Ch.837, kiếm tu Tiên Nhân cảnh vốn là thợ ngọc; chưa đối chiếu chữ Hán |
 | Hạ Viễn Thúy | — | Ch.832 giới thiệu lão tổ Ngọc Phác của Chính Dương sơn; chưa đối chiếu chữ Hán |
 | Đào Yên Ba | — | Ch.832 giới thiệu lão tổ Đào gia Chính Dương sơn; chưa đối chiếu chữ Hán |
 | Phong quân / Thanh Ngưu đạo sĩ | Hai danh xưng cùng nhân vật trong cảnh | Ch.834, đạo trường Điểu Cử sơn; chưa xác minh tên đầy đủ |

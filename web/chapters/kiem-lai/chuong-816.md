@@ -1,8 +1,10 @@
 # Chương 816: Không có trùng hợp, chẳng thành chuyện
 
-Đêm rằm, trăng sáng như nước. Bờ Hoàng Hạc Cơ[?], một trong mười tám cảnh của Vân Quật phúc địa, đẹp đến nao lòng. Trong đình ngắm cảnh dựng trên vách đá, thiếu niên áo trắng cúi người tựa lan can, nhìn dòng sông rộng lớn đang phẳng lặng dưới trăng.
+**Tóm tắt chương:** Trần Bình An ngủ gần mười ngày tại Vân Quật phúc địa, trong khi Thôi Đông Sơn canh bên ngoài rồi cùng Khương Thượng Chân đưa bọn trẻ ra Hoàng Hạc Cơ ngắm trăng. Hai người bàn việc Vi Huỳnh kế nhiệm Ngọc Khuê tông, tài kinh doanh của Khương thị và lý do Thôi Sàm muốn giữ đường sống cho lớp trẻ Đồng Diệp tông. Bốn đứa trẻ đi nhặt đá Nghiễn sơn, rồi vướng xích mích với nhóm thiếu niên Bạch Long động, Kim Đỉnh quan; Trình Triêu Lộ ra quyền, còn Thôi Đông Sơn tới dẹp chuyện. Trần Bình An tỉnh lại, gặp học trò và khen bọn trẻ đã đứng cùng nhau, đồng thời nhắc lại ba quy tắc để tự bảo vệ khi gặp chuyện. Thầy trò ngồi bên sông trò chuyện, Thôi Đông Sơn kể Bùi Tiền nay dùng tên Trịnh Tiền, thành võ phu Sơn Điên cảnh và từng chịu thua Tào Từ thêm bốn trận vì sư phụ. Võ phu Chỉ Cảnh Diệp Vân Vân nghe Trần Bình An nói muốn thắng Tào Từ bảy trận, liền đòi cùng cảnh hỏi quyền, nhưng hắn từ chối. Đúng lúc ấy, Bùi Tiền tình cờ đến Vân Quật phúc địa, nhận ra sư phụ và lao tới chắn trước mặt Diệp Vân Vân. Cuối chương, nàng nghẹn ngào chào sư phụ sau nhiều năm xa cách, còn Trần Bình An cốc đầu học trò rồi ôm quyền xin lỗi Diệp Vân Vân.
 
-Con sông này mang tên Lưu Tiên Quật[?], do sông Ngẫu Trì, suối Cổ Na cùng mười tám dòng nước lớn nhỏ hợp lại. Qua chùa Kim Sơn ở thượng du, dòng chảy bỗng êm đềm khi tới Hoàng Hạc Cơ, tựa một cô gái quê bước vào nhà quyền quý, phải thu lại tính tình trước kia. Tương truyền, từng có một vị kiếm tiên cổ say rượu trong chính ngôi đình này rồi vung kiếm chém muỗi trên sông.
+Đêm rằm, trăng sáng như nước. Bờ Hoàng Hạc Cơ, một trong mười tám cảnh của Vân Quật phúc địa, đẹp đến nao lòng. Trong đình ngắm cảnh dựng trên vách đá, thiếu niên áo trắng cúi người tựa lan can, nhìn dòng sông rộng lớn đang phẳng lặng dưới trăng.
+
+Con sông này mang tên Lưu Tiên Quật, do sông Ngẫu Trì, suối Cổ Nghiễn cùng mười tám dòng nước lớn nhỏ hợp lại. Qua chùa Kim Sơn ở thượng du, dòng chảy bỗng êm đềm khi tới Hoàng Hạc Cơ, tựa một cô gái quê bước vào nhà quyền quý, phải thu lại tính tình trước kia. Tương truyền, từng có một vị kiếm tiên cổ say rượu trong chính ngôi đình này rồi vung kiếm chém muỗi trên sông.
 
 Thôi Đông Sơn nhìn bóng trăng dưới nước, khe khẽ ngâm:
 
@@ -14,7 +16,7 @@ Khương Thượng Chân đã tháo giày, ngồi tựa cột đình, tay nâng 
 
 Khi phát hiện dị tượng tế kiếm ở Thái Bình sơn, Thôi Đông Sơn lập tức rời di chỉ Nam Nhạc, liều mạng vượt châu đến đây. Một vị Tiên Nhân cảnh chỉ vì chạy đường mà gần như hồn phách tan rã, linh khí cạn kiệt, khắp Hạo Nhiên thiên hạ cũng hiếm gặp.
 
-Khương Thượng Chân là chủ nhân Vân Quật phúc địa, vậy mà khi đi lại trong nhà mình vẫn dùng chướng nhãn pháp. Hôm nay hắn đội mũ trắng khảm ngọc, mặc áo xanh, đi giày thêu mây. Dáng vẻ ấy khác hẳn tên thư sinh nghèo năm xưa từng đuổi theo khách ở khách điếm biên cảnh trấn Hồ Nhi của Đại Tuyền[?].
+Khương Thượng Chân là chủ nhân Vân Quật phúc địa, vậy mà khi đi lại trong nhà mình vẫn dùng chướng nhãn pháp. Hôm nay hắn đội mũ trắng khảm ngọc, mặc áo xanh, đi giày thêu mây. Dáng vẻ ấy khác hẳn tên thư sinh nghèo năm xưa từng đuổi theo khách ở khách điếm biên cảnh trấn Hồ Nhi của Đại Tuyền.
 
 Trần Bình An đang ngủ trong một biệt viện riêng của Khương thị trên đỉnh Vân Cấp, cấm chế bốn phía nghiêm ngặt. Hắn đã ngủ gần mười ngày, đến giờ chưa tỉnh. Ba ngày ba đêm đầu, Thôi Đông Sơn ngồi canh ngoài cửa phòng, chẳng chịu rời đi. Khương Thượng Chân nhìn không nổi, giao cây trâm bạch ngọc cho hắn. Lại gặp mấy đứa trẻ đến từ Kiếm Khí Trường Thành, Thôi Đông Sơn mới dần hoàn hồn, trở lại dáng vẻ thường ngày. Chiều nay Khương Thượng Chân rủ hắn đến Hoàng Hạc Cơ uống rượu ngắm trăng. Thôi Đông Sơn bèn dẫn theo mấy đứa nhỏ muốn ra ngoài giải sầu.
 
@@ -22,7 +24,7 @@ Khương Thượng Chân vung tiền thuê trọn Hoàng Hạc Cơ, đóng cửa
 
 Mười tám cảnh của Vân Quật phúc địa đều nằm rải rác giữa núi sông. Khương thị đã bỏ rất nhiều tiền thần tiên, mời thầy phong thủy cùng cơ quan sư Mặc gia dựng các trận pháp nối liền chúng. Hoàng Hạc Cơ là đầu mối giữa đỉnh Vân Cấp và núi Lão Quân. Khách trên núi tới đây thường đi một lượt đủ mười tám cảnh. Mà những cảnh ấy vốn nổi tiếng là nơi tiêu tiền. Chỉ cần túi còn tiền, tuyệt chẳng lo không tìm được chỗ để chi.
 
-Trước đó, Khương Thượng Chân đưa bốn đứa trẻ mỗi người một ngọc bài trai giới hạng nhất, chẳng khác giấy thông hành. Chúng có thể tùy ý dạo chơi núi Lão Quân, còn được nhặt Chử Thạch[?] trên núi Ly[?]. Loại đá ấy dùng để chế tạo Thủy Long liễn, một trong mười món đồ tiên gia nổi danh Hạo Nhiên thiên hạ[?]. Chỉ cấm tu sĩ thượng ngũ cảnh dùng thần thông tay áo càn khôn, còn khuân sọt, vác bao tải hay dùng phương thốn vật, chỉ xích vật đều được. Khương thị khai thác núi Ly suốt mấy nghìn năm mà mạch đá vẫn chưa có dấu hiệu cạn.
+Trước đó, Khương Thượng Chân đưa bốn đứa trẻ mỗi người một ngọc bài trai giới hạng nhất, chẳng khác giấy thông hành. Chúng có thể tùy ý dạo chơi núi Lão Quân, còn được nhặt Nghiễn thạch trên Nghiễn Khê sơn. Loại đá ấy dùng để chế tạo Thủy Long nghiễn, một trong mười danh nghiễn tiên gia Hạo Nhiên thiên hạ. Chỉ cấm tu sĩ thượng ngũ cảnh dùng thần thông tay áo càn khôn, còn khuân sọt, vác bao tải hay dùng phương thốn vật, chỉ xích vật đều được. Khương thị khai thác Nghiên sơn suốt mấy nghìn năm mà mạch đá vẫn chưa có dấu hiệu cạn.
 
 Nghe đến chuyện nhặt đá, mắt Nạp Lan Ngọc Điệp lập tức sáng lên. Nàng ngại mở lời mượn phương thốn vật của “Chu Phì”, chỉ dặn Diêu Tiểu Nghiên và Trình Triêu Lộ chuẩn bị đồ đạc, quyết phải vét được một mẻ lớn. Riêng Bạch Huyền, nàng biết mình sai sử không nổi.
 
@@ -32,7 +34,7 @@ Khương Thượng Chân nâng chén hướng Thôi Đông Sơn:
 
 - Núi sông vạn dặm đã tan nát, trăng sáng vẫn tròn. May được cùng ngươi ngắm vầng trăng này, uống chén rượu này.
 
-Thôi Đông Sơn trở lại ghế, cầm bầu rượu rót đầy chén sứ. Hắn ngâm một câu mời bằng hữu uống rượu, nhật nguyệt cùng trôi trong chén[?], rồi nâng chén thật cao, uống cạn cùng Khương Thượng Chân.
+Thôi Đông Sơn trở lại ghế, cầm bầu rượu rót đầy chén sứ. Hắn ngâm một câu mời bằng hữu uống rượu, nhật nguyệt cùng trôi trong chén, rồi nâng chén thật cao, uống cạn cùng Khương Thượng Chân.
 
 Vừa uống xong, hắn đột ngột rít lên, trợn trắng mắt, toàn thân run bần bật như bị sét đánh. Khương Thượng Chân suýt tưởng có ai bỏ độc vào rượu. Thôi Đông Sơn nấc một tiếng, rồi như chưa có chuyện gì xảy ra, nói:
 
@@ -42,7 +44,7 @@ Lời ấy nghe như châm ngòi hai đời tông chủ. Khương Thượng Châ
 
 Trừ phi Khương Thượng Chân lùi hẳn khỏi mọi việc. Hắn chẳng thể làm thái thượng tông chủ, cũng không hợp đến hồ Thư Giản làm tông chủ hạ tông. Với tính tình ấy, hắn càng chẳng chịu rúc mãi trong Vân Quật phúc địa. Con đường còn lại là làm khách nhàn du bốn phương. Không hẳn Vi Huỳnh ghét vị tiền nhiệm lập công lớn trong chiến tranh. Nhưng bên cạnh một tông chủ luôn có người thúc đẩy, như quần thần quanh một hoàng đế. Tình thế ấy dần buộc hắn làm suy yếu quyền của Khương Thượng Chân.
 
-Nói cho cùng, Khương Thượng Chân tự chọn lối này. Hắn nhường ghế quá sớm. Nếu đợi Vi Huỳnh bước vào Phi Thăng cảnh rồi mới giao quyền, mọi thứ sẽ thuận hơn. Khi ấy, hắn còn đủ thời gian dìu dắt những đệ tử trẻ một lòng kính phục mình. Đến lúc họ trưởng thành, tổ sư đường đỉnh Thần Khuyết[?] sẽ có rất nhiều người thân tín của Khương Thượng Chân. Trong mấy trăm, thậm chí nghìn năm, hắn vẫn có thể là người nắm thực quyền của một tông, một châu.
+Nói cho cùng, Khương Thượng Chân tự chọn lối này. Hắn nhường ghế quá sớm. Nếu đợi Vi Huỳnh bước vào Phi Thăng cảnh rồi mới giao quyền, mọi thứ sẽ thuận hơn. Khi ấy, hắn còn đủ thời gian dìu dắt những đệ tử trẻ một lòng kính phục mình. Đến lúc họ trưởng thành, tổ sư đường Thần Cáo phong sẽ có rất nhiều người thân tín của Khương Thượng Chân. Trong mấy trăm, thậm chí nghìn năm, hắn vẫn có thể là người nắm thực quyền của một tông, một châu.
 
 Khương Thượng Chân cười:
 
@@ -66,7 +68,7 @@ Khương Thượng Chân thản nhiên đáp:
 
 Thôi Đông Sơn tựa lan can, rót thêm rượu, hít hà rồi nói:
 
-- Nói đến kiếm tiền, Chu huynh đệ đủ sức vào hàng mười người giỏi nhất Hạo Nhiên. Lưu Tụ Bảo, lão Huyền[?], tên đánh cờ xấu xa kia[?]... Ngươi thật có bản lĩnh.
+- Nói đến kiếm tiền, Chu huynh đệ đủ sức vào hàng mười người giỏi nhất Hạo Nhiên. Lưu Tụ Bảo, lão Vu Huyền, lão Úc đánh cờ tồi... Ngươi thật có bản lĩnh.
 
 Khương Thượng Chân khoát tay:
 
@@ -76,27 +78,27 @@ Khương Thượng Chân khoát tay:
 
 Thôi Đông Sơn chỉ mong tiên sinh sớm tỉnh, để nhìn xem Vân Quật phúc địa này làm giàu có đạo đến mức nào.
 
-Hoàng Hạc Cơ rộng lớn. Lan can bạch ngọc men theo mép vực dài hơn mười dặm, được luyện từ tiền tuyết hoa thật. Gạch xanh dưới chân lại nung bằng thứ đá ở chân núi hòa với rễ mây[?]. Ngoài đình ngắm cảnh chiếm vị trí đẹp nhất, Khương thị mời cao nhân dùng thần thông “đạo tràng trong vỏ ốc” và “nhật nguyệt dài trong bầu”[?] chồng lên nhau, tạo gần trăm phủ đệ tiên gia. Mỗi tòa trông nhỏ từ ngoài mà bên trong rộng hàng chục mẫu. Khách ngắm cảnh và người ở trọ đều được thanh tịnh, chẳng quấy nhiễu nhau. Ngay cả người ở sát vách cũng có thể chẳng biết nhau đang làm gì.
+Hoàng Hạc Cơ rộng lớn. Lan can bạch ngọc men theo mép vực dài hơn mười dặm, được luyện từ tiền tuyết hoa thật. Gạch xanh dưới chân lại nung bằng thanh dụ nê. Ngoài đình ngắm cảnh chiếm vị trí đẹp nhất, Khương thị mời cao nhân dùng thần thông “đạo tràng trong vỏ ốc” và “nhật nguyệt dài trong bầu” chồng lên nhau, tạo gần trăm phủ đệ tiên gia. Mỗi tòa trông nhỏ từ ngoài mà bên trong rộng hàng chục mẫu. Khách ngắm cảnh và người ở trọ đều được thanh tịnh, chẳng quấy nhiễu nhau. Ngay cả người ở sát vách cũng có thể chẳng biết nhau đang làm gì.
 
-Các phủ đệ này chỉ cho thuê, không bán. Ở ba năm, năm năm, ba trăm hay năm trăm năm đều có giá khác nhau. Muốn thuê thật lâu, hoặc phải có đủ tiền cốc vũ, hoặc có giao tình sâu với Khương thị. Mỗi tòa lại một vẻ tinh xảo. Chỉ riêng bản vẽ mô phỏng của bảy tòa phủ đệ[?] đã là món hàng quý để tiên gia các nơi và hào môn vương triều tranh mua, mỗi năm bán hơn trăm món. Tiên gia lấy chúng về để dựng theo mẫu, hào môn thì trưng trong phủ, như đem được một phần phong cảnh Hoàng Hạc Cơ về nhà.
+Các phủ đệ này chỉ cho thuê, không bán. Ở ba năm, năm năm, ba trăm hay năm trăm năm đều có giá khác nhau. Muốn thuê thật lâu, hoặc phải có đủ tiền cốc vũ, hoặc có giao tình sâu với Khương thị. Mỗi tòa lại một vẻ tinh xảo. Chỉ riêng bản vẽ mô phỏng của bảy tòa phủ đệ đã là món hàng quý để tiên gia các nơi và hào môn vương triều tranh mua, mỗi năm bán hơn trăm món. Tiên gia lấy chúng về để dựng theo mẫu, hào môn thì trưng trong phủ, như đem được một phần phong cảnh Hoàng Hạc Cơ về nhà.
 
 Khương thị còn mở Kính Hoa Thủy Nguyệt ở đây. Nhiều nữ tu chuyên đến thuê phủ đệ để lên hình, chia tiền thu được với Khương thị. Có người ở không tốn tiền mà còn kiếm thêm khoản lớn, rồi dùng tiền ấy mua son phấn, pháp bào, quạt, tranh chữ, chân dung các kiếm tiên trẻ tuổi và đủ thứ hàng lạ của mười tám cảnh.
 
 Rượu Nguyệt Sắc trong chén hai người quả thật có một chút tinh hoa ánh trăng của phúc địa. Phần ánh trăng hao đi rất ít, so với giá rượu đắt đỏ thì chẳng đáng kể. Chén sứ trắng được tặng kèm. Khách không thích mang thì cứ ném xuống sông, còn ai mang về sẽ thấy một thú vui khác. Những đêm trăng, chén sứ hiện lên một vầng trăng nhỏ giữa những vân mây tự nhiên. Dùng để đãi bằng hữu hay đặt trong tiệc rượu đều thanh nhã. Trăm nghìn năm qua, rượu Nguyệt Sắc cùng chén sứ Hoàng Hạc Cơ đã thành vật nhã mà người trên núi, dưới núi đều biết.
 
-Kiếm tiền rốt cuộc là tìm cách khiến người khác tự nguyện móc túi. Khương Thượng Chân đặc biệt giỏi hiểu lòng người, nhất là tâm tư nữ tử. Đây mới là một cảnh trong mười tám cảnh. Nơi nào hắn cũng mở ra dòng tiền chảy mãi: rượu Nguyệt Sắc ở Hoàng Hạc Cơ, biển mây trên đỉnh Vân Cấp để ngắm cảnh, tu hành, thậm chí những đám mây gom về nhà bằng chổi trắng[?]...
+Kiếm tiền rốt cuộc là tìm cách khiến người khác tự nguyện móc túi. Khương Thượng Chân đặc biệt giỏi hiểu lòng người, nhất là tâm tư nữ tử. Đây mới là một cảnh trong mười tám cảnh. Nơi nào hắn cũng mở ra dòng tiền chảy mãi: rượu Nguyệt Sắc ở Hoàng Hạc Cơ, biển mây trên đỉnh Vân Cấp để ngắm cảnh, tu hành, thậm chí những đám mây gom về nhà bằng chổi lau trắng...
 
-Hồi Khương Thượng Chân tiếp quản, Vân Quật đã là phúc địa thượng đẳng, nổi tiếng giàu có, song vẫn kém xa khí tượng hôm nay. Gia chủ trẻ tuổi phong lưu ấy đứng trước từ đường Khương thị, cố thuyết phục cả nhà bỏ vốn. Nói dễ nghe là hắn dùng tình dùng lý. Nói thật hơn, ai dám nói “không”, hắn sẽ đánh cho chẳng còn đứng được trong từ đường[?].
+Hồi Khương Thượng Chân tiếp quản, Vân Quật đã là phúc địa thượng đẳng, nổi tiếng giàu có, song vẫn kém xa khí tượng hôm nay. Gia chủ trẻ tuổi phong lưu ấy đứng trước từ đường Khương thị, cố thuyết phục cả nhà bỏ vốn. Nói dễ nghe là hắn dùng tình dùng lý. Nói thật hơn, ai dám nói “không”, hắn sẽ đánh cho chẳng còn đứng được trong từ đường.
 
-Sau đó Khương Thượng Chân cùng tông chủ Tuân Uyên mượn thần tài Tống Thăng Đường của Ngọc Khuê tông một khoản lớn. Nhờ vậy Vân Quật phúc địa tiến tới ngưỡng cao nhất của phúc địa thượng đẳng[?], những ý tưởng hắn ôm bấy lâu mới lần lượt thành hình. Mười tám cảnh về thực chất là mười tám nơi cấm địa mở riêng cho khách ngoài. Với tu sĩ bản địa đông đảo, chúng xa xôi chẳng khác cõi tiên. Người lo bố trí mười tám cảnh là một nhánh Tào thị phụ trách cơ quan và bản vẽ[?]. Tổ tiên họ vốn là tu sĩ Mặc gia nghèo túng, được Khương Thượng Chân chiêu mộ. Con cháu tu vi không cao, nhưng đời đời nối nghiệp, cùng Vân Quật phúc địa gây dựng danh tiếng. Cuối cùng Tào thị thành một thế gia được cả châu kính trọng.
+Sau đó Khương Thượng Chân cùng tông chủ Tuân Uyên mượn thần tài Tống Thăng Đường của Ngọc Khuê tông một khoản lớn. Nhờ vậy Vân Quật phúc địa tiến tới ngưỡng cao nhất của phúc địa thượng đẳng, những ý tưởng hắn ôm bấy lâu mới lần lượt thành hình. Mười tám cảnh về thực chất là mười tám nơi cấm địa mở riêng cho khách ngoài. Với tu sĩ bản địa đông đảo, chúng xa xôi chẳng khác cõi tiên. Người lo bố trí mười tám cảnh là một nhánh Tào thị giữ chức Dạng Thức Phòng chưởng án, được gọi là Dạng Thức Tào. Tổ tiên họ vốn là tu sĩ Mặc gia nghèo túng, được Khương Thượng Chân chiêu mộ. Con cháu tu vi không cao, nhưng đời đời nối nghiệp, cùng Vân Quật phúc địa gây dựng danh tiếng. Cuối cùng Tào thị thành một thế gia được cả châu kính trọng.
 
 Thôi Đông Sơn vốn chẳng muốn uống nữa, chợt đổi ý. Hắn rót đầy chén, nhích tới gần Khương Thượng Chân rồi đưa chén qua. Khương Thượng Chân hơi bất ngờ, vội ngồi thẳng. Thôi Đông Sơn hạ chén mình thấp hơn chén đối phương, lại đổi từ một tay sang hai tay nâng chén, nói một câu xin uống trước để tỏ lòng kính trọng. Hắn ngửa đầu uống cạn. Khương Thượng Chân cũng hai tay nâng chén, khẽ gật đầu rồi uống hết.
 
-Đây là một vinh dự hiếm có. Thôi Đông Sơn, hay nói đúng hơn là nửa con người của Tú Hổ Thôi Sàm, từng chủ động hạ mình kính rượu một người ngoài như thế bao giờ? E rằng còn chẳng kém việc vị đại thiên sư đương thời của Long Hổ sơn trở lại đỉnh Thần Khuyết[?].
+Đây là một vinh dự hiếm có. Thôi Đông Sơn, hay nói đúng hơn là nửa con người của Tú Hổ Thôi Sàm, từng chủ động hạ mình kính rượu một người ngoài như thế bao giờ? E rằng còn chẳng kém việc vị đại thiên sư đương thời của Long Hổ sơn trở lại Thần Cáo phong.
 
 Khương Thượng Chân hiểu, chén rượu ấy chẳng phải thưởng cho chiến công hắn lập ở Đồng Diệp Châu. Nếu nói đến công lao một người với Hạo Nhiên thiên hạ, còn ai so được với Tú Hổ? Đại thiên sư Long Hổ sơn, Trịnh Cư Trung Bạch Đế thành, thuần nho Trần Thuần An, thậm chí Bạch Dã cũng khó sánh. Thôi Đông Sơn kính hắn vì hắn là cung phụng núi Lạc Phách, là bằng hữu của Trần Bình An.
 
-Thôi Đông Sơn ném chén sứ xuống sông. Hắn lại tựa lan can, nâng bầu rượu đổ một dòng rượu xuống nước, ngâm nga mấy câu thơ vui về lão long dưới vực, tiên tử uống rượu, ba vạn hộc hoa tuyết, rồi đến chuyện xin tiên sinh tiền mua núi, tiên sinh chê học trò chẳng có chí, học trò lại trách tiên sinh quá vất vả[?].
+Thôi Đông Sơn ném chén sứ xuống sông. Hắn lại tựa lan can, nâng bầu rượu đổ một dòng rượu xuống nước, ngâm nga mấy câu thơ vui về lão long dưới vực, tiên tử uống rượu, ba vạn hộc hoa tuyết, rồi đến chuyện xin tiên sinh tiền mua núi, tiên sinh chê học trò chẳng có chí, học trò lại trách tiên sinh quá vất vả.
 
 Khương Thượng Chân cũng ném chén, vỗ tay khen:
 
@@ -104,13 +106,13 @@ Khương Thượng Chân cũng ném chén, vỗ tay khen:
 
 Thôi Đông Sơn ngoảnh lại nhìn hắn. Khương Thượng Chân thử hỏi:
 
-- Không có lời nào ám chỉ ta chứ[?]?
+- Không có lời nào ám chỉ ta chứ?
 
 - Chu huynh đệ thấy sao?
 
 Khương Thượng Chân cười ha hả. Hắn suýt quên nơi đây là Vân Quật phúc địa, chứ đâu phải núi Lạc Phách, mà muốn trêu học trò vị sơn chủ kia thế nào cũng được.
 
-Thôi Đông Sơn bỗng nhắc đến Hàn Giáng Thụ, Đới Tỳ Hưu:
+Thôi Đông Sơn bỗng nhắc đến Hàn Giáng Thụ, Đới Hao:
 
 - Họ trở về đỉnh núi nhà mình, hẳn vẫn là những cao nhân ai nấy ngưỡng mộ.
 
@@ -120,7 +122,7 @@ Thôi Đông Sơn hỏi tiếp người say rượu dưới cây buộc kiếm L
 
 - Hắn mắc kẹt trong chữ tình, nói thế nào cũng chẳng chịu buông.
 
-- Bằng hữu này của ngươi khác Ngụy Tấn ở miếu Phong Tuyết, cũng khác Lý Đoàn Cảnh ở Phong Lôi viên thuở trước. Thật ra hắn có thể học theo người ở cung Thuế Ngô Sương[?] bên Thanh Minh thiên hạ.
+- Bằng hữu này của ngươi khác Ngụy Tấn ở miếu Phong Tuyết, cũng khác Lý Đoàn Cảnh ở Phong Lôi viên thuở trước. Thật ra hắn có thể học theo Ngô Sương Hàng ở Tuế Trừ cung bên Thanh Minh thiên hạ.
 
 - Ta từng khuyên rồi. Hắn nghĩ rất lâu, cuối cùng chỉ hỏi: “Sao nỡ bỏ?” Suýt khiến ta tức chết.
 
@@ -186,11 +188,11 @@ Khương Thượng Chân nhìn tay áo hắn:
 
 - Hạt giống tốt. Lão đại kiếm tiên đúng là người phúc hậu, làm việc rộng rãi!
 
-Thôi Đông Sơn nâng tay áo, bên trong là tiểu cô nương đang lặng lẽ luyện kiếm. Từ khi nhận trâm bạch ngọc và gặp đám kiếm tu nhỏ, hắn chẳng để chúng rảnh. Hắn giảng rằng tuổi không còn nhỏ, lại là kiếm tu thì phải hiểu chuyện, nói năng có chừng mực, làm việc có thể diện, làm người thong dong. Còn dạy cả câu “từ tiết kiệm sang xa xỉ thì dễ, ngược lại thì khó”[?]. Đứa nào đáng đánh thì đánh, đáng mắng thì mắng, đáng khen cũng khen.
+Thôi Đông Sơn nâng tay áo, bên trong là tiểu cô nương đang lặng lẽ luyện kiếm. Từ khi nhận trâm bạch ngọc và gặp đám kiếm tu nhỏ, hắn chẳng để chúng rảnh. Hắn giảng rằng tuổi không còn nhỏ, lại là kiếm tu thì phải hiểu chuyện, nói năng có chừng mực, làm việc có thể diện, làm người thong dong. Còn dạy cả câu “từ tiết kiệm sang xa xỉ thì dễ, ngược lại thì khó”. Đứa nào đáng đánh thì đánh, đáng mắng thì mắng, đáng khen cũng khen.
 
-Sáu đứa bị hắn thu vào tay áo là Bạch Huyền, Tội Gì[?], Hạ Hương Đình, Vu Tà Hồi, Ngu Thanh Chương và Tôn Xuân Vương. Thần thông tay áo càn khôn của tu sĩ thượng ngũ cảnh cũng có cao thấp. Trần Bình An chỉ có thể cất đồ. Thôi Đông Sơn lại có thể chứa người, nắm cả cảm nhận, thần thức của kẻ trong đó. Hắn tạo một ảo cảnh mênh mông, để chúng nếm thử cảm giác một ngày như một năm, cô độc trăm năm. Ngay cả đại tu sĩ Phi Thăng cảnh chưa chắc làm nổi, có lẽ chỉ Trịnh Cư Trung của Bạch Đế thành mới sánh được.
+Sáu đứa bị hắn thu vào tay áo là Bạch Huyền, Hà Cô, Hạ Hương Đình, Vu Tà Hồi, Ngu Thanh Chương và Tôn Xuân Vương. Thần thông tay áo càn khôn của tu sĩ thượng ngũ cảnh cũng có cao thấp. Trần Bình An chỉ có thể cất đồ. Thôi Đông Sơn lại có thể chứa người, nắm cả cảm nhận, thần thức của kẻ trong đó. Hắn tạo một ảo cảnh mênh mông, để chúng nếm thử cảm giác một ngày như một năm, cô độc trăm năm. Ngay cả đại tu sĩ Phi Thăng cảnh chưa chắc làm nổi, có lẽ chỉ Trịnh Cư Trung của Bạch Đế thành mới sánh được.
 
-Vu Tà Hồi, Tội Gì và Hạ Hương Đình lần lượt gần phát điên, hắn mới thả ra. Từ đấy, chúng nhìn hắn như nhìn ôn thần. Ngu Thanh Chương cũng chẳng chịu nổi. Riêng Bạch Huyền ban đầu còn làm ra vẻ lão luyện, mắt mọc trên trán. Rồi vì quá chán, hắn cầu xin ra ngoài ăn một bữa, trò chuyện một ngày, sau đó ném lại cũng được. Thôi Đông Sơn mặc kệ. Bạch Huyền bèn thả phi kiếm chạy khắp ảo cảnh, đâm đông chém tây đến khi linh khí cạn kiệt, ngã vật xuống đất mắng hắn, dọa gặp Ẩn Quan sẽ mách tất cả.
+Vu Tà Hồi, Hà Cô và Hạ Hương Đình lần lượt gần phát điên, hắn mới thả ra. Từ đấy, chúng nhìn hắn như nhìn ôn thần. Ngu Thanh Chương cũng chẳng chịu nổi. Riêng Bạch Huyền ban đầu còn làm ra vẻ lão luyện, mắt mọc trên trán. Rồi vì quá chán, hắn cầu xin ra ngoài ăn một bữa, trò chuyện một ngày, sau đó ném lại cũng được. Thôi Đông Sơn mặc kệ. Bạch Huyền bèn thả phi kiếm chạy khắp ảo cảnh, đâm đông chém tây đến khi linh khí cạn kiệt, ngã vật xuống đất mắng hắn, dọa gặp Ẩn Quan sẽ mách tất cả.
 
 Thôi Đông Sơn rất biết chiều lòng người: hắn ném Bạch Huyền ra, lại giả vờ cuốn tay áo thu về. Đứa nhỏ biết co biết duỗi, vội nịnh nọt hắn. Thấy chẳng hiệu quả, nó đổi sang khen Ẩn Quan đại nhân, hết sọt này đến sọt khác. Nghe đã tai, Thôi Đông Sơn mới thả, xoa đầu dặn phải ngoan. Bạch Huyền đứng nghiêm, hô thật lớn rằng mình nhất định làm được. Nào ngờ Thôi Đông Sơn chê hắn còn quá sung sức, lại ném vào tay áo luyện tiếp. Hắn còn nhận ra Bạch Huyền sợ nhất nữ quỷ mặt trắng, hốc mắt chảy máu, nên tạo thêm cả một bầy quỷ trong tòa nhà âm u do lòng sợ hãi của đứa trẻ hóa thành. Đến lần thật sự được thả ra, Bạch Huyền bám chặt tay áo hắn, khóc như xé ruột.
 
@@ -198,7 +200,7 @@ Sau cùng là Tôn Xuân Vương. Cô bé chẳng có vẻ ngoài nổi bật, l
 
 Còn Trình Triêu Lộ, Nạp Lan Ngọc Điệp và Diêu Tiểu Nghiên, Thôi Đông Sơn thấy đều thuận mắt nên chưa bắt vào tay áo. Một đứa cứ nhắc Tào sư phụ là mắt sáng, một đứa làm kế toán nhỏ, một đứa hiền lành hơi ngây ngô. Gần đây hắn còn tự ý lấy trảm long đài từ trâm bạch ngọc cho chúng luyện kiếm, thỉnh thoảng đến đốc thúc.
 
-Hôm nay bốn đứa Bạch Huyền, Trình Triêu Lộ, Ngọc Điệp, Tiểu Nghiên mới theo vị thiếu niên áo trắng lúc vui lúc dữ ấy và “Chu Phì” rời biệt viện trên Vân Cấp, tới Hoàng Hạc Cơ. Vừa nghe núi Ly được nhặt đá mang về, chúng lập tức chạy đi kiếm vận may.
+Hôm nay bốn đứa Bạch Huyền, Trình Triêu Lộ, Ngọc Điệp, Tiểu Nghiên mới theo vị thiếu niên áo trắng lúc vui lúc dữ ấy và “Chu Phì” rời biệt viện trên Vân Cấp, tới Hoàng Hạc Cơ. Vừa nghe Nghiên sơn được nhặt đá mang về, chúng lập tức chạy đi kiếm vận may.
 
 Khương Thượng Chân cười:
 
@@ -218,17 +220,17 @@ Khương Thượng Chân chợt nhớ chuyện khác:
 
 - Thiên hạ thứ năm phá lệ cho một nho sĩ trẻ trở lại Hạo Nhiên, tên Triệu Dao phải không? Cũng là đồng hương của sơn chủ chúng ta?
 
-- Đúng. Hắn rất có thể là quốc sư Đại Ly tương lai. Trước mắt làm trữ tướng vài năm[?], rồi phò tá đời hoàng đế kế tiếp. Toàn là nét bút của lão khốn Thôi Sàm, chẳng liên quan nửa đồng đến ta.
+- Đúng. Hắn rất có thể là quốc sư Đại Ly tương lai. Trước mắt làm trữ tướng vài năm, rồi phò tá đời hoàng đế kế tiếp. Toàn là nét bút của lão khốn Thôi Sàm, chẳng liên quan nửa đồng đến ta.
 
 Khương Thượng Chân gật đầu. Như thế hắn mới yên tâm.
 
-Thế cục Bảo Bình Châu hiện rất phức tạp. Đại Ly từng chiếm cả một châu. Sau chiến tranh, hoàng đế Tống Hòa giữ lời, cho nhiều vương triều cũ và nước chư hầu phục quốc, nhưng vùng quanh Đại Độc vẫn do Đại Ly giữ, giao phiên vương Tống Mục trấn thủ. Sắp xếp thế nào cho người em có công lớn, thanh danh quá cao ấy, chắc đủ khiến Tống Hòa đau đầu. Tống Mục, hay Tống Tập Tân, trong chiến tranh quá chói mắt. Bên cạnh hắn dần tụ nhiều tu sĩ, như Trĩ Khuê vốn là nửa chân long Phi Thăng cảnh[?], Mã Khổ Huyền của Chân Võ sơn, lại thân thiết với kiếm tu Bắc Câu Lô Châu. Quan viên sáu bộ của nha môn bồi đô cũng từng lăn qua chiến trận, phần lớn đang tuổi sung sức, sắc bén mà giỏi làm việc, tuyệt chẳng phải hạng ngồi không bàn suông.
+Thế cục Bảo Bình Châu hiện rất phức tạp. Đại Ly từng chiếm cả một châu. Sau chiến tranh, hoàng đế Tống Hòa giữ lời, cho nhiều vương triều cũ và nước chư hầu phục quốc, nhưng vùng quanh Đại Độc vẫn do Đại Ly giữ, giao phiên vương Tống Mục trấn thủ. Sắp xếp thế nào cho người em có công lớn, thanh danh quá cao ấy, chắc đủ khiến Tống Hòa đau đầu. Tống Mục, hay Tống Tập Tân, trong chiến tranh quá chói mắt. Bên cạnh hắn dần tụ nhiều tu sĩ, như Trĩ Khuê vốn là nửa chân long Phi Thăng cảnh, Mã Khổ Huyền của Chân Võ sơn, lại thân thiết với kiếm tu Bắc Câu Lô Châu. Quan viên sáu bộ của nha môn bồi đô cũng từng lăn qua chiến trận, phần lớn đang tuổi sung sức, sắc bén mà giỏi làm việc, tuyệt chẳng phải hạng ngồi không bàn suông.
 
 Trên núi Đồng Diệp Châu có lời đùa chua chát: tùy tiện lấy một quan viên trung tầng ở bồi đô Đại Ly, cũng đủ làm thượng thư sáu bộ của vương triều lớn nơi đây. Đại Ly khi nắm cả Bảo Bình Châu còn xếp cuối mười vương triều lớn Hạo Nhiên. Giờ nhường gần nửa giang sơn, lại được Trung Thổ Thần Châu xếp thứ hai. Cả trên núi lẫn dưới núi đều hầu như không phản đối.
 
 Thôi Đông Sơn hỏi Vân Quật từng bỏ lỡ hai lần bình chọn đồ son phấn do chiến tranh, gần đây Khương thị đã làm lại chưa. Khương Thượng Chân nói chuyện nhà mình hắn có thể chẳng quản, riêng chuyện này phải tự xem từng phần.
 
-Một trong mười tám cảnh là đài Yên Chi, còn được người Đồng Diệp Châu gọi là núi Hoa Thần. Trên đài quanh năm có ba mươi sáu mỹ nhân, thật ra đều do tu sĩ Khương thị dùng bí thuật biến thành. Đồ Yên Chi gồm chính sách, phó sách và lại phó sách[?], mỗi quyển mười hai người, tổng cộng ba mươi sáu “hoa thần”. Nữ tử nào dung mạo nổi bật, từ tiên gia trên núi đến hào môn dưới núi, mới có cơ hội được ghi tên.
+Một trong mười tám cảnh là đài Yên Chi, còn được người Đồng Diệp Châu gọi là núi Hoa Thần. Trên đài quanh năm có ba mươi sáu mỹ nhân, thật ra đều do tu sĩ Khương thị dùng bí thuật biến thành. Đồ Yên Chi gồm Chính sách, Phó sách và Hựu phó sách, mỗi quyển mười hai người, tổng cộng ba mươi sáu “hoa thần”. Nữ tử nào dung mạo nổi bật, từ tiên gia trên núi đến hào môn dưới núi, mới có cơ hội được ghi tên.
 
 - Chu huynh sắp bận thu tiền. Thảo nào dám bao trọn Hoàng Hạc Cơ. Tiền ấy chỉ như mưa bụi với ngươi.
 
@@ -238,7 +240,7 @@ Khương Thượng Chân cười lớn:
 
 - Người đứng đầu lần này là ai?
 
-- Vốn là nữ hoàng Đại Tuyền Diêu Cận Chi. Nhưng nàng nhờ người gửi đến một khoản tiền thần tiên, ta đành đau lòng gạch tên. Phu nhân Hoán Khê đã tới Thiên Sư phủ tu hành, trước đó cũng phi kiếm nhắn đỉnh Thần Khuyết. Ta nào dám đắc tội.
+- Vốn là nữ hoàng Đại Tuyền Diêu Cận Chi. Nhưng nàng nhờ người gửi đến một khoản tiền thần tiên, ta đành đau lòng gạch tên. Phu nhân Hoán Khê đã tới Thiên Sư phủ tu hành, trước đó cũng phi kiếm nhắn Thần Cáo phong. Ta nào dám đắc tội.
 
 Trước khi công bố ba mươi sáu tranh Hoa Thần, Khương thị thường thả vài tin đồn. Ai muốn có mặt trên bảng, chuyển từ quyển dưới lên quyển trên, hay như Diêu Cận Chi muốn rút tên, đều có thể dùng tiền thương lượng. Ai ái mộ một tiên tử cũng có thể chi. Ở núi Yên Chi đặt hơn trăm giỏ hoa ghi tên ứng viên. Khách tự đến bỏ tiền tiểu thử vào giỏ hoặc gửi người mang tới. Giỏ nào nhiều ít, liếc mắt là biết. Có lần tiền trong giỏ của một nữ tu quy ra tiền cốc vũ chất thành núi nhỏ.
 
@@ -246,7 +248,7 @@ Khi Tuân Uyên còn sống, lần bình chọn nào lão cũng tới tìm Khư�
 
 Nữ tu từng nhận giỏ hoa cao như núi ấy chính là Diệp Vân Vân, được gọi “Hoàng Y Vân Vân”. Cuối cùng nàng vẫn không lên bảng. Nghe nói nàng tự tìm đến Khương Thượng Chân lúc hắn mới vào Ngọc Phác cảnh. Sau cuộc gặp, gia chủ Khương thị bầm mặt sưng mũi, mấy ngày liền gặp ai cũng mắng Tuân Uyên gây họa rồi bắt mình gánh.
 
-Thôi Đông Sơn thở dài, nhắc nữ hoàng Diêu Cận Chi và thủy thần sông Mai[?]:
+Thôi Đông Sơn thở dài, nhắc nữ hoàng Diêu Cận Chi và thủy thần Mai Hà:
 
 - Tiếc là Bùi Tiền còn trên đường về. Nó sẽ không phải người đầu tiên biết tin tiên sinh tỉnh. Tiểu sư huynh ta lại sắp bị đại sư tỷ ghi sổ.
 
@@ -262,7 +264,7 @@ Khương Thượng Chân khẽ đáp:
 
 - Cố ý trồng hoa chưa chắc hoa nở, vô tâm cắm liễu lại nên bóng râm. Ta chỉ lo kiếm tiền, không ngờ cũng làm được một việc tốt.
 
-Ở núi Lão Quân, ngoài núi Ly, nổi tiếng nhất là một bức Sơn Hà đồ Đồng Diệp Châu. Khương thị chọn núi sông đẹp nhất một châu, thêm cả phủ đệ tiên gia, dựng thành cảnh trong tranh. Khách bước vào như đang tự đi trên đất thật. Tu sĩ trung ngũ cảnh có thể thu nhỏ núi sông để đi khắp nơi, như thánh nhân trong một tiểu thiên địa. Cấm chế bí mật của các nhà không hiện trong tranh. Một số tiên gia nhỏ muốn nổi tiếng, muốn thu đệ tử hoặc kết giao hương hỏa, còn tự đưa bản vẽ núi mình cho Khương thị làm mô hình đặt vào.
+Ở núi Lão Quân, ngoài Nghiên sơn, nổi tiếng nhất là một bức Sơn Hà đồ Đồng Diệp Châu. Khương thị chọn núi sông đẹp nhất một châu, thêm cả phủ đệ tiên gia, dựng thành cảnh trong tranh. Khách bước vào như đang tự đi trên đất thật. Tu sĩ trung ngũ cảnh có thể thu nhỏ núi sông để đi khắp nơi, như thánh nhân trong một tiểu thiên địa. Cấm chế bí mật của các nhà không hiện trong tranh. Một số tiên gia nhỏ muốn nổi tiếng, muốn thu đệ tử hoặc kết giao hương hỏa, còn tự đưa bản vẽ núi mình cho Khương thị làm mô hình đặt vào.
 
 Hai người im lặng. Đêm xuân, trăng cao, gió hơi lạnh. Họ cùng ngồi uống rượu trước cảnh hoa nở.
 
@@ -278,7 +280,7 @@ Khương Thượng Chân nhìn về cửa sơn thủy:
 
 Thôi Đông Sơn liếc theo:
 
-- Đổi tiên sinh ta đến thử xem? Không khéo hắn dọn sạch cả núi Mang Sơn[?], rồi dựng túp lều ở lại tu hành.
+- Đổi tiên sinh ta đến thử xem? Không khéo hắn dọn sạch cả Nghiên sơn, rồi dựng túp lều ở lại tu hành.
 
 Khương Thượng Chân xua tay:
 
@@ -288,15 +290,15 @@ Ngọc Điệp vừa trở lại đã sờ mãi lan can bạch ngọc. Thấy qu
 
 Bạch Huyền chắp tay sau lưng, trợn mắt nhìn. Trình Triêu Lộ thì vừa được Thôi Đông Sơn thưởng biệt hiệu “Tiểu Thần Quyền vô địch”. Hắn còn hứa khi nào Triêu Lộ học quyền với Tào sư phụ đến mức đăng đường nhập thất, sẽ ban một danh hiệu oai hơn nữa.
 
-Phương thốn vật của Ngọc Điệp đầy đá lấy ở núi Ly. Tiểu Nghiên và Triêu Lộ mỗi đứa còn vác thêm một bao. Chất đá tốt xấu rất khó đoán trước khi cắt, trừ người giàu kinh nghiệm mới nhìn ra bảy tám phần. Những khối tốt rõ ràng đương nhiên không bị bỏ ngoài núi. Khách nhặt đá chủ yếu để tìm chút thú vui.
+Phương thốn vật của Ngọc Điệp đầy đá lấy ở Nghiên sơn. Tiểu Nghiên và Triêu Lộ mỗi đứa còn vác thêm một bao. Chất đá tốt xấu rất khó đoán trước khi cắt, trừ người giàu kinh nghiệm mới nhìn ra bảy tám phần. Những khối tốt rõ ràng đương nhiên không bị bỏ ngoài núi. Khách nhặt đá chủ yếu để tìm chút thú vui.
 
-Trong phương thốn vật ấy còn có vài con dấu và quạt xếp nàng lấy trộm của tỷ tỷ, chưa đến một nửa số có ở nhà. Ngọc Điệp định bán cho Thôi Đông Sơn. Hắn trông giàu, lại tỏ ra rất kính trọng Tào sư phụ, hẳn chịu mua đồ liên quan tới ông. Nhưng không thể bày hết ra. Trước tiên nàng sẽ kể đã vất vả thế nào mới kiếm được một con dấu, bán giá cao. Mấy hôm sau lại “tình cờ” tìm được một chiếc quạt, nói là bảo vật cửa hàng Yến gia quê mình. Cuối cùng mới đem phần còn lại ra, bắt hắn mua cả gói với giá ưu đãi “người trong nhà”. Hắn không mua thì thôi. Dù vậy nàng vẫn muốn giữ một con dấu mình thật sự thích. Bên cạnh khắc đại ý “món nợ nghìn đồng chẳng bằng tám trăm tiền cầm tay, lòng chân thành khó chống sóng gió”, mặt ấn là “Kiếm tiền chẳng dễ, tu đạo càng khó”[?].
+Trong phương thốn vật ấy còn có vài con dấu và quạt xếp nàng lấy trộm của tỷ tỷ, chưa đến một nửa số có ở nhà. Ngọc Điệp định bán cho Thôi Đông Sơn. Hắn trông giàu, lại tỏ ra rất kính trọng Tào sư phụ, hẳn chịu mua đồ liên quan tới ông. Nhưng không thể bày hết ra. Trước tiên nàng sẽ kể đã vất vả thế nào mới kiếm được một con dấu, bán giá cao. Mấy hôm sau lại “tình cờ” tìm được một chiếc quạt, nói là bảo vật cửa hàng Yến gia quê mình. Cuối cùng mới đem phần còn lại ra, bắt hắn mua cả gói với giá ưu đãi “người trong nhà”. Hắn không mua thì thôi. Dù vậy nàng vẫn muốn giữ một con dấu mình thật sự thích. Bên cạnh khắc đại ý “món nợ nghìn đồng chẳng bằng tám trăm tiền cầm tay, lòng chân thành khó chống sóng gió”, mặt ấn là “Kiếm tiền chẳng dễ, tu đạo càng khó”.
 
 Bảy tám tu sĩ trẻ từ những phủ đệ vỏ ốc đi ra. Nam nữ đều ăn mặc sang trọng, vừa nhìn biết xuất thân trên núi có tiền có thế. Có lẽ chẳng phải ngắm cảnh ở phủ đệ không đẹp, mà vì gần trăm năm nay khó thấy đình ngắm cảnh Hoàng Hạc quạnh quẽ như đêm nay.
 
 Thấy họ đến, Bạch Huyền nhảy lên lan can, khoanh tay trước ngực nhìn lạnh nhạt. Tiểu Nghiên sợ người lạ, trốn sát Ngọc Điệp. Triêu Lộ thì chỉ nhìn dòng sông trăng sáng, nghĩ giá Tào sư phụ có mặt, mọi người cùng ăn nồi lẩu nóng, cảnh này mới thật trọn vẹn.
 
-Một thiếu nữ mặc váy màu Long Nữ Tương[?], đeo chuỗi ngọc trai, mắt dài trong veo, nhìn hai cô bé:
+Một thiếu nữ mặc váy Tương long nữ, đeo chuỗi ngọc trai, mắt dài trong veo, nhìn hai cô bé:
 
 - Đáng yêu quá. Các ngươi là con nhà ai?
 
@@ -314,7 +316,7 @@ Thiếu nữ liếc hắn:
 
 - Vưu Kỳ, chỉ nhà ngươi được có tiền thôi à?
 
-Vưu Kỳ cười không đáp. Nhóm họ đều là tuấn kiệt bản địa Đồng Diệp Châu, kết bạn đi trừ yêu, rèn luyện. Sau đại chiến, dưới núi trăm việc chờ gây dựng, vẫn còn ít yêu tu ẩn trong rừng núi quấy phá. Nhưng Địa Tiên yêu tộc đã hiếm. Phần lớn đại yêu và yêu tu Kim Đan, Nguyên Anh hoặc chết trận, hoặc chạy theo quân trướng qua cửa biển trở về Man Hoang, hoặc bị tu sĩ đỉnh núi Đồng Diệp Châu cùng người Long Hổ sơn truy sát trước khi kịp trốn. Người châu khác cũng kéo đến. Hầu gia Lão Long thành kết minh với vương triều Ngu thị, còn kiếm tiên Hứa Quân trấn giữ bến Khu Sơn là một người đại diện của Lưu thị Thần Gia[?] tại Đồng Diệp Châu. Bất kể mưu tính gì, họ đều nghiêm túc giết yêu khi tiện đường. Vì thế đường sá nay khá yên, các lão tổ sư mới dám cho đệ tử trẻ đi cùng nhau.
+Vưu Kỳ cười không đáp. Nhóm họ đều là tuấn kiệt bản địa Đồng Diệp Châu, kết bạn đi trừ yêu, rèn luyện. Sau đại chiến, dưới núi trăm việc chờ gây dựng, vẫn còn ít yêu tu ẩn trong rừng núi quấy phá. Nhưng Địa Tiên yêu tộc đã hiếm. Phần lớn đại yêu và yêu tu Kim Đan, Nguyên Anh hoặc chết trận, hoặc chạy theo quân trướng qua cửa biển trở về Man Hoang, hoặc bị tu sĩ đỉnh núi Đồng Diệp Châu cùng người Long Hổ sơn truy sát trước khi kịp trốn. Người châu khác cũng kéo đến. Hầu gia Lão Long thành kết minh với vương triều Ngu thị, còn kiếm tiên Hứa Quân trấn giữ bến Khu Sơn là một người đại diện của Lưu thị Thần Tài gia tại Đồng Diệp Châu. Bất kể mưu tính gì, họ đều nghiêm túc giết yêu khi tiện đường. Vì thế đường sá nay khá yên, các lão tổ sư mới dám cho đệ tử trẻ đi cùng nhau.
 
 Từ đình, Thôi Đông Sơn nhìn họ, bật cười với Khương Thượng Chân:
 
@@ -324,7 +326,7 @@ Khương Thượng Chân cười:
 
 - Còn hơn bị chửi chiếm hầm mà chẳng làm gì.
 
-Sau chiến tranh, Kim Đỉnh quan miền bắc, Thanh Hổ cung đỉnh Thiên Khuyết[?], Tiểu Long Hoàng[?], Bạch Long động miền trung, Vân Thảo đường miền nam và nhiều nhà khác đều mong thành tông môn mới. Ngọc Khuê tông vẫn một nhà độc lớn, nghìn năm tới khó đổi. Đồng Diệp tông phong sơn, nhiều tiên gia lâu đời mất cả tổ sư đường. Kim Đỉnh quan, Bạch Long động và Bồ Sơn Vân Thảo đường bèn khởi xướng một minh ước. Mười sáu môn phái cùng ba mươi bốn phiên thuộc ký tên, hẹn cùng tiến cùng lùi. Khi tu sĩ bản địa đụng độ người Bảo Bình Châu hay Bắc Câu Lô Châu, hai nhân vật được ngầm xem như “quân chủ” và “tể tướng” trên núi Đồng Diệp Châu[?] sẽ đứng ra hòa giải.
+Sau chiến tranh, Kim Đỉnh quan miền bắc, Thanh Hổ cung đỉnh Thiên Khuyết, Tiểu Long Tưu, Bạch Long động miền trung, Vân Thảo đường miền nam và nhiều nhà khác đều mong thành tông môn mới. Ngọc Khuê tông vẫn một nhà độc lớn, nghìn năm tới khó đổi. Đồng Diệp tông phong sơn, nhiều tiên gia lâu đời mất cả tổ sư đường. Kim Đỉnh quan, Bạch Long động và Bồ Sơn Vân Thảo đường bèn khởi xướng một minh ước. Mười sáu môn phái cùng ba mươi bốn phiên thuộc ký tên, hẹn cùng tiến cùng lùi. Khi tu sĩ bản địa đụng độ người Bảo Bình Châu hay Bắc Câu Lô Châu, hai nhân vật được ngầm xem như “quân chủ” và “tể tướng” trên núi Đồng Diệp Châu sẽ đứng ra hòa giải.
 
 Chủ nhân Vân Thảo đường là nữ võ phu áo vàng Diệp Vân Vân, chỉ mê võ đạo, chẳng quản chuyện đời. Vân Thảo đường dần giống nơi tu đạo hơn võ quán mà nàng cũng mặc. Trong chiến tranh, nàng từng một mình rời núi, ôm ý chết đi cứu Đại Tuyền, chẳng nghĩ đến chuyện trở về. Nhưng kinh thành Thận Cảnh không ngã, quân yêu vây mà chẳng đánh, thành một chuyện lạ lớn của Đồng Diệp Châu. Minh ước các nhà ký ở bến Đào Diệp thuộc Đại Tuyền, vì vậy được gọi là Liên minh Đào Diệp.
 
@@ -338,7 +340,7 @@ Thôi Đông Sơn làm vẻ lo lắng:
 
 - Đừng để họ sinh chuyện, khiến Chu huynh đứng giữa đôi bên khó xử.
 
-Khương Thượng Chân dở khóc dở cười. Đừng nói du khách, ngay đệ tử Khương thị hay truyền nhân đỉnh Thần Khuyết nếu dám động vào mấy đứa kiếm tu của Ẩn Quan, hắn cũng không ngại dùng gia pháp. Chỉ cần chuyện này làm sơn chủ ghi sổ khiến hắn mất ghế thủ tịch cung phụng, hắn về nhà có thể đánh cả lão tổ Bạch Long động một trận ra trò.
+Khương Thượng Chân dở khóc dở cười. Đừng nói du khách, ngay đệ tử Khương thị hay truyền nhân Thần Cáo phong nếu dám động vào mấy đứa kiếm tu của Ẩn Quan, hắn cũng không ngại dùng gia pháp. Chỉ cần chuyện này làm sơn chủ ghi sổ khiến hắn mất ghế thủ tịch cung phụng, hắn về nhà có thể đánh cả lão tổ Bạch Long động một trận ra trò.
 
 May thay chưa có xung đột. Thiếu nữ họ Diệp của Vân Thảo đường rất thích hai cô bé, vẫy tay chào. Ngọc Điệp do dự một lát, cũng vẫy lại.
 
@@ -364,7 +366,7 @@ Vưu Kỳ bất đắc dĩ:
 
 - Diệp cô nương gọi hắn là Lân Tử được. Theo gia phả, hắn là sư thúc của ta đấy.
 
-Lân Tử[?] bỏ Bạch Huyền, nhìn hai cô bé rồi giơ hai tay làm động tác bóp má. Bạch Huyền lập tức nhảy xuống, bẻ khớp tay. Ngọc Điệp vội ngăn:
+Lân Tử bỏ Bạch Huyền, nhìn hai cô bé rồi giơ hai tay làm động tác bóp má. Bạch Huyền lập tức nhảy xuống, bẻ khớp tay. Ngọc Điệp vội ngăn:
 
 - Không sao. Ngươi đừng làm loạn, Tào sư phụ không ở đây.
 
@@ -416,7 +418,7 @@ Thôi Đông Sơn ngoảnh lại, làm ra vẻ kinh ngạc:
 
 Phía bên kia, Triêu Lộ hít sâu, thầm nhẩm quyền quyết. “Nghìn vạn lần luyện quyền, một lần ra quyền phải...” Phải thế nào nhỉ? Thôi, đánh trước đã. Tiểu mập mạp đạp đất, thế quyền dưới chân uốn như rắn, lại đạp mạnh nhảy cao. Cánh tay hắn vung xuống như roi, kình lực nổ vang.
 
-Một quyền ấy nện trúng đầu Vưu Kỳ[?], khiến đầu thanh niên lệch sang bên rồi cả người đổ xuống nền gạch xanh. Hai chân hắn vểnh lên, ngất tại chỗ. Triêu Lộ lao tới, mu bàn chân cong lại, đạp vào trán đối phương. Vưu Kỳ trượt hơn mười trượng, đập mạnh vào lan can bạch ngọc.
+Một quyền ấy nện trúng đầu Vưu Kỳ, khiến đầu thanh niên lệch sang bên rồi cả người đổ xuống nền gạch xanh. Hai chân hắn vểnh lên, ngất tại chỗ. Triêu Lộ lao tới, mu bàn chân cong lại, đạp vào trán đối phương. Vưu Kỳ trượt hơn mười trượng, đập mạnh vào lan can bạch ngọc.
 
 Triêu Lộ vẫn đuổi theo. Hắn nghiêng mình tránh một pháp khí trói người, xoay người né một đạo thuật pháp giam thân, lao như báo xuyên rừng. Rồi thêm một cước nện vào đầu Vưu Kỳ, khiến gáy người kia va lan can mấy lần. Thanh niên miệng sùi bọt, thân co giật. Triêu Lộ chỉ nhắm vào hắn, mặc người khác. Còn Lân Tử trông quá nhỏ, Triêu Lộ sợ lỡ tay đấm tàn phế hay chết. Tào sư phụ đã dạy phải biết quyền mình nặng nhẹ đến đâu. Hơn nữa đánh đứa bé kia chưa chắc hợp lý.
 
@@ -432,7 +434,7 @@ Thôi Đông Sơn lại tiếc:
 
 - Trong bọn họ vẫn có người phân rõ phải trái. Giá tất cả cùng xông lên, Bạch Huyền cũng có dịp tế kiếm.
 
-Bồ Sơn Vân Thảo đường của Đồng Diệp Châu và Lôi Công miếu Ngai Ngai Châu đều nổi tiếng về quyền pháp. Diệp Vân Vân là một trong mười đại tông sư võ đạo xưa nay Đồng Diệp Châu. Cùng thời còn có “Võ thánh” Ngô Thành[?], người đeo kiếm trúc và thương gỗ đi giang hồ. Ông chẳng thích lập môn phái, không thu đệ tử, ra tay lại cực nặng. Từng có võ phu Chỉ Cảnh thua một trận trước ông, trọng thương rồi chưa đầy mười năm đã chết, còn ông chỉ xây xát nhẹ. Khi chiến tranh kéo tới, Ngô Thành đang ở Trung Thổ định hỏi quyền Bùi Bôi. Quê nhà sụp quá nhanh, ông không kịp trở về, đành một mình xuống chiến trường Bà Sa Châu giết yêu.
+Bồ Sơn Vân Thảo đường của Đồng Diệp Châu và Lôi Công miếu Ngai Ngai Châu đều nổi tiếng về quyền pháp. Diệp Vân Vân là một trong mười đại tông sư võ đạo xưa nay Đồng Diệp Châu. Cùng thời còn có “Võ thánh” Ngô Cầu, người đeo kiếm trúc và thương gỗ đi giang hồ. Ông chẳng thích lập môn phái, không thu đệ tử, ra tay lại cực nặng. Từng có võ phu Chỉ Cảnh thua một trận trước ông, trọng thương rồi chưa đầy mười năm đã chết, còn ông chỉ xây xát nhẹ. Khi chiến tranh kéo tới, Ngô Cầu đang ở Trung Thổ định hỏi quyền Bùi Bôi. Quê nhà sụp quá nhanh, ông không kịp trở về, đành một mình xuống chiến trường Bà Sa Châu giết yêu.
 
 Một thiếu niên thanh tú áo lục, thắt đai ngọc trắng lướt tới. Hắn bắt vai Triêu Lộ, dùng nhã ngôn Đồng Diệp Châu hơi ngọng nói:
 
@@ -444,7 +446,7 @@ Triêu Lộ thu quyền, lặng lẽ trở về cạnh Ngọc Điệp. Bạch Hu
 
 Triêu Lộ cười ngây ngô, gãi đầu. Đây là lần đầu hắn đánh nhau kể từ khi học quyền, nên hơi ngượng. Khương Thượng Chân quan sát bộ pháp thiếu niên áo lục:
 
-- Thú vị. Giống quyền của Ngô Thành. Có lẽ lão thu một đệ tử khai sơn ở xứ khác, Kim Thân cảnh còn trẻ.
+- Thú vị. Giống quyền của Ngô Cầu. Có lẽ lão thu một đệ tử khai sơn ở xứ khác, Kim Thân cảnh còn trẻ.
 
 Thôi Đông Sơn bĩu môi:
 
@@ -468,7 +470,7 @@ Lân Tử tức đến đỏ mắt, định lấy bản mệnh vật ra. Thiếu
 
 - Lân Tử, ngoài trời còn trời, ngoài người còn người. Đi xa phải biết giữ tính khí.
 
-- Quách Bạch Chỉ Nhu[?]! Vưu Kỳ sắp bị đánh chết, ngươi còn bênh người ngoài?
+- Quách Bạch Lục! Vưu Kỳ sắp bị đánh chết, ngươi còn bênh người ngoài?
 
 Thiếu niên dùng tiếng lòng nhắc hắn: Vưu Kỳ là tu sĩ Long Môn cảnh, lẽ nào bị một đứa trẻ một quyền đánh ngất? Hẳn có cao nhân âm thầm dùng định thân thuật.
 
@@ -478,7 +480,7 @@ Thôi Đông Sơn áo trắng đột ngột hiện ra trên lan can, ngồi xổ
 
 Bạch Huyền vừa thấy hắn, vội trượt khỏi lan can. Thiếu niên áo lục ôm quyền:
 
-- Vãn bối Quách Bạch Chỉ Nhu[?] ra mắt tiên sư tiền bối.
+- Vãn bối Quách Bạch Lục ra mắt tiên sư tiền bối.
 
 Thôi Đông Sơn lau mặt bằng tay áo. Đối phương khôn như thế, hắn còn biết đổ dầu vào lửa kiểu gì? Hai hộ đạo nhân trong phủ đệ vỏ ốc cũng chẳng xứng chức, từ đầu đến giờ vẫn đứng xem. Hắn khoát tay bảo thiếu niên áo lục tránh sang bên, rồi nhìn Lân Tử:
 
@@ -492,9 +494,9 @@ Lân Tử nhìn hắn, sắc mặt đổi liên tục. Một tu sĩ đứng cạ
 
 - Im đi. “Quân chủ trên núi” của Kim Đỉnh quan ta không chọc nổi, chỉ dám nắn quả hồng mềm là Bạch Long động thôi.
 
-Lúc ấy, hai lão giả từ phủ đệ vỏ ốc cuối cùng cũng ngự gió tới. Một người là thủ tịch cung phụng Kim Đỉnh quan, tu vi Nguyên Anh. Người kia là võ phu Viễn Du cảnh của Bồ Sơn Vân Thảo đường, đệ tử đích truyền của Diệp Vân Vân. Có họ hộ đạo, trong đám trẻ lại có thiếu niên Kim Thân cảnh và Vưu Kỳ Long Môn cảnh, chuyến đi lẽ ra vô cùng yên ổn. Ai ngờ giữa Vân Quật phúc địa xảy ra chuyện mất mặt này. Ban đầu hai người chần chừ vì sợ bốn đứa trẻ có quan hệ với Khương thị hay đỉnh Thần Khuyết. Việc cả nhóm đến Vân Quật du lịch vốn là cách biểu lộ thiện chí, thậm chí xuống nước với Khương thị và Ngọc Khuê tông.
+Lúc ấy, hai lão giả từ phủ đệ vỏ ốc cuối cùng cũng ngự gió tới. Một người là thủ tịch cung phụng Kim Đỉnh quan, tu vi Nguyên Anh. Người kia là võ phu Viễn Du cảnh của Bồ Sơn Vân Thảo đường, đệ tử đích truyền của Diệp Vân Vân. Có họ hộ đạo, trong đám trẻ lại có thiếu niên Kim Thân cảnh và Vưu Kỳ Long Môn cảnh, chuyến đi lẽ ra vô cùng yên ổn. Ai ngờ giữa Vân Quật phúc địa xảy ra chuyện mất mặt này. Ban đầu hai người chần chừ vì sợ bốn đứa trẻ có quan hệ với Khương thị hay Thần Cáo phong. Việc cả nhóm đến Vân Quật du lịch vốn là cách biểu lộ thiện chí, thậm chí xuống nước với Khương thị và Ngọc Khuê tông.
 
-Diệp Vân Vân chẳng mấy để tâm, nhưng Đỗ Hàm Linh, quán chủ Kim Đỉnh quan, cùng lão tổ Bạch Long động đều là lão Nguyên Anh rất biết xem sắc mặt đỉnh Thần Khuyết. Đỗ Hàm Linh từng lén đi gặp đại kiếm tiên Vi Huỳnh, rồi mới có minh ước Đào Diệp. Việc ấy hắn chưa kể cả với lão tổ Bạch Long động.
+Diệp Vân Vân chẳng mấy để tâm, nhưng Đỗ Hàm Linh, quán chủ Kim Đỉnh quan, cùng lão tổ Bạch Long động đều là lão Nguyên Anh rất biết xem sắc mặt Thần Cáo phong. Đỗ Hàm Linh từng lén đi gặp đại kiếm tiên Vi Huỳnh, rồi mới có minh ước Đào Diệp. Việc ấy hắn chưa kể cả với lão tổ Bạch Long động.
 
 Võ phu Viễn Du cảnh ôm quyền, cung phụng Kim Đỉnh quan chắp tay vái. Thôi Đông Sơn vui vẻ nhận lễ, miệng vẫn trêu:
 
@@ -554,7 +556,7 @@ Thôi Đông Sơn gật gù:
 
 - Thảo nào tiên sinh ta dạy quyền riêng cho ngươi.
 
-Triêu Lộ vội dùng tiếng lòng giải thích: chẳng phải mình được ưu ái, mà mấy đứa kia ngại học. Tào sư phụ đâu thể giữ đầu bắt chúng luyện quyền. Thật ra Bạch Huyền, Tội Gì, Hạ Hương Đình đều muốn học mà không chịu bỏ sĩ diện. Tào sư phụ hiểu nên giảng hai lần, dặn Triêu Lộ về phòng chịu khó đi quyền và đứng tấn.
+Triêu Lộ vội dùng tiếng lòng giải thích: chẳng phải mình được ưu ái, mà mấy đứa kia ngại học. Tào sư phụ đâu thể giữ đầu bắt chúng luyện quyền. Thật ra Bạch Huyền, Hà Cô, Hạ Hương Đình đều muốn học mà không chịu bỏ sĩ diện. Tào sư phụ hiểu nên giảng hai lần, dặn Triêu Lộ về phòng chịu khó đi quyền và đứng tấn.
 
 - Ngươi nhớ được cả sao?
 
@@ -630,7 +632,7 @@ Thôi Đông Sơn ngồi thẳng, cười:
 
 - Thật đấy. Thật hơn cả thật.
 
-Trần Bình An nhìn trăng trên sông xuân, nụ cười dần hiện. Cảnh như mộng nối mộng, mây khói sinh rồi diệt. Trăng trên đầu Hoàng Hạc Cơ và vầng trăng trong nước khiến người ta chỉ muốn yên lặng. Lòng người tự soi lại mình, mới hay trong lòng vốn có viên minh châu chiếu qua muôn núi sông. Dù đời như giấc mộng, cây đạo trồng trong tim vẫn có thể đón xuân vạn năm[?].
+Trần Bình An nhìn trăng trên sông xuân, nụ cười dần hiện. Cảnh như mộng nối mộng, mây khói sinh rồi diệt. Trăng trên đầu Hoàng Hạc Cơ và vầng trăng trong nước khiến người ta chỉ muốn yên lặng. Lòng người tự soi lại mình, mới hay trong lòng vốn có viên minh châu chiếu qua muôn núi sông. Dù đời như giấc mộng, cây đạo trồng trong tim vẫn có thể đón xuân vạn năm.
 
 Hắn cởi giày, ngồi xếp bằng hướng mặt ra sông, vẫy Thôi Đông Sơn tới cạnh mình. Hắn vỗ nhẹ vai học trò:
 
@@ -680,7 +682,7 @@ Nàng ôm quyền xin lỗi. Đứng cạnh Khương Thượng Chân, nữ tử 
 
 - Khoác lác cũng phạm pháp à?
 
-Nàng là Diệp Vân Vân, chủ nhân Vân Thảo đường Bồ Sơn, võ phu Chỉ Cảnh. Trong lịch sử Đồng Diệp Châu, nàng nằm trong mười đại tông sư võ đạo, hiện là người thứ hai[?]. Áo vàng và quyền ý bàng bạc khiến nàng rất dễ nhận ra.
+Nàng là Diệp Vân Vân, chủ nhân Vân Thảo đường Bồ Sơn, võ phu Chỉ Cảnh. Trong lịch sử Đồng Diệp Châu, nàng nằm trong mười đại tông sư võ đạo, hiện là người thứ hai. Áo vàng và quyền ý bàng bạc khiến nàng rất dễ nhận ra.
 
 Diệp Vân Vân mắt sáng:
 
@@ -692,23 +694,23 @@ Trần Bình An xua tay:
 
 Nàng chẳng hiểu lời từ chối ấy liên quan gì đến chuyện hỏi quyền:
 
-- Cùng cảnh luận quyền để mài giũa võ đạo, chẳng đủ lý do sao? Cơ hội khó gặp, dù ngươi là tiền bối cũng nên quý trọng. Hôm nay Đồng Diệp Châu, Ngô Thành chưa về, võ phu thập cảnh chỉ có ta.
+- Cùng cảnh luận quyền để mài giũa võ đạo, chẳng đủ lý do sao? Cơ hội khó gặp, dù ngươi là tiền bối cũng nên quý trọng. Hôm nay Đồng Diệp Châu, Ngô Cầu chưa về, võ phu thập cảnh chỉ có ta.
 
-Trong các võ phu Chỉ Cảnh Hạo Nhiên, ngoài Tào Từ, nàng là người trẻ nhất. Trịnh Tiền hay đệ tử đích truyền của miếu Lôi Công phái A Hương[?] có lẽ sắp vượt lên, song lúc này vẫn là nàng. Trần Bình An không phủ nhận chữ “cùng cảnh”, nàng liền chắc hắn cũng là thập cảnh. Khương Thượng Chân và Thôi Đông Sơn nghe vậy đều có vẻ kỳ lạ, còn Trần Bình An vẫn điềm nhiên.
+Trong các võ phu Chỉ Cảnh Hạo Nhiên, ngoài Tào Từ, nàng là người trẻ nhất. Trịnh Tiền hay đệ tử đích truyền của miếu Lôi Công Bái A Hương có lẽ sắp vượt lên, song lúc này vẫn là nàng. Trần Bình An không phủ nhận chữ “cùng cảnh”, nàng liền chắc hắn cũng là thập cảnh. Khương Thượng Chân và Thôi Đông Sơn nghe vậy đều có vẻ kỳ lạ, còn Trần Bình An vẫn điềm nhiên.
 
 Diệp Vân Vân hỏi có phải hắn vượt châu tới đây để hỏi quyền Bồ Sơn không. Võ phu Chỉ Cảnh đi xa thường tìm người cùng cảnh luận bàn. Nàng cũng chẳng nghĩ ai dám đem chuyện thắng Tào Từ ra nói chơi. Trần Bình An đáp:
 
 - Thật ra ta là vãn bối.
 
-Nàng ngạc nhiên. Võ vận vừa đổ về Đồng Diệp Châu, chẳng lẽ người này mới từ cửu cảnh lên thập cảnh? Nếu vậy, dẫu lớn tuổi hơn nàng, theo quy củ giang hồ vẫn là vãn bối. Càng thế nàng càng có lý do hỏi quyền. Võ phu xứ khác tới quê nàng, lấy hai chữ “mạnh nhất” phá cảnh, tự nó đã là một lời hỏi quyền lớn. Nếu Ngô Thành còn ở châu này, hẳn chưa đến lượt nàng. Nàng nghiêm chỉnh ôm quyền.
+Nàng ngạc nhiên. Võ vận vừa đổ về Đồng Diệp Châu, chẳng lẽ người này mới từ cửu cảnh lên thập cảnh? Nếu vậy, dẫu lớn tuổi hơn nàng, theo quy củ giang hồ vẫn là vãn bối. Càng thế nàng càng có lý do hỏi quyền. Võ phu xứ khác tới quê nàng, lấy hai chữ “mạnh nhất” phá cảnh, tự nó đã là một lời hỏi quyền lớn. Nếu Ngô Cầu còn ở châu này, hẳn chưa đến lượt nàng. Nàng nghiêm chỉnh ôm quyền.
 
-Các khách ở phủ đệ vỏ ốc đều đổ mắt về đình. Nữ tu còn lén mở Kính Hoa Thủy Nguyệt. “Hoàng Y Vân Vân” sắp hỏi quyền người khác là chuyện lớn. Tiếc cấm chế sơn thủy giấu khuôn mặt nam võ phu trong đình, khiến họ đoán có phải võ thánh Ngô Thành đã về quê.
+Các khách ở phủ đệ vỏ ốc đều đổ mắt về đình. Nữ tu còn lén mở Kính Hoa Thủy Nguyệt. “Hoàng Y Vân Vân” sắp hỏi quyền người khác là chuyện lớn. Tiếc cấm chế sơn thủy giấu khuôn mặt nam võ phu trong đình, khiến họ đoán có phải võ thánh Ngô Cầu đã về quê.
 
 Trần Bình An thấy người xem tụ cả trên lan can. Dù lúc đầu có chút muốn luận quyền, giờ hắn cũng mất hứng.
 
 Cùng lúc ấy, một nữ tử trẻ vóc cao đang một mình du lịch Đồng Diệp Châu. Nàng tới di chỉ Phù Kê tông bằng độ thuyền xuyên châu, đi từ Đại Tuyền lên bắc theo đường xưa. Trấn Hồ Nhi thành phế tích, khách điếm biên thùy không còn. Núi sông thân quen mà xa lạ. Nàng đi đến cây cầu vòm nhỏ ở đỉnh Thiên Cương, rồi lại không muốn về nhà. Nàng quay về Đại Tuyền, ngang thành Thận Cảnh, lên đỉnh Chiếu Bình rồi xuống núi, đi tiếp về phía nam. Tới bến Khu Sơn tận cùng Đồng Diệp Châu, nàng vẫn chưa muốn quay về Bảo Bình Châu.
 
-Cuối cùng nàng đến Ngọc Khuê tông. Do dự mãi, nàng mới chịu bỏ tiền vào Vân Quật phúc địa, chỉ định xem một lần núi Lão Quân. Nghe núi Ly có đá nhặt miễn phí dùng làm gạch, nàng nghĩ biết đâu lại nhặt được của hời như năm xưa. Nàng ở đó nhiều ngày, chọn vài viên khá tốt cất vào phương thốn vật.
+Cuối cùng nàng đến Ngọc Khuê tông. Do dự mãi, nàng mới chịu bỏ tiền vào Vân Quật phúc địa, chỉ định xem một lần núi Lão Quân. Nghe Nghiên sơn có đá nhặt miễn phí dùng làm gạch, nàng nghĩ biết đâu lại nhặt được của hời như năm xưa. Nàng ở đó nhiều ngày, chọn vài viên khá tốt cất vào phương thốn vật.
 
 Hôm nay nàng nhìn thấy bốn đứa trẻ, nhận ra ngay những phôi kiếm tiên. Nàng thu liễm khí tức, giấu thân, nghe chúng nói chuyện. Thôi Đông Sơn đột ngột quay đầu về bờ bên kia sông, kinh ngạc vì đời này lại có chuyện trùng hợp đến thế. Khương Thượng Chân cũng phát hiện một người lặng lẽ phá cấm chế sơn thủy mà kẻ canh bến chẳng biết, thầm mắng đám cung phụng khách khanh ăn hại.
 
