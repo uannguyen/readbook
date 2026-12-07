@@ -1,12 +1,14 @@
 # Chương 810: Người về đêm
 
-Giữa đêm gió tuyết, một người mặc pháp bào đỏ tươi tiện tay mở cấm chế sơn thủy, bước ra khỏi động quật. Đứng nơi cửa động, hắn quay đầu nhìn ba chữ khắc trên vách đá: “Tạo Hóa Quật”.
+**Tóm tắt chương:** Trần Bình An tỉnh dậy trong Tạo Hóa Quật ở đảo Lô Hoa sau ba giấc mộng, chưa rõ mình đã trở về thật hay chưa và chiến tranh đã qua bao lâu. Hắn đổi pháp bào, diện mạo, xưng là Tào Mạt, một khách khanh Ngọc Khuê tông từng trốn chiến tranh, rồi dùng hiểu biết về Đồng Diệp châu và pháp bảo soi yêu để qua cuộc tra hỏi của các tu sĩ giữ đảo. Thoát người bí mật theo dõi, hắn mở cây trâm bạch ngọc Thôi Sàm trao và phát hiện tiểu động thiên bên trong đang che chở chín đứa trẻ kiếm tu từ Kiếm Khí Trường Thành, cùng vật dụng và một tảng Trảm Long đài. Hắn đưa lũ trẻ lên phù thuyền, dặn giấu quê hương, học nhã ngôn và chuyên tâm luyện kiếm; trước mắt chúng sẽ gọi hắn là Tào Mạt hoặc Tào sư phụ. Chuyến đi qua biển vừa ồn ào vừa ấm áp, bọn trẻ nghi ngờ, trêu chọc rồi dần nhận ra vị Ẩn Quan thật; hắn hứa sẽ bảo vệ chúng ở Hạo Nhiên thiên hạ. Trần Bình An tự cảm thấy sau khi rời đầu tường, thân thể luôn chịu sức ép kỳ lạ như đang được luyện quyền, nhưng cũng lần đầu có thể ngồi câu cá, uống rượu và ăn cơm cùng người khác. Một nữ tu Tiên Nhân cảnh đến thăm dò thuyền rồi rời đi, còn cuối chương bọn trẻ ngạc nhiên vì hắn ngồi mãi trước một bát cơm mà ăn không hết.
+
+Giữa đêm phong tuyết, một người mặc pháp bào đỏ tươi tiện tay mở cấm chế sơn thủy, bước ra khỏi động quật. Đứng nơi cửa động, hắn quay đầu nhìn ba chữ khắc trên vách đá: “Tạo Hóa Quật”.
 
 Đảo Lô Hoa? Tạo Hóa Quật này từng là nơi ẩn náu của một đại yêu cảnh giới Phi Thăng?
 
-Hắn phóng mắt ra xa. Tuyết lớn vẫn rơi, bông tuyết to như chiếu.[?] Cả trời đất trắng xóa ngàn dặm, trên cao lại treo một vầng trăng tròn, đẹp đến nao lòng.
+Hắn phóng mắt ra xa. Tuyết lớn vẫn rơi, bông tuyết to như chiếu. Cả trời đất trắng xóa ngàn dặm, trên cao lại treo một vầng trăng tròn, đẹp đến nao lòng.
 
-Trước đó Trần Bình An đã trải qua ba giấc mộng.[?] Lần này tỉnh dậy, rốt cuộc là đã tỉnh thật, hay chỉ vừa bước vào một giấc mộng khác?
+Trước đó Trần Bình An đã trải qua ba giấc mộng. Lần này tỉnh dậy, rốt cuộc là đã tỉnh thật, hay chỉ vừa bước vào một giấc mộng khác?
 
 Khi hắn mở cửa động, cấm chế dậy lên từng đợt gợn sóng. Tòa tiên phủ trên biển vốn đã như chim sợ cành cong lập tức phát hiện điều khác thường. Kiếm quang và ánh bảo vật đồng loạt bừng sáng, xé toạc màn đêm. Chỉ trong mấy cái chớp mắt, hơn mười tu sĩ từ các hướng đã lướt tới bao vây Tạo Hóa Quật.
 
@@ -18,17 +20,17 @@ Bên cạnh lão nhân đội mũ cao là hai kiếm tu trẻ tuổi, một nam 
 
 Đã bao nhiêu năm Trần Bình An không lập tức nhìn thấy đông người như vậy? Hắn nắm bông tuyết trong tay, cảm nhận hơi lạnh thấm vào lòng bàn tay, nhất thời lại thấy không quen.
 
-Nhìn ngọc ấn, hắn nhận ra ba người này không phải tu sĩ bản địa đảo Lô Hoa. Họ hẳn là đích truyền có tên trong gia phả của một tông môn kiếm tu tại Nam Bà Sa châu, tên tông môn trong bản thô ghi không nhất quán là “Đại Ly Thủy” và “Đại Minh Thủy”.[?]
+Nhìn ngọc ấn, hắn nhận ra ba người này không phải tu sĩ bản địa đảo Lô Hoa. Theo kiểu dáng ngọc ấn, họ hẳn là đích truyền có tên trong gia phả của tông môn Đại Nhương Thủy tại Nam Bà Sa châu.
 
 Chỉ riêng việc ba người xuất hiện ở đây đêm nay đã đủ để hắn đoán ra rất nhiều chuyện. Đảo Lô Hoa và Vũ Long tông là vị trí trọng yếu trên tuyến từ di chỉ Đảo Huyền sơn đến Đồng Diệp châu, vậy mà ở đây chỉ có một kiếm tu Nguyên Anh trấn giữ, lại còn từ Nam Bà Sa châu vượt biển tới. Phải chăng thiên hạ đã thật sự thái bình? Nam Bà Sa châu không những giữ được sơn hà một châu, sau khi đại chiến kết thúc còn có dư lực điều tu sĩ tới canh gác nơi này?
 
-Rốt cuộc ba giấc mộng của hắn kéo dài bao lâu? Những đại yêu thượng ngũ cảnh của Man Hoang thiên hạ giờ ở đâu? Chẳng lẽ đều đã bị Hạo Nhiên thiên hạ chém giết gần hết? Bằng không, địa điểm trọng yếu như Vũ Long tông và đảo Lô Hoa tất phải có ít nhất hai ba tu sĩ thượng ngũ cảnh giỏi sát phạt canh giữ. Nếu còn ở giai đoạn cuối của cuộc chiến, thậm chí có thể phải do một đại tu sĩ Phi Thăng dẫn đầu, cùng hai ba mươi người thuộc thượng ngũ cảnh cắt đứt đường lui của Yêu tộc.
+Rốt cuộc ba giấc mộng của hắn kéo dài bao lâu? Những đại yêu thượng ngũ cảnh của Man Hoang thiên hạ giờ ở đâu? Chẳng lẽ đều đã bị Hạo Nhiên thiên hạ chém giết gần hết? Bằng không, địa điểm trọng yếu như Vũ Long tông và đảo Lô Hoa tất phải có ít nhất hai ba tu sĩ thượng ngũ cảnh giỏi sát phạt canh giữ. Nếu còn ở giai đoạn cuối của đại chiến, thậm chí có thể phải do một đại tu sĩ Phi Thăng dẫn đầu, cùng hai ba mươi người thuộc thượng ngũ cảnh cắt đứt đường lui của Yêu tộc.
 
 Quả nhiên như Thôi Sàm đã nói, hắn bỏ lỡ rất nhiều chuyện. Nhưng rốt cuộc thế đạo đã yên ổn hơn rồi.
 
-Ba kiếm tu đều thấy ánh mắt thiếu niên áo trắng dịu xuống. Khi nhìn về phía họ, trong mắt hắn còn có vẻ thân thiết lạ thường. Nữ kiếm tu vô thức nhích sát lão nhân. Tên thiếu niên hành tung lén lút này trông thì được, hóa ra lại là một kẻ phong lưu?
+Ba kiếm tu đều thấy ánh mắt thiếu niên bạch y dịu xuống. Khi nhìn về phía họ, trong mắt hắn còn có vẻ thân thiết lạ thường. Nữ kiếm tu vô thức nhích sát lão nhân. Tên thiếu niên hành tung lén lút này trông thì được, hóa ra lại là một kẻ phong lưu?
 
-Hắn vóc người thon dài, cài ngọc trâm, mặc áo trắng. Thân hình khẽ run, khó mà nhận ra. Khí tượng lộ ra ngoài chừng ở cảnh giới Kim Đan.
+Hắn vóc người thon dài, cài ngọc trâm, mặc bạch y. Thân hình hơi khom xuống, khó mà nhận ra. Khí tượng lộ ra ngoài chừng ở cảnh giới Kim Đan.
 
 Lão kiếm tu Nguyên Anh vẫn không dám xem thường, dùng thứ nhã ngôn Trung Thổ Thần Châu còn hơi lạ miệng để hỏi:
 
@@ -54,25 +56,25 @@ Lão nhân đảo Lô Hoa cười hỏi tiếp:
 
 Trần Bình An nhấc tay, lấy ra một chiếc quạt gấp bằng ngọc trúc. Hắn dùng quạt gõ nhẹ vào lòng bàn tay, cười khẩy:
 
-- Tào mỗ đã là khách khanh, còn phải ra đình Lạn Thằng để người ta lừa mấy đồng tiền tuyết hoa à? Ta không mất mặt đến vậy. Đến Vân Quật, ta chỉ tới Hoàng Hạc Ki uống ba bát rượu Nguyệt Sắc, rồi lên đỉnh Vân Cấp ngủ một giấc giữa mây trắng. Sáng ra cầm chổi trắng quét mây, gom vào tay áo. Mỗi lượt không lấy một cân mà lấy hẳn ba cân, giá còn được giảm sáu phần. Có hâm mộ không?[?]
+- Tào mỗ đã là khách khanh, còn phải ra đình Lạn Thằng để người ta lừa mấy đồng tiền tuyết hoa à? Ta không mất mặt đến vậy. Đến Vân Quật, ta chỉ tới Hoàng Hạc Ki uống ba bát rượu Nguyệt Sắc, rồi lên đỉnh Vân Cấp ngủ một giấc giữa mây trắng. Sáng ra cầm chổi lau trắng quét mây, gom vào tay áo. Mỗi lượt không lấy một cân mà lấy hẳn ba cân, giá còn được giảm sáu phần. Có hâm mộ không?
 
-Lão nhân đảo Lô Hoa nghe vậy sững sờ, đã tin hơn nửa. Đặc biệt là dáng vẻ kiêu ngạo rất quen thuộc của tu sĩ mặt mũi trẻ măng đến từ Đồng Diệp châu này. Tiên sư gia phả ở Đồng Diệp châu ngày trước thường có cái vẻ ấy, khiến người ta chỉ muốn đấm vào mặt. Tuổi càng trẻ, mắt càng như mọc trên trán. May mà sau cuộc chiến, phần lớn loại người này đã cuốn tới thiên hạ thứ năm.
+Lão nhân đảo Lô Hoa nghe vậy sững sờ, đã tin hơn nửa. Đặc biệt là dáng vẻ kiêu ngạo rất quen thuộc của tu sĩ mặt mũi trẻ măng đến từ Đồng Diệp châu này. Tiên sư gia phả ở Đồng Diệp châu ngày trước thường có cái vẻ ấy, khiến người ta chỉ muốn đấm vào mặt. Tuổi càng trẻ, mắt càng như mọc trên trán. May mà sau đại chiến, phần lớn loại người này đã cuốn tới thiên hạ thứ năm.
 
 Lão kiếm tu Nguyên Anh dùng tiếng lòng dặn đệ tử:
 
 - Hổ Thần, trước hết xác nhận hắn có phải Yêu tộc hay không.
 
-Nam kiếm tu trẻ tuổi tên Hổ Thần vâng lệnh, tế ra một tấm cổ kính bản mệnh. Một tay cầm gương, một tay bấm quyết, hắn khẽ phất qua mặt kính. Tiếng vang nổi lên, hai vòng minh văn khắc trên kính bắt đầu chuyển động, hai hàng chữ vàng rực sáng. Một hàng đại ý nói cổ kính soi thần, lần về bản thể trong sạch dưới trăng. Hàng kia nói vầng trăng sáng chứa chân pháp, muôn tượng không thể che giấu.[?]
+Nam kiếm tu trẻ tuổi tên Hổ Thần vâng lệnh, tế ra một tấm cổ kính bản mệnh. Một tay cầm gương, một tay bấm quyết, hắn khẽ phất qua mặt kính. Tiếng vang nổi lên, hai vòng minh văn khắc trên kính bắt đầu chuyển động, hai hàng chữ vàng rực sáng. Một hàng đại ý nói cổ kính soi thần, lần về bản thể trong sạch dưới trăng. Hàng kia nói vầng trăng sáng chứa chân pháp, muôn tượng không thể che giấu.
 
-Trần Bình An vẫn gõ chiếc quạt gấp vào lòng bàn tay, ngẩng đầu nheo mắt nhìn. Hóa ra là Tố Nguyệt kính, một trong sáu đại kính soi yêu. Nhưng nhìn dao động thần hồn của kiếm tu trẻ và thủ thế bấm lôi quyết, hẳn hắn còn phối hợp thêm một thuật thần lôi thuộc lôi pháp bàng môn. Phép ấy chuyên khắc chế Yêu tộc, tinh mị núi sông, quỷ vật và những thần linh dâm tự không có tên trong tự điển chính thống.
+Trần Bình An vẫn gõ chiếc quạt gấp vào lòng bàn tay, ngẩng đầu nheo mắt nhìn. Hóa ra là Tố Nguyệt kính, một trong sáu đại kính soi yêu. Nhưng nhìn dao động thần hồn của kiếm tu trẻ và thủ thế bấm lôi quyết, hẳn hắn còn phối hợp thêm một thuật thần lôi thuộc lôi pháp bàng môn. Phép ấy chuyên khắc chế Yêu tộc, tinh mị sơn thủy, quỷ vật và những thần linh dâm tự không có tên trong tự điển chính thống.
 
-Hổ Thần giơ cao cổ kính. Một luồng sáng trong suốt từ mặt gương bắn ra, phủ kín thiếu niên áo trắng trước cửa Tạo Hóa Quật. Trần Bình An thần sắc vẫn tự nhiên, chỉ khẽ siết chiếc quạt ngọc trúc trong tay. Trong mắt đám tu sĩ, hắn đứng yên cho ánh kính chiếu vào người, áo trắng như tuyết, phong thái ung dung.
+Hổ Thần giơ cao cổ kính. Một luồng sáng trong suốt từ mặt gương bắn ra, phủ kín thiếu niên bạch y trước cửa Tạo Hóa Quật. Trần Bình An thần sắc vẫn tự nhiên, chỉ khẽ siết chiếc quạt ngọc trúc trong tay. Trong mắt đám tu sĩ, hắn đứng yên cho ánh kính chiếu vào người, bạch y như tuyết, phong thái ung dung.
 
 Hắn mỉm cười:
 
-- Vị đạo hữu này, chiếc Tố Nguyệt cổ kính của ngươi thật ra chỉ là lớp che mắt do sư trưởng bày ra, đúng không? Chân thân của nó là một chiếc cổ kính phẩm trật cao hơn của Mi Hầu quan?[?] Món pháp bảo này đã gần tới mức bán tiên binh. Giả sử Tào mỗ là Yêu tộc cảnh giới Ngọc Phác cũng khó giấu được bản tướng. Chẳng trách đạo hữu mới ở Long Môn cảnh mà đã được đến đây rèn luyện. Có trọng bảo vừa công vừa thủ trong tay, quả thật vững dạ. Tuổi còn trẻ đã là kiếm tu đích truyền, Tào mỗ phải nhìn đạo hữu bằng con mắt khác rồi.[?]
+- Vị đạo hữu này, chiếc Tố Nguyệt cổ kính của ngươi thật ra chỉ là lớp che mắt do sư trưởng bày ra, đúng không? Chân thân của nó là chiếc Cổ Lao Nguyệt kính phẩm trật cao hơn của Mi Hầu quán? Món pháp bảo này đã gần tới mức bán tiên binh. Giả sử Tào mỗ là Yêu tộc cảnh giới Ngọc Phác cũng khó giấu được bản tướng. Chẳng trách đạo hữu mới ở Long Môn cảnh mà đã được đến đây rèn luyện. Có trọng bảo vừa công vừa thủ trong tay, quả thật vững dạ. Tuổi còn trẻ đã là kiếm tu đích truyền của Đại Nhương Thủy, Tào mỗ phải coi đạo hữu như đồng đạo Kim Đan của bọn ta rồi.
 
-Kết thành Kim Đan, mới là người cùng đường.[?] Trần Bình An ôm quyền, lắc lư đọc thêm một câu văn vẻ về việc vớt trăng trong mộng và ngọn gió xưa của Mi Hầu quan.[?]
+Kết thành Kim Đan khách, mới là người cùng đường. Trần Bình An cười ôm quyền, lắc lư người, đồng thời làm bộ chữ nghĩa ngâm câu thơ về chuyện trong mộng vớt trăng đáy nước, cùng Mi Hầu quán ngắm gió xưa.
 
 Hổ Thần thu cổ kính. Bề ngoài hắn vẫn bình thản, nhưng trong lòng chấn động. Trong thoáng chốc hắn còn tưởng người trước mắt là tổ sư nhà mình xuống đời trêu đùa hậu bối, hoặc một vị khách khanh thân thiết với tông môn. Nếu không, làm sao đối phương vừa liếc mắt đã nói toạc bí mật của chiếc kính?
 
@@ -120,13 +122,13 @@ Lão Kim Đan rõ ràng rất quen chuyện Ngọc Khuê tông và Đồng Diệ
 
 Thiếu niên bực bội, quay mặt rồi chìa cổ ra:
 
-- Các ngươi có thôi đi không? Sao không đánh chết ta luôn? Nào, dùng phi kiếm chém vào đây! Kiếm tu Nam Bà Sa châu các ngươi thật ngang ngược. Thế mà Khương tông chủ và Lục kiếm tiên ngày trước uống rượu luận anh hùng, còn nói trong đám kiếm tiên Nam Bà Sa châu, Tào Hi xách giày cho hắn cũng chẳng xứng. Chỉ có vị kiếm tiên Nguyên Thanh Thục của tông môn các ngươi[?], người và kiếm đều phong lưu, mới xứng với một chén rượu của Khương tông chủ.[?]
+- Các ngươi có thôi đi không? Sao không đánh chết ta luôn? Nào, dùng phi kiếm chém vào đây! Kiếm tu Đại Nhương Thủy các ngươi thật ngang ngược. Thế mà Khương tông chủ và Lục kiếm tiên ngày trước uống rượu luận anh hùng, còn nói trong đám kiếm tiên Nam Bà Sa châu, Tào Hi xách giày cho hắn cũng chẳng xứng. Chỉ có vị Nguyên kiếm tiên của Đại Nhương Thủy, người và kiếm đều phong lưu, mới xứng với một chén rượu của Khương tông chủ.
 
-Ba kiếm tu nghe khen sư trưởng và tông môn mình, thần sắc thoáng vui vẻ, nhưng trong đáy mắt cũng có đôi phần buồn bã. Tông môn ấy có cả thảy năm mạch, chỉ một mạch là kiếm tu, truyền từ kiếm tiên Nguyên Thanh Thục. Tên tông môn trong bản thô không thống nhất.[?]
+Ba kiếm tu Đại Nhương Thủy nghe khen sư trưởng và tông môn mình, thần sắc thoáng vui vẻ, nhưng trong đáy mắt cũng có đôi phần buồn bã. Đại Nhương Thủy có cả thảy năm mạch, không phải tất cả đều là kiếm tu, chỉ có một mạch truyền từ kiếm tiên Nguyên Thanh Thục.
 
 Lão kiếm tu Nguyên Anh phất tay áo, dường như chẳng muốn nhìn thêm tên tham sống sợ chết này. Ý lão rất rõ: mau cút đi.
 
-Trần Bình An cài quạt ngọc trúc bên hông, lại ôm quyền với ba kiếm tu rồi ngự gió rời đảo Lô Hoa, hướng về Đồng Diệp châu. Hắn muốn đến Ngọc Khuê tông xem trước. Khương Thượng Chân còn sống, hơn nữa vẫn là tông chủ Ngọc Khuê tông ư? Quả không hổ là cung phụng ký danh của núi Lạc Phách.
+Trần Bình An cài quạt ngọc trúc bên hông, lại ôm quyền với ba kiếm tu rồi ngự phong rời đảo Lô Hoa, hướng về Đồng Diệp châu. Hắn muốn đến Ngọc Khuê tông xem trước. Khương Thượng Chân còn sống, hơn nữa vẫn là tông chủ Ngọc Khuê tông ư? Quả không hổ là cung phụng ký danh của núi Lạc Phách.
 
 Ở đảo Lô Hoa, hắn không hỏi nhiều. Chuyện nên biết rồi sẽ biết. Chuyện không muốn nghe, có muốn ngăn cũng chẳng ngăn nổi.
 
@@ -138,7 +140,7 @@ Lão kiếm tu trở về đảo Lô Hoa, nói:
 
 Nữ kiếm tu tức giận:
 
-- Đồng Diệp châu nhiều nhất chính là hạng người như vậy! Chạy trốn thì giỏi nhất thiên hạ. Giờ hết đánh trận, bọn họ lại từ đâu chui ra như nấm sau mưa để chiếm tiện nghi. Tùy tiện giết vài con Yêu tộc chưa tới ngũ cảnh đã dám xin thư viện ghi công.
+- Đồng Diệp châu nhiều nhất chính là hạng người như vậy! Chạy trốn thì giỏi nhất thiên hạ. Giờ hết đánh trận, bọn họ lại từ đâu chui ra như nấm sau mưa để chiếm tiện nghi. Tùy tiện giết vài con Yêu tộc trung ngũ cảnh đã dám xin thư viện ghi công.
 
 Lão Kim Đan đảo Lô Hoa thở dài:
 
@@ -148,13 +150,13 @@ Lão kiếm tu cười lạnh:
 
 - Đồng Diệp châu rộng thế, mười núi chín nơi trống. Thấy tình thế xấu là quá nửa bỏ chạy. Giờ tu sĩ Bảo Bình châu đi về phía nam, từng bước cắm rễ ở đó, bọn họ lại còn mặt mũi kéo nhau tới Văn miếu Trung Thổ đòi công đạo? Nếu ta là thánh hiền Văn miếu, đã tát cho một cái rồi.
 
-Lão Kim Đan chợt nhớ một kiếm khách áo xanh kỳ lạ năm xưa. Đó là Yêu tộc đến từ Man Hoang thiên hạ, hay vị Bách Kiếm Tiên đứng đầu Thác Nguyệt sơn, Phỉ Nhiên?[?] Người ấy từng cứu một người đảo Lô Hoa thoát nạn. Lão mang ơn nhưng chỉ có thể chôn kín, chẳng nói được nửa lời. Bao năm qua đảo Lô Hoa bị người ta khinh thường không ít, chỉ khá hơn Vũ Long tông và Đồng Diệp tông một chút. Nỗi tủi thân ấy, lão biết giãi bày cùng ai?
+Lão Kim Đan chợt nhớ một kiếm khách thanh sam kỳ lạ năm xưa. Vốn là Yêu tộc đến từ Man Hoang thiên hạ, lại là vị Phỉ Nhiên đứng đầu Bách Kiếm Tiên lừng danh ở Thác Nguyệt sơn, thế nhưng người ấy lại giữ cho một người đảo Lô Hoa khỏi chết. Lão mang ơn nhưng chỉ có thể chôn kín, chẳng nói được nửa lời. Bao năm qua đảo Lô Hoa bị người ta khinh thường không ít, chỉ khá hơn Vũ Long tông và Đồng Diệp tông một chút. Nỗi tủi thân ấy, lão biết giãi bày cùng ai?
 
-Trần Bình An bước trên mặt biển. Gió tuyết lại nổi lên, trời đất mênh mang, cô quạnh. Cảnh trước mắt khiến hắn nhớ tới một câu thơ về Ngọc Kinh, nhưng bản thô không đủ rõ để khôi phục nguyên câu.[?]
+Trần Bình An bước trên mặt biển. Phong tuyết lại nổi lên. “Phong tuyết mịt mù, trơ trọi một mình, nhìn bốn phía chẳng nghi ngờ gì chính là ở Ngọc Kinh.”
 
 Trong tay áo hắn đã có thêm một món vật gang tấc do Thôi Sàm tặng, chưa đặt cấm chế sơn thủy. Nhìn quanh xác nhận không còn ai theo dõi, hắn tháo cây trâm bạch ngọc xuống. Dù có nghĩ nát óc, hắn cũng không ngờ trong đó lại có thứ này.
 
-Thần thức chìm vào trâm, hắn phát hiện một tiểu động thiên vỡ vụn, bên trong có một đám trẻ đến từ Kiếm Khí Trường Thành. Tất cả đều là mầm kiếm tiên, đứa lớn bảy tám tuổi, đứa nhỏ chỉ bốn năm tuổi. Chúng đã quen thân, nương tựa nhau sống trong cây trâm này. Động thiên chẳng rộng, nhưng nhà cửa, cỏ cây, núi sông, nồi niêu và đồ ăn thức uống đều đủ cả. Thậm chí có một khối trảm long đài mài phi kiếm, kích thước bằng cột nhà, thứ ngoài kia đáng giá cả gia tài.[?]
+Thần thức chìm vào trâm, hắn phát hiện một tiểu động thiên vỡ vụn, bên trong có một đám trẻ đến từ Kiếm Khí Trường Thành. Tất cả đều là mầm kiếm tiên, đứa lớn bảy tám tuổi, đứa nhỏ chỉ bốn năm tuổi. Chúng đã quen thân, nương tựa nhau sống trong cây trâm này. Động thiên chẳng rộng, nhưng nhà cửa, cỏ cây, sơn thủy, nồi niêu và đồ ăn thức uống đều đủ cả. Thậm chí có một tảng đá Trảm Long Nhai dùng để mài phi kiếm, kích thước bằng đá tảng kê cột ngoài từ miếu sơn thủy, thứ ngoài kia đáng giá cả gia tài.
 
 Trong vật gang tấc có ba chiếc thuyền, kể cả một chiếc Lưu Hà chu. Trần Bình An chọn chiếc phù thuyền tương đối đơn sơ, đủ chở ba bốn mươi người. Hắn lần lượt đưa bọn trẻ ra khỏi tiểu động thiên, rồi cài trâm bạch ngọc lên tóc.
 
@@ -168,7 +170,7 @@ Hắn ngồi xuống sàn thuyền, day mi tâm:
 
 - Từng người báo tên đi.
 
-Năm bé trai là Hà Cô,[?] Trình Triêu Lộ, Bạch Huyền, Vu Tà và Ngu Thanh Chương. Bốn bé gái là Hạ Hương Đình, Diêu Tiểu Nghiên, Nạp Lan Ngọc Điệp[?] và Tôn Xuân Vương. Bảy đứa là kiếm tu dưới ngũ cảnh, hai đứa đã ở Động Phủ cảnh, gồm Bạch Huyền và Ngọc Điệp.[?]
+Năm bé trai là Hà Cô, Trình Triêu Lộ, Bạch Huyền, Vu Tà Hồi và Ngu Thanh Chương. Bốn bé gái là Hạ Hương Đình, Diêu Tiểu Nghiên, Nạp Lan Ngọc Điệp và Tôn Xuân Vương. Bảy đứa là kiếm tu dưới ngũ cảnh, hai đứa đã ở Động Phủ cảnh, gồm Bạch Huyền và Ngọc Điệp.
 
 Trần Bình An nói:
 
@@ -178,9 +180,9 @@ Hà Cô khoanh tay trước ngực, hậm hực:
 
 - Vì sao không được nói quê nhà? Ngươi sợ mất mặt à? Biết thế ngày trước ta đã xếp ngươi ở cuối bảng rồi. Nhã ngôn gì chứ, ta chẳng cần học!
 
-Năm xưa, trong danh sách mười đại kiếm tiên, đứa trẻ này từng bỏ lão điếc sang một bên, chọn vị Ẩn Quan trẻ tuổi dù cảnh giới không cao.[?]
+Năm xưa, trong danh sách mười đại kiếm tiên, đứa trẻ này từng bỏ lão điếc sang một bên, chọn vị Ẩn Quan trẻ tuổi dù cảnh giới không cao.
 
-Vu Tà quay sang gật đầu ra vẻ từng trải:
+Vu Tà Hồi quay sang gật đầu ra vẻ từng trải:
 
 - Kiếm tu chúng ta, nói một câu cũng là hỏi kiếm.
 
@@ -192,19 +194,19 @@ Hà Cô trừng mắt:
 
 - Hết thật à? Ngươi làm Ẩn Quan kiểu gì vậy? Người lớn nhà ta đều bảo ngươi tính toán giỏi, đầu óc nhanh nhạy, lại nói ngươi đọc sách chẳng ra sao nhưng lừa người thì rất giỏi. Năm xưa ngươi ngồi nghị sự trên đầu thành cùng mười đại kiếm tiên, chỉ mình ngươi không phải kiếm tiên. Mẹ ta hỏi vì sao, cha ta bảo còn vì sao nữa, nhờ cái miệng lừa người đến chết không đền mạng chứ sao. Nay ngươi ít lời thế, có phải Ẩn Quan giả không?
 
-Đọc sách chẳng ra sao, lừa người lại giỏi? Trần Bình An nghĩ, cửa hàng rượu của mình bán hàng công bằng, già trẻ đều không lừa. Hồi hắn làm nhà cái, ai có tiền cũng có phần thắng và được chia.[?]
+Đọc sách chẳng ra sao, lừa người lại giỏi? Trần Bình An nghĩ, cửa hàng rượu của mình bán hàng công bằng, già trẻ đều không lừa. Hồi hắn làm nhà cái, ai có tiền cũng có phần thắng và được chia.
 
 Hắn đứng dậy cười híp mắt, gõ lên đầu Hà Cô một cái. Đứa trẻ ôm đầu nhưng chẳng giận, trái lại còn mừng ra mặt:
 
 - Khó trách cha ta nói Nhị chưởng quầy là tên đọc sách khốn kiếp, trở mặt còn nhanh hơn lật sách. Đúng là Ẩn Quan thật rồi.
 
-Trần Bình An bật cười. Chắc cha đứa bé từng thua cược. Chuyện ấy do đặt cược, đâu thể trách ta.[?]
+Trần Bình An bật cười. Chắc cha đứa bé từng thua cược. Chuyện ấy do đặt cược, đâu thể trách ta.
 
 Hắn nghĩ một lát rồi nói:
 
 - Thêm một điều. Sau này hãy gọi ta là Tào Mạt, đó là tên giả, hoặc gọi Tào sư phụ. Trước mắt ta sẽ hộ đạo cho các ngươi trên đường luyện kiếm. Sau này theo ta về quê nhà, có vào sơn môn của ta hay không thì tùy duyên, ta không ép.
 
-Bọn trẻ đã phải rời quê hương. Những cuộc chia tay đau lòng với người thân hẳn đã diễn ra trong cây trâm bạch ngọc, rồi nỗi đau cũng sẽ từ từ lắng xuống.[?] Chúng đi xa, chỉ mình hắn đang trên đường trở về nhà.
+Bọn trẻ đã phải rời quê hương. Những cuộc chia tay đau lòng với người thân hẳn đã diễn ra trong cây trâm bạch ngọc, rồi nỗi đau cũng sẽ từ từ lắng xuống. Chúng đi xa, chỉ mình hắn đang trên đường trở về nhà.
 
 - Nào, vỗ tay từng đứa một, coi như chúng ta đã quen nhau.
 
@@ -218,23 +220,23 @@ Hắn đứng ở mũi thuyền, điều khiển phù thuyền bay không cao h�
 
 Trên đường, Trần Bình An thấy từ xa một nhóm người đảo Lô Hoa ra biển hái châu. Hắn che mắt người khác bằng thuật pháp rồi lái thuyền vòng qua. Phù thuyền đi xa rất tốn tiền thần tiên. Hắn ngẩng lên mong gặp một độ thuyền vượt châu từ tây sang đông. Đi nhờ hẳn rẻ hơn tự mình điều khiển phù thuyền băng biển. Hơn nữa, bọn trẻ đã tới Hạo Nhiên thiên hạ, sớm muộn cũng phải giao tiếp với người ngoài Kiếm Khí Trường Thành. Một chuyến độ thuyền yên ổn sẽ thích hợp hơn. Nhưng Đồng Diệp châu xưa nay bế tắc, hắn cũng chẳng dám mong thật có thuyền đi ngang.
 
-Hắn lấy hồ lô dưỡng kiếm buộc bên hông, vỗ nhẹ lên bầu rượu, như chào một người quen cũ lâu ngày gặp lại.[?] Chiếc quạt ngọc trúc học trò Thôi Đông Sơn tặng cũng được giắt xéo bên hông.
+Hắn lấy hồ lô dưỡng kiếm buộc bên hông, vỗ nhẹ lên bầu rượu, như chào một người quen cũ lâu ngày gặp lại. Chiếc quạt ngọc trúc học trò Thôi Đông Sơn tặng cũng được giắt xéo bên hông.
 
 Ngồi xuống đầu thuyền bên kia, hắn hỏi bọn trẻ về tình hình trong trâm ngọc. Nạp Lan Ngọc Điệp giọng trong trẻo, kể rành mạch những năm chúng “tu hành” trong đó. Thời gian bên trong trôi chậm hơn bên ngoài, quả thật là một động thiên khác biệt. Bởi vậy chín đứa trẻ tuy đã ở trong trâm nhiều năm theo thời gian bên ngoài, thời gian thật sự luyện kiếm lại chưa lâu.
 
 Trần Bình An im lặng hồi lâu, bỗng hỏi:
 
-- Tối nay ăn cá hầm nhé? Cá biển và hải sản có vị khác nhau.[?]
+- Tối nay ăn cá hầm nhé? Cá biển và cá sông có vị khác nhau.
 
 Hà Cô chẳng chút rụt rè:
 
 - Ta không muốn lắm, nhưng tạm chấp nhận được.
 
-Vu Tà phụ họa:
+Vu Tà Hồi phụ họa:
 
 - Ẩn Quan làm việc chẳng có chút khí phách. Cứ ra lệnh là xong, hỏi làm gì? Ở đây cũng chẳng có người ngoài, không cần bắt chúng ta gọi ngươi là Tào Mạt.
 
-Trần Bình An chỉ cười. Vu Tà lập tức giơ hai tay:
+Trần Bình An chỉ cười. Vu Tà Hồi lập tức giơ hai tay:
 
 - Chỉ có ngươi lắm quy củ. Được rồi, Tào Mạt, Tào sư phụ, Tào đại gia, như vậy được chưa?
 
@@ -248,7 +250,7 @@ Tiểu Nghiên tấm tắc:
 
 Ngọc Điệp nhướng mày, đắc ý:
 
-- Đương nhiên rồi! Nếu không, sao tỷ ta lại mê Ẩn... Tào sư phụ đến vậy? Tiền thần tiên tỷ ấy khổ công góp được đều đem tới cửa hàng nhà họ Yến mua quạt và cuốn phổ kiếm tiên.[?] Tỷ ấy cũng nhiều lần đến quán rượu, dù chẳng gặp được Tào sư phụ lần nào, mỗi lần về nhà vẫn vui lắm. Ông nội bảo tỷ ấy bị mê hoặc, khuyên cũng chẳng nghe. Tỷ ấy còn lười luyện kiếm, cứ lén tập viết những chữ trên quạt, trông chẳng khác bùa chú.
+- Đương nhiên rồi! Nếu không, sao tỷ ta lại mê Ẩn... Tào sư phụ đến vậy? Tiền thần tiên tỷ ấy khổ công góp được đều đem tới cửa hàng nhà họ Yến mua ấn chương, quạt lụa và 《Bách Kiếm Tiên Phổ》. Tỷ ấy cũng nhiều lần đến quán rượu, dù chẳng gặp được Tào sư phụ lần nào, mỗi lần về nhà vẫn vui lắm. Ông nội bảo tỷ ấy bị mê hoặc, khuyên cũng chẳng nghe. Tỷ ấy còn lười luyện kiếm, cứ lén tập viết những chữ trên quạt, trông chẳng khác bùa chú.
 
 Tiểu Nghiên khẽ hỏi:
 
@@ -258,9 +260,9 @@ Ngọc Điệp thở dài:
 
 - Khó nói. Chỉ biết tỷ ta theo đám Yến Bàn Tử tới Đảo Huyền sơn.
 
-Trần Bình An mở mắt. Tay phải vẫn cầm cần, tay trái tháo hồ lô dưỡng kiếm, ngửa đầu uống một ngụm. Đã lâu hắn không nếm lại rượu Thiêu Đao Tử của cửa hàng mình. Có lẽ vì xa rượu quá lâu, hoặc vì không có món nhắm quen thuộc, cũng không có bát mì hành thái đang chờ hắn gắp đũa,[?] chỉ một ngụm nhỏ đã cay đến xót ruột, gần như trào nước mắt.
+Trần Bình An mở mắt. Tay phải vẫn cầm cần, tay trái tháo hồ lô dưỡng kiếm, ngửa đầu uống một ngụm. Đã lâu hắn không nếm lại rượu Thiêu Đao Tử của cửa hàng mình. Có lẽ vì xa rượu quá lâu, hoặc vì không có món nhắm quen thuộc, cũng không có bát mì hoa hành đang chờ hắn gắp đũa, chỉ một ngụm nhỏ đã cay đến xót ruột, gần như trào nước mắt.
 
-Trên đường đời, biết bao khách qua đường sau một lần từ biệt sẽ chẳng gặp lại. Nhưng một người chỉ đi ngang đời mình có thể ở mãi trong lòng người khác. Họ vẫn cười tươi, vẫn lớn tiếng trò chuyện, vẫn ngồi chung bàn uống đến say. Nhớ tới họ, lại như thấy họ ngồi ngay trước mặt, lặng im khiến mình chẳng biết nói gì.[?]
+Trên đường đời, biết bao khách qua đường sau một lần từ biệt sẽ chẳng gặp lại. Nhưng một người chỉ đi ngang đời mình có thể ở mãi trong lòng người khác. Họ vẫn cười tươi, vẫn lớn tiếng trò chuyện, vẫn ngồi chung bàn uống đến say. Nhớ tới họ, lại như thấy họ ngồi ngay trước mặt, lặng im khiến mình chẳng biết nói gì.
 
 Trần Bình An ngoảnh đầu nhìn bọn trẻ, đứa ríu rít nói cười, đứa im lặng luyện kiếm. Mộng tựa như thật, còn chuyện thật lại như mộng. Có lẽ cảm giác “như đã cách một đời” trong sách chính là thế này.
 
@@ -278,13 +280,13 @@ Bạch Huyền chắp tay sau lưng, ra vẻ người lớn:
 
 - Nếu ở Đồng Diệp châu gặp tiên nhân, thậm chí Phi Thăng cảnh thì sao? Ngươi chắc chắn đánh không lại.
 
-Trần Bình An cười lắc đầu. Tu sĩ bản địa Đồng Diệp châu có lẽ chẳng còn ai ở Phi Thăng cảnh. Còn tiên nhân, đánh thắng được hay không cứ thử mới biết. Dẫu vậy, những người thuộc thượng ngũ cảnh còn ở lại Đồng Diệp châu sau cuộc chiến đều có thể là hào kiệt hoặc kiêu hùng. Tránh đánh nhau được thì cứ tránh, hòa khí sinh tài.
+Trần Bình An cười lắc đầu. Tu sĩ bản địa Đồng Diệp châu có lẽ chẳng còn ai ở Phi Thăng cảnh. Còn tiên nhân, đánh thắng được hay không cứ thử mới biết. Dẫu vậy, những người thuộc thượng ngũ cảnh còn ở lại Đồng Diệp châu sau đại chiến đều có thể là hào kiệt hoặc kiêu hùng. Tránh đánh nhau được thì cứ tránh, hòa khí sinh tài.
 
-Không còn phải hợp đạo với nửa tòa Kiếm Khí Trường Thành, hắn vừa mất đi chỗ dựa vừa thoát khỏi lao tù. Thôi Sàm làm cách nào, e chỉ trời mới biết. Do thủ đoạn vá bấc đèn[?] cùng việc gánh tên thật của đại yêu, từ nay hắn tựa như lúc nào cũng đang luyện quyền. Thiên địa đại đạo vô hình đè lên hắn mọi nơi, mọi lúc. Từ gân cốt, máu thịt, kinh mạch, khí phủ đến cả hồn phách trong tiểu thiên địa thân người, đâu đâu cũng chịu một sức ép khó tả. Cảm giác như mấy vị đại tông sư đang liên tục cho hắn ăn quyền, rèn giũa thể phách không chút nương tay. Cái cảm giác quen thuộc ấy lại khiến hắn an lòng, lâu rồi mới có lại.
+Không còn phải hợp đạo với nửa tòa Kiếm Khí Trường Thành, hắn vừa mất đi chỗ dựa vừa thoát khỏi lao tù. Thôi Sàm làm cách nào, e chỉ trời mới biết. Do thủ đoạn may áo của Niệp Tâm cùng việc gánh tên thật của đại yêu, từ nay hắn tựa như lúc nào cũng đang luyện quyền. Thiên địa đại đạo vô hình đè lên hắn mọi nơi, mọi lúc. Từ gân cốt, máu thịt, kinh mạch, khí phủ đến cả hồn phách trong tiểu thiên địa thân người, đâu đâu cũng chịu một sức ép khó tả. Cảm giác như mấy vị đại tông sư đang liên tục cho hắn ăn quyền, rèn giũa thể phách không chút nương tay. Cái cảm giác quen thuộc ấy lại khiến hắn an lòng, lâu rồi mới có lại.
 
-Bởi thế khi vừa mở cấm chế sơn thủy ở Tạo Hóa Quật, hắn chưa kịp thích nghi khí cơ thiên địa, sơ suất để cảnh giới lộ ra khí tượng Kim Đan.[?] Nếu không, với tính cẩn trọng của hắn, đám tu sĩ kia đâu dễ phát hiện hành tung. Từ lúc gặp Thôi Sàm đến khi bất ngờ xuất hiện ở đảo Lô Hoa, việc gì cũng kỳ lạ. Thôi thì nhập gia tùy tục, quen dần là được. Trên thuyền lúc này, hắn vẫn dùng thuật che mắt, giả làm một địa tiên Kim Đan.[?]
+Bởi thế khi vừa mở cấm chế sơn thủy ở Tạo Hóa Quật, hắn chưa kịp thích nghi khí cơ thiên địa, sơ suất để cảnh giới “rớt” xuống thành khí tượng Kim Đan. Nếu không, với tính cẩn trọng của hắn, đám tu sĩ kia đâu dễ phát hiện hành tung. Từ lúc gặp Thôi Sàm đến khi bất ngờ xuất hiện ở đảo Lô Hoa, việc gì cũng kỳ lạ. Thôi thì nhập gia tùy tục, quen dần là được. Trên thuyền lúc này, hắn vẫn dùng thuật che mắt, giả làm một địa tiên Kim Đan.
 
-Thiếu niên áo trắng ngửa đầu uống thêm một ngụm lớn, giơ cao hồ lô dưỡng kiếm, lẩm bẩm một câu về rượu và chuyện trưởng thành mà bản thô đã méo nghĩa.[?]
+“Thiếu niên” bạch y ngửa đầu uống thêm một ngụm lớn, giơ cao hồ lô dưỡng kiếm, lẩm bẩm cười nói: “Rượu có bụng riêng, chẳng cần phải lớn lên.”
 
 Tiểu Nghiên rụt rè hỏi:
 
@@ -292,7 +294,7 @@ Tiểu Nghiên rụt rè hỏi:
 
 Trần Bình An nhấc cần, kéo từ biển lên một con cá to bằng bàn tay rồi ném xuống sàn thuyền. Lũ trẻ nhìn nhau. Chỉ vậy thôi ư? Chúng còn tưởng phải là con cá to như một ngọn núi nhỏ. Trình Triêu Lộ vội chạy đi nhặt cá, lập tức bị mấy đứa kia mắng là đồ nịnh bợ. Trong tiểu động thiên, xưa nay chính đứa bé ấy nhóm lửa nấu nướng, tay nghề không tệ.
 
-Vu Tà ghé gần Hà Cô, thì thầm:
+Vu Tà Hồi ghé gần Hà Cô, thì thầm:
 
 - Ta vẫn thấy hắn là Ẩn Quan giả. Cẩn thận một chút, kẻo bị bán rồi còn giúp hắn đếm tiền.
 
@@ -304,15 +306,15 @@ Thuật che mắt này còn vận dụng cả tiểu thiên địa trong thân n
 
 Bạch Huyền ngồi nơi đầu thuyền, vẫn chắp tay sau lưng, cười nhạo:
 
-- Đồ ngốc, thế này mà còn không phải Ẩn Quan ư? Ở Kiếm Khí Trường Thành, có mấy kiếm tu ngày nào cũng đổi dung mạo, thậm chí cải trang thành nữ nhân ra chiến trường nhặt của hời?[?]
+- Đồ ngốc, thế này mà còn không phải Ẩn Quan ư? Ở Kiếm Khí Trường Thành, có mấy kiếm tu ngày nào cũng đổi dung mạo, thậm chí cải trang thành nữ nhân ra chiến trường nhặt của hời?
 
 Ngọc Điệp gật đầu:
 
 - Tỷ ta kể hồi ấy Ẩn Quan trang điểm còn đẹp hơn tỷ ấy, lại có cả mùi hương nữ nhân.
 
-Trần Bình An tiếp tục câu cá, nhấp rượu, nheo mắt cười và đọc khẽ một đoạn chuyện hiệp khách.[?] Trong trạm dịch cũ, tuyết phủ kín sân, một vị khách thúc ngựa tới, tuyết trắng đọng trên nón. Người ấy xuống ngựa, mặt sạm đen dưới ánh tuyết. Uống rượu say chẳng nói lời nào, để lại lá vàng, lại lên ngựa xông vào gió tuyết đuổi bắt giặc. Không ai biết tên họ người ấy.[?]
+Trần Bình An tiếp tục câu cá, nhấp rượu, nheo mắt cười, khẽ ngâm nga một đoạn chuyện hiệp khách. Trong trạm dịch cũ, tuyết phủ kín sân, một vị khách thúc ngựa tới, tuyết trắng đọng trên nón. Người ấy xuống ngựa, mặt sạm đen dưới ánh tuyết. Uống rượu say chẳng nói lời nào, để lại lá vàng, lại lên ngựa xông vào phong tuyết đuổi bắt giặc. Không ai biết tên họ người ấy.
 
-Vu Tà chờ mãi không thấy đoạn sau, theo thói quen phá ngang:
+Vu Tà Hồi chờ mãi không thấy đoạn sau, theo thói quen phá ngang:
 
 - Thế con cá thứ hai đâu?
 
@@ -344,6 +346,6 @@ Hắn thành khẩn đáp:
 
 - Ta đương nhiên quen Khương tông chủ. Chỉ không biết tên củ cải lăng nhăng ấy có còn nhớ ta không.
 
-Nàng mỉm cười gật đầu, cưỡi gió rời đi.
+Nàng mỉm cười gật đầu, ngự phong rời đi.
 
-Về sau Trần Bình An câu thêm được vài con cá. Trình Triêu Lộ nấu ăn quả nhiên không tệ. Hắn gắp một miếng cá, bưng bát cơm rồi quay lưng về phía bọn trẻ, cúi đầu ăn. Chẳng hiểu sao hắn ăn mãi như vẫn đang ở một nơi nào khác, lùa mãi một bát cơm không xong.[?] Bọn trẻ đều ngơ ngác. Một bát cơm mà ăn lâu đến vậy ư?
+Về sau Trần Bình An câu thêm được vài con cá. Trình Triêu Lộ nấu ăn quả nhiên không tệ. Hắn gắp một miếng cá, bưng bát cơm rồi quay lưng về phía bọn trẻ, cúi đầu ăn. Chẳng hiểu sao hắn ăn mãi như vẫn đang ở một nơi nào khác, lùa mãi một bát cơm không xong. Bọn trẻ đều ngơ ngác. Một bát cơm mà ăn lâu đến vậy ư?

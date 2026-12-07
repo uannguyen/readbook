@@ -10,13 +10,13 @@ Trần Bình An không nói tiếp, bởi hắn đang làm theo quy củ sơn th
 
 Hắn lặng lẽ châm hương. Làn khói nhẹ lượn lờ không tan vào trời đất, mà ngưng tụ thành một đám mây xanh, hóa thành ngọn núi nhỏ như ảo ảnh, chính là sơn thị của Lạc Phách sơn. Chỉ có một bóng người thanh sam đứng trong đó, là Trần Bình An.
 
-Hắn vượt qua nửa châu núi sông, chẳng khác nào tạm mượn thần thông của một đại tu sĩ Phi Thăng cảnh để nhanh chóng trở về. Hắn có thể ở lại trong thời gian một nén hương, sau đó phải trở về độ thuyền, tiếp tục đi về phương bắc. Người tới đây đúng là chân thân của hắn, nhưng được một đạo Tam Sơn phù huyền diệu kéo tới.
+Hắn vượt qua nửa châu sơn hà, chẳng khác nào tạm mượn thần thông của một đại tu sĩ Phi Thăng cảnh để nhanh chóng trở về. Hắn có thể ở lại trong thời gian một nén hương, sau đó phải trở về độ thuyền, tiếp tục đi về phương bắc. Người tới đây đúng là chân thân của hắn, nhưng được một đạo Tam Sơn phù huyền diệu kéo tới.
 
-Trần Linh Quân vẫn mang dáng vẻ tiểu đồng áo xanh, há hốc miệng nhìn lão gia đứng sau tiểu cô nương áo đen. Hắn không biết rốt cuộc là Tiểu Mễ Lạp đang mơ hay mình đang mơ, bèn hung hăng tát mình một cái. Tiếng tát vang dội, khiến hắn lộn một vòng, mông rời khỏi ghế đá, suýt nữa ngã xuống đất.
+Trần Linh Quân vẫn mang dáng vẻ tiểu đồng thanh y, há hốc miệng nhìn lão gia đứng sau tiểu cô nương hắc y. Hắn không biết rốt cuộc là Tiểu Mễ Lạp đang mơ hay mình đang mơ, bèn hung hăng tát mình một cái. Tiếng tát vang dội, khiến hắn lộn một vòng, mông rời khỏi ghế đá, suýt nữa ngã xuống đất.
 
 Trần Bình An bước tới đỡ vai hắn, lại đá một cước vào mông, đưa kẻ từng tuyên bố “trong địa giới Bắc Nhạc hôm nay, ngoại trừ Lạc Phách sơn, ai có thể đỡ được một quyền của ta” ngồi về chỗ cũ.
 
-Tiểu cô nương áo đen dụi mắt, nhảy dựng lên, nhưng không dám cũng không nỡ đưa tay chạm vào sơn chủ người tốt, sợ đây chỉ là một giấc mơ. Nàng khoanh tay trước ngực, nhíu chặt đôi mày thưa, từng bước xê dịch quanh bóng người cao lớn. Nàng vừa khóc òa, trong mắt lại vừa có ý cười, cẩn thận hỏi:
+Tiểu cô nương hắc y dụi mắt, nhảy dựng lên, nhưng không dám cũng không nỡ đưa tay chạm vào sơn chủ người tốt, sợ đây chỉ là một giấc mơ. Nàng khoanh tay trước ngực, nhíu chặt đôi mày thưa, từng bước xê dịch quanh bóng người cao lớn. Nàng vừa khóc òa, trong mắt lại vừa có ý cười, cẩn thận hỏi:
 
 - Cảnh Thanh, có phải hai chúng ta hợp sức, thiên hạ càng thêm vô địch, thật sự khiến dòng sông thời gian chảy ngược rồi không? Không đúng, sơn chủ người tốt trước kia còn trẻ, bây giờ lại cao lên, lớn tuổi hơn. Có phải sau đầu chúng ta không có mắt, không cẩn thận đi rẽ sang đường khác rồi không?
 
@@ -74,7 +74,7 @@ Chu Mễ Lạp không ngồi xuống, chạy đi lấy gậy trúc xanh và đò
 
 Một thân thanh sam, đầu cài trâm ngọc, dáng người thon dài, bên hông đeo hồ lô rượu màu son. Trong mắt người ngoài, hắn đúng là ngọc thụ lâm phong; trong mắt người nhà lại càng thần thái sáng láng.
 
-Trần Linh Quân và Tiểu Mễ Lạp đều lấy ra một nắm hạt dưa. Tiểu Mễ Lạp chia một nửa cho sơn chủ người tốt, số còn lại chia cho ba người kia. Tiểu đồng áo xanh cũng đưa cho lão gia trước, sau đó chia cho lão đầu bếp và chưởng luật Trường Mệnh, đến lượt Ngụy Bách thì hết. Hắn còn cố ý giũ tay áo rỗng, áy náy nói:
+Trần Linh Quân và Tiểu Mễ Lạp đều lấy ra một nắm hạt dưa. Tiểu Mễ Lạp chia một nửa cho sơn chủ người tốt, số còn lại chia cho ba người kia. Tiểu đồng thanh y cũng đưa cho lão gia trước, sau đó chia cho lão đầu bếp và chưởng luật Trường Mệnh, đến lượt Ngụy Bách thì hết. Hắn còn cố ý giũ tay áo rỗng, áy náy nói:
 
 - Thật sự xin lỗi Ngụy huynh.
 
@@ -130,7 +130,7 @@ Trần Linh Quân lau nước mắt, tiếc nuối nói:
 
 - Thấp quá, thấp hơn dự tính. Thật không ra gì, lão gia khiến ta thất vọng quá, không còn anh minh thần võ như trước nữa...
 
-Trần Bình An liếc hắn một cái. Tiểu đồng áo xanh lập tức ngừng lời, thở dài, cúi đầu ủ rũ:
+Trần Bình An liếc hắn một cái. Tiểu đồng thanh y lập tức ngừng lời, thở dài, cúi đầu ủ rũ:
 
 - Lão gia muốn mắng thì cứ mắng đi. Ta biết chuyến đi sông ở Bắc Câu Lô châu của mình có lỗi với lão gia.
 
@@ -156,7 +156,7 @@ Trường Mệnh cười nói:
 
 - Theo tính tình sơn chủ, kiếm được tiền thì phải tiêu.
 
-Trần Bình An vừa đi, tiểu đồng áo xanh lập tức xoay người, hai tay gom một đống hạt dưa trên bàn, chạy đến bên Ngụy Bách, cười nịnh nọt:
+Trần Bình An vừa đi, tiểu đồng thanh y lập tức xoay người, hai tay gom một đống hạt dưa trên bàn, chạy đến bên Ngụy Bách, cười nịnh nọt:
 
 - Ngụy đại sơn quân, chiêu đãi không chu toàn, mời cắn hạt dưa. Lão gia nhà ta còn nhiều lắm.
 
@@ -172,7 +172,7 @@ Khoảng ba nén hương sau, Trần Bình An đã đi qua ba ngọn núi quan t
 
 Nếu không muốn quay lại độ thuyền gặp Bùi Tiền và Khương Thượng Chân, hắn chỉ cần lần lượt thắp hương hướng bắc là có thể ở lại Lạc Phách sơn.
 
-Từ ngọn núi nhỏ ngự gió về đầu thuyền mây, Trần Bình An loạng choạng, một tay vội ôm trán, một tay giữ bụng. Hai vết thương này đều do kiếm thuật của Bùi Sàm ban tặng.
+Từ ngọn núi nhỏ ngự phong về đầu thuyền mây, Trần Bình An loạng choạng, một tay vội ôm trán, một tay giữ bụng. Hai vết thương này đều do kiếm thuật của Bùi Sàm ban tặng.
 
 Bùi Tiền lập tức nhìn Khương Thượng Chân. Hắn cười lắc đầu, ý bảo không sao, sư phụ nàng chịu được.
 
@@ -226,7 +226,7 @@ Khương Thượng Chân nhẹ giọng nói:
 
 Trần Bình An lắc đầu cười:
 
-- Ngươi không phải võ phu thuần túy, không hiểu được chỗ huyền diệu. Đợi núi sông trong thân thể vững chắc rồi mới dùng phù này mới là phí của trời, ích lợi sẽ nhỏ hơn. Nhưng hai lần còn lại quả thật phải quý trọng.
+- Ngươi không phải võ phu thuần túy, không hiểu được chỗ huyền diệu. Đợi sơn hà trong thân thể vững chắc rồi mới dùng phù này mới là phí của trời, ích lợi sẽ nhỏ hơn. Nhưng hai lần còn lại quả thật phải quý trọng.
 
 Tam Sơn phù này Thôi Đông Sơn đương nhiên đã học, Trần Bình An cũng truyền cho Khương Thượng Chân. Vừa là kiếm tu vừa ở Tiên Nhân cảnh, Khương Thượng Chân học được một chút, bèn ở Thanh Hổ cung vẽ ba tấm kim phù, đi một chuyến qua Thái Bình sơn, Chiếu Bình phong và Thiên Khuyết phong. Hắn thần thanh khí sảng, nói trên đời lại có phù lục ôn dưỡng thần hồn, thật là chuyện kỳ lạ khó tả.
 
@@ -254,7 +254,7 @@ Bên dưới đại trận hộ sơn Thiên Khuyết phong là biển mây. Khi 
 
 Càng nhìn nàng, hắn càng thấy quen mặt, nhưng không dám tin đây chính là nữ tử tông sư Trịnh Tiền trong truyền thuyết. Tên đều có chữ Tiền, nhưng họ lại khác. Hơn nữa, võ phu cửu cảnh mới ba mươi tuổi, nữ tử đại tông sư liên tiếp bốn lần vấn quyền Tào Từ ở Trung Thổ Thần Châu, bảo hắn sao dám tin?
 
-Năm ấy ở Bảo Bình châu, dù tại Lão Long thành hay bồi đô trung bộ, hắn đều không cần ra chiến trường liều mạng, chỉ việc chuyên tâm luyện đan ở hậu phương. Hắn từng thoáng thấy bóng lưng Trịnh Tiền ngự gió tới chiến trường, khi đó đã cảm thấy gương mặt nghiêng hơi quen.
+Năm ấy ở Bảo Bình châu, dù tại Lão Long thành hay bồi đô trung bộ, hắn đều không cần ra chiến trường liều mạng, chỉ việc chuyên tâm luyện đan ở hậu phương. Hắn từng thoáng thấy bóng lưng Trịnh Tiền ngự phong tới chiến trường, khi đó đã cảm thấy gương mặt nghiêng hơi quen.
 
 Trần Bình An cười nói:
 
@@ -278,7 +278,7 @@ Một câu tưởng như khách sáo lại khiến vị lão Nguyên Anh suýt c
 
 Theo ước định, thuyền mây chậm rãi đi về phía đông nam Bảo Bình châu. Khương Thượng Chân đưa Trần Bình An một lá phù điều khiển đại trận trên thuyền. Trước đó hắn dựa vào nó mới có thể chạy tới thành Thận Cảnh, nhưng cách này tiêu hao một khoản tiền rất lớn.
 
-Trần Bình An không định nhận, Khương Thượng Chân liền tiện tay ném phù ra ngoài thuyền, khiến hắn phải bắt lấy. Sau đó hắn nhờ Khương Thượng Chân và Bùi Tiền trông nom độ thuyền cùng bọn trẻ. Đầu đội nón, lưng đeo kiếm, bên hông buộc hồ lô dưỡng kiếm, Trần Bình An hít sâu một hơi, một mình ngự gió tới Thải Y quốc.
+Trần Bình An không định nhận, Khương Thượng Chân liền tiện tay ném phù ra ngoài thuyền, khiến hắn phải bắt lấy. Sau đó hắn nhờ Khương Thượng Chân và Bùi Tiền trông nom độ thuyền cùng bọn trẻ. Đầu đội nón, lưng đeo kiếm, bên hông buộc hồ lô dưỡng kiếm, Trần Bình An hít sâu một hơi, một mình ngự phong tới Thải Y quốc.
 
 Trở lại chốn cũ.
 
@@ -344,7 +344,7 @@ Trở về nhà, trên bàn vẫn bày bát trắng, không dùng chén rượu.
 
 Vừa uống, Trần Bình An vừa hỏi chuyện Lưu thái thú và Lưu Cao Hoa năm xưa. Lưu đại nhân từng làm thứ sử Thanh Châu, đường quan thăng tiến, sau đó làm đến Hộ bộ thượng thư Thải Y quốc, nay đã cáo lão về quê.
 
-Lưu Cao Hoa vất vả thi đỗ đồng tiến sĩ, nhưng đường làm quan không thuận, bèn từ quan đi du ngoạn núi sông. Đến khi chiến tranh nổ ra, hắn dựa vào gia thế chủ động ra làm quan ở Binh bộ Thải Y quốc, sau lại đến nha môn lục bộ của Đại Ly nhậm chức. Quan không lớn, nhưng theo lệ, quan lục phẩm triều Đại Ly tương đương tam phẩm ở nước phiên thuộc.
+Lưu Cao Hoa vất vả thi đỗ đồng tiến sĩ, nhưng đường làm quan không thuận, bèn từ quan đi du ngoạn sơn hà. Đến khi chiến tranh nổ ra, hắn dựa vào gia thế chủ động ra làm quan ở Binh bộ Thải Y quốc, sau lại đến nha môn lục bộ của Đại Ly nhậm chức. Quan không lớn, nhưng theo lệ, quan lục phẩm triều Đại Ly tương đương tam phẩm ở nước phiên thuộc.
 
 Mấy năm trước Lưu lão thượng thư vẫn muốn hắn về triều Thải Y quốc, trước tiên làm Hộ bộ thị lang. Không nói đến báo đáp quê nhà, ít ra cũng kiếm được thanh danh một nhà cha con cùng làm thượng thư. Lưu Cao Hoa sống chết không chịu, khiến lão thượng thư tức giận không nhẹ.
 
@@ -370,7 +370,7 @@ Trần Bình An không trực tiếp tới Kiếm Thủy sơn trang. Theo lời 
 
 Theo lời Dương Hoảng, mấy năm nay kiếm thuật Tống Phượng Sơn tinh tiến, đã là một trong những người đứng đầu giang hồ, chỉ sau Thanh Trúc kiếm tiên nước Tùng Khê. Còn lão trang chủ Tống Vũ Thiêu nhiều năm không hỏi thế sự. Nay không còn Kiếm Thủy sơn trang như trước, nếu Dương Hoảng không có chút quan hệ với Thần Cáo tông, hắn cũng chẳng biết nơi Tống Vũ Thiêu ẩn cư, càng không biết cháu dâu của lão kiếm thánh Sơ Thủy quốc đã thành thần linh trấn giữ khí số sơn thủy một phương.
 
-Trước khi đến phủ sơn thần ở biên giới phía bắc, Trần Bình An ngự gió đi trước, lặng lẽ hạ xuống, tay giữ nón, lưng đeo kiếm, đi trên con đường núi giáp hai nước Thải Y và Sơ Thủy.
+Trước khi đến phủ sơn thần ở biên giới phía bắc, Trần Bình An ngự phong đi trước, lặng lẽ hạ xuống, tay giữ nón, lưng đeo kiếm, đi trên con đường núi giáp hai nước Thải Y và Sơ Thủy.
 
 Không ngờ ngôi chùa đổ nát năm xưa đã biến thành một tòa miếu sơn thần mới tinh.
 
@@ -428,7 +428,7 @@ Mỹ sắc gì chứ? Nàng và chủ nhân đã hai lần chịu khổ dưới 
 
 Trần Bình An không định chờ Vi Úy trở về, suy nghĩ rồi chậm rãi nói:
 
-- Hai người vừa thắp hương là sĩ tử Sơ Thủy quốc đi qua đây. Nơi này giáp biên giới hai nước, đường lớn đi qua địa giới của miếu, thương nhân qua lại rất nhiều. Phong cảnh núi sông đẹp, lại có không ít chuyện sơn thủy kỳ lạ. Nay thiên hạ thái bình, người giang hồ và du khách lắm tiền hẳn không ít, hương khói không nên kém như vậy mới phải.
+- Hai người vừa thắp hương là sĩ tử Sơ Thủy quốc đi qua đây. Nơi này giáp biên giới hai nước, đường lớn đi qua địa giới của miếu, thương nhân qua lại rất nhiều. Phong cảnh sơn hà đẹp, lại có không ít chuyện sơn thủy kỳ lạ. Nay thiên hạ thái bình, người giang hồ và du khách lắm tiền hẳn không ít, hương khói không nên kém như vậy mới phải.
 
 Công danh trường thi, quan vận hanh thông, võ vận dương danh giang hồ, tài lộc dồi dào, nhân duyên tốt đẹp, cầu bình an, trừ bệnh tiêu tai, con cháu nối dõi: chuyện một vị thần linh sơn thủy hiển linh chẳng ngoài mấy loại ấy.
 
@@ -536,7 +536,7 @@ Bao năm qua, gia gia thật ra vừa lo lắng vừa thương tâm. Với lão,
 
 Có lần gia gia kéo Phượng Sơn và nàng ăn lẩu, chưa gắp được mấy đũa đã uống nhiều. Lão nói chỉ cần tiểu tử ấy còn sống, mình chẳng có gì phải tức giận. Hắn ngàn vạn lần đừng vì thế mà không dám đến uống rượu ăn lẩu; để một lão nhân mắng mấy câu thì có là gì.
 
-Trước cửa một võ quán nhỏ ở nơi xa, giữa đêm khuya có một người áo xanh ra sức gõ cửa.
+Trước cửa một võ quán nhỏ ở nơi xa, giữa đêm khuya có một người thanh y ra sức gõ cửa.
 
 Một đệ tử đích truyền của quán chủ còn ngái ngủ chạy ra mở cửa, tức giận hỏi:
 

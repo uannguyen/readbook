@@ -1,5 +1,7 @@
 # Chương 831: Núi Lạc Phách kính hoa thủy nguyệt
 
+**Tóm tắt chương:** Liễu Thanh Phong đến gặp Trần Bình An, thẳng thắn nói triều đình Đại Ly muốn hắn kiêm sơn trưởng thư viện Lâm Lộc và giúp học vấn Văn Thánh lan rộng; Trần Bình An chưa nhận lời ngay, nhưng hứa không làm khó lão hay triều đình. Khi chỉ còn hai người, họ bàn chuyện người đọc sách, cách lời viết có thể che lấp sự thật và những việc nên bảo vệ về sau; Trần Bình An nhận ra sức khỏe Liễu Thanh Phong đã đến lúc khó cứu vãn. Trở về núi, hắn cùng Thôi Đông Sơn và Khương Thượng Chân rà gia phả Chính Dương sơn, đặc biệt lưu tâm nữ tu Điền Uyển và Bàn Sơn viên Viên Chân Trang để chuẩn bị giải quyết ân oán cũ. Tại di chỉ miếu trên đỉnh núi, hắn trải những bức tranh kiếm tiên từng theo mình giữ Kiếm Khí Trường Thành, tính dùng chúng làm nền cho đại trận hộ sơn. Trần Bình An kể với Chu Liễm về những giấc mộng của Lục Trầm; Chu Liễm dường như hiểu ra bí mật liên quan đến bản thân, rồi tháo mặt nạ cho hắn thấy dung mạo thật. Sau ít ngày ở nhà, Trần Bình An đưa Bùi Tiền và Chu Mễ Lạp lên thuyền tới Bắc Câu Lô châu; nhận tin một chiếc độ thuyền gặp Dạ Du thuyền bí ẩn, ba người đi tìm và cuối chương bước vào thành Điều Mục trên con thuyền ấy.
+
 Vào trong ngõ nhỏ, Liễu Thanh Phong và Trần Bình An một đường vừa đi vừa ôn chuyện cũ. Chỉ là so với hai đồng hương Trần Bình An, Triệu Dao vừa “ôn chuyện”, hai người khách sáo hơn nhiều.
 
 Phần lớn câu chuyện đều xoay quanh phong thổ, nhân tình Thanh Loan quốc, cũng nhắc tới Liễu Thanh Sơn và Sư Tử viên. Đệ đệ Liễu Thanh Phong sau khi thành thân với nữ quan Liễu Bá Kỳ của Sư Đao phòng, bao năm vẫn đi xa, từng qua Đảo Huyền sơn, xem như thăm thân. Trên núi bái sư chẳng khác đầu thai, ân sư Liễu Bá Kỳ chính là nữ quan lớn tuổi từng trấn giữ Đảo Huyền sơn, cùng Khương Vân Sinh và “tiểu đạo đồng” Thanh Thúy thành của Bạch Ngọc Kinh, đối diện kiếm tiên Trương Lộc của Kiếm Khí Trường Thành. Cách một cánh cửa là hai thiên hạ.
@@ -614,7 +616,7 @@ Thành thử cuối cùng một hàng ngồi bên vách: Trần Bình An với t
 
 Ở bến đò Ngưu Giác sơn, Trần Bình An dẫn Bùi Tiền và Mễ Lạp cùng lên chiếc độ thuyền tới bãi Hài Cốt, đi Bắc Câu Lô Châu, dự định đi nhanh về nhanh.
 
-Lộ trình đại khái Phi Ma tông, Quỷ Vực cốc, phố Xuân Lộ, Bát Địa phong, Thái Huy kiếm tông, Phù Bình Kiếm Hồ, Long Cung động thiên, cuối cùng bãi Hài Cốt, lại vượt châu về quê.
+Lộ trình đại khái Phi Ma tông, Quỷ Vực cốc, Xuân Lộ phố, Bát Địa phong, Thái Huy kiếm tông, Phù Bình Kiếm Hồ, Long Cung động thiên, cuối cùng bãi Hài Cốt, lại vượt châu về quê.
 
 Trên biển, thuyền Phi Ma tông đi bắc chợt nhận phi kiếm cầu cứu. Độ thuyền Bắc Câu Lô Châu xuống nam gặp Dạ Du thuyền trong truyền thuyết, chẳng tránh nổi, sắp đâm vào bí cảnh.
 

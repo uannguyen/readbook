@@ -249,9 +249,9 @@ Các biến thể dưới đây đã được rà trong phạm vi chương 1–8
 
 | Tên dùng thống nhất | Biến thể / tên gọi | Căn cứ / mức xác nhận |
 |---|---|---|
-| Bùi Sàm | Bùi Chẩn là biến thể sai | Ch.824 nói rõ họ tên; áp dụng ch.826 |
+| Bùi Sàm | Bùi Chẩn là biến thể sai | Ch.824 nói rõ họ tên; chữ Hán `裴旻` (âm đúng Bùi Mân), giữ `Bùi Sàm` theo ch.824, 830–831, 836+ |
 | Vi Huỳnh | Vi Tránh là biến thể sai | Ch.694, tông chủ Chân Cảnh tông; áp dụng ch.826 |
-| Trử Thải | — | Ch.733, tông chủ Phù Bình Kiếm Hồ; áp dụng ch.826 |
+| Trử Thải | Chử Thải (ch.696, 746) | Ch.733, tông chủ Phù Bình Kiếm Hồ (khác với kiếm tiên `Ly Thải` `郦采` ở Bắc Câu Lô Châu) |
 | Khương Thượng Chân | Chu Phì, Chu Thâm Tình là tên dùng khác, không thay tự động | Ch.826 nhắc lại thân phận |
 | Xa Nguyệt | Ký Nguyệt, Mang Nguyệt là biến thể sai; Dư Thiến Nguyệt là giả danh, giữ theo ngữ cảnh | Ch.826, đối chiếu mạch nhân vật |
 | Từ Viễn Hà | — | Giữ cách viết trong mạch ch.826 |
@@ -272,7 +272,7 @@ Các biến thể dưới đây đã được rà trong phạm vi chương 1–8
 | Vũ Quân | — | Ch.607–608; áp dụng ch.827 |
 | Triêu Mộ | “sớm chiều” là chỗ bản máy dịch nghĩa tên, chỉ sửa đúng ngữ cảnh | Ch.765, đặt cạnh Cử Hình; áp dụng ch.829 |
 
-Tên khách trong ch.827 còn cần đối chiếu: Khổ Phu, Lâm Bích Phu, Vu Tà/Vu Tà Hồi. Không tự gộp Khổ Phu với Khổ Hạ. Ch.830 giữ các giả danh Trần Bằng Án, Dư Thiến Nguyệt, Bùi Văn Nguyệt theo ngữ cảnh, không coi là lỗi tên để thay tự động.
+Đã đối chiếu trực tiếp ch.827–830 với bản Trung: cụm `Khổ Phu, Lâm Bích Phu` ở ch.827 thực chất là `Úc Dận Phu` (`郁狷夫`) và `Lâm Quân Bích` (`林君璧`); `Vu Tà` chốt gọi đủ `Vu Tà Hồi`; `Tư Đồ Long Diệp` (`司徒龙湫`) ở ch.826 là `Tư Đồ Long Tương`. Ch.830 giữ các giả danh Trần Bằng Án, Dư Thiến Nguyệt, Bùi Văn Nguyệt theo ngữ cảnh, không coi là lỗi tên để thay tự động.
 
 Địa danh liên quan: **Tễ Sắc phong**, nơi đặt tổ sư đường núi Lạc Phách (ch.631:291,293,479, xuất hiện trước biến thể “Kỳ Sắc” ở ch.657). Khi biên tập, dùng Tễ Sắc theo chương sớm; chưa sửa hàng loạt các chương cũ. **Đại Độc**: người dùng chốt thay cho `Tề Độc` / `Tế Độc` / `Tề Độ` (đã áp dụng ch.763–835, giữ riêng cụm “Đại Độc và Tế Độc” ở ch.783). **Thần Cáo phong**: người dùng chốt thay cho `Thần Khuyết phong` / `Thần Cương phong` (đã áp dụng ch.763–835).
 
@@ -281,13 +281,13 @@ Bổ sung nhân vật đã đối chiếu (ch.763–835):
 - **Dư Thời Vụ**: `Dư Thời` ở ch.828 là chỗ thiếu chữ `Vụ`.
 - **Hạ Bì** (tên thật **Phật Tùng**, thủy giao Nguyên Anh ở Hoàng Hồ sơn / Lạc Phách sơn, xuất hiện sớm từ ch.776): `Hạ Sàm Sàm`, `Hạ Tầm`, `Đát Hạ` ở ch.798 là biến thể sai; ở ch.829 câu “mang Phái Tương, Phiếu Phiếu” cũng là nhầm sang `Hạ Bì` (không nhầm với kiếm tu `Phiếu Phiếu` ở Đảo Huyền sơn / Kiếm Khí Trường Thành trong ch.659, 882+). Còn `Hạ Kỳ`/`Bá Hạ` nếu gặp ở chương khác vẫn xét theo ngữ cảnh.
 
-Tư Đồ Long Tương có ở ch.686; tên Tư Đồ Long Diệp trong nguồn ch.826 chưa đủ căn cứ để gộp cùng người, giữ dấu nghi vấn để đối chiếu.
+*(Đã xác minh trong bản Trung ch.826: `Tư Đồ Long Diệp` là `司徒龙湫` = **Tư Đồ Long Tương**, cùng một người với ch.686.)*
 
 ### Bổ sung khi biên tập chương 831–835
 
 | Tên dùng thống nhất | Biến thể / tên gọi | Căn cứ / mức xác nhận |
 |---|---|---|
-| Viên Chân Trang | Viên Chân trang | Ch.831 giới thiệu trực tiếp tên thật của Bàn Sơn viên, hộ sơn cung phụng Chính Dương sơn; chưa đối chiếu chữ Hán |
+| Viên Chân Trang | Viên Chân trang | Ch.831 giới thiệu tên thật của Bàn Sơn viên, hộ sơn cung phụng Chính Dương sơn; chữ Hán `袁真页` (giữ nhất quán với ch.831–832, 836+) |
 | Trương Định | — | Ch.831 giới thiệu trạng nguyên; chưa đối chiếu chữ Hán |
 | Dương Sảng | — | Ch.831 giới thiệu thám hoa; chưa đối chiếu chữ Hán |
 | Vương Khâm Nhược | — | Ch.831 giới thiệu Mậu Lâm lang; chưa đối chiếu chữ Hán |
@@ -311,11 +311,31 @@ Tư Đồ Long Tương có ở ch.686; tên Tư Đồ Long Diệp trong nguồn 
 
 Giữ các giả danh **Tào Mạt, Trịnh Tiền, Chu Ách Ba** trong ch.833 theo ngữ cảnh; Chu Ách Ba là lời Chu Mễ Lạp tự xưng. Không thay tự động thành tên thật.
 
-Ch.835 nhắc **Phục Thắng** theo bản nguồn; danh xưng **Bôn Ông** còn cần đối chiếu, giữ dấu nghi vấn.
+Ch.835 nhắc **Phục Thắng** theo bản nguồn; **Bô Ông tiên sinh** (`逋翁`) thay cho biến thể sai `Bôn Ông`.
 
-Ch.832 còn cần đối chiếu **Yến Sờ**, **Nguyên Ương / Nguyên Tịnh**, **Vũ Dư / Trệ kiếm tiên**; giữ dấu nghi vấn. Chưa chốt tên kiếm **Giáp Ngọ Sinh / Thiên Chổi** và tên **Bạt Vân phong**.
+Ch.832 đã đối chiếu bản Trung: giữ **Yến Sờ** (`晏础`, nhất quán với ch.836–945), **Nguyên Bàng** (`元雱`, thay cho `Nguyên Ương`), **Ly kiếm tiên** (`郦剑仙`, thay cho `Vũ Dư / Trệ kiếm tiên`), kiếm **Giáp Ngọ Sinh** & **Thiên Trửu** (`天帚`, thay cho `Thiên Chổi`), và **Bạt Vân phong** (`拨云峰`, thay cho `Đỉnh Vân phong`).
 
-Ch.831 còn nghi tên **Triệu Tuân** trong chuyện khoa cử; chưa đủ căn cứ gộp với Triệu Dao. Địa danh **Điều Mục thành**: thống nhất trong ch.831,833–835 theo mạch ba người Trần Bình An, Bùi Tiền, Chu Mễ Lạp vào cùng một thành trên Dạ Hàng thuyền; nguồn có biến thể Phế Mục, Đoạn Mục, Hảm Mục. Chưa sửa hàng loạt ngoài phạm vi này.
+Ch.831: `Triệu Tuân` trong chuyện khoa cử đã xác minh chữ Hán là `赵繇` (**Triệu Dao**). Địa danh **Điều Mục thành**: thống nhất trong ch.831,833–835 theo mạch ba người Trần Bình An, Bùi Tiền, Chu Mễ Lạp vào cùng một thành trên Dạ Hàng thuyền; nguồn có biến thể Phế Mục, Đoạn Mục, Hảm Mục. Chưa sửa hàng loạt ngoài phạm vi này.
+
+### Bổ sung khi rà đối chiếu bản Trung ch.799–835 (giữ tên nhất quán với các chương trước)
+
+- **Nhân vật đã chuẩn hóa theo chương trước & bản Trung:**
+  - **Vương Phó Kỳ** (`王赴愬`, giữ theo ch.765, ch.848; sai: `Vương Phó Kỳ Ngọc`, `Vương Phó Bạt`, `Vương Nhật Khải`, `Vương Phó Tố`).
+  - **Ngô Cầu** (`吴殳`, giữ theo ch.696+; sai: `Ngô Thành`, `Ngô Sàm`, `Ngô Sán`).
+  - **Đới Hao** (`戴塬`, giữ theo ch.1–798; sai: `Đới Tỳ Hưu`, `Đới Tiển`, `Đới Thương`, `Đới Nguyên`).
+  - **Bái A Hương** (`沛阿香`, giữ theo ch.1–798; ch.817, 819 từng ghi `Phái A Hương`). *(Lưu ý: `Phái Tương` `沛湘` vẫn giữ theo lựa chọn trước).*
+  - **Bồ Nhương** (`蒲禳`, giữ theo ch.1–798; sai ở ch.799: `Bồ Phản`).
+  - **Quắc Trì** (`虢池`, giữ theo ch.1–798; sai ở ch.799: `Tự Trì`).
+  - **Úc Phán Thủy** (`郁泮水`, giữ theo ch.1–798; sai ở ch.818: `Úc Văn Thủy`).
+  - **Từ Sường** (`徐獬`, giữ theo ch.752, ch.836+; từng dùng giả danh `Từ Quân`).
+  - **Quách Bạch Lục** (`郭白箓`, sai: `Quách Bạch Chỉ`, `Quách Bạch Chỉ Nhu`, `Quách Bạch Chỉ Thang`).
+  - **Diệp Toàn Cơ** (`叶璇玑`, sai: `Diệp Dĩ Nguy`, `Chử Bằng`).
+  - **Thông Thiến** (`葱蒨`, sai: `Hành Thái` hoặc bị rơi tên ở ch.811–829).
+  - **Tiên Sà / Tinh Chu đạo nhân** (`仙槎`, sai: `Tiên Triện`) & **Tiểu Thủy Thùng** (`小水桶`, sai: `Tiểu Thủy Dũng`, ch.829).
+  - **Thu Thực** (tên giả **Thạch Ly** theo ch.748; sai: `Xuân Thủy`, `Thạch Liễn`), **Nghê Toản** (`倪瓒`, sai: `Nghê Tung`), **Nhan Phóng** (`颜放`, từng bị dịch nghĩa `khuôn mặt nở nang`), **Bạch Thủ** (`白首`, từng bị dịch `đầu bạc`), **Tại Khê tỷ tỷ** (`在溪姐姐`, biệt danh Úc Dận Phu ở ch.835, sai: `Úc tỷ tỷ`), **Tống Bàn Sài** (`宋搬柴`, sai: `Tống Chuyển Sài`), **Túc Than** (`㴫滩`, ch.808 bị cắt cụt thành `Than`), **Thái Oánh** (`采滢`, sai: `Thái Thúc`), **Trần Sồ** (`陈鶵`, ch.805 nhầm thành `Nguyễn Cung`), **Du Biện** (`俞辨`, sai: `Du Phần`), **Trịnh Hoãn** (`郑缓`, sai: `Trịnh Hòa`, `Trịnh Trì`), **Sơn Thượng Quân Ngu Trù / Ngu Sênh**, **Xuân Huy / Niên Xuân Điều**, **Vương Tễ** (`王霁`, sai: `Vương Ngao`), **Xán Nhiên** (`粲然`, sai: `Độc Nhiên`), **Trúc Khiếp** (`竹箧`, sai: `Trúc Tiêu`).
+- **Địa danh, thế lực & pháp bảo cố định theo chương trước / bản Trung (ch.799–835):**
+  - **Xuân Lộ phố** (`春露圃`, tên tông môn, giữ theo ch.563, không đảo thành `phố Xuân Lộ`; sai: `Xuân Đình phủ`), **Phù Kê tông** (`扶乩宗`, giữ theo ch.1–798), **Châu Sai đảo** (`珠钗`, sai: `Châu Lệ`), **Khánh Trúc hồ** (`罄竹湖`, sai: `Cổ Trúc hồ`, `Quang trúc hồ`), **sông Xung Đạm** (`冲澹江`, giữ theo ch.156+; sai: `Trùng Đạm`), **phủ Viên Nhu** (`猿蹂府`, giữ theo ch.327+; sai: `Viên Nhựu`), **Thư viện Ngư Phù** (`鱼凫书院`, sai: `Phù Du`, `Phù Kỳ Trì`), **Hài Cốt ghềnh / bãi Hài Cốt** & **Quỷ Vực cốc** (`bãi xương trắng`, `Quỷ Trát cốc`, `Quỷ Lâu Cốc`), **Tùng Lại quốc** (`松籁国`, sai: `Tùng Lai`), **Nghiên sơn** (`砚山`, sai: `Dĩ sơn`, `núi Ly`, `Mang Sơn`, `Nghiêu Sơn`), **Đại Nhương Thủy** (`大瀼水`, sai: `Đại Ly Thủy`, `Đại Minh Thủy`), **Tiểu Long Tưu / Đại Long Tưu** (`小龙湫/大龙湫`, sai: `Tiểu Long Diêu`, `Tiểu Long Hoàng`, `Tiểu Long Khâu`), **Lục Thủy Khanh** (`渌水坑`, sai: `Tứ Thủy Hố`, `Chuyên Thủy khanh`, `hố nước kia`, `thủy đàm Ly Thủy`), **Thiên Khuyết phong** (`Thiên Cơ`, `Thiên Cương`), **Tùng Ải phúc địa**, **Bạch Chỉ phúc địa**, **Liên Ngẫu phúc địa** (núi Lạc Phách), **Bồ Sơn Vân Thảo đường**, **phố Ngọc Hốt**, **cung Tuế Trừ**, **Khu Sơn Độ**, **Đàm Châu** & **Trừ Châu** (`Y Châu` ở ch.833 là sai), **Thang Sơn** (`Đường Sơn`, `Đãng Sơn`), **huyện Lễ / đường Lễ Dương**, **Hu Di**, **thành Thôi Xao**, **thành Bích Họa**, **Tẩu Long đạo**.
+  - **Pháp bảo / bùa chú giữ theo ch.1–798:** **Lung Trung Tước** (`Lồng Trung Tước`, `Tước Trong Lồng`), **Thiêu Đăng phù** (ch.606+), **Trụ Lương** (`濠梁`, ch.747+), **Hầu Tử giáp** (`giáp hạt`, `Tuyền Tử giáp`), **Bố Vũ bội** (`tấm vải`).
 
 ### Bổ sung khi rà tổng thể chặng ch.401–762
 
@@ -325,7 +345,7 @@ Ch.831 còn nghi tên **Triệu Tuân** trong chuyện khoa cử; chưa đủ c�
 
 ### Bổ sung khi rà tổng thể chặng ch.763–945
 
-- **Văn Miếu, Bạch Ngọc Kinh, Thanh Minh & Hạo Nhiên:** **Triệu Thiên Lại** (ch.791, Đại Thiên Sư Long Hổ sơn), **Triệu Diêu Quang** (ch.853), **Luyện Chân** (ch.791), **Tôn Hoài** (ch.787), **Giả Sinh** (ch.775), **Tào Dung** (ch.785), **Bạch Lạc** (ch.844), **Liễu Thất / Liễu Thất Lang** (ch.805), **Lưu Tụ Bảo** (ch.793), **Thuần Thanh** (ch.767), **Nam Quang Chiếu** (ch.857), **Phùng Tuyết Đào** (ch.862), **Kinh Kha** (ch.861), **Cần Tảo** (ch.846), **Hàn Tiếu Sắc / Hàn Tiếu** (ch.846) & **Liễu Đạo Thuần** (ch.859, tên thật Liễu Xích Thành), **Hàn Ngọc Thụ** & **Hàn Giáng Thụ** (ch.813), **Vi Miểu** (ch.846), **Cố Thanh Chỉ / Đào Đình** (ch.785, ch.838, tên giả của Long Sơn Công / Côn Bằng), **Quách Ngẫu Đinh** (ch.848), **Thanh Chung** (ch.793), **Lục Pháp Ngôn** (ch.797), **Liễu Tuế Dư** (ch.765), **Vương Phó Bạt** (ch.800), **Trương Điều Hà** (ch.846), **Hoài Ấm** (ch.832), **Văn Hải Chu** (ch.779), **Vân Diệp**, **Vu Tranh**, **Lý Thanh Trúc**, **Vân Đình** (ch.856), **Viên Trụ** (ch.861), **Thụy Phượng Nhi** (ch.848), **Bùi Oánh** (ch.837), **Cao Kiếm Phù** (ch.847), **Mã Trích Tiên** (ch.866), **Úc Thanh Khanh** (ch.793), **Chu Lễ** (ch.847), **Nạp Lan Tiên Tú** (ch.871), **Lô Ưng** (ch.817), **Diệp Vân Vân** (ch.816) & **Tiết Hoài** (ch.817), **Trịnh Tố** & **Liễu Ấu Dung** (ch.819), **Hứa Quân** (ch.787), **Hứa Bân Tiên** (ch.799), **Hứa Bạch** (ch.767), **Cù Phác** (ch.769), **Dương Phác** (ch.813), **Ngụy Tinh Túy**, **Dương Xác**, **Thôi Công Tráng** (ch.876), **Lý Nghiệp Hầu** (ch.847), **Tư Đồ Tích Ngọc** (ch.851), **Tư Đồ Văn Anh** (ch.884), **Nghê Nguyên Trâm** (ch.817), **Trịnh Hoãn** (ch.798), **Vương Nguyên Chương** (ch.845), **Từ Sường / Từ Quân** (ch.812), **Tưởng Long Dận / Tưởng Long Diệp** (ch.847), **Ngô Mạn Nghiên** & **Hạ Thu Thanh** (ch.862).
+- **Văn Miếu, Bạch Ngọc Kinh, Thanh Minh & Hạo Nhiên:** **Triệu Thiên Lại** (ch.791, Đại Thiên Sư Long Hổ sơn), **Triệu Diêu Quang** (ch.853), **Luyện Chân** (ch.791), **Tôn Hoài** (ch.787), **Giả Sinh** (ch.775), **Tào Dung** (ch.785), **Bạch Lạc** (ch.844), **Liễu Thất / Liễu Thất Lang** (ch.805), **Lưu Tụ Bảo** (ch.793), **Thuần Thanh** (ch.767), **Nam Quang Chiếu** (ch.857), **Phùng Tuyết Đào** (ch.862), **Kinh Kha** (ch.861), **Cần Tảo** (ch.846), **Hàn Tiếu Sắc / Hàn Tiếu** (ch.846) & **Liễu Đạo Thuần** (ch.859, tên thật Liễu Xích Thành), **Hàn Ngọc Thụ** & **Hàn Giáng Thụ** (ch.813), **Vi Miểu** (ch.846), **Cố Thanh Chỉ / Đào Đình** (ch.785, ch.838, tên giả của Long Sơn Công / Côn Bằng), **Quách Ngẫu Đinh** (ch.848), **Thanh Chung** (ch.793), **Lục Pháp Ngôn** (ch.797), **Liễu Tuế Dư** (ch.765), **Vương Phó Kỳ** (ch.765), **Trương Điều Hà** (ch.846), **Hoài Ấm** (ch.832), **Văn Hải Chu** (ch.779), **Vân Diệp**, **Vu Tranh**, **Lý Thanh Trúc**, **Vân Đình** (ch.856), **Viên Trụ** (ch.861), **Thụy Phượng Nhi** (ch.848), **Bùi Oánh** (ch.837), **Cao Kiếm Phù** (ch.847), **Mã Trích Tiên** (ch.866), **Úc Thanh Khanh** (ch.793), **Chu Lễ** (ch.847), **Nạp Lan Tiên Tú** (ch.871), **Lô Ưng** (ch.817), **Diệp Vân Vân** (ch.816) & **Tiết Hoài** (ch.817), **Trịnh Tố** & **Liễu Ấu Dung** (ch.819), **Hứa Quân** (ch.787), **Hứa Bân Tiên** (ch.799), **Hứa Bạch** (ch.767), **Cù Phác** (ch.769), **Dương Phác** (ch.813), **Ngụy Tinh Túy**, **Dương Xác**, **Thôi Công Tráng** (ch.876), **Lý Nghiệp Hầu** (ch.847), **Tư Đồ Tích Ngọc** (ch.851), **Tư Đồ Văn Anh** (ch.884), **Nghê Nguyên Trâm** (ch.817), **Trịnh Hoãn** (ch.798), **Vương Nguyên Chương** (ch.845), **Từ Sường / Từ Quân** (ch.812), **Tưởng Long Dận / Tưởng Long Diệp** (ch.847), **Ngô Mạn Nghiên** & **Hạ Thu Thanh** (ch.862).
 - **Chính Dương sơn & Đại Ly (ch.830–945):** **Điền Uyển** (ch.830), **Trúc Hoàng** (ch.832), **Ngô Đề Kinh** (ch.828), **Nguyên Bạch** & **Lưu Thải** (ch.767), **Liễu Ngọc** (ch.883), **Nghê Nguyệt Dung** (ch.882, sai: `Nghê Nguyệt Dong`, `Sứ Nguyệt Dong`), **Vi Nguyệt Sơn** (ch.882), **Khương Sanh** (ch.882), **Dư Huy** (ch.887), **Nam Trâm** (ch.899), **Lục Giáng** (ch.899), **Triệu Đoan Minh** (ch.893), **Tống Tục** (ch.894), **Dư Du** & **Dư Miễn** (ch.894), **Chu Hải Kính** (ch.893), **Ngư Hồng** (ch.897), **Cát Lĩnh** (ch.894), **Hàn Trú Cẩm** (ch.894), **Viên Hóa Cảnh / Dạ Lang** (ch.897), **Lưu Phất** (ch.894), **Lục Diễm** (ch.897), **Tuân Thú** (ch.905), **Hạ Thụ** (ch.909), **Viên Cương** (ch.894), **Viên Thiên Phong** (ch.918), **Cổ Huyền** & **Chúc Viện** (ch.909), **Từ Tuyển**, **Thích Cổ**, **Vương Nguyên Kỳ** (ch.923).
 - **Man Hoang, Tiên Trâm thành & Phi Thăng (ch.767–945):** **Viên Thủ** (ch.779), **Chu Yếm** (ch.850), **Ngưu Đao** (ch.786), **Đậu Khấu** (ch.767), **Nguyên Hung** (ch.925), **Huyền Phố** & **Ngân Lộc** (ch.921), **Thiết Thụ Sơn** (ch.849), **Diệp Bộc** (ch.920), **Nguyên Hương** & **Hỉ Chúc** (ch.939), **Lưu Thuế** (ch.846), **Hoàn Nhan Lão Cảnh** (ch.785).
 
@@ -360,7 +380,7 @@ Ch.831 còn nghi tên **Triệu Tuân** trong chuyện khoa cử; chưa đủ c�
 | Khâu Liễn | Khâu Quỳ | Ch.681 |
 | Điệp Chướng | Thiên Chướng | Ch.682:5 |
 | Ngô Sương Hàng | Ngô Sương (bị ngắt chữ "hàng") | Ch.742:5, ch.839:199 |
-| Cử Hình | Tội Gì (dịch nghĩa) | Ch.816 |
+| Hà Cô | Tội Gì (dịch nghĩa của `何辜`) | Ch.816 (`Cử Hình` là `举形` ở ch.828) |
 | Nghê Nguyệt Dung | Nghê Nguyệt Dong, Sứ Nguyệt Dong | Ch.882–934 |
 | Trần Thanh Đô | Trần Thanh | Ch.860–929 (phân biệt với Trình Thanh) |
 
@@ -378,7 +398,7 @@ Ch.831 còn nghi tên **Triệu Tuân** trong chuyện khoa cử; chưa đủ c�
 
 Các tên dưới đây cần người dùng chốt hoặc đối chiếu thêm với bản gốc/lần xuất hiện sớm trước khi sửa hàng loạt:
 
-- **Cặp biến thể mới phát hiện khi rà tổng thể:** `Mễ Hỗ` vs `Mễ Hỗn` (ch.670 vs ch.707, 747); `Lý Thoái Mật` vs `Lý Thối Mật` (ch.680, 688); `Lô Tuệ` vs `Lư Tuệ` (ch.602, 658); `Tào Sắc` / `Tào Tửu Quỷ` vs `Tào Tửu Tửu` (ch.893); `Tưởng Long Dận` / `Tưởng Long Diệp` / `Tương Long Khâu` / `Tương Long Nghiêu` (ch.847–870); `Lưu Tông Mỹ` vs `Lưu Khám Mỹ` (ch.884–885); `Lý Hoàn Dụng` vs `Lý Hoàn dùng` (ch.913, 932); `Yến Sờ` vs `Yến Sạn` / `Yến Sỡ` (ch.880, 883); địa danh `Thác Nguyệt sơn` vs `Tora Nguyệt` / `Mặt Trăng Sơn` (ch.850–937).
+- **Cặp biến thể mới phát hiện khi rà tổng thể:** `Mễ Hỗ` vs `Mễ Hỗn` (ch.670 vs ch.707, 747); `Lý Thoái Mật` vs `Lý Thối Mật` (ch.680, 688); `Lô Tuệ` vs `Lư Tuệ` (ch.602, 658); `Tào Sắc` / `Tào Tửu Quỷ` vs `Tào Tửu Tửu` (ch.893); `Tưởng Long Dận` / `Tưởng Long Diệp` / `Tương Long Khâu` / `Tương Long Nghiêu` (ch.847–870); `Lưu Tông Mỹ` vs `Lưu Khám Mỹ` (ch.884–885); `Lý Hoàn Dụng` vs `Lý Hoàn dùng` (ch.913, 932); `Yến Sờ` (`晏础`, biến thể sai `Yến Sạn` / `Yến Sỡ` ở ch.880, 883); địa danh `Thác Nguyệt sơn` vs `Tora Nguyệt` / `Mặt Trăng Sơn` (ch.850–937).
 - **Lưu ý không phải tên nhân vật (chỉ giữ để khỏi gộp nhầm):** `Kim Phi` (tên nước *Kim Phi quốc*, ch.579) và `Kim Lân` (tên tông môn *Kim Lân cung*, ch.579).
 
 Các tên dưới đây được kế thừa từ danh sách chương 578+ trong style guide, chưa có đủ căn cứ để coi là tên đã xác minh. Giữ cách viết hiện tại khi chưa có kết luận mới.
@@ -401,5 +421,3 @@ Các tên dưới đây được kế thừa từ danh sách chương 578+ trong
 | Tống Lan Tiều | Đối chiếu lần xuất hiện sớm / chữ Hán |
 
 Khi yêu cầu sửa, có thể ghi: “Đổi tên X thành Y trong chương A–B, trừ các trường hợp Z”. Sau khi xác nhận, cập nhật dòng tương ứng và chuyển tên đã chốt ra khỏi mục cần đối chiếu.
-
-Tên Tiên Triện/Tinh Chu đạo nhân trong ch.829 còn cần đối chiếu; giữ dấu nghi vấn, không tự gộp tên.

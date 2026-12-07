@@ -1,5 +1,7 @@
 # Chương 809: Muốn dời núi
 
+**Tóm tắt chương:** Trên đầu tường Kiếm Khí Trường Thành, Thôi Sàm nhắc ba đồng tiền kim tinh Trần Bình An giấu từ nhỏ, dùng bí mật ấy để chứng minh mình không phải cạm bẫy của Chu Mật. Hai người nói về cuốn *Sơn Thủy Du Ký* đã bôi xấu thanh danh Trần Bình An, về chuyện hộ đạo cho Lý Bảo Bình, Tào Tình Lãng và về những lời trong sách mà Trần Bình An chưa thật sự hiểu thấu. Thôi Sàm kể các biến cố lớn hắn bỏ lỡ khi một mình giữ đầu tường, từ Bạch Dã, Vương Chu tới trận chiến Bảo Bình châu, đồng thời nhắc sức một người có hạn. Ông giải thích vì sao phá bỏ trật tự chưa phải tự do thật sự và cảnh báo về những “người sứ” có thể trở thành mối họa cho nhân gian. Trần Bình An hỏi quê nhà đã giữ được chưa nhưng vẫn do dự chuyện trở về, còn Thôi Sàm bảo hắn đừng quên bao người vô danh cùng gánh lấy cuộc chiến. Cuối cùng Trần Bình An quyết định “dời núi”: xin làm người hầu kiếm hoặc vỏ kiếm để hỏi kiếm Thác Nguyệt sơn, mặc cảnh giới sau đó ra sao, và nhờ Thôi Sàm hộ đạo. Thôi Sàm nhận lời rồi lập tức đánh ngất hắn; trước một nữ tử cao lớn vừa xuất hiện, ông gọi đây là ván cờ vấn tâm cuối cùng để xem trò có hơn thầy hay không.
+
 Thôi Sàm chợt cười:
 
 - Ba đồng tiền kim tinh ngươi giấu trong mộ thần tiên, ta đã sớm thu giúp ngươi rồi.
@@ -18,7 +20,7 @@ Thật ra ông chủ hiệu sách biết chắc sách sẽ ế, tiền vốn kh�
 
 Đứa học trò nhỏ tuổi nhất trong trường tư lấy trà thay rượu, hết chén này đến chén khác mời A Lương. Nó bảo chờ lớn lên, dành dụm được một hai lá vàng hay vài nén bạc lớn, sẽ đi giang hồ tìm A Lương uống rượu. Uống trà thế này nhạt thếch, anh hùng hào kiệt trong truyện giang hồ đều uống rượu bằng bát lớn, chén nhỏ còn chẳng đủ.
 
-Đấy là những năm tháng túng quẫn nhất về tiền bạc của thầy trò Văn Thánh nhất mạch.
+Đấy là những năm tháng túng quẫn nhất về tiền bạc của thầy trò một mạch của Văn Thánh.
 
 Về sau, mấy sư huynh đệ cùng uống rượu với A Lương phóng khoáng, ấy là chuyện vui. Nhưng trước đó, Thôi Sàm từng một mình uống rượu với ông chủ hiệu sách béo tốt, mặt đỏ au. Hắn cảm thấy cả đời mình, nhất là trên bàn rượu, chưa bao giờ phải hạ mình đến thế.
 
@@ -70,13 +72,13 @@ Thôi Sàm quay đầu nhìn hắn, cười mà đáp một câu chẳng ăn nh�
 
 Trần Bình An vừa đem câu hỏi năm xưa Thôi Sàm tới núi Lạc Phách cố ý khoét sâu vết thương của mình trả lại. Thôi Sàm thì dùng chính lời cảm thán của vị quốc sư Đại Ly năm ấy để đáp.
 
-Trần Bình An hít sâu rồi đứng dậy. Đêm gió tuyết tối mịt mùng, Man Hoang thiên hạ rộng lớn như chỉ còn hai người họ.
+Trần Bình An hít sâu rồi đứng dậy. Đêm phong tuyết tối mịt mùng, Man Hoang thiên hạ rộng lớn như chỉ còn hai người họ.
 
-Cuối cùng hắn đã thoát cảnh bốn bề khốn đốn, thiên hạ đều là địch. Quốc sư Đại Ly bên cạnh từng bày ra ván cờ vấn tâm ở hồ Thư Giản, nhưng rốt cuộc ông cũng đến từ Hạo Nhiên thiên hạ, từ Văn Thánh nhất mạch, từ quê nhà. Gặp nhau nơi đất khách chẳng có giấy bút, đành nhờ người báo một tiếng bình an. Tiếc rằng Thôi Sàm dường như chẳng muốn kể nhiều về Hạo Nhiên thiên hạ. Trần Bình An biết ép hỏi cũng vô ích.
+Cuối cùng hắn đã thoát cảnh bốn bề khốn đốn, thiên hạ đều là địch. Quốc sư Đại Ly bên cạnh từng bày ra ván cờ vấn tâm ở hồ Thư Giản, nhưng rốt cuộc ông cũng đến từ Hạo Nhiên thiên hạ, từ một mạch Văn Thánh, từ quê nhà. Gặp nhau nơi đất khách chẳng có giấy bút, đành nhờ người báo một tiếng bình an. Tiếc rằng Thôi Sàm dường như chẳng muốn kể nhiều về Hạo Nhiên thiên hạ. Trần Bình An biết ép hỏi cũng vô ích.
 
 Thôi Sàm tùy ý nói:
 
-- Tâm trí vững như tượng Phật chưa chắc viết nổi lời của tiên nhân. Chuyện lập ngôn của Văn Thánh nhất mạch các ngươi, trông vào ngươi thì không được rồi.
+- Tâm trí vững như tượng Phật chưa chắc viết nổi lời của tiên nhân. Chuyện lập ngôn của một mạch Văn Thánh các ngươi, trông vào ngươi thì không được rồi.
 
 Trần Bình An khẽ đáp:
 
@@ -118,11 +120,11 @@ Trần Bình An dường như vỡ ra đôi chút, cũng chẳng chấp mấy l�
 
 Thôi Sàm thu lại ánh mắt, phất tay áo, cười nhạo:
 
-- “Quét sạch dấu vết, lập tức mát lành. Chân tính sâu trong như nước trong, thần trí vui vẻ, không vật gì ngăn ngại.” Chỉ cần từng thấy những lời ấy trong sách, dù chỉ hiểu được chút chân ý, tâm cảnh của ngươi đã không đến nỗi như đồ sứ bị đập vỡ lúc trước. Tiền nhân dùng lời trải đường, ngươi cứ bước theo. Đến bờ nước, cúi đầu thấy trăng vỡ rồi tròn trong nước, ngẩng đầu thấy vầng trăng thật, đạo lý càng sáng tỏ. Thế mà Ẩn Quan đại nhân cứ mơ mơ màng màng, đúng là dưới chân đèn thì tối. Nếu đã nghĩ tới điều này sớm hơn, hôm nay ngươi có lẽ đã vào Ngọc Phác cảnh. Tâm ma ư? Ngươi muốn gọi, chưa chắc nó chịu đến.
+- “Quét sạch dấu vết, lập tức mát lành. Chân tính sâu trong như nước trong, thần trí vui vẻ, không vật gì ngăn ngại.” Chỉ cần từng thấy những lời ấy trong sách, dù chỉ hiểu được chút chân ý, tâm cảnh của ngươi đã không đến nỗi như đồ sứ bị đập vỡ lúc trước. Tiền nhân dùng lời trải đường, ngươi cứ bước theo. Đến bờ nước, cúi đầu thấy trăng vỡ rồi tròn trong nước, ngẩng đầu thấy vầng trăng thật, đạo lý càng sáng tỏ. Thế mà Ẩn Quan đại nhân cứ mơ mơ màng màng, đúng là dưới chân đèn thì tối. Nếu đã nghĩ tới chuyện này sớm hơn, hôm nay ngươi có lẽ đã vào Ngọc Phác cảnh. Tâm ma ư? Ngươi muốn gọi, chưa chắc nó chịu đến.
 
 Trong bụng Trần Bình An lẩm bẩm: “Đầu óc ta có bệnh đâu mà sách nào cũng đọc, đọc rồi sách nào cũng nhớ, nhớ rồi còn phải hiểu chân ý. Nếu ông bằng tuổi ta, ai mắng ai chưa biết chừng...”
 
-Thôi Sàm liếc người mặc pháp bào đỏ tươi, tóc tai rối bời trước mắt, vẻ mặt đầy ý nhạo báng. Như thể ông đang hỏi: làm Ẩn Quan mấy năm, quen để hồn vía phiêu đãng trên đầu tường rồi sao?
+Thôi Sàm liếc người mặc pháp bào đỏ tươi, tóc tai rối bời trước mắt, vẻ mặt đầy ý nhạo báng. Tựa như ông đang hỏi: làm Ẩn Quan mấy năm, quen để hồn vía phiêu đãng trên đầu tường rồi sao?
 
 Trần Bình An lập tức sửa lời:
 
@@ -200,7 +202,7 @@ Thôi Sàm cười đầy thâm ý:
 
 Trần Bình An hiểu Thôi Sàm nói đến thứ gì: người sứ.
 
-Chúng biết làm thơ phú, biết chơi cờ, biết tu hành, còn tự nghiền ngẫm thất tình lục dục, tưởng mình có đủ vui buồn ly hợp. Chúng có thể tùy ý đổi tâm cảnh, cắt bỏ cảm xúc, nhìn chẳng khác con người. Song chúng không thật sự là người: sinh ra đã có đạo tâm, có thể gạt bỏ sinh tử. Thoạt trông chúng chỉ là rối giật dây, vận mệnh nằm trong tay kẻ khác, dễ bị đập tan. Nhưng năm xưa thần linh trên cao đã nhìn loài người dưới đất ra sao? Chỉ cần xảy ra một chuyện không ai lường trước, núi sông sẽ đổi màu. Chúng có thể trỗi dậy nhanh hơn loài người khi trước, và sự diệt vong của nhân tộc cũng sẽ đến nhanh hơn.
+Chúng biết làm thơ phú, biết chơi cờ, biết tu hành, còn tự nghiền ngẫm thất tình lục dục, tưởng mình có đủ vui buồn ly hợp. Chúng có thể tùy ý đổi tâm cảnh, cắt bỏ cảm xúc, nhìn chẳng khác con người. Song chúng không thật sự là người: sinh ra đã có đạo tâm, có thể gạt bỏ sinh tử. Thoạt trông chúng chỉ là rối giật dây, vận mệnh nằm trong tay kẻ khác, dễ bị đập tan. Nhưng năm xưa thần linh trên cao đã nhìn loài người dưới đất ra sao? Chỉ cần xảy ra một chuyện không ai lường trước, sơn hà sẽ đổi màu. Chúng có thể trỗi dậy nhanh hơn loài người khi trước, và sự diệt vong của nhân tộc cũng sẽ đến nhanh hơn.
 
 Trần Bình An thận trọng hỏi:
 
@@ -226,9 +228,9 @@ Thôi Sàm gật đầu, dường như khá vừa ý. Hiếm khi ông tán thàn
 
 - Khi nghĩ tới những công lao sẽ được ghi trong sử sách, cũng hãy nhớ tới những người sống rồi chết mà tên tuổi chẳng ai hay. Như Kiếm Khí Trường Thành sừng sững suốt vạn năm, không thể chỉ nhớ các kiếm tiên có sát lực kinh người.
 
-Thôi Sàm nhìn xa. Gió tuyết nhường đường trước mắt, ông dõi hết tầm nhìn về ngọn Thác Nguyệt Sơn.
+Thôi Sàm nhìn xa. Phong tuyết nhường đường trước mắt, ông dõi hết tầm nhìn về ngọn Thác Nguyệt Sơn.
 
-Tựa như ông thấy nhiều năm trước, một người đọc sách Hạo Nhiên lưu lạc đất khách đang trò chuyện cùng một ông lão áo xám. Ông lão mời người kia đi lên nơi cao nhất, nghiên cứu học vấn còn cao hơn cả tổ sư tam giáo, thay mình xem đại tự do thật sự là gì. Chu Mật chắp tay hành lễ, đáp bốn chữ: “Sao dám không theo.”
+Tựa như ông thấy nhiều năm trước, một người đọc sách Hạo Nhiên lưu lạc đất khách đang trò chuyện cùng một lão nhân áo xám. Lão nhân mời người kia đi lên nơi cao nhất, nghiên cứu học vấn còn cao hơn cả tổ sư tam giáo, thay mình xem đại tự do thật sự là gì. Chu Mật chắp tay hành lễ, đáp bốn chữ: “Sao dám không theo.”
 
 Thôi Sàm ngước nhìn trời. Thiên hạ đã thái bình chưa? Có lẽ rồi. Nhưng từ đây có thể yên lòng ngủ ngon sao? Ông thấy chưa chắc.
 
@@ -250,7 +252,7 @@ Thôi Sàm gật đầu:
 
 - Rất tốt.
 
-Ngay khoảnh khắc ấy, Trần Bình An như bị thuật định thân trói chặt. Hắn chẳng kịp chống trả, đã trúng một đạo pháp kỳ dị của Thôi Sàm rồi ngất đi. Thôi Sàm ngồi xuống bên cạnh. Một người phụ nữ cao lớn bỗng xuất hiện. Thấy Trần Bình An bình yên, nàng có vẻ kinh ngạc, ngồi xổm xuống, đưa tay vuốt ve mi tâm hắn rồi ngẩng lên hỏi Tú Hổ:
+Ngay khoảnh khắc ấy, Trần Bình An như bị thuật định thân trói chặt. Hắn chẳng kịp chống trả, đã trúng một đạo pháp kỳ dị của Thôi Sàm rồi ngất đi. Thôi Sàm ngồi xuống bên cạnh. Một nữ tử cao lớn bỗng xuất hiện. Thấy Trần Bình An bình yên, nàng có vẻ kinh ngạc, ngồi xổm xuống, đưa tay vuốt ve mi tâm hắn rồi ngẩng lên hỏi Tú Hổ:
 
 - Vì sao?
 

@@ -1,5 +1,7 @@
 # Chương 844: Có quy củ mới là quốc sĩ
 
+**Tóm tắt chương:** Sau trận đấu, Ngô Sương Hàng đề nghị Trần Bình An ra giá cho việc tiếp tục che chở Thiên Nhiên, nhưng hắn muốn nghe chuyện cũ trước khi quyết định. Ngô Sương Hàng thừa nhận đã dùng trận sinh tử để thử xem Trần Bình An và người núi Lạc Phách có thật sự giữ lời, dám giao phó tính mạng cho nhau hay không. Tại Quán Tước lâu, hắn kể về Tuế Trừ cung và cho biết chưởng quầy Tiểu Bạch ở Đảo Huyền sơn có tên Bạch Lạc, chính là Bạch Khởi; lời đề nghị năm xưa của người này có thể đã đẩy Phi Thăng thành vào một cuộc chiến lâu dài. Ngô Sương Hàng giao cho Trần Bình An một lá bùa Đạo Tổ chế để dùng cho Thiên Nhiên nếu sau này cả hai người đều không bảo vệ được nàng, rồi hứa giúp luyện lại kiếm Dạ Du và giải cấm chế cho nàng. Cuộc mua bán xong, Thôi Đông Sơn và Khương Thượng Chân nhận Tam Sơn phù để trở về Bảo Bình châu, tiếp tục theo dõi Điền Uyển ở Chính Dương sơn. Trần Bình An, Ninh Diêu, Bùi Tiền và Chu Mễ Lạp ở lại khách điếm, có một quãng nghỉ sau trận chiến. Ngô Sương Hàng dự đoán Trần Bình An sẽ tới Văn Miếu Trung Thổ dự cuộc nghị sự về cách xử trí Man Hoang thiên hạ, nơi hắn phải mang cả thân phận Ẩn Quan lẫn đệ tử mạch Văn Thánh. Cuối chương, hai người trò chuyện về quy củ và lòng thành giữa cảnh cả nhà ngồi ăn cá khô.
+
 Ngô Sương Hàng nâng chén trà cổ, nhấp một ngụm rồi nhìn Trần Bình An, mỉm cười:
 
 - Ẩn Quan đại nhân cứ ra giá. Cứ nói trước cho ta nghe, không cần sợ ta cho là sư tử ngoạm. Đây là hai mạng người, ta và đạo lữ của ta. Ra giá cao đến đâu cũng chẳng quá đáng.

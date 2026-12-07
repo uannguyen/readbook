@@ -168,7 +168,7 @@ Bên cạnh Quách Thuần Hi là nam tử anh tuấn có đôi mắt dài hẹp
 
 Còn có nam tử thanh sam nho nhã, nụ cười ôn hòa. Lúc Từ Viễn Hà ôm quyền, người ấy cũng ôm quyền theo, nhưng không lên tiếng.
 
-Cuối cùng là một đứa trẻ áo trắng, mắt chẳng phải mọc trên trán mà đã mọc tận trên trời. Nó chắp tay sau lưng, lúc Từ Viễn Hà ôm quyền thì chẳng động đậy. Tới khi nam tử thanh sam hành lễ, nó mới miễn cưỡng ôm quyền theo.
+Cuối cùng là một đứa trẻ bạch y, mắt chẳng phải mọc trên trán mà đã mọc tận trên trời. Nó chắp tay sau lưng, lúc Từ Viễn Hà ôm quyền thì chẳng động đậy. Tới khi nam tử thanh sam hành lễ, nó mới miễn cưỡng ôm quyền theo.
 
 Trên đỉnh núi là một vùng phủ đệ tiên gia được chọn phong thủy kỹ lưỡng, mây khói lượn lờ, tiên khí mờ mịt. Trần Bình An nhìn quanh, Khương Thượng Chân truyền tiếng lòng, cười hỏi:
 
@@ -266,7 +266,7 @@ Khương Thượng Chân cười. Thái Động Phủ này khá biết làm ngư
 
 Chẳng trách Quách Thuần Hi thua hắn, nguyên do không chỉ là sự cách biệt trên núi với dưới núi.
 
-Nữ tu Thanh Chi phái cũng có tu vi Động Phủ cảnh, đang đánh cờ liền liếc bên này, khách khí gật đầu chào Quách Thuần Hi, rồi lại cười với Thái Tiên, mắt sáng lên. Chưa phải một đôi đạo lữ thần tiên cùng ngự gió thì đâu có ánh mắt đưa tình như thế.
+Nữ tu Thanh Chi phái cũng có tu vi Động Phủ cảnh, đang đánh cờ liền liếc bên này, khách khí gật đầu chào Quách Thuần Hi, rồi lại cười với Thái Tiên, mắt sáng lên. Chưa phải một đôi đạo lữ thần tiên cùng ngự phong thì đâu có ánh mắt đưa tình như thế.
 
 Tiên gia nhỏ như Thanh Chi phái có hai Động Phủ cảnh trẻ tuổi, sau này ai làm chưởng môn cũng là của nhà mình. Chưởng môn đương nhiệm hẳn vui thấy chuyện thành. Nếu đổi thành hai đích truyền khác tranh giành, khó tránh tổn thương hòa khí, lỡ một người tức giận bỏ đi thì càng tổn thương nguyên khí.
 
@@ -476,7 +476,7 @@ Lão nhân tóc bạc đứng thẳng lưng, trịnh trọng ôm quyền:
 
 - Núi cao nước dài, thuận buồm xuôi gió.
 
-Đoàn người đi bộ rời huyện Tiên Du. Tới nơi sơn thủy vắng vẻ, Khương Thượng Chân giũ tay áo, trước thu hết đám trẻ vào tụ lý càn khôn, rồi cùng Trần Bình An, Bùi Tiền ngự gió tới chiếc vân thuyền.
+Đoàn người đi bộ rời huyện Tiên Du. Tới nơi sơn thủy vắng vẻ, Khương Thượng Chân giũ tay áo, trước thu hết đám trẻ vào tụ lý càn khôn, rồi cùng Trần Bình An, Bùi Tiền ngự phong tới chiếc vân thuyền.
 
 Thật ra độ thuyền chỉ cách đỉnh Thanh Chi phái ba trăm dặm. Nhưng có tiên nhân chướng nhãn pháp, lão thần tiên Quan Hải cảnh thích thanh tu ấy dù trợn mắt tìm mấy trăm năm, e cũng không thấy.
 
@@ -526,7 +526,7 @@ A Lương đánh cược giỏi nhất, gội đầu bằng nước bọt; lão 
 
 Tư Đồ Long Tương thề là thật; lão Cố Kiến Long nói một câu công đạo; Đổng Hắc Than tiêu tiền như nước; Vương Hãn Thủy trước khi đánh thì “ta được”, đánh xong lại “tính cho ta”.
 
-Trần Bình An cũng tựa người lên lan can, gió mát phả mặt.
+Trần Bình An cũng tựa người lên lan can, thanh phong phả mặt.
 
 Khương Thượng Chân chợt nói:
 
@@ -698,7 +698,7 @@ Phần nhiều là người quen.
 
 Tống Tập Tân, hàng xóm ngõ Nê Bình năm xưa, nay là phiên vương Đại Ly Tống Mục.
 
-Mã Khổ Huyền ngõ Hạnh Hoa.
+Ngõ Mã Khổ Huyền Hạnh Hoa.
 
 Còn một Địa tiên trẻ tuổi không quen, chắc chắn là kiếm tu, nhưng võ vận trên người hơi khác thường.
 
@@ -862,9 +862,9 @@ Về phần vào điện quỳ dập đầu lễ kính, bất kể xét thân ph
 
 Trần Bình An cầm hương tay phải. Châm xong, hắn lần lượt hướng về ba phương, mỗi phương vái ba lần. Hoàn toàn trái với Tống Tập Tân, hắn chỉ không hướng chủ điện tế bái tượng thần. Tay phải nhẹ nhàng cắm hương vào lư, hắn đi tới trước chủ điện, thanh sam, trâm ngọc trên đầu, chắp tay cúi mình, thật lâu chẳng đứng thẳng lại.
 
-Ngoài cửa miếu là con sông lớn. Nhân gian năm này qua năm khác, gió xuân hòa thuận, lại một mùa dương liễu lả lướt, cỏ mọc chim bay.
+Ngoài cửa miếu là con sông lớn. Nhân gian năm này qua năm khác, xuân phong hòa thuận, lại một mùa dương liễu lả lướt, cỏ mọc chim bay.
 
-Gió xuân năm này qua năm khác lại về. Thiếu niên giày rơm mười bốn tuổi lần đầu xa quê, tới chuyến đi xa nay trở lại, bất giác đã qua tuổi bốn mươi.
+Xuân phong năm này qua năm khác lại về. Thiếu niên giày rơm mười bốn tuổi lần đầu xa quê, tới chuyến đi xa nay trở lại, bất giác đã qua tuổi bốn mươi.
 
 Tiệm rèn bên sông Long Tu, hôm nay Lưu Tiện Dương vẫn phơi nắng.
 
@@ -986,4 +986,4 @@ Long Tuyền Kiếm tông, Thần Tú sơn. Trên vách khắc bốn chữ lớn
 
 Từ nhân gian ngẩng đầu nhìn lên, chính là Tú Thần khai thiên.
 
-Nữ tử áo xanh đã trở nên vô cùng xa lạ ấy, sau khi lên trời, vòng hai tay ra sau, chậm rãi tháo bím tóc đuôi ngựa, cuối cùng nhìn nhân gian một lần rồi cứ thế rời đi.
+Nữ tử thanh y đã trở nên vô cùng xa lạ ấy, sau khi lên trời, vòng hai tay ra sau, chậm rãi tháo bím tóc đuôi ngựa, cuối cùng nhìn nhân gian một lần rồi cứ thế rời đi.

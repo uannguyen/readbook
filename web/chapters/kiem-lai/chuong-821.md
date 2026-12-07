@@ -1,5 +1,7 @@
 # Chương 821: Bạn cũ ngồi đầy bàn
 
+**Tóm tắt chương:** Trần Bình An gặp lại Diêu Tiên Chi đã mất một tay, Diêu Lĩnh Chi và lão tướng quân Diêu Trấn đang nằm bệnh ở thành Thận Cảnh. Hắn dán phù để lão nhân đỡ mệt và trì hoãn quỷ sai, rồi nắm tay kể chuyện cũ; Diêu Trấn nhận ra ngay người bạn trẻ mà mình đã chờ nhiều năm. Lão không muốn nhờ thần vị để kéo dài tuổi thọ, bởi lựa chọn ấy sẽ liên quan đến việc Đại Tuyền giữ họ Lưu hay đổi sang họ Diêu dưới triều nữ đế Diêu Cận Chi. Hai người bàn chuyện sống chết, gánh nặng của Cận Chi và dự định lập hạ tông núi Lạc Phách tại Đồng Diệp Châu; lão chỉ mong Trần Bình An về sau đừng đi xa rồi bặt tin. Trần Bình An cũng gặp lại Diêu Tiên Chi, khuyên hắn hiểu nỗi khó của tỷ tỷ và nữ đế trước khi xin ra biên quan, rồi cùng hắn đùa về cánh tay mất trên chiến trường. Diêu Lĩnh Chi mời sư phụ mình là Ma Đao Nhân Lưu Tông tới ôn chuyện với khách cũ. Cuối chương, thủy thần Mai Hà chạy đến sau khi nghe tin Trần Bình An có mặt, nhưng hoảng hốt vì rượu Thủy Hoa và mì lươn để đãi hắn đều đã hết.
+
 Tuổi trẻ làm sao giữ mãi, thiếu niên nào có thể mãi là thiếu niên.
 
 Hán tử lôi thôi kia là Diêu Tiên Chi. Phụ nhân đeo đao là Diêu Lĩnh Chi.
@@ -104,7 +106,7 @@ Gia gia vẫn luôn cố gắng chống đỡ. Tuy không ai nghe chính miệng
 
 Gia gia hy vọng đời này có thể gặp lại vị thiếu niên ân công, người bạn vong niên kia. Ngoài chuyện đó, lão thật ra không còn điều gì không buông xuống được.
 
-Quốc tộ Đại Tuyền được bảo toàn, ngay cả thành Thận Cảnh cũng nguyên vẹn. Hằng năm vào mùa đông tuyết lớn, kinh thành vẫn đẹp như tiên cảnh lưu ly. Núi sông cả một Đồng Diệp Châu rộng lớn tan nát giữa mưa gió, mà có được may mắn ấy thì chỉ riêng Đại Tuyền.
+Quốc tộ Đại Tuyền được bảo toàn, ngay cả thành Thận Cảnh cũng nguyên vẹn. Hằng năm vào mùa đông tuyết lớn, kinh thành vẫn đẹp như tiên cảnh lưu ly. Sơn hà cả một Đồng Diệp Châu rộng lớn tan nát giữa mưa gió, mà có được may mắn ấy thì chỉ riêng Đại Tuyền.
 
 Trần Bình An ngồi xuống, nhẹ nhàng xoa hai lòng bàn tay, rồi mới đưa một tay cầm bàn tay khô gầy của lão nhân.
 
@@ -154,7 +156,7 @@ Chỉ là trong Hạo Nhiên Thiên Hạ, nữ tử xưng đế tuy không phả
 
 Trong loạn thế, ai ngồi long ỷ, mặc long bào là gánh vác trách nhiệm, ngồi vững được càng là bản lĩnh. Nhưng một khi thái bình thịnh thế đến, nữ tử đăng cơ xưng đế sao có thể thuận lợi?
 
-Hơn hai trăm năm lập quốc, ngoài vị hoàng đế tiền nhiệm mất lòng người, các đời hoàng đế Lưu thị đều xem như minh quân, hầu như không có hôn quân. Điều này có nghĩa là dù ở triều đình, trên núi, ngoài giang hồ hay trong dân gian, họ Lưu vẫn là quốc tính của Đại Tuyền.
+Hơn hai trăm năm lập quốc, ngoài vị hoàng đế tiền nhiệm mất lòng người, các đời hoàng đế Lưu thị đều xem như minh quân, hầu như không có hôn quân. Chuyện này có nghĩa là dù ở triều đình, trên núi, ngoài giang hồ hay trong dân gian, họ Lưu vẫn là quốc tính của Đại Tuyền.
 
 Bởi vậy, lão tướng quân có muốn trở thành thần linh sơn thủy trấn giữ một phương hay không, thật ra cũng là lựa chọn có muốn đổi quốc tính Đại Tuyền từ Lưu sang Diêu hay không; trong lòng lão có muốn trả Đại Tuyền lại cho Lưu thị hay không. Về chuyện này, rất có thể Diêu Trấn và cháu gái Diêu Cận Chi có suy nghĩ khác nhau, thậm chí ý lão đi ngược lại mong muốn của cả Diêu thị, nhất là thế hệ trẻ nhất.
 
@@ -188,7 +190,7 @@ Lão nhân cười:
 
 Diêu Tiên Chi lén nhếch miệng cười.
 
-Chuyện này nếu truyền ra ngoài, trên dưới triều dã e rằng sẽ hăng hái truy hỏi đến cùng. Đám sách tạp lục, diễm sử cung đình được dân gian khắc in không ngớt hẳn càng bán chạy. Những cuốn sách tổn hại đến căn bản triều đình và danh dự Diêu thị ấy còn được không ít người đọc sách ẩn cư giúp sức lưu truyền. Trước khi Diêu Cận Chi xưng đế, nội dung khó coi đã lan khắp triều dã. Sau khi nàng đăng cơ, chúng chỉ hơi thu liễm đôi chút, vẫn như cỏ dại gặp gió xuân, quan phủ nhổ một gốc lại mọc ra một gốc. Ngay cả không ít quan viên biên cương, địa phương cũng lén cất vài quyển.
+Chuyện này nếu truyền ra ngoài, trên dưới triều dã e rằng sẽ hăng hái truy hỏi đến cùng. Đám sách tạp lục, diễm sử cung đình được dân gian khắc in không ngớt hẳn càng bán chạy. Những cuốn sách tổn hại đến căn bản triều đình và danh dự Diêu thị ấy còn được không ít người đọc sách ẩn cư giúp sức lưu truyền. Trước khi Diêu Cận Chi xưng đế, nội dung khó coi đã lan khắp triều dã. Sau khi nàng đăng cơ, chúng chỉ hơi thu liễm đôi chút, vẫn như cỏ dại gặp xuân phong, quan phủ nhổ một gốc lại mọc ra một gốc. Ngay cả không ít quan viên biên cương, địa phương cũng lén cất vài quyển.
 
 Hoàng đế bệ hạ tạm thời không rảnh để ý chuyện ấy. Quân quốc đại sự ngàn đầu vạn mối đều phải chỉnh đốn. Chỉ riêng cải cách quân chế, đặt tổng cộng tám mươi sáu tướng ở các lộ trong nước, đã dấy lên phong ba và vô số lời chỉ trích.
 
@@ -252,7 +254,7 @@ Nghe nói phiên vương tóc tai rối bời bị giáp sĩ kéo ra khỏi đ�
 
 Trần Bình An luôn cẩn thận quan sát khí mạch lão tướng quân, thấy tình hình tốt hơn tưởng tượng. Trước đó tuy là hồi quang phản chiếu, nhưng trong sâu xa dường như quốc tộ Đại Tuyền đã có biến hóa vi diệu. Hắn đoán hoặc trong hoàng cung có ngọn đèn tương tự bản mạng đăng, hoặc Khâm Thiên Giám âm thầm dùng thủ đoạn vượt quá quy củ văn miếu, có người thêm dầu cho đèn. Thứ dầu ấy là quốc vận Đại Tuyền hư vô mờ mịt, bất cứ tiên sư hay thần linh sơn thủy nào cũng không cầu được.
 
-Chẳng lẽ Diêu Cận Chi đến đất cũ Diêu gia ở biên quan, lại làm chuyện gì đủ để kéo dài quốc tộ? Chẳng hạn mở rộng biên giới, đạt được thỏa thuận với Bắc Tấn, đưa cả hồ Tùng Châm vào núi sông Đại Tuyền.
+Chẳng lẽ Diêu Cận Chi đến đất cũ Diêu gia ở biên quan, lại làm chuyện gì đủ để kéo dài quốc tộ? Chẳng hạn mở rộng biên giới, đạt được thỏa thuận với Bắc Tấn, đưa cả hồ Tùng Châm vào sơn hà Đại Tuyền.
 
 Phụ nhân đeo đao nhẹ nhàng đẩy cửa vào.
 
@@ -390,7 +392,7 @@ Diêu Tiên Chi cười đáp:
 
 Diêu Tiên Chi vội nói thêm:
 
-- Những lời ca tụng Văn Thánh ấy không phải ta nói. Hôm ta uống rượu với nàng, thủy thần nương nương bẻ ngón tay, vừa nấc rượu vừa kể từng câu, vẻ mặt rất nghiêm túc. Chẳng qua ta không tin lắm, đoán rằng cả ba vị của Văn Thánh nhất mạch nàng đều chưa gặp, uống say rồi khoác lác với ta. Tuy Tả đại kiếm tiên quả thật từng ở Đồng Diệp Châu, nhưng sao lại chủ động đến Bích Du cung làm khách, gặp thủy thần nương nương của chúng ta? Không có đạo lý ấy.
+- Những lời ca tụng Văn Thánh ấy không phải ta nói. Hôm ta uống rượu với nàng, thủy thần nương nương bẻ ngón tay, vừa nấc rượu vừa kể từng câu, vẻ mặt rất nghiêm túc. Chẳng qua ta không tin lắm, đoán rằng cả ba vị của một mạch Văn Thánh nàng đều chưa gặp, uống say rồi khoác lác với ta. Tuy Tả đại kiếm tiên quả thật từng ở Đồng Diệp Châu, nhưng sao lại chủ động đến Bích Du cung làm khách, gặp thủy thần nương nương của chúng ta? Không có đạo lý ấy.
 
 Trần Bình An đứng dậy, nói với Diêu Lĩnh Chi còn chưa đi xa:
 
@@ -414,6 +416,6 @@ Ma Đao Nhân Lưu Tông gật đầu với hán tử lôi thôi, rồi xoa cằ
 
 Diêu Tiên Chi nghe mà không hiểu gì. Quan hệ giữa Trần tiên sinh và Lưu cung phụng tốt đến thế sao?
 
-Ba người ngồi xuống, chưa nói được mấy câu đã có một nữ tử vóc người thấp bé vội vàng ngự gió tới, đáp xuống sân. Nàng mở to mắt, xác nhận thân phận Trần Bình An rồi giậm chân:
+Ba người ngồi xuống, chưa nói được mấy câu đã có một nữ tử vóc người thấp bé vội vàng ngự phong tới, đáp xuống sân. Nàng mở to mắt, xác nhận thân phận Trần Bình An rồi giậm chân:
 
 - Rượu Thủy Hoa và mì lươn đều hết rồi, làm sao đây?!

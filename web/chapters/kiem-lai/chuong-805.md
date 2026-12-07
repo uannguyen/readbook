@@ -84,7 +84,7 @@ Du Chân Ý bỗng lướt khỏi sạn đạo. Trường kiếm tự bay ra kh�
 
 - Du Chân Ý đường đường như vậy mà không đánh đã chạy, truyền ra ai tin?
 
-Hắn lấy xấp Sơn Hà súc địa phù sư tôn tặng, đi ngược hướng Du Chân Ý để chặn đường. Hoàng Thượng tế ra một chiếc thuyền nhỏ bằng phù lục, Hoàn Ấm kết kiếm quyết, ngưng một thanh kiếm giữa sương núi rồi ngự kiếm đuổi theo. Ba người đã bàn sẵn. Trong mỗi lần giao chiến, ít nhất hai người hợp lực đánh Du Chân Ý, người còn lại đứng xa áp trận, không cho hắn cơ hội tiêu diệt từng kẻ.
+Hắn lấy xấp Sơn Hà súc địa phù sư tôn tặng, đi ngược hướng Du Chân Ý để chặn đường. Hoàng Thượng tế ra một chiếc tiểu thuyền bằng phù lục, Hoàn Ấm kết kiếm quyết, ngưng một thanh kiếm giữa sương núi rồi ngự kiếm đuổi theo. Ba người đã bàn sẵn. Trong mỗi lần giao chiến, ít nhất hai người hợp lực đánh Du Chân Ý, người còn lại đứng xa áp trận, không cho hắn cơ hội tiêu diệt từng kẻ.
 
 Những trận ác chiến nối nhau. Không còn tu vi Ngọc Phác, Du Chân Ý liên tục lâm hiểm cảnh, nhưng thuật pháp hắn vận dụng vẫn biến hóa không ngừng. Mỗi lần tưởng bị khóa chết, hắn lại phá cục giành một đường sống. Dựa vào thể phách Viễn Du, thanh kiếm và chiếc đạo quan, hắn thoát khỏi vòng vây hơn mười lần.
 
@@ -92,7 +92,7 @@ Du Chân Ý chạy xa, giấu khí cơ trong núi. Hoàn Ấm lần ra dấu v�
 
 Cứ thoát được một đoạn, Du Chân Ý lại phải tìm cách che giấu khí tức giữa núi rừng. Hoàn Ấm không chịu bỏ qua dấu vết nhỏ nào, Hoàng Thượng tiếp ứng bằng đạo pháp, còn Đào Tà Dương chờ ở chỗ hắn buộc phải đi qua. Không ai trong ba người muốn đánh một trận đơn độc. Họ hiểu nếu để Du Chân Ý có thời gian lấy lại sức và từng người bị tách ra, cục diện sẽ khác. Thế nên ba đệ tử luôn thay phiên truy đuổi và chặn đường, ép hắn phải tiêu hao liên tục cho tới khi đêm phủ xuống.
 
-Đêm xuống, gió tuyết trùm Phù Dung sơn. Du Chân Ý đã cạn linh khí, sức lực và tâm thần. Hắn buộc phải tung thủ đoạn cuối cùng, bất ngờ kéo ba người kia vào một tiểu thiên địa giữa hồ sen. Toàn thân đầy máu, hắn ngự kiếm chao đảo rồi ngã trên đỉnh núi, suýt ngất trong tuyết. Đạo quan nghiêng lệch, tiểu thiên địa không giữ nổi, tự mở cấm chế. Ba đệ tử Lục Đài đã đuổi tới, người dùng thân pháp võ phu, người ngự gió.
+Đêm xuống, phong tuyết trùm Phù Dung sơn. Du Chân Ý đã cạn linh khí, sức lực và tâm thần. Hắn buộc phải tung thủ đoạn cuối cùng, bất ngờ kéo ba người kia vào một tiểu thiên địa giữa hồ sen. Toàn thân đầy máu, hắn ngự kiếm chao đảo rồi ngã trên đỉnh núi, suýt ngất trong tuyết. Đạo quan nghiêng lệch, tiểu thiên địa không giữ nổi, tự mở cấm chế. Ba đệ tử Lục Đài đã đuổi tới, người dùng thân pháp võ phu, người ngự phong.
 
 Lục Đài nheo mắt hoa đào, phất nhẹ cây phất trần, ra hiệu cho ba người dừng tay. Hắn nhìn Du lão thần tiên chật vật như chó mất nhà rồi cười với đệ tử:
 
@@ -146,7 +146,7 @@ Lục Đài trầm giọng:
 
 Lục Trầm lắc đầu, thương hại nhìn hắn:
 
-- Đến điều này ngươi còn không hiểu thì bàn đạo gì với ta? Trời sinh đạo thai hiếm thấy, lại cứ ở trong vỏ ốc dựng đạo tràng, làm tiểu thần tiên, vậy thật là tiêu dao sao? Âm thần của ngươi, ta còn thấy thú vị hơn chân thân. Biết thế ta đã đi tìm hắn.
+- Đến chuyện này ngươi còn không hiểu thì bàn đạo gì với ta? Trời sinh đạo thai hiếm thấy, lại cứ ở trong vỏ ốc dựng đạo tràng, làm tiểu thần tiên, vậy thật là tiêu dao sao? Âm thần của ngươi, ta còn thấy thú vị hơn chân thân. Biết thế ta đã đi tìm hắn.
 
 Lục Đài sớm đã để âm thần xuất khiếu, lưu ở Thanh Minh thiên hạ. Hai phần thân tuy cách một tòa thiên hạ vẫn như ngó sen đứt mà tơ còn vương, giúp hắn cùng biết chuyện Ngẫu Hoa phúc địa và Thanh Minh thiên hạ. Với tu vi Nguyên Anh hiện tại, hắn làm được thế nhờ thể chất đạo thai âm dương ngư, gần với câu Đạo tổ nói, không ra khỏi cửa mà biết chuyện thiên hạ.
 
@@ -190,7 +190,7 @@ Lục Đài đến Từ Bài phúc địa còn vì một bí văn Hạo Nhiên. 
 
 Âm thần Lục Đài hiện cùng cô nương ấy mở tửu lâu trong thành quận ven sông ở Thanh Minh, cách chợ cá chừng hai dặm. Mỗi sáng hắn tự chọn cá tôm tươi, có lúc còn vào bếp. Nàng tu hành chẳng tốn sức, vui vẻ cùng hắn kiếm tiền. Chưa thành đạo lữ mà thân thiết hơn đạo lữ.
 
-Phong thổ Thanh Minh khác Hạo Nhiên. Đạo quan dưới núi nhiều vô kể, đạo sĩ làm việc ở triều đình, công môn, sống xen cùng dân thường. Tiên sư dễ gặp, còn món ngon núi sông bị triều đình phong cấm thì hiếm. Bến đò quận thành có bến đò tiên gia được vương triều thừa nhận. Phụ nữ ăn mặc rực rỡ đi qua có thể gặp mưa gió, cát đá làm phai mờ phấn son. Chính chuyện ấy khiến Lục Đài chọn nơi đây dừng chân. Hắn vốn không quá thích những nữ tử dung mạo quá bắt mắt.
+Phong thổ Thanh Minh khác Hạo Nhiên. Đạo quan dưới núi nhiều vô kể, đạo sĩ làm việc ở triều đình, công môn, sống xen cùng dân thường. Tiên sư dễ gặp, còn món ngon sơn hà bị triều đình phong cấm thì hiếm. Bến đò quận thành có bến đò tiên gia được vương triều thừa nhận. Phụ nữ ăn mặc rực rỡ đi qua có thể gặp mưa gió, cát đá làm phai mờ phấn son. Chính chuyện ấy khiến Lục Đài chọn nơi đây dừng chân. Hắn vốn không quá thích những nữ tử dung mạo quá bắt mắt.
 
 Lục Trầm ngồi xuống giường bạch ngọc. Lục Đài liền đứng dậy nhường chỗ. Lục Trầm tự lẩm bẩm: “Nam phương hữu sồ, Bắc Minh hữu ngư.” Rồi hắn nói:
 
@@ -268,7 +268,7 @@ Lão nhân đứng bên bậc thềm cười:
 
 Hai đứa trẻ bất đắc dĩ buông tay, lùi về cạnh tiên sinh. Tôn đạo trưởng cười ha hả cất lễ vật trong tay áo, khen Tô Tử quá khách khí, tới chơi còn đem quà. Hai đứa liếc nhau, lo tiên sinh thật sự bị lừa viết kín ba đao giấy Tuyên Thành. Dù sao giấy của Tiên Trượng sơn, nghiên từ Tuế Trừ cung, bút của Bách Hoa phúc địa và thỏi mực đã thất truyền ấy tụ đủ một chỗ cũng là chuyện hiếm.
 
-Xuân Huy vẫn không đoán được vị khách. Nàng nghĩ đến Liễu Thất, người từng mở ra lối tu hành một bước vượt cảnh, nhưng nghe nói Liễu Thất Lang trẻ đẹp phong lưu, chẳng thể là ông lão trước mắt. Hay đây là cao nhân lần theo tung tích đứa trẻ đội mũ đầu hổ? Mấy hôm nay đạo quan đã đánh hai trận quần chiến, một bên đơn độc đấu cả đám. Người trong quan đánh xong còn chẳng hiểu vì sao đánh, chỉ biết chưởng luật tổ sư hô một tiếng là ùa lên. Đạo đồng về sau hào hứng bàn quyền cước của trưởng bối, cả một kiếm của thái sư thúc tổ đâm vào mông đối thủ. Xuân Huy đã quen cảnh ấy. Năm xưa lúc còn trẻ, chính nàng cũng vô tình sáng ra một chiêu kiếm quái lạ trong mười tám chiêu của đạo quan.
+Xuân Huy vẫn không đoán được vị khách. Nàng nghĩ đến Liễu Thất, người từng mở ra lối tu hành một bước vượt cảnh, nhưng nghe nói Liễu Thất Lang trẻ đẹp phong lưu, chẳng thể là lão nhân trước mắt. Hay đây là cao nhân lần theo tung tích đứa trẻ đội mũ đầu hổ? Mấy hôm nay đạo quan đã đánh hai trận quần chiến, một bên đơn độc đấu cả đám. Người trong quan đánh xong còn chẳng hiểu vì sao đánh, chỉ biết chưởng luật tổ sư hô một tiếng là ùa lên. Đạo đồng về sau hào hứng bàn quyền cước của trưởng bối, cả một kiếm của thái sư thúc tổ đâm vào mông đối thủ. Xuân Huy đã quen cảnh ấy. Năm xưa lúc còn trẻ, chính nàng cũng vô tình sáng ra một chiêu kiếm quái lạ trong mười tám chiêu của đạo quan.
 
 Tôn đạo trưởng nhìn bái thiếp, cảm khái câu “tâm như gỗ tàn, thân như thuyền không buộc” thật tuyệt, chẳng trách văn chương Tô Tử độc bộ thiên hạ. Lão nói đạo sĩ nơi đây đến cả thanh từ, lục chương vốn là sở trường cũng viết không bằng người đọc sách Hạo Nhiên, trách Bạch Ngọc Kinh chẳng biết tranh khí.
 
@@ -276,7 +276,7 @@ Tô Tử chỉ cười, không đáp. Xuân Huy giật mình. Thì ra vị khác
 
 Thanh Minh độc tôn đạo pháp, ít người quen học vấn chư tử bách gia của Hạo Nhiên. Nàng chỉ biết Tô Tử là tông sư về từ, cùng Liễu Thất và Bạch Dã có phần tranh nhau trên đại đạo văn chương. Thơ Tô Tử ra sao, nàng chẳng rõ, cũng chưa từng muốn tìm hiểu.
 
-Sự xa lạ ấy không chỉ riêng nàng. Học vấn của Hạo Nhiên truyền tới Thanh Minh thường chỉ còn danh tiếng, những bài thơ, những câu từ hay các cuộc tranh luận ở quê cũ không phải ai cũng từng đọc. Bởi vậy, trước khi Tôn đạo trưởng bước ra, Xuân Huy nhìn tấm thiếp và bức tranh cũng chẳng thể gắn chúng với người đứng trước cửa. Nàng chỉ biết vị khách đã đi đường xa, trông như một ông lão tu hành bình thường, hoàn toàn không giống một nhân vật đủ khiến quan chủ mừng đến mất cả vẻ uy nghiêm.
+Sự xa lạ ấy không chỉ riêng nàng. Học vấn của Hạo Nhiên truyền tới Thanh Minh thường chỉ còn danh tiếng, những bài thơ, những câu từ hay các cuộc tranh luận ở quê cũ không phải ai cũng từng đọc. Bởi vậy, trước khi Tôn đạo trưởng bước ra, Xuân Huy nhìn tấm thiếp và bức tranh cũng chẳng thể gắn chúng với người đứng trước cửa. Nàng chỉ biết vị khách đã đi đường xa, trông như một lão nhân tu hành bình thường, hoàn toàn không giống một nhân vật đủ khiến quan chủ mừng đến mất cả vẻ uy nghiêm.
 
 Tôn đạo trưởng vỗ tay:
 
@@ -300,7 +300,7 @@ Xuân Huy chắp tay hành lễ với Tô Tử. Ông gần như bị Tôn đạo
 
 Vừa vào trong, Tôn đạo trưởng gọi Xuân Huy một tiếng rồi dùng thần thông súc địa sơn hà đưa mọi người tới cấm địa đạo quan. Nơi ấy có căn nhà tranh, bốn phía trồng đào, trước cửa là hồ nhỏ, lối đi lát gạch xanh. Lão cố ý ngăn cách thiên địa, đùa giỡn đứa trẻ đội mũ đầu hổ cùng hai kiếm tu cảnh giới chưa đủ. Qua trăm năm nữa, e lão không còn cơ hội ấy.
 
-Thư đồng đeo hòm và thị nữ mang túi đồ nhìn thấy đứa trẻ đội mũ hổ, một người trẻ mập mạp, một người da đen như than. Thiếu nữ thấy đứa nhỏ đáng yêu, thiếu niên lại chú ý hai người trẻ đeo kiếm. Họ đều do văn vận của Tô Tử hóa thành, vốn có thần thông Địa tiên, song Tô Tử che mắt người ngoài. Chủ tớ ba người cố ý áp cảnh giới, giả làm người thường đi bộ ngắm núi sông. Thật ra Điểm Tô là tu sĩ Tiểu thuyết gia Nguyên Anh, Trác Ngọc là kiếm tu Nguyên Anh. Nhờ thuật giữ nhan sắc, họ vẫn trẻ, tuổi thật đã không nhỏ. Tinh quái văn vận hiếm có, nhưng ít trải đời thì tâm trí vẫn non nớt.
+Thư đồng đeo hòm và thị nữ mang túi đồ nhìn thấy đứa trẻ đội mũ hổ, một người trẻ mập mạp, một người da đen như than. Thiếu nữ thấy đứa nhỏ đáng yêu, thiếu niên lại chú ý hai người trẻ đeo kiếm. Họ đều do văn vận của Tô Tử hóa thành, vốn có thần thông Địa tiên, song Tô Tử che mắt người ngoài. Chủ tớ ba người cố ý áp cảnh giới, giả làm người thường đi bộ ngắm sơn hà. Thật ra Điểm Tô là tu sĩ Tiểu thuyết gia Nguyên Anh, Trác Ngọc là kiếm tu Nguyên Anh. Nhờ thuật giữ nhan sắc, họ vẫn trẻ, tuổi thật đã không nhỏ. Tinh quái văn vận hiếm có, nhưng ít trải đời thì tâm trí vẫn non nớt.
 
 Trác Ngọc hỏi bằng giọng trẻ con:
 

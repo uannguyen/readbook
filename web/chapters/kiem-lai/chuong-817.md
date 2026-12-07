@@ -1,6 +1,6 @@
 # Chương 817: Khó nhất là hôm nay vô sự
 
-**Tóm tắt chương:** Trần Bình An đưa Bùi Tiền và Thôi Đông Sơn rời Hoàng Hạc Cơ, tránh một trận hỏi quyền với Diệp Vân Vân có thể phá hỏng thắng cảnh. Trên đường, hắn quyết định sau khi núi Lạc Phách lên tông môn sẽ đặt hạ tông ở Đồng Diệp Châu, rồi cùng học trò tính công đức, nhân sự và thời điểm công bố. Hắn biết Chính Dương sơn và thành Thanh Phong đều đã lập tông, nên dặn đường về quê tránh hai nơi ấy kẻo không kiềm được ý muốn đến tổ sư đường của họ. Bên bến sông, hắn an ủi Bùi Tiền đã trưởng thành và xin lỗi ông lão chèo đò vì lúc trước gây sóng; cuộc trò chuyện trên thuyền xoay quanh chữ “hôm nay vô sự”. Trong khi đó, Khương Thượng Chân cảnh báo Diệp Vân Vân rằng Kim Đỉnh quan đang âm thầm gom các núi miền bắc vào một đại trận Bắc Đẩu và bức họa tiên nhân diện bích nàng có thể có vấn đề. Thôi Đông Sơn đề xuất người dạy dỗ cho chín đứa trẻ kiếm tu, để chúng lớn lên trong gia phả núi Lạc Phách với bối phận phù hợp. Cuối đêm, Trần Bình An ngồi canh giữa Bùi Tiền và Thôi Đông Sơn đang ngủ, quý trọng phút bình yên hiếm hoi trước khi lại tiếp tục luyện kiếm, luyện quyền.
+**Tóm tắt chương:** Trần Bình An đưa Bùi Tiền và Thôi Đông Sơn rời Hoàng Hạc Cơ, tránh một trận hỏi quyền với Diệp Vân Vân có thể phá hỏng thắng cảnh. Trên đường, hắn quyết định sau khi núi Lạc Phách lên tông môn sẽ đặt hạ tông ở Đồng Diệp Châu, rồi cùng học trò tính công đức, nhân sự và thời điểm công bố. Hắn biết Chính Dương sơn và thành Thanh Phong đều đã lập tông, nên dặn đường về quê tránh hai nơi ấy kẻo không kiềm được ý muốn đến tổ sư đường của họ. Bên bến sông, hắn an ủi Bùi Tiền đã trưởng thành và xin lỗi lão nhân chèo đò vì lúc trước gây sóng; cuộc trò chuyện trên thuyền xoay quanh chữ “hôm nay vô sự”. Trong khi đó, Khương Thượng Chân cảnh báo Diệp Vân Vân rằng Kim Đỉnh quan đang âm thầm gom các núi miền bắc vào một đại trận Bắc Đẩu và bức họa tiên nhân diện bích nàng có thể có vấn đề. Thôi Đông Sơn đề xuất người dạy dỗ cho chín đứa trẻ kiếm tu, để chúng lớn lên trong gia phả núi Lạc Phách với bối phận phù hợp. Cuối đêm, Trần Bình An ngồi canh giữa Bùi Tiền và Thôi Đông Sơn đang ngủ, quý trọng phút bình yên hiếm hoi trước khi lại tiếp tục luyện kiếm, luyện quyền.
 
 Thôi Đông Sơn và Khương Thượng Chân liếc nhìn nhau. Người này bảo Khương đạo hữu là chủ nhà, nên đứng ra thu xếp. Người kia lại nói Thôi đạo hữu đừng bỏ gánh, trên Hoàng Hạc Ki còn chờ bài văn để đời của hắn.
 
@@ -32,7 +32,7 @@ Thôi Đông Sơn lập tức vung tay áo, hô lớn:
 
 - Tiên sinh anh minh, nhìn xa trông rộng, công ở thiên thu...
 
-Núi Lạc Phách còn chưa lên hàng tông môn, tiên sinh đã quyết lập cả hạ tông! Điều đó có nghĩa là khi trở về quê, hắn sẽ thôi giấu thực lực của núi, rồi nhân đà dựng thêm một hạ tông, khiến cả Bắc Câu Lô Châu, Bảo Bình Châu lẫn Đồng Diệp Châu đều kinh ngạc.
+Núi Lạc Phách còn chưa lên hàng tông môn, tiên sinh đã quyết lập cả hạ tông! Chuyện đó có nghĩa là khi trở về quê, hắn sẽ thôi giấu thực lực của núi, rồi nhân đà dựng thêm một hạ tông, khiến cả Bắc Câu Lô Châu, Bảo Bình Châu lẫn Đồng Diệp Châu đều kinh ngạc.
 
 Trần Bình An bất đắc dĩ:
 
@@ -62,7 +62,7 @@ Nếu không thể tự mình một kiếm mở trời, đi đến thiên hạ t
 
 Thôi Đông Sơn đáp:
 
-- Từ xưa, muốn lập tông môn phải có một tu sĩ Thượng ngũ cảnh thuộc dòng chính. Khách khanh hay cung phụng đều không tính. Đó gần như là thiết luật của Hạo Nhiên Thiên Hạ. Nhưng tình thế hôm nay đã khác. Bốn châu núi sông tan nát, Văn Miếu muốn mau chóng ổn định khí vận, nên việc đặc cách cho vài tiên phủ có tư cách dự khuyết vẫn có thể bàn. Chỉ là công đức núi Lạc Phách công khai tích được hơi thiếu, khó khiến mọi người tâm phục. Nếu tính cả phần ba bên đều biết mà chưa bày lên mặt bàn thì đủ, rất đủ.
+- Từ xưa, muốn lập tông môn phải có một tu sĩ Thượng ngũ cảnh thuộc dòng chính. Khách khanh hay cung phụng đều không tính. Đó gần như là thiết luật của Hạo Nhiên Thiên Hạ. Nhưng tình thế hôm nay đã khác. Bốn châu sơn hà tan nát, Văn Miếu muốn mau chóng ổn định khí vận, nên việc đặc cách cho vài tiên phủ có tư cách dự khuyết vẫn có thể bàn. Chỉ là công đức núi Lạc Phách công khai tích được hơi thiếu, khó khiến mọi người tâm phục. Nếu tính cả phần ba bên đều biết mà chưa bày lên mặt bàn thì đủ, rất đủ.
 
 Hắn gãi cằm, tiếp lời:
 
@@ -78,7 +78,7 @@ Thôi Đông Sơn đếm trên đầu ngón tay:
 
 Bùi Tiền khẽ ho một tiếng. Thôi Đông Sơn đổi lời ngay:
 
-- Còn có Trường Mệnh đạo hữu từ Kiếm Khí Trường Thành đến, trên người mang một phần công đức núi sông rất lớn. Tống thị Đại Ly biết rõ chuyện này.
+- Còn có Trường Mệnh đạo hữu từ Kiếm Khí Trường Thành đến, trên người mang một phần công đức sơn hà rất lớn. Tống thị Đại Ly biết rõ chuyện này.
 
 Trần Bình An sửa:
 
@@ -156,7 +156,7 @@ Thôi Đông Sơn bật dậy:
 
 Trên sông vẫn có chiếc thuyền con đưa khách. Nhờ Khương Thượng Chân vung tiền, nhiều du khách ở Vân Cấp phong và Lão Quân sơn còn bị chặn ngoài cửa, chưa được qua Hoàng Hạc Ki. Muốn tự vượt cấm chế như Bùi Tiền phải có bản lĩnh và gan dạ. Sông thật ra có một cây cầu mây, Trình Triêu Lộ từng qua đó, nhưng từ chỗ ngắm cảnh người ta khó nhìn thấy nó, để khỏi làm hỏng cảnh sắc.
 
-Trần Bình An dừng ở bến, chờ thuyền. Khi hắn và Bùi Tiền lần lượt vượt sông, sóng nổi dữ dội làm chiếc thuyền nhỏ chao đảo. Ông lão chèo thuyền khi ấy có lẽ đã mắng thầm. Hắn muốn chính miệng xin lỗi. Ông lão có phải cao nhân ẩn cư, cảnh giới cao thấp ra sao, đều chẳng liên quan đến lời xin lỗi ấy.
+Trần Bình An dừng ở bến, chờ thuyền. Khi hắn và Bùi Tiền lần lượt vượt sông, sóng nổi dữ dội làm chiếc tiểu thuyền chao đảo. Lão nhân chèo thuyền khi ấy có lẽ đã mắng thầm. Hắn muốn chính miệng xin lỗi. Lão nhân có phải cao nhân ẩn cư, cảnh giới cao thấp ra sao, đều chẳng liên quan đến lời xin lỗi ấy.
 
 Trong lúc chờ, hắn nói với Bùi Tiền:
 
@@ -186,7 +186,7 @@ Thôi Đông Sơn ở bên cạnh than:
 
 - Vâng.
 
-Thuyền còn chưa cập bến, ông lão chèo thuyền đã chống sào tre giữ thuyền cách bờ một đoạn, bực dọc hỏi:
+Thuyền còn chưa cập bến, lão nhân chèo thuyền đã chống sào tre giữ thuyền cách bờ một đoạn, bực dọc hỏi:
 
 - Đi thuyền qua sông, mỗi người một đồng tiền tuyết hoa. Các vị không nỡ bỏ khoản tiền oan này sao?
 
@@ -194,13 +194,13 @@ Trần Bình An ôm quyền:
 
 - Lúc trước chúng ta vô ý gây sóng, thất lễ với lão tiên sinh. Xin nhận lời tạ lỗi. Chỉ nói suông chưa đủ thành ý, nên lần này chúng ta trả tiền qua sông.
 
-Bùi Tiền cũng ôm quyền. Ông lão liền đổi sang tươi cười, đưa thuyền cập bờ. Ông than nhà Khương kiếm tiền thật đen. Có cầu mây mà còn bắt ông đưa đò thu phí. Nếu chẳng phải ăn nhờ ở đậu, phải theo quy củ, chuyến này ông chẳng thu tiền.
+Bùi Tiền cũng ôm quyền. Lão nhân liền đổi sang tươi cười, đưa thuyền cập bờ. Ông than nhà Khương kiếm tiền thật đen. Có cầu mây mà còn bắt ông đưa đò thu phí. Nếu chẳng phải ăn nhờ ở đậu, phải theo quy củ, chuyến này ông chẳng thu tiền.
 
-Trần Bình An trả ba đồng tiền tuyết hoa. Ông lão cất vào tay áo, xoay thuyền cho ba người lên. Trần Bình An ngồi đầu thuyền, Bùi Tiền ngồi cạnh sư phụ, hai tay đặt lên gối. Thôi Đông Sơn ngồi riêng giữa thuyền, thả một ống tay áo xuống nước như đang câu cá.
+Trần Bình An trả ba đồng tiền tuyết hoa. Lão nhân cất vào tay áo, xoay thuyền cho ba người lên. Trần Bình An ngồi đầu thuyền, Bùi Tiền ngồi cạnh sư phụ, hai tay đặt lên gối. Thôi Đông Sơn ngồi riêng giữa thuyền, thả một ống tay áo xuống nước như đang câu cá.
 
-Ông lão đứng ở đầu thuyền bên kia, tay cầm sào tre. Được tiền rồi, ông thong thả chống thuyền qua sông.
+Lão nhân đứng ở đầu thuyền bên kia, tay cầm sào tre. Được tiền rồi, ông thong thả chống thuyền qua sông.
 
-Đến giữa sông, ông lão bất chợt quay đầu:
+Đến giữa sông, lão nhân bất chợt quay đầu:
 
 - Khách quan trông như người đọc nhiều sách. Cho lão mạo muội hỏi, thế nào là tham thiền?
 
@@ -208,7 +208,7 @@ Trần Bình An cười:
 
 - Hỏi Phật tâm là gì. Biết mình chưa hiểu, ấy là tham thiền.
 
-Ông lão ngẫm một hồi, gật đầu khen câu ấy có chân ý. Ông chèo đò ở đây nhiều năm, cũng đã hỏi không ít người đọc sách, ít ai đáp vừa giản dị vừa sáng rõ như vậy. Có câu hỏi trong lòng là khởi niệm. Muốn tìm đáp án là bước vào tu hành. Tự biết mình chưa hiểu là định được tâm. Cứ thế hỏi lòng mình mãi, đường đến Linh Sơn không còn xa, cũng chẳng phải tìm bên ngoài.
+Lão nhân ngẫm một hồi, gật đầu khen câu ấy có chân ý. Ông chèo đò ở đây nhiều năm, cũng đã hỏi không ít người đọc sách, ít ai đáp vừa giản dị vừa sáng rõ như vậy. Có câu hỏi trong lòng là khởi niệm. Muốn tìm đáp án là bước vào tu hành. Tự biết mình chưa hiểu là định được tâm. Cứ thế hỏi lòng mình mãi, đường đến Linh Sơn không còn xa, cũng chẳng phải tìm bên ngoài.
 
 Trần Bình An nói thêm:
 
@@ -218,13 +218,13 @@ Thôi Đông Sơn ngẩng phắt đầu:
 
 - Không đúng, trong cổ thư không có câu ấy. Rõ ràng là điều tiên sinh tự nghĩ ra, cần gì khiêm nhường?
 
-Ông lão cũng tin câu trả lời đã có sẵn trong lòng Trần Bình An, chỉ chờ có người đặt câu hỏi. Trần Bình An giới thiệu mình tên Tào Mạt, bảo ông cứ gọi bằng tên. Ông lão lại lắc đầu:
+Lão nhân cũng tin câu trả lời đã có sẵn trong lòng Trần Bình An, chỉ chờ có người đặt câu hỏi. Trần Bình An giới thiệu mình tên Tào Mạt, bảo ông cứ gọi bằng tên. Lão nhân lại lắc đầu:
 
 - Học không kể già trẻ, người giỏi thì làm thầy. Phu tử khỏi khiêm nhường. Tên ngươi cũng hay. Tào Mạt xưa kia được xếp đầu hàng thích khách, đã thua vẫn giành lại được phần thắng. Người cùng tên họ với vị ấy hẳn sau này cũng chẳng kém.
 
 Trần Bình An vội xua tay, lén nhìn Thôi Đông Sơn. Học trò đưa mắt bảo hắn đừng nghĩ nhiều. Hắn mới nhẹ nhõm, vừa rồi còn sợ người chèo thuyền chính là Tào Mạt trong chuyện xưa, nếu thế thật quá xấu hổ.
 
-Ông lão ngâm rằng có người từ quan về quê, có người đêm xuống đi ứng thí, đời người cứ bận mãi làm gì. Rồi ông hỏi thêm trong mười sáu chuyện tâm đắc của Tô tiên, Trần Bình An thích chuyện nào. Hắn nhắc đêm trăng cùng bằng hữu chèo thuyền dưới vách đá, gió mát, sóng yên. Ông lão lại cho rằng cả mười sáu cảnh đẹp ấy cũng chẳng bằng bốn chữ "hôm nay vô sự".
+Lão nhân ngâm rằng có người từ quan về quê, có người đêm xuống đi ứng thí, đời người cứ bận mãi làm gì. Rồi ông hỏi thêm trong mười sáu chuyện tâm đắc của Tô tiên, Trần Bình An thích chuyện nào. Hắn nhắc đêm trăng cùng bằng hữu chèo thuyền dưới vách đá, thanh phong, sóng yên. Lão nhân lại cho rằng cả mười sáu cảnh đẹp ấy cũng chẳng bằng bốn chữ "hôm nay vô sự".
 
 Ông chống sào mạnh hơn, thuyền lao nhanh một đoạn. Những chuyện Tô tiên xem là cảnh đẹp trong đời, ông đều không sánh bằng một ngày "hôm nay vô sự".
 
@@ -232,29 +232,29 @@ Trần Bình An đáp:
 
 - Lão tiên sinh nói phải. Đạo ở ngay dưới mái ngói. Bận là tu hành, nghỉ là tu tâm, mỗi ngày tiến thêm một chút. Nếu đang bận mà lòng vẫn được như hôm nay vô sự, thì tu đạo và tu tâm cùng đi. Khi ấy ta cũng xem như một chân nhân giữa nhân gian.
 
-Ông lão nhẹ chống sào, thuyền dập dềnh giữa sóng nhỏ. Ông khen lời ấy đủ làm mát lòng khách Kim Đan lẫn thần tiên trên đất. Trần Bình An chắp tay, nói ông quá khen.
+Lão nhân nhẹ chống sào, thuyền dập dềnh giữa sóng nhỏ. Ông khen lời ấy đủ làm mát lòng khách Kim Đan lẫn thần tiên trên đất. Trần Bình An chắp tay, nói ông quá khen.
 
-Bùi Tiền im lặng ngồi cạnh sư phụ, để gió mát lướt qua mặt, nghe hắn trò chuyện với người ngoài dưới trăng. Nàng đã một mình đi qua núi sông sáu châu, từ Bảo Bình đến Bắc Câu Lô, Ngai Ngai, Trung Thổ, Kim Giáp rồi Đồng Diệp. Lúc này tâm nàng bỗng yên, quyền ý lặng lẽ hòa vào trời đất. Nàng khép mắt, tựa ngủ mà không ngủ, cuối cùng có thể an tâm nghỉ một lát.
+Bùi Tiền im lặng ngồi cạnh sư phụ, để thanh phong lướt qua mặt, nghe hắn trò chuyện với người ngoài dưới trăng. Nàng đã một mình đi qua sơn hà sáu châu, từ Bảo Bình đến Bắc Câu Lô, Ngai Ngai, Trung Thổ, Kim Giáp rồi Đồng Diệp. Lúc này tâm nàng bỗng yên, quyền ý lặng lẽ hòa vào trời đất. Nàng khép mắt, tựa ngủ mà không ngủ, cuối cùng có thể an tâm nghỉ một lát.
 
-Thuyền cập bờ. Trần Bình An cùng Bùi Tiền lên bến. Thôi Đông Sơn bảo hai người đợi mình, còn muốn đi thêm một chuyến khứ hồi. Ông lão vui vẻ nhận thêm hai đồng tiền tuyết hoa. Thôi Đông Sơn đứng ở đầu thuyền, cười nhắc:
+Thuyền cập bờ. Trần Bình An cùng Bùi Tiền lên bến. Thôi Đông Sơn bảo hai người đợi mình, còn muốn đi thêm một chuyến khứ hồi. Lão nhân vui vẻ nhận thêm hai đồng tiền tuyết hoa. Thôi Đông Sơn đứng ở đầu thuyền, cười nhắc:
 
 - Thường đi ven sông, coi chừng tiền cầm trong tay cũng nóng.
 
-Ông lão như chẳng nghe hiểu, chỉ cúi đầu chèo về Hoàng Hạc Ki. Thôi Đông Sơn nhảy lên lan can thuyền, vừa thong thả bước vừa ngâm mấy câu về sao Bắc Đẩu, biển chướng khí, thanh ngưu và hoàng hạc. Ông lão vẫn làm ngơ. Hắn lại cười ngâm: “Quen cưỡi ngựa gỗ giữa sao Bắc Đẩu, Đông Sơn nay lại lên sông chống thuyền sắt.” Ông lão bèn đáp: “Tinh quân rót rượu ngon, mời rồng mỗi người một chén.”
+Lão nhân như chẳng nghe hiểu, chỉ cúi đầu chèo về Hoàng Hạc Ki. Thôi Đông Sơn nhảy lên lan can thuyền, vừa thong thả bước vừa ngâm mấy câu về sao Bắc Đẩu, biển chướng khí, thanh ngưu và hoàng hạc. Lão nhân vẫn làm ngơ. Hắn lại cười ngâm: “Quen cưỡi ngựa gỗ giữa sao Bắc Đẩu, Đông Sơn nay lại lên sông chống thuyền sắt.” Lão nhân bèn đáp: “Tinh quân rót rượu ngon, mời rồng mỗi người một chén.”
 
-Hai người đã nói toạc chút gốc gác của nhau, nhưng vẫn chừa đường lui. Ông lão dùng tên giả Nghê Nguyên Trâm, có duyên sâu với Quan Đạo quán ở Đông Hải. Thân phận của ông liên quan đến tiên hạc từng đến sao Bắc Đẩu, rồi để lại một viên kim đan nơi nhân gian. Ông thì nhìn ra thân xác Thôi Đông Sơn mang lai lịch lão long nước Thục, từng được Bắc Đẩu tiên quân mời rượu. Cả hai chỉ đang nói về lớp thân xác cổ xưa, vậy mà nếu tính từ thượng cổ, có lẽ cũng xem như nửa bằng hữu cũ.
+Hai người đã nói toạc chút gốc gác của nhau, nhưng vẫn chừa đường lui. Lão nhân dùng tên giả Nghê Nguyên Trâm, có duyên sâu với Quan Đạo quán ở Đông Hải. Thân phận của ông liên quan đến tiên hạc từng đến sao Bắc Đẩu, rồi để lại một viên kim đan nơi nhân gian. Ông thì nhìn ra thân xác Thôi Đông Sơn mang lai lịch lão long nước Thục, từng được Bắc Đẩu tiên quân mời rượu. Cả hai chỉ đang nói về lớp thân xác cổ xưa, vậy mà nếu tính từ thượng cổ, có lẽ cũng xem như nửa bằng hữu cũ.
 
 Thôi Đông Sơn cười lạnh:
 
 - Ngươi có biết Liên Ngẫu phúc địa từng có một nữ tử tên Tùy Hữu Biên, cả đời muốn theo phu tử lên thiên đài, cùng tiên nhân quét hoa rơi không? Nếu nàng biết tiên sinh mình từng có kiếm thuật chỉ thiếu nửa bước là phi thăng khỏi phúc địa, giờ lại khoác áo hạc chèo đò kiếm vài đồng tiền, còn phải gọi khách là phu tử, nàng sẽ đau lòng đến mức nào? Nàng đã rời phúc địa, từng tu hành ở Thần Cáo phong Ngọc Khuê tông nhiều năm. Hai người vẫn chưa gặp nhau? Hay lão quan chủ bảo ngươi ở đây chờ nàng kết đan?
 
-Ông lão thở dài:
+Lão nhân thở dài:
 
 - Biết rồi thà chẳng biết.
 
-Ông từng để lại tích "Giang Hoài Trảm Văn". Con muỗi ấy thật ra là yêu vật Ngọc Phác cảnh, chuyên âm thầm ăn trộm linh khí trời đất, gần như không để lại dấu vết. Khương Thượng Chân khi ấy đã là Ngọc Phác mà phải mất bao công mới tìm thấy. Hai lần hắn đều không giết được nó, hệt như người đứng bờ muốn ném đá trúng con muỗi trong kẽ nước. Ông lão chưa hẳn có cảnh giới hay kiếm thuật cao hơn Khương Thượng Chân, nhưng thần thông riêng của ông khắc chế yêu vật ấy. Dẫu vậy, một kiếm chém muỗi trên sông vẫn là việc kiếm tiên Ngọc Phác bình thường khó làm.
+Ông từng để lại tích "Giang Hoài Trảm Văn". Con muỗi ấy thật ra là yêu vật Ngọc Phác cảnh, chuyên âm thầm ăn trộm linh khí trời đất, gần như không để lại dấu vết. Khương Thượng Chân khi ấy đã là Ngọc Phác mà phải mất bao công mới tìm thấy. Hai lần hắn đều không giết được nó, hệt như người đứng bờ muốn ném đá trúng con muỗi trong kẽ nước. Lão nhân chưa hẳn có cảnh giới hay kiếm thuật cao hơn Khương Thượng Chân, nhưng thần thông riêng của ông khắc chế yêu vật ấy. Dẫu vậy, một kiếm chém muỗi trên sông vẫn là việc kiếm tiên Ngọc Phác bình thường khó làm.
 
-Lúc ấy Khương Thượng Chân vừa lên Ngọc Phác, chưa có thanh danh "một lá liễu cũng có thể chém tiên nhân" về sau. Hắn đã dốc sức truy tìm loài thiên địa mâu tặc ấy mà hai lần không thành. Ông lão nắm một đạo thần thông vừa đúng khắc chế nó, nhưng tìm được cơ hội rồi ra nổi một kiếm giết nó vẫn là bản lĩnh thật sự. Bởi vậy, tích xưa không chỉ nhằm kể chuyện một kiếm tiên có vận may gặp đối thủ hợp tay.
+Lúc ấy Khương Thượng Chân vừa lên Ngọc Phác, chưa có thanh danh "một lá liễu cũng có thể chém tiên nhân" về sau. Hắn đã dốc sức truy tìm loài thiên địa mâu tặc ấy mà hai lần không thành. Lão nhân nắm một đạo thần thông vừa đúng khắc chế nó, nhưng tìm được cơ hội rồi ra nổi một kiếm giết nó vẫn là bản lĩnh thật sự. Bởi vậy, tích xưa không chỉ nhằm kể chuyện một kiếm tiên có vận may gặp đối thủ hợp tay.
 
 Nếu ông không phải người từ Quan Đạo quán trong Liên Ngẫu phúc địa, lại không phải vị tiên sinh mà Tùy Hữu Biên nhớ mãi, Thôi Đông Sơn cũng mặc ông giấu tên ở đây chèo đò thêm vạn năm. Nhưng ông vừa dùng lời thử Trần Bình An, hắn không thể bỏ qua. Chuyện từ quan về quê, chuyện thích khách Tào Mạt, nghe như nói chơi mà đều chứa mũi nhọn. Tiên sinh rộng lượng, gặp rồi tan là được. Hắn làm học trò lại chẳng muốn để một lão mưu sĩ thử tới thử lui.
 
@@ -262,7 +262,7 @@ Viên kim đan lão quan chủ để ông giữ cũng đâu phải vật tầm t
 
 - Sao Bắc Đẩu trên cao, tiên sinh ta đêm mang đao. Cẩn thận người chém ngươi gần chết.
 
-Ông lão chỉ cười:
+Lão nhân chỉ cười:
 
 - Không thù không oán. Vị phu tử ấy đâu phải ngươi, sẽ không vô cớ đả thương người.
 
@@ -272,9 +272,9 @@ Thôi Đông Sơn xòe bàn tay:
 
 - Lão quan chủ bảo ta chờ người hữu duyên. Tùy Hữu Biên gặp ta, ta sẽ thuận thế trao đan. Gần trong gang tấc mà vẫn không gặp thì chỉ có duyên, không có phận. Ngươi đừng ép ta. Đánh thắng thì sao? Ta không trao, ngươi thật sự lấy được à? Một vị Tiên Nhân cảnh đâu đã có thủ đoạn Phi Thăng cảnh. Giết ta thì được gì?
 
-Ông lão lại nói, cảnh giới cao và quyền cứng thường chỉ phá hỏng cảnh đẹp. Về chuyện ấy, Thôi Đông Sơn còn thua tiên sinh mình xa. Rồi ông nhẹ đưa sào qua nước, cất giọng ngâm: “Sắc núi như mày, sắc hoa như má. Núi vắng không người, nước chảy hoa nở. Mây trắng không ai giẫm, hoa rơi chẳng ai quét, như thế là tự nhiên nhất.”
+Lão nhân lại nói, cảnh giới cao và quyền cứng thường chỉ phá hỏng cảnh đẹp. Về chuyện ấy, Thôi Đông Sơn còn thua tiên sinh mình xa. Rồi ông nhẹ đưa sào qua nước, cất giọng ngâm: “Sắc núi như mày, sắc hoa như má. Núi vắng không người, nước chảy hoa nở. Mây trắng không ai giẫm, hoa rơi chẳng ai quét, như thế là tự nhiên nhất.”
 
-Từ bờ bên kia, Trần Bình An đáp lại bằng mấy câu: “Núi xuân hái thuốc về, đường đi lắm gian nan. Khi hoa sen chẳng rụng, hoa Bát-nhã tự nở.” Ông lão cười vang, ném chiếc sào trúc xanh do tinh túy thủy vận kết thành cho trôi theo sông. Lớp che mắt tan đi. Người giữa thuyền hiện nguyên hình là đạo nhân trung niên, ngoài mặc vũ y thêu hạc, trong khoác đạo bào vàng. Một tay ông vê viên bùn vàng, tay kia nâng bạch ngọc như ý, trên vai có con cóc vàng ba chân.
+Từ bờ bên kia, Trần Bình An đáp lại bằng mấy câu: “Núi xuân hái thuốc về, đường đi lắm gian nan. Khi hoa sen chẳng rụng, hoa Bát-nhã tự nở.” Lão nhân cười vang, ném chiếc sào trúc xanh do tinh túy thủy vận kết thành cho trôi theo sông. Lớp che mắt tan đi. Người giữa thuyền hiện nguyên hình là đạo nhân trung niên, ngoài mặc vũ y thêu hạc, trong khoác đạo bào vàng. Một tay ông vê viên bùn vàng, tay kia nâng bạch ngọc như ý, trên vai có con cóc vàng ba chân.
 
 Thôi Đông Sơn lặng lẽ thu chiếc sào vào tay áo. Nó được kết từ những viên thủy đan, đủ giúp Liên Ngẫu phúc địa xuất hiện thêm một vị thủy thần chính thần có kim thân ngưng tụ vững chắc.
 
@@ -398,7 +398,7 @@ Diệp Vân Vân lo Vân Thảo Đường liên hệ quá sâu với họ là sa
 
 Nàng đã ngồi chung bàn với Kim Đỉnh quan và Bạch Long động trong minh ước Đào Diệp. Đỗ Hàm Linh giỏi mượn thế nên tất sẽ đi lên, nhưng chuyện một thế lực đi lên có thật sự giúp sơn hà Đồng Diệp Châu lại là chuyện khác. Bạch Long động chỉ biết nhìn bên nào mạnh để nương theo. Vân Thảo Đường đã liên lụy vào minh ước, về sau muốn giữ khoảng cách cũng khó. Diệp Vân Vân phải hỏi vì nàng còn gánh cả mấy trăm môn nhân Bồ Sơn.
 
-Hắn chắp tay sau lưng, nhìn núi sông:
+Hắn chắp tay sau lưng, nhìn sơn hà:
 
 - Ngươi nghĩ xem vì sao ta đưa ngươi từ Lão Quân sơn đến Hoàng Hạc Ki?
 
@@ -470,6 +470,6 @@ Nàng khép mắt, chẳng bao lâu ngủ thật say. Thôi Đông Sơn cũng d�
 
 Đã lâu rồi hắn mới lại được gác đêm như thế.
 
-Ông lão chèo thuyền nói đúng. Giữa nhân gian, khó nhất chính là được một ngày hôm nay vô sự.
+Lão nhân chèo thuyền nói đúng. Giữa nhân gian, khó nhất chính là được một ngày hôm nay vô sự.
 
 Đã may mắn có được, vậy ngày mai cứ tiếp tục luyện kiếm, luyện quyền.

@@ -1,5 +1,7 @@
 # Chương 823: Đệ kiếm đón kiếm cùng hỏi kiếm
 
+**Tóm tắt chương:** Trần Bình An cùng Diêu Tiên Chi đến Hoàng Hoa quán gặp Lưu Mậu, dùng cuộc trò chuyện đầy ẩn ý để dò xét vị tam hoàng tử cũ đang ẩn mình dưới thân phận đạo nhân Long Châu. Nhận ra Lưu Mậu cố ý dừng ở cảnh giới Quan Hải để vẫn có thể trở lại ngôi vua, hắn đe dọa phế đường tu hành và lục soát phòng sách, cuối cùng buộc Lưu Mậu thừa nhận từng nhận sự sắp đặt của Phỉ Nhiên. Lưu Mậu kể kế hoạch dựng chứng cứ giả rằng Diêu gia, Lưu Tông, Cao Thích Chân và Trần Bình An đã cấu kết với Man Hoang, hy sinh quân Đại Tuyền để đưa Diêu Cận Chi lên ngôi; nếu bị tung ra, lời vu cáo ấy sẽ làm tổn hại thanh danh Trần Bình An cùng văn mạch của hắn dù chân tướng được làm rõ. Từ dấu ấn trong sách, Trần Bình An đọc được thư Phỉ Nhiên để lại, biết ngọc tỷ truyền quốc nằm trong thần hồn Lưu Tông và nhận ra món quà kia là ấn tàng thư của Văn Hải Chu Mật. Cùng lúc ở Thiên Cung tự, quản gia Bùi Văn Nguyệt tiết lộ mình từng âm thầm bảo vệ Diêu Cận Chi đăng cơ theo lời một người khác, đồng thời hứa với người mang tên Trần Ẩn sẽ xử lý những kẻ về sau tự gây họa cho nàng. Ông nói mình là kiếm khách, đã nhiều năm che chở Cao Thích Chân, rồi tiết lộ Diêu Cận Chi liên quan đến một chiếc đuôi của Cửu Vĩ Thiên Hồ Cửu Nương và bản thân đang chờ truyền kiếm cho một đệ tử không ký danh. Đúng lúc lời cảnh báo về phi kiếm trong thư Phỉ Nhiên hiện ra, Bùi Văn Nguyệt biến cán dù thành kiếm, từ xa đâm xuyên bụng Trần Bình An; Trần Bình An rút kiếm, lần theo kiếm khí lao đến Thiên Cung tự. Thôi Đông Sơn xuất hiện, gọi thẳng thân phận thật của lão là Bùi Sàm, một trong Tam Tuyệt Hạo Nhiên, còn Trần Bình An dùng kiếm Thái Bạch phá tiểu thiên địa của đối phương và trực tiếp hỏi kiếm.
+
 Tiểu đạo quán tên là Hoàng Hoa quán, nằm tận phía tây thành Thận Cảnh. Diêu Tiên Chi dẫn Trần Bình An đi vòng vèo một hồi, cuối cùng dựa vào ấn phù phủ doãn mới vào được. Đạo quán nhỏ này vốn được sửa lại từ một ngôi chùa.
 
 Từ thời khai quốc hoàng đế, các đời quân chủ Đại Tuyền Lưu thị đều hết sức tôn sùng Đạo giáo. Tuy không bài xích Phật giáo, nhưng đế vương tướng lĩnh và quan to hiển quý không mấy hứng thú với Phật pháp. Vì thế chùa miếu lớn nhỏ từ kinh thành đến địa phương, dù có được xây dựng, thường cũng chỉ may áo cưới cho Đạo môn.
@@ -26,11 +28,11 @@ Diêu Tiên Chi hỏi:
 
 Trần Bình An cười sửa lại cách nói của hắn, rồi hỏi:
 
-- Ngươi có từng nghe nói đến một tăng nhân tướng mạo trẻ tuổi, nhưng tuổi thật chắc chắn không nhỏ, từ phương bắc đi về phía nam, Phật pháp tinh diệu, có thể có quan hệ sâu xa với Ngưu Đầu nhất mạch? Không nhất định trụ tích ở Bắc Tấn, cũng có thể là Đại Tuyền hoặc Nam Tề.
+- Ngươi có từng nghe nói đến một tăng nhân tướng mạo trẻ tuổi, nhưng tuổi thật chắc chắn không nhỏ, từ phương bắc đi về phía nam, Phật pháp tinh diệu, có thể có quan hệ sâu xa với một mạch của Ngưu Đầu? Không nhất định trụ tích ở Bắc Tấn, cũng có thể là Đại Tuyền hoặc Nam Tề.
 
 Diêu Tiên Chi suy nghĩ rồi lắc đầu cười:
 
-- Ta chưa từng nghe nói. Các tăng nhân danh tiếng lớn ở Bắc Tấn, Nam Tề hiện giờ hình như đều đã lớn tuổi. Vẫn phải hỏi Lĩnh Chi và Lưu cung phụng. Ta chẳng hiểu gì về pháp thống Ngưu Đầu nhất mạch của Phật môn. Trần tiên sinh cũng hiểu chuyện này sao? Vừa khéo hoàng đế bệ hạ của chúng ta rất tinh thông Phật pháp, chắc chắn có chuyện để nói.
+- Ta chưa từng nghe nói. Các tăng nhân danh tiếng lớn ở Bắc Tấn, Nam Tề hiện giờ hình như đều đã lớn tuổi. Vẫn phải hỏi Lĩnh Chi và Lưu cung phụng. Ta chẳng hiểu gì về pháp thống một mạch của Ngưu Đầu của Phật môn. Trần tiên sinh cũng hiểu chuyện này sao? Vừa khéo hoàng đế bệ hạ của chúng ta rất tinh thông Phật pháp, chắc chắn có chuyện để nói.
 
 Trần Bình An gật đầu:
 
@@ -40,9 +42,9 @@ Lần đầu du lịch Đồng Diệp Châu, trước khi đi lạc vào Ngẫu 
 
 Sau đó, trên một ngọn núi hiểm trở, rừng sâu hoang vắng, cách xa bóng người, hắn thấy một tiểu yêu tinh phát điên, cứ lặp đi lặp lại một câu đau buồn.
 
-Khi ấy Trần Bình An không nghĩ nhiều. Về sau làm tiên sinh phòng thu chi ở Thư Giản hồ, trong một lần đi xa, hắn gặp một tăng nhân áo trắng ngồi ngay ngắn trong hang đá ở Mai Dứu quốc, lại nhìn thấy một con tâm viên trèo lên vách đá. Không ngờ con tinh quái nhỏ trong núi năm xưa lại liên quan đến một mối duyên pháp.
+Khi ấy Trần Bình An không nghĩ nhiều. Về sau làm tiên sinh phòng thu chi ở Thư Giản hồ, trong một lần đi xa, hắn gặp một tăng nhân bạch y ngồi ngay ngắn trong hang đá ở Mai Dứu quốc, lại nhìn thấy một con tâm viên trèo lên vách đá. Không ngờ con tinh quái nhỏ trong núi năm xưa lại liên quan đến một mối duyên pháp.
 
-Trần Bình An từng thỉnh giáo Phật pháp với vị tăng nhân ở Bảo Bình Châu. Ngoài chỉ điểm chỗ sai, tăng nhân còn nhắc đến “Đồng Diệp Châu biệt xuất Ngưu Đầu nhất mạch”. Sau đó Trần Bình An cố ý tìm hiểu Ngưu Đầu thiền, tuy kiến thức chỉ nửa vời, nhưng lời tăng nhân nói về văn tự chướng khiến hắn được lợi không ít.
+Trần Bình An từng thỉnh giáo Phật pháp với vị tăng nhân ở Bảo Bình Châu. Ngoài chỉ điểm chỗ sai, tăng nhân còn nhắc đến “Đồng Diệp Châu biệt xuất một mạch của Ngưu Đầu”. Sau đó Trần Bình An cố ý tìm hiểu Ngưu Đầu thiền, tuy kiến thức chỉ nửa vời, nhưng lời tăng nhân nói về văn tự chướng khiến hắn được lợi không ít.
 
 Một đạo nhân trẻ tuổi đi ra khỏi sương phòng tu hành thanh tịnh. Hắn đội viễn du quan, tay cầm phất trần, chân đi giày mây, chỉ liếc Diêu Tiên Chi một cái rồi nhìn thẳng nam tử mặc trường sam xanh. Một lát sau, dường như nhận ra thân phận đối phương, hắn thoải mái cười, hất phất trần, chắp tay:
 
@@ -170,7 +172,7 @@ Lưu Mậu đứng cạnh án thư, cuối cùng không nhịn được mỉm c�
 
 - Đại đạo của kiếm tiên hẳn cao xa, cần gì dây dưa với một con kiến chưa đến Kim Đan? Ân oán năm xưa khiến tiên sinh khó buông bỏ đến thế sao? Huống chi Đại Tuyền đã đổi chủ, Lưu Mậu ngay cả phiên vương cũng không còn là, triều đình, giang hồ hay trên núi đều chẳng còn gì. Chẳng lẽ kiếm tiên ngay cả một ngọn đèn xanh, mấy quyển đạo kinh và một tu sĩ Quan Hải cảnh cũng không dung được?
 
-Thấy người trẻ tuổi áo xanh giống văn sĩ chỉ cười không nói, Lưu Mậu hỏi:
+Thấy người trẻ tuổi thanh y giống văn sĩ chỉ cười không nói, Lưu Mậu hỏi:
 
 - Trần kiếm tiên hôm nay không phải khách quý của Thần Cáo phong, Kim Đỉnh quán hoặc Thanh Hổ cung sao? Cho dù đến thành Thận Cảnh, thế nào cũng không nên tới Hoàng Hoa quán. Giữa chúng ta không có gì để ôn chuyện. Chẳng lẽ đây là ý của hoàng đế bệ hạ?
 
@@ -240,9 +242,9 @@ Trần Bình An nhẹ nhàng đặt bút lên giá, cười:
 
 - Thế đạo này, người dọa quỷ còn nhiều hơn quỷ dọa người. Điện hạ thấy sao?
 
-Khương Thượng Chân không còn là lão tông chủ Ngọc Khuê tông còn phải nhắc hắn cẩn thận Hàn Giáng Thụ, huống chi một sơn chủ sắp trở thành đệ tử quan môn của Văn Thánh nhất mạch.
+Khương Thượng Chân không còn là lão tông chủ Ngọc Khuê tông còn phải nhắc hắn cẩn thận Hàn Giáng Thụ, huống chi một sơn chủ sắp trở thành đệ tử quan môn của một mạch Văn Thánh.
 
-Đời này Trần Bình An đi khắp núi sông, một trong những chỗ dựa vô hình lớn nhất là đã quen để hết nhóm đại địch sinh tử này đến nhóm khác, cảnh giới cao thấp khác nhau, xem nhẹ mình vài phần.
+Đời này Trần Bình An đi khắp sơn hà, một trong những chỗ dựa vô hình lớn nhất là đã quen để hết nhóm đại địch sinh tử này đến nhóm khác, cảnh giới cao thấp khác nhau, xem nhẹ mình vài phần.
 
 Cho dù hôm nay không giống ngày xưa, nhưng lúc nào nói lời ngông cuồng, lúc nào làm chuyện khiến người kinh hãi, với ai, ở đâu, khi nào, đều phải do Trần Bình An hắn quyết định.
 
@@ -382,7 +384,7 @@ Lưu Mậu cười:
 
 Trần Bình An búng tay, ngăn cách thiên địa, căn phòng trong nháy mắt biến thành một nơi không có pháp tắc.
 
-Lưu Mậu kinh ngạc, trong khoảnh khắc thất thần. Trong phòng xuất hiện từng vị kiếm khách áo xanh đeo kiếm, thần sắc khác nhau, đứng ở những nơi khác nhau, cùng nói một lúc bằng giọng nam tử khác:
+Lưu Mậu kinh ngạc, trong khoảnh khắc thất thần. Trong phòng xuất hiện từng vị kiếm khách thanh y đeo kiếm, thần sắc khác nhau, đứng ở những nơi khác nhau, cùng nói một lúc bằng giọng nam tử khác:
 
 - Lưu Mậu, ngươi đúng là phế vật không thể nâng đỡ. Biết thế khi ấy nên chọn Cao Thích Chân. Nếu ta là Trần Bình An, hoặc hắn không kiên nhẫn như vậy, tùy ý kiểm tra thần hồn ngươi như lật sách, lúc này ngươi đã chết rồi.
 
@@ -442,7 +444,7 @@ Không đợi đối phương trả lời, hắn nói tiếp:
 
 Lưu Mậu tiếp tục. Đại khái là hoàng hậu Đại Tuyền Diêu Cận Chi liên thủ phiên vương Lưu Tông, phái Thân quốc công Cao Thích Chân bí mật liên hệ yêu tộc kiếm tiên Chiếu Bình phong, Phỉ Nhiên của Quý Dậu trướng, rồi cấu kết Mậu Tý quân trướng đóng ở kinh thành Nam Tề, lập minh ước tại bến Đào Diệp.
 
-Hai tín vật khế ước, một là ngọc tỷ truyền quốc của Đại Tuyền Lưu thị, một là ấn tàng thư của Văn Hải Chu Mật. Người cầm ấn, kiếm khách áo xanh chèo thuyền một mình ở bến Đào Diệp, họ Trần tên Bình An. Từ hai mươi năm trước hắn đã bí mật lót đường cho mưu tính này.
+Hai tín vật khế ước, một là ngọc tỷ truyền quốc của Đại Tuyền Lưu thị, một là ấn tàng thư của Văn Hải Chu Mật. Người cầm ấn, kiếm khách thanh y chèo thuyền một mình ở bến Đào Diệp, họ Trần tên Bình An. Từ hai mươi năm trước hắn đã bí mật lót đường cho mưu tính này.
 
 Binh bộ thượng thư Diêu Trấn, gia chủ Diêu thị, không tiếc mười sáu vạn kỵ quân tinh nhuệ và ba mươi mốt vạn quân địa phương của Đại Tuyền Lưu thị chết trận, tạm lấy lòng quân dân cho gia tộc, trả giá cho Diêu Cận Chi xưng đế. Chuyện này trở thành bậc thang soán vị của Diêu thị.
 
@@ -452,15 +454,15 @@ Trần Bình An gật đầu tán thưởng:
 
 - Nếu ngươi thật sự làm được, lão tử sẽ dính đầy một đũng quần bùn đất mất. Hay cho Phỉ Nhiên huynh, uổng công năm đó ta khách khí với hắn như vậy. Hắn muốn gặp lại ta đến thế sao?
 
-Văn Miếu Trung Thổ sẽ vì một người trẻ tuổi xuất thân Văn Thánh nhất mạch mà chuyên môn chiêu cáo thiên hạ, giải thích làm sáng tỏ sao? Cứ giải thích đi.
+Văn Miếu Trung Thổ sẽ vì một người trẻ tuổi xuất thân một mạch của Văn Thánh mà chuyên môn chiêu cáo thiên hạ, giải thích làm sáng tỏ sao? Cứ giải thích đi.
 
-Văn Thánh nhất mạch từ tiên sinh đến đệ tử, chẳng phải đều từng một mình chống trời sập? Á Thánh nhất mạch trong chiến sự lấy thuần nho Trần Thuần An ở Nam Bà Sa Châu làm đầu, lại khen chê mỗi bên một nửa. Các thư viện, vương triều chẳng phải muốn khôi phục thần vị Văn Thánh ở Văn Miếu, địa vị còn cao hơn Á Thánh, muốn công lao và học vấn của họ truyền khắp thiên hạ sao?
+một mạch của Văn Thánh từ tiên sinh đến đệ tử, chẳng phải đều từng một mình chống trời sập? một mạch của Á Thánh trong chiến sự lấy thuần nho Trần Thuần An ở Nam Bà Sa Châu làm đầu, lại khen chê mỗi bên một nửa. Các thư viện, vương triều chẳng phải muốn khôi phục thần vị Văn Thánh ở Văn Miếu, địa vị còn cao hơn Á Thánh, muốn công lao và học vấn của họ truyền khắp thiên hạ sao?
 
 Dám sao? Người có tâm há lại không nghĩ thêm vài phần? Lui một vạn bước, giữa kiểm chứng chân tướng và ồn ào xem náo nhiệt, chuyện nào thoải mái hơn? Nhất là về sau mỗi động tĩnh của Trần Bình An đều sẽ được người chú ý, huống chi hắn còn muốn lập tông môn, chọn Đồng Diệp Châu làm nơi đặt hạ tông.
 
 Cho nên vụ mua bán này với Trần Bình An chỉ có thiệt ít hay thiệt nhiều.
 
-Chỗ lòng người quỷ vực đáng sợ nhất là dù tiên sinh, sư huynh và tam sư huynh Lưu Thập Lục không để tâm, Trần Bình An vẫn mong Văn Thánh nhất mạch khai chi tán diệp nhất. Một khi hắn để tâm, hoặc vì thế hành động, sẽ rút dây động rừng đến cả văn mạch, từ tiên sinh, sư huynh đến mọi người ở tổ sư đường Lạc Phách sơn, Tễ Sắc phong.
+Chỗ lòng người quỷ vực đáng sợ nhất là dù tiên sinh, sư huynh và tam sư huynh Lưu Thập Lục không để tâm, Trần Bình An vẫn mong một mạch của Văn Thánh khai chi tán diệp nhất. Một khi hắn để tâm, hoặc vì thế hành động, sẽ rút dây động rừng đến cả văn mạch, từ tiên sinh, sư huynh đến mọi người ở tổ sư đường Lạc Phách sơn, Tễ Sắc phong.
 
 Chuyện còn có thể liên lụy Hạo Nhiên thiên hạ và thành Phi Thăng ở thiên hạ thứ năm, kéo theo một cuộc Tam Tứ chi tranh ngầm cuộn sóng.
 
@@ -496,13 +498,13 @@ Nói chính xác hơn, giống như người đồng đạo Phỉ Nhiên trướ
 
 Hiển nhiên Phỉ Nhiên đặt cược rằng Trần Bình An về quê sẽ đến thẳng Lạc Phách sơn ở Bảo Bình Châu. Hắn cũng không tính đến Văn Miếu cấm sơn thủy đệ báo. Bằng không Lưu Mậu đã sớm phát tán tin tức trên núi, đặt mình vào thế bất bại, không những sống sót mà còn được thư viện Đại Phục che chở. Trước khi chân tướng rõ ràng, tính mạng hắn không lo, dù vươn cổ cho Diêu Cận Chi giết, nữ đế Đại Tuyền cũng không dám hạ đao.
 
-Chỉ là Lưu Mậu rốt cuộc xem nhẹ tính toán của Phỉ Nhiên, không rõ Trần Bình An là vị Ẩn Quan cuối cùng của Kiếm Khí Trường Thành, càng không rõ hắn là đệ tử quan môn của Văn Thánh nhất mạch.
+Chỉ là Lưu Mậu rốt cuộc xem nhẹ tính toán của Phỉ Nhiên, không rõ Trần Bình An là vị Ẩn Quan cuối cùng của Kiếm Khí Trường Thành, càng không rõ hắn là đệ tử quan môn của một mạch Văn Thánh.
 
 Phỉ Nhiên chưa chắc không muốn lấy mạng Trần Bình An, có thể rất muốn, đáng tiếc không làm được. Vì vậy hắn chỉ mượn lòng người cuộn trào trong thiên hạ, nhắm vào một chữ “danh” của Trần Bình An để giở trò.
 
-Từ các vương triều phục quốc ở Đồng Diệp Châu đỏ mắt với Đại Tuyền, những người đọc sách trong ngoài triều bất mãn với nữ đế Diêu thị, đến tu sĩ chín châu Hạo Nhiên xem náo nhiệt không ngại chuyện lớn, thậm chí đệ tử Nho gia Á Thánh nhất mạch, đều sẽ hữu ý vô ý góp sức.
+Từ các vương triều phục quốc ở Đồng Diệp Châu đỏ mắt với Đại Tuyền, những người đọc sách trong ngoài triều bất mãn với nữ đế Diêu thị, đến tu sĩ chín châu Hạo Nhiên xem náo nhiệt không ngại chuyện lớn, thậm chí đệ tử Nho gia một mạch của Á Thánh, đều sẽ hữu ý vô ý góp sức.
 
-Trần Bình An đặt hai ngón tay lên ấn văn, nhẹ nhàng lau dấu vết rồi chà ngón tay. Một làn gió nhẹ nổi lên, những mảnh vụn ấn nê hiện ra từng chữ. Mỗi chữ vừa xuất hiện đã biến mất. Dù hắn lập tức tế ra Chim Trong Lồng, vẫn không giữ lại được, hiển nhiên Phỉ Nhiên đã dùng bí thuật độc môn, còn chứa cả kiếm khí.
+Trần Bình An đặt hai ngón tay lên ấn văn, nhẹ nhàng lau dấu vết rồi chà ngón tay. Một làn vi phong nổi lên, những mảnh vụn ấn nê hiện ra từng chữ. Mỗi chữ vừa xuất hiện đã biến mất. Dù hắn lập tức tế ra Chim Trong Lồng, vẫn không giữ lại được, hiển nhiên Phỉ Nhiên đã dùng bí thuật độc môn, còn chứa cả kiếm khí.
 
 Hồn phách Lưu Mậu bị giam cầm nên không thấy chữ nào. Những chữ ấy gần như là một phong thư.
 
@@ -532,7 +534,7 @@ Cao Thích Chân cúi nhìn chữ “bệnh” lớn trên giấy, được qué
 
 Lão thở dài, nhẹ giọng:
 
-- Năm đó trên núi, ta kết thù với người trẻ tuổi kia, vì sao ngươi vẫn giấu mình không ra tay? Ngươi không nói thì thôi. Sau đó ở bến Đào Diệp, kiếm khách áo xanh đeo kiếm nhìn ngươi khác thường, hình như còn hơi kiêng kỵ. Chuyện ấy càng chứng thực suy nghĩ của ta, ngươi tuyệt đối không chỉ là võ phu Kim Thân cảnh. Vì vậy mấy năm nay thật ra ta luôn oán ngươi không ít.
+- Năm đó trên núi, ta kết thù với người trẻ tuổi kia, vì sao ngươi vẫn giấu mình không ra tay? Ngươi không nói thì thôi. Sau đó ở bến Đào Diệp, kiếm khách thanh y đeo kiếm nhìn ngươi khác thường, hình như còn hơi kiêng kỵ. Chuyện ấy càng chứng thực suy nghĩ của ta, ngươi tuyệt đối không chỉ là võ phu Kim Thân cảnh. Vì vậy mấy năm nay thật ra ta luôn oán ngươi không ít.
 
 Lão đưa tay xoa gò má gầy gò:
 
@@ -714,11 +716,11 @@ Trần Bình An không đổi sắc, rút thanh kiếm ra. Đó lại chỉ là 
 
 Thân hình hắn chợt lóe, lần theo dấu vết kiếm khí, súc địa sơn hà, nhanh như sấm đánh lao thẳng đến Thiên Cung tự ngoài kinh thành.
 
-Trước khi hắn tới chùa, một thiếu niên áo trắng đã phá màn mưa lướt đến, giận dữ nói:
+Trước khi hắn tới chùa, một thiếu niên bạch y đã phá màn mưa lướt đến, giận dữ nói:
 
 - Cuối cùng cũng tìm được ngươi rồi, Bùi Sàm! Tốt, tốt, tốt! Không hổ là một trong Tam Tuyệt Hạo Nhiên, sư phụ của nửa kiếm thuật Bạch Dã!
 
-Lão quản gia dùng tên giả Bùi Văn Nguyệt sớm đã bước ra khỏi phòng, ngăn cách thiên địa. Nhìn thiếu niên áo trắng, lão lắc đầu:
+Lão quản gia dùng tên giả Bùi Văn Nguyệt sớm đã bước ra khỏi phòng, ngăn cách thiên địa. Nhìn thiếu niên bạch y, lão lắc đầu:
 
 - Chỉ là nửa người thầy mà thôi, huống chi trò đã giỏi hơn thầy.
 

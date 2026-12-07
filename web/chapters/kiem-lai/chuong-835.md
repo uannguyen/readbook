@@ -1,5 +1,7 @@
 # Chương 835: Giang hồ sau khi từ biệt
 
+**Tóm tắt chương:** Sau khi kiếm Dạ Du biến mất, Trần Bình An được Tần Tử Đô của thành Điều Mục và thiếu niên Long Tân từ thành khác cùng tới mời, mỗi người muốn hắn giúp chủ thành mình làm một việc. Hắn không chịu viết thiên “Tính Ác” theo lệnh Lý Thập Lang, chỉ xin ba ngày dạo thành; phó thành chủ chấp thuận, còn hắn hẹn Long Tân bốn ngày sau gặp lại. Từ cuộc cãi vã giữa Tần Tử Đô và Long Tân, hắn nhận ra thiếu niên chính là tiểu đạo nhân cổ mặc từng nghe nhắc tới, đồng thời mượn được chút văn khí để tìm đường đi tiếp. Hắn ghé sạp Cầu Nhiêm Khách, nhắm cây cung nhỏ Vân Mộng và tìm các sách ghi điển cố mất cung để đổi, rồi tới tiệm binh khí xin Ngũ Tùng tiên sinh bức Thủy Ngưu đồ nhưng không đáp được câu hỏi về thơ của ông. Ở các hiệu sách, hắn phát hiện Thiệu Bảo Quyển đã mua sạch nguồn sách liên quan, song một chưởng quầy Danh gia chỉ cho hắn tìm cả bản Nho gia lẫn Đạo gia của 《Thủ Bạch Luận》. Trần Bình An chọn bản Đạo gia để đổi cung; Cầu Nhiêm Khách nói thêm mình dùng tên Kinh Sở, cảnh báo Không Động phu nhân ở thành Bản Mạt và cho biết Dạ Du thuyền có mười hai thành. Khi tâm nguyện của Cầu Nhiêm Khách hoàn thành, lao ngục giữ ông bị phá; ông giao thêm sách cùng các món còn lại trên sạp rồi ôm quyền từ biệt ba người.
+
 Thiếu nữ thấy vị khách thanh sam ngoại hương hình như đã có chút động lòng, muốn theo thiếu niên kia tới một thành khác, lập tức hờn giận nói với hắn:
 
 - Ngươi còn biết trước sau là gì không?

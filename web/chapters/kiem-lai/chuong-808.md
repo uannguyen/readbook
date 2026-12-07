@@ -4,17 +4,17 @@
 
 Một thư sinh từ phương xa tới, tên Trần Trọc Lưu, gửi thư truyền tin cho núi Lạc Phách tại Trường Xuân cung. Hắn ghé qua kinh thành Đại Ly rồi đi bộ xuôi nam, thong thả du ngoạn đến cửa hàng Áp Tuế ở ngõ Kỵ Long trong trấn nhỏ. Ở đó, hắn gặp chưởng quầy Thạch Nhu và tiểu nhị A Man. Đang cân nhắc túi tiền để chọn bánh ngọt, hắn thấy Giả Thịnh, chưởng quầy cửa hàng Thảo Đầu bên cạnh, đến gõ cửa. Đạo bào trên người vị “lão thần tiên” hôm nay mộc mạc hơn trước nhiều. Cảnh giới đã cao, pháp bào rốt cuộc cũng chỉ là vật ngoài thân, quá chú trọng vào nó lại thành thấp kém. Trần Trọc Lưu nhìn lão đạo sĩ, mỉm cười. Giả Thịnh bắt gặp ánh mắt ấy, vuốt râu gật đầu.
 
-Rời cửa hàng Áp Tuế, Trần Trọc Lưu đến cửa hàng Dương gia. Hắn không gặp được Dương lão nhân, có chút tiếc nuối. Biết thế, năm xưa hắn đã đến đây cùng ông lão hàn huyên chuyện cũ.
+Rời cửa hàng Áp Tuế, Trần Trọc Lưu đến cửa hàng Dương gia. Hắn không gặp được Dương lão nhân, có chút tiếc nuối. Biết thế, năm xưa hắn đã đến đây cùng lão nhân hàn huyên chuyện cũ.
 
-Trần Linh Quân hò hét, vội vàng ngự gió chạy tới. Trước đó, hắn nhận được mật thư phi kiếm của người huynh đệ tốt, nói hôm nay sẽ đúng giờ đến trấn nhỏ, hai người hẹn gặp ở cửa hàng trong ngõ Kỵ Long. Trần Linh Quân xuống núi trước cả một canh giờ. Bên hông hắn treo liền ba kiếm phù, trước khi xuống núi còn mượn của Tiểu Mễ Lạp và Noãn Thụ ngốc mỗi người một tấm để lát nữa tặng Trần Trọc Lưu. Đã là huynh đệ thì có gì phải tính chuyện mượn trả, tặng quà cũng chẳng cần keo kiệt.
+Trần Linh Quân hò hét, vội vàng ngự phong chạy tới. Trước đó, hắn nhận được mật thư phi kiếm của người huynh đệ tốt, nói hôm nay sẽ đúng giờ đến trấn nhỏ, hai người hẹn gặp ở cửa hàng trong ngõ Kỵ Long. Trần Linh Quân xuống núi trước cả một canh giờ. Bên hông hắn treo liền ba kiếm phù, trước khi xuống núi còn mượn của Tiểu Mễ Lạp và Noãn Thụ ngốc mỗi người một tấm để lát nữa tặng Trần Trọc Lưu. Đã là huynh đệ thì có gì phải tính chuyện mượn trả, tặng quà cũng chẳng cần keo kiệt.
 
-Đến cửa hàng Áp Tuế, hắn chờ gần một canh giờ. Cắn hạt dưa mãi cũng chán, tiểu đồng áo xanh bèn trêu A Man vốn ít nói. Hắn bảo học quyền, đứng tấn làm gì cho nhọc sức, chi bằng để hắn truyền cho một môn quyền pháp cao minh của bổn gia, vốn chẳng dễ truyền ra ngoài, gọi là “rết nhảy”. Ngõ Kỵ Long ngay ngoài cửa chính là chỗ tuyệt hảo để diễn luyện.
+Đến cửa hàng Áp Tuế, hắn chờ gần một canh giờ. Cắn hạt dưa mãi cũng chán, tiểu đồng thanh y bèn trêu A Man vốn ít nói. Hắn bảo học quyền, đứng tấn làm gì cho nhọc sức, chi bằng để hắn truyền cho một môn quyền pháp cao minh của bổn gia, vốn chẳng dễ truyền ra ngoài, gọi là “rết nhảy”. Ngõ Kỵ Long ngay ngoài cửa chính là chỗ tuyệt hảo để diễn luyện.
 
 Tiểu nhị chỉ đứng trên chiếc ghế sau quầy, lật sách xem, hoàn toàn không để ý đến hắn.
 
 Trần Linh Quân chắp tay sau lưng sang cửa hàng bên cạnh tìm bằng hữu cũ Giả Thịnh. Hắn vỗ ngực nói sẽ giới thiệu cho Giả lão ca một bằng hữu mới. Nhưng đến giờ hẹn rồi lại qua thêm một nén nhang, hắn vẫn ngồi xổm trước cửa hàng chờ mãi chẳng thấy Trần Trọc Lưu. Hắn chạy về cửa hàng Áp Tuế hỏi Thạch Nhu có người đọc sách đeo hòm sách nào ghé qua không. Thạch Nhu đáp có, người ấy mua bánh ngọt từ một canh giờ trước rồi đi mất.
 
-Trần Linh Quân giậm chân. Hắn dùng phép che mắt, ngự gió bay lên cao nhìn khắp trấn nhỏ mà vẫn không thấy bóng dáng người bằng hữu. Chẳng lẽ lúc nãy hắn chỉ chăm chăm bay xuống núi, không nhìn kỹ trong núi, vừa hay hai người lướt qua nhau, một người ra núi, một người vào núi? Hắn lại vội vã quay về núi Lạc Phách hỏi Tiểu Mễ Lạp, nhưng nàng cũng chưa thấy Trần Trọc Lưu. Trần Linh Quân ngồi bệt xuống đất, hai tay ôm đầu, thở dài thườn thượt. Rốt cuộc là chuyện gì vậy?
+Trần Linh Quân giậm chân. Hắn dùng phép che mắt, ngự phong bay lên cao nhìn khắp trấn nhỏ mà vẫn không thấy bóng dáng người bằng hữu. Chẳng lẽ lúc nãy hắn chỉ chăm chăm bay xuống núi, không nhìn kỹ trong núi, vừa hay hai người lướt qua nhau, một người ra núi, một người vào núi? Hắn lại vội vã quay về núi Lạc Phách hỏi Tiểu Mễ Lạp, nhưng nàng cũng chưa thấy Trần Trọc Lưu. Trần Linh Quân ngồi bệt xuống đất, hai tay ôm đầu, thở dài thườn thượt. Rốt cuộc là chuyện gì vậy?
 
 Thật ra Trần Trọc Lưu đang ngồi phơi nắng ngoài nhà tranh trên núi Hoàng Hồ.
 
@@ -28,11 +28,11 @@ Dương lão nhân đã không ở trấn nhỏ, bước ra khỏi chốn họa 
 
 Hắn chỉ hơi hiếu kỳ, con Tú Hổ kia liệu có biết hay không?
 
-Ở Man Hoang thiên hạ, ngoài căn nhà tranh trên đỉnh một ngọn núi thuộc Thập Vạn Đại Sơn, lão già mù lưng còng đứng nhìn vùng núi sông vạn dặm do một mình lão chiếm giữ.
+Ở Man Hoang thiên hạ, ngoài căn nhà tranh trên đỉnh một ngọn núi thuộc Thập Vạn Đại Sơn, lão già mù lưng còng đứng nhìn vùng sơn hà vạn dặm do một mình lão chiếm giữ.
 
 Năm xưa, chính tay lão khoét đi hai mắt, ném một con sang Hạo Nhiên thiên hạ, con còn lại sang Thanh Minh thiên hạ.
 
-Trước “mắt” lão, núi sông vạn dặm chẳng có lấy một bóng người. Sạch sẽ quá, sạch sẽ quá.
+Trước “mắt” lão, sơn hà vạn dặm chẳng có lấy một bóng người. Sạch sẽ quá, sạch sẽ quá.
 
 Một con chó già nằm ở cửa, khẽ ngẩng đầu nhìn lão già bên vách đá. Nó có chút thất vọng vì lão không trượt chân rơi xuống mà chết quách đi. Ngày nào nó cũng thất vọng một chút như vậy.
 
@@ -238,9 +238,9 @@ Nó hơi thẹn thùng, nhỏ giọng:
 
 - Như vậy không hay lắm đâu.
 
-Trần Bình An cầm lấy Trảm Khám. Thấy tình thế không ổn, nó lập tức ngự gió chạy xa. Sau khi vị “đại yêu” đầu óc không mấy sáng sủa ấy đi rồi, Trần Bình An ngẩng đầu. Chẳng biết từ lúc nào, tuyết lớn đã rơi xuống, không hề có dấu hiệu báo trước.
+Trần Bình An cầm lấy Trảm Khám. Thấy tình thế không ổn, nó lập tức ngự phong chạy xa. Sau khi vị “đại yêu” đầu óc không mấy sáng sủa ấy đi rồi, Trần Bình An ngẩng đầu. Chẳng biết từ lúc nào, tuyết lớn đã rơi xuống, không hề có dấu hiệu báo trước.
 
-Gió tuyết, mây trôi che mắt.
+Phong tuyết, mây trôi che mắt.
 
 Cho đến trước hôm nay, hắn vẫn còn nghi ngờ.
 
@@ -248,7 +248,7 @@ Không biết có dịp trở lại chốn cũ, ăn bát mì lươn năm đó ch
 
 Không biết có dịp về quê, lại ăn một bữa măng xào thịt trăm lần vẫn không chán hay không. Chiếc bát rượu trên bàn có khi nào đã đổi thành chén?
 
-Vào một ngày hè, liệu hắn còn bị ai kéo đi ăn lẩu? Còn có ông lão nào lừa hắn rằng rượu có thể giải cay, khiến hắn cay đến suýt chảy nước mắt?
+Vào một ngày hè, liệu hắn còn bị ai kéo đi ăn lẩu? Còn có lão nhân nào lừa hắn rằng rượu có thể giải cay, khiến hắn cay đến suýt chảy nước mắt?
 
 Từ khi lấy được cuốn *Sơn Thủy Du Ký*, hắn đã vất vả chờ đợi ngày này bao năm. Vậy mà hình như hắn cũng sợ nó đến.
 
@@ -270,6 +270,6 @@ Thôi Sàm gật đầu:
 
 - Việc lớn đã xong. Những chuyện ấy đều là việc nhỏ.
 
-Trần Bình An ngồi xuống đầu tường rồi ngả người nằm dài. Nói muốn ăn no uống đủ, hắn lại chẳng ăn cũng chẳng uống, chỉ mở to mắt ngắm màn đêm gió tuyết:
+Trần Bình An ngồi xuống đầu tường rồi ngả người nằm dài. Nói muốn ăn no uống đủ, hắn lại chẳng ăn cũng chẳng uống, chỉ mở to mắt ngắm màn đêm phong tuyết:
 
 - Bắt người ta chờ lâu quá. Suýt nữa ta đã không gắng nổi.

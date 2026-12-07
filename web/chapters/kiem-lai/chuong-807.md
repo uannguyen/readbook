@@ -86,7 +86,7 @@ Trương Sơn Phong cũng nằm bò trên bàn, mắt say lờ đờ:
 
 - Đừng để lần sau gặp, Trần Bình An đã cao hơn cả hai chúng ta.
 
-Hoa năm sau còn nở, con người chẳng thể trở lại tuổi thiếu niên. Chén rượu dưới gió xuân, giữa hoa đào hoa mận năm ấy, rốt cuộc uống bao nhiêu cũng không đủ.
+Hoa năm sau còn nở, con người chẳng thể trở lại tuổi thiếu niên. Chén rượu dưới xuân phong, giữa hoa đào hoa mận năm ấy, rốt cuộc uống bao nhiêu cũng không đủ.
 
 Một cô nương áo bông mặt tròn đi dọc sông Thiết Phù đến sông Long Tu, thấy nhiều chiếc lá trôi trong nước. Cuối cùng nàng trông thấy một người đang ngồi xổm bên bờ sông, thả lá thành thuyền. Nhìn qua hắn mới ngoài hai mươi, nhưng đã là tu sĩ, tuổi thật hẳn lớn hơn.
 
@@ -136,21 +136,21 @@ Xa Nguyệt lắc đầu. Hắn đành dừng bước. Nhưng nàng bỗng quay 
 
 Từ cửa hàng thợ rèn bên sông đến núi Lạc Phách của Trần Bình An, quả thực chẳng tính là gần. Xa Nguyệt thở phào. Nàng không để Lưu Tiện Dương đi cùng, định tự vào trấn. Trên người có cả tiền thần tiên lẫn vàng bạc, không nói được phương ngôn thì cứ trả dư tiền. Riêng cửa hàng Áp Tuế ở ngõ Kỵ Long, nàng tuyệt đối không ghé. Còn ngọn núi ánh trăng kia, nàng vẫn muốn đứng xa nhìn một lần.
 
-Lưu Tiện Dương không dây dưa, chỉ nhắc nàng ở Long Châu đừng tùy tiện ngự gió. Quy củ ấy do vị sư phụ thợ rèn tính tình bảo thủ của hắn đặt ra. Xa Nguyệt thật lòng cảm ơn. Nàng cũng chẳng dám manh động. Long Châu nhỏ mà linh khí quá dồi dào, lại tụ tập nhiều thần linh hương khói cường thịnh. Nếu ở Đồng Diệp châu, chỉ cần đôi bên không xâm phạm, nàng chẳng sợ ai, trừ hạng đầu óc khác thường như Khương Thượng Chân. Nhưng ở Bảo Bình châu, nơi nào cũng có điều cổ quái. Nếu không mang huyết thống yêu tộc thuần túy, nàng thà đứng im chỗ bị ném xuống, không đi đâu nữa.
+Lưu Tiện Dương không dây dưa, chỉ nhắc nàng ở Long Châu đừng tùy tiện ngự phong. Quy củ ấy do vị sư phụ thợ rèn tính tình bảo thủ của hắn đặt ra. Xa Nguyệt thật lòng cảm ơn. Nàng cũng chẳng dám manh động. Long Châu nhỏ mà linh khí quá dồi dào, lại tụ tập nhiều thần linh hương khói cường thịnh. Nếu ở Đồng Diệp châu, chỉ cần đôi bên không xâm phạm, nàng chẳng sợ ai, trừ hạng đầu óc khác thường như Khương Thượng Chân. Nhưng ở Bảo Bình châu, nơi nào cũng có điều cổ quái. Nếu không mang huyết thống yêu tộc thuần túy, nàng thà đứng im chỗ bị ném xuống, không đi đâu nữa.
 
 Lưu Tiện Dương trở về cửa hàng, ngả mình trên ghế trúc dưới mái hiên, tiếp tục mơ màng thần du vạn dặm.
 
-Xa Nguyệt dạo qua huyện thành, rồi đi về ngọn núi tràn ánh trăng. Ngay trước sơn môn, nàng gặp một tiểu thủy quái khiến mình vừa nhìn đã thích. Tiểu cô nương áo đen ngồi trên ghế trúc nhỏ dưới cổng, cạnh đó dựng đòn gánh vàng và gậy trúc xanh. Cả người lẫn đồ đạc tựa như cùng làm môn thần.
+Xa Nguyệt dạo qua huyện thành, rồi đi về ngọn núi tràn ánh trăng. Ngay trước sơn môn, nàng gặp một tiểu thủy quái khiến mình vừa nhìn đã thích. Tiểu cô nương hắc y ngồi trên ghế trúc nhỏ dưới cổng, cạnh đó dựng đòn gánh vàng và gậy trúc xanh. Cả người lẫn đồ đạc tựa như cùng làm môn thần.
 
 Tiểu cô nương ấy là Chu Mễ Lạp, thường được gọi là Hạt Gạo Nhỏ. Mỗi sáng chiều nàng đều tự đi tuần núi hai vòng, còn tranh thủ ra sơn môn canh cửa. Dư Mễ đã đi Bắc Câu Lô châu, Bùi Tiền về rồi lại xuống núi. Hạt Gạo Nhỏ dường như chẳng còn ai để làm môn thần cùng. Nàng nhờ Cảnh Thanh đến các ngọn núi phụ thuộc Hôi Mông, Hoàng Hồ, chọn mỗi nơi một cây hoa cỏ đem về trồng trên núi Lạc Phách.
 
-Nàng thường nghĩ, tại sao mây trắng không tu hành vẫn bay được? Nước suối chạy mãi có mệt không? Gió thổi qua ngọn cây, lá có thức giấc không? Cá ăn hoa sen, núi sông bình yên, thế đạo thuận hòa, quốc thái dân an.
+Nàng thường nghĩ, tại sao mây trắng không tu hành vẫn bay được? Nước suối chạy mãi có mệt không? Gió thổi qua ngọn cây, lá có thức giấc không? Cá ăn hoa sen, sơn hà bình yên, thế đạo thuận hòa, quốc thái dân an.
 
 Nhưng dạo này nàng có một nỗi buồn chẳng muốn kể cho Noãn Thụ tỷ tỷ. Một tiểu nhân hương khói khi đến điểm danh đã tức giận kể rằng có kẻ chê cung phụng hộ sơn của núi Lạc Phách chỉ là tiểu thủy quái Động Phủ cảnh. Hạt Gạo Nhỏ khi ấy chỉ gãi mặt, bảo cảnh giới mình vốn không cao. Gặp Noãn Thụ và Cảnh Thanh, nàng vẫn ríu rít như cũ. Chỉ lúc ở một mình, nàng thôi lầm bầm, thường ngồi vò đầu bứt tai.
 
 Trước kia nàng còn tìm đầu bếp già đòi so quyền, nói mình học tuyệt thế quyền pháp từ Bùi Tiền, đối phương cao lớn hơn thì phải nhường ba chiêu. Vừa giao thủ xong, nàng đã chạy đi làm việc. Giờ nàng hay ngắm những hũ sứ trắng đựng tiền, của nàng, của Bùi Tiền, của Noãn Thụ, mỗi người một hũ. Lò gốm Long Châu không còn chỉ làm đồ cống cho hoàng gia Đại Ly, đã có tiếng khắp dân gian. Trước kia nàng đếm ngày bằng đầu ngón tay, giờ lại đếm năm. Nàng tập viết chữ, cắt giấy đỏ làm câu đối xuân, viết những tờ “Xuân hạ thu đông, bốn mùa bình an” rồi dán lên từng hũ.
 
-Đang ngồi một mình lo buồn, nàng trông thấy vị tỷ tỷ mặt tròn đến trước cửa núi. Xa Nguyệt đổi ý, đứng xa hỏi:
+Đang ngồi một mình lo buồn, nàng trông thấy vị tỷ tỷ mặt tròn đến trước sơn môn. Xa Nguyệt đổi ý, đứng xa hỏi:
 
 - Ngươi có nói được đại nhã ngôn Trung Thổ Thần Châu không?
 
@@ -228,7 +228,7 @@ Lục Chi nhìn thẳng nàng:
 
 Một câu sơn thủy công báo, sao sánh được với thanh kiếm của Nguyên Thanh Thục bỏ mạng ở đất khách? Phu nhân đổi sắc, khẽ nói rằng bây giờ nàng đã nhớ ra, thật sự hiểu rồi.
 
-Một thanh niên tuấn mỹ mặc áo trắng bỗng xuất hiện bên Lục Chi. Chính là Tề Đình Tể. Hắn từ các chiến trường khác chuyển đến đây, còn mang theo tin dữ:
+Một thanh niên tuấn mỹ mặc bạch y bỗng xuất hiện bên Lục Chi. Chính là Tề Đình Tể. Hắn từ các chiến trường khác chuyển đến đây, còn mang theo tin dữ:
 
 - Hoàng Đồng chết trận ở Nam Nhạc Bảo Bình châu.
 
@@ -392,7 +392,7 @@ Cùng ngày ấy, Nguyễn Tú dẫn Đổng Cốc, Từ Tiểu Kiều và Tạ 
 
 Bữa cơm trước đó, sư phụ Nguyễn Cung đã nói Đại Ly đang chuẩn bị giúp Long Tuyền kiếm tông lập hạ tông. Chính Dương sơn và thành Thanh Phong còn đang chờ thành tông môn, Long Tuyền kiếm tông quả thật được họ Tống Đại Ly hậu đãi.
 
-Ba đệ tử ngự gió đáp xuống cửa hàng, Nguyễn Tú chưa xuất hiện. Đổng Cốc nói sư tỷ đang tản bộ bên dốc đá. Đổng Cốc là khai sơn đại đệ tử Nguyễn Cung trên gia phả. Không rõ vì sao tên Nguyễn Tú chưa từng ghi vào đó, nhưng các đệ tử đều xem nàng là đại sư tỷ. Tạ Linh thích gọi “Tú Tú tỷ”. Đổng Cốc thầm đoán sư phụ muốn để nàng làm tông chủ hạ tông.
+Ba đệ tử ngự phong đáp xuống cửa hàng, Nguyễn Tú chưa xuất hiện. Đổng Cốc nói sư tỷ đang tản bộ bên dốc đá. Đổng Cốc là khai sơn đại đệ tử Nguyễn Cung trên gia phả. Không rõ vì sao tên Nguyễn Tú chưa từng ghi vào đó, nhưng các đệ tử đều xem nàng là đại sư tỷ. Tạ Linh thích gọi “Tú Tú tỷ”. Đổng Cốc thầm đoán sư phụ muốn để nàng làm tông chủ hạ tông.
 
 Lưu Tiện Dương đang ngồi ghế trúc xem sơn thủy công báo, càng xem càng rầu. Ba người tới, hắn chẳng ngẩng đầu, chỉ vẫy tay bảo ngồi tùy ý. Họ cũng quen rồi. Lưu Tiện Dương dám cười đùa cả với sư phụ, nếu bỗng nhiên ân cần khách khí mới đáng lo.
 
@@ -408,7 +408,7 @@ Tạ Linh ngẩn ra. Từ Tiểu Kiều giải thích:
 
 - Hắn hỏi ngươi trả sơn thủy công báo bao nhiêu tiền thần tiên mới lọt vào bảng. Lưu sư đệ cũng muốn trả.
 
-Tạ Linh chỉ mỉm cười ngồi xuống, hai tay đặt lên gối, dáng vẻ phong nhã như thần tiên. Người trẻ tuổi sinh ở động thiên Ly Châu vốn có không ít người tuấn tú. Lâm Thủ Nhất, Mã Khổ Huyền, Cố Xán, Tống Tập Tân nay là phiên vương Tống Mục, cả Triệu Dao phố Phúc Lộc, từ nhỏ đã nổi bật về dung mạo. Gần đây Bảo Bình châu cũng học theo các châu khác, bình chọn mười người trẻ tuổi dưới bốn mươi. Tạ Linh, kiếm tu đích truyền Long Tuyền, có tên trong đó.
+Tạ Linh chỉ mỉm cười ngồi xuống, hai tay đặt lên gối, dáng vẻ phong nhã như thần tiên. Người trẻ tuổi sinh ở động thiên Ly Châu vốn có không ít người tuấn tú. Lâm Thủ Nhất, Mã Khổ Huyền, Cố Xán, Tống Tập Tân nay là phiên vương Tống Mục, cả phố Triệu Dao Phúc Lộc, từ nhỏ đã nổi bật về dung mạo. Gần đây Bảo Bình châu cũng học theo các châu khác, bình chọn mười người trẻ tuổi dưới bốn mươi. Tạ Linh, kiếm tu đích truyền Long Tuyền, có tên trong đó.
 
 Lưu Tiện Dương cúi đầu lật báo lần nữa, vẫn không thấy tên mình, bèn mắng thầm. Hắn vừa đúng bốn mươi mốt tuổi. Lớn hơn Trần Bình An hai tuổi, lúc trẻ hắn thích khai tuổi mụ cho ra vẻ trưởng thành. Giờ lại chỉ muốn tính tuổi tròn. Hắn đâu phải hơi để ý hư danh. Hắn rất để ý!
 
@@ -428,9 +428,9 @@ Tạ Linh gật đầu, rất tán thành. Đổng Cốc và Từ Tiểu Kiều 
 
 Hắn thở dài, ngả ra ghế. Trong trấn nhỏ, họ Hứa thành Thanh Phong đã mua được một lò rồng của họ Mã ngõ Hạnh Hoa. Lô Chính Thuần kết đạo lữ với tiên tử Quỳnh Chi phong, còn từng áo gấm về quê. Ngay cả Tống Bàn Sài cũng thành phiên vương Đại Ly. Biết tìm ai phân xử đây?
 
-Nguyễn Tú rời dốc đá, bước qua cầu vòm tới bờ sông. Tạ Linh lập tức đứng dậy trò chuyện với nàng vài câu rồi ngự gió đi. Trên đường tới đây, Tú Tú tỷ vừa truyền riêng cho hắn một môn kiếm thuật chẳng rõ nguồn gốc, khiến hắn mừng rỡ. Hắn tưởng nàng vốn lạnh nhạt với vạn vật, chỉ đối với mình hơi khác.
+Nguyễn Tú rời dốc đá, bước qua cầu vòm tới bờ sông. Tạ Linh lập tức đứng dậy trò chuyện với nàng vài câu rồi ngự phong đi. Trên đường tới đây, Tú Tú tỷ vừa truyền riêng cho hắn một môn kiếm thuật chẳng rõ nguồn gốc, khiến hắn mừng rỡ. Hắn tưởng nàng vốn lạnh nhạt với vạn vật, chỉ đối với mình hơi khác.
 
-Kỳ thực Nguyễn Tú đã dạy Đổng Cốc pháp môn luyện thể yêu tộc viễn cổ, dạy Từ Tiểu Kiều thuật sắc thần và tâm quyết luyện kiếm. Lúc đang ngự gió, nàng chợt nghĩ đừng quá thiên vị, bèn tiện tay chọn một môn kiếm thuật tuy phẩm bậc không cao nhưng hợp Tạ Linh. Đổng Cốc và Từ Tiểu Kiều cũng cáo từ.
+Kỳ thực Nguyễn Tú đã dạy Đổng Cốc pháp môn luyện thể yêu tộc viễn cổ, dạy Từ Tiểu Kiều thuật sắc thần và tâm quyết luyện kiếm. Lúc đang ngự phong, nàng chợt nghĩ đừng quá thiên vị, bèn tiện tay chọn một môn kiếm thuật tuy phẩm bậc không cao nhưng hợp Tạ Linh. Đổng Cốc và Từ Tiểu Kiều cũng cáo từ.
 
 Nguyễn Tú lấy một chiếc ghế trong nhà ra ngồi, khẽ nói:
 
@@ -448,7 +448,7 @@ Nàng nghĩ một lúc:
 
 - Không thể nghĩ vậy.
 
-Nữ tử áo xanh vẫn buộc một bím tóc đuôi ngựa, nhiều năm chỉ thay đổi đôi chút. Lưu Tiện Dương gật đầu. Nguyễn Tú nói:
+Nữ tử thanh y vẫn buộc một bím tóc đuôi ngựa, nhiều năm chỉ thay đổi đôi chút. Lưu Tiện Dương gật đầu. Nguyễn Tú nói:
 
 - Thật ra bắt cá không khó đến thế.
 

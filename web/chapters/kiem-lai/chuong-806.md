@@ -22,7 +22,7 @@ Xuân Huy cũng do dự. Liễu Thất và Tào Tổ có thể cùng nhau phi th
 
 Nếu tổ sư đối đãi bên trọng bên khinh như lời Đổng Hắc Thán, quả thật không ổn. Theo tính nết trước kia của lão quan chủ, lão cứ giả vờ vắng nhà rồi đẩy chuyện khó cho đồ tử đồ tôn. Nhưng hôm nay Tô Tử lại có mặt, lão không thể thoái thác dễ dàng.
 
-Ngoài cổng Đại Huyền Đô quan lúc này có một thanh niên áo trắng dung mạo tuấn tú. Bên hông hắn đeo một đoạn cành liễu gãy, trên nhánh liễu mảnh khắc vô số bài từ bằng thuật pháp tiên gia.
+Ngoài cổng Đại Huyền Đô quan lúc này có một thanh niên bạch y dung mạo tuấn tú. Bên hông hắn đeo một đoạn cành liễu gãy, trên nhánh liễu mảnh khắc vô số bài từ bằng thuật pháp tiên gia.
 
 Hắn chính là Liễu Thất, người nổi danh khắp Hạo Nhiên thiên hạ, sánh ngang thiên sư Long Hổ sơn.
 
@@ -32,7 +32,7 @@ Năm Hoàng Hựu thứ năm, Liễu Thất của Hạo Nhiên từ quan đi xa,
 
 Khách chốn hoa gian tựa hồng kề thúy, bạch y khanh tướng Liễu Thất Lang.
 
-Đứng bên hắn là một nam tử áo đen dáng người cao gầy, phong lưu phóng khoáng, đeo chéo một chiếc ô giấy dầu. Người ấy là Tào Tổ, tự Nguyên Sủng. Hắn cũng được nhiều nữ tử trong ngoài núi mến mộ.
+Đứng bên hắn là một nam tử hắc y dáng người cao gầy, phong lưu phóng khoáng, đeo chéo một chiếc ô giấy dầu. Người ấy là Tào Tổ, tự Nguyên Sủng. Hắn cũng được nhiều nữ tử trong ngoài núi mến mộ.
 
 Ở Hạo Nhiên thiên hạ, từ thường bị xem là nhánh phụ của thơ, khó bước vào chốn tao nhã. Khúc còn bị xếp thấp hơn nữa. Bởi vậy khi Liễu Thất và Tào Tổ sang Thanh Minh thiên hạ, hai người đã đặt tên phúc địa tình cờ tìm thấy là Thi Dư phúc địa. Cái tên có ý tự giễu, nhưng cũng chứa nỗi bất bình.
 
@@ -46,7 +46,7 @@ Liễu Thất mỉm cười hỏi:
 
 Trong gần chín trăm điệu từ của thiên hạ, một mình Liễu Thất đã sáng tạo hơn một trăm bốn mươi điệu, mở đường cho vô số người đời sau. Về chuyện này, ngay cả Tô Tử cũng không sánh bằng.
 
-Nam tử áo đen cười:
+Nam tử hắc y cười:
 
 - Bất kể lão có gặp chúng ta hay không, ta vẫn phải tìm lão trò chuyện.
 
@@ -62,7 +62,7 @@ Lời đã nói ra, nước đổ khó hốt. Bảo lão quan chủ đích thân
 
 Đổng Họa Phù liếc Yến mập mạp một cái. Yến Trác lập tức biết phải lấy công chuộc tội:
 
-- Năm xưa Trần Bình An khắc ấn, đề chữ trên quạt cho người ta, từng nhắc với ta từ của hai vị tiên sinh Liễu, Tào. Hắn nói từ Liễu Thất tuy chưa cao bằng Mi Sơn, nhưng đủ xứng danh “Từ mạch nguyên lưu”, đâu thể coi là lời nhàn tình chỉ biết tựa hồng kề thúy. Liễu tiên sinh gửi vào đó mong ước người có tình rồi sẽ thành quyến thuộc, trăng tròn hoa đẹp, người được trường thọ. Ý đẹp biết bao. Còn từ của Nguyên Sủng tiên sinh mang một vẻ riêng, diễm lệ mà không tục. Công phu lớn nhất không nằm ở việc trau chuốt từng chữ, mà ở tình sâu trong câu. Vừa có nét phong lưu của tiểu thư khuê các, vừa có vẻ đáng yêu gần gũi của cô gái nhà bình dân. Đặc biệt câu “Xúc chức nhi thanh hưởng, hách sát nhất đình hoa ảnh”, ý tứ mới lạ, nghĩ được điều người xưa chưa nghĩ, tươi tắn mà bền lâu, thật xứng danh “Từ trung hoa tùng”.
+- Năm xưa Trần Bình An khắc ấn, đề chữ trên quạt cho người ta, từng nhắc với ta từ của hai vị tiên sinh Liễu, Tào. Hắn nói từ Liễu Thất tuy chưa cao bằng Mi Sơn, nhưng đủ xứng danh “Từ mạch nguyên lưu”, đâu thể coi là lời nhàn tình chỉ biết tựa hồng kề thúy. Liễu tiên sinh gửi vào đó mong ước người có tình rồi sẽ thành quyến thuộc, trăng tròn hoa đẹp, người được trường thọ. Ý đẹp biết bao. Còn từ của Nguyên Sủng tiên sinh mang một vẻ riêng, diễm lệ mà không tục. Công phu lớn nhất không nằm ở việc trau chuốt từng chữ, mà ở tình sâu trong câu. Vừa có nét phong lưu của tiểu thư khuê các, vừa có vẻ đáng yêu gần gũi của thiếu nữ nhà bình dân. Đặc biệt câu “Xúc chức nhi thanh hưởng, hách sát nhất đình hoa ảnh”, ý tứ mới lạ, nghĩ được điều người xưa chưa nghĩ, tươi tắn mà bền lâu, thật xứng danh “Từ trung hoa tùng”.
 
 Lão quan chủ vuốt râu, gật gù:
 
@@ -86,7 +86,7 @@ Lão quan chủ trừng mắt:
 
 Xuân Huy lập tức nhận lời thay sư phụ. Dù sao người phải vất vả là sư phụ, chẳng liên quan mấy đến nàng.
 
-Lão quan chủ lúc này đã vững bụng. Lão thi triển thần thông súc địa, đưa nàng ra cổng, rồi nói nguyên vẹn lời khen vừa nghe với hai vị tông sư từ đàn. Liễu Thất áo trắng chỉ mỉm cười, Tào Tổ thì nhịn cười.
+Lão quan chủ lúc này đã vững bụng. Lão thi triển thần thông súc địa, đưa nàng ra cổng, rồi nói nguyên vẹn lời khen vừa nghe với hai vị tông sư từ đàn. Liễu Thất bạch y chỉ mỉm cười, Tào Tổ thì nhịn cười.
 
 Bạch Tiên chắc chắn chẳng nói những lời ấy. Trước kia Tô Tử từng gặp họ trong Thi Dư phúc địa, cùng ngâm thơ, ca hát, thổi sáo uống rượu rồi theo ánh trăng trở về, hẳn cũng không phải ông. Chẳng lẽ họ thật đã hiểu lầm Tôn đạo trưởng?
 
@@ -138,11 +138,11 @@ Tô Tử gật đầu:
 
 - Cả ba chúng ta đều có ý đó. Thời thái bình, hàng nghìn bài thơ cũng chỉ như hoa thêu trên gấm. Đến lúc loạn thế mới đáng để chúng ta noi theo Bạch tiên sinh. Bọn ta đã hẹn cùng đi Phù Diêu châu.
 
-Nói hai chữ “vãn bối”, Tô Tử râu rậm áo xanh, gậy trúc giày cỏ nhìn đứa trẻ đội mũ đầu hổ bên cạnh, ý cười hiện rõ trên mặt.
+Nói hai chữ “vãn bối”, Tô Tử râu rậm thanh y, gậy trúc giày cỏ nhìn đứa trẻ đội mũ đầu hổ bên cạnh, ý cười hiện rõ trên mặt.
 
 Bạch Dã gật đầu:
 
-- Một chút khí hạo nhiên, gió mát ngàn dặm. Chuyến về quê này của Tô Tử quả là một áng văn hay.
+- Một chút khí hạo nhiên, thanh phong ngàn dặm. Chuyến về quê này của Tô Tử quả là một áng văn hay.
 
 Liễu Thất và Tào Tổ xuất hiện bên hồ, lập tức chắp tay hành lễ với Bạch Dã. Dẫu Bạch Tiên đang mang dáng vẻ đứa trẻ đội mũ đầu hổ, lòng kính trọng của họ vẫn nguyên vẹn. Bạch Dã chắp tay đáp lễ. Trong lòng ông, xét riêng con đường từ, cả Liễu Thất lẫn Tào Tổ đều kém Tô Tử một bậc.
 
@@ -188,7 +188,7 @@ Lý Liễu hỏi:
 
 Dương lão đầu gật đầu. Quế phu nhân của Lão Long thành là cố nhân của Nguyệt Cung năm xưa. Bà khác với các thần linh chuyển thế. Là hậu duệ thuần túy nhất của Nguyệt Cung lưu lạc nhân gian, bà từng được Lễ Thánh cầu tình. Bởi thân phận đặc biệt ấy, bà không bị giam giữ như các thần linh viễn cổ ở Chân Võ sơn, cũng không phải chịu sự quản thúc của tổ đình Binh gia Trung Thổ. Suốt vạn năm, Quế phu nhân chỉ đứng nhìn nhân gian chìm nổi, thế đạo tốt xấu chẳng liên quan đến bà.
 
-Lần trước bà tới đây có một lão lái đò đi cùng. Lão là đại đệ tử chưa ghi danh của Lục Trầm. Nghe nói tại kinh thành Đại Ly, lão gặp một người đọc sách áo xanh tên Bạch Bận, vô cớ bị đánh một trận. Lão lái đò có lẽ đoán ra thân phận thật của đối phương, ngoài miệng mắng không ngớt mà chẳng chút sợ hãi. Có bản lĩnh thì cứ đánh chết lão. Lão còn giữ đúng quy củ nổi danh năm xưa, chỉ động miệng chứ không động tay. Hễ động tay là coi như lão thua.
+Lần trước bà tới đây có một lão lái đò đi cùng. Lão là đại đệ tử chưa ghi danh của Lục Trầm. Nghe nói tại kinh thành Đại Ly, lão gặp một người đọc sách thanh y tên Bạch Bận, vô cớ bị đánh một trận. Lão lái đò có lẽ đoán ra thân phận thật của đối phương, ngoài miệng mắng không ngớt mà chẳng chút sợ hãi. Có bản lĩnh thì cứ đánh chết lão. Lão còn giữ đúng quy củ nổi danh năm xưa, chỉ động miệng chứ không động tay. Hễ động tay là coi như lão thua.
 
 Lý Liễu lại hỏi:
 
@@ -202,7 +202,7 @@ Lý Liễu đổi đề tài:
 
 - Hình như ngươi chưa từng rời nơi này. Không vì Lý Hòe mà phá lệ sao? Dù gì cũng nên gặp lần cuối.
 
-Lý Hòe, em trai của Lý Liễu, và mẹ họ đều là người phàm. Người mẹ luôn khiến Dương lão đầu đau đầu, còn Lý Hòe thì được lão thương yêu. Những cơ duyên phúc vận mơ hồ ấy, lão cứ như đùa theo lời “tấm ván quan tài” của Lý Hòe, dồn cả cho thằng bé. Lão tựa một ông già nơi phố phường biết mình đã tới lúc gần đất xa trời, thật lòng xem Lý Hòe là cháu trong nhà.
+Lý Hòe, đệ đệ của Lý Liễu, và mẹ họ đều là người phàm. Người mẹ luôn khiến Dương lão đầu đau đầu, còn Lý Hòe thì được lão thương yêu. Những cơ duyên phúc vận mơ hồ ấy, lão cứ như đùa theo lời “tấm ván quan tài” của Lý Hòe, dồn cả cho thằng bé. Lão tựa một ông già nơi phố phường biết mình đã tới lúc gần đất xa trời, thật lòng xem Lý Hòe là cháu trong nhà.
 
 Lý Nhị, Trịnh Đại Phong, Tô Điếm và Thạch Linh Sơn vừa được thu làm đệ tử đích truyền, kể cả những đệ tử cũ như hai vị lão tổ họ Tào, họ Viên từng giúp Đại Ly hưng thịnh, rồi Nguyễn Tú, Lý Liễu và Mã Khổ Huyền, đều không sánh với Lý Hòe trong lòng lão. Bởi Lý Hòe đứng ngoài cuộc, Dương lão đầu cho Lý Hòe phúc duyên mà chẳng đặt lên vai thằng bé chút gánh nặng nào. Đã có người tốt số thì cũng có người bạc mệnh. Xưa nay đều vậy, nghìn năm vạn năm sau cũng thế.
 
@@ -230,7 +230,7 @@ Nguyễn Tú mỉm cười, đũa vẫn gắp đều.
 
 Đổng Cốc và mấy người kia thật lòng khâm phục vị “sư đệ” Lưu Tiện Dương ghi trong gia phả sơn môn. Trước mặt sư phụ, hắn nói gì cũng dám, làm gì cũng dám. Ngay cả chuyện người phụ nhân mua rượu ở trấn nhỏ, hắn cũng đem ra trêu Nguyễn Cung. Đổi thành họ, cho thêm mười lá gan cũng không dám lỗ mãng thế. Thật ra xét thứ tự nhập môn, Lưu Tiện Dương từng được nhà họ Trần ở Bà Sa châu mượn đi năm xưa phải là sư huynh của họ. Nhưng chính hắn chẳng để tâm, họ cũng không tiện nói thêm.
 
-Lưu Tiện Dương một mình trông lò rèn ngoài núi, nhàn đến mức thường nằm ngủ trên ghế trúc dưới mái hiên. Hắn còn hay ôm một túi lá tới ngồi bên sông Long Tu, lần lượt thả từng lá xuống nước, nhìn những chiếc thuyền nhỏ trôi xa. Có lúc hắn đứng bên bờ múa một bài quyền Vương Bát khí thế hừng hực, hét vài tiếng, dậm chân thật mạnh, hô những câu “chân đạp tiếng sấm”, “mưa bay qua sông”. Rồi hắn một tay kết kiếm quyết, một tay nắm cổ tay, nghiêm trang lẩm nhẩm “cấp cấp như luật lệnh”, khiến những chiếc lá nổi trên sông dựng đứng, vung vẩy mấy câu văn vẻ hủ nho trong sách kiểu “một chiếc lá bay tới sóng nhỏ sinh”.
+Lưu Tiện Dương một mình trông lò rèn ngoài núi, nhàn đến mức thường nằm ngủ trên ghế trúc dưới mái hiên. Hắn còn hay ôm một túi lá tới ngồi bên sông Long Tu, lần lượt thả từng lá xuống nước, nhìn những chiếc tiểu thuyền trôi xa. Có lúc hắn đứng bên bờ múa một bài quyền Vương Bát khí thế hừng hực, hét vài tiếng, dậm chân thật mạnh, hô những câu “chân đạp tiếng sấm”, “mưa bay qua sông”. Rồi hắn một tay kết kiếm quyết, một tay nắm cổ tay, nghiêm trang lẩm nhẩm “cấp cấp như luật lệnh”, khiến những chiếc lá nổi trên sông dựng đứng, vung vẩy mấy câu văn vẻ hủ nho trong sách kiểu “một chiếc lá bay tới sóng nhỏ sinh”.
 
 Ăn xong bữa cơm trên núi, Lưu Tiện Dương ợ no, thong thả đi xuống. Khi hắn về tới lò rèn bên sông thì trời đã tối. Qua trấn nhỏ, hắn nghe tiếng mõ phu canh tuần đêm. Một đêm có năm canh, lúc ấy là canh đầu, giờ Tuất.
 

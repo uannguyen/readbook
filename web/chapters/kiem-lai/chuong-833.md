@@ -1,5 +1,7 @@
 # Chương 833: Tính toán
 
+**Tóm tắt chương:** Vào thành Điều Mục trên Dạ Du thuyền, Trần Bình An dùng phù thử dòng thời gian, nhận ra nó chảy chậm hơn bên ngoài nên quyết không ở quá một tháng. Bùi Tiền phát hiện cư dân nơi đây giống những “hoạt thần tiên” có hồn phách bị giữ trong một tiểu thiên địa; ba người dùng tên giả Tào Mạt, Trịnh Tiền và Chu Ách Ba để đi lại, nghe ngóng. Trong hiệu sách, Trần Bình An nhận ra vài người và vật không hoàn toàn là ảo ảnh, còn một đồng tiền khắc chữ “Tô” khiến Thẩm hiệu khám vội tránh mặt hắn. Sang tiệm binh khí, hắn nhìn thấy thanh đao Tiểu Mi, nhưng chủ tiệm chỉ chịu đổi lấy ba thứ đồ ở những tòa thành khác trên thuyền. Thiệu Bảo Quyển tới trước, đem đủ ba món đổi đao, giúp một lão nhân hoàn thành tâm nguyện về bức thư thiếp rồi nhận túi ốc cùng sợi dây để tìm Không Động phu nhân. Thiệu Bảo Quyển nhận ra Trần Bình An qua những chuyện cũ ở Bắc Câu Lô châu, sau đó lại khơi một công án Phật gia trước mặt vị tăng nhân và lão đạo ven đường. Cuối chương, Trần Bình An hiểu đối phương đang từng bước dẫn mình vào cuộc đối đáp đã sắp sẵn.
+
 Vào thành Điều Mục, Trần Bình An không vội dẫn Bùi Tiền và Mễ Lạp đi dạo. Hắn lấy từ tay áo ra một tấm Dương Khí Thiêu Đăng phù bằng giấy vàng, hai ngón tay khép thành kiếm quyết, nhẹ nhàng vạch quanh lá phù. Hắn ngưng thần quan sát tốc độ phù cháy, trong lòng âm thầm đếm.
 
 Đợi lá Thiêu Đăng phù chậm rãi cháy hết, hắn mới nói với Bùi Tiền:

@@ -226,7 +226,7 @@ Lão tổ Đào gia cười ha ha:
 
 Hứa Bân Tiên cười nói:
 
-- Hình như bọn họ cho quân đội Đại Ly một chiếc độ thuyền rồng, cũng coi như xuất lực? Giả nhân giả nghĩa, làm ăn lâu dài thì phải biết thu mua lòng người, thủ đoạn cũng khá đấy. Nhờ ánh sáng của Ngụy đại sơn quân Phi Vân sơn, lại dựa vào bến đò Ngưu Giác sơn mà ôm đùi tiên gia Bắc Câu Lô Châu như Phi Ma tông, phố Xuân Lộ. Hôm nay Lạc Phách sơn đã thành địa chủ lớn nhất địa giới Ly Châu cũ, số núi phụ thuộc còn vượt cả Long Tuyền kiếm tông.
+- Hình như bọn họ cho quân đội Đại Ly một chiếc độ thuyền rồng, cũng coi như xuất lực? Giả nhân giả nghĩa, làm ăn lâu dài thì phải biết thu mua lòng người, thủ đoạn cũng khá đấy. Nhờ ánh sáng của Ngụy đại sơn quân Phi Vân sơn, lại dựa vào bến đò Ngưu Giác sơn mà ôm đùi tiên gia Bắc Câu Lô Châu như Phi Ma tông, Xuân Lộ phố. Hôm nay Lạc Phách sơn đã thành địa chủ lớn nhất địa giới Ly Châu cũ, số núi phụ thuộc còn vượt cả Long Tuyền kiếm tông.
 
 Bàn Sơn lão viên của Chính Dương sơn mặc bạch y, thân hình khôi ngô, hai tay ôm ngực, cười khẩy:
 

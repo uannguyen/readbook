@@ -1,10 +1,12 @@
 # Chương 820: Kiếm tu như mây
 
+**Tóm tắt chương:** Phủ quân Trịnh Tố vui mừng đón Trần Bình An, vị khách năm xưa từng cứu hai vợ chồng, nhưng cuộc thăm lại trúng lúc phủ Kim Hoàng bị cuốn vào tranh chấp biên giới giữa Bắc Tấn và Đại Tuyền. Bắc Tấn dựng bia, phong đường và muốn dời phủ về phía bắc, còn Đại Tuyền không chịu nhượng hồ Tùng Châm nơi thê tử Trịnh Tố làm hồ quân. Trong lúc Trần Bình An hỏi rõ sự tình, Bùi Tiền trông năm đứa trẻ kiếm tu và nhắc chúng giữ phép tắc khi làm khách; Bạch Huyền vẫn tưởng tư chất phi kiếm mình kém dù thực ra rất có triển vọng ở Hạo Nhiên. Nghe tin Diêu lão tướng quân bệnh nặng, Trần Bình An đột ngột rời phủ, để bọn trẻ lại rồi hỏi Thôi Đông Sơn xem còn cách nào cứu người không. Thôi Đông Sơn phát hiện nữ đế Đại Tuyền đã bí mật tới biên giới, còn sứ đoàn Bắc Tấn mang theo một kiếm tu Kim Đan cũng đang đến phủ Kim Hoàng. Khi đoàn khách tới, Bùi Tiền bảo bọn trẻ tiếp tục ăn cơm và tự mình sẵn sàng che chở chúng nếu có biến cố. Cuối chương, Trần Bình An lặng lẽ vào thành Thận Cảnh, tìm gặp lại hai người quen cũ Diêu Tiên Chi và tỷ tỷ hắn.
+
 Thấy đoàn khách tới thăm, phủ quân Kim Hoàng vội bước xuống bậc thềm, đi nhanh về phía trước. Hắn ôm quyền thật chặt, cười vang:
 
 - Trịnh Tố ra mắt ân công!
 
-Dung mạo người trước mặt đã thay đổi rất nhiều. Thiếu niên áo trắng đeo bầu rượu, lưng mang kiếm thuở nào nay đã thành nam tử trưởng thành mặc thanh sam. Vậy mà Trịnh Tố chỉ nhìn thoáng qua đã nhận ra ngay. Chính là vị thiếu niên kiếm tiên từng gặp trên đường năm ấy, làm việc xong phất áo rời đi, chẳng chịu lưu danh. Huống hồ bên hông nam tử vẫn đeo chiếc hồ lô đỏ thắm quen thuộc.
+Dung mạo người trước mặt đã thay đổi rất nhiều. Thiếu niên bạch y đeo bầu rượu, lưng mang kiếm thuở nào nay đã thành nam tử trưởng thành mặc thanh sam. Vậy mà Trịnh Tố chỉ nhìn thoáng qua đã nhận ra ngay. Chính là vị thiếu niên kiếm tiên từng gặp trên đường năm ấy, làm việc xong phất áo rời đi, chẳng chịu lưu danh. Huống hồ bên hông nam tử vẫn đeo chiếc hồ lô đỏ thắm quen thuộc.
 
 Trần Bình An chắp tay đáp lễ, mỉm cười:
 
@@ -156,7 +158,7 @@ Trần Bình An gật đầu:
 
 - Được. Không giúp được gì thì ít ra cũng đừng làm vướng tay phủ quân.
 
-Trịnh Tố nhẹ nhõm hẳn. Phủ Kim Hoàng chẳng có lý do nào để kéo ân công vào cơn sóng ngầm giữa hai nước. Núi sông gặp lại, uống một bữa rượu là đủ. Sau này còn cơ hội ôn chuyện.
+Trịnh Tố nhẹ nhõm hẳn. Phủ Kim Hoàng chẳng có lý do nào để kéo ân công vào cơn sóng ngầm giữa hai nước. Sơn hà gặp lại, uống một bữa rượu là đủ. Sau này còn cơ hội ôn chuyện.
 
 Hai người vào đình tranh ngồi. Trần Bình An hỏi:
 
@@ -236,7 +238,7 @@ Trịnh Tố nhìn theo, kinh ngạc không thôi. Là phủ quân sơn thần, 
 
 Trần Bình An đến thuyền của Thôi Đông Sơn trước. Hắn vừa hỏi, Thôi Đông Sơn đã lắc đầu. Đáp án đơn giản là không được. Dù biết trước sẽ như thế, Trần Bình An vẫn thấy buồn. Tu đạo lên núi, người ta vừa sợ một chữ “nhỡ đâu”, lại vừa ôm hy vọng cũng bởi hai chữ ấy.
 
-Dặn Thôi Đông Sơn để mắt thêm tới phủ Kim Hoàng, hắn giậm chân rời thuyền, một mình ngự gió tới thành Thận Cảnh của Đại Tuyền. Tốc độ nhanh như chớp, nhưng khí tượng vốn nên rực rỡ như cầu vồng đều bị hắn giấu kín.
+Dặn Thôi Đông Sơn để mắt thêm tới phủ Kim Hoàng, hắn giậm chân rời thuyền, một mình ngự phong tới thành Thận Cảnh của Đại Tuyền. Tốc độ nhanh như chớp, nhưng khí tượng vốn nên rực rỡ như cầu vồng đều bị hắn giấu kín.
 
 Thôi Đông Sơn vâng lời tiên sinh, ngồi lên lan can thuyền, mở to mắt nhìn cả phủ Kim Hoàng lẫn tám trăm dặm hồ Tùng Châm. Hắn lấy quạt xếp ra, ung dung dùng thần thông vọng khí quan sát mặt đất. Trong mắt hắn, trời đang sáng mà dưới nhân gian dường như có vô số ngọn đèn lồng hiện lên. Có ngọn nhỏ như hạt cải, ánh sáng lay lắt tưởng gió núi thổi qua là tắt. Có ngọn cô đọng lớn bằng nắm tay.
 
@@ -258,7 +260,7 @@ Thôi Đông Sơn phe phẩy quạt, chợt nhớ tiên sinh và đại sư tỷ
 
 Trong phủ Kim Hoàng, tiệc rượu vẫn dọn như thường. Sư phụ đi đột ngột, Bùi Tiền không giải thích thêm, chỉ trông năm đứa trẻ ăn cho phải phép. Nhất là Bạch Huyền, nàng phải liên tục nhắc hắn giữ dáng ăn cho đàng hoàng.
 
-Trịnh Tố hỏi nàng có muốn uống rượu không. Bùi Tiền như gặp đại địch, vội bảo mình không biết uống, trước nay chưa từng uống. Phủ quân không tiện ép một cô gái trẻ, đành tự rót vài chén Lan Hoa Nhưỡng.
+Trịnh Tố hỏi nàng có muốn uống rượu không. Bùi Tiền như gặp đại địch, vội bảo mình không biết uống, trước nay chưa từng uống. Phủ quân không tiện ép một thiếu nữ trẻ, đành tự rót vài chén Lan Hoa Nhưỡng.
 
 Bùi Tiền đang gắp thức ăn bỗng cúi đầu, khẽ cau mày. Trịnh Tố cũng sa sầm mặt. Không phải vì đám trẻ ồn ào, chúng đều ngồi rất yên. Ngoài phủ có khách không mời tới nhanh hơn hắn dự liệu. Trong đoàn còn có một Địa tiên Bắc Tấn ngồi trong xe, kiếm khí tràn trề, dáng vẻ chỉ chờ một lời bất hòa là hỏi kiếm phủ Kim Hoàng.
 

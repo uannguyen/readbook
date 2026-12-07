@@ -1,5 +1,7 @@
 # Chương 845: Tề tụ
 
+**Tóm tắt chương:** Trước khi rời thành Điều Mục, Ngô Sương Hàng trả lại kiếm Dạ Du đã luyện hóa, viết tặng Trần Bình An một bức thư pháp và đôi câu đối cho Tổ Sư đường núi Lạc Phách; ông dặn phải tháo câu đối xuống nếu có ngày Trần Bình An làm chuyện trái lương tâm. Ông còn tặng Chu Mễ Lạp bộ bút mực quý, nhận hai túi cá khô của nàng và để lại bức chữ có ấn văn dành cho Thiên Nhiên. Hóa Ngoại thiên ma giúp Trần Bình An chép lại toàn bộ khúc Quảng Lăng Chỉ Tức, nhờ đó cả nhóm đổi được văn điệp đi qua ba thành. Lần theo cành mai trong số cơ duyên trên thuyền, họ gặp Vương Nguyên Chương; Trần Bình An đổi phần thưởng lấy các phương ấn và được lão tiên sinh tặng thêm tranh mai. Ngô Sương Hàng sau đó cùng Bạch Lạc tìm Hình Quan trên thuyền, vì vị này từng truy sát Thiên Nhiên; kiếm quang từ cuộc giao chiến chém Dạ Hàng thuyền thành hai nửa. Cùng lúc, Lễ Thánh truyền lời mời Trần Bình An đến Văn Miếu Trung Thổ. Ở Công Đức lâm, A Lương tới gặp Lưu Xoa, rồi đi tìm những người quen cũ, vừa gây náo động vừa thanh toán vài món nợ. Cuối chương, A Lương được gọi trở lại Văn Miếu và biết Tả Hữu, Quân Thiến, Trần Bình An cũng sẽ đến, báo hiệu một cuộc tề tụ của Văn Thánh nhất mạch.
+
 Chiều xuống, Ngô Sương Hàng đột nhiên nói mình phải đi.
 
 Thanh trường kiếm Dạ Du ông ném cho Trần Bình An, mới qua nửa ngày đã được luyện hóa xong. Sau một đêm tiếp đãi, Trần Bình An mặt dày xin ông một bức thư pháp.

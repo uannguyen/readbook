@@ -1,5 +1,7 @@
 # Chương 834: Dạ Hàng thuyền
 
+**Tóm tắt chương:** Trần Bình An nhận ra trên Dạ Hàng thuyền, học vấn và lời giải đúng về chuyện xưa có thể đổi lấy bảo vật, nhưng đáp sai hoặc sơ ý rất có thể khiến người ngoài bị giữ lại thành “hoạt thần tiên”. Thiệu Bảo Quyển nhắm vào những cơ duyên ấy, cố dẫn hắn đối đáp với tăng nhân được gọi là Chu Kim Cương; Trần Bình An giữ thế chủ động trong cuộc nói thiền, khiến Thiệu không lấy được phần mình định tranh. Bên sạp xem bói, lão đạo Thanh Ngưu nổi giận vì một lời giải liên quan đạo pháp, còn Bùi Tiền lập tức khoanh vùng bảo vệ Chu Mễ Lạp và chuẩn bị ứng chiến. Trần Bình An đoán Phong quân và người bán hàng cạnh sạp đều có tiểu thiên địa riêng, nên không vội ra tay; Thiệu Bảo Quyển lại xen vào đúng lúc, đẩy hắn sang cảnh lão đạo cưỡi trâu xanh. Hắn trở về phố chỉ trong thoáng chốc, nhưng thanh kiếm Dạ Du sau lưng đã biến mất, trong khi Thiệu Bảo Quyển thuận lợi rời thành. Cuối chương, sứ giả thành chủ Điều Mục là Lý Thập Lang yêu cầu hắn viết thiên “Tính Ác” không sai một chữ mới được ra khỏi thành; một thiếu niên khác cũng tới nhờ hắn bổ sung những ấn văn cho thành chủ của mình.
+
 Thiệu Bảo Quyển cười nói:
 
 - Thu phong sông Vị, người nguyện mắc câu.

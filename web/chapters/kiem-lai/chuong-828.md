@@ -4,7 +4,7 @@
 
 Bốn mươi ba người có tên trong gia phả tổ sư đường Tễ Sắc phong đứng phía trước, ba mươi sáu khách nhân xem lễ đứng phía sau, cùng theo sơn chủ Trần Bình An dâng hương trước những bức họa, chắp tay vái ba lần. Sau đó, mọi người lần lượt tiến lên, cắm hương vào lư theo đúng thứ tự lễ nghi. Là chủ nhà, Trần Bình An còn phải đáp lễ từng vị khách. Chỉ riêng việc ấy đã mất chừng ba khắc.
 
-Dưới ba bức họa treo tường là một chiếc bàn và hai chiếc ghế, trong đó một chiếc thuộc về Trần Bình An. Hắn vẫn chưa ngồi xuống. Nam tử áo xanh quay lưng về phía những bức họa, mặt hướng ra cửa chính tổ sư đường, lần lượt đáp lễ mọi người đến dâng hương. Hơn ba mươi vị khách hoặc mỉm cười gật đầu với sơn chủ, hoặc nói vài lời chúc mừng ngắn gọn. Không ai chọn lúc này để kéo hắn vào những câu hàn huyên khách sáo.
+Dưới ba bức họa treo tường là một chiếc bàn và hai chiếc ghế, trong đó một chiếc thuộc về Trần Bình An. Hắn vẫn chưa ngồi xuống. Nam tử thanh y quay lưng về phía những bức họa, mặt hướng ra cửa chính tổ sư đường, lần lượt đáp lễ mọi người đến dâng hương. Hơn ba mươi vị khách hoặc mỉm cười gật đầu với sơn chủ, hoặc nói vài lời chúc mừng ngắn gọn. Không ai chọn lúc này để kéo hắn vào những câu hàn huyên khách sáo.
 
 Noãn Thụ, tên trong gia phả là Trần Như Sơ, hôm nay đảm nhiệm nữ quan xướng lễ, nên được đứng bên cạnh Trần Bình An. Nàng xướng tên khách đến dâng hương cùng sơn môn của họ, rồi theo sơn chủ đáp lễ từng người.
 
@@ -12,7 +12,7 @@ Trần Bình An ngồi xuống trước, chủ khách hai bên cũng lần lư�
 
 Ghế trong tổ sư đường Tễ Sắc phong hôm nay chia làm ba loại. Loại thứ nhất dành cho những người có quyền tham dự nghị sự tại đây. Chỗ ngồi ấy đã được xác định, có thể nói là vững như bàn thạch. Ngoài sơn chủ Trần Bình An, còn có học sinh Thôi Đông Sơn, khai sơn đại đệ tử Bùi Tiền và học sinh Tào Tình Lãng.
 
-Tiếp đó là đại quản gia Chu Liễm, cung phụng hộ sơn Chu Mễ Lạp; Tùy Hữu Biên, Lô Bạch Tượng, Ngụy Tiện; Chu Phì, Chủng Thu, Trịnh Đại Phong; Trần Linh Quân và Trần Như Sơ.
+Tiếp đó là đại quản gia Chu Liễm, cung phụng hộ sơn Chu Mễ Lạp; Tùy Hữu Biên, Lư Bạch Tượng, Ngụy Tiện; Chu Phì, Chủng Thu, Trịnh Đại Phong; Trần Linh Quân và Trần Như Sơ.
 
 Hôm nay, loại ghế ấy tất nhiên sẽ tăng thêm mấy chiếc. Chẳng hạn như chưởng luật Trường Mệnh, tiên sinh phòng thu chi Vi Văn Long, Mễ Dụ, cung phụng Thôi Ngôi, Phái Tương và Hạ Bì.
 
@@ -26,7 +26,7 @@ Dĩ nhiên, sau buổi lễ, trong số khách đến dự sẽ có thêm một 
 
 Trần Bình An ngồi một mình dưới những bức họa, nhìn học sinh Thôi Đông Sơn vừa từ Trung Thổ Thần Châu chạy về Bảo Bình Châu, khẽ gật đầu.
 
-Thôi Đông Sơn hôm nay hiếm khi cởi pháp bào trắng như tuyết, đổi sang áo xanh nho sĩ. Hắn đứng dậy, nhẹ giọng gọi:
+Thôi Đông Sơn hôm nay hiếm khi cởi pháp bào trắng như tuyết, đổi sang thanh y nho sĩ. Hắn đứng dậy, nhẹ giọng gọi:
 
 - Bùi Tiền, Tào Tình Lãng.
 
@@ -100,7 +100,7 @@ Vai Chu Mễ Lạp thoáng động, nhanh nhẹn trượt xuống chiếc ghế 
 
 Noãn Thụ tỷ tỷ và Cảnh Thanh đều chỉ là phó sứ phụ giúp nàng.
 
-Tiểu cô nương áo đen lập tức dẫn nữ đồng váy hồng và tiểu đồng áo xanh đi phân trà. Trần Linh Quân lấy trà từ phương thốn vật ra, mỗi tay nâng một chén; Mễ Lạp và Noãn Thụ phụ trách mang tới từng người.
+Tiểu cô nương hắc y lập tức dẫn nữ đồng váy hồng và tiểu đồng thanh y đi phân trà. Trần Linh Quân lấy trà từ phương thốn vật ra, mỗi tay nâng một chén; Mễ Lạp và Noãn Thụ phụ trách mang tới từng người.
 
 Lưu Tiện Dương nhận trà từ tay Mễ Lạp, cười ha hả:
 
@@ -474,7 +474,7 @@ Cung phụng hộ sơn Chu Mễ Lạp, Động Phủ cảnh.
 
 Tùy Hữu Biên, kiếm tu ở bình cảnh Kim Đan.
 
-Lô Bạch Tượng, võ phu Viễn Du cảnh.
+Lư Bạch Tượng, võ phu Viễn Du cảnh.
 
 Ngụy Tiện, võ phu Viễn Du cảnh.
 
@@ -498,7 +498,7 @@ Giờ phút này, tổ sư đường Tễ Sắc phong có tổng cộng mười 
 
 Năm luyện khí sĩ thượng ngũ cảnh: Trần Bình An, Trường Mệnh, Thôi Đông Sơn, Khương Thượng Chân, Mễ Dụ.
 
-Sáu võ phu từ Viễn Du cảnh trở lên: Trần Bình An, Bùi Tiền, Chu Liễm, Lô Bạch Tượng, Ngụy Tiện, Chủng Thu.
+Sáu võ phu từ Viễn Du cảnh trở lên: Trần Bình An, Bùi Tiền, Chu Liễm, Lư Bạch Tượng, Ngụy Tiện, Chủng Thu.
 
 Bốn tu sĩ Nguyên Anh: Trần Linh Quân, Thôi Ngôi, Phái Tương, Hạ Bì.
 
@@ -568,7 +568,7 @@ Chu Liễm mỉm cười:
 
 - Chu lão ca làm thứ tịch cung phụng, nhất định có thể phục chúng. Ai không phục thì cứ hỏi quyền ta. Hỏi quyền, ta nhận thua, nhưng ý kiến vẫn giữ nguyên. Ngoài Chu lão ca, ai làm thứ tịch ta cũng không phục.
 
-Lô Bạch Tượng phụ họa:
+Lư Bạch Tượng phụ họa:
 
 - Khương lão tông chủ dù sao cũng bận trăm công nghìn việc. Làm thứ tịch cung phụng núi Lạc Phách tuy có phần nhân tài không được trọng dụng, nhưng thật chẳng còn cách nào.
 
@@ -648,7 +648,7 @@ Trần Bình An đứng dậy:
 
 Thôi Đông Sơn búng tay. Trong tổ sư đường hiện ra một bức địa đồ, núi non trùng điệp, mây mù bốc lên, linh khí lưu chuyển, mạch lạc rõ ràng.
 
-Hắn đứng dậy đến bên địa đồ, vươn ngón tay vẽ một vòng nhỏ, rồi bắt đầu khoanh từng vùng núi sông, chậm rãi nói:
+Hắn đứng dậy đến bên địa đồ, vươn ngón tay vẽ một vòng nhỏ, rồi bắt đầu khoanh từng vùng sơn hà, chậm rãi nói:
 
 - Tính cả Phi Vân sơn của sơn quân Ngụy Bách, tổng cộng có sáu mươi hai đỉnh núi. Long Tuyền Kiếm tông chiếm Thần Tú sơn, Thiêu Đăng sơn và Hoành Sóc phong. Ngoài ra, Bảo Lục sơn, Thải Vân phong, Tiên Thảo sơn gần đó thật ra đều thuộc núi Lạc Phách, chỉ cho Long Tuyền Kiếm tông thuê ba trăm năm.
 
@@ -766,7 +766,7 @@ Trần Bình An phất tay áo thu địa đồ, lùi mấy bước tới cạnh
 
 - Thứ hai, là hai mối ân oán riêng từ trước. Chuyện đồ sứ bản mạng dính líu đến đốc tạo lò rồng của vương triều Đại Ly, cha mẹ Mã Khổ Huyền ở ngõ Hạnh Hoa... Có những mối tử thù liên quan rất xa, nói không chừng ở Bắc Câu Lô Châu cũng có người tham dự. Rồi chuyện Hứa thị Thanh Phong thành liên thủ Chính Dương sơn, năm đó ta và Lưu Tiện Dương đều suýt bị đánh chết.
 
-- Thứ ba, thân phận quan môn đệ tử của Văn Thánh nhất mạch sẽ sớm lộ rõ. Đến lúc đó lợi hại đều có. Đại thế cuồn cuộn kéo tới, rất nhiều phiền phức không thể chỉ dùng phi kiếm và nắm tay mà giải quyết. Ta nói trước để các vị chuẩn bị. Đương nhiên, có ta ở đây, đối phương cũng chẳng dễ đạt được ý muốn.
+- Thứ ba, thân phận quan môn đệ tử của một mạch Văn Thánh sẽ sớm lộ rõ. Đến lúc đó lợi hại đều có. Đại thế cuồn cuộn kéo tới, rất nhiều phiền phức không thể chỉ dùng phi kiếm và nắm tay mà giải quyết. Ta nói trước để các vị chuẩn bị. Đương nhiên, có ta ở đây, đối phương cũng chẳng dễ đạt được ý muốn.
 
 - Chỉ là khi cần các vị góp sức, ta sẽ không khách khí.
 
@@ -914,7 +914,7 @@ Một bộ thanh sam, đeo kiếm rời đi, mỉm cười nói:
 
 - Ta là Thanh Đô sơn thủy lang.
 
-Kiếm khách áo xanh bước qua bậc cửa, ánh nắng chiếu xuống. Những người chờ bên ngoài không hẹn mà cùng quay lại nhìn.
+Kiếm khách thanh y bước qua bậc cửa, ánh nắng chiếu xuống. Những người chờ bên ngoài không hẹn mà cùng quay lại nhìn.
 
 Bất kể gọi hắn là tiên sinh, sư phụ hay sơn chủ.
 

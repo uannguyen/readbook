@@ -1,5 +1,7 @@
 # Chương 811: Đêm thắp đuốc mà đi
 
+**Tóm tắt chương:** Trần Bình An đưa chín đứa trẻ lên độ thuyền Thải Y đi Đồng Diệp châu, chấp nhận để kiếm trận lấy máu kiểm tra nhằm chứng minh cả nhóm không phải yêu tộc. Hắn thuê ba phòng, dựng cấm chế che chở bọn trẻ rồi lặng lẽ luyện quyền để thích nghi với sức áp thắng sau khi rời Kiếm Khí Trường Thành. Trên đường, một con đại thận sắp đạo tiêu dựng hải thị chắn lối và đánh độ thuyền; Hoàng Lân cùng một kiếm tu Kim Đan chống trả nhưng không phá nổi cầu vồng trắng của nó. Trần Bình An âm thầm dùng thủy lôi và Trảm Hồng phù xé tan ảo cảnh, cứu cả thuyền và phi kiếm của người kia, rồi trở về phòng như chưa làm gì; Hoàng Lân dường như đoán được nên mang rượu tới cảm tạ. Hắn nói với lũ trẻ rằng mình chỉ là người hộ đạo, sẵn lòng chỉ điểm kiếm thuật, đồng thời cho Trình Triêu Lộ học những bước đầu của quyền pháp. Sau chuyến đi yên ổn, thuyền cập bến cực nam Đồng Diệp châu, nơi sơn hà còn mà vương triều cũ đã mất. Trước khi dẫn lũ trẻ xuống thuyền, Trần Bình An nhặt một nắm đất nơi đây cất vào tay áo, định mang về quê nhà.
+
 Trình Triêu Lộ và Diêu Tiểu Nghiên cùng thu dọn bát đũa sau bữa ăn. Một đứa thật lòng thích làm những việc lặt vặt ấy. Đứa còn lại tuy tuổi còn nhỏ, đã sớm nuôi chí làm người vợ hiền, giúp chồng dạy con. Còn chuyện luyện kiếm, đối với những mầm kiếm tiên của Kiếm Khí Trường Thành, cũng giống như ăn cơm, uống nước, đi ngủ. Chẳng ai vì thế mà lười biếng. Người đọc sách dưới núi ở Hạo Nhiên thiên hạ muốn thi lấy công danh cũng tự nhiên như vậy.
 
 Trần Bình An đứng dậy, đưa bát đũa cho Trình Triêu Lộ. Hắn ngẩng đầu nhìn về phía xa. Một chiếc độ thuyền vượt châu đang đi về hướng Đồng Diệp châu. Đó là một tòa lâu thuyền tiên khí lượn lờ. Linh khí quanh thuyền kết thành hình những nữ tử áo màu rực rỡ, tà váy phấp phới giữa biển mây. Trần Bình An chăm chú nhìn thêm, quả nhiên thấy trên vách thuyền có những bức họa đan thư của tiên gia, vẽ các vị cao nhân trên núi cùng thủy tiên, điện mẫu với dáng vẻ nữ tử, sống động như thật.
@@ -58,7 +60,7 @@ Hắn điều khiển phù thuyền lao đi như một vệt sét, thoáng chố
 
 Bên kia không đáp. Mấy luyện khí sĩ đang ngắm cảnh trên boong lập tức trở về chỗ ở, chẳng cần ai nhắc.
 
-Hơi nước dâng lên dọc lan can, cao hơn một trượng. Khi mây mù tan, hàng nghìn thanh trường kiếm bằng trúc xanh hiện ra. Thân kiếm xanh biếc óng ánh, đều có sắc văn đan thư thuộc nhánh Trảm Yêu của phù lục nhất đạo. Đáng nói hơn, số trúc dùng để luyện kiếm đến từ Trúc Hải động thiên, trời sinh mang đạo ý, có thể áp thắng quỷ mị núi sông và tinh quái hồ đầm. Dù không phải trúc từ mấy cây tổ ở Thanh Thần sơn, chừng ấy thanh phù kiếm đã có giá trên trời. Chẳng phải độ thuyền nào cũng mua nổi, huống chi còn luyện thành một kiếm trận hiếm có. Trúc Hải động thiên vốn rất ít bán trúc xanh ra ngoài. Trúc trên núi dù già chết, ra hoa rồi hóa bùn, họ cũng không tùy tiện đem bán.
+Hơi nước dâng lên dọc lan can, cao hơn một trượng. Khi mây mù tan, hàng nghìn thanh trường kiếm bằng trúc xanh hiện ra. Thân kiếm xanh biếc óng ánh, đều có sắc văn đan thư thuộc nhánh Trảm Yêu của phù lục nhất đạo. Đáng nói hơn, số trúc dùng để luyện kiếm đến từ Trúc Hải động thiên, trời sinh mang đạo ý, có thể áp thắng quỷ mị sơn hà và tinh quái hồ đầm. Dù không phải trúc từ mấy cây tổ ở Thanh Thần sơn, chừng ấy thanh phù kiếm đã có giá trên trời. Chẳng phải độ thuyền nào cũng mua nổi, huống chi còn luyện thành một kiếm trận hiếm có. Trúc Hải động thiên vốn rất ít bán trúc xanh ra ngoài. Trúc trên núi dù già chết, ra hoa rồi hóa bùn, họ cũng không tùy tiện đem bán.
 
 Vậy chỉ còn một khả năng. Vị phu nhân Thanh Thần sơn chưa từng rời động thiên, chưa từng lộ diện ở Hạo Nhiên thiên hạ, đã chủ động đưa một lượng lớn trúc xanh cho Văn Miếu Trung Thổ, có lẽ còn là tặng không. Tương lai có dịp, Trần Bình An nhất định phải đến Trúc Hải động thiên một chuyến.
 
@@ -66,9 +68,9 @@ Kiếm khí từ chiếc độ thuyền vượt châu tỏa ra lạnh buốt, kh
 
 Ngày trước, những độ thuyền vượt châu đi Đảo Huyền sơn phần lớn có quản sự là Nguyên Anh địa tiên giỏi sát phạt. Thậm chí có tu sĩ thượng ngũ cảnh âm thầm hoặc công khai theo thuyền hộ tống hàng hóa, đề phòng bất trắc.
 
-Những nữ tử áo màu trên vách thuyền lần lượt bước ra. Mỗi người cao ba bốn trượng, dáng vẻ thướt tha, tay cầm một thanh phù kiếm bằng trúc xanh còn được luyện chế tinh diệu hơn. Tất cả mũi kiếm đều chĩa vào người đàn ông mặc đồ võ phu trên phù thuyền. Hắn đội nón, khoác áo xanh, sau lưng đeo thanh đao hẹp, bên hông buộc bầu rượu.
+Những nữ tử áo màu trên vách thuyền lần lượt bước ra. Mỗi người cao ba bốn trượng, dáng vẻ thướt tha, tay cầm một thanh phù kiếm bằng trúc xanh còn được luyện chế tinh diệu hơn. Tất cả mũi kiếm đều chĩa vào nam tử mặc đồ võ phu trên phù thuyền. Hắn đội nón, khoác thanh y, sau lưng đeo thanh đao hẹp, bên hông buộc bầu rượu.
 
-Tu sĩ và hành khách trên độ thuyền đều nhìn về phía phù thuyền bất ngờ xuất hiện. Chín đứa nhỏ chẳng có gì đáng chú ý. Ánh mắt họ đều dừng trên người đàn ông kia.
+Tu sĩ và hành khách trên độ thuyền đều nhìn về phía phù thuyền bất ngờ xuất hiện. Chín đứa nhỏ chẳng có gì đáng chú ý. Ánh mắt họ đều dừng trên nam tử kia.
 
 Trần Bình An giơ một tay, cười nói:
 
@@ -164,7 +166,7 @@ Hắn nhắm mắt, nửa tỉnh nửa ngủ, chậm rãi đi cọc. Những nă
 
 Hai gian phòng hai bên đều yên tĩnh. Lũ trẻ chưa ai ra ngoài, Trần Bình An tiếp tục an tâm luyện quyền.
 
-Rạng sáng, độ thuyền Thải Y từ từ dừng lại. Phía dưới là mỏ ngọc trai lớn nhất Lô Hoa đảo. Thuyền sẽ đỗ một canh giờ để hành khách mua minh châu của tu sĩ đảo ấy. Mỗi người cầm một thanh trúc phù kiếm có thể ngự gió đến bãi hái ngọc trai tiên gia tạm dựng gần đó. Độ thuyền cử người dẫn đường. Ai tự ý tách đoàn, đi xa một mình, sẽ không được lên thuyền lần nữa. Muốn lang thang thì cứ một mình dạo khắp Đồng Diệp châu.
+Rạng sáng, độ thuyền Thải Y từ từ dừng lại. Phía dưới là mỏ ngọc trai lớn nhất Lô Hoa đảo. Thuyền sẽ đỗ một canh giờ để hành khách mua minh châu của tu sĩ đảo ấy. Mỗi người cầm một thanh trúc phù kiếm có thể ngự phong đến bãi hái ngọc trai tiên gia tạm dựng gần đó. Độ thuyền cử người dẫn đường. Ai tự ý tách đoàn, đi xa một mình, sẽ không được lên thuyền lần nữa. Muốn lang thang thì cứ một mình dạo khắp Đồng Diệp châu.
 
 Trần Bình An ra đầu thuyền. Hắn không định đến bãi hái ngọc trai, chỉ muốn nghe các tu sĩ trò chuyện.
 
@@ -178,7 +180,7 @@ Thấy bên lan can đã có vài người ngồi câu, Trần Bình An cũng tr
 
 Hắn nhớ đến Thôi Đông Sơn. Trước kia học trò ấy thường nói những câu không đầu không cuối, bảo rằng giấy trắng mực đen chứa ý vị thâm sâu, mỗi chữ viết đều là một cái bóng. Bao năm qua Trần Bình An vẫn chẳng hiểu được cớ gì, chỉ cảm thấy lời ấy quả thực sâu xa.
 
-Hắn ngẩng nhìn màn trời. Gió tuyết mỗi lúc một lớn. Mặt đất cách trời bao nhiêu nghìn vạn dặm, mặt trời mặt trăng treo trên ấy, cách mặt đất cũng chẳng rõ bao nhiêu nghìn vạn dặm. Bỗng hắn muốn lên màn trời nhìn một lần. Ngự gió, ngự kiếm, hay ngồi phù thuyền đều được. Nghĩ đến lũ trẻ còn ở đây, hắn tạm gác ý định.
+Hắn ngẩng nhìn màn trời. Phong tuyết mỗi lúc một lớn. Mặt đất cách trời bao nhiêu nghìn vạn dặm, mặt trời mặt trăng treo trên ấy, cách mặt đất cũng chẳng rõ bao nhiêu nghìn vạn dặm. Bỗng hắn muốn lên màn trời nhìn một lần. Ngự phong, ngự kiếm, hay ngồi phù thuyền đều được. Nghĩ đến lũ trẻ còn ở đây, hắn tạm gác ý định.
 
 Ngoài chiếc cần câu, hắn chú ý nhiều hơn đến lời các tu sĩ xung quanh. Tiếc rằng họ chỉ nói việc vặt, không nhắc gì đến thế cuộc thiên hạ.
 
@@ -190,7 +192,7 @@ Bởi vậy hắn sợ từ lúc bước khỏi Tạo Hóa quật trên Lô Hoa 
 
 Ở giữa trời đất mênh mông mà nghĩ đến chuyện ấy, giống người uống rượu ngon đến lưng chừng say, chưa gục hẳn nhưng cũng chẳng còn tỉnh táo. Bỗng có kẻ đứng cạnh cười hỏi đã say chưa, còn uống tiếp được không. Làm sao không thấy ngậm ngùi cho được?
 
-Sư huynh Thôi Sàm làm được chuyện như vậy. Huống hồ vị Đại Ly quốc sư được gọi là “Hạo Nhiên Tam Cẩm Tú” ấy còn có thể làm hơn thế. Thôi Sàm và Thôi Đông Sơn đều giỏi gom những tâm niệm đã phân tán. Khi buông ra, tâm niệm hóa thành ngàn vạn. Thu về, tất cả lại như chỉ một người đang trò chuyện. Trần Bình An sợ rằng một khắc nào đó, đám người bên cạnh sẽ dừng hết, nhập lại thành một vị nho sĩ áo xanh, tóc mai trắng tuyết, rồi cùng gọi hắn một tiếng sư huynh. Đánh thì đánh không lại, mắng cũng chẳng dám, oán thầm vài câu còn bị nhìn thấu. Bất ngờ như vậy ai chịu nổi?
+Sư huynh Thôi Sàm làm được chuyện như vậy. Huống hồ vị Đại Ly quốc sư được gọi là “Hạo Nhiên Tam Cẩm Tú” ấy còn có thể làm hơn thế. Thôi Sàm và Thôi Đông Sơn đều giỏi gom những tâm niệm đã phân tán. Khi buông ra, tâm niệm hóa thành ngàn vạn. Thu về, tất cả lại như chỉ một người đang trò chuyện. Trần Bình An sợ rằng một khắc nào đó, đám người bên cạnh sẽ dừng hết, nhập lại thành một vị nho sĩ thanh y, tóc mai trắng tuyết, rồi cùng gọi hắn một tiếng sư huynh. Đánh thì đánh không lại, mắng cũng chẳng dám, oán thầm vài câu còn bị nhìn thấu. Bất ngờ như vậy ai chịu nổi?
 
 Có tu sĩ bỗng cười lớn, nhấc mạnh cần câu. Hắn câu được một con cá đỏ lớn bằng chậu, có bốn mắt sáu chân, trên mình bám minh châu. Người ấy gỡ sáu hạt châu rồi thả con cá Lễ Thủy về biển. Một nữ tu của độ thuyền mặc váy màu nước Tương lập tức đến mua, trả một đồng tiền tiểu thử. Tu sĩ tươi cười rạng rỡ, vỗ tay với bằng hữu. Người kia chúc hắn mở hàng đại cát, chuyến đi Đồng Diệp châu chắc sẽ gặp niềm vui bất ngờ.
 
@@ -198,7 +200,7 @@ Cần câu của Trần Bình An vẫn im lìm. Hắn chẳng bận tâm. Vận 
 
 Sau đó thêm một người câu được con cá cùng loại nhưng nhiều tuổi hơn. Lần này nữ tu của độ thuyền Thải Y mua cả cá, trả ba đồng tiền tiểu thử.
 
-Trần Bình An quay đầu. Quản sự mặc áo đen, đội mũ cao đã đứng cách hắn không xa, dáng vẻ cổ kính.
+Trần Bình An quay đầu. Quản sự mặc hắc y, đội mũ cao đã đứng cách hắn không xa, dáng vẻ cổ kính.
 
 Người ấy tự giới thiệu:
 
@@ -360,7 +362,7 @@ Khi còn ở trong tiểu động thiên của cây trâm bạch ngọc, Bạch 
 
 Trần Bình An cười gật đầu với tiểu mập mạp:
 
-- Tất nhiên được. Đạo lý của quyền và kiếm vốn có chỗ thông nhau. Luyện quyền với luyện kiếm có ranh giới, nhưng đâu phải hai ngọn núi cách biệt, mãi không gặp nhau. Chúng như núi cao với dòng nước xa, một khi hai lẽ thông suốt, núi sông nương tựa, còn có thể bồi đắp thể phách và hồn phách cho nhau.
+- Tất nhiên được. Đạo lý của quyền và kiếm vốn có chỗ thông nhau. Luyện quyền với luyện kiếm có ranh giới, nhưng đâu phải hai ngọn núi cách biệt, mãi không gặp nhau. Chúng như núi cao với dòng nước xa, một khi hai lẽ thông suốt, sơn hà nương tựa, còn có thể bồi đắp thể phách và hồn phách cho nhau.
 
 Hắn quay sang những đứa khác:
 
@@ -418,7 +420,7 @@ Từ đó đường đi bình yên. Độ thuyền Thải Y vượt qua trùng t
 
 Cuối cùng, một đêm nọ, độ thuyền đáp xuống cực nam Đồng Diệp châu. Bến đò tiên gia vừa dựng lại từ đống đổ nát ấy nằm trên đất Du Châu cũ của một vương triều đã tan.
 
-Núi sông vẫn đó mà cố quốc chẳng còn, cỏ cây trong thành mọc sâu giữa mùa xuân.
+Sơn hà vẫn đó mà cố quốc chẳng còn, cỏ cây trong thành mọc sâu giữa mùa xuân.
 
 Cổ nhân từng nói, nhớ người chẳng thấy người, xuống Du Châu.
 

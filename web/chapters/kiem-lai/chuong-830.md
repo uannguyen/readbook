@@ -1,5 +1,7 @@
 # Chương 830: Cuốn lịch cũ không ai lật nổi
 
+**Tóm tắt chương:** Trần Bình An và Lưu Tiện Dương đi dọc sông Long Tu, nhắc chuyện cũ dưới cầu đá và việc Trần Bình An đã mất mối cảm ứng từng khiến hắn yên lòng suốt những năm xa quê. Từ các mối nhân duyên quanh kiếm tu Bảo Bình châu, hai người lần ra Điền Uyển, nữ tu ngồi gần cuối tổ sư đường Chính Dương sơn, có thể là kẻ âm thầm dùng tơ hồng khuấy đảo khí vận kiếm đạo và liên hệ với Thanh Phong thành; Trần Bình An lập tức nhờ Thôi Đông Sơn, Khương Thượng Chân theo dõi nàng, chưa vội ra tay. Họ còn bàn về Dương lão nhân, Lý Liễu, Nguyễn Tú và thế cờ khai thiên mà Thôi Sàm để lại, một phần bí mật chỉ có thể hiểu qua những chuyện cũ không ai đủ sức lật lại. Về ân oán với Chính Dương sơn và Thanh Phong thành, Lưu Tiện Dương muốn chia mỗi người một nơi, nhưng cuối cùng nhận lời Trần Bình An sẽ cùng đi, trong vòng không quá hai năm. Tối ấy, Trần Bình An đến nhà Lý Nhị uống rượu với gia đình Lý Liễu và Hàn Trừng Giang, rồi tới châu thành ăn vằn thắn với bằng hữu Đổng Thủy Tỉnh. Ngay tại nhà Đổng Thủy Tỉnh, Liễu Thanh Phong, Triệu Dao và người của Lễ bộ Đại Ly tìm đến; Triệu Dao chọc giận hắn bằng chuyện bịa về Ninh Diêu, kết quả bị đánh ngất rồi treo trên cây.
+
 Hai người đi ngược lên dọc bờ sông Long Tu.
 
 Lúc qua cầu đá vòm, Lưu Tiện Dương cười hỏi:
