@@ -1,5 +1,7 @@
 # Chương 853: Người cầm kiếm
 
+**Tóm tắt chương:** Sau cuộc đối diện Man Hoang, Văn Miếu triệu tập một cuộc nghị sự nội bộ với số người ít hơn, gồm các thánh hiền, đại tu sĩ và một số người trẻ tuổi, còn Trần Bình An tạm thời vắng mặt. Trên đường vào Văn Miếu, A Lương trêu Tả Hữu, Lục Chi và các vị khách; Tả Hữu gặp Mao Tiểu Đông, còn tiểu thiên sư Triệu Diêu Quang nhắc lại chuyện A Lương từng lừa mình ở Long Hổ sơn. Trịnh Cư Trung gửi mật thư cho Lưu Tụ Bảo và Úc Phán Thủy, hé lộ ông đã sắp đặt nhiều chuyến đi Man Hoang trong trăm năm tới. Vi Miểu, tân tông chủ Ngọc Khuê tông, lo Đồng Diệp châu sẽ bị các thế lực ngoài châu chia cắt và muốn giúp người trẻ của Đồng Diệp tông có đường đi. Bên dòng sông thời gian, Á Thánh hiện ra một tòa Thác Nguyệt sơn để các tu sĩ cảnh giới thứ mười bốn bước lên, còn Lễ Thánh và Bạch Trạch ở lại trò chuyện với nữ tử áo trắng cầm kiếm. Nàng nói về Kiếm chủ, kiếm linh và việc Trần Bình An đã giữ vững bản tâm khi gặp mình; Lễ Thánh cho biết các tu sĩ đỉnh cao đang trải qua một cuộc khảo nghiệm lớn. Cuối chương, khi Lễ Thánh hỏi nàng có muốn xuất kiếm với Thác Nguyệt sơn hay không, nàng đáp sẽ nghe theo Trần Bình An, bởi giờ hắn mới là người cầm kiếm.
+
 Học Cung thư viện hơn tám mươi vị thánh hiền, sơn trưởng, còn phải tham gia một hồi nghị sự nội bộ văn miếu.
 
 Ngoại trừ một nhúm người ngoài Văn Miếu tiếp tục cuộc nghị sự này, những người còn lại tạm thời không được rời đi, cần tiếp tục ở lại Phán Thủy huyện thành chờ đợi an bài cụ thể của Văn Miếu.
@@ -8,9 +10,9 @@ Cuộc nghị sự quy mô nhỏ này đã ít đi một nửa, nhưng có thêm
 
 Trần Bình An không biết tung tích, bốn người lấy thân phận kiếm tu Kiếm Khí Trường Thành tham dự nghị sự đều ở đây.
 
-Cách cửa lớn văn miếu còn có chút xa, có thể là Lễ Thánh cố ý gây ra, dù sao cần mở ba trận nghị sự, để cho người ta th* d*c một hơi, có thể ở trên đường nói chuyện phiếm vài câu, không đến mức luôn căng thẳng tiếng lòng.
+Cửa lớn Văn Miếu còn cách một quãng, có lẽ Lễ Thánh cố ý để mọi người có thời gian thở dốc, trò chuyện đôi câu trên đường giữa ba cuộc nghị sự, khỏi phải luôn căng thẳng.
 
-A Lương bóp cổ tay tiếc nuối, vẻ mặt ghét bỏ nhìn trái phải bên cạnh cùng Tề Đình Tể, thầm oán không thôi, "Ta không giống với hai người các ngươi. Không thể xem ta là nửa cảnh giới thứ mười bốn sao."
+A Lương tiếc nuối nhìn Tả Hữu bên cạnh và Tề Đình Tể, vẻ mặt ghét bỏ, oán thán: "Ta không giống hai người các ngươi. Không thể tính ta là nửa người cảnh giới thứ mười bốn sao?"
 
 Lục Chi cười lạnh nói: "Chờ ta phá cảnh, coi như chúc mừng ngươi rơi xuống cảnh giới."
 
@@ -66,7 +68,7 @@ Lúc trước rời sân, Hàn lão phu tử còn nói rõ, hôm nay nội dung 
 
 Bắc Câu Lô Châu Hỏa Long chân nhân, Bảo Bình Châu Tống Trường Kính, Nam Bà Sa Châu Trần Thuần Hóa, Ngai Ngai châu Lưu Tụ Bảo, Phù Diêu châu Lưu Thuế, Lưu Hà Châu Thông Thông, Đồng Diệp Châu Vi Miểu.
 
-Chỉ là Kim Giáp châu kia, sao lại là quốc sư của vương triều Thiệu Nguyên kia Quắc Phác?
+Chỉ là đại diện Kim Giáp châu, sao lại là quốc sư vương triều Thiệu Nguyên Cù Phác?
 
 Ngoài ra bên cạnh Hàn lão phu tử là hai vị lão tổ sư Binh gia Khương, Úy.
 
@@ -100,7 +102,7 @@ Hứa Bạch, Lâm Quân Bích, Long Hổ Sơn Tiểu Thiên Sư ở bên trong 
 
 Những thiên chi kiêu tử tuổi còn trẻ này, cách A Lương bốn vị kiếm tu này gần nhất.
 
-A Lương day day cằm, âm thầm chọc chọc d*m đ*ng kia, nhỏ giọng nói: "Tả Hữu?"
+A Lương day cằm, lén huých Tả Hữu, nhỏ giọng gọi: "Tả Hữu?"
 
 Tả Hữu liếc mắt nhìn mộc mạc, nói: "Hắn cùng tiên sinh là quân tử chi tranh trên học vấn."
 
@@ -132,7 +134,7 @@ Mao Tiểu Đông cung kính gật đầu nói: "Tả sư huynh dạy phải."
 
 Nếu Thôi Đông Sơn thấy một màn như vậy, có thể tức giận đến giơ chân. Mao Tiểu Đông ở Thôi Đông Sơn bên kia, tính tình cũng không tốt như vậy.
 
-Trước kia học ở Văn Thánh nhất mạch, Mao Tiểu Đông trời sinh tính tình ngay thẳng, thích dựa vào lý lẽ để tranh luận, học vấn trái phải thật ra lớn hơn hắn, nhưng mà không giỏi ăn nói, rất nhiều đạo lý, trái phải sớm đã hiểu rõ, nhưng chưa chắc có thể nói thấu triệt, Mao Tiểu Đông lại gân cốt, cho nên thường xuyên ở bên kia lải nhải không dứt, nói những lời như bánh xe không có đầu óc, trái phải sẽ động thủ, khiến hắn câm miệng.
+Trước kia học ở Văn Thánh nhất mạch, Mao Tiểu Đông trời sinh tính tình ngay thẳng, thích dựa vào lý lẽ để tranh luận, học vấn Tả Hữu thật ra lớn hơn hắn, nhưng mà không giỏi ăn nói, rất nhiều đạo lý, trái phải sớm đã hiểu rõ, nhưng chưa chắc có thể nói thấu triệt. Mao Tiểu Đông lại cứng đầu, cho nên thường xuyên ở bên kia lải nhải không dứt, nói những lời như bánh xe không có đầu óc, Tả Hữu sẽ động thủ, khiến hắn câm miệng.
 
 A Lương nghiêm trang nói: "Tiểu Đông à, hôm nay xương cốt còn cứng rắn khỏe nhỉ? Nhất định phải chịu đến lúc Lễ Ký học cung tế tửu thoái vị. Thật sự không được, ta nơi này có vài vò rượu thuốc che giấu nhiều năm, đều là ta năm xưa làm khách đáp lễ của Bách Thảo Phúc Địa, ngươi cầm đi bồi bổ. Nhớ làm người phải giảng lương tâm, về sau làm học cung đại tế tửu, phải giúp A Lương ca ca bênh vực lẽ phải."
 
@@ -140,7 +142,7 @@ Quan trường có quy củ của quan trường, trên núi có quy củ của 
 
 Văn miếu cũng có con đường thăng cấp của văn miếu. Hiền nhân quân tử thánh nhân bồi tự, Sơn Trưởng Ti Nghiệp Tế Tửu giáo chủ.
 
-Mao Tiểu Đông không đáp lời, chỉ yên lặng đi theo bên cạnh trái phải.
+Mao Tiểu Đông không đáp lời, chỉ yên lặng đi theo bên cạnh Tả Hữu.
 
 Tả Hữu nhíu mày nói: "Đi theo bên chúng ta làm gì, ngươi là kiếm tu?"
 
@@ -152,7 +154,7 @@ Gia tặc khó phòng bị.
 
 A Lương xì một tiếng khinh miệt, "Ngươi là ai? Bớt lôi kéo làm quen với ta. Ta chưa từng đi Long Hổ sơn, càng không quen biết với Thiên Sư phủ các ngươi."
 
-Vị tiểu thiên sư kia lập tức nhìn về phía trái phải, bởi vì dù sao đã nhận được câu trả lời chắc chắn của A Lương, nói chia năm năm không được, nếu chia tám hai, có thể làm.
+Vị tiểu thiên sư kia lập tức nhìn về phía Tả Hữu, bởi vì dù sao đã nhận được câu trả lời chắc chắn của A Lương, nói chia năm năm không được, nếu chia tám hai, có thể làm.
 
 Quý nhân vàng tím tên là Triệu Diêu Quang này, hơn một trăm tuổi, cho nên A Lương năm đó lần đầu tiên thừa dịp gió đen trăng sáng du lịch Thiên Sư Phủ, lúc ấy tiểu Thiên Sư còn kéo theo hai cái nước mũi nho nhỏ, buổi tối ngủ không được, cầm trong tay một thanh kiếm gỗ đào nhỏ do mình bổ ra, tính hàng yêu trừ ma bắt quỷ, kết quả A Lương tự xưng là đạo lữ "Luyện Chân" của Thiên Sư Phủ Thập Vĩ Thiên Hồ kia, vừa thấy hợp ý, hai bên gặp mặt liền thành bạn vong niên, đứa nhỏ đeo cho A Lương, lại giúp đỡ chỉ đường, hai bên đó là một đường đi dạo, một đường thu hoạch, trong hai tay áo tiểu đạo đồng, đó là đầy ắp sự nghiệp.
 
@@ -168,7 +170,7 @@ Chỉ là Luyện Chân cô nương của hắn, bởi vì thân phận, bị v�
 
 Vừa dùng sức lau nước mũi, lau trên vai hán tử kia, vừa nói A Lương đại ca ngươi chờ, ta khẳng định giúp ngươi đem phong thư tình kia giao cho hồ nương nương, nhất định khiến hai người các ngươi gương rách lại lành.
 
-Về phần A Lương lúc ấy nói nhân sinh h*m m**n, nam nữ bình thường. Nhưng phong lưu cùng hạ lưu, ý chỉ là khác nhau rất lớn, một chữ khác nhau, cách biệt một trời một vực.
+Về phần A Lương lúc ấy nói nhân sinh ham muốn, nam nữ bình thường. Nhưng phong lưu cùng hạ lưu, ý chỉ là khác nhau rất lớn, một chữ khác nhau, cách biệt một trời một vực.
 
 Đứa nhỏ nghe cũng không quá rõ, chỉ là cảm thấy rất có đạo lý, đúng là người đọc sách mới có thể nói ra miệng. Thiên Sư Phủ nhà mình tàng thư vô số, nhưng lật khắp thư tịch, cũng không có cách nói này.
 
@@ -248,13 +250,13 @@ Trịnh Cư Trung cười nói: "Có."
 
 Lưu Tụ Bảo quyết tâm muốn hỏi cho ra nhẽ: "Trịnh tiên sinh định đi về hướng nào?"
 
-Trịnh Cư Trung đưa ra một đáp án khiến Úc Phán nước run rẩy.
+Trịnh Cư Trung đưa ra một đáp án khiến Úc Phán Thủy run rẩy.
 
 "Trong vòng trăm năm, đi qua ba lần. Ngươi là hỏi lần nào?"
 
 Lưu Tụ Bảo không hỏi thêm nữa.
 
-Úc Phán Nước thích đánh cờ không biết từ đâu nhớ tới một cách nói.
+Úc Phán Thủy thích đánh cờ không biết từ đâu nhớ tới một cách nói.
 
 Giả thiết ba người Trịnh Cư Trung, Thôi Sàm, Tề Tĩnh Xuân đàm luận sự tình.
 
@@ -264,7 +266,7 @@ Ba người cứ như vậy nói xong một việc.
 
 Nếu có người ngoài dự thính, hoặc là không hiểu, hoặc là giả vờ hiểu. Dù sao cũng không hiểu.
 
-Phập phác.
+Cù Phác.
 
 Quốc sư sắp từ nhiệm vương triều Thiệu Nguyên, đi Kim Giáp Châu.
 
@@ -272,21 +274,21 @@ Vị nho sinh Á Thánh nhất mạch này, không có leo lên ở trong văn m
 
 Nhưng âm thần của hắn, thực ra đã xuất khiếu đi xa hơn trăm năm, vượt châu kinh doanh một đỉnh núi tiên gia.
 
-Lúc này, Vi Huỳnh vẫn có vẻ hơi cô đơn.
+Lúc này, Vi Miểu vẫn có vẻ hơi cô đơn.
 
 Nhưng so với lúc vừa mới chạy tới nghị sự, vị tông chủ Ngọc Khuê Tông "Cửa có thể giăng lưới bắt chim" như hắn, ít nhất đã có người chủ động nói chuyện phiếm với hắn vài câu.
 
-Đối với những chuyện này, Vi Huỳnh không quan tâm.
+Đối với những chuyện này, Vi Miểu không quan tâm.
 
 Hắn hiện tại chỉ quan tâm một sự kiện, văn miếu sẽ xử trí Đồng Diệp tông quê quán phương bắc như thế nào.
 
 Nếu thuần túy đứng ở góc độ tông chủ Ngọc Khuê Tông, đương nhiên hy vọng Đồng Diệp tông phong sơn ngàn năm, người từng là người đứng đầu một châu, Đồng Diệp Tông không có nửa điểm cơ hội quật khởi.
 
-Nhưng nếu đứng ở góc độ tu sĩ Đồng Diệp Châu, thật ra từ đáy lòng Vi Tránh cảm thấy đám người trẻ tuổi kia của Đồng Diệp tông, hẳn là mỗi người đều có một phần tiền đồ tốt đẹp.
+Nhưng nếu đứng ở góc độ tu sĩ Đồng Diệp Châu, thật ra từ đáy lòng Vi Miểu cảm thấy đám người trẻ tuổi kia của Đồng Diệp tông, hẳn là mỗi người đều có một phần tiền đồ tốt đẹp.
 
 Ngọc Khuê Tông, không đủ lớn.
 
-Hẳn là dõi mắt khắp một châu. Cho nên Vi Tránh tính giúp Đồng Diệp tông một phen.
+Hẳn là dõi mắt khắp một châu. Cho nên Vi Miểu tính giúp Đồng Diệp tông một phen.
 
 Muốn một lần nữa hình thành thế đóng cửa đối với Đồng Diệp châu. Chỉ bằng Ngọc Khuê Tông, nhất định không làm được. Về phần sau khi đóng cửa, lại mở cửa như thế nào, ở chung với Hạo Nhiên Bát Châu, Ngọc Khuê Tông định đoạt như thế nào.
 
@@ -294,7 +296,7 @@ Việc này rất khó.
 
 Nhưng nếu bước đầu tiên còn chưa bước ra, sẽ vẫn luôn khó đi xuống, tình thế Đồng Diệp châu sẽ càng ngày càng hiểm trở.
 
-Bên Khu Sơn Độ, chỉ riêng một khách khanh Ngai Ngai châu Lưu thị Từ Sưởng đã là một loại uy h**p cực lớn. Lại càng không nói tới việc Bảo Bình châu và Bắc Câu Lô Châu thẩm thấu, thế như chẻ tre, hầu như mỗi vương triều dưới núi Đồng Diệp Châu đều trở thành "Phong thuộc".
+Bên Khu Sơn Độ, chỉ riêng một khách khanh Ngai Ngai châu Lưu thị Từ Sưởng đã là một loại uy hiếp cực lớn. Lại càng không nói tới việc Bảo Bình châu và Bắc Câu Lô Châu thẩm thấu, thế như chẻ tre, hầu như mỗi vương triều dưới núi Đồng Diệp Châu đều trở thành "Phong thuộc".
 
 Nếu núi sông một châu có thể hiển hóa thành đạo tâm nào đó, đợi núi sông Đồng Diệp châu tan thành từng mảnh nhỏ, trên núi dưới núi đều có thể xây dựng lại, thật ra càng là một loại sụp đổ hoàn toàn.
 
@@ -326,7 +328,7 @@ A Lương thì thông qua Thác Nguyệt Sơn đi một chuyến Phật quốc p
 
 Á thánh sau khi xuất hiện ở Thác Nguyệt sơn, đánh nát hơn phân nửa cấm chế hộ sơn, Kiếm Khí Trường Thành mới đi. Chẳng qua lúc ấy Trần Bình An đã không ở đầu tường, bị Thôi Sàm ném đến Lô Hoa Đảo Tạo Hóa Quật.
 
-Cho nên vị Á Thánh này gặp được Hạo Nhiên Tú Hổ một lần cuối cùng. Hình như Thôi Giác đang chờ Á Thánh xuất hiện.
+Cho nên vị Á Thánh này gặp được Hạo Nhiên Tú Hổ một lần cuối cùng. Hình như Thôi Sàm đang chờ Á Thánh xuất hiện.
 
 Song phương ngồi ở đầu tường đàm đạo, hàn huyên về trận tranh đoạt ba bốn năm đó.
 
@@ -400,13 +402,13 @@ Vị trì kiếm giả này, quá nửa là không ngại chọn trúng người
 
 Thứ nàng cần là một người cầm kiếm có thể giữ vững được bản tâm.
 
-Năm đó thiếu niên có thể dùng "đánh giết" kiếm linh trong lòng Trữ Diêu, hôm nay kiếm tu trẻ tuổi, có thể lấy kiếm linh "đánh giết" kiếm chủ.
+Năm đó thiếu niên có thể dùng "đánh giết" kiếm linh trong lòng Ninh Diêu, hôm nay kiếm tu trẻ tuổi, có thể lấy kiếm linh "đánh giết" kiếm chủ.
 
-Nàng cần con đường này vạn năm không đổi, một mực lên cao, dần dần l*n đ*nh, cuối cùng lên trời.
+Nàng cần con đường này vạn năm không đổi, một mực lên cao, dần dần lên đỉnh, cuối cùng lên trời.
 
 Nàng nói: "Là người khác hỗ trợ chọn lựa, ta lúc ấy chỉ là nhàm chán."
 
-Bốn thanh tiên kiếm mà Ngô Sương giáng xuống kia, đều là kiếm mô phỏng.
+Bốn thanh tiên kiếm Ngô Sương Hàng tạo ra đều là kiếm mô phỏng.
 
 Trên thực tế bốn thanh tiên kiếm sớm nhất, đều là kiếm mô phỏng.
 
@@ -438,7 +440,7 @@ Ví dụ như năm đó một thiếu niên giầy rơm lưng đeo sọt, lén l
 
 Để thiếu niên không còn thú vị như trước nữa, hình như là thế đạo này.
 
-Nàng một tay lòng bàn tay chống chuôi kiếm, mắt nhìn Bạch Ngọc Kinh nhị chưởng giáo ở đỉnh núi Tora Nguyệt.
+Nàng một tay lòng bàn tay chống chuôi kiếm, mắt nhìn Bạch Ngọc Kinh nhị chưởng giáo ở đỉnh núi Thác Nguyệt.
 
 Thật sự là vô địch?
 

@@ -1,5 +1,7 @@
 # Chương 855: Đi ngang
 
+**Tóm tắt chương:** Trần Bình An gặp lại Lý Bảo Bình bên bờ nước, nhận ra cô bé áo đỏ năm xưa đã trưởng thành nhưng vẫn trò chuyện với hắn thân thiết như trước. Hai người vừa câu cá vừa nhắc chuyện chuyến đi thuở nhỏ, chuyện Lý Hòe, Lý Hi Thánh và vị kỳ thủ Thiệu Nguyên đang bày lôi đài ở Ngao Đầu sơn. Lý Bảo Bình xin lỗi vì vắng mặt trong hai lễ thắp hương ở núi Lạc Phách; Trần Bình An nói đã dành cho nàng chỗ đọc sách và muốn dựng thư lâu trên núi khi nàng chọn được nơi ưng ý. Hắn hỏi nàng có từng bị bắt nạt trên đường du học, rồi gặp Lý Hi Thánh cùng Chu Lễ, Quế phu nhân, Hạ Tiểu Lương và Cố Thanh Chỉ đi ngang. Sau khi đoàn người rời đi, Trần Bình An định gọi Lý Hòe tới gặp, đồng thời để ý một nam tử trâm hoa nhìn Lý Bảo Bình với ý đồ không đứng đắn. Gã khiêu khích, hắn lập tức chế ngự phi kiếm ngăn cản và ném gã qua lại hai bờ sông, khiến cả hai nhóm khách đều kinh ngạc. Một lão kiếm tu từng đến Kiếm Khí Trường Thành nhận ra thân phận Ẩn Quan của hắn, kính cẩn chào hỏi và nhắc lại tình nghĩa của những kiếm tu với người từng giữ thành.
+
 Hai bên gặp lại nhau giữa non xanh nước biếc, không còn là thiếu niên cùng tiểu cô nương nữa.
 
 Nghe Lý Bảo Bình lớn tiếng chào hỏi, Trần Bình An cười gật đầu, trêu ghẹo: "Đều biết uống rượu rồi? Không cần che đậy, tiểu sư thúc cũng là tửu quỷ."
@@ -42,7 +44,7 @@ Nhớ tới chuyện cũ năm xưa, Lý Bảo Bình đột nhiên cảm thấy L
 
 Lý Bảo Bình đem sọt cá một lần nữa để vào trong nước, nhẹ giọng hỏi: "Ca ta hôm nay cũng du lịch ở bên này, tiểu sư thúc thấy không?"
 
-Trần Bình An thầm nghĩ: "Không đâu, ta đến bên này chưa được mấy ngày, vẫn ở trong rừng công đức, ở cùng với tiên sinh sư huynh, sau đó đi Vấn Thăng huyện thành Phán Thủy một chuyến, vừa thấy A Lương và Lý Hòe, sau đó không để ý một chút đã xách đi tham gia nghị sự. Trong lúc nghị sự, vụng trộm hỏi Mao sư huynh, nghe nói ngươi ở bên núi Ngao Đầu bên kia, ta vừa tới bên này câu cá không bao lâu, vốn định câu thêm canh giờ nữa, liền đi tìm ngươi."
+Trần Bình An thầm nghĩ: "Không đâu, ta đến bên này chưa được mấy ngày, vẫn ở trong rừng công đức, ở cùng với tiên sinh sư huynh, sau đó đi bến Vấn Tân ở huyện Phán Thủy một chuyến, vừa thấy A Lương và Lý Hòe, sau đó không để ý một chút đã xách đi tham gia nghị sự. Trong lúc nghị sự, vụng trộm hỏi Mao sư huynh, nghe nói ngươi ở bên núi Ngao Đầu bên kia, ta vừa tới bên này câu cá không bao lâu, vốn định câu thêm canh giờ nữa, liền đi tìm ngươi."
 
 Trần Bình An bất tri bất giác, sẽ mang sự tình nói rất chi tiết.
 
@@ -50,7 +52,7 @@ Có thể là ở Lý Bảo Bình bên này, tiểu sư thúc này của hắn q
 
 Thật ra Trần Bình An tính mượn cơ hội hiếm có tham gia nghị sự này, phải đi làm không ít chuyện. Ví dụ như bái phỏng Địa Phong Hỏa Long Chân Nhân, cảm tạ chỉ Huyền Phong Viên Linh điện lần trước xem lễ tặng.
 
-Đồng thời còn cần chủ động tới nhà làm khách, tự mình tìm đến gia chủ Úc thị, cũng là cảm ơn, nước Úc Phán đã từng tặng cho Bùi Tiền một con dao rọc giấy trúc vàng, là vật gang tấc giá trị liên thành. Ngoài ra, Úc dinh Thủy vị thái thượng hoàng Huyền Mật vương triều này ở Bảo Bình Châu và Đồng Diệp Châu đều có dấu vết tiền tài hoặc sâu hoặc cạn, nghe Thôi Đông Sơn nói vị mỹ nhân Úc Tuyết Châu này là tụ bảo bồn, đều là lão bằng hữu trượng nghĩa khinh tài. Nếu đã như vậy, rất nhiều chuyện đều có thể đàm phán, sớm mở rộng ra, giới hạn rõ ràng, so với ôm chân phật chuyện tới trước mắt, có thể bớt đi rất nhiều phiền toái.
+Hắn còn muốn chủ động đến thăm gia chủ Úc thị để cảm ơn. Úc Phán Thủy từng tặng Bùi Tiền một con dao rọc giấy bằng trúc vàng, là vật gang tấc giá trị liên thành. Vị thái thượng hoàng vương triều Huyền Mật này cũng có nhiều khoản đầu tư ở Bảo Bình châu và Đồng Diệp châu. Nghe Thôi Đông Sơn nói, lão bằng hữu trượng nghĩa khinh tài ấy đúng là một kho tiền. Nếu đã vậy, nhiều chuyện nên bàn sớm, phân rõ giới hạn, sẽ bớt phiền toái hơn là đến lúc nước tới chân mới nhảy.
 
 Diêu lão nhân từng nói, có việc thắp hương, không bằng Mùng Một Mười Lăm chạy thêm mấy chuyến, bình thường đi đường xa, dễ dàng qua cuối năm.
 
@@ -76,7 +78,7 @@ Trần Bình An biết đối phương khi còn trẻ, chính là thần đồng
 
 Vị Tưởng Kỳ Thánh danh chấn nửa châu này, đại khái đến nay còn không rõ ràng lắm, Ẩn Quan trẻ tuổi Kiếm Khí Trường Thành, thật ra "Ngưỡng mộ đã lâu" đối với hắn.
 
-Lý Bảo Bình cười ha ha nói: "Dù sao lôi kéo Lâm Quân Bích cùng nhau thủ lôi, chính là không đánh cờ với Lâm Quân Bích, về sau đợi đến khi Phó câm thật sự lên núi, liền vội vàng nhường hiền, cho Úc Thanh Khanh ngồi xuống, bản thân hắn không thấy bóng người, cũng không đứng một bên xem cuộc chiến, về sau Phó chớ đi, hắn liền hiện thân, giúp đỡ Úc Thanh Khanh xem lại, nơi này thần tiên ơi là nơi thần tiên a, không lý không ổn a, xem ra, nghe khẩu khí, đừng nói là Tiểu Bạch Đế, cho dù là Trịnh thành chủ tự mình lên núi, cũng có thể đánh ngang tay."
+Lý Bảo Bình cười ha ha: "Hắn kéo Lâm Quân Bích cùng giữ lôi đài mà chẳng chịu đánh với Lâm Quân Bích. Đến khi Phó Cấm lên núi, hắn vội nhường chỗ cho Úc Thanh Khanh rồi biến mất, ngay cả đứng xem cũng không dám. Phó Cấm vừa đi, hắn lại hiện ra giúp Úc Thanh Khanh xem lại ván cờ, chỗ này thần tiên, chỗ kia sai lầm. Nghe giọng điệu ấy, đừng nói Tiểu Bạch Đế, có khi Trịnh thành chủ đích thân lên núi hắn cũng đánh ngang tay được."
 
 Trần Bình An cười tủm tỉm nói: "Bằng không ngươi cho rằng, vị Tưởng Kỳ Thánh này ở quê hương Thiệu Nguyên Kinh thành của hắn, một năm thắng một vị kỳ đãi chiếu, suốt bảy năm, không một lần thất bại, thật ra đều là hiển lộ kỳ lực, cái này phải chuẩn xác khám nghiệm kỳ lực, tỉ mỉ chọn lựa đối thủ, còn cần đủ da mặt, ngoài bàn cờ, lại là danh thủ quốc gia trong tay, lại nhanh chóng tìm rượu uống, mang mình xử lý đến mức tóc tai bù xù, nương hơi rượu, dưới ánh mắt của mọi người, uyển chuyển từ chối thân phận kỳ đãi chiếu hoàng đế ban cho, thực cuồng sĩ, dũng mãnh cỡ nào, khí khái lẫm lẫm, ta nếu là hoàng đế bệ hạ Thiệu Nguyên vương triều, trực tiếp tặng hắn một tấm biển chữ vàng, vai sắt gánh đạo nghĩa."
 
@@ -210,9 +212,9 @@ Cũng chưa chắc? Nhưng cũng chưa chắc. Có thể trong mọi người, �
 
 Hoặc là chỉ bởi Trần Bình An xuất hiện, lão phu tử Vương Nguyên Chương trên thuyền hàng đêm, cùng với Kiếm Tiên Phó Linh Thanh tông chủ Đồng Diệp tông kia, đã là sinh tử khác biệt hai bên, vẫn có thể như có thể xa xa gặp lại.
 
-Về phần Phù Nhan phu nhân lúc trước xa xa nhìn thấy mình, không lên tiếng kêu gọi quay đầu bước đi, Trần Bình An cũng chỉ coi như hồn nhiên không biết.
+Về phần Hoán Nhan phu nhân lúc trước xa xa nhìn thấy mình, không lên tiếng kêu gọi quay đầu bước đi, Trần Bình An cũng chỉ coi như hồn nhiên không biết.
 
-Rất tốt, bởi vì bên cạnh Dục Nhan phu nhân, hình như còn có một vị Hoa Thần xuất thân từ phúc địa Bách Hoa. Bằng không gặp mặt, còn có thể thế nào, trò chuyện thời tiết hôm nay không tệ, ăn cơm chưa?
+Rất tốt, bởi vì bên cạnh Hoán Nhan phu nhân, hình như còn có một vị Hoa Thần xuất thân từ phúc địa Bách Hoa. Bằng không gặp mặt, còn có thể thế nào, trò chuyện thời tiết hôm nay không tệ, ăn cơm chưa?
 
 Đợi sau khi Lý Bảo Bình xuất hiện.
 
@@ -342,7 +344,7 @@ Quế phu nhân quay đầu.
 
 Lão hán chèo thuyền lập tức câm miệng.
 
-Cố Thanh Y này, hoặc là nói tiên lục, kỳ thật đã lâu không lộ diện ở Trung Thổ Thần Châu, chưa từng nghĩ tái hiện giang hồ, lại không làm cho người ta thất vọng nửa điểm, ở bên kia huyện thành Phán Thủy lần nữa nhất chiến thành danh, dăm ba câu, đem Trịnh Cư Trung, Hàn Tiếu Sắc, Liễu Xích Thành, Phó câm, toàn bộ mắng chửi hắn mấy lần.
+Cố Thanh Chỉ, hay vị tiên lục ấy, đã lâu không lộ diện ở Trung Thổ Thần Châu. Không ngờ vừa tái xuất, hắn lại nổi danh ở huyện Phán Thủy: dăm ba câu đã mắng cả Trịnh Cư Trung, Hàn Tiếu Sắc, Liễu Xích Thành lẫn Phó Cấm.
 
 Không nói luận bàn đạo pháp, chỉ nói chửi nhau, giống như cả tòa Bạch Đế thành đều bị hắn tận diệt.
 
@@ -374,21 +376,21 @@ Cố Thanh Chỉ cẩn thận từng li từng tí hô lên một cái nickname:
 
 Quế phu nhân luôn luôn khí thái ung dung trả lời một chữ, "Cút."
 
-Rốt cục cũng nói chuyện được rồi? Cố Thanh Y đúng là có chút thụ sủng nhược kinh, xê dịch bước chân, vừa xoa xoa tay, vừa cười đáp: "Được rồi."
+Rốt cục cũng nói chuyện được rồi? Cố Thanh Chỉ đúng là có chút thụ sủng nhược kinh, xê dịch bước chân, vừa xoa xoa tay, vừa cười đáp: "Được rồi."
 
-Cố Thanh Chỉ lúc trước sở dĩ phá lệ nói vài lời hay, ngoại trừ bên người Quế phu nhân, quả thật có chút hối hận ruột xanh, năm đó không nên nói cái gì "Đừng phá hỏng đại đạo của ta" với thiếu niên kia, mà nên thành tâm thành ý, cùng thiếu niên kia khiêm tốn thỉnh giáo một ít môn đạo tình yêu nam nữ. Bằng không một tên chân đất bộ dáng cũng không tuấn tú, tuổi còn nhỏ, đã có thể lừa gạt Trữ Diêu? Cho nên những lời lúc trước của Cố Thanh Chỉ, là tính toán trước tiên làm tốt chăn gối, sau đó lại lén lút tìm Trần Bình An một chuyến, mời hắn uống rượu cũng được, gọi hắn Trần huynh cũng được.
+Cố Thanh Chỉ lúc trước sở dĩ phá lệ nói vài lời hay, ngoại trừ bên người Quế phu nhân, quả thật có chút hối hận ruột xanh, năm đó không nên nói cái gì "Đừng phá hỏng đại đạo của ta" với thiếu niên kia, mà nên thành tâm thành ý, cùng thiếu niên kia khiêm tốn thỉnh giáo một ít môn đạo tình yêu nam nữ. Bằng không một tên chân đất bộ dáng cũng không tuấn tú, tuổi còn nhỏ, đã có thể lừa gạt Ninh Diêu? Cho nên những lời lúc trước của Cố Thanh Chỉ, là tính toán trước tiên làm tốt chăn gối, sau đó lại lén lút tìm Trần Bình An một chuyến, mời hắn uống rượu cũng được, gọi hắn Trần huynh cũng được.
 
 Lý Hi Thánh cười hỏi: "Như thế nào?"
 
 Chu Lễ cười đáp: "Bớt nói chuyện nhàn nhã, tĩnh tu có thể vĩnh niên. Ngoài ra lợi hại ở chỗ là đi lại với người khác, không quan tâm giao tình vui vẻ, không có chán ghét lâu.
 
-Xa xa Uyên Ương, thiếu nữ tên gọi Thụy Phượng Nhi không nhịn được hỏi lần nữa: "Hoắc Nhan tỷ tỷ, người kia là ai vậy, sao tỷ lại sợ hắn vậy? Rõ ràng nhận ra hắn, tránh hắn làm gì."
+Xa xa Uyên Ương, thiếu nữ tên gọi Thụy Phượng Nhi không nhịn được hỏi lần nữa: "Hoán Nhan tỷ tỷ, người kia là ai vậy, sao tỷ lại sợ hắn vậy? Rõ ràng nhận ra hắn, tránh hắn làm gì."
 
-Cách thanh sam kia có chút xa, Cù Nhan phu nhân cười nói: "Ta sợ hắn? Đùa sao."
+Cách thanh sam kia có chút xa, Hoán Nhan phu nhân cười nói: "Ta sợ hắn? Đùa sao."
 
-Thiếu nữ bỗng nhiên tỉnh ngộ, "Tố Nhan tỷ tỷ, chẳng lẽ là ngươi thích hắn?!"
+Thiếu nữ bỗng nhiên tỉnh ngộ, "Hoán Nhan tỷ tỷ, chẳng lẽ là ngươi thích hắn?!"
 
-Dục Nhan phu nhân trợn mắt há hốc mồm, vội vàng đưa tay che miệng nha đầu ngốc này, "Đừng nói lung tung!"
+Hoán Nhan phu nhân trợn mắt há hốc mồm, vội vàng đưa tay che miệng nha đầu ngốc này, "Đừng nói lung tung!"
 
 Nghe xong tên kia, nàng ít nhất phải bồi thường một tòa hoa viên mai.
 
@@ -406,7 +408,7 @@ Mà là hai nhóm người đều vừa vặn mượn cơ hội này, lại đá
 
 Chủ động xưng hô Quế phu nhân là "Quế Di".
 
-Còn được Cố Thanh Y đại danh đỉnh đỉnh khen ngợi một trận, tiểu tử, có tiền đồ, không nhìn lầm người, liền không dạy bảo.
+Còn được Cố Thanh Chỉ đại danh đỉnh đỉnh khen ngợi một trận, tiểu tử, có tiền đồ, không nhìn lầm người, liền không dạy bảo.
 
 Hiển nhiên là lời lẽ của trưởng bối trên núi và nửa vãn bối nhà mình.
 

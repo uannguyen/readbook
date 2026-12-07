@@ -1,8 +1,10 @@
 # Chương 872: Tiếng lòng
 
+**Tóm tắt chương:** Ở Sơn Hải tông, Trần Bình An gặp lại nữ thần cầm kiếm; nàng kể nơi này từng là chiến trường thượng cổ và báo rằng tương lai sẽ có người đủ sức tranh ngôi đệ nhất với Ninh Diêu ở thiên hạ ngũ sắc. Hai người bàn về cái chết của thần linh mặc giáp, sự ràng buộc của kim thân và tự do của con người, rồi nàng thật sự rời đi luyện kiếm. Trần Bình An thử bắt chước độn pháp của nàng nhưng đâm vào đại trận Sơn Hải tông, sau đó lên thuyền hàng đêm gặp lại Ninh Diêu, Bùi Tiền, Chu Mễ Lạp và đồng tử tóc trắng. Hắn nhận mình đã thua Tào Từ trong trận hỏi quyền, song quyền ý càng tinh luyện, đồng thời nghe Ninh Diêu thuật lại lời cảnh báo của Hình Quan Hào Tố. Chủ thuyền Trương phu tử ngỏ ý để hắn tiếp nhận chức thành chủ Linh Tê thành, đồng ý cho hắn mở cửa hàng và trao phù lục để sau này tự gọi thuyền. Trần Bình An ngẫm về những kẻ đang mưu tính sau lưng mình, rồi định dạy Bùi Tiền một môn quyền pháp; nàng lại không dám ra quyền với sư phụ nên hắn chuyển sang biểu diễn cùng đồng tử tóc trắng cho nàng quan sát. Ninh Diêu nhớ cuộc trò chuyện riêng với Bùi Tiền về trường học thuở nhỏ, Thôi gia gia và cách Trần Bình An đã dạy nàng đối diện thế giới. Cuối chương, Trần Bình An mở bức họa thời gian, nhìn thấy một gia đình đoàn tụ và một đứa trẻ mang sọt đau đớn giữa tiếng gọi “đừng chết”, nhưng khi tỉnh lại hắn không nhớ nổi người nói là ai.
+
 Ba người rời đi, chỉ để lại một Trần Bình An thuộc về người ngoài Sơn Hải tông, một mình ngồi ở bên vách đá nhìn về phương xa.
 
-Chỗ vực biển nhân gian giáp giới, tứ cố sơn quang tiếp thủy quang, thanh sam bối kiếm viễn du khách, thanh phong minh nguyệt do ta quản.
+Nơi vách núi giáp biển, tứ cố sơn quang tiếp thủy quang, thanh sam bối kiếm viễn du khách, thanh phong minh nguyệt do ta quản.
 
 Trong lịch sử Sơn Hải tông đã sửa lại tên tông môn, nhưng chỉ sửa lại một chữ, sửa lại con sông thành biển, nhưng mà lão tu sĩ Trung Thổ Thần Châu, vẫn quen gọi là Sơn Hà tông.
 
@@ -40,13 +42,13 @@ Nàng đại khái nói chân tướng phủ đầy bụi đã lâu cho Trần B
 
 Chỉ là loại chuyện này, văn miếu bên kia ghi lại không nhiều, chỉ có các đời thánh hiền bồi tự mới có thể lật xem. Cho nên thư viện sơn trưởng cũng chưa chắc biết được.
 
-Nàng cười nói: "Chỗ thiên hạ ngũ sắc kia, tương lai nhất định sẽ xuất hiện một phôi thai tu đạo thiên nhiên áp thắng Trữ Diêu, dù sao khẳng định sẽ không phải là kiếm tu, có đại đạo chi tranh với Trữ Diêu, cho nên bảo Trữ Diêu không nên lơ là cảnh giới kiếm tu, đừng cảm thấy trở thành Phi Thăng cảnh, từ nay về sau có thể vô tư. Nàng ở thiên hạ ngũ sắc, sẽ không mãi vô địch."
+Nàng cười nói: "Chỗ thiên hạ ngũ sắc kia, tương lai nhất định sẽ xuất hiện một phôi thai tu đạo thiên nhiên áp thắng Ninh Diêu, dù sao khẳng định sẽ không phải là kiếm tu, có đại đạo chi tranh với Ninh Diêu, cho nên bảo Ninh Diêu không nên lơ là cảnh giới kiếm tu, đừng cảm thấy trở thành Phi Thăng cảnh, từ nay về sau có thể vô tư. Nàng ở thiên hạ ngũ sắc, sẽ không mãi vô địch."
 
 Trần Bình An hỏi: "Người này có phải một trong những phúc duyên lớn nhất thiên hạ ngũ sắc hay không? Thế lực đạo môn ở bên trong Bạch Ngọc Kinh, có phải cơ hội đạt được người này lớn nhất hay không?"
 
-Cho dù thực sự có người này, vô luận là Trữ Diêu, Trần Bình An hắn, một tòa phi thăng thành, cho dù sớm biết được thiên cơ này, cũng sẽ không dựa vào âm dương diễn hóa đi đại đạo thôi diễn, lại đi trảm thảo trừ căn mưu tính trên núi.
+Cho dù thực sự có người này, vô luận là Ninh Diêu, Trần Bình An hắn, một tòa phi thăng thành, cho dù sớm biết được thiên cơ này, cũng sẽ không dựa vào âm dương diễn hóa đi đại đạo thôi diễn, lại đi trảm thảo trừ căn mưu tính trên núi.
 
-Nàng gật đầu: "Từ trước mắt mà xem, khả năng Đạo môn tương đối lớn. Nhưng hoa rơi nhà ai, không phải định số gì. Nhân thần chung sống, quái dị tạp cư, như hôm nay vận may vẫn đen tối không rõ. Cho nên mấy phần đại đạo cơ duyên còn lại, cụ thể là cái gì, tạm thời khó mà nói, có thể là thiên thời đại đạo hiển hóa thành vật gì đó, ai chiếm được?, Sẽ được một tòa đại đạo thiên hạ che chở, cũng có thể là địa lợi nào đó, ví dụ như một chỗ Bạch cũng cùng lão tú tài đều không thể phát hiện động thiên phúc địa, có thể chống đỡ tu đạo trưởng thành của một vị đại tu sĩ cảnh giới thứ mười bốn. Dù sao Trữ Diêu chém giết thần linh một mắt, xem như đã đắc thủ một trong số đó, ít nhất có mấy trăm năm thời gian, có thể ngồi vững vị trí thiên hạ đệ nhất nhân, nên biết đủ. Trong lúc này, nếu nàng thủy chung không thể phá cảnh, bị người ta cướp đi danh hiệu đệ nhất, không trách được người khác."
+Nàng gật đầu: "Từ trước mắt mà xem, khả năng Đạo môn tương đối lớn. Nhưng hoa rơi nhà ai, không phải định số gì. Nhân thần chung sống, quái dị tạp cư, như hôm nay vận may vẫn đen tối không rõ. Cho nên mấy phần đại đạo cơ duyên còn lại, cụ thể là cái gì, tạm thời khó mà nói, có thể là thiên thời đại đạo hiển hóa thành vật gì đó, ai chiếm được?, Sẽ được một tòa đại đạo thiên hạ che chở, cũng có thể là địa lợi nào đó, ví dụ như một chỗ Bạch cũng cùng lão tú tài đều không thể phát hiện động thiên phúc địa, có thể chống đỡ tu đạo trưởng thành của một vị đại tu sĩ cảnh giới thứ mười bốn. Dù sao Ninh Diêu chém giết thần linh một mắt, xem như đã đắc thủ một trong số đó, ít nhất có mấy trăm năm thời gian, có thể ngồi vững vị trí thiên hạ đệ nhất nhân, nên biết đủ. Trong lúc này, nếu nàng thủy chung không thể phá cảnh, bị người ta cướp đi danh hiệu đệ nhất, không trách được người khác."
 
 Nàng cười lên, "Vị tiểu phu tử kia, chưa từng nói những thứ này với chủ nhân?"
 
@@ -110,33 +112,33 @@ Nơi xa con tàu hàng đêm kia hiện ra tung tích, Trần Bình An một cá
 
 Trần Bình An đứng ở dưới một mái hiên, ngưng thần nhìn chăm chú, phát hiện không xa chỗ phố xá sầm uất, rộn ràng nhốn nháo, hình như có lôi đài, trên đài hình như có hai võ phu giang hồ, vừa rồi đều tự cầm bút ký kết giấy sinh tử, trong đó một vị tráng hán, hào khí can vân, viết tên, viết nhắm chừng ngay cả chính hắn cũng không nhận ra, sau đó hung hăng ném bút, người đọc sách phụ trách thu hồi hai phần sinh tử trạng, vội không ngừng đi nhặt lên cây bút lông trên mặt đất, hùng hùng hổ hổ, mãng phu mãng phu.
 
-Bốn người Trữ Diêu ở bên này tham gia náo nhiệt, không đi vào trong đám người, mà ở lầu hai một tửu lâu cách đó không xa xem võ phu đánh lôi đài.
+Bốn người Ninh Diêu ở bên này tham gia náo nhiệt, không đi vào trong đám người, mà ở lầu hai một tửu lâu cách đó không xa xem võ phu đánh lôi đài.
 
-Trữ Diêu và Bùi Tiền còn tốt, đứng ở cửa sổ là được, hạt kê cùng đồng tử tóc trắng cũng chỉ có thể thò ra hai cái đầu nhỏ.
+Ninh Diêu và Bùi Tiền còn tốt, đứng ở cửa sổ là được, hạt kê cùng đồng tử tóc trắng cũng chỉ có thể thò ra hai cái đầu nhỏ.
 
-Lúc Trần Bình An xuất hiện ở tòa thành trì này, Trữ Diêu liền quay đầu, nhìn phía bộ bối kiếm thanh sam trên đường.
+Lúc Trần Bình An xuất hiện ở tòa thành trì này, Ninh Diêu liền quay đầu, nhìn phía bộ bối kiếm thanh sam trên đường.
 
 Trần Bình An phất phất tay, ý bảo các nàng đứng tại chỗ là được, mình đi qua tìm các nàng.
 
-Đến lầu hai tửu lâu, Trần Bình An phát hiện mấy cái bàn bên cạnh bàn rượu của Trữ Diêu, đều là những người trẻ tuổi tuấn ngạn tự xưng là phong lưu, công tử ca, đều không có tâm tư nhìn lôi đài luận võ, đang ở nơi đó chuyện trò vui vẻ, nói chút chuyện giang hồ danh túc võ lâm, ý chỉ ở ngoài rượu, tán gẫu những tông sư cao nhân thành danh đã lâu, nhàn vân dã hạc trên giang hồ, luôn không quên thuận tiện mang theo mình, hoặc là sư tôn của mình, đơn giản là từng may mắn cùng nhau uống rượu, được kiếm tiên nào đó, mỗ mỗ thần quyền chỉ điểm.
+Đến lầu hai tửu lâu, Trần Bình An phát hiện mấy cái bàn bên cạnh bàn rượu của Ninh Diêu, đều là những người trẻ tuổi tuấn ngạn tự xưng là phong lưu, công tử ca, đều không có tâm tư nhìn lôi đài luận võ, đang ở nơi đó chuyện trò vui vẻ, nói chút chuyện giang hồ danh túc võ lâm, ý chỉ ở ngoài rượu, tán gẫu những tông sư cao nhân thành danh đã lâu, nhàn vân dã hạc trên giang hồ, luôn không quên thuận tiện mang theo mình, hoặc là sư tôn của mình, đơn giản là từng may mắn cùng nhau uống rượu, được kiếm tiên nào đó, mỗ mỗ thần quyền chỉ điểm.
 
-Trữ Diêu xoay người ngồi trở lại chỗ, Bùi Tiền cười gật đầu với sư phụ, hạt kê nhỏ thấy sơn chủ người tốt, hé miệng cười, đồng tử tóc trắng nhìn thấy Ẩn Quan lão tổ, bỗng nhiên rơi lệ.
+Ninh Diêu xoay người ngồi trở lại chỗ, Bùi Tiền cười gật đầu với sư phụ, hạt kê nhỏ thấy sơn chủ người tốt, hé miệng cười, đồng tử tóc trắng nhìn thấy Ẩn Quan lão tổ, bỗng nhiên rơi lệ.
 
-Trần Bình An vốn muốn ngồi bên cạnh Trữ Diêu, kết quả hạt gạo nhỏ nhường ra ghế dài của mình, đồng tử tóc trắng chậm một bước, dùng sức dùng tay áo chà lau qua lại, nhẹ nhàng hà hơi phủi tro bụi.
+Trần Bình An vốn muốn ngồi bên cạnh Ninh Diêu, kết quả hạt gạo nhỏ nhường ra ghế dài của mình, đồng tử tóc trắng chậm một bước, dùng sức dùng tay áo chà lau qua lại, nhẹ nhàng hà hơi phủi tro bụi.
 
 Trần Bình An tiếp nhận bát rượu Bùi Tiền đưa qua, cười hỏi: "Nơi này là?"
 
 Bùi Tiền thấp giọng nói: "Thái Bình thành."
 
-Đừng xưng Giáp Tử thành, một trong bốn thành.
+Còn gọi là Giáp Tử thành, một trong bốn thành.
 
 Là nơi duy nhất trên thuyền đêm không có người tu đạo, phàm tục phu tử bảy mươi năm tuổi hiếm thấy. Đoán chừng tùy tiện một tu sĩ trung ngũ cảnh, không cần là Địa Tiên gì, chỉ cần có tu vi Quan Hải cảnh, đều là thiên hạ đệ nhất nhân nơi đây.
 
 Trần Bình An cười nói: "Sao lại đến bên này dạo."
 
-Trữ Diêu nói bằng giọng lòng: "Chúng ta ở Linh Tê Thành bên kia, gặp qua Hình Quan Hào Tố từ Dung Sước Thành chạy tới."
+Ninh Diêu nói bằng giọng lòng: "Chúng ta ở Linh Tê Thành bên kia, gặp qua Hình Quan Hào Tố từ Dung Sước Thành chạy tới."
 
-Trần Bình An gật gật đầu, thoáng nhìn rượu trong bát Trữ Diêu còn nhiều, không hỗ trợ rót rượu, Bùi Tiền uống rượu không quan trọng, người giang hồ mà, lại nhìn hạt gạo nhỏ kia thế mà cũng uống rượu, nhưng tầm mắt Trần Bình An vừa tới, hạt gạo nhỏ chỉ có ba trăm lượng bạc vô ngân nơi đây, đưa tay che bát rượu, "Là nước, không phải rượu, ta cũng không biết rượu là tư vị gì, uống không ngon, không ngon, cay rất ngon, kẻ ngốc mới bỏ tiền mua rượu uống..."
+Trần Bình An gật gật đầu, thoáng nhìn rượu trong bát Ninh Diêu còn nhiều, không hỗ trợ rót rượu, Bùi Tiền uống rượu không quan trọng, người giang hồ mà, lại nhìn hạt gạo nhỏ kia thế mà cũng uống rượu, nhưng tầm mắt Trần Bình An vừa tới, hạt gạo nhỏ chỉ có ba trăm lượng bạc vô ngân nơi đây, đưa tay che bát rượu, "Là nước, không phải rượu, ta cũng không biết rượu là tư vị gì, uống không ngon, không ngon, cay rất ngon, kẻ ngốc mới bỏ tiền mua rượu uống..."
 
 Đồng tử tóc trắng ngồi sóng vai cùng hạt gạo nhỏ, vui sướng khi người gặp họa nói: "Đúng đúng đúng, kẻ ngốc mới dùng tiền uống rượu."
 
@@ -146,7 +148,7 @@ Trần Bình An cười nói: "Đợi lát nữa ngươi tính tiền."
 
 Trần Bình An lắc đầu, uống hớp rượu, khẽ nhíu mày.
 
-Trữ Diêu hỏi: "Chuyện gì xảy ra? Đánh nhau với người ta?"
+Ninh Diêu hỏi: "Chuyện gì xảy ra? Đánh nhau với người ta?"
 
 Trần Bình An cười nói: "Đánh mấy trận, chủ yếu là trận kia với Tào Từ, bị thương nhẹ."
 
@@ -154,7 +156,7 @@ Bùi Tiền vểnh tai.
 
 Trần Bình An lấy ra bình sứ Quân Thiến sư huynh tặng, đổ ra một viên đan dược, vỗ vào trong miệng, nuốt xuống rượu, nói: "Tào Từ vẫn lợi hại, là ta thua."
 
-Trữ Diêu vừa nghe nói là hỏi quyền cùng Tào Từ, thì không quá lo lắng Trần Bình An, hai bên khẳng định đánh có chừng mực, hơn nữa nhìn Trần Bình An lúc này, cũng không có bất cứ thần thái uể oải nào, ngược lại một thân quyền ý, càng thêm tinh túy vài phần, là chuyện tốt.
+Ninh Diêu vừa nghe nói là hỏi quyền cùng Tào Từ, thì không quá lo lắng Trần Bình An, hai bên khẳng định đánh có chừng mực, hơn nữa nhìn Trần Bình An lúc này, cũng không có bất cứ thần thái uể oải nào, ngược lại một thân quyền ý, càng thêm tinh túy vài phần, là chuyện tốt.
 
 Trần Bình An nhịn cười, nói với Bùi Tiền: "Sư phụ tuy thua quyền, nhưng mà Tào Từ bị sư phụ đánh thành đầu heo, không lỗ."
 
@@ -164,13 +166,13 @@ Trần Bình An nói: "Khách khí gì với Tào Từ, đều là bạn cũ."
 
 Bùi Tiền nhếch miệng cười.
 
-Uống rượu, Trần Bình An cùng Trữ Diêu lấy tiếng lòng nói riêng của mình.
+Uống rượu, Trần Bình An cùng Ninh Diêu lấy tiếng lòng nói riêng của mình.
 
-Đồng tử tóc trắng kéo hạt lúa bí dưa lùn tiếp tục đi xem lôi đài luận võ, hạt kê cùng với quả bí đao lùn kiễng chân lên, nằm nhoài trên cửa sổ nhìn bên lôi đài hừ hừ hừ hặc, quyền qua cước lại.
+Đồng tử tóc trắng kéo hạt gạo nhỏ tiếp tục đi xem lôi đài luận võ. Cả hai kiễng chân, nằm nhoài bên cửa sổ nhìn võ phu trên lôi đài quyền qua cước lại.
 
-Trần Bình An nói về tình hình chung của cuộc nghị sự ở văn miếu, Trữ Diêu nói lời nhắc nhở của Hình quan hào tố.
+Trần Bình An nói về tình hình chung của cuộc nghị sự ở văn miếu, Ninh Diêu nói lời nhắc nhở của Hình Quan Hào Tố.
 
-Cuối cùng Trữ Diêu nhớ tới một chuyện, "Khô thuyền Đả Tiếu sơn kia, trừ một ít tu sĩ mình nguyện ý lưu lại thuyền hàng dạ, độ thuyền cùng tất cả mọi người còn lại, Trương phu tử đều đã cho đi."
+Cuối cùng Ninh Diêu nhớ tới một chuyện, "Khô thuyền Đả Tiếu sơn kia, trừ một ít tu sĩ mình nguyện ý lưu lại thuyền hàng dạ, độ thuyền cùng tất cả mọi người còn lại, Trương phu tử đều đã cho đi."
 
 Trần Bình An cười nói: "Sống sót sau tai nạn, sợ bóng sợ gió một hồi, chính là tu hành tốt nhất. Cho nên nói vẫn là ngươi mặt mũi lớn, nếu là ta, vị thuyền chủ này sao lại dứt khoát không lộ diện, mặc dù hiện thân, vẫn là khẳng định sẽ chào giá trên trời với ta, trả tiền ngay tại chỗ."
 
@@ -178,13 +180,13 @@ Không phải bất cứ một vị kiếm tu nào cũng có thể tiện tay kh
 
 Đây là hành trình của vị chủ thuyền Dạ Hải Trương phu tử, lễ kính với một người đệ nhất thiên hạ mới tinh.
 
-Trữ Diêu tức giận nói: "Rõ ràng là nể mặt Lễ Thánh, không có quan hệ gì với ta."
+Ninh Diêu tức giận nói: "Rõ ràng là nể mặt Lễ Thánh, không có quan hệ gì với ta."
 
 Trần Bình An tươi cười sáng lạn nói: "Cũng đúng, lần nghị sự này, khả năng cũng chỉ có ta, là Lễ Thánh tự mình ra mặt, đã tiếp cũng đưa."
 
-Trữ Diêu mỉm cười nói: "Khí đồ thật lớn."
+Ninh Diêu mỉm cười nói: "Khí đồ thật lớn."
 
-Một vị lão phu tử đột nhiên hiện thân bên cạnh bàn rượu, cười hỏi: "Có thể xin Trần tiên sinh và Trữ cô nương một bát rượu uống không?"
+Một vị lão phu tử đột nhiên hiện thân bên cạnh bàn rượu, cười hỏi: "Có thể xin Trần tiên sinh và Ninh cô nương một bát rượu uống không?"
 
 Hắn đột ngột hiện thân, giống như khách nhân gần bàn rượu, cho dù là vẫn chú ý Trần Bình An vị khách rượu chướng mắt đến cực điểm này, cũng hồn nhiên bất giác, giống như chỉ cảm thấy thiên kinh địa nghĩa, vốn là như thế.
 
@@ -196,7 +198,7 @@ Trần Bình An hỏi: "Có thể làm phiền chủ thuyền, giúp đỡ Kê 
 
 Trương phu tử gật đầu nói: "Không có vấn đề."
 
-Trần Bình An lại hỏi: "Ta có thể mở gian hàng ở cửa hàng bên kia của Hảm mục thành hay không?"
+Trần Bình An lại hỏi: "Ta có thể mở gian hàng ở thành Điều Mục hay không?"
 
 Trương phu tử vẫn rất dễ nói chuyện: "Hoan nghênh."
 
@@ -224,13 +226,13 @@ Trần Bình An cười nói: "Trương thuyền chủ nói thử xem."
 
 Trương phu tử nói: "Lâm An tiên sinh của Linh Tê thành, muốn đem chức thành chủ nhường cho Trần tiên sinh, ý của ngài thế nào?"
 
-Trần Bình An quay đầu nhìn về phía Trữ Diêu.
+Trần Bình An quay đầu nhìn về phía Ninh Diêu.
 
-Trữ Diêu nói: "Không liên quan đến ta, lúc trước du lịch Linh Tê thành, ta cùng Lý phu nhân tán gẫu không sai, nhưng nàng ấy không có khả năng cứ như vậy mà đưa ra một tòa thành."
+Ninh Diêu nói: "Không liên quan đến ta, lúc trước du lịch Linh Tê thành, ta cùng Lý phu nhân tán gẫu không sai, nhưng nàng ấy không có khả năng cứ như vậy mà đưa ra một tòa thành."
 
 Trương phu tử vạch trần đáp án, "Là tiên lục dẫn đầu lên thuyền đề nghị, Lâm An tiên sinh cảm thấy việc này có thể thực hiện, ta tôn trọng ý của Lâm An tiên sinh."
 
-Trần Bình An lắc đầu nói: "Ta lại không có loại thiên phú thần thông thần du trong mộng như Thiệu Bảo Quyển, trở thành thành chủ Linh Tê thành, sẽ chỉ là một chưởng quầy không đứng đắn, sẽ cô phụ Lâm An tiên sinh phó thác, ta thấy không được, ở bên kia thành Mắt có tiệm sách là đã quá đủ rồi."
+Trần Bình An lắc đầu nói: "Ta lại không có loại thiên phú thần thông thần du trong mộng như Thiệu Bảo Quyển, trở thành thành chủ Linh Tê thành, sẽ chỉ là một chưởng quầy không đứng đắn, sẽ cô phụ Lâm An tiên sinh phó thác, ta thấy không được, ở thành Điều Mục có tiệm sách là đã quá đủ rồi."
 
 Trương phu tử cười nói: "Vị trí thành chủ trước hết để trống, dù sao có hai vị phó thành chủ trụ trì sự vụ cụ thể, Lâm An tiên sinh đảm nhiệm thành chủ những năm kia, nàng vốn không quản việc vặt, Linh Tê thành vận chuyển không ngại."
 
@@ -250,7 +252,7 @@ Trần Bình An nói: "Phải xem khi nào thì thuyền hàng dạ hải cập 
 
 Trương phu tử thu chén rượu lại, cười nói: "Phải đi đường vòng một chút, ước chừng cần một canh giờ."
 
-Trần Bình An thầm tính nhẩm, liên hệ với nơi xuất hiện kiếm quang của Trữ Diêu lúc trước, cùng với cái gọi là bến đò Quy Khư của Lễ Thánh, lại thông qua khoảng cách giữa Trung Thổ Sơn Hải Tông cùng bãi hài cốt Bắc Câu Lô Châu, đại khái suy tính tốc độ thuyền đi của thuyền hàng dạ.
+Trần Bình An thầm tính nhẩm, liên hệ với nơi xuất hiện kiếm quang của Ninh Diêu lúc trước, cùng với cái gọi là bến đò Quy Khư của Lễ Thánh, lại thông qua khoảng cách giữa Trung Thổ Sơn Hải Tông cùng bãi hài cốt Bắc Câu Lô Châu, đại khái suy tính tốc độ thuyền đi của thuyền hàng dạ.
 
 Trương phu tử đứng dậy cáo từ, nhưng để lại cho Trần Bình An một xấp phù lục màu vàng, nhưng bên trên cùng là lá bùa chất liệu màu xanh, có vẽ bản đồ núi sông Hạo Nhiên Cửu Châu, sau đó trong đó có một luồng sáng vàng rất nhỏ, đang "chậm rãi" di động ở bên trên lá bùa, hẳn chính là hành tung thuyền hàng đêm ở Hạo Nhiên Thiên Hạ trên biển? Phù lục màu vàng còn lại, xem như văn điệp thông quan về sau Trần Bình An lên thuyền?
 
@@ -258,11 +260,11 @@ Trần Bình An đứng dậy nói lời cảm tạ, lại ôm quyền tiễn.
 
 Trương phu tử cười nhắc nhở: "Trần tiên sinh là nho sinh văn miếu, nhưng quan hệ giữa thuyền hàng đêm và văn miếu vẫn rất bình thường, cho nên tấm phù lục màu xanh này, chớ có tới gần văn miếu, nếu có thể, cũng đừng tùy tiện lấy ra người. Còn phương pháp lên thuyền, rất đơn giản, Trần tiên sinh chỉ cần bóp nát một tấm "Thá độ phù" ở trên biển, lại thu lại viên kim quang linh khí rót vào phù lục màu xanh, thuyền hàng đêm tự sẽ tới gần, tìm Trần tiên sinh. Dẫn độ Phù Dịch học Dịch Họa, dùng hết mười hai tấm, sau đó cần Trần tiên sinh tự mình vẽ bùa."
 
-Sau khi Trương phu tử rời đi, Trữ Diêu quăng đến hỏi thăm tầm mắt.
+Sau khi Trương phu tử rời đi, Ninh Diêu quăng đến hỏi thăm tầm mắt.
 
 Trần Bình An thu toàn bộ phù lục vào trong tay áo, nói: "Trước tranh thủ mối quan hệ không phải địch không phải bạn, sau đó có chút làm ăn lui tới, dệt hoa trên gấm cho nhau."
 
-Trữ Diêu gật đầu.
+Ninh Diêu gật đầu.
 
 Vậy thì nàng sẽ không cần nghĩ nhiều mọi chuyện trên tàu đêm nữa, dù sao hắn cũng rất am hiểu.
 
@@ -294,7 +296,7 @@ Bùi Tiền có chút khẩn trương, sau khi gật đầu, vụng trộm uốn
 
 Trần Bình An đứng dậy nói: "Chúng ta ra khỏi thành tìm nơi yên tĩnh, đi dạy quyền."
 
-Bạch Phát Đồng Tử tròng mắt xoay chuyển, nghênh ngang muốn dẫn đường.
+Đồng tử tóc trắng tròng mắt xoay chuyển, nghênh ngang muốn dẫn đường.
 
 Kết quả bị Tiểu Mễ ôm chặt lấy, "Tính tiền, đừng quên tính tiền."
 
@@ -312,13 +314,13 @@ Bùi Tiền cười đưa tay quơ quơ đầu hạt gạo.
 
 Bị đẩy một cái như vậy, chữ sổ sách liền lệch hẳn ra, hạt kê tức giận dậm chân, đưa tay vỗ vào tay Bùi Tiền, "Chớ giục chớ thúc, đang ký sổ."
 
-Đoàn người đi bộ ra khỏi tòa thành tràn ngập khí tức giang hồ và phố phường này, rẽ ra khỏi quan đạo ngựa xe như nước, tùy tiện tìm một chỗ, là một rừng hồng lớn, hoa hồng như lửa.
+Đoàn người đi bộ ra khỏi tòa thành tràn ngập khí tức giang hồ và phố phường này, rẽ khỏi quan đạo ngựa xe như nước, tìm đến một rừng cây hồng lớn, quả đỏ như lửa.
 
 Lúc trước đi ngang qua một cái hồ, vùng sông nước hơi nước tràn ngập, thuyền nhỏ đánh cá, bản thân tựa như cá bơi.
 
 Lúc này, đồng tử tóc trắng mang theo hạt gạo, nhặt những chiếc đèn lồng nhỏ đỏ rực trên mặt đất. Đất ở đâu không nuôi người.
 
-Trữ Diêu tựa lưng vào một cái cây, hai tay khoanh trước ngực, đây là lần đầu tiên nàng nhìn thầy trò hai người kia dạy quyền học quyền.
+Ninh Diêu tựa lưng vào một cái cây, hai tay khoanh trước ngực, đây là lần đầu tiên nàng nhìn thầy trò hai người kia dạy quyền học quyền.
 
 Bùi Tiền tháo xuống hòm trúc, đặt ở xa xa, giống như có chút bứt rứt bất an, giống như ngay cả tay chân cũng không biết để ở nơi nào.
 
@@ -332,7 +334,7 @@ Trần Bình An gật gật đầu, nói: "Hôm nay dạy quyền rất đơn gi
 
 Kết quả Trần Bình An vừa đưa ra một chưởng, chỉ là bày ra tư thế quyền, Bùi Tiền liền lui về phía sau một bước.
 
-Trữ Diêu cảm thấy hôm nay quyền này không dạy được.
+Ninh Diêu cảm thấy hôm nay quyền này không dạy được.
 
 Trần Bình An càng thêm nghi hoặc, "Bùi Tiền?"
 
@@ -342,7 +344,7 @@ Trần Bình An tức cười nói: "Sao hả, là lo lắng cảnh giới của
 
 Bùi Tiền chỉ nhìn mặt đất, lắc đầu, lặng lẽ không lên tiếng.
 
-Trần Bình An nhìn về phía Trữ Diêu, nàng lắc đầu, ý bảo đổi biện pháp, không cần cưỡng cầu.
+Trần Bình An nhìn về phía Ninh Diêu, nàng lắc đầu, ý bảo đổi biện pháp, không cần cưỡng cầu.
 
 Trần Bình An nghĩ nghĩ, liền quay đầu hô với đồng tử tóc trắng kia: "Ngươi lại đây, giúp ta một chút."
 
@@ -350,13 +352,13 @@ Trần Bình An nghĩ nghĩ, liền quay đầu hô với đồng tử tóc tr�
 
 Bùi Tiền ngẩng đầu, tràn đầy áy náy, Trần Bình An cười khoát tay, "Không quan trọng, kế tiếp nhìn kỹ sư phụ ra quyền là được."
 
-Trữ Diêu vẫy tay với Bùi Tiền.
+Ninh Diêu vẫy tay với Bùi Tiền.
 
-Bùi Tiền đi tới, Trữ Diêu nhẹ giọng nói: "Không có việc gì."
+Bùi Tiền đi tới, Ninh Diêu nhẹ giọng nói: "Không có việc gì."
 
 Bùi Tiền gật gật đầu.
 
-Trữ Diêu thấy trán nàng thế mà cũng chảy mồ hôi, động tác nhẹ nhàng, giúp Bùi Tiền lau mồ hôi.
+Ninh Diêu thấy trán nàng thế mà cũng chảy mồ hôi, động tác nhẹ nhàng, giúp Bùi Tiền lau mồ hôi.
 
 Bùi Tiền có chút thẹn đỏ mặt.
 
@@ -374,7 +376,7 @@ Trần Bình An trực tiếp cho một cước, đồng tử tóc trắng bị 
 
 Trần Bình An trừng mắt nói: "Ngươi nghiêm túc một chút cho ta."
 
-Bạch Phát Đồng Tử ai thán một tiếng, nhảy dựng lên, vỗ vỗ bụi đất trên người, "Được rồi đi đi."
+Đồng tử tóc trắng ai thán một tiếng, nhảy dựng lên, vỗ vỗ bụi đất trên người, "Được rồi đi đi."
 
 Kế tiếp hai người luận bàn, con Phi Thăng cảnh hóa Ngoại Thiên Ma này, đã dùng chút quyền chiêu võ phu thanh minh thiên hạ, Trần Bình An thì quyền lộ "tinh xảo", như quyền cước của nữ tử, nhưng nhìn như "Uyển ước", thực ra cực nhanh cực sắc bén.
 
@@ -382,7 +384,7 @@ Bùi Tiền nhìn cẩn thận, không riêng gì quyền lộ, chiêu số, đ�
 
 Không chỉ có Trần Bình An ra tay, ngay cả những quyền chiêu, cọc cọc, của các đồng tử tóc trắng kia cũng được Bùi Tiền thu vào đáy mắt.
 
-Thật ra sau khi Ngô Sương hàng leo lên tàu hàng đêm, gặp lại vị đạo lữ tâm ma này, bởi vì âm thầm giúp nàng mở ra rất nhiều cấm chế, cho nên đồng tử tóc trắng hôm nay, chẳng khác gì là một kho vũ khí hành tẩu, Thần Tiên Quật, tuyệt đại bộ phận thần thông, kiếm thuật cùng quyền pháp mà Ngô Sương hàng biết, nàng ít nhất biết bảy tám phần, có thể thần ý, đạo vận lại có chút khiếm khuyết, nhưng mà Trần Bình An, Bùi Tiền đồng hành cùng nàng, đôi thầy trò này, tựa như đã đủ rồi.
+Thật ra sau khi Ngô Sương Hàng leo lên tàu hàng đêm, gặp lại vị đạo lữ tâm ma này, bởi vì âm thầm giúp nàng mở ra rất nhiều cấm chế, cho nên đồng tử tóc trắng hôm nay, chẳng khác gì là một kho vũ khí hành tẩu, Thần Tiên Quật, tuyệt đại bộ phận thần thông, kiếm thuật cùng quyền pháp mà Ngô Sương Hàng biết, nàng ít nhất biết bảy tám phần, có thể thần ý, đạo vận lại có chút khiếm khuyết, nhưng mà Trần Bình An, Bùi Tiền đồng hành cùng nàng, đôi thầy trò này, tựa như đã đủ rồi.
 
 Có thể đây mới là phần đáp lễ lớn nhất của Ngô Sương đối với Lạc Phách Sơn trong đợt mua bán này.
 
@@ -396,7 +398,7 @@ Bùi Tiền lần lượt ghi nhớ.
 
 Hạt gạo nhỏ vội vàng ăn quả hồng, một quả lại một quả, đột nhiên nhún vai giật mình, ban đầu chỉ là có chút chát, lúc này giống như miệng tê rần.
 
-Trữ Diêu nhìn một bộ thanh sam, ra quyền như mây nước, nàng có chút tiếc nuối, không thể tận mắt thấy trường văn miếu vấn quyền kia.
+Ninh Diêu nhìn một bộ thanh sam, ra quyền như mây nước, nàng có chút tiếc nuối, không thể tận mắt thấy trường văn miếu vấn quyền kia.
 
 Nhớ rõ năm đó ở trên đầu thành, hắn hình như cũng chưa thể đánh trúng Tào Từ một quyền?
 
@@ -406,11 +408,11 @@ Hôm nay Trần Bình An ra quyền, quả thật phong phạm đại gia.
 
 Khó trách những võ phu bại hoại của Ẩn Hàn hành cung năm đó, ai cũng khinh thường quyền pháp của A Lương, đợi tới sau đó Trịnh Đại Phong dạy quyền, cũng không cảm thấy thế nào, đều nói còn là quyền pháp của Ẩn Quan Đại Nhân, vừa đẹp vừa thực dụng. Võ phu thuần túy của Hình Quan nhất mạch, bởi vì sớm nhất chính là một đám trẻ con, cho nên quan hệ với nhất mạch Ẩn Quan nhất mạch này cùng hành cung tị thử, thiên nhiên thân cận. Nhất là đám võ phu trẻ tuổi tư chất tốt nhất, vô luận nam nữ, đối với "Ẩn Quan tiền nhiệm Trần chưởng quầy" càng thêm tôn sùng.
 
-Trữ Diêu nhếch môi, cười nheo mắt.
+Ninh Diêu nhếch môi, cười nheo mắt.
 
 Không biết sau này hắn đi Phi Thăng Thành, là tràng cảnh náo nhiệt như thế nào.
 
-Thời gian Trần Bình An không ở độ thuyền này, Trữ Diêu trừ thường xuyên tán gẫu với hạt gạo nhỏ, thật ra cũng từng có một hồi tâm sự riêng với Bùi Tiền.
+Thời gian Trần Bình An không ở độ thuyền này, Ninh Diêu trừ thường xuyên tán gẫu với hạt gạo nhỏ, thật ra cũng từng có một hồi tâm sự riêng với Bùi Tiền.
 
 Có thể là do cùng uống rượu với sư nương, Bùi Tiền uống một chút, liền nói vài lời giấu ở trong lòng rất nhiều năm. Ở trên Lạc Phách Sơn, cho dù là cùng Noãn Thụ tỷ tỷ và hạt gạo nhỏ, Bùi Tiền cũng chưa từng nói.
 
@@ -436,7 +438,7 @@ Sau đó, Bùi Tiền đi học ở trường tư, quy củ hơn rất nhiều, 
 
 Bùi Tiền đang cùng sư nương ngồi ở nóc nhà ngắm trăng đêm đó, còn nói về Thôi gia gia.
 
-Trữ Diêu hỏi nàng vì sao lại nhớ Thôi tiền bối như vậy.
+Ninh Diêu hỏi nàng vì sao lại nhớ Thôi tiền bối như vậy.
 
 Bùi Tiền nói nhỡ đâu, chỉ là nhỡ đâu, ngày nào đó sư phụ không cần ta nữa, đuổi ta đi, nếu Thôi gia gia còn, sẽ khuyên sư phụ, sẽ ngăn sư phụ. Hơn nữa cho dù không phải như thế, nó cũng coi Thôi gia gia là trưởng bối của mình, ở lầu hai trên núi học quyền, mỗi lần đều hận đến nghiến răng, hận không thể một quyền đánh chết lão gia hỏa kia, nhưng đợi tới khi Thôi gia gia thật sự không dạy quyền nữa, nó sẽ hy vọng Thôi gia gia có thể dạy quyền cho quyền, trăm năm ngàn năm, nó chịu bao nhiêu khổ cũng không sợ, vẫn là nghĩ Thôi gia gia có thể luôn ở lầu trúc, đừng đi.
 
@@ -446,7 +448,7 @@ Nàng nói mặc dù sư phụ không dạy nàng công phu quyền cước, nh�
 
 Trong những năm cùng đi giang hồ, sư phụ thật ra mỗi ngày đều dạy nàng, không cần sợ hãi thế giới này, làm sao ở chung với thế giới này.
 
-Trên nóc nhà đêm Minh Nguyệt, Trữ Diêu chỉ nghe Bùi Tiền bên cạnh uống rượu hơi say, yên lặng nghe khai sơn đại đệ tử của Trần Bình An, nhẹ nhàng nói những lời trong lòng.
+Trên nóc nhà đêm Minh Nguyệt, Ninh Diêu chỉ nghe Bùi Tiền bên cạnh uống rượu hơi say, yên lặng nghe khai sơn đại đệ tử của Trần Bình An, nhẹ nhàng nói những lời trong lòng.
 
 Uống rượu vào bụng, lời ra khỏi miệng. Tựa như lời trong bụng, cùng rượu trong bầu, trao đổi vị trí.
 
@@ -470,7 +472,7 @@ Hạt gạo nhỏ chạy vội tới, cẩn thận đỡ lấy đồng tử tóc
 
 Lúc này mới bắt đầu mất bò mới lo làm chuồng? Có phải đã muộn rồi không?
 
-Đoàn người tiếp tục tản bộ, Tiểu Mễ hạt cùng đồng tử tóc trắng chơi đùa, hai người tranh thủ thời gian rút quyền ra, hẹn hai bên đứng yên tại chỗ không nhúc nhích. Tiểu Mễ hạt nhắm mắt lại, nghiêng người, ra quyền không ngừng, đồng tử tóc trắng đối quyền vội vàng cào nhau? Hỏi quyền xong, liếc nhau, hai người không cao, đều cảm thấy đối phương là cao thủ.
+Đoàn người tiếp tục tản bộ, Chu Mễ Lạp cùng đồng tử tóc trắng chơi đùa, hai người tranh thủ thời gian rút quyền ra, hẹn hai bên đứng yên tại chỗ không nhúc nhích. Chu Mễ Lạp nhắm mắt lại, nghiêng người, ra quyền không ngừng, đồng tử tóc trắng đối quyền vội vàng cào nhau? Hỏi quyền xong, liếc nhau, hai người không cao, đều cảm thấy đối phương là cao thủ.
 
 Cuối cùng đoàn người xuất hiện ở mũi thuyền thuyền Dạ Hàng.
 
@@ -498,12 +500,12 @@ Trong khoảnh khắc, Trần Bình An mở mắt ngay tại trên thuyền hàn
 
 Trong điện quang hỏa thạch, người nọ là ai, nhìn không rõ ràng, tiếng nói kia, rõ ràng nghe thấy được, lại giống nhau không nhớ được.
 
-Trữ Diêu phát hiện Trần Bình An khác thường, lo lắng hỏi: "Làm sao vậy?"
+Ninh Diêu phát hiện Trần Bình An khác thường, lo lắng hỏi: "Làm sao vậy?"
 
 Trần Bình An nhẹ nhàng nắm tay nàng, lắc đầu nói: "Không biết, rất kỳ quái, nhưng không sao."
 
-Trữ Diêu không hỏi lại.
+Ninh Diêu không hỏi lại.
 
 Trần Bình An nhẹ giọng nói: "Đợi cho từ Bắc Câu Lô Châu quay về quê nhà, sẽ dẫn ngươi đi gặp mấy trưởng bối giang hồ."
 
-Trữ Diêu từ chối cho ý kiến, nàng chỉ là hơi đỏ mặt.
+Ninh Diêu từ chối cho ý kiến, nàng chỉ là hơi đỏ mặt.

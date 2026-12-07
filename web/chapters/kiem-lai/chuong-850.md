@@ -1,12 +1,14 @@
 # Chương 850: Thích thì đánh
 
+**Tóm tắt chương:** Lễ Thánh mở Kính Hoa Thủy Nguyệt nối Văn Miếu với núi Thác Nguyệt để hai phe Hạo Nhiên và Man Hoang nghị sự từ xa sau chiến tranh. Trần Bình An và Phỉ Nhiên lặng lẽ quan sát người của nhau, trong khi các đại yêu mới nắm quyền tỏ rõ họ không sợ một cuộc chiến nữa. Văn Miếu đề xuất đóng các cửa Quy Khư, dựng lại Kiếm Khí Trường Thành và mở ba thư viện ở biên giới; phía Man Hoang chất vấn từng điều, còn người dự hội Hạo Nhiên cân nhắc cái giá của việc đánh sang đất địch. Giữa cuộc đối đầu, A Lương và Trần Bình An nhớ tới kiếm tu Ân Trầm đã chết ở Kiếm Khí Trường Thành, còn Tề Đình Tể suy tính về tương lai của Ninh Diêu. Tiêu Tiêu từ Thanh Minh thiên hạ rơi xuống núi Thác Nguyệt, khiêu khích Tả Hữu; ngay sau đó Trịnh Cư Trung giết hai tu sĩ Yêu tộc từ xa, khiến cả hai phía dè chừng. Một lão giả bí ẩn của Man Hoang xuất hiện, yêu cầu Văn Miếu cho Yêu tộc ở Hạo Nhiên tự do trở về Man Hoang, nhưng Lễ Thánh và Á Thánh đều bác bỏ. Khi cuộc thương lượng lâm vào thế bí, Trần Bình An bước lên nói “Vậy thì đánh”, kéo theo Tả Hữu, A Lương, Lễ Thánh và đông đảo người dự hội cùng tiến lên.
+
 Hai tòa thiên hạ xa xa giằng co.
 
 Sở dĩ có thể xuất hiện bức họa sơn thủy bao la hùng vĩ này, là Lễ Thánh tự mình mở ra một tòa Kính Hoa Thủy Nguyệt lớn nhất vạn năm qua.
 
 Hôm nay Hạo Nhiên Thiên Hạ và Man Hoang Thiên Hạ, dựa vào hai tòa đại môn còn sót lại của di chỉ Đảo Huyền sơn năm đó, nối tiếp lẫn nhau với đại hải quy khư.
 
-Hơn trăm vị tu sĩ Yêu tộc của Man Hoang thiên hạ, đương nhiên không có khả năng chạy tới văn miếu Trung Thổ Thần Châu, toàn bộ Yêu tộc chỉ là tụ tập ở núi Tora, ở bên kia cũng có một hồi nghị sự đỉnh núi.
+Hơn trăm vị tu sĩ Yêu tộc của Man Hoang thiên hạ, đương nhiên không có khả năng chạy tới văn miếu Trung Thổ Thần Châu, toàn bộ Yêu tộc chỉ là tụ tập ở núi Thác Nguyệt, ở bên kia cũng có một hồi nghị sự đỉnh núi.
 
 Mở bức họa ra, song phương xa xa nghị sự, "Ngồi xuống nói chuyện đàng hoàng, không thể đàm phán xong cái khác", là đề nghị của Lễ Thánh cùng Thác Nguyệt Sơn.
 
@@ -20,7 +22,7 @@ Phỉ Nhiên mặt mang ý cười, tầm mắt nhanh chóng quét qua đám ng�
 
 Trần Bình An không khác gì, tầm mắt nhanh chóng xẹt qua hơn trăm tu sĩ Man Hoang Yêu tộc.
 
-Hơn nữa hai bên hành động không lộ dấu vết này còn có một ch* k*n đáo phù hợp, ví dụ như lúc tầm mắt Trần Bình An đảo qua bầy yêu, đặc biệt chú ý tới từng đôi mắt của các tu sĩ Yêu tộc.
+Hơn nữa hai bên hành động không lộ dấu vết này còn có một chỗ kín đáo phù hợp, ví dụ như lúc tầm mắt Trần Bình An đảo qua bầy yêu, đặc biệt chú ý tới từng đôi mắt của các tu sĩ Yêu tộc.
 
 Phỉ Nhiên cũng như thế. Hai vị đồng đạo đều lấy mắt làm gương, lấy kính quan sát vật.
 
@@ -54,11 +56,11 @@ Các vương tọa khác.
 
 Trên chiến trường Kiếm Khí Trường Thành, Hà Hoa Am chủ bị Đổng Tam Canh chém giết trong một vầng Minh Nguyệt của đạo trường. Hà Hoa Am chủ cũng trở thành vương tọa đại yêu đầu tiên thân tử đạo tiêu.
 
-Hoàng Loan bị A Lương liên thủ Diêu Trùng Đạo, giết hơn nửa cái mạng, trực tiếp ngã cảnh đến Nguyên Anh, tương đương là chết một lần. Về sau Hoàng Loan cho dù thay đổi một bộ túi da, vất vả trốn tránh, vẫn bị Văn Hải Chu mật tìm ra, bí mật luyện hóa thành một bộ phận đại đạo của bản thân.
+Hoàng Loan bị A Lương liên thủ Diêu Trùng Đạo, giết hơn nửa cái mạng, trực tiếp ngã cảnh đến Nguyên Anh, tương đương là chết một lần. Về sau Hoàng Loan cho dù thay đổi một bộ túi da, vất vả trốn tránh, vẫn bị Văn Hải Chu Mật tìm ra, bí mật luyện hóa thành một bộ phận đại đạo của bản thân.
 
 Diệu Giáp, đánh chết Đạo gia Thánh Nhân trấn thủ màn trời trên Kiếm Khí Trường Thành, thành chủ Thần Tiêu Thành Bạch Ngọc Kinh. Ở chiến trường Sơn Thủy Quật của Phù Dao Châu, đánh chết Chu Thần Chi xếp hạng thứ chín trong mười người Trung Thổ.
 
-Kết quả Bạch Dã bị thiên hạ ngũ sắc trở về Hạo Nhiên, ba kiếm chém giết. Cuối cùng vẫn bị Văn Hải Chu âm thầm "ăn tươi".
+Kết quả Bạch Dã bị thiên hạ ngũ sắc trở về Hạo Nhiên, ba kiếm chém giết. Cuối cùng vẫn bị Văn Hải Chu Mật âm thầm "ăn tươi".
 
 Bạch Oánh và Thiết Vận đều bị Bạch Dã có bốn thanh tiên kiếm chém giết trong dòng sông thời gian.
 
@@ -76,13 +78,13 @@ Ngưỡng Chỉ đầu tiên là bị Liễu Thất cản đường lui, lại b
 
 Chu Mật Đăng Thiên mà đi.
 
-Trong vương tọa mới, thật ra không có nhiều người có thể khiến thiên hạ Man Hoang phục chúng, kiếm tu mười bốn cảnh Tiêu Tiển, Phỉ Nhiên, Thụ Thần, tương đối tốt, còn lại cho dù là tư lịch, chiến công đều đủ, cảnh giới cũng coi như tạm được, trọng quang, đều không phải là làm cho người ta tâm phục khẩu phục, như vậy về phần mấy vị còn lại, càng làm cho tu sĩ Yêu tộc đỉnh núi không cho là đúng. Kéo tráng đinh góp đủ số, lúc nào Vương Tọa Man Hoang Thiên Hạ chúng ta lại không đáng tiền như thế? Thay vì lấp đầy vị trí hồ nháo, còn không bằng cứ để trống vị trí này, chỉ chờ cường giả đỉnh phong giết ra một con đường máu, ngồi xuống đỉnh.
+Trong vương tọa mới, thật ra không có nhiều người có thể khiến thiên hạ Man Hoang phục chúng, kiếm tu mười bốn cảnh Tiêu Tiêu, Phỉ Nhiên, Thụ Thần, tương đối tốt, còn lại cho dù là tư lịch, chiến công đều đủ, cảnh giới cũng coi như tạm được, trọng quang, đều không phải là làm cho người ta tâm phục khẩu phục, như vậy về phần mấy vị còn lại, càng làm cho tu sĩ Yêu tộc đỉnh núi không cho là đúng. Kéo tráng đinh góp đủ số, lúc nào Vương Tọa Man Hoang Thiên Hạ chúng ta lại không đáng tiền như thế? Thay vì lấp đầy vị trí hồ nháo, còn không bằng cứ để trống vị trí này, chỉ chờ cường giả đỉnh phong giết ra một con đường máu, ngồi xuống đỉnh.
 
-Đáng tiếc tiểu cô nương tết tóc sừng dê kia, đến nay vẫn không biết tung tích, ngay cả trái phải cũng đã trở về miếu, nàng ta lại còn chưa trở về Man Hoang Thiên Hạ.
+Đáng tiếc tiểu cô nương tết tóc sừng dê kia, đến nay vẫn không biết tung tích, ngay cả Tả Hữu cũng đã trở về miếu, nàng ta lại còn chưa trở về Man Hoang Thiên Hạ.
 
-Bằng không tính tình Tiêu Tiển nàng ta nhất định sẽ không đồng ý để mấy tên phế vật kia làm bạn với nàng ta, cùng làm vương tọa. Nàng ta nhất định sẽ đánh cho mấy vị kế cuối, ngoan ngoãn lăn xuống vương tọa, nếu vận khí không tốt có thể bị nàng ta đánh chết.
+Bằng không tính tình Tiêu Tiêu nàng ta nhất định sẽ không đồng ý để mấy tên phế vật kia làm bạn với nàng ta, cùng làm vương tọa. Nàng ta nhất định sẽ đánh cho mấy vị kế cuối, ngoan ngoãn lăn xuống vương tọa, nếu vận khí không tốt có thể bị nàng ta đánh chết.
 
-Tiêu Tiêu trở lại Man Hoang thiên hạ, cùng Tiêu Ngọc ở Hạo Nhiên Thiên Hạ cùng hai bên đưa kiếm với nhau, vẫn không giống nhau.
+Tiêu Tiêu trở lại Man Hoang thiên hạ, nhưng tình thế đã khác khi nàng còn ở Hạo Nhiên thiên hạ giao kiếm với Tả Hữu.[?]
 
 Cho dù Tiêu Tiêu không chen thân thập tứ cảnh, nhưng ở Kiếm Khí Trường Thành, nàng cũng là kiếm tu giết yêu nhiều nhất trong lịch sử.
 
@@ -94,7 +96,7 @@ Trong đó có một vị mỹ nữ xinh đẹp được A Lương gọi là "T�
 
 Kiếm Tiên Thụ Thần, Độc Mục, Hộp Kiếm Tàng Lục Kiếm. Người mặc một bộ pháp bào xanh biếc "Thúc Tiêu Luyện", vị kiếm tu Yêu tộc đại danh đỉnh đỉnh ở Kiếm Khí Trường Thành này đang đứng bên cạnh tiểu sư đệ Chu Thanh Cao.
 
-Là đại đệ tử khai sơn của Văn Hải Chu, Thụ Thần vừa mới đánh vỡ bình cảnh Tiên Nhân Cảnh, cho nên mới là Phi Thăng Cảnh.
+Là đại đệ tử khai sơn của Văn Hải Chu Mật, Thụ Thần vừa mới đánh vỡ bình cảnh Tiên Nhân Cảnh, cho nên mới là Phi Thăng Cảnh.
 
 Thật ra rất nhiều chuyện, tiên sinh đều sớm làm tốt chuẩn bị ở sau.
 
@@ -106,9 +108,9 @@ Bên cạnh còn có sư muội của vị kiếm tu Ngọc Phác cảnh Lưu B�
 
 Không biết vì sao nữ tử kiếm tu không bị ân sư chu đáo chặt chẽ mang đi lưu bạch, hai mắt nhìn bộ thanh sam đối diện kia, liếc mắt một cái có chút khoảng cách với con mắt thứ hai.
 
-Ngõ Đại yêu Giáp Tử trướng.
+Một đại yêu của Giáp Tử trướng.
 
-Đại yêu mặc pháp bào đỏ tươi lấp lánh, là đối thủ cũ của kiếm tu Kiếm Khí Trường Thành, sau đó ở chiến trường Đồng Diệp châu, còn từng phụ trách vây quét Ngọc Khuê Tông, giao thủ mấy lần với Khương Thượng Chân, lại chưa từng qua lại với hạ tông Chân Cảnh Tông đương thời, nhưng xem như nhận ra Vi Nghiễn, cho nên lúc này cười nói cùng vị kiếm tiên Ngọc Khuê Tông kia: "Khương Thượng Chân chết đặt rồi? Bằng không với tính tình của hắn, bò cũng phải bò tới văn miếu, chẳng lẽ là nội chiến sơn môn bị ngươi chơi chết? Nếu như phải, kính ngươi là hán tử, sau này ngươi chính là thượng khách của ta. Nếu không phải, đó chính là một con chó trông cửa mà Khương Thượng Chân nuôi dưỡng? Vậy thì không thú vị. Học ai không học được, nhất định phải học Ẩn Quan đại nhân của chúng ta."
+Đại yêu mặc pháp bào đỏ tươi lấp lánh, là đối thủ cũ của kiếm tu Kiếm Khí Trường Thành, sau đó ở chiến trường Đồng Diệp châu, còn từng phụ trách vây quét Ngọc Khuê Tông, giao thủ mấy lần với Khương Thượng Chân, lại chưa từng qua lại với hạ tông Chân Cảnh Tông đương thời, nhưng xem như nhận ra Vi Miểu, cho nên lúc này cười nói cùng vị kiếm tiên Ngọc Khuê Tông kia: "Khương Thượng Chân chết đặt rồi? Bằng không với tính tình của hắn, bò cũng phải bò tới văn miếu, chẳng lẽ là nội chiến sơn môn bị ngươi chơi chết? Nếu như phải, kính ngươi là hán tử, sau này ngươi chính là thượng khách của ta. Nếu không phải, đó chính là một con chó trông cửa mà Khương Thượng Chân nuôi dưỡng? Vậy thì không thú vị. Học ai không học được, nhất định phải học Ẩn Quan đại nhân của chúng ta."
 
 Vi Miểu cười trừ.
 
@@ -134,7 +136,7 @@ Vị kiếm khách áo xanh này, hôm nay chủ nhân Thác Nguyệt sơn trên
 
 Mà Phỉ Nhiên cũng không so đo, đời sau có ghi chép việc này hay không, lật xem hoàng lịch, đều sẽ đề cập Phỉ Nhiên, cúi đầu yếu thế như thế.
 
-Năm đó ở trên thuyền đò lá đào Đồng Diệp Châu, cho dù là ở bên Văn Hải chu đáo chặt chẽ, Phỉ Nhiên cũng không chút nào che giấu sự tôn kính của mình đối với lễ thánh.
+Năm đó ở trên thuyền đò lá đào Đồng Diệp Châu, cho dù là ở bên Văn Hải Chu Mật, Phỉ Nhiên cũng không chút nào che giấu sự tôn kính của mình đối với lễ thánh.
 
 Ở một trận chiến tranh, từ khi Kiếm Khí Trường Thành vén màn, đến khi Quy Khư mở rộng kết thúc, số lần Phỉ Nhiên thật sự ra tay ít ỏi.
 
@@ -188,7 +190,7 @@ Lại có một vị đại yêu Tiên Nhân cảnh cười ha ha nói: "Ui, đ�
 
 Còn có Yêu tộc Tiên Nhân cảnh châm ngòi thổi gió, "Trần Bình An, không ở văn miếu kiếm thân phận thánh hiền bồi tự? Dù sao á thánh nhất mạch cũng không được việc, phế vật một sọt, thêm một khối cũng không bằng một mình ngươi. Nếu đến chỗ chúng ta, ngươi không ngồi ngai vàng thì ai ngồi? Kiếm thuật của Ẩn Quan đại nhân là nhất tuyệt, mắng chửi người bản lãnh càng là đăng phong tạo cực, trăm kiếm tiên Thác Nguyệt sơn ở đầu tường bên kia đều là lĩnh giáo rồi, có ai không bội phục? Lúc Ẩn Quan đại nhân leo lên vương tọa, ta đều nguyện ý nằm úp sấp trên mặt đất làm bậc thang đệm chân!"
 
-Một đại yêu cao tuổi tóc trắng như tuyết Phi Thăng cảnh, thân hình còng xuống, là ngõ đại yêu Giáp Tử Trướng, người thanh niên nghe danh đã lâu, cười tủm tỉm nói: "Ẩn Quan đại nhân, có hứng thú đến nhà ta làm khách không, có vãn bối trong nhà ta thích nhất, dáng vẻ không kém, nàng ta rất ngưỡng mộ ngươi. Hai bên các ngươi hẳn là đã gặp mặt, nàng ta từng đánh xe với bạn tốt đi tới Kiếm Khí Trường Thành, đặc biệt đi gặp ngươi một lần, còn nói các ngươi vừa gặp đã hợp ý, Ẩn Quan đại nhân đã tặng cho nàng một tín vật đính ước. Nàng ta đã nói, nguyện ý làm tiểu, không tranh vị trí đại phụ với Trữ Diêu."
+Một đại yêu cao tuổi tóc trắng như tuyết Phi Thăng cảnh, thân hình còng xuống, là ngõ đại yêu Giáp Tử Trướng, người thanh niên nghe danh đã lâu, cười tủm tỉm nói: "Ẩn Quan đại nhân, có hứng thú đến nhà ta làm khách không, có vãn bối trong nhà ta thích nhất, dáng vẻ không kém, nàng ta rất ngưỡng mộ ngươi. Hai bên các ngươi hẳn là đã gặp mặt, nàng ta từng đánh xe với bạn tốt đi tới Kiếm Khí Trường Thành, đặc biệt đi gặp ngươi một lần, còn nói các ngươi vừa gặp đã hợp ý, Ẩn Quan đại nhân đã tặng cho nàng một tín vật đính ước. Nàng ta đã nói, nguyện ý làm tiểu, không tranh vị trí đại phụ với Ninh Diêu."
 
 Trần Bình An trước sau ngoảnh mặt làm ngơ, chỉ là hai tay lồng trong tay áo, bắt đầu nhắm mắt dưỡng thần.
 
@@ -198,7 +200,7 @@ Kết quả lập tức có Yêu tộc cất tiếng cười to nói: "Tên chó
 
 A Lương mỉm cười, học Lý Hòe tiểu vương bát đản kia, nâng lên bàn tay ở cổ bên kia, nhẹ nhàng rung hai cái. Lấy ánh mắt ra hiệu, lần sau du lịch thiên hạ hoang dã, sẽ tìm ngươi ôn chuyện.
 
-Nào ngờ Yêu tộc kia lập tức hô: "A Lương gia gia, ngươi là gia gia của ta, nhà ta ngay tại núi Tora!"
+Nào ngờ Yêu tộc kia lập tức hô: "A Lương gia gia, ngươi là gia gia của ta, nhà ta ngay tại núi Thác Nguyệt!"
 
 A Lương kéo kéo cổ áo nho sam, có chút buồn bực.
 
@@ -244,19 +246,19 @@ Giống như khổ sở chờ đợi nhiều năm, rốt cuộc cũng nhận đ�
 
 Chỉ có điều Ẩn Quan trẻ tuổi kia, rất nhanh lại nhắm mắt ngủ gà ngủ gật, giống như căn bản không để ý tới xu thế của hai tòa thiên hạ.
 
-Hoàng đế thiếu niên của vương triều Huyền Mật giật Úc Phán nước của thái thượng hoàng bên cạnh, nhẹ giọng nói: "Úc gia gia, đám súc sinh này có chút gan lớn, nghe thế nào cũng giống như thắng trận."
+Hoàng đế thiếu niên của vương triều Huyền Mật giật Úc Phán Thủy Thủy của thái thượng hoàng bên cạnh, nhẹ giọng nói: "Úc gia gia, đám súc sinh này có chút gan lớn, nghe thế nào cũng giống như thắng trận."
 
-Ánh mắt Úc Phán tràn đầy khen ngợi, anh hùng xuất thiếu niên à, cúi đầu mỉm cười nói: "Bệ hạ lá gan của ngươi cũng không gầy a, nói chuyện không khác gì sét đánh, không kêu thì đã một tiếng kinh người."
+Ánh mắt Úc Phán Thủy tràn đầy khen ngợi, anh hùng xuất thiếu niên à, cúi đầu mỉm cười nói: "Bệ hạ lá gan của ngươi cũng không gầy a, nói chuyện không khác gì sét đánh, không kêu thì đã một tiếng kinh người."
 
 Thiếu niên hoàng đế thầm than, nói sai rồi. Úc lão béo bên cạnh nếu đấm ngực dậm chân, dáng vẻ đau lòng, chứng tỏ nói đúng rồi. Nhưng nếu cười ha hả, hiền lành thì xong đời.
 
-Úc Phán cười hì hì phất tay về phía đối diện nói: "Đồng ngôn vô kỵ, đồng ngôn vô kỵ ha, ai so đo ai đần, ai quan tâm ai không trứng."
+Úc Phán Thủy cười hì hì phất tay về phía đối diện nói: "Đồng ngôn vô kỵ, đồng ngôn vô kỵ ha, ai so đo ai đần, ai quan tâm ai không trứng."
 
 A Lương mắng: "Mỹ nhân béo, ngươi phải biết xấu hổ một chút."
 
-Úc Phán Thủy lập tức đáp: "Đúng đúng đúng, tốt tốt."
+Úc Phán Thủy Thủy lập tức đáp: "Đúng đúng đúng, tốt tốt."
 
-Danh hiệu mỹ nhân béo này cho dù Úc Phán Thủy cũng không chịu nổi, may mà tạm thời chỉ là xưng hô huynh đệ bí mật, thật không thể lưu truyền ra ngoài, khi về công viên sơn thủy báo một cái, tuyệt đối không thể rơi vào kết cục như Nghiêm Đại Cẩu Thoái.
+Danh hiệu mỹ nhân béo này cho dù Úc Phán Thủy Thủy cũng không chịu nổi, may mà tạm thời chỉ là xưng hô huynh đệ bí mật, thật không thể lưu truyền ra ngoài, khi về công viên sơn thủy báo một cái, tuyệt đối không thể rơi vào kết cục như Nghiêm Đại Cẩu Thoái.
 
 Hoàng đế Đại Nguyên nhẹ nhàng ho khan một tiếng.
 
@@ -276,7 +278,7 @@ Phu nhân Thanh Thần Sơn cười gật đầu.
 
 Nếu mang Văn Hải Chu Mật mất tích ở Bảo Bình châu, lão tổ Thác Nguyệt sơn đấu pháp nhiều năm cùng Chí Thánh tiên sư, không tiếc thân tử đạo tiêu, hoàn toàn quấy rầy Hạo Nhiên Thiên Thời, đồng thời mở ra cửa vào Quy Khư, giúp Yêu tộc Man Hoang thiên hạ trở về quê nhà, cùng với ẩn quan trẻ tuổi kia ở Kiếm Khí Trường Thành hư không tiêu thất, kết thúc thật sự cho trận chiến tranh kia.
 
-Trong vòng mấy năm ngắn ngủi, bên trong Man Hoang Thiên Hạ không hề nhàn rỗi, quần hùng cùng nổi lên, cát cứ một phương, nội loạn thảm thiết, so với Hạo Nhiên Thiên Hạ tĩnh dưỡng sinh lợi, cảnh tượng loạn thế hoàn toàn khác biệt. Sau đó mấy năm trước, xuất hiện một bước ngoặt, hai đầu đại yêu của tộc Thác Nguyệt Sơn đóng giữ, hai vị đích truyền của Man Hoang Đại Tổ đột nhiên chiêu cáo thiên hạ, chọn lấy Phỉ Nhiên làm tân chủ của núi Thác Nguyệt, lại liên thủ với Kiếm Tiên Thụ Thần của chi mạch Văn Hải, Chu Thanh Cao Cao., Hợp nhất với Bạch Oánh, Hoàng Loan ở bên trong có mấy vị vương tọa đại yêu đã chết, cuối cùng hợp tác với mấy vị lão Vương Tọa ở bên trong Duệ Lạc Hà Phi, ba phương cùng nhau trấn áp quần hùng, lấy thủ đoạn lôi đình vạn quân, hoành hành thiên hạ, theo bản đồ Man Hoang thiên hạ trước đó, chia làm bốn mươi sơn hà, chính thức dựng lên từng đạo bia biên giới ở tuyến biên cảnh, lần đầu tiên vì Man Hoang thiên hạ mà phân rõ giới tuyến, trong mỗi một bản đồ, trong vòng năm mươi năm, đánh giết tùy ý, chỉ để ý chinh phạt, dù sao năm mươi năm sau, chỉ có một thế lực có thể chấp chưởng một phương.
+Trong vòng mấy năm ngắn ngủi, bên trong Man Hoang Thiên Hạ không hề nhàn rỗi, quần hùng cùng nổi lên, cát cứ một phương, nội loạn thảm thiết, so với Hạo Nhiên Thiên Hạ tĩnh dưỡng sinh lợi, cảnh tượng loạn thế hoàn toàn khác biệt. Sau đó mấy năm trước, xuất hiện một bước ngoặt, hai đầu đại yêu của tộc Thác Nguyệt Sơn đóng giữ, hai vị đích truyền của Man Hoang Đại Tổ đột nhiên chiêu cáo thiên hạ, chọn lấy Phỉ Nhiên làm tân chủ của núi Thác Nguyệt, lại liên thủ với Kiếm Tiên Thụ Thần của chi mạch Văn Hải, Chu Thanh Cao., Hợp nhất với Bạch Oánh, Hoàng Loan ở bên trong có mấy vị vương tọa đại yêu đã chết, cuối cùng hợp tác với mấy vị lão Vương Tọa ở bên trong Duệ Lạc Hà Phi, ba phương cùng nhau trấn áp quần hùng, lấy thủ đoạn lôi đình vạn quân, hoành hành thiên hạ, theo bản đồ Man Hoang thiên hạ trước đó, chia làm bốn mươi sơn hà, chính thức dựng lên từng đạo bia biên giới ở tuyến biên cảnh, lần đầu tiên vì Man Hoang thiên hạ mà phân rõ giới tuyến, trong mỗi một bản đồ, trong vòng năm mươi năm, đánh giết tùy ý, chỉ để ý chinh phạt, dù sao năm mươi năm sau, chỉ có một thế lực có thể chấp chưởng một phương.
 
 Núi Thác Nguyệt cuối cùng cũng tuyên bố ba điều luật thép.
 
@@ -284,7 +286,7 @@ Trong vòng trăm năm, tất cả đại yêu Phi Thăng cảnh, trừ phi đ�
 
 Thứ hai, tất cả tu sĩ Yêu tộc Tiên Nhân cảnh và kiếm tu Ngọc Phác cảnh phải chủ động giao ra tên thật, tự mình đi đến Thác Nguyệt sơn một chuyến, tên thật sẽ được Thác Nguyệt sơn ghi vào danh sách. Ngoài ra toàn bộ Luyện khí sĩ Ngọc Phác cảnh ngoài kiếm tu ra, có thể tự khai tông lập phái. Ghi sổ chiến công của sáu mươi quân trướng, hồ sơ bảo tồn đầy đủ, Phỉ Nhiên hứa trong vòng trăm năm, Thác Nguyệt sơn đều sẽ thực hiện từng cái.
 
-Thứ ba, núi Tora nói cái gì thì làm cái đó, người không phục đều chết.
+Thứ ba, núi Thác Nguyệt nói cái gì thì làm cái đó, người không phục đều chết.
 
 Những tin tức này, thật ra đỉnh núi bên Hạo Nhiên Thiên Hạ này, đều có nghe thấy.
 
@@ -292,7 +294,7 @@ Dù sao hôm nay Hạo Nhiên Thiên Hạ thẩm thấu Man Hoang Thiên Hạ, t
 
 Quy Khư khắp nơi không đi nói chuyện, phía nam Kiếm Khí Trường Thành còn có ba bến đò khổng lồ. Ngoại trừ Mặc gia như một anh nông dân cần cù chăm chỉ, mỗi ngày một người đều ở đằng kia yên lặng dựng thành trì, hai bến đò còn lại, hơn nữa cửa vào Quy Khư của Man Hoang Thiên Hạ, Triệu Thiên Lại lưng đeo một thanh kiếm tiên mà không phải kiếm gỗ đào, đám nữ tử võ thần Bùi Bôi, Hoài Ấm đều từng ở bên kia đợi một thời gian ngắn., Mà bọn họ đương nhiên không có khả năng là đứng bất động tại chỗ ngẩn người, chạy xa như vậy, chính là vì mỗi ngày đứng uống gió tây bắc, mỗi người tự có thủ đoạn cùng bí pháp, dùng các loại phương thức đi xa nội địa Man Hoang. Hơn nữa có tin tức ngầm nói, thành chủ Bạch Đế thành ở Phù Diêu châu, thật ra sớm đã bí mật lẻn vào Man Hoang thiên hạ, cho nên Trịnh Cư Trung hiện tại, rốt cuộc có phải chân thân ở đây hay không, chỉ sợ cũng chỉ có một mình Lễ Thánh rõ ràng.
 
-Chỉ là so với nghị sự đóng cửa của văn miếu lúc trước, trận nghị sự ở núi Tora Nguyệt tốn thời gian mấy tháng, ầm ĩ hơn nhiều, có người không phục Phỉ Nhiên đảm nhiệm chủ nhân núi Tora, có người nhẹ nhàng vui vẻ mắng Văn Hải chu vi là tội nhân vạn năm, cũng có người khí diễm ương ngạnh, cảm thấy mình nhất định phải trở thành một trong những vương tọa mới nhất. Trước sau, có mấy người đã bị núi Tora bắt giữ "làm khách", thậm chí còn chết mấy người, Viên Thủ một gậy đánh xuống, đánh chết một người, Phỉ Nhiên tự tay chém chết hai người.
+Chỉ là so với nghị sự đóng cửa của văn miếu lúc trước, trận nghị sự ở núi Thác Nguyệt tốn thời gian mấy tháng, ầm ĩ hơn nhiều, có người không phục Phỉ Nhiên đảm nhiệm chủ nhân núi Thác Nguyệt, có người nhẹ nhàng vui vẻ mắng Văn Hải Chu Mật là tội nhân vạn năm, cũng có người khí diễm ương ngạnh, cảm thấy mình nhất định phải trở thành một trong những vương tọa mới nhất. Trước sau, có mấy người đã bị núi Thác Nguyệt bắt giữ "làm khách", thậm chí còn chết mấy người, Viên Thủ một gậy đánh xuống, đánh chết một người, Phỉ Nhiên tự tay chém chết hai người.
 
 Trước khi Phỉ Nhiên ra tay, vài con đại yêu Vương Tọa và Thác Nguyệt Sơn đều coi hắn là một vị kiếm tu Tiên Nhân Cảnh.
 
@@ -364,7 +366,7 @@ Không nhìn thì uổng, vị này chính là lễ thánh trong truyền thuy�
 
 Đối với lễ thánh, cho dù là thiên hạ Man Hoang, kỳ thật đều hoặc nhiều hoặc ít, giữ một phần kính ý.
 
-Nếu không phải Lễ Thánh lúc trước ở văn miếu lực bài chúng nghị, Yêu tộc bản thổ Hạo Nhiên Thiên Hạ đã sớm bị trảm thảo trừ căn g**t ch*t hầu như không còn.
+Nếu không phải Lễ Thánh lúc trước ở văn miếu lực bài chúng nghị, Yêu tộc bản thổ Hạo Nhiên Thiên Hạ đã sớm bị trảm thảo trừ căn giết chết hầu như không còn.
 
 A Lương lấy quyền anh vỗ tay nói: "Xong đời rồi, danh tiếng cũng sắp bị Lễ Thánh lão gia chúng ta cướp sạch."
 
@@ -374,7 +376,7 @@ Nếu gia hỏa nào đó nguyện ý mở miệng, nguyện ý khôi phục và
 
 Thụ thần liếc mắt nhìn sư muội này. Chiếc pháp bào trên người nàng, là tiên sinh nhà mình tự tay ban thưởng, phẩm trật không thua long bào màu đen trên người đại yêu Ngưỡng Chỉ. Giống như sư muội có thể trong hiểm địa phá cảnh tễ thân trên ngũ cảnh, cái pháp bào tên là "Ngư Vĩ động thiên" này công lao không nhỏ.
 
-Sau đó A Lương lấy khuỷu tay khẽ gõ trái phải, nâng cằm, gật đối diện, "Nhìn xem, tiểu cô nương kia, có chút thú vị."
+Sau đó A Lương lấy khuỷu tay khẽ gõ Tả Hữu, nâng cằm, gật đối diện, "Nhìn xem, tiểu cô nương kia, có chút thú vị."
 
 Hai mắt nhìn đối diện, "Ai?"
 
@@ -450,11 +452,11 @@ Ba con Yêu tộc trong Duệ Lạc Hà tứ hung sóng vai mà đứng, Ngưỡ
 
 Đại kiếm tiên, thủ vệ Trương Lộc làm phản của Kiếm Khí Trường Thành, hôm nay cũng đang ở trong đó.
 
-Trong trận chiến lúc trước, từ đầu tới đuôi Trương Lộc đều không xuất một kiếm, vừa không đi đầu tường chém giết Man Hoang Yêu tộc, cũng không theo Tiêu Tiển đi Hạo Nhiên Thiên Hạ xuất kiếm. Chỉ uống rượu ở cửa.
+Trong trận chiến lúc trước, từ đầu tới đuôi Trương Lộc đều không xuất một kiếm, vừa không đi đầu tường chém giết Man Hoang Yêu tộc, cũng không theo Tiêu Tiêu đi Hạo Nhiên Thiên Hạ xuất kiếm. Chỉ uống rượu ở cửa.
 
-Trương Lộc lúc này vẫn như cũ, ngồi xếp bằng một mình uống rượu. Mấy năm trước Tiêu Thiến đưa không ít rượu, dựa theo ước định của hai bên, mỗi lần nàng đánh nát một đỉnh núi Hạo Nhiên, đều tặng hắn một bình rượu ngon.
+Trương Lộc lúc này vẫn như cũ, ngồi xếp bằng một mình uống rượu. Mấy năm trước Tiêu Tiêu đưa không ít rượu, dựa theo ước định của hai bên, mỗi lần nàng đánh nát một đỉnh núi Hạo Nhiên, đều tặng hắn một bình rượu ngon.
 
-Thật ra Trương Lộc đã từng trông cửa, cùng Lục Chi, cùng A Lương, cùng thiếu niên về sau còn chưa trở thành Ẩn Quan, quan hệ đều không tệ. Hắn thậm chí cùng cha mẹ của Trữ Diêu đều là bạn tốt. Cùng Diêu Trùng Đạo cũng thế, ở trên chiến trường, đều từng cứu tính mạng của đối phương.
+Thật ra Trương Lộc đã từng trông cửa, cùng Lục Chi, cùng A Lương, cùng thiếu niên về sau còn chưa trở thành Ẩn Quan, quan hệ đều không tệ. Hắn thậm chí cùng cha mẹ của Ninh Diêu đều là bạn tốt. Cùng Diêu Trùng Đạo cũng thế, ở trên chiến trường, đều từng cứu tính mạng của đối phương.
 
 Lục Chi đối với Trương Lộc kia, cho dù đến giờ khắc này, nàng vẫn không có ác cảm gì.
 
@@ -464,9 +466,9 @@ Tề Đình Tể liếc nhìn Trương Lộc. Trương Lộc đã nhận ra tầ
 
 Bởi vì Trương Lộc, Tề Đình Tể nhớ tới một chuyện cũ năm xưa cực kỳ bí ẩn.
 
-Trữ Diêu có thể hay không trong vòng trăm năm, tễ thân phi thăng cảnh. Là một suy tính cực kỳ quan trọng.
+Ninh Diêu có thể hay không trong vòng trăm năm, tễ thân phi thăng cảnh. Là một suy tính cực kỳ quan trọng.
 
-Tề Đình Tể sau khi rời khỏi Kiếm Khí Trường Thành, thật ra đang đánh cuộc, cược mình quả thật cược vận may "không tốt", cược Trữ Diêu nhất định sẽ ở trong vòng trăm năm chen thân Phi Thăng cảnh.
+Tề Đình Tể sau khi rời khỏi Kiếm Khí Trường Thành, thật ra đang đánh cuộc, cược mình quả thật cược vận may "không tốt", cược Ninh Diêu nhất định sẽ ở trong vòng trăm năm chen thân Phi Thăng cảnh.
 
 Bởi vì vị thánh nhân Đạo gia kia, từng giúp Tề đình Tể tính qua một quẻ, nói một câu, "Tu thân tề gia, sẽ tương đối trôi chảy. Về phần trị quốc bình thiên hạ mà."
 
@@ -522,11 +524,11 @@ A Lương lặng lẽ hỏi: "Hữu Khuyển tử, bím tóc sừng dê kia đâ
 
 Tả Hữu nói: "Không rõ Bạch Ngọc Kinh bên kia xử trí như thế nào. Nàng bị thương, không có mười năm, rất khó khôi phục đỉnh phong."
 
-Không phải nói Tiêu Ngọc xuất kiếm không đủ lực sát, mà là trái phải bên này, nàng vẫn như cũ kiếm thuật không được, chém lẫn nhau không chiếm ưu thế.
+Không phải nói Tiêu Tiêu xuất kiếm không đủ lực sát, mà là Tả Hữu bên này, nàng vẫn như cũ kiếm thuật không được, chém lẫn nhau không chiếm ưu thế.
 
 Dù sao dám nói kiếm thuật của Tả Hữu không đủ, chỉ có lão đại kiếm tiên, Trần Thanh Đô tu hành vạn năm ở đầu tường.
 
-Cho dù là ở A Lương bên này, nếu chỉ nói kiếm thuật, trái phải cũng phải cao hơn một bậc.
+Cho dù là ở A Lương bên này, nếu chỉ nói kiếm thuật, Tả Hữu cũng phải cao hơn một bậc.
 
 Trên thực tế, kiếm thuật Tả Hữu có một không hai Hạo Nhiên Thiên Hạ, vẫn là A Lương giúp truyền ra ngoài, dù sao hắn cùng lão tổ sư phụ trách báo cáo sơn thủy của mấy tông môn, đó đều là bạn tốt chí giao uống rượu không tiêu tiền.
 
@@ -550,7 +552,7 @@ A Lương nhỏ giọng nói: "Hỏi kiếm không có vấn đề, ta cùng ng�
 
 Tả Hữu trả lời, chỉ có một chữ, "Phân."
 
-A Lương vỗ trán, phiền nhất trái phải như vậy.
+A Lương vỗ trán, phiền nhất Tả Hữu như vậy.
 
 Không sao, trước tiên thương lượng với tiểu tử Trần Bình An kia, sau đó hùn vốn đi tới bên lão tú tài thổi gió bên tai, công phu nịnh hót của Trần Bình An lưu đầu tiên, lại thêm A Lương ta dệt hoa trên gấm, con mẹ nó huynh đệ chúng ta hai người đồng lòng, kỳ lợi đứt vàng, song kiếm hợp bích vô địch thiên hạ a, còn sợ một trái không phục sao?
 
@@ -590,7 +592,7 @@ Trong chớp mắt, trong bức tranh đối diện, có một thân hình thấ
 
 Tiêu Tiêu quan sát hai bên bờ sông, ánh mắt lạnh lùng, dựng thẳng cánh tay mảnh khảnh như ngó sen, sau đó một cánh tay khác gõ ngang một cái, nàng ước chừng là đang ra hiệu, muốn đánh chết ngươi.
 
-Trái phải mặt không biểu tình.
+Tả Hữu mặt không biểu tình.
 
 Lão tú tài thu liễm thần sắc, nhìn Phỉ Nhiên hình như đã sớm đoán trước đối với điều này.
 
@@ -606,7 +608,7 @@ Phỉ Nhiên nhìn về phía thành chủ Bạch Đế thành, cười hỏi: "
 
 Trịnh Cư Trung gật đầu nói: "Không sai biệt lắm."
 
-Khi lời nói vừa dứt, một vị tu sĩ Yêu tộc trên đỉnh núi Tora ầm ầm vỡ vụn, hồn phách Kim Đan, Nguyên Anh và túi da vỡ vụn.
+Khi lời nói vừa dứt, một vị tu sĩ Yêu tộc trên đỉnh núi Thác Nguyệt ầm ầm vỡ vụn, hồn phách Kim Đan, Nguyên Anh và túi da vỡ vụn.
 
 Trịnh Cư Trung mỉm cười nói: "Mua một tặng một."
 
@@ -616,15 +618,15 @@ Một số tu sĩ Yêu tộc bị vạ lây, hơi luống cuống tay chân, m�
 
 Nhưng càng nhiều hơn, là một loại kiêng kị.
 
-Không chỉ là Yêu tộc ở núi Tora, bên văn miếu cũng có không ít người cảm thấy da đầu tê dại.
+Không chỉ là Yêu tộc ở núi Thác Nguyệt, bên văn miếu cũng có không ít người cảm thấy da đầu tê dại.
 
-Tu sĩ có thể trèo l*n đ*nh núi, không có mấy người đầu óc không tốt, hơn nữa đều có sở trường riêng, một số kỹ năng, thuật pháp thần thông áp đáy hòm, hoặc là đòn sát thủ, đều sẽ làm đối thủ khó lòng phòng bị.
+Tu sĩ có thể trèo lên đỉnh núi, không có mấy người đầu óc không tốt, hơn nữa đều có sở trường riêng, một số kỹ năng, thuật pháp thần thông áp đáy hòm, hoặc là đòn sát thủ, đều sẽ làm đối thủ khó lòng phòng bị.
 
 Nhưng đối mặt với một thành chủ thành Bạch Đế như vậy, chỉ cần tông môn có gia quyến có đích truyền, ai không lo lắng hãi hùng.
 
 Trịnh Cư Trung từng có một câu cực kỳ tự phụ, cực kỳ làm người ta chán ghét, "Đời này của ta, chỉ khinh thường người có cái đầu lại không động não."
 
-Sau khi Tiêu Ngọc hiện thân, một lão giả gầy gò không biết tên chống quải trượng chậm rãi đi tới, hình như là Thác Nguyệt Sơn vừa mới đến, lão nhân tùy tùy tiện chọn một vị trí xa hơn đứng, sau đó nhìn phù lục Vu Huyền, lại nhìn đại thiên sư Long Hổ Sơn, sau đó mặt mang ý cười, tay cầm quải trượng, chắp tay với hai vị đạo nhân, lại hướng về phía cao tăng phật môn nghị sự văn miếu, một tay đặt ở trước ngực, nhẹ nhàng cúi đầu. Cuối cùng lại vái chào lễ thánh.
+Sau khi Tiêu Tiêu hiện thân, một lão giả gầy gò không biết tên chống quải trượng chậm rãi đi tới, hình như là Thác Nguyệt Sơn vừa mới đến, lão nhân tùy tùy tiện chọn một vị trí xa hơn đứng, sau đó nhìn phù lục Vu Huyền, lại nhìn đại thiên sư Long Hổ Sơn, sau đó mặt mang ý cười, tay cầm quải trượng, chắp tay với hai vị đạo nhân, lại hướng về phía cao tăng phật môn nghị sự văn miếu, một tay đặt ở trước ngực, nhẹ nhàng cúi đầu. Cuối cùng lại vái chào lễ thánh.
 
 Lễ Thánh gật đầu thăm hỏi.
 
@@ -660,7 +662,7 @@ Sau đó Đổng lão phu tử hiển nhiên có chút ngoài ý muốn.
 
 Không phải bởi vì Lễ Thánh nói cái gì, mà là cái gì cũng không nói.
 
-Hình như Lễ Thánh không nghe thấy câu hỏi kia của hắn, rốt cuộc có nên tiếp tục trò chuyện với núi Mặt Trăng hay không, nói đại khái thế nào, là tiến thêm một bước, hay là lùi về phía sau một bước.
+Hình như Lễ Thánh không nghe thấy câu hỏi kia của hắn, rốt cuộc có nên tiếp tục trò chuyện với núi Thác Nguyệt hay không, nói đại khái thế nào, là tiến thêm một bước, hay là lùi về phía sau một bước.
 
 Lão tú tài có chút thương cảm.
 
@@ -712,9 +714,9 @@ Thương gia Phạm tiên sinh hiểu ý cười, vung tiền đi.
 
 Tung Hoành gia lão tổ sư, cùng Phạm tiên sinh hầu như đồng thời bước ra một bước, liếc nhau, sang sảng mà cười.
 
-Thiếu niên như Lưu Thuế, Kên kên, ánh mắt hung ác, vẻ mặt âm trầm. Con mẹ nó, ở quê hương Phù Diêu Châu, tông môn tổn thất thảm trọng, đường đường Phi Thăng cảnh, rớt cảnh không nói, đích truyền trên dưới tông môn, mười không còn một, đỉnh núi hủy hết, làm hại lão tử cũng sắp biến thành một tên lưu manh, cơ hội khó có được, g**t ch*t đám súc sinh Man Hoang thiên hạ này!
+Thiếu niên như Lưu Thuế, Kên kên, ánh mắt hung ác, vẻ mặt âm trầm. Con mẹ nó, ở quê hương Phù Diêu Châu, tông môn tổn thất thảm trọng, đường đường Phi Thăng cảnh, rớt cảnh không nói, đích truyền trên dưới tông môn, mười không còn một, đỉnh núi hủy hết, làm hại lão tử cũng sắp biến thành một tên lưu manh, cơ hội khó có được, giết chết đám súc sinh Man Hoang thiên hạ này!
 
-Úc Phán thò tay túm cổ hoàng đế ngốc nghếch kia, cùng nhau bước về phía trước một bước.
+Úc Phán Thủy thò tay túm cổ hoàng đế ngốc nghếch kia, cùng nhau bước về phía trước một bước.
 
 Quốc sư vương triều Thiệu Nguyên mộc mạc, mang theo hoàng đế bệ hạ cùng nhau tiến lên.
 

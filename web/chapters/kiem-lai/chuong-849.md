@@ -1,8 +1,10 @@
 # Chương 849: Không lời để nói
 
+**Tóm tắt chương:** Trần Bình An đứng giữa Tề Đình Tể, Lục Chi, A Lương và Tả Hữu ở cuộc nghị sự Văn Miếu, khiến các thánh hiền và tu sĩ đỉnh cao nhìn lại chiến công của vị Ẩn Quan cuối cùng. Văn Miếu giới thiệu nhân sự mới của các thư viện, quy định Lễ bộ thượng thư các nước phải có thân phận nho sinh thư viện, rồi tuyên bố khôi phục tượng Văn Thánh và vị trí thờ phụng của lão tú tài. Khi bàn việc tái thiết bốn châu bị chiến tranh tàn phá, các thế lực chất vấn giới hạn can dự của mình; Trần Bình An lặng lẽ đọc kỹ phương án, đồng thời cùng Tề Đình Tể bàn chuyện hợp tác giữa núi Lạc Phách và Long Tượng Kiếm Tông. Cuộc nghị sự chuyển sang truy quét yêu tộc Man Hoang còn ẩn náu, rồi Nguyên Tịnh đề nghị lập tông môn cho yêu tộc bản thổ ở tám châu, khiến cả hội trường xôn xao và Văn Miếu phải để lại bàn tiếp. Thiên hạ thứ năm được đặt tên là Ngũ Sắc thiên hạ; Văn Miếu cũng phân định hải vực, ban bốn động thiên phúc địa, điều chỉnh địa vị chư tử bách gia và mở lại sơn thủy công báo. Đến việc lớn cuối cùng là xử trí Man Hoang thiên hạ, Lễ Thánh hiện ra hơn trăm đại yêu ở phía đối diện hội trường. Hai bên cùng nhìn về Trần Bình An, người từ đầu cuộc nghị sự vẫn giữ lời hứa ít nói.
+
 Vạn năm qua, có thể ngoại trừ kiếm tiên đỉnh phong của Kiếm Khí Trường Thành nghị sự, không còn một người nào có thể khiến bốn vị kiếm tiên cùng loại này, giống như cam tâm tình nguyện làm nền cho lá xanh.
 
-Tề đình tế.
+Tề Đình Tể.
 
 Nam Bà Sa Châu Long Tượng kiếm tông tông chủ, Tề thị gia chủ Kiếm Khí Trường Thành, là một vị lão kiếm tiên từng khắc chữ trên đầu tường, Phi Thăng cảnh đỉnh phong. Ở ba nơi chiến trường tha hương liên tiếp xuất kiếm, chỉ dựa vào sức một mình, thắng được cả tòa Hạo Nhiên Thiên Hạ kính ý.
 
@@ -16,7 +18,7 @@ Trước khi A Lương xuất hiện, ấn tượng của kiếm tu Kiếm Khí 
 
 Trái phải.
 
-Phi Thăng cảnh đỉnh phong. Được coi là kiếm thuật cao nhất Hạo Nhiên Thiên Hạ, lại là một vị kiếm tiên tính tình kém cỏi nhất, cũng là người có "phong thái kiếm tiên" nhất khi chém giết, tương truyền trên chiến trường, từng có một người đồng thời hỏi hành động vĩ đại của kiếm vương tọa mười bốn. Mà trái phải ở hải ngoại Nam Bà Sa châu, lấy một kiếm xa xa, trực tiếp đánh Tiêu Tiển kia vào đáy biển lớn, lại là một bức họa cuộn tròn bao la hùng vĩ mà vô số tu sĩ đều từng tận mắt nhìn thấy.
+Phi Thăng cảnh đỉnh phong. Được coi là kiếm thuật cao nhất Hạo Nhiên Thiên Hạ, lại là một vị kiếm tiên tính tình kém cỏi nhất, cũng là người có "phong thái kiếm tiên" nhất khi chém giết, tương truyền trên chiến trường, từng có một người đồng thời hỏi hành động vĩ đại của kiếm vương tọa mười bốn. Mà Tả Hữu ở hải ngoại Nam Bà Sa châu, lấy một kiếm xa xa, trực tiếp đánh Tiêu Tiêu kia vào đáy biển lớn, lại là một bức họa cuộn tròn bao la hùng vĩ mà vô số tu sĩ đều từng tận mắt nhìn thấy.
 
 Kiếm Khí Trường Thành, năm vị kiếm tu, ba phi thăng một tiên nhân một ngọc phác.
 
@@ -60,7 +62,7 @@ Cuối cùng vào thời khắc này, tầm mắt của mọi người trong cu�
 
 Trần Bình An.
 
-Bảo Bình châu Ly Châu động thiên, xuất thân bần hàn ngõ hẹp, tổ tịch Hòe Hoàng huyện, lệ thuộc người dân vương triều Đại Ly, trẻ tuổi thích đi xa, hai lần du lịch Kiếm Khí Trường Thành, một lần cuối cùng dừng bước nhiều năm, thân phận người ngoài quê, thế thân kiếm tu Tiêu Sàm phản bội, đặc biệt đảm nhiệm ẩn quan cuối đời Kiếm Khí Trường Thành, thống lĩnh hành cung ẩn quan nhất mạch tránh nóng, giúp Trần Thanh Đô bài binh bố trận, hiệu lệnh kiếm tiên, điều khiển kiếm tu, chiến công hiển hách.
+Bảo Bình châu Ly Châu động thiên, xuất thân bần hàn ngõ hẹp, tổ tịch Hòe Hoàng huyện, lệ thuộc người dân vương triều Đại Ly, trẻ tuổi thích đi xa, hai lần du lịch Kiếm Khí Trường Thành, một lần cuối cùng dừng bước nhiều năm, thân phận người ngoài quê, thế thân kiếm tu Tiêu Tiêu phản bội, đặc biệt đảm nhiệm ẩn quan cuối đời Kiếm Khí Trường Thành, thống lĩnh hành cung ẩn quan nhất mạch tránh nóng, giúp Trần Thanh Đô bài binh bố trận, hiệu lệnh kiếm tiên, điều khiển kiếm tu, chiến công hiển hách.
 
 Úy lão tổ sư, một trong hai đại binh lão tổ, tầm mắt cực cao, lại đánh giá cực cao đối với người trẻ tuổi chưa từng gặp mặt kia, không tiếc lời ca ngợi, nói hai câu cực có phân lượng, trước có ẩn quan điều hành mười vạn kiếm tu trấn thủ một thành, sau có Tú Hổ khống chế Đại Ly thiết kỵ tử thủ nửa châu sơn hà, vì ta hạo nhiên thắng hết nhân hòa. Ẩn quan trẻ tuổi, có thể nói là nho tướng.
 
@@ -68,9 +70,9 @@ Cư Tư sơn võ vận thiên hạ nồng hậu nhất, Đại Sơn Quân Hoài 
 
 Có Hoài Ấm có biệt danh bàn tính kia đánh giá người này, tương đối lão luyện thành thục, nói Ẩn Quan tọa trấn Kiếm Khí Trường Thành tránh nóng hành cung, càng nhiều là thuận thế mà làm, hợp mưu hợp sức, công lao cũng không phải xuất phát từ một m*nh tr*n Nhất, nhưng mà người công lao lớn nhất, không thể nghi ngờ thuộc về Trần Nhất.
 
-Trịnh Cư ở giữa Bạch Đế thành luôn luôn "nhìn khắp thiên hạ không còn xót lại" cũng từng mĩm cười nói, một ván sống chết này của Kiếm Khí Trường Thành vạn năm chưa từng có, thắng ở người thủ phương chấp cờ, hạ cờ lãnh khốc, nghiêm khắc vô tình, đối đãi Yêu tộc, kiếm tu công thủ hai bên, thậm chí ngay cả cùng Trần Tự, Trần Đô cũng lấy cái chết làm cái nhìn, cho nên cuối cùng có thể tìm kiếm sự sống trong chết, bóc lột Man Hoang nguyên khí rất nhiều.
+Trịnh Cư Trung ở Bạch Đế thành luôn luôn "nhìn khắp thiên hạ không còn xót lại" cũng từng mĩm cười nói, một ván sống chết này của Kiếm Khí Trường Thành vạn năm chưa từng có, thắng ở người thủ phương chấp cờ, hạ cờ lãnh khốc, nghiêm khắc vô tình, đối đãi Yêu tộc, kiếm tu công thủ hai bên, thậm chí ngay cả cùng Trần Tự, Trần Đô cũng lấy cái chết làm cái nhìn, cho nên cuối cùng có thể tìm kiếm sự sống trong chết, bóc lột Man Hoang nguyên khí rất nhiều.
 
-Danh hiệu đệ tử quan môn Văn Thánh nhất mạch trên người Trần Bình An, trong mắt hào kiệt thánh hiền hôm nay có tư cách chiếm cứ một chỗ bàn nghị sự, ngược lại không phải đặc biệt bắt mắt, thậm chí có khả năng còn không bằng một thân phận "đữ nghiệp Trữ Diêu".
+Danh hiệu đệ tử quan môn Văn Thánh nhất mạch trên người Trần Bình An, trong mắt hào kiệt thánh hiền hôm nay có tư cách chiếm cứ một chỗ bàn nghị sự, ngược lại không phải đặc biệt bắt mắt, thậm chí có khả năng còn không bằng một thân phận "đạo lữ Ninh Diêu".
 
 Mới hơn bốn mươi tuổi, đã là một vị kiếm tu Ngọc Phác cảnh, còn là võ phu chỉ cảnh.
 
@@ -120,7 +122,7 @@ Bùi Bôi cười nói: "Thiếu nợ trả tiền, thiếu quyền hoàn quyề
 
 Tống Trường Kính vẻ mặt lạnh nhạt, chỉ là nhớ tới năm đó ở trấn nhỏ, thiếu niên còn đi giày rơm kia, từng cầm ba túi đồng tiền kim tinh tìm được mình, cầu hắn vị "Tống đại nhân" này, hỗ trợ cho một cái công đạo. Lúc ấy thiếu niên giầy rơm ngõ Nê Bình, muốn một phần công đạo trong lòng, cũng chỉ có thể cầu người, còn phải đưa tiền.
 
-Nhưng mà thời điểm đó, học đồ lò công, ở thời điểm cùng người ta đàm phán mua bán, cũng đã mười phần trầm ổn, dám can đảm quên cả sống chết, không hành động theo cảm tính. Sau đó thiếu niên đeo cung liên thủ cùng Trữ Diêu, cùng vị "Bàn Sơn lão tổ" Chính Dương sơn kia đánh cược một lần, Tống Trường Kính thật ra từ đầu tới đuôi, đều thấy rõ trong mắt. Nhưng mà Trần Bình An có thể từng bước một đi đến vị trí hôm nay, Tống Trường Kính vẫn là ra ngoài dự kiến.
+Nhưng mà thời điểm đó, học đồ lò công, ở thời điểm cùng người ta đàm phán mua bán, cũng đã mười phần trầm ổn, dám can đảm quên cả sống chết, không hành động theo cảm tính. Sau đó thiếu niên đeo cung liên thủ cùng Ninh Diêu, cùng vị "Bàn Sơn lão tổ" Chính Dương sơn kia đánh cược một lần, Tống Trường Kính thật ra từ đầu tới đuôi, đều thấy rõ trong mắt. Nhưng mà Trần Bình An có thể từng bước một đi đến vị trí hôm nay, Tống Trường Kính vẫn là ra ngoài dự kiến.
 
 Một trong mười người Trung Thổ mang thai, thần sắc cổ quái, sau khi nhìn thấy Ẩn Quan trẻ tuổi kia, tâm niệm khẽ động, sau đó nhanh chóng bấm đốt ngón tay, rất chú ý "loảnh mặt đường tâm tính" một phen, như thế nào càng thêm cảm thấy vị Ẩn Quan trẻ tuổi này, cùng với một vị "Trần đạo hữu" Bắc Câu Lô Châu từng bí mật đề cập, nặng nề như thế? Chẳng lẽ thật sự là "Gian xảo tặc tử" trốn ở bên người Tôn Hoài Trung ở Đại Huyền Đô quan? Dựa theo cách nói của Hoài Tiềm, người này lai lịch không rõ, lòng dạ sâu đậm, am hiểu tránh hiểm, công phu bảo mệnh cùng kiếm chỗ trốn đều có thể xưng là nhất tuyệt.
 
@@ -312,7 +314,7 @@ Không phải Quách Ngẫu Đinh cố ý thi triển thần thông gì, lễ ph
 
 Thiên địa Thánh Nhân, quy củ cho phép.
 
-Bạch Đế thành Trịnh Cư trung, hai tay chắp sau lưng, tùy ý đánh giá nhân vật hai bên, xem qua các đạo môn đạo khí dị tượng kia, liền đi xem những đại đức cao tăng Phật môn kia.
+Bạch Đế thành Trịnh Cư Trung, hai tay chắp sau lưng, tùy ý đánh giá nhân vật hai bên, xem qua các đạo môn đạo khí dị tượng kia, liền đi xem những đại đức cao tăng Phật môn kia.
 
 Trịnh Cư Trung tự có nhãn lực, đi nhìn thấy một ít đạo nhân pháp tướng cùng cao tăng bảo tướng không tầm thường.
 
@@ -414,7 +416,7 @@ Hôm nay Đại Ly vương triều vẫn chiếm cứ nửa giang sơn Bảo Bì
 
 Từng cái hỏi thăm, Hàn lão phu tử lần lượt trả lời, có chút đáp án, hiển nhiên không làm người ta hài lòng. Chỉ là trừ thành chủ Bạch Đế thành cùng Tống Trường Kính, thì không ai giáp mặt cò kè mặc cả với vị văn miếu phó giáo chủ kia nữa.
 
-Về phần tông chủ Vi Tránh của Ngọc Khuê Tông thì thủy chung giữ im lặng, ngược lại Võ Thánh Ngô Thiên thì không quan hệ gì nhiều, chủ động đứng ở phía đối lập với những đại tông môn, hy vọng văn miếu ký kết quy củ càng thêm nghiêm mật.
+Về phần tông chủ Vi Miểu của Ngọc Khuê Tông thì thủy chung giữ im lặng, ngược lại Võ Thánh Ngô Thiên thì không quan hệ gì nhiều, chủ động đứng ở phía đối lập với những đại tông môn, hy vọng văn miếu ký kết quy củ càng thêm nghiêm mật.
 
 Trần Bình An đã xem xong quyển sách một lần, lại một lần nữa lật lại.
 
@@ -456,13 +458,13 @@ Lúc trước nếu Tề Đình Tể trái với thệ ước của lão đại 
 
 Về phần tư tâm của Ẩn Quan trẻ tuổi, bất kể là kiếm tu bản thổ hay là kiếm tiên xứ khác, đều rất rõ ràng.
 
-Dù sao Trần Bình An là kết quả lấy một mạng của mình đổi lấy. Trữ Diêu cũng không để cho hắn, làm cho tòa thiên hạ thứ năm Phi Thăng thất vọng, ở tòa thiên hạ thứ năm liên tiếp phá cảnh, ngọc phác, tiên nhân, phi thăng, một đường thế như chẻ tre.
+Dù sao Trần Bình An là kết quả lấy một mạng của mình đổi lấy. Ninh Diêu cũng không để cho hắn, làm cho tòa thiên hạ thứ năm Phi Thăng thất vọng, ở tòa thiên hạ thứ năm liên tiếp phá cảnh, ngọc phác, tiên nhân, phi thăng, một đường thế như chẻ tre.
 
 Một kiếm tu vốn là Phi Thăng cảnh, trái với quy củ văn miếu, tự tiện xông vào, ở thiên hạ mới tinh dựa vào cảnh giới làm việc, sẽ rước lấy địch ý tự nhiên của toàn bộ thế lực còn lại.
 
 Hơn nữa Thanh Minh Thiên Hạ và Phật quốc phương tây, khẳng định đều sẽ có chỉ trích đối với điều này, đến lúc đó một tòa thiên hạ, sẽ loạn thành một nồi. Đại thế tranh đoạt thành Phi Thăng, khó có thể danh chính ngôn thuận.
 
-Chỉ nói nội bộ thành Phi Thăng, Trần Hi cùng Tề Đình Tể, Trữ Diêu cùng toàn bộ nhánh Ẩn Quan và Tề Đình Tể, đều sẽ sinh ra bất đồng cực lớn.
+Chỉ nói nội bộ thành Phi Thăng, Trần Hi cùng Tề Đình Tể, Ninh Diêu cùng toàn bộ nhánh Ẩn Quan và Tề Đình Tể, đều sẽ sinh ra bất đồng cực lớn.
 
 Nhưng mặc kệ nói như thế nào, Tề Đình Tể nguyện ý bướng bỉnh tính tình, lựa chọn ở Hạo Nhiên Thiên Hạ khai tông lập phái, phách lực cực lớn.
 
@@ -492,7 +494,7 @@ Giống như Tề Đình Tể và Lục Chi chính miệng nói, khí lượng c
 
 Thật ra Trần Bình An thuyết phục Xuân Phiên Trai Thiệu Vân Nham đảm nhiệm khách khanh của Long Tượng Kiếm Tông, cũng đã biểu hiện ra một phần xu thế kết minh rất có thiện ý.
 
-Thiệu Vân Nham đảm nhiệm khách khanh nhà mình, ý nghĩa sâu xa, không phải bởi vì Long Tượng Kiếm Tông cần gấp một vị khách khanh kiếm tu Ngọc Phác Cảnh, mà là Thiệu Vân Nham kinh doanh ở Xuân Phiên Trai Đảo Huyền sơn kia nhiều năm, nghênh đón đưa đi tiễn đưa, hơn nữa còn mua bán nhiều hồ lô dưỡng kiếm, tương đương không tầm thường với tình hương hỏa của tông môn Hạo Nhiên Sơn. Thật ra lúc trước Thiệu Vân Nham đi Lạc Phách Sơn, Tề Đình Tể đã chuẩn bị sẵn tâm lý cho vị kiếm tiên này một đi không trở lại, chỉ có Dục Nhan phu nhân trở về tông môn, chưa từng nghĩ Trần Bình An cho hắn một niềm vui bất ngờ không nhỏ, Thiệu Vân Nham ở trong bí mật, thậm chí đáp ứng thần tài tạm đảm nhiệm quang âm trăm năm của tông môn, đợi đến khi Tề Đình Tể tìm được người thích hợp, Thiệu Vân Nhan mới từ chức chức chức vụ này.
+Thiệu Vân Nham đảm nhiệm khách khanh nhà mình, ý nghĩa sâu xa, không phải bởi vì Long Tượng Kiếm Tông cần gấp một vị khách khanh kiếm tu Ngọc Phác Cảnh, mà là Thiệu Vân Nham kinh doanh ở Xuân Phiên Trai Đảo Huyền sơn kia nhiều năm, nghênh đón đưa đi tiễn đưa, hơn nữa còn mua bán nhiều hồ lô dưỡng kiếm, tương đương không tầm thường với tình hương hỏa của tông môn Hạo Nhiên Sơn. Thật ra lúc trước Thiệu Vân Nham đi Lạc Phách Sơn, Tề Đình Tể đã chuẩn bị sẵn tâm lý cho vị kiếm tiên này một đi không trở lại, chỉ có Dục Nhan phu nhân trở về tông môn, chưa từng nghĩ Trần Bình An cho hắn một niềm vui bất ngờ không nhỏ, Thiệu Vân Nham ở trong bí mật, thậm chí đáp ứng thần tài tạm đảm nhiệm quang âm trăm năm của tông môn, đợi đến khi Tề Đình Tể tìm được người thích hợp, Thiệu Vân Nham mới từ chức chức chức vụ này.
 
 Trần Bình An hỏi: "Hạ tông Lạc Phách Sơn chọn địa chỉ Đồng Diệp Châu, tiền bối là chuẩn bị chọn địa chỉ Trung Thổ Thần Châu, hay là Ngai Ngai châu?"
 
@@ -542,7 +544,7 @@ Trong số các Tông sư võ phu, Trương Điều Hà, Vương phó Kỳ Dư, 
 
 Lưu Thuế hứa hẹn với văn miếu trong vòng mười năm, hắn sẽ tạm hoãn chuyện tu hành, cam đoan giết được Yêu tộc Địa Tiên từ bên ngoài đến Phù Dao Châu.
 
-Thành Bạch Đế Trịnh Cư sau khi nghe vậy thủy chung trầm mặc, ý cười ấm áp.
+Thành Bạch Đế Trịnh Cư Trung sau khi nghe vậy thủy chung trầm mặc, ý cười ấm áp.
 
 Bởi vì những lời này của Lưu Thuế, trong bông có kim, sát khí tứ phía, lý do rất đơn giản, tu sĩ Yêu tộc thượng ngũ cảnh của Phù Diêu Châu, hầu như tuyệt đại bộ phận còn sót lại, bây giờ đều là "Ái tướng" dưới trướng thành chủ Bạch Đế thành, Yêu tộc giết yêu.
 
@@ -620,7 +622,7 @@ Trần Bình An không nói gì.
 
 Tề Đình Tể giải thích: "Không khí nghị sự quá ấm áp, không có mấy câu nói thật lòng. Văn miếu bên này không hài lòng lắm."
 
-Nguyên Tắc nghiêng người, vái chào Lễ Thánh bên kia, lúc này mới mở miệng nói: "Văn miếu ước thúc Yêu tộc bản thổ cũng không phải là quá lỏng, mà là tông môn các nơi ước thúc tu sĩ Yêu tộc quá ác."
+Nguyên Tịnh nghiêng người, vái chào Lễ Thánh bên kia, lúc này mới mở miệng nói: "Văn miếu ước thúc Yêu tộc bản thổ cũng không phải là quá lỏng, mà là tông môn các nơi ước thúc tu sĩ Yêu tộc quá ác."
 
 Một mảnh xôn xao.
 
@@ -628,7 +630,7 @@ Trần Bình An đã thu hồi quyển sách, để vào trong tay áo, ngẩng 
 
 Thật ra lúc trước đã gặp mặt, là ở trên thuyền hàng đêm, ở trên đầu mục thành, bất quá lúc ấy ai cũng không có nhận ra thân phận của đối phương.
 
-Câu nói thứ hai của Nguyên Dung, càng thêm kinh thế hãi tục, "Ta đề nghị trừ Trung Thổ Thần Châu, Hạo Nhiên Bát Châu, đều thành lập một môn phái tông tự đầu tương tự Thiết Thụ Sơn, để tu sĩ Yêu tộc bản thổ các châu, đều có một nơi sống yên ổn."
+Câu nói thứ hai của Nguyên Tịnh, càng thêm kinh thế hãi tục, "Ta đề nghị trừ Trung Thổ Thần Châu, Hạo Nhiên Bát Châu, đều thành lập một môn phái tông tự đầu tương tự Thiết Thụ Sơn, để tu sĩ Yêu tộc bản thổ các châu, đều có một nơi sống yên ổn."
 
 Quách Ngẫu Đinh rất kinh ngạc.
 
@@ -638,7 +640,7 @@ Phu nhân Thanh Thần Sơn cũng không để lộ dấu vết gật đầu tá
 
 Á Thánh mỉm cười.
 
-Nguyên Đà nói, kỳ thật không có chào hỏi bên văn miếu.
+Nguyên Tịnh nói, kỳ thật không có chào hỏi bên văn miếu.
 
 Lão tú tài quay đầu cười nói với Á Thánh: "Như thế nào, ta quả nhiên không nói sai chứ, đứa nhỏ tốt."
 
@@ -646,11 +648,11 @@ Lão tú tài quay đầu cười nói với Á Thánh: "Như thế nào, ta qu�
 
 Tề Đình Tể nheo mắt lại.
 
-Một trong những khách khanh của Long Tuyền Kiếm Tông, Kỳ Nhan phu nhân năm đó ở hoa viên Đảo Huyền sơn, chính là một vị tu sĩ xuất thân tinh quái thượng ngũ cảnh.
+Một trong những khách khanh của Long Tuyền Kiếm Tông, Dục Nhan phu nhân năm đó ở hoa viên Đảo Huyền sơn, chính là một vị tu sĩ xuất thân tinh quái thượng ngũ cảnh.
 
 Ngọc Khuê Tông Vi Miểu cũng động tâm. Vị Hoán Sa phu nhân kia thật ra có thể từ Long Hổ Sơn Thiên Sư Phủ quay về Đồng Diệp Châu.
 
-Phù Thủy Khanh Phu nhân, ánh mắt cũng rạng rỡ, nàng lập tức thuận mắt vạn phần đối với Nguyên Chẩn này. Bởi vì dưới trướng nàng thật ra trừ bộ ngư tiên "Lạc Thủy Hố Lão Lại", cùng mấy vị Nam Hải độc kỵ lang kia, cũng có một con yêu tộc thượng ngũ cảnh hôm nay chỉ có thể làm rùa đen rút đầu kia. Dù sao hôm nay nàng ở địa vị cao, không kém chó săn như vậy, ở lại bên người ý nghĩa không lớn, cho dù cần bóc tách khế ước, để nó dứt khoát tự lập môn hộ, đến lúc đó làm tông chủ, người ngoài nói ra, mặt mũi nàng cũng sáng láng rồi.
+Phù Thủy Khanh Phu nhân, ánh mắt cũng rạng rỡ, nàng lập tức thuận mắt vạn phần đối với Nguyên Tịnh này. Bởi vì dưới trướng nàng thật ra trừ bộ ngư tiên "Lạc Thủy Hố Lão Lại", cùng mấy vị Nam Hải độc kỵ lang kia, cũng có một con yêu tộc thượng ngũ cảnh hôm nay chỉ có thể làm rùa đen rút đầu kia. Dù sao hôm nay nàng ở địa vị cao, không kém chó săn như vậy, ở lại bên người ý nghĩa không lớn, cho dù cần bóc tách khế ước, để nó dứt khoát tự lập môn hộ, đến lúc đó làm tông chủ, người ngoài nói ra, mặt mũi nàng cũng sáng láng rồi.
 
 Đến lúc đó lại để cho tên kia, làm cho mình cái chức Thái Thượng tông chủ...
 
@@ -770,7 +772,7 @@ Nhưng địa vị của Binh gia không thay đổi, lợi ích thực tế ch�
 
 Dù sao Khương lão nhi cầm đầu đám tu sĩ binh gia này, tính tình không tốt hơn kiếm tu là bao, hơn nữa càng thêm người đông thế mạnh, công lao lại xác thực lớn, tự nhiên nhiều người lớn tiếng.
 
-Bởi vì bàn tán về thiên hạ ngũ sắc, người thứ nhất không thể vòng qua chính là thành Phi Thăng, cùng với vị thứ nhất thiên hạ ngũ sắc, tạm thời cũng là một vị tu sĩ Phi Thăng cảnh duy nhất, Trữ Diêu.
+Bởi vì bàn tán về thiên hạ ngũ sắc, người thứ nhất không thể vòng qua chính là thành Phi Thăng, cùng với vị thứ nhất thiên hạ ngũ sắc, tạm thời cũng là một vị tu sĩ Phi Thăng cảnh duy nhất, Ninh Diêu.
 
 Nhưng Ẩn Quan trẻ tuổi kia vẫn không mở miệng nói chuyện.
 
@@ -802,7 +804,7 @@ Vi Miểu như trút được gánh nặng.
 
 Ở trong tâm hồ của hắn, tiếng chúc mừng liên miên không dứt.
 
-Sau khi Vi Tránh trả lời từng câu hỏi, lặng lẽ lui về phía sau một bước, xoay người hướng về phía đông nam, xa xa ôm quyền ba cái.
+Sau khi Vi Miểu trả lời từng câu hỏi, lặng lẽ lui về phía sau một bước, xoay người hướng về phía đông nam, xa xa ôm quyền ba cái.
 
 Kính Tuân Uyên, lại kính Khương Thượng Chân, cuối cùng kính toàn bộ tu sĩ Ngọc Khuê Tông chết trận.
 
@@ -878,7 +880,7 @@ Tất cả tầm mắt của tu sĩ Yêu tộc trong Man Hoang Thiên Hạ đề
 
 Là nam tử đeo kiếm không còn mặc pháp bào đỏ tươi nữa, đổi thành một bộ thanh sam.
 
-Một tên khốn kiếp để cho Man Hoang thiên hạ chịu hết đau khổ, một kẻ điên cuồng hợp đạo nửa đoạn kiếm khí Trường Thành người xứ khác, một kẻ ngay cả Văn Hải Chu Mật cùng kiếm tu Long Quân cũng không thể g**t ch*t, một nửa người nửa quỷ một năm lại một năm canh giữ ở trên đầu tường.
+Một tên khốn kiếp để cho Man Hoang thiên hạ chịu hết đau khổ, một kẻ điên cuồng hợp đạo nửa đoạn kiếm khí Trường Thành người xứ khác, một kẻ ngay cả Văn Hải Chu Mật cùng kiếm tu Long Quân cũng không thể giết chết, một nửa người nửa quỷ một năm lại một năm canh giữ ở trên đầu tường.
 
 Kiếm Khí Trường Thành, ẩn quan cuối cùng Trần Bình An.
 

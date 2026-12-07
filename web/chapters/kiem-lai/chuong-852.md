@@ -1,5 +1,7 @@
 # Chương 852: Hỏi kiếm đi
 
+**Tóm tắt chương:** Người cầm kiếm thời viễn cổ xuất hiện bên dòng sông thời gian cùng một thân ảnh mặc giáp vàng, mang theo đầu và giáp của người mặc giáp vừa bị chém chết. Trần Bình An nhận ra vẻ quen thuộc ở thân ảnh mặc giáp nhưng lại thấy xa lạ với nữ tử áo trắng; sau khi hai thân ảnh hợp làm một, nàng gọi hắn là chủ nhân. Lão tú tài lo Trần Bình An bị xáo trộn tâm cảnh, rồi nhẹ nhõm khi thấy hắn vẫn chọn tin vào kiếm linh từng ở bên mình. Lễ Thánh xác nhận cuộc giao chiến ngoài trời đã kết thúc, người mặc giáp bị giết, còn người cầm kiếm phải nghỉ dưỡng nhiều năm trước khi tiếp tục xuất kiếm. Trong lúc ngồi cạnh nàng, Trần Bình An biết thêm về những vị trí thần linh ở di chỉ Thiên Đình cũ và nguy cơ khi vị trí của người mặc giáp để trống. Cuộc nghị sự chuyển sang bàn cách ứng phó Chu Mật và các thần linh mới; lão tú tài cũng giải thích cho Trần Bình An lai lịch của hòa thượng Thần Thanh, khiến hắn nhớ đến những lời Diêu lão nhân dạy thuở nhỏ và mối liên hệ với Thôi Đông Sơn. Một nữ quan đề nghị các đại tu sĩ cùng lên trời ngăn di chỉ Thiên Đình mở rộng, còn Ngô Sương Hàng nhận thấy Thác Nguyệt sơn vừa là cạm bẫy vừa là cơ hội; Dư Đấu, Thần Thanh và người trảm long lần lượt nhận phần việc của mình. Cuối chương, Trần Bình An hỏi liệu mình có thể xuất kiếm với Thác Nguyệt sơn, và người cầm kiếm đáp rằng nàng nguyện theo hắn dời núi.
+
 Cuối cùng khách không mời hiện thân bên bờ sông, có hai vị.
 
 Thật ra là một vị.
@@ -12,9 +14,9 @@ Một cái đầu và bộ kim giáp kia đều là chiến lợi phẩm.
 
 Người cầm kiếm thời viễn cổ trong truyền thuyết, một trong năm thần linh chí cao.
 
-Ngoại trừ Lễ Thánh, còn có lão quan chủ, lão mù của Bạch Trạch, Đông Hải Quan đạo quan, đều không xa lạ gì với nàng.
+Lễ Thánh, Bạch Trạch, lão quan chủ Đông Hải và lão mù đều không xa lạ gì với nàng.
 
-Nhưng cho dù là cuộc đấu dư đấu của Đạo lão nhị, Tam chưởng giáo Lục Trầm, người trảm long, đám người Ngô Sương hàng, càng nhiều đại tu sĩ cảnh giới thứ mười bốn tham dự nghị sự bờ sông hôm nay, vẫn là lần đầu tiên tận mắt nhìn thấy vị thần linh "sát lực cao hơn thiên ngoại" này.
+Nhưng Đạo lão nhị Dư Đấu, Tam chưởng giáo Lục Trầm, người trảm long, Ngô Sương Hàng và nhiều đại tu sĩ cảnh giới thứ mười bốn dự nghị sự bên sông hôm nay đều là lần đầu tận mắt nhìn thấy vị thần linh có sát lực cực cao này.
 
 Chiến dịch lên trời vạn năm trước, Nhân tộc cuối cùng đăng đỉnh thành công, dứt bỏ tiên hiền Nhân tộc liều mình quên sống chết, dõng dạc chịu chết, ngoài ra người cầm kiếm hỏi người mặc giáp kiếm, trận nội chiến thủy hỏa chi tranh kia, còn có thần linh miệt thị đối với nhân tính, đều là mấu chốt. Bất cứ một khâu nào thiếu sót, kết cục của Nhân tộc đều sẽ cực kỳ thê thảm.
 
@@ -34,7 +36,7 @@ Lục Trầm đầu đội Liên Hoa Quan, trên vai có một con chim sẻ đa
 
 Trần Bình An không nói gì, bởi vì có chút vẻ mặt hoảng hốt.
 
-Kẻ cầm đầu trong tay trước mắt, mặc áo trắng, thân hình cao lớn, khuôn mặt quen thuộc, mặt mang ý cười, ánh mắt nhìn về phía Trần Bình An dị thường ôn nhu.
+Người cầm kiếm đứng trước mắt, mặc áo trắng, thân hình cao lớn, khuôn mặt quen thuộc, mang ý cười, ánh mắt nhìn về phía Trần Bình An dịu dàng lạ thường.
 
 Nhưng mà Trần Bình An ngược lại sẽ cảm thấy xa lạ.
 
@@ -122,7 +124,7 @@ Giống như thần tiên tỷ tỷ không tức giận, ngược lại còn có
 
 Lần đầu tiên là ở sau khi Trần Bình An kiếm bổ Tuệ Sơn.
 
-Lúc ấy có liên quan với Trữ Diêu. Lúc này đây, bản tâm của Trần Bình An, lựa chọn kiếm linh mà mình quen thuộc.
+Lúc ấy có liên quan với Ninh Diêu. Lần này, từ tận đáy lòng, Trần Bình An lựa chọn kiếm linh mà mình quen thuộc.
 
 Đột nhiên nàng ôm cổ Trần Bình An.
 
@@ -154,7 +156,7 @@ Dời gió dễ thế tục, lòng người hướng thiện tức là bổ thi�
 
 Trần Bình An cùng Bạch Trạch chắp tay hành lễ.
 
-Ngô Sương trêu chọc nói: "Cháu trai chó, ăn xong liền đi."
+Ngô Sương Hàng trêu chọc nói: "Cháu trai chó, ăn xong liền đi."
 
 Trần Bình An ngoảnh mặt làm ngơ.
 
@@ -162,15 +164,15 @@ Vị cung chủ thanh minh thiên hạ này, đương nhiên theo luật là th�
 
 Ngô Sương Hàng là thân phận đạo quan không thể nghi ngờ, nhưng căn cơ tu đạo của hắn, lại là tu sĩ binh gia.
 
-Ngô Sương giáng, hài âm vô song. Họ Ngô, luyện hóa đạo lữ tâm ma, bằng cái này hợp đạo thập tứ cảnh.
+Ngô Sương Hàng, tên gần âm với "vô song". Hắn luyện hóa tâm ma của đạo lữ, nhờ đó hợp đạo cảnh giới thứ mười bốn.
 
-Trên độ thuyền hàng dạ hải, đề cập đến Bạch Lạc, người thủ thành năm đó, Ngô Sương dùng một cái thuyết pháp "Lên lên xuống", hai chữ "Lên". Thật ra là một câu hai nghĩa, nói toạc ra nền móng của Bạch Lạc, cũng nói toạc ra thân phận chân thật của mình.
+Trên thuyền Dạ Hàng, khi nhắc đến Bạch Lạc, người thủ thành năm đó, Ngô Sương Hàng dùng cách nói "lên lên xuống". Chữ "lên" có hai nghĩa, vừa hé lộ lai lịch của Bạch Lạc, vừa hé lộ thân phận thật của hắn.
 
 Hạo Nhiên Võ Miếu Thập Triết, vốn là có hai "lên". Chỉ là bởi vì công lao sự nghiệp có tỳ vết, vị trí bồi tự, đều từng lên lên xuống, nhưng nếu chỉ nói công nghiệp, không nói công đức, danh tướng top năm, song trong thiên hạ, đều có thể vững vàng chiếm cứ một chỗ cắm dùi.
 
-Về phần Ngô Sương hàng như thế nào đi Thanh Minh thiên hạ, lại như thế nào tới đây, dấn thân vào tuế trừ cung, lấy thân phận gia phả đạo môn bắt đầu tu hành, đoán chừng liền lại là một quyển hoàng lịch trên núi mây che sương mù quấn huyền chi bí huyền diệu.
+Về phần Ngô Sương Hàng đến Thanh Minh thiên hạ rồi vào Tuế Trừ cung, bắt đầu tu hành với thân phận tu sĩ trên gia phả đạo môn như thế nào, e rằng lại là một bí sử trên núi mây mù che phủ.
 
-Mà con đường tu đạo của Ngô Sương giáng xuống, sở dĩ có thể trôi chảy như thế, tự nhiên là bởi vì Ngô Sương giáng xuống tu đạo như luyện binh, đúc đúc bách gia chi trưởng, giống như danh tướng mang binh, càng nhiều càng tốt.
+Con đường tu đạo của Ngô Sương Hàng trôi chảy như vậy bởi hắn tu đạo như luyện binh, gom sở trường của trăm nhà, giống danh tướng cầm quân, càng nhiều càng tốt.
 
 Người trảm long từng là lão đạo sĩ mù "Giả Thịnh" kia trêu ghẹo nói: "Sơn chủ thật sự là phúc duyên tốt, cái này cũng gặp được, còn có thể bắt được, cung phụng ký danh ta ở trấn nhỏ mấy năm đó, đáng không oan."
 
@@ -200,7 +202,7 @@ Mười người trong Thanh Minh thiên hạ làm sao có được, kỳ thật
 
 Huyền Đô quan sát người thứ năm trong lòng Tôn Hoài được coi là kiên trì, cũng là bởi vì luận bàn đạo pháp, kiếm thuật nhiều lần với Đạo lão nhị.
 
-Mà vị nữ quan bên người Ngô Sương hàng này, đã từng là người thứ tư trong lịch sử Thanh Minh Thiên Hạ.
+Mà vị nữ quan bên cạnh Ngô Sương Hàng này, từng đứng thứ tư trong lịch sử Thanh Minh thiên hạ.
 
 Nhưng mà nàng như sao chổi quật khởi, lại như sao băng chợt lóe rồi biến mất, rất nhanh liền biến mất ở trong tầm mắt mọi người.
 
@@ -214,11 +216,11 @@ Lão tú tài cùng Á Thánh ở một bên nhẹ giọng hỏi: "Trưởng b�
 
 Đương nhiên là chỉ lấy đồ tốt nói.
 
-Lục Trầm tính kế ở trấn nhỏ bên kia, ở trên thuyền hàng đêm hiểm tượng hoàn sinh, bị Ngô Sương hàng cây đợi thỏ, hỏi một hồi, cùng với ân oán đệ tử quan môn cùng vị Bạch Ngọc Kinh Chân Vô Địch kia dắt tới kéo lui...
+Lục Trầm từng tính kế ở trấn nhỏ; trên thuyền Dạ Hàng, Trần Bình An lại gặp nguy hiểm vì bị Ngô Sương Hàng chờ sẵn để hỏi chuyện. Chưa kể ân oán dây dưa giữa đệ tử quan môn của lão và vị "Chân Vô Địch" ở Bạch Ngọc Kinh...
 
 Á Thánh cười trừ.
 
-Lễ Thánh chậm rãi đứng dậy, nói: "Ta đấu với Dư Đấu, Thần Thanh, ngăn lại mười mấy vị thần linh trở về từ bên trong mặc giáp, người cầm kiếm chém người mặc giáp."
+Lễ Thánh chậm rãi đứng dậy, nói: "Ta cùng Dư Đấu và Thần Thanh ngăn mười mấy vị thần linh đi theo người mặc giáp trở về; người cầm kiếm chém người mặc giáp."
 
 Lễ Thánh, Nhị chưởng giáo Bạch Ngọc Kinh, lão hòa thượng canh gà. Ba người dắt tay nhau đi xa ngoài trời, chặn thần linh cầm đầu người mặc giáp, quay về di chỉ Thiên Đình cũ.
 
@@ -278,15 +280,15 @@ Người mặc giáp mới là Ly Chân, kiếm tu của Kiếm Khí Trường T
 
 Về phần người cầm kiếm của Thiên Đình mới, bất kể là ai bổ sung, đều sẽ ngược lại biến thành tồn tại có sát lực yếu nhất.
 
-Vốn phải là Phỉ Nhiên trong tướng quốc chặt chẽ, kế nhiệm Trì Kiếm Giả, chỉ là cuối cùng Chu Mật thay đổi chủ ý, lựa chọn lưu Phỉ Nhiên ở nhân gian, trở thành chủ nhân của Man Hoang Thiên Hạ.
+Theo tính toán ban đầu của Chu Mật, Phỉ Nhiên sẽ kế nhiệm vị trí người cầm kiếm. Nhưng cuối cùng Chu Mật đổi ý, để Phỉ Nhiên ở lại nhân gian, trở thành chủ nhân Man Hoang thiên hạ.
 
 Lễ Thánh nói tới những chuyện này, kỳ thật tu sĩ đỉnh núi đều có suy đoán, chỉ là hôm nay được chứng thực.
 
-Thật ra Phỉ Nhiên, Trữ Diêu, một vị thân phận cộng chủ Man Hoang thiên hạ, một vị đệ nhất thiên hạ ngũ sắc, tuy hai người đều chưa tễ thân cảnh giới thứ mười bốn, tạm thời vẫn là kiếm tu Phi Thăng cảnh, đều là có tư cách tham gia nghị sự.
+Thật ra Phỉ Nhiên và Ninh Diêu, một người là cộng chủ Man Hoang thiên hạ, một người đứng đầu thiên hạ Ngũ Sắc, tuy đều chưa bước vào cảnh giới thứ mười bốn, tạm thời vẫn là kiếm tu Phi Thăng cảnh, cũng có tư cách tham gia nghị sự.
 
-Càng không nói đến Tiêu Tiển, cùng với vị lão giả chống trượng mở ra giếng cổ kia, hai vị đại tu sĩ thập tứ cảnh Man Hoang thiên hạ này.
+Càng không nói đến Tiêu Tiêu cùng vị lão giả chống trượng mở ra giếng cổ kia, hai đại tu sĩ cảnh giới thứ mười bốn của Man Hoang thiên hạ.
 
-Chẳng qua nội dung nghị sự hôm nay, không nên liên lụy thiên hạ ngũ sắc, càng sẽ không mang thiên hạ Man Hoang kéo vào, bởi vì trận nghị sự này bờ sông vốn là nhằm vào di chỉ thiên đình, nói chuẩn xác, là nhằm vào chu đáo biển Văn Hải lên trời rời đi kia, nhằm vào đám thần linh mới tinh của thiên đình mới tinh kia.
+Chẳng qua nội dung nghị sự hôm nay không nên liên lụy thiên hạ Ngũ Sắc, càng không kéo Man Hoang thiên hạ vào. Cuộc nghị sự bên sông này nhằm vào di chỉ Thiên Đình; nói đúng hơn, là nhằm vào Văn Hải Chu Mật đã lên trời cùng đám thần linh mới ở đó.
 
 Trần Bình An là lần đầu tiên nghe được cái tên "Thần Thanh" này.
 
@@ -370,7 +372,7 @@ Nếu như không có, nàng không cảm thấy trận nghị sự này, bọn 
 
 Lễ Thánh cười nói: "Ta cũng đã hỏi Chí Thánh tiên sư, chỉ là không đưa ra đáp án, không nói có thể, cũng không nói không thể."
 
-Nữ quan gật gật đầu, "Nếu là như vậy, đó chính là tổ sư tam giáo vẫn cảm thấy khó xử. Không sao, như vậy, sự tình ngược lại đơn giản, nếu tránh cũng không thể tránh, vậy thì nghênh đón khó khăn mà lên, chúng ta cùng nhau đi thiên ngoại một chuyến, chuyện thế gian giao cho người nhân gian tự mình náo đi, đã ở đỉnh núi chỉ thiếu một bước lên trời, chúng ta liền đi lên trời làm một trận chết. Cho dù không làm được chu đáo chặt chẽ, tốt xấu cam đoan tòa di chỉ Thiên Đình kia không thể khuếch trương mảy may. Nếu như nhân số không đủ, chúng ta sẽ tự mình hô một nhóm có thể đánh."
+Nữ quan gật đầu: "Nếu vậy, tổ sư tam giáo vẫn thấy khó xử. Không sao, chuyện ngược lại đơn giản: đã không tránh được thì chúng ta cùng lên trời một chuyến, để chuyện nhân gian cho người nhân gian tự lo. Đã đứng trên đỉnh núi, chỉ còn một bước là lên trời, chúng ta cứ lên đó đánh một trận sống chết. Cho dù không làm gì được Chu Mật, ít nhất cũng phải bảo đảm di chỉ Thiên Đình kia không thể mở rộng thêm. Nếu thiếu người, chúng ta sẽ tự gọi thêm những kẻ có thể đánh."
 
 Lễ Thánh cười lắc đầu, "Sự tình không đơn giản như vậy."
 
@@ -396,7 +398,7 @@ Trần Bình An nghi hoặc nói: "Có thể được sao?"
 
 Nàng cười gật đầu nói: "Cho một hai kiếm, vấn đề không lớn."
 
-Trần Bình An thử hỏi: "Nếu là kiếm gánh Nguyệt Sơn?"
+Trần Bình An thử hỏi: "Nếu dùng kiếm dời núi Thác Nguyệt thì sao?"
 
 Nói thật, xuất kiếm thiên ngoại, Trần Bình An không có lòng tin gì, nhưng nếu cùng tòa Thác Nguyệt sơn kia phân cao thấp, hắn rất có ý tưởng.
 

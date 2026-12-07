@@ -1,16 +1,18 @@
 # Chương 858: Rõ ràng
 
-Uyên ương sóc, hai vị phi thăng, đại chiến say sưa.
+**Tóm tắt chương:** Cuộc giao đấu giữa Nộn đạo nhân và Nam Quang Chiếu diễn ra vô cùng ác liệt trên bầu trời Uyên Ương Chử, khiến Cần Tảo, Nghiêm Cách và các tu sĩ quan chiến kinh hãi khi Nam Quang Chiếu dù tế ra hai kiện tiên binh vẫn hoàn toàn rơi vào thế hạ phong và không được phép nhận thua. Trong lúc đó, Trần Bình An truyền âm trò chuyện cùng Vu Tranh, đồng ý cho lão kiếm tu làm ký danh khách khanh núi Lạc Phách và hẹn khi rảnh có thể tới thử thu nhận đệ tử. Chẳng bao lâu, Nộn đạo nhân đánh cho Nam Quang Chiếu hấp hối rồi ném xuống sông, còn Trần Bình An mời Vân Diệp phối hợp diễn nốt màn kịch, khiến Vân Diệp nghi ngờ hắn có liên quan mật thiết với Bạch Đế thành. Đúng lúc này, Liễu Xích Thành kéo theo Sài Bá Phù tới góp vui nhưng vừa thấy cô gái áo đỏ liền vội vàng dừng lại, còn Vân Diệp thì kinh hãi chắp tay bái kiến "Trịnh tiên sinh".
+
+Uyên Ương Chử, hai vị phi thăng, đại chiến say sưa.
 
 Trận này, đánh đến không đầu không đuôi, không giống như lão thần tiên đỉnh núi ra tay cực kỳ thận trọng, càng giống như hai thiếu niên phố phường ý chí hiệp nghĩa, gặp nhau đường hẹp, nhưng liếc nhau một cái, lại chướng mắt lẫn nhau, nhất định phải quật ngã một cái mới bỏ qua.
 
 Thiên địa mịt mờ mờ, một vầng đại nhật lơ lửng như bị ăn, như bị lão giả áo vàng nuốt vào trong bụng, chỉ có những dòng xoáy như thần linh mở thiên nhãn, càng khiến cho thiên địa biến hóa kỳ lạ này trở nên rợn người.
 
-Cần Tảo nghiêm khắc ở bên trong đại tu sĩ, tim cũng đập nhanh dị thường. Phi Thăng cảnh đỉnh phong như thế, trước kia sao chưa từng thấy qua, thậm chí nửa điểm tin tức cũng chưa từng nghe qua? Cái gì đạo nhân non nớt? Nghiêm khắc chỉ có thể xác định lão tiền bối kiệt ngạo bất tuân này, tuyệt đối không phải một vị cao nhân đắc đạo nào đó của Trung Thổ Thần Châu.
+Cần Tảo, Nghiêm Cách ở bên trong đại tu sĩ, tim cũng đập nhanh dị thường. Phi Thăng cảnh đỉnh phong như thế, trước kia sao chưa từng thấy qua, thậm chí nửa điểm tin tức cũng chưa từng nghe qua? Cái gì Nộn đạo nhân? Nghiêm Cách chỉ có thể xác định lão tiền bối kiệt ngạo bất tuân này, tuyệt đối không phải một vị cao nhân đắc đạo nào đó của Trung Thổ Thần Châu.
 
-Uyên ương bá quan chiến tu sĩ, cảnh giới càng cao, càng có thể cảm nhận rõ ràng phần đại đạo vận chuyển bàng bạc khí tượng kia.
+Uyên Ương Chử quan chiến tu sĩ, cảnh giới càng cao, càng có thể cảm nhận rõ ràng phần đại đạo vận chuyển bàng bạc khí tượng kia.
 
-Uyên Ương triện chính là một hồ nước chỉ thấy lợi trước mắt, cá đều bị ném lên bờ. Mỗi lần tu sĩ hô hấp đều cần tiêu hao linh khí của bản thân.
+Uyên Ương Chử chính là một ao nước bị tát cạn bắt cá, cá đều bị ném lên bờ. Mỗi lần tu sĩ hô hấp đều cần tiêu hao linh khí của bản thân.
 
 Thần tiên thượng ngũ cảnh, không quá để ý việc này, chỉ là khổ cho những tu sĩ hạ ngũ cảnh cùng sư môn tiền bối tới đây du lịch, cho dù các sư trưởng hỗ trợ hộ đạo, hoặc thượng thừa thuật pháp ngăn cách ra một phương tiểu thiên địa, hoặc đều tế ra dị bảo sơn môn che chở một phương, các tu sĩ trẻ tuổi kia vẫn như cũ lo lắng trời sập xuống, ai cũng sắc mặt trắng bệch, thân hình bất ổn, không ít người đều đã được lệnh thầy, dứt khoát ngã ngồi xuống đất, bắt đầu hô hấp thổ nạp, bằng vào đạo pháp tâm quyết tổ sư đường bí truyền của mình, dùng để chống đỡ phần đại đạo vô hình áp bách trong thiên địa.
 
@@ -26,27 +28,27 @@ Trong những vòng xoáy kia, thường xuyên chỉ thò ra một tay, cầm t
 
 Tất cả tu sĩ trong ngũ cảnh đang xem cuộc chiến, bên người không có sư trưởng hộ đạo, đều đã thi triển thuật pháp bảo mệnh, hoặc là tế ra từng kiện pháp bảo hộ thân, từng hạt sáng nhỏ bé cỡ hạt cải, ở trong tiểu thiên địa tối tăm không thấy ánh mặt trời, chịu cương phong mạnh mẽ thổi quét, đèn đuốc phiêu diêu bất định.
 
-Một ít tu sĩ thượng ngũ cảnh, còn phải bảo vệ những tu sĩ hạ ngũ cảnh không có quan hệ gì gần đó, trợ giúp những người đáng thương này, không đến mức đạo tâm sụp đổ, hồn phách rời khỏi người, nháy mắt trở thành du hồn dã quỷ. May mà chém giết dư vị đạo pháp tan vỡ của hai bên, đều sẽ bị Cần tảo, đại tu sĩ xu nịnh ra tay đánh tan.
+Một ít tu sĩ thượng ngũ cảnh, còn phải bảo vệ những tu sĩ hạ ngũ cảnh không có quan hệ gì gần đó, trợ giúp những người đáng thương này, không đến mức đạo tâm sụp đổ, hồn phách rời khỏi người, nháy mắt trở thành du hồn dã quỷ. May mà chém giết dư vị đạo pháp tan vỡ của hai bên, đều sẽ bị Cần Tảo, Vu Tranh ra tay đánh tan.
 
 Thắng bại bên kia chiến trường cách xa, chỉ cần có mắt, đều sẽ không hoa mắt nhìn không rõ ràng.
 
-Nghiêm khắc liếc mắt một cái đã nhìn thấu nền móng của hai kiện tiên binh, thủy bào kia, nói: "Quả thực bị Nam Quang Chiếu luyện hóa thành công nửa ngọn núi lớn trên phúc địa vỡ vụn, bằng không chiếc thủy bào kia không đến được phẩm cấp tiên binh."
+Nghiêm Cách liếc mắt một cái đã nhìn thấu nền móng của hai kiện tiên binh sơn từ, thủy bào kia, nói: "Quả thực bị Nam Quang Chiếu luyện hóa thành công nửa ngọn núi lớn trên phúc địa vỡ vụn, bằng không chiếc thủy bào kia không đến được phẩm cấp tiên binh."
 
-Việc rèn đúc luyện hóa mỗi một kiện tiên binh trên núi chẳng khác nào tu sĩ có được một phần đại đạo tương đối hoàn chỉnh, thứ thực sự có ích, không phải là tẩm bổ hồn phách của chủ nhân tiên binh, đối với đại tu sĩ có thể có được tiên binh mà nói, không thiếu chút thu hoạch này, mấu chốt là bản thân sự tồn tại của tiên binh đã phù hợp đại đạo, giấu giếm huyền cơ, được thiên địa tán thành, bản thân mỗi kiện tiên binh chính là từng loại "Chứng đạo đắc đạo", có thể trải ra một con đường tắt để l*n đ*nh cho người tu đạo.
+Việc rèn đúc luyện hóa mỗi một kiện tiên binh trên núi chẳng khác nào tu sĩ có được một phần đại đạo tương đối hoàn chỉnh, thứ thực sự có ích, không phải là tẩm bổ hồn phách của chủ nhân tiên binh, đối với đại tu sĩ có thể có được tiên binh mà nói, không thiếu chút thu hoạch này, mấu chốt là bản thân sự tồn tại của tiên binh đã phù hợp đại đạo, giấu giếm huyền cơ, được thiên địa tán thành, bản thân mỗi kiện tiên binh chính là từng loại "Chứng đạo đắc đạo", có thể trải ra một con đường tắt để lên đỉnh cho người tu đạo.
 
 Cần Tảo nghi ngờ nói: "Trận phong ba lớn bằng trời năm đó, đối với người ngoài như Lưu Thuế mà nói, chính là ở nhà tu hành, họa từ trên trời rơi xuống, ai cũng biết hắn gặp tai bay vạ gió, nhưng kết quả ngay cả hắn cũng bị văn miếu chất vấn, bị văn miếu xóa sạch không ít công đức tông môn, nhưng chưa từng nghe nói Nam Quang Chiếu liên lụy trong đó, chỉ biết phá toái phúc địa bán đi. Thiên Nghê huynh? Ở đây có cái gì nói?"
 
 Thiên Nghê đối với tin tức trên núi cực kỳ linh thông, trên tay quản một trong những sơn thủy công báo ảnh hưởng lớn nhất Trung Thổ Thần Châu, nhanh chóng lật xem trang hoàng lịch cũ kia, lắc đầu, nói: "Việc này văn miếu bên kia quản rất nghiêm, không cho ngoại nhân khám xét. Ta chỉ biết là, kiếm tu không biết tên kia, sau khi hắn từ phúc địa "phi thăng" đến Hạo, làm hại phúc địa quê nhà bị thế lực khắp nơi mơ ước, bản thân kiếm tu rất nhanh đã biến mất, giống như văn miếu cũng chưa thể tìm hắn. Về phần là bị người diệt khẩu, hay là tránh được một kiếp, thật đúng là khó mà nói."
 
-Trước kia sau khi phúc địa Phù Diêu châu kia vỡ nát, trong phúc địa sinh linh đồ thán, thây ngang khắp nơi, núi sông nghiền nát gió bay phất phới, mấy vị đại tu sĩ phía sau màn đều có sở hữu, ngồi thu lợi ngư ông, có người được bảo, có người kiếm tiền, đều có cơ duyên vớt trong tay. Nhưng một vị quỷ tu đỉnh phong nghe nói là đầu sỏ gây nên tai họa trận tai ương này, từng là người trên núi chấp tai trâu nổi tiếng cùng Lưu Sột, sau chuyện bị văn miếu giam giữ ở Công Đức lâm, từ đó bặt vô âm tín, mấy người còn lại, giống như cũng không thể ôm túi tiền nóng, kết cục đều không tốt lắm. Cách mấy chục năm, một tiên nhân Phù Diêu châu trong đó còn không hiểu sao chết bất đắc kỳ tử, là bị người ta một kiếm chặt đầu, thi thể bị phân biệt vứt ở dưới cửa bài núi cùng nóc nhà tổ sư đường.
+Trước kia sau khi phúc địa Phù Diêu châu kia vỡ nát, trong phúc địa sinh linh đồ thán, thây ngang khắp nơi, núi sông nghiền nát gió bay phất phới, mấy vị đại tu sĩ phía sau màn đều có sở hữu, ngồi thu lợi ngư ông, có người được bảo, có người kiếm tiền, đều có cơ duyên vớt trong tay. Nhưng một vị quỷ tu đỉnh phong nghe nói là đầu sỏ gây nên tai họa trận tai ương này, từng là người trên núi chấp tai trâu nổi tiếng cùng Lưu Thuế, sau chuyện bị văn miếu giam giữ ở Công Đức lâm, từ đó bặt vô âm tín, mấy người còn lại, giống như cũng không thể ôm túi tiền nóng, kết cục đều không tốt lắm. Cách mấy chục năm, một tiên nhân Phù Diêu châu trong đó còn không hiểu sao chết bất đắc kỳ tử, là bị người ta một kiếm chặt đầu, thi thể bị phân biệt vứt ở dưới cửa bài núi cùng nóc nhà tổ sư đường.
 
-Nào ngờ lại là Nam Quang Chiếu này, năm đó hắn ta và phúc địa bị hủy diệt ở Phù Dao châu là quan hệ cây sào không bắn tới, cuối cùng thu lợi lớn nhất?
+Nào ngờ lại là Nam Quang Chiếu này, năm đó hắn và phúc địa bị hủy diệt ở Phù Diêu châu là quan hệ tám sào không với tới, cuối cùng thu lợi lớn nhất?
 
-Phù Diêu Châu trước kia có chút tương tự với Đồng Diệp Châu, đều là bố cục trên núi hai tông giằng co, nơi Lưu lột ở Thiên Dao Hương, hậu sơn chỗ quỷ tu Dương Thiên Cổ ở, đều có một vị Phi Thăng cảnh tọa trấn đỉnh núi.
+Phù Diêu Châu trước kia có chút tương tự với Đồng Diệp Châu, đều là bố cục trên núi hai tông giằng co, nơi Lưu Thuế ở Thiên Dao Hương, hậu sơn chỗ quỷ tu Dương Thiên Cổ ở, đều có một vị Phi Thăng cảnh tọa trấn đỉnh núi.
 
-Chỉ là cái tên "Hậu sơn" cổ quái của tông môn kia, bởi vì trên núi có rất nhiều quỷ tu, nhất là trong tổ sư đường, một nửa đều là tu sĩ quỷ mị, cuối cùng ở trên núi dưới núi đều rất không được lòng người, cho nên thanh thế vẫn không bằng Thiên Dao Hương của Lưu Suân, đợi đến khi Dương Thiên Cổ bị giam giữ ở Công Đức lâm, hậu sơn ở Phù Diêu châu, địa vị càng xuống dốc không phanh, cuối cùng bị vương tọa Bạch Oánh Man Hoang phá vỡ hộ sơn đại trận, cứ như vậy bị tiêu diệt.
+Chỉ là cái tên "Hậu sơn" cổ quái của tông môn kia, bởi vì trên núi có rất nhiều quỷ tu, nhất là trong tổ sư đường, một nửa đều là tu sĩ quỷ mị, cuối cùng ở trên núi dưới núi đều rất không được lòng người, cho nên thanh thế vẫn không bằng Thiên Dao Hương của Lưu Thuế, đợi đến khi Dương Thiên Cổ bị giam giữ ở Công Đức lâm, hậu sơn ở Phù Diêu châu, địa vị càng xuống dốc không phanh, cuối cùng bị vương tọa Bạch Oánh Man Hoang phá vỡ hộ sơn đại trận, cứ như vậy bị tiêu diệt.
 
-Một tông môn quỷ tu danh tiếng không tốt, thế mà không chịu đại yêu trắng nõn chiêu hàng, tuyệt đại đa số lực chiến mà chết, tu sĩ mười không còn một, chỉ có một nhóm trẻ tuổi đích truyền sớm rút khỏi Phù Diêu châu, ở sau khi chiến tranh hạ màn, có thể từ Trung Thổ về quê, tụ lại những đồng môn còn không bằng chó nhà có tang, trùng kiến sơn môn, tình cảnh gian nan, vượt xa những đỉnh núi tổ sư đường như Thiên Dao hương cùng Hà Hoa thành có thể bảo lưu.
+Một tông môn quỷ tu danh tiếng không tốt, thế mà không chịu đại yêu Bạch Oánh chiêu hàng, tuyệt đại đa số lực chiến mà chết, tu sĩ mười không còn một, chỉ có một nhóm trẻ tuổi đích truyền sớm rút khỏi Phù Diêu châu, ở sau khi chiến tranh hạ màn, có thể từ Trung Thổ về quê, tụ lại những đồng môn còn không bằng chó nhà có tang, trùng kiến sơn môn, tình cảnh gian nan, vượt xa những đỉnh núi tổ sư đường như Thiên Dao hương cùng Hà Hoa thành có thể bảo lưu.
 
 Tương truyền thành chủ Bạch Đế thành sau khi Phù Diêu châu hiện thân, duy chỉ có đối với tu sĩ trở về sau núi có chút chiếu cố, thậm chí cùng nhóm quỷ tu trẻ tuổi nhân số ít ỏi kia nói một câu, người không bằng quỷ, sau núi nhiều quỷ hơn, thì như thế nào.
 
@@ -62,7 +64,7 @@ Không ngờ lão giả áo vàng ngoảnh mặt làm ngơ, tiến lên một b�
 
 Vừa mới tránh thoát đạo đao quang không thể địch nổi kia, một cánh tay cầm đao từ trong vòng xoáy nơi khác nhanh chóng nhô ra, một đao đâm xuyên qua hậu tâm Nam Quang Chiếu Pháp Tướng, từ lồng ngực lộ ra pháp đao, mũi đao hơi nghiêng, trực tiếp nâng pháp tướng lên cao, lại có cánh tay gắt gao bóp chặt cổ pháp tướng, dùng sức kéo pháp tướng Nam Quang Chiếu ra sau, hơn phân nửa pháp đao đã đâm xuyên Nam Quang Chiếu.
 
-Toàn b* ng*c Nam Quang Chiếu pháp tướng đều xuất hiện sợi tơ màu vàng đen giăng khắp nơi, như một tấm mạng nhện không ngừng lan tràn ra, nhanh chóng tằm ăn rỗi linh khí Nam Quang Chiếu pháp thân, thậm chí ngay cả đạo pháp chân ý ẩn chứa trong pháp tướng kia, cũng bị những sợi tơ cổ quái kia hấp thu lấy đi. Chủ nhân pháp đao bước ra một bước, từ trong lốc xoáy đi ra, thân hình to lớn đen sì như mực, chỉ có một đôi mắt tuyết trắng đan xen, nó buông ra chuôi đao, vươn một tay, năm ngón như móc, nắm lấy một bên đầu Nam Quang Chiếu pháp tướng, hung hăng giật xuống mảng lớn "Sạch như tuyết", ném vào trong miệng, há to nhai nuốt, ăn như gió cuốn.
+Toàn bộ ngực Nam Quang Chiếu pháp tướng đều xuất hiện sợi tơ màu vàng đen giăng khắp nơi, như một tấm mạng nhện không ngừng lan tràn ra, nhanh chóng tằm ăn rỗi linh khí Nam Quang Chiếu pháp thân, thậm chí ngay cả đạo pháp chân ý ẩn chứa trong pháp tướng kia, cũng bị những sợi tơ cổ quái kia hấp thu lấy đi. Chủ nhân pháp đao bước ra một bước, từ trong lốc xoáy đi ra, thân hình to lớn đen sì như mực, chỉ có một đôi mắt tuyết trắng đan xen, nó buông ra chuôi đao, vươn một tay, năm ngón như móc, nắm lấy một bên đầu Nam Quang Chiếu pháp tướng, hung hăng giật xuống mảng lớn "tuyết trắng", ném vào trong miệng, há to nhai nuốt, ăn như gió cuốn.
 
 Nam Quang Chiếu vị lão thần tiên này đường đường Phi Thăng cảnh, thành danh đã lâu ở đỉnh núi Trung Thổ Thần Châu, tựa như bị chó điên cắn một cái, chết cũng không nhả ra, còn muốn mang đi một khối lớn máu thịt.
 
@@ -84,7 +86,7 @@ Vị đạo nhân trẻ tuổi không biết từ nơi nào nhảy ra này, th�
 
 Chỉ thấy lão giả áo vàng kia một tay chống vỏ đao trên đất, dưới đáy vỏ đao chống hư không, tạo nên từng vòng từng vòng gợn sóng màu vàng, từng gốc hoa cỏ màu vàng không thấy thư tịch ghi chép, giống như từ trong nước bỗng nhiên sinh ra, duyên dáng yêu kiều, chập chờn sinh tư.
 
-Vị đạo nhân non này khuôn mặt dữ tợn, nhận thua? Lão tử ở quê hương, tự tay chém vô số hào kiệt kiêu hùng, làm tu sĩ Yêu tộc trong bụng khách, không ai nói hai chữ nhận thua.
+Vị Nộn đạo nhân này khuôn mặt dữ tợn, nhận thua? Lão tử ở quê hương, tự tay chém vô số hào kiệt kiêu hùng, làm khách trong bụng của tu sĩ Yêu tộc, không ai nói hai chữ nhận thua.
 
 Tu đạo mấy ngàn năm, gặp phải đại yêu Phi Thăng cảnh không đối phó, không có hai mươi, cũng nên có số lượng hai tay, đánh không lại, mỗi người đều là trực tiếp chạy trốn, chạy không thoát chính là chết. Hơn nữa người nào không so với tên gia hỏa không biết tính danh này, khó chơi gấp trăm lần? Thật vất vả mới bắt được một đối thủ cảnh giới đủ cao, lại là phế vật tốt, qua thôn này liền không có cửa hàng này, hôm nay lão tử còn không biết quý trọng, còn không phải bị sét đánh sao?
 
@@ -94,9 +96,9 @@ Chỗ màn trời tiểu thiên địa, biển mây màu vàng theo đó chậm 
 
 Dù là mấy vị tiên nhân Cần Tảo này cũng cảm thấy cứ tiếp tục đánh như vậy hơn phân nửa sẽ là tình cảnh không ổn.
 
-Nói không chừng toàn bộ Uyên Ương Hỗn, một hòn đảo lớn như vậy đều bị đạo thuật pháp kia quét sạch.
+Nói không chừng toàn bộ Uyên Ương Chử, một hòn đảo lớn như vậy đều bị đạo thuật pháp kia quét sạch.
 
-Cửa từ miếu chỗ mi tâm pháp tướng kia, chân thân Nam Quang Chiếu, thất khiếu đổ máu, thảm trạng đến cực điểm, một món thủy bào "Long Vương" vất vả lắm mới tăng lên được tiên binh phẩm trật, xuất hiện mảng lớn màu đỏ tươi, hiển nhiên Nam Quang Chiếu đã thương tổn tới căn bản đại đạo, cũng không kịp lấy thuật pháp thu thập thảm trạng, giận dữ nói: "Mạch đạo nhân! Ngươi thật sự muốn ngọc đá cùng vỡ với ta?!"
+Cửa từ miếu chỗ mi tâm pháp tướng kia, chân thân Nam Quang Chiếu, thất khiếu đổ máu, thảm trạng đến cực điểm, một món thủy bào "Long Vương" vất vả lắm mới tăng lên được tiên binh phẩm trật, xuất hiện mảng lớn màu đỏ tươi, hiển nhiên Nam Quang Chiếu đã thương tổn tới căn bản đại đạo, cũng không kịp lấy thuật pháp thu thập thảm trạng, giận dữ nói: "Nộn đạo nhân! Ngươi thật sự muốn ngọc đá cùng vỡ với ta?!"
 
 Nhưng lời nói trong lòng Nam Quang Chiếu thì phải "uyển chuyển" vài phần, cố gắng trấn định, dò hỏi: "Đạo hữu, chúng ta không bằng bỏ qua như vậy? Chuyện của Vân Diệp không những sẽ không quản, sau này ta tất có bồi thường, tóm lại đều có thể thương lượng."
 
@@ -106,33 +108,33 @@ Lão giả áo vàng cười nhạo một tiếng, lão tử hôm nay thật s�
 
 Nếu như nhận thua mà có tác dụng? Lão tử cần phải làm chó giữ nhà ở Thập Vạn Đại Sơn?!
 
-Mọi người chỉ nghe lão giả áo vàng kia cất tiếng cười to nói: "Mới đánh được một nửa, ngươi rõ ràng còn có nhiều thủ đoạn như vậy, định giấu giấu giếm đưa vào quan tài à, không lấy ra khoe khoang?! Sao, xem thường đạo nhân non?"
+Mọi người chỉ nghe lão giả áo vàng kia cất tiếng cười to nói: "Mới đánh được một nửa, ngươi rõ ràng còn có nhiều thủ đoạn như vậy, định giấu giấu giếm đưa vào quan tài à, không lấy ra khoe khoang?! Sao, xem thường Nộn đạo nhân?"
 
-Tay phải nâng lên thanh trường đao trắng như tuyết lôi điện đan xen, lấy tay trái nhẹ nhàng lau, ở lòng bàn tay nắm ra một quả cầu ánh sáng lôi điện cô đọng, ném vào trong miệng, nhai lớn như là đồ ăn nhắm rượu, đạo nhân non cười lạnh nói: "Địa bàn này của ta, cũng không phải là lấy để cho người ta xem náo nhiệt, không bằng ngươi khởi tòa thiên địa, đổi chỗ đánh, thống khoái chút, phân sinh tử."
+Tay phải nâng lên thanh trường đao trắng như tuyết lôi điện đan xen, lấy tay trái nhẹ nhàng lau, ở lòng bàn tay nắm ra một quả cầu ánh sáng lôi điện cô đọng, ném vào trong miệng, nhai lớn như là đồ ăn nhắm rượu, Nộn đạo nhân cười lạnh nói: "Địa bàn này của ta, cũng không phải là lấy để cho người ta xem náo nhiệt, không bằng ngươi khởi tòa thiên địa, đổi chỗ đánh, thống khoái chút, phân sinh tử."
 
-Ở văn miếu luận bàn đạo pháp, thật ra ai cũng bó tay bó chân. Trận chém giết lúc trước giữa Trần Bình An cùng tiên nhân Vân Diệp, hai bên đều cần giữ sức khắp nơi, cực kỳ đắn đo đúng mực, miễn cho tai bay vạ gió, cần cố kỵ an nguy của đông đảo tu sĩ Uyên Ương Phù.
+Ở văn miếu luận bàn đạo pháp, thật ra ai cũng bó tay bó chân. Trận chém giết lúc trước giữa Trần Bình An cùng tiên nhân Vân Diệp, hai bên đều cần giữ sức khắp nơi, cực kỳ đắn đo đúng mực, miễn cho tai bay vạ gió, cần cố kỵ an nguy của đông đảo tu sĩ Uyên Ương Chử.
 
-Trong lịch sử Trung Thổ Thần Châu từng có một hồi liều mạng đột ngột hai vị kiếm tiên, trong phạm vi trăm dặm, kiếm quang vô số, nhiều tới hơn trăm vị tu sĩ, căn bản chạy không kịp, kết quả đều bị phi kiếm hai bên mang theo kiếm quang sắc bén, xâu thành mứt quả, khi hai đạo kiếm quang đó tiêu tán, chính là lúc hồn phách tu sĩ vô tội quấy nát.
+Trong lịch sử Trung Thổ Thần Châu từng có một hồi liều mạng đột ngột nổi lên của hai vị kiếm tiên, trong phạm vi trăm dặm, kiếm quang vô số, nhiều tới hơn trăm vị tu sĩ, căn bản chạy không kịp, kết quả đều bị phi kiếm hai bên mang theo kiếm quang sắc bén, xâu thành mứt quả, khi hai đạo kiếm quang đó tiêu tán, chính là lúc hồn phách tu sĩ vô tội quấy nát.
 
 Một vị trong đó, vốn là chưởng luật tổ sư của một tòa tông môn tiên phủ, kết quả bị tông môn từ gia phả sơn thủy loại bỏ tên, trở thành một sơn trạch dã tu không thể không chạy trốn bốn phương. Mà người này chính là kiếm tiên Kim Giáp Châu du lịch Trung Thổ, Tư Đồ Tích Ngọc. Sau đó nữa, Tư Đồ Tích Ngọc liền dứt khoát đi Kiếm Khí Trường Thành.
 
-Nam Quang Chiếu tiếp tục thầm nghĩ nói: "Miêu đạo nhân, ngươi ta không oán không cừu, cần gì phải phân sinh tử, đánh tiếp, đối với cả ta và ngươi đều không có nửa điểm chỗ tốt."
+Nam Quang Chiếu tiếp tục thầm nghĩ nói: "Nộn đạo nhân, ngươi ta không oán không cừu, cần gì phải phân sinh tử, đánh tiếp, đối với cả ta và ngươi đều không có nửa điểm chỗ tốt."
 
-Nam Quang Chiếu nào ngờ được, vị lão giả áo vàng này ở quê hương bên kia, sớm thành thói quen chỉ cần ra tay, phân thắng bại chính là phân sinh tử, càng không nghĩ tới đạo nhân non lại hung hãn ra tay như thế, chỉ là bởi vì uất ức quá lâu, nghẹn một bụng khí.
+Nam Quang Chiếu nào ngờ được, vị lão giả áo vàng này ở quê hương bên kia, sớm thành thói quen chỉ cần ra tay, phân thắng bại chính là phân sinh tử, càng không nghĩ tới Nộn đạo nhân lại hung hãn ra tay như thế, chỉ là bởi vì uất ức quá lâu, nghẹn một bụng khí.
 
-Đạo nhân béo cười khẩy nói: "Ví lông cong vẹo giống đàn bà, lão tử đánh ngươi gần chết trước, rồi mới đi thu thập thằng nhãi con mặc quần áo trắng kia."
+Nộn đạo nhân cười khẩy nói: "Lải nhải lằng nhằng giống đàn bà, lão tử đánh ngươi gần chết trước, rồi mới đi thu thập thằng nhãi con mặc quần áo trắng kia."
 
-Đạo nhân non cũng không đến mức cảm thấy thật sự có thể triệt để đánh giết vị Phi Thăng cảnh trước mắt này, để đối phương ngã cảnh, vậy thì không sai biệt lắm.
+Nộn đạo nhân cũng không đến mức cảm thấy thật sự có thể triệt để đánh giết vị Phi Thăng cảnh trước mắt này, để đối phương ngã cảnh, vậy thì không sai biệt lắm.
 
 Dùng lời của vị Lý đại gia công tử nhà mình kia mà nói, chính là làm người lưu một đường, ngày sau dễ gặp lại.
 
-Dựa theo phong cách chém giết trước kia của đạo nhân non, nơi nào sẽ nói nhảm nửa câu, đánh chết, ăn sạch coi như xong việc.
+Dựa theo phong cách chém giết trước kia của Nộn đạo nhân, nơi nào sẽ nói nhảm nửa câu, đánh chết, ăn sạch coi như xong việc.
 
-Bởi vì sau khi rời khỏi Man Hoang thiên hạ, một đường du lịch này, ăn uống rất thơm, ngủ yên ổn, thường xuyên thấy Lý Hòe lật xem mấy quyển giang hồ diễn nghĩa rách nát không chịu nổi, bên trong những giang hồ danh túc uy chấn võ lâm, hoặc là bạch đạo hào kiệt hành hiệp trượng nghĩa, lúc luận bàn với người ta, lời đều khá nhiều, dùng lời của Lý Hòe nói, chính là hai bên đánh nhau, lo lắng các quần chúng ở một bên quá nhàm chán, hai bên nếu cắm đầu đánh xong một trận, không đủ đặc sắc, tiếng ủng hộ sẽ ít đi. Đạo nhân non sau khi nghe xong, cảm thấy rất có đạo lý.
+Bởi vì sau khi rời khỏi Man Hoang thiên hạ, một đường du lịch này, ăn uống rất thơm, ngủ yên ổn, thường xuyên thấy Lý Hòe lật xem mấy quyển giang hồ diễn nghĩa rách nát không chịu nổi, bên trong những giang hồ danh túc uy chấn võ lâm, hoặc là bạch đạo hào kiệt hành hiệp trượng nghĩa, lúc luận bàn với người ta, lời đều khá nhiều, dùng lời của Lý Hòe nói, chính là hai bên đánh nhau, lo lắng các quần chúng ở một bên quá nhàm chán, hai bên nếu cắm đầu đánh xong một trận, không đủ đặc sắc, tiếng ủng hộ sẽ ít đi. Nộn đạo nhân sau khi nghe xong, cảm thấy rất có đạo lý.
 
-Nam Quang Chiếu sắc mặt âm trầm, không hề tâm thanh ngôn ngữ, ném ra một câu ngoan thoại, "Duy đạo nhân, đừng cho mặt không biết xấu hổ!"
+Nam Quang Chiếu sắc mặt âm trầm, không hề tâm thanh ngôn ngữ, ném ra một câu ngoan thoại, "Nộn đạo nhân, đừng cho mặt không biết xấu hổ!"
 
-Đạo nhân non bị dọa nhảy dựng, chẳng lẽ người trước mắt này, là thâm tàng bất lộ?
+Nộn đạo nhân bị dọa nhảy dựng, chẳng lẽ người trước mắt này, là thâm tàng bất lộ?
 
 Trong lúc nhất thời kinh nghi bất định, chỉ là lại nghĩ, mẹ ngươi, một lão vương bát ngay cả nghị sự văn miếu cũng không có tư cách, có thể lợi hại đến đâu?
 
@@ -148,33 +150,33 @@ Nữ tử tức giận cười nói: "Không phải nói hắn!"
 
 Tạ Duyên ngẩn ngơ, ha ha cười nói: "Ngươi nói vị kiếm tiên áo xanh kiêm tu lôi pháp kia à, muốn ta đoán, nhiều nhất trăm tuổi, không khác gì "Kiếm tiên Từ Quân" Kim Giáp châu kia, đều là kiếm đạo đại tài chúng ta hạo nhiên ứng vận mà sinh, nhưng vị trước mắt chúng ta này, trẻ tuổi hơn chút."
 
-Lão kiếm tu Vu Tranh nghe mà trợn trắng mắt, nghẹn đến khó chịu, lại không tiện nói thẳng chân tướng với Tạ Duyên, vị kiếm tu thanh sam trước mắt này, chính là vị ẩn quan ngươi tiểu Qua Qua tâm tâm niệm niệm này, người khiến ngươi Tạ Duyên hô to "Gặp mặt cần cúi đầu lạy ba lạy".
+Lão kiếm tu Vu Tranh nghe mà trợn trắng mắt, nghẹn đến khó chịu, lại không tiện nói thẳng chân tướng với Tạ Duyên, vị kiếm tu thanh sam trước mắt này, chính là vị ẩn quan ngươi tiểu qua bì tâm tâm niệm niệm này, người khiến ngươi Tạ Duyên hô to "Gặp mặt cần cúi đầu lạy ba lạy".
 
-Hào phiệt đứng đầu Hạo Nhiên Thiên Hạ, đặc biệt là liên quan đến độ thuyền vượt châu đi hướng Đảo Huyền sơn, có môn phiệt thế tộc thương mại lui tới với Kiếm Khí Trường Thành, đối với ẩn quan trẻ tuổi đã từng hiện thân ở nghị sự đường Xuân Phiên Trai, thật ra ít nhiều đều có hiểu biết, nhưng biết không nhiều, cực kỳ thô sơ giản lược, bởi vì Kiếm Khí Trường Thành bên kia quản quá nghiêm, ví dụ như Ngai Ngai châu Mật Vân Tạ thị, cũng chỉ có thể thông qua các loại đường trên núi, nhất là qua lại thân thiết nhiều thế hệ với Lưu thị, nguyên nhân không ngừng là biết được vị ẩn quan cuối cùng tiếp nhận vị trí Tiêu Tiển, ngoài việc buôn bán ra khí thế cực nặng, lần đầu hiện thân Đảo Huyền sơn, bên cạnh còn có một nhóm lớn kiếm tiên bản thổ cùng ngoại hương, đó là kiếm tiên thực sự dày đặc chiến công!
+Hào phiệt đứng đầu Hạo Nhiên Thiên Hạ, đặc biệt là liên quan đến độ thuyền vượt châu đi hướng Đảo Huyền sơn, có môn phiệt thế tộc thương mại lui tới với Kiếm Khí Trường Thành, đối với ẩn quan trẻ tuổi đã từng hiện thân ở nghị sự đường Xuân Phiên Trai, thật ra ít nhiều đều có hiểu biết, nhưng biết không nhiều, cực kỳ thô sơ giản lược, bởi vì Kiếm Khí Trường Thành bên kia quản quá nghiêm, ví dụ như Ngai Ngai châu Mật Vân Tạ thị, cũng chỉ có thể thông qua các loại đường trên núi, nhất là qua lại thân thiết nhiều thế hệ với Lưu thị, duyên cớ biết được vị ẩn quan cuối cùng tiếp nhận vị trí Tiêu Tiêu, ngoài việc buôn bán ra khí thế cực nặng, lần đầu hiện thân Đảo Huyền sơn, bên cạnh còn có một nhóm lớn kiếm tiên bản thổ cùng ngoại hương, đó là kiếm tiên thực sự dày đặc chiến công!
 
 Lý Bảo Bình vốn có chút lo lắng Lý Hòe, có thể bị trận đấu pháp đỉnh núi kia lan đến hay không, không ngờ Lý Hòe giống như người không có việc gì, vững vàng đứng ở tại chỗ, một người ở bên kia nói nhỏ, lẩm bẩm.
 
-Xong đời, đánh thua còn dễ nói, cùng lắm thì lôi kéo đạo nhân non lòng bàn chân bôi dầu, thật sự không được, dù sao có Trần Bình An, chỉ cần tránh ở phía sau Trần Bình An, mọi sự dễ nói.
+Xong đời, đánh thua còn dễ nói, cùng lắm thì lôi kéo Nộn đạo nhân lòng bàn chân bôi dầu, thật sự không được, dù sao có Trần Bình An, chỉ cần tránh ở phía sau Trần Bình An, mọi sự dễ nói.
 
-Nhưng nếu đánh thắng, để Trần Bình An giúp đỡ ngược lại không nói, đạo nhân non chẳng phải là muốn trên núi kết thù? Lại liên lụy mình bị người ta nhìn chằm chằm, trên giang hồ chỉ có ngàn ngày làm trộm, nào có đạo lý ngàn ngày phòng trộm.
+Nhưng nếu đánh thắng, để Trần Bình An giúp đỡ ngược lại không nói, Nộn đạo nhân chẳng phải là muốn trên núi kết thù? Lại liên lụy mình bị người ta nhìn chằm chằm, trên giang hồ chỉ có ngàn ngày làm trộm, nào có đạo lý ngàn ngày phòng trộm.
 
-Cho nên Lý Hòe dùng tiếng dụng tâm thăm dò nói: "Oa lão ca, chúng ta có thể nhận thua hay không? Bằng không về sau hành tẩu giang hồ, ta mỗi ngày đều phải lo lắng đề phòng, lo lắng bị đánh lén."
+Cho nên Lý Hòe dùng tiếng lòng thăm dò nói: "Nộn lão ca, chúng ta có thể nhận thua hay không? Bằng không về sau hành tẩu giang hồ, ta mỗi ngày đều phải lo lắng đề phòng, lo lắng bị đánh lén."
 
-Đạo nhân non như bị sét đánh, kiên trì, làm bộ không nghe thấy ám chỉ của Lý đại gia.
+Nộn đạo nhân như bị sét đánh, kiên trì, làm bộ không nghe thấy ám chỉ của Lý đại gia.
 
 Trận này lão tử đánh không đau không ngứa, tay còn chưa nóng mà!
 
-Động tác trên tay đạo nhân non càng thêm tàn nhẫn xuất đao, lôi đình vạn quân.
+Động tác trên tay Nộn đạo nhân càng thêm tàn nhẫn xuất đao, lôi đình vạn quân.
 
 Bức Phi Thăng cảnh kia hoặc là quỳ xuống dập đầu, nhận thua mới có thành ý, hoặc là dứt khoát đi hướng tiểu thiên địa của đối phương, nhẹ nhàng vui vẻ chém giết một trận.
 
-Lại nghĩ, đạo nhân non như lại trúng một thiên kiếp, con mẹ nó, hôm nay thiên địa nhỏ này của mình, hắn cùng Lý Hòe, đương nhiên tùy tiện nói chuyện. Chỉ là Lý Hòe, sao có thể không nhìn thiên địa trùng trùng cấm chế, nói chuyện với mình?
+Lại nghĩ, Nộn đạo nhân như lại trúng một thiên kiếp, con mẹ nó, hôm nay thiên địa nhỏ này của mình, hắn cùng Lý Hòe, đương nhiên tùy tiện nói chuyện. Chỉ là Lý Hòe, sao có thể không nhìn thiên địa trùng trùng cấm chế, nói chuyện với mình?
 
 Đại gia chính là đại gia.
 
 Chẳng lẽ là lão mù truyền thụ bí pháp nào đó? Nhưng Lý Hòe rõ ràng chính miệng nói, hắn chưa từng học một chiêu nửa thức với lão mù.
 
-Lý Hòe thấy đạo nhân non kia không nghe lời mình, chỉ chuyển biến tốt đẹp đi hỏi Lý Bảo Bình: "Bảo Bình, làm sao bây giờ?"
+Lý Hòe thấy Nộn đạo nhân kia không nghe lời mình, chỉ chuyển biến tốt đẹp đi hỏi Lý Bảo Bình: "Bảo Bình, làm sao bây giờ?"
 
 Lý Bảo Bình nói: "Vị tiền bối này, sẽ thu tay lại. Sau đó làm sao bây giờ, ngươi không cần suy nghĩ nhiều, tiền bối tự sẽ xử lý thỏa đáng."
 
@@ -194,25 +196,25 @@ Tựa như lão nhân trong nhà, bình thường nói dông dài, phiền lòng
 
 Tâm tình Nam Quang Chiếu lúc này tệ đến cực điểm, không khác gì Vân Diệp đối đãi đích truyền, cảm thấy Vân Diệp này đúng là sao chổi, họa tinh.
 
-Cùng đạo nhân non kia, đạo lý hoàn toàn giảng không thông, nhìn tư thế đối phương căn bản chính là muốn hắn ngã cảnh mới nguyện ý thu tay lại, Nam Quang Chiếu chỉ có thể sử ra một môn thần thông áp đáy hòm, trực tiếp tế ra một kiện tiểu động thiên cũng bị hắn luyện hóa triệt để.
+Cùng Nộn đạo nhân kia, đạo lý hoàn toàn giảng không thông, nhìn tư thế đối phương căn bản chính là muốn hắn ngã cảnh mới nguyện ý thu tay lại, Nam Quang Chiếu chỉ có thể sử ra một môn thần thông áp đáy hòm, trực tiếp tế ra một kiện tiểu động thiên cũng bị hắn luyện hóa triệt để.
 
-Đạo nhân mũm mĩm cười lớn, trường đao trở vào bao, tiện tay ném vào trong tay áo càn khôn, "Rốt cục có chút khí độ Phi Thăng cảnh!"
+Nộn đạo nhân cười lớn, trường đao trở vào bao, tiện tay ném vào trong tay áo càn khôn, "Rốt cục có chút khí độ Phi Thăng cảnh!"
 
 Lý Hòe vội vã nói: "Cẩn thận!"
 
-Đạo nhân mũm mĩm nhìn lại người trẻ tuổi nho sam bên bờ, ngẩn người, đứa nhỏ này, còn có thể thật tâm để ý sinh tử của một con chó giữ nhà? Ý đồ cái gì? Không nghĩ ra.
+Nộn đạo nhân nhìn lại người trẻ tuổi nho sam bên bờ, ngẩn người, đứa nhỏ này, còn có thể thật tâm để ý sinh tử của một con chó giữ nhà? Ý đồ cái gì? Không nghĩ ra.
 
-Đạo nhân non lắc đầu, nghĩ mãi không ra thì không đi nghĩ nữa. Điểm này, thật ra không khác gì Lý Hòe. Cũng khó trách hai người bọn họ gom lại một đống, ai cũng không được tự nhiên.
+Nộn đạo nhân lắc đầu, nghĩ mãi không ra thì không đi nghĩ nữa. Điểm này, thật ra không khác gì Lý Hòe. Cũng khó trách hai người bọn họ gom lại một đống, ai cũng không được tự nhiên.
 
-Theo thân hình hai vị Phi Thăng cảnh biến mất, uyên ương bỗng chốc thiên địa thanh minh, mặt trời tái hiện.
+Theo thân hình hai vị Phi Thăng cảnh biến mất, Uyên Ương Chử bỗng chốc thiên địa thanh minh, mặt trời tái hiện.
 
-Hầu như toàn bộ tu sĩ, đều như trút được gánh nặng, hơn nữa đại bộ phận Luyện khí sĩ, đều ở dưới sư trưởng hộ tống, vội vàng ngự phong rời xa Uyên Ương Mang nơi thị phi này.
+Hầu như toàn bộ tu sĩ, đều như trút được gánh nặng, hơn nữa đại bộ phận Luyện khí sĩ, đều ở dưới sư trưởng hộ tống, vội vàng ngự phong rời xa Uyên Ương Chử nơi thị phi này.
 
 Một đánh là hai trận, đầu tiên là một vị kiếm tiên một vị tiên nhân, lại có hai vị Phi Thăng cảnh, xem náo nhiệt cũng coi như xem no rồi.
 
 Huống chi có trời mới biết tòa tiểu thiên địa Nam Quang Chiếu kia, có thể vỡ nát ngay tại chỗ hay không?
 
-Tiên nhân Vân Chi khẳng định là tu sĩ tâm tình trầm trọng nhất kia.
+Tiên nhân Vân Diệp khẳng định là tu sĩ tâm tình trầm trọng nhất kia.
 
 Đi lại không được, cách đó không xa còn có một kiếm tiên áo xanh hai tay lồng tay áo cười tủm tỉm.
 
@@ -226,7 +228,7 @@ Có không ít đại tu sĩ Trung Thổ, cảnh giới cực cao, ở trên nú
 
 Vân Diệp âm thầm mưu đồ, tràn đầy tự tin, ở sâu trong lòng kỳ thực xem thường mấy vị lão phi thăng thần hồn mục nát, già nua nặng nề, ngàn năm rùa tám vạn năm, sống được lâu mà thôi.
 
-Cho dù còn có một thanh phi kiếm, bị Vân Đình giam giữ trong tay, Trần Bình An ngược lại như là người nắm mệnh mạch đại đạo của Vân Đình.
+Cho dù còn có một thanh phi kiếm, bị Vân Diệp giam giữ trong tay, Trần Bình An ngược lại như là người nắm mệnh mạch đại đạo của Vân Diệp.
 
 Trần Bình An không khỏi nhớ tới một phen lời nói của sư huynh Tả Hữu.
 
@@ -250,7 +252,7 @@ Trên thực tế vấn đề này, ở Kiếm Khí Trường Thành, chỉ sợ
 
 Tả Hữu nói: "Trước khi ra biển, học thành kiếm thuật thẳng tắp, ra biển vài năm, luyện thành đường cong. Nếu hai đường kiếm thuật đã thành, như vậy trước khi ta đến Kiếm Khí Trường Thành, không gọi là luyện kiếm, chỉ là mài kiếm."
 
-Hơi tạm dừng, trái phải bồi thêm một câu, "Không có ý gì lắm. Cho nên muốn tới bên này nhìn xem."
+Hơi tạm dừng, Tả Hữu bồi thêm một câu, "Không có ý gì lắm. Cho nên muốn tới bên này nhìn xem."
 
 Trần Bình An lúc ấy vội vàng ngồi dậy, hỏi: "Sau đó thì sao? Sư huynh có phải lại học thành kiếm thuật mạch lạc mới hay không?"
 
@@ -260,11 +262,11 @@ Trần Bình An lúc ấy không quá lý giải ý ở ngoài lời của sư h
 
 Chỉ nghe ra một việc, sư huynh vốn có thể có hy vọng phá cảnh ở Kiếm Khí Trường Thành, nhưng mà đột nhiên tầm mắt cao, ngược lại bình cảnh phá cảnh liền trở nên lớn hơn trời.
 
-Mãi đến khi Trần Bình An gặp Bùi Sàm, gặp lại Ngô Sương hàng, nhất là hôm nay ở Vân Khuyết tiên nhân tế ra "Vũ Đình" hỏa lô, hai kiếm vận sức chờ phát động, bị mũi kiếm chỉ tới, làm cho Trần Bình An trong nháy mắt chỉ cảm thấy sống lưng phát lạnh, giống như mũi kiếm gần trong gang tấc, lúc nào cũng có khả năng bị cắt ra pháp bào, túi da, hồn phách, một kiếm đều trảm.
+Mãi đến khi Trần Bình An gặp Bùi Sàm, gặp lại Ngô Sương Hàng, nhất là hôm nay ở tiên nhân Vân Diệp tế ra "Vũ Đình" hỏa lô, hai kiếm vận sức chờ phát động, bị mũi kiếm chỉ tới, làm cho Trần Bình An trong nháy mắt chỉ cảm thấy sống lưng phát lạnh, giống như mũi kiếm gần trong gang tấc, lúc nào cũng có khả năng bị cắt ra pháp bào, túi da, hồn phách, một kiếm đều trảm.
 
 Sau đó Trần Bình An mới hiểu ý nghĩa chân chính của câu nói kia của sư huynh Tả Hữu năm đó.
 
-Đơn giản mà nói, chính là sư huynh Tả Hữu một khi Hợp Đạo mười bốn cảnh, như vậy nơi hắn lập ra, một tòa thiên địa, mặc kệ là phương viên vài dặm, hay là trong phương viên trăm dặm, sẽ có mấy cái, mười mấy cái, thậm chí có thể là hơn trăm cái tả hữu, đồng thời đưa kiếm một chỗ, làm một hồi vấn kiếm.
+Đơn giản mà nói, chính là sư huynh Tả Hữu một khi Hợp Đạo mười bốn cảnh, như vậy nơi hắn lập ra, một tòa thiên địa, mặc kệ là phương viên vài dặm, hay là trong phương viên trăm dặm, sẽ có mấy cái, mười mấy cái, thậm chí có thể là hơn trăm cái Tả Hữu, đồng thời đưa kiếm một chỗ, làm một hồi vấn kiếm.
 
 Đại khái đây chính là cảnh giới cực hạn mà tất cả kiếm tu theo đuổi.
 
@@ -274,7 +276,7 @@ Loại cảnh giới này của sư huynh, học là không học được.
 
 Bởi vì cần tâm tính thuần túy nhất của kiếm tu.
 
-Trần Bình An cười nhắc nhở vị tiên nhân Vân Diêu này: "Ta và đạo nhân non trẻ, đều là những kẻ được gọi là lão đại xứ khác trong miệng Thanh Trúc huynh, Vân Diêu lão tổ có thể mượn cơ hội lôi kéo bạn tốt, đưa tới mối thù chung của tu sĩ Trung Thổ, nói không chừng có thể giải được cục diện này."
+Trần Bình An cười nhắc nhở vị tiên nhân Vân Diệp này: "Ta và Nộn đạo nhân, đều là những kẻ được gọi là lão đại xứ khác trong miệng Thanh Trúc huynh, Vân Diệp lão tổ có thể mượn cơ hội lôi kéo bạn tốt, đưa tới mối thù chung của tu sĩ Trung Thổ, nói không chừng có thể giải được cục diện này."
 
 Công phu dưỡng khí của Vân Diệp rất tốt, coi như gió bên tai.
 
@@ -288,15 +290,15 @@ Mai sư, Lan Tiên của Cửu Chân tiên quán, nhất là những tổ sư đ
 
 Tâm hồ Vân Diệp lại vang lên tiếng nói của người nọ, khiến tiên nhân như hắn đau đầu không thôi.
 
-"Lúc trước ở bên bờ uyên ương kiều diễm, ta cùng Cần tảo, nghiêm khắc với hai vị đại tu sĩ, may mắn nói chuyện phiếm vài câu, chỉ là hai vị tiền bối lòng đầy căm phẫn, đối với ta nghiêm nghị, rất là mắng mỏ một phen. Nhân duyên trên núi Cửu Chân tiên quán, thật sự quá tốt, khiến ta có chút hối hận cùng Vân Lam tổ sư, đem một hồi hiểu lầm huyên náo lớn như vậy."
+"Lúc trước ở bên bờ Uyên Ương Chử, ta cùng Cần Tảo, Nghiêm Cách hai vị đại tu sĩ, may mắn nói chuyện phiếm vài câu, chỉ là hai vị tiền bối lòng đầy căm phẫn, đối với ta nghiêm nghị, rất là mắng mỏ một phen. Nhân duyên trên núi Cửu Chân tiên quán, thật sự quá tốt, khiến ta có chút hối hận cùng Vân Diệp tổ sư, đem một hồi hiểu lầm huyên náo lớn như vậy."
 
 Vân Diệp cười lạnh trong lòng không thôi, Nghiêm Đại Cẩu Thối? Còn nghiêm mặt? Gần như không kịp với vị Kiếm Tiên này của ngươi? Ngược lại Cần Tảo, là người xem náo nhiệt không ngại lớn, nói không chừng nguyện ý giúp đỡ một tay, cũng không phải thật tâm muốn giúp Cửu Chân tiên quán thoát ly khốn cảnh, bất quá là châm ngòi thổi gió, sợ thiên hạ không loạn. Dù sao cục diện rối rắm lớn nữa, không cần Cần Tảo hắn thu thập.
 
-Vân Đình trầm giọng hỏi: "Ngươi rốt cuộc là ai? Vì sao phải không chết không thôi với Cửu Chân tiên quán?!"
+Vân Diệp trầm giọng hỏi: "Ngươi rốt cuộc là ai? Vì sao phải không chết không thôi với Cửu Chân tiên quán?!"
 
-Trần Bình An cười nói: "Không chết không thôi? Chưa nói tới. Về phần ta, xuất thân dã tu, đến Trung Thổ Thần Châu có thể làm cái gì. Đến Uyên ương ương ương này, có thể làm cái gì, nhiều nhất chỉ là câu cá mà thôi. Thanh Trúc huynh không chọc ta, ta nào có thể bấu víu quan hệ gì với đại tông môn Trung Thổ như Cửu Chân tiên quán."
+Trần Bình An cười nói: "Không chết không thôi? Chưa nói tới. Về phần ta, xuất thân dã tu, đến Trung Thổ Thần Châu có thể làm cái gì. Đến Uyên Ương Chử này, có thể làm cái gì, nhiều nhất chỉ là câu cá mà thôi. Thanh Trúc huynh không chọc ta, ta nào có thể bấu víu quan hệ gì với đại tông môn Trung Thổ như Cửu Chân tiên quán."
 
-Vân Chi trong lòng căng thẳng.
+Vân Diệp trong lòng căng thẳng.
 
 Dã tu.
 
@@ -304,9 +306,9 @@ Thiên hạ dã tu, hướng tới nơi nào? Đương nhiên là tòa Thải V�
 
 Cho nên vừa nghe người này đề cập tới hai chữ dã tu, Vân Diệp tự nhiên sẽ nghĩ tới bên này.
 
-Trần Bình An thình lình nói: "Vân Tụ tổ sư, ngươi nói chúng ta có tính là nước lớn cuốn vào miếu long vương hay không?"
+Trần Bình An thình lình nói: "Vân Diệp tổ sư, ngươi nói chúng ta có tính là nước lớn cuốn vào miếu long vương hay không?"
 
-Vân Chi chấn động.
+Vân Diệp chấn động.
 
 Chẳng lẽ người này hôm nay ra tay, là được người kia âm thầm bày mưu đặt kế?! Là Bạch Đế thành muốn mượn cơ hội gõ Cửu Chân tiên quán?
 
@@ -314,23 +316,23 @@ Trần Bình An đồng thời phân tâm nói chuyện phiếm cùng vị lão 
 
 Bởi vì vị khách khanh thủ tịch của Mật Vân Tạ thị này, mới chủ động hỏi một chuyện, khiến cho Trần Bình An có chút dở khóc dở cười.
 
-"Ẩn Quan đại nhân, mấy vị đệ tử đích truyền của ta đều không nên thân, cảnh giới cao nhất cũng mới chỉ là Nguyên Anh, hồn phách đã già nua không chịu nổi, không có tác dụng lớn. Mấy người còn lại, đều là những người không gánh nổi Đại Lương, cho nên... có thể hay không?"
+"Ẩn Quan đại nhân, mấy vị đệ tử đích truyền của ta đều không nên thân, cảnh giới cao nhất cũng mới chỉ là Nguyên Anh, hồn phách đã già nua không chịu nổi, không có tác dụng lớn. Mấy người còn lại, đều là những người không gánh nổi đại lương, cho nên... có thể hay không?"
 
 Thấy Ẩn Quan kia không trả lời, Vu Tranh cũng có chút tức giận, không nói lời hàm súc nữa, đi thẳng vào vấn đề, gọn gàng dứt khoát nói: "Ta nhất định dốc túi truyền thụ kiếm thuật, đập nồi bán sắt, hỗ trợ đệ tử ôn dưỡng phi kiếm, tương lai nếu như không có kiếm tiên thượng ngũ cảnh bồi dưỡng... Kiếm tu, về sau Ẩn Quan đại nhân cứ việc tới nhà hỏi tội!"
 
-Vu Miểu thực sự thèm thuồng.
+Vu Tranh thực sự thèm thuồng.
 
-Lão hữu Bồ Hòa, giẫm phải vận cứt chó, thu một đôi phôi kiếm tiên Kiếm Khí Trường Thành làm đích truyền, thiếu niên dã độ, thiếu nữ tuyết thuyền. Tiểu cô nương tư chất luyện kiếm, xứng đáng với hai chữ kinh diễm, tư chất thiếu niên dĩ nhiên tốt hơn, nhất là cách ăn nói... Quả thực là rất tốt.
+Lão hữu Bồ Hòa, giẫm phải vận cứt chó, thu một đôi phôi kiếm tiên Kiếm Khí Trường Thành làm đích truyền, thiếu niên Dã Độ, thiếu nữ Tuyết Chu. Tiểu cô nương tư chất luyện kiếm, xứng đáng với hai chữ kinh diễm, tư chất thiếu niên dĩ nhiên tốt hơn, nhất là cách ăn nói... Quả thực là rất tốt.
 
 Không phải người một nhà không vào một cửa. Bồ Hòa đối với đệ tử thiếu niên kia, vừa ý đến rối tinh rối mù, so với tới chậm còn cao hứng hơn.
 
-Chẳng những là Bồ Hòa, nghe nói Kim Giáp Châu Tống Sính, Phù Diêu Châu Tạ Trĩ, Ngai Ngai Châu Tạ Tùng Hoa, tất cả những kiếm tiên Hạo Nhiên của Kiếm Khí Trường Thành đều có thu Kiếm Tiên bại hoại làm đích truyền, hơn nữa nghe khẩu khí của Bồ Hòa, hình như đều là do Ẩn Quan đại nhân tỉ mỉ sắp xếp. Vậy thì được rồi, Bồ lão nhân là Kiếm Khí Trường Thành đi Ngọc Phác Cảnh, được hai đồ đệ, mình cũng đi qua, lúc ấy là Kim Đan Cảnh, vậy thì đổi ngang, Ẩn Quan đại nhân sẽ đưa một đệ tử?
+Chẳng những là Bồ Hòa, nghe nói Kim Giáp Châu Tống Sính, Phù Diêu Châu Tạ Trĩ, Ngai Ngai Châu Tạ Tùng Hoa, tất cả những kiếm tiên Hạo Nhiên của Kiếm Khí Trường Thành đều có thu phôi kiếm tiên làm đích truyền, hơn nữa nghe khẩu khí của Bồ Hòa, hình như đều là do Ẩn Quan đại nhân tỉ mỉ sắp xếp. Vậy thì được rồi, Bồ lão nhân là Kiếm Khí Trường Thành đi Ngọc Phác Cảnh, được hai đồ đệ, mình cũng đi qua, lúc ấy là Kim Đan Cảnh, vậy thì đổi ngang, Ẩn Quan đại nhân sẽ đưa một đệ tử?
 
 Trần Bình An bất đắc dĩ nói: "Nếu tiền bối mở miệng sớm một chút, ta quả thật có thể hỗ trợ, hiện tại lại nói đến việc này, thì hơi trễ. Nhưng tiền bối nếu nguyện ý chờ, có thể đợi tòa thiên hạ thứ năm mở cửa lần nữa, đến lúc đó du lịch thành Phi Thăng, ta có thể cho người ta sớm vài năm, sẽ bắt đầu giúp tiền bối chọn ra đệ tử. Chỉ cần thực sự có đạo duyên, tiền bối có thể mang khỏi thành Phi Thăng."
 
 Vu Tranh nghe được lo lắng không thôi, "Phải chờ rất nhiều năm a."
 
-Trần Bình An nhớ tới đỉnh núi nhà mình, trái lại có chín vị kiếm tiên bại hoại, chẳng qua phần lớn đều có sắp xếp.
+Trần Bình An nhớ tới đỉnh núi nhà mình, trái lại có chín vị phôi kiếm tiên, chẳng qua phần lớn đều có sắp xếp.
 
 Nhưng lại nghĩ đến hai đứa nhỏ trong đó, Trần Bình An hơi cân nhắc, nói: "Tiền bối nếu có rảnh, có thể đi Lạc Phách sơn Bảo Bình châu một chuyến, đỉnh núi bên kia của ta có hai đứa nhỏ, có khả năng nguyện ý đi theo tiền bối luyện kiếm, chỉ dám nói có khả năng, ta ở đây không dám cam đoan cái gì, vẫn là phải xem nhãn duyên của tiền bối, cùng với ý tưởng của hai đứa nhỏ kia, thành hay không, tiền bối có thể đi Lạc Phách sơn, thử trước một chút."
 
@@ -342,7 +344,7 @@ Thật sự là khó có thể mở miệng, chỉ là cơ hội khó được, 
 
 Trần Bình An cười nói: "Tiền bối nguyện ý làm cung phụng, khách khanh, ký danh hay là không ký danh, đều không có vấn đề gì, vãn bối cầu còn không được. Chỉ là chuyện tiền lương bổng thần tiên, thực sự không thể đàm phán, Lạc Phách sơn kia của ta, mới vừa vặn chen thân sơn môn đầu chữ tông không được mấy ngày, trong túi không có mấy đồng tiền."
 
-Vu Miểu cười to nói: "Vậy ta sẽ tiêu tiền mua khách khanh với Ẩn Quan đại nhân, về phần cung phụng, thì thôi đi, không phải là không muốn, mà là ta không có da mặt này, dù sao không có cách nào thường xuyên ở lại Bảo Bình châu, làm khách khanh ký danh, nếu thật có chuyện, phi kiếm truyền tin Mật Vân Tạ thị là được, về sau ta ở bên đó hỗn ăn hỗn uống, sẽ tương đối nhiều, bảo đảm tùy ý gọi đến, Ẩn Quan đại nhân ngươi yên tâm, ta làm khách khanh này, tuyệt đối là một vụ mua bán có lời, Bảo Bình châu nhận ra người của Vu Miểu, khẳng định không có mấy người, xuất kiếm chém người, chém xong thì bỏ chạy, nửa điểm dấu vết để lại cũng không có, cam đoan sẽ xử lý sạch sẽ những chuyện Ẩn Quan đại nhân giao phó, thật là xinh đẹp!"
+Vu Tranh cười to nói: "Vậy ta sẽ tiêu tiền mua khách khanh với Ẩn Quan đại nhân, về phần cung phụng, thì thôi đi, không phải là không muốn, mà là ta không có da mặt này, dù sao không có cách nào thường xuyên ở lại Bảo Bình châu, làm khách khanh ký danh, nếu thật có chuyện, phi kiếm truyền tin Mật Vân Tạ thị là được, về sau ta ở bên đó hỗn ăn hỗn uống, sẽ tương đối nhiều, bảo đảm tùy ý gọi đến, Ẩn Quan đại nhân ngươi yên tâm, ta làm khách khanh này, tuyệt đối là một vụ mua bán có lời, Bảo Bình châu nhận ra người của Vu Tranh, khẳng định không có mấy người, xuất kiếm chém người, chém xong thì bỏ chạy, nửa điểm dấu vết để lại cũng không có, cam đoan sẽ xử lý sạch sẽ những chuyện Ẩn Quan đại nhân giao phó, thật là xinh đẹp!"
 
 Trần Bình An cười nói tốt.
 
@@ -350,7 +352,7 @@ Vu Tranh chỉ cảm thấy tinh thần sảng khoái, thỏa đáng. Khách kha
 
 Trần Bình An nhìn đệ tử Tạ thị kia, nhớ tới một ít chuyện.
 
-Hai vị kiếm tiên Ngai Ngai châu, Trương Hinh cùng Lý Định, cùng nhau đi xa kiếm khí Trường Thành, cuối cùng nhất đi tha hương, không về quê nhà.
+Hai vị kiếm tiên Ngai Ngai châu, Trương Sao cùng Lý Định, cùng nhau đi xa kiếm khí Trường Thành, cuối cùng nhất đi tha hương, không về quê nhà.
 
 Cộng thêm Tạ Tùng Hoa, đều thuộc loại hương hoa nở rộ trong tường. Ba vị kiếm tiên, bất luận nam nữ, dường như đối với phong thổ Ngai Ngai châu quê quán đều không có ngoại lệ, cũng không có hảo cảm gì, cũng không muốn tu hành ở quê nhà, càng miễn bàn khai tông lập phái.
 
@@ -372,33 +374,33 @@ Thậm chí còn muốn sớm dời tầm mắt đi so với đám người Vân
 
 Trên màn trời gợn sóng từng trận, lão giả áo vàng bước ra, trong tay nắm chặt cổ một vị Phi Thăng cảnh, giống như đang túm một con chó chết.
 
-Lão giả áo vàng đem Nam Quang Chiếu hấp hối kia, tiện tay ném vào trong nước sông phụ cận Uyên Ương Diêm, cười to nói: "Đạo pháp nát bét."
+Lão giả áo vàng đem Nam Quang Chiếu hấp hối kia, tiện tay ném vào trong nước sông phụ cận Uyên Ương Chử, cười to nói: "Đạo pháp nát bét."
 
 Vân Diệp mí mắt run lên, chủ động buông dây thừng năm màu trói chặt phi kiếm, giọng nói: "Bồi thường thế nào?"
 
 Trần Bình An cười nói: "Nếu có thể là nửa người trong nhà, vậy theo ta tiếp tục diễn một tuồng kịch?"
 
-Vân Chi nói: "Nguyện nghe tường tận."
+Vân Diệp nói: "Nguyện nghe tường tận."
 
 Vân Diệp chắc chắn người này chắc chắn có quan hệ với vị ở Bạch Đế thành kia.
 
 Thực sự quá giống.
 
-Người nọ đột nhiên sửa lời nói: "Ta cùng Trịnh thành chủ, thật ra chưa từng gặp mặt, Vân Tụ lão tổ hơn phân nửa là hiểu lầm."
+Người nọ đột nhiên sửa lời nói: "Ta cùng Trịnh thành chủ, thật ra chưa từng gặp mặt, Vân Diệp lão tổ hơn phân nửa là hiểu lầm."
 
-Vân Chi ăn một viên thuốc an thần.
+Vân Diệp ăn một viên thuốc an thần.
 
 Chẳng những ngôn ngữ giống, hành sự giống.
 
 Hơn nữa còn rất giống!
 
-Đạo nhân mập mạp phiêu nhiên rơi vào bên bờ, trong lúc đó cùng lão hán chèo thuyền xa xa bị hắn nhận ra thân phận, xa xa liếc nhau, đều từ trong mắt đối phương nhìn ra thưởng thức thần sắc.
+Nộn đạo nhân phiêu nhiên rơi vào bên bờ, trong lúc đó cùng lão hán chèo thuyền xa xa bị hắn nhận ra thân phận, xa xa liếc nhau, đều từ trong mắt đối phương nhìn ra thưởng thức thần sắc.
 
 Man Hoang Đào Đình, Hạo Nhiên Cố Thanh Chỉ.
 
 Anh hùng đồng đạo, trên đường vắng vẻ, khó tránh khỏi cùng chung chí hướng.
 
-Uyên Ương Lam bên này động tĩnh quá lớn, vốn đang đợi ở Phán Thủy huyện thành một bộ phấn bào không có việc gì liền cảm thấy đây là cơ hội trời ban, cho nên Liễu Xích Thành lười thi triển chưởng quan sơn hà thần thông gì, sư huynh ở đâu không được?
+Uyên Ương Chử bên này động tĩnh quá lớn, vốn đang đợi ở Phán Thủy huyện thành một bộ phấn bào không có việc gì liền cảm thấy đây là cơ hội trời ban, cho nên Liễu Xích Thành lười thi triển chưởng quan sơn hà thần thông gì, sư huynh ở đâu không được?
 
 Cho nên hắn kéo theo Sài Bá Phù chạy tới giúp vui, kết quả từ xa xa đã thấy được Trần Bình An kia, Liễu Xích Thành vốn rất vui vẻ, chỉ là lại nhìn lên, bên bờ còn có một hồng y nữ tử, Liễu Xích Thành vội vàng dừng ngự phong, liếc mắt nhìn nhau với Long Bá lão đệ kia, đều từ trong mắt nhìn ra một chữ, rút lui!
 
@@ -408,14 +410,14 @@ Liễu Xích Thành vỗ vỗ bả vai Sài Bá Phù.
 
 Sài Bá Phù gật đầu, đầu nghiêng một cái, bị thương nặng ngất đi ngay tại chỗ.
 
-Liễu Xích Thành có chút trở tay không kịp, đạo hữu chết hay không chết bần đạo? Đỡ cũng không đỡ Sài Bá Phù kia, Liễu Xích Thành tùy ý Long Bá lão đệ ngã thẳng không đông không dứt trên mặt đất, tươi cười sáng lạn, phất tay lớn tiếng nói: "Đã lâu không gặp!"
+Liễu Xích Thành có chút trở tay không kịp, chết đạo hữu không chết bần đạo? Đỡ cũng không đỡ Sài Bá Phù kia, Liễu Xích Thành tùy ý Long Bá lão đệ ngã cái rầm xuống đất, tươi cười sáng lạn, phất tay lớn tiếng nói: "Đã lâu không gặp!"
 
 Vân Diệp nhìn đạo bào màu hồng chói mắt, lại nhìn bộ thanh sam luôn miệng không liên quan gì đến Bạch Đế thành.
 
 Vân Diệp đột nhiên bừng sáng, cung kính vạn phần, nói với kiếm tiên: "Bái kiến Trịnh tiên sinh."
 
-Trần Bình An nói: "Tất cả đều là cái gì."
+Trần Bình An nói: "Đều là cái gì với cái gì."
 
 Lá gan có lớn hơn nữa, cũng sẽ không giả mạo thành chủ Bạch Đế thành gì đó dưới mí mắt của Trịnh Cư Trung.
 
-Vân Chi run giọng nói: "Vãn bối hiểu rồi."
+Vân Diệp run giọng nói: "Vãn bối hiểu rồi."
