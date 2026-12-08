@@ -1,18 +1,20 @@
 # Chương 885: Lạc Phách Sơn xem lễ Chính Dương Sơn
 
+**Tóm tắt chương:** Lưu Tiện Dương tiếp tục bước lên Nhất Tuyến phong, vừa đi vừa mắng nhiếc các lão tổ sư Chính Dương sơn, rồi lần lượt đánh bại nhóm kiếm tu Bạt Vân phong, Phiên Tiên phong, Thủy Long phong và Thu Lệnh sơn ra cản đường. Ở ngoài sơn môn, các thế lực khách quý như Thần Cáo tông Kỳ Chân, Chân Cảnh tông, Sơn Quân Tấn Thanh cùng Nguyên Bạch, Vân Hà sơn và tuần thú sứ Đại Ly Tào Bình đều lần lượt rút lui, trong khi Tào Tuấn chém đôi Bối Kiếm phong trước khi rời đi. Tại Đình Kiếm các, Lưu Tiện Dương đột ngột áp sát chế ngự Đào Yên Ba và Yến Sờ, rồi kéo Hạ Viễn Thúy đang trọng thương hôn mê lên Kiếm Đỉnh hội ngộ Trần Bình An. Khi Viên Chân Trang tới nơi và Trúc Hoàng vội vàng tuyên bố loại bỏ tên Viên Chân Trang khỏi gia phả để cầu hòa, Trần Bình An lạnh lùng đáp đã muộn, đồng thời triệu tập toàn bộ cao thủ núi Lạc Phách cùng khách khanh như Ngụy Tấn, Vu Tranh và Ninh Diêu hiện thân vây quanh các đỉnh núi Chính Dương sơn, chính thức bắt đầu trận vấn kiếm.
+
 Lưu Tiện Dương thấy tạm thời không có kiếm tu tới cản đường, lúc lên cao, quay đầu nhìn thoáng qua Nhất Tuyến phong cùng Mãn Nguyệt phong, vẫn có từng mảng mây trắng ung dung lướt qua, chỉ là từ nay về sau, thế gian sẽ không có một vị nữ tử ngự kiếm cưỡi mây nữa, một thân dạ hành y đen như mực, lưng tựa cỏ cây xanh tươi ướt át đầy núi. Hỏi kiếm như vậy, thật sự không thể làm Lưu Tiện Dương cảm thấy có nửa điểm ý tứ.
 
 Lưu Tiện Dương hôm nay liên tiếp ba trận lên núi vấn kiếm, Quỳnh Chi phong, Vũ Cước phong, Mãn Nguyệt phong, đều có một vị kiếm tu đến lĩnh kiếm.
 
-Cuối cùng Liễu Ngọc bại lui rút về, Phù Huề là phong chủ Vũ Cước phong quý giá, còn nằm trên mặt đất ngủ, không ai dám đi nhặt, một vị nữ quỷ Nguyên Anh thể hiện ra khí tượng ngọc thô cuối cùng, chỉ biết cô gái kiếm tiên xuất thân Mãn Nguyệt phong lại không tự báo tính danh, càng là thân tử đạo tiêu.
+Cuối cùng Liễu Ngọc bại lui rút về, Dữu Lẫm là phong chủ Vũ Cước phong quý giá, còn nằm trên mặt đất ngủ, không ai dám đi nhặt, một vị nữ quỷ Nguyên Anh thể hiện ra khí tượng Ngọc Phác cuối cùng, chỉ biết cô gái kiếm tiên xuất thân Mãn Nguyệt phong lại không tự báo tính danh, càng là thân tử đạo tiêu.
 
-Thanh Sơn Dạ Dạ chờ minh nguyệt, bạch vân khuyên uống bầu vật.
+Thanh sơn đêm đêm đợi minh nguyệt, bạch vân khuyên uống vật trong bầu.
 
 Lưu Tiện Dương lấy ra một bầu rượu, vừa lên cao vừa uống rượu.
 
 Rốt cục đi tới gần giữa sườn núi Nhất Tuyến phong, cách Đình Kiếm các còn xa, càng đừng đề cập tới tòa tổ sư đường kiếm đỉnh kia.
 
-Nhưng xem ra, lúc trước phi kiếm truyền tin, tựa như hoa thứ năm nở trên núi, hẳn là Trần Bình An đã dựa theo ước định, ở bên kia chọn một cái ghế dựa, đang uống trà chờ hắn.
+Nhưng xem ra, lúc trước phi kiếm truyền tin, tựa như hoa nở lần lượt trong núi, hẳn là Trần Bình An đã dựa theo ước định, ở bên kia chọn một cái ghế dựa, đang uống trà chờ hắn.
 
 Trần Bình An thằng cha này có một điểm tốt, từ nhỏ đã không nói mạnh miệng, trong túi chỉ có một văn tiền tuyệt không nói hai văn tiền, nói đến chính là làm được.
 
@@ -20,17 +22,17 @@ Thật ra trừ chư phong Thanh Sơn, tựa như gặp người không quen, kh
 
 Lưu Tiện Dương một đường hùng hùng hổ hổ, la hét Chính Dương sơn nhanh chạy tới tìm lão vương bát đản có thể đánh, đừng có lại ghê tởm Lưu đại gia hắn, sẽ chỉ làm nữ tử cùng thằng nhóc bên này lĩnh kiếm, tính là chuyện gì xảy ra.
 
-Lưu Tiện Dương từng người chỉ tên nói họ đi qua, đem tông chủ Trúc Hoàng, Mãn Nguyệt Phong Hạ Viễn Thúy, Thu Lệnh Sơn Đào Yên Ba, Thủy Long Phong Yến Sạn, mắng mấy lần, lần nữa phát dương dân phong thuần phác chỉ có ở quê nhà hiếm thấy của một châu, thuận tiện giúp mấy vị lão kiếm tiên này đặt biệt hiệu, Hoàng Trúc Tử, Đông Cận Lục, trốn không thoát, Yến Lai. Xâu chuỗi lại với nhau, chính là trúc mùa đông xanh vàng vàng vàng, Yến Lai trốn không thoát, vừa vặn, hôm nay Chính Dương Sơn các ngươi có thể hồng bạch hỉ sự cùng nhau xử lý.
+Lưu Tiện Dương từng người chỉ tên nói họ đi qua, đem tông chủ Trúc Hoàng, Mãn Nguyệt Phong Hạ Viễn Thúy, Thu Lệnh Sơn Đào Yên Ba, Thủy Long Phong Yến Sờ, mắng mấy lần, lần nữa phát dương dân phong thuần phác chỉ có ở quê nhà hiếm thấy của một châu, thuận tiện giúp mấy vị lão kiếm tiên này đặt biệt hiệu, Hoàng Trúc Tử, Đông Cận Lục, trốn không thoát, Yến Lai. Xâu chuỗi lại với nhau, chính là trúc mùa đông xanh vàng xanh vàng, Yến Lai trốn không thoát, vừa vặn, hôm nay Chính Dương Sơn các ngươi có thể hồng bạch hỉ sự cùng nhau xử lý.
 
 Nói đến cổ quái, Mãn Nguyệt Phong, Thu Lệnh Sơn những lão tổ sư nhà mình bị mắng thảm, kiếm tu mỗi người lòng đầy căm phẫn, nhưng lại không có nửa điểm dấu hiệu muốn rời núi xuất kiếm.
 
-Ngược lại là Bặc Vân Phong, Phiên Bạt Phong, những người này hoàn toàn có thể không đếm xỉa đến, đã có mấy nhóm kiếm tu trẻ tuổi lục tục ngự kiếm rời đi, đi Nhất Tuyến Phong.
+Ngược lại là Bạt Vân Phong, Phiên Tiên Phong, những người này hoàn toàn có thể không đếm xỉa đến, đã có mấy nhóm kiếm tu trẻ tuổi lục tục ngự kiếm rời đi, đi Nhất Tuyến Phong.
 
 Biết rõ sẽ thua, thậm chí có thể sẽ chết, cũng được tổ sư nhà mình ngầm thừa nhận cho phép, hoặc là ở dưới phong chủ kiếm tu tự mình dẫn dắt, đi gặp kiếm tiên trẻ tuổi Lưu Tiện Dương một lần.
 
 Bên cạnh đình kiếm các, tông chủ Trúc Hoàng lúc trước đột nhiên nói có việc phải đi kiếm đỉnh, lại cùng bất luận kẻ nào cũng không nói làm cái gì, đi gặp ai.
 
-Điều này làm cho Hạ Vân Thúy ở trong ba vị lão kiếm tiên cảm thấy rất bất ngờ, bởi vì đề nghị kia của Trúc Hoàng cùng bọn họ, lại bởi vì cung phụng kẻ thêm mắm dặm muối sau màn đột ngột chết trận, mưu tính thật tốt, rơi vào khoảng không. Bởi vì hồn phách của nàng, sớm dung hợp cùng Nhất Tuyến phong hộ sơn đại trận, vốn chỉ cần Đình Kiếm Các bên này lên tiếng đánh tiếng với nàng, nàng cho dù cùng Lưu Tiện Dương hỏi kiếm rơi xuống hạ phong, chỉ cần vận chuyển đại trận, đảo loạn thiên địa khí tượng, hỗ trợ che mắt người, ba vị lão tổ sư Hạ Vân Thúy ở bên này Đình Kiếm Các, có thể phối hợp lẫn nhau, lặng yên xuất kiếm, thần không biết quỷ không hay, kiếm trảm Lưu Tiện Dương.
+Điều này làm cho Hạ Viễn Thúy ở trong ba vị lão kiếm tiên cảm thấy rất bất ngờ, bởi vì đề nghị kia của Trúc Hoàng cùng bọn họ, lại bởi vì cung phụng Thiêm Du Ông sau màn đột ngột chết trận, mưu tính thật tốt, rơi vào khoảng không. Bởi vì hồn phách của nàng, sớm dung hợp cùng Nhất Tuyến phong hộ sơn đại trận, vốn chỉ cần Đình Kiếm Các bên này lên tiếng đánh tiếng với nàng, nàng cho dù cùng Lưu Tiện Dương hỏi kiếm rơi xuống hạ phong, chỉ cần vận chuyển đại trận, đảo loạn thiên địa khí tượng, hỗ trợ che mắt người, ba vị lão tổ sư Hạ Viễn Thúy ở bên này Đình Kiếm Các, có thể phối hợp lẫn nhau, lặng yên xuất kiếm, thần không biết quỷ không hay, kiếm trảm Lưu Tiện Dương.
 
 Chưởng luật Yến Sờ lúc ấy vội vã hỏi thăm, nếu sự tình có biến, kế tiếp đánh một kiếm kia như thế nào.
 
@@ -38,17 +40,17 @@ Trúc Hoàng hình như có chút không yên lòng, chỉ nói để bọn họ
 
 Hạ Viễn Thúy tức giận đến mức thiếu chút nữa quẳng gánh ngay tại chỗ, ngươi làm sao làm tông chủ, vung tay chưởng quỹ sao?
 
-Đình Kiếm các bên này, dù Trúc Hoàng mỉm cười cùng đông đảo khách nhân đến xem lễ xin lỗi một câu, cứ như vậy phiêu nhiên rời đi, còn có một vị lão kiếm tiên hai Nguyên Anh Ngọc Phác tọa trấn nơi đây, trong đó lão tổ sư Hạ Viễn Thúy có được hai thanh phi kiếm bản mạng, một gã mặt trăng, biệt xưng sương trên mặt đất.
+Đình Kiếm các bên này, dù Trúc Hoàng mỉm cười cùng đông đảo khách nhân đến xem lễ xin lỗi một câu, cứ như vậy phiêu nhiên rời đi, vẫn còn ba vị lão kiếm tiên một Ngọc Phác hai Nguyên Anh tọa trấn nơi đây, trong đó lão tổ sư Hạ Viễn Thúy có được hai thanh phi kiếm bản mạng, một thanh tên Nguyệt Vựng, biệt xưng Địa Thượng Sương.
 
 Một thanh bản mạng phi kiếm khác, sát lực trác tuyệt, có thể giết người trong lúc vô hình, tên là "Thương tâm".
 
 Đào Yên Ba là thần tài quản tiền của Chính Dương sơn, bội kiếm tên là Ngọc Lậu, đến từ một di tích Thục quốc cổ, phi kiếm bản mạng tên là Thu Ba.
 
-Phi kiếm "sóng ánh thu ba", tên có chút vũ mị, lại là bản mạng thần thông kiếm lộ cực kỳ âm tàn, kiếm khí như gió thu lạnh lẽo, một khi vào cơ thể, kiếm khí lạnh thấu xương, tẩy rửa gan ruột, để cho Luyện khí sĩ chịu thương thế của phi kiếm, các đại khí phủ thân người tiểu thiên địa, hơi có linh khí vận chuyển, sẽ có hàn khí dần dần chuyển lạnh, cuối cùng linh khí trong cơ thể ngưng kết như băng, có đau đớn như chùy tâm.
+Phi kiếm "Thu Ba", tên có chút vũ mị, lại là bản mạng thần thông kiếm lộ cực kỳ âm tàn, kiếm khí như gió thu lạnh lẽo, một khi vào cơ thể, kiếm khí lạnh thấu xương, tẩy rửa gan ruột, để cho Luyện khí sĩ chịu thương thế của phi kiếm, các đại khí phủ thân người tiểu thiên địa, hơi có linh khí vận chuyển, sẽ có hàn khí dần dần chuyển lạnh, cuối cùng linh khí trong cơ thể ngưng kết như băng, có đau đớn như chùy tâm.
 
 Bổn mạng phi kiếm của Chưởng Luật Yến Sờ, Sơn Minh.
 
-Huống chi còn phải thêm Ngô Đề Kinh âm thầm xuất kiếm. Vị quan môn đệ tử Trúc Hoàng này, bản mạng phi kiếm uyên ương, có thể trước tổn thương đạo tâm đ*o lữ trong lòng tu sĩ, sau lại tổn thương đến thần hồn bản thân tu sĩ, so với phi kiếm của Hạ Viễn Thúy "thương tâm", càng có thể thương tâm, quả thực chính là một loại phi kiếm thần thông không thể nói lý nhất. Cho nên bên trong tổ sư đường Chính Dương sơn, biết được việc này không ít kiếm tiên, đều từng cùng Trúc Hoàng hỏi thăm tỉ mỉ một chuyện, cái gì gọi là đạo lữ trong lòng? Trúc Hoàng cũng không giấu giếm, nói một câu, chỉ cần trên đường tu hành, đã từng thật lòng thích ai, đều tính toán.
+Huống chi còn phải thêm Ngô Đề Kinh âm thầm xuất kiếm. Vị quan môn đệ tử Trúc Hoàng này, bản mạng phi kiếm uyên ương, có thể trước tổn thương đạo tâm đạo lữ trong lòng tu sĩ, sau lại tổn thương đến thần hồn bản thân tu sĩ, so với phi kiếm của Hạ Viễn Thúy "thương tâm", càng có thể thương tâm, quả thực chính là một loại phi kiếm thần thông không thể nói lý nhất. Cho nên bên trong tổ sư đường Chính Dương sơn, biết được việc này không ít kiếm tiên, đều từng cùng Trúc Hoàng hỏi thăm tỉ mỉ một chuyện, cái gì gọi là đạo lữ trong lòng? Trúc Hoàng cũng không giấu giếm, nói một câu, chỉ cần trên đường tu hành, đã từng thật lòng thích ai, đều tính toán.
 
 Về phần thanh phi kiếm khác của đệ tử Ngô Đề Kinh, Trúc Hoàng và ai cũng chưa từng nhắc tới tên.
 
@@ -64,7 +66,7 @@ Một lão kiếm tiên cả đời chỉ biết trốn trong núi luyện kiế
 
 Sau đó không đợi Hạ Viễn Thúy cùng Viên Chân Trang nói chuyện gì, chính là Trúc Hoàng đi lên kiếm đỉnh, lại có tổ sư đường phi kiếm tán hoa trong quần phong, sau đó chính là từng chiếc thuyền rời khỏi địa giới Chính Dương sơn.
 
-Sóng khói gốm kinh ngạc không thôi, Hạ Viễn Thúy sắc mặt càng âm trầm, chưởng luật Yến Sờ đặc biệt khó xử, bởi vì hôm nay hắn xem như trước khi lễ mừng chính thức bắt đầu, trong mấy lão tổ sư Chính Dương sơn, một người lộ diện nhiều nhất, mấy trận vấn kiếm, đều do hắn chiêu cáo một châu, việc cho tới bây giờ, tuy rằng không hiểu ra sao, hoàn toàn không biết vì sao lại rơi vào hoàn cảnh như thế, Yến Sờ chỉ xác định một chuyện, lập tức còn có vô số người ngoài thông qua từng chỗ hoa trong nước, đang xem kịch.
+Đào Yên Ba kinh ngạc không thôi, Hạ Viễn Thúy sắc mặt càng âm trầm, chưởng luật Yến Sờ đặc biệt khó xử, bởi vì hôm nay hắn xem như trước khi lễ mừng chính thức bắt đầu, trong mấy lão tổ sư Chính Dương sơn, một người lộ diện nhiều nhất, mấy trận vấn kiếm, đều do hắn chiêu cáo một châu, việc cho tới bây giờ, tuy rằng không hiểu ra sao, hoàn toàn không biết vì sao lại rơi vào hoàn cảnh như thế, Yến Sờ chỉ xác định một chuyện, lập tức còn có vô số người ngoài thông qua từng chỗ Kính Hoa Thủy Nguyệt, đang xem kịch.
 
 Đào Yên Ba âm thầm hỏi, "Bên Thần Cáo tông?"
 
@@ -84,7 +86,7 @@ Ngay cả vị cung phụng hộ sơn được tông chủ Trúc Hoàng nói th�
 
 Điều này khiến Lưu Tiện Dương một đường đi đến giữa sườn núi, cũng không có ngăn trở gì.
 
-Thẳng đến hai nhóm kiếm tu đến từ đỉnh núi khác nhau, đáp xuống giữa sườn núi Nhất Tuyến Phong, phân biệt đến từ Bhếch Vân Phong cùng Phiên Bạt Phong.
+Thẳng đến hai nhóm kiếm tu đến từ đỉnh núi khác nhau, đáp xuống giữa sườn núi Nhất Tuyến Phong, phân biệt đến từ Bạt Vân Phong cùng Phiên Tiên Phong.
 
 Là bầu không khí tốt của chư phong mới cũ của Chính Dương sơn, hai nhóm kiếm tu thuần túy trước mắt, cần gì cùng Thu Lệnh sơn, Mãn Nguyệt phong những đỉnh núi này thông đồng làm bậy.
 
@@ -94,13 +96,13 @@ Nhưng Lưu Tiện Dương chỉ là cùng hai vị kiếm tu dẫn đầu, ti�
 
 Sau đó lão Kim Đan kiếm tu của Bạt Vân Phong vẫn không muốn nhường đường, dẫn đầu bày ra một tòa kiếm trận với đệ tử, kết quả trong khoảnh khắc, kiếm trận vừa mới khởi động đã tán đi, hơn mười vị kiếm tu tuổi tác cách xa, từng người lung lay sắp đổ.
 
-Lưu Tiện Dương liếc mắt nhìn đám kiếm tu của Châm Vân Phong, phát hiện vẫn không có ý nhường đường, cũng không chiều bọn họ.
+Lưu Tiện Dương liếc mắt nhìn đám kiếm tu của Bạt Vân Phong, phát hiện vẫn không có ý nhường đường, cũng không chiều bọn họ.
 
-Sau một khắc, kể cả vị Kim Đan đã từng cùng kiếm tiên kề vai chiến đấu, toàn bộ ngã xuống đất không dậy nổi.
+Sau một khắc, kể cả vị Kim Đan đã từng cùng kiếm tiên Ly Thải kề vai chiến đấu, toàn bộ ngã xuống đất không dậy nổi.
 
-Bên Phiên Bạt Phong, phong chủ nữ tổ sư, sau khi tận mắt nhìn vị quỷ vật kiếm tu kia tiêu tán thân hình, biết một chút nội tình của nàng, nội tâm bi ai không thôi, về công, nàng vẫn như cũ bảo người mang theo kiếm tu bản mạch đi Chính Dương Sơn, ngăn trở Lưu Tiện Dương lên núi, về tư, nàng lười đi, cho nên chỉ nhắc nhở vị đại đệ tử của kiếm tu Long Môn cảnh kia, cố gắng hết sức, không cần liều mạng.
+Bên Phiên Tiên Phong, phong chủ nữ tổ sư, sau khi tận mắt nhìn vị quỷ vật kiếm tu kia tiêu tán thân hình, biết một chút nội tình của nàng, nội tâm bi ai không thôi, về công, nàng vẫn như cũ bảo người mang theo kiếm tu bản mạch đi Chính Dương Sơn, ngăn trở Lưu Tiện Dương lên núi, về tư, nàng lười đi, cho nên chỉ nhắc nhở vị đại đệ tử của kiếm tu Long Môn cảnh kia, cố gắng hết sức, không cần liều mạng.
 
-Đợi đến khi Phiên Bạt Phong lại khởi kiếm trận, lại ngã xuống đất không dậy nổi một mảng lớn.
+Đợi đến khi Phiên Tiên Phong lại khởi kiếm trận, lại ngã xuống đất không dậy nổi một mảng lớn.
 
 Lưu Tiện Dương vòng qua hai nhóm kiếm tu xiêu xiêu vẹo vẹo trên mặt đất, ném bầu rượu trong tay, tiếp tục một mình lên núi.
 
@@ -112,15 +114,15 @@ Tầm mắt Lưu Tiện Dương đảo qua, đột nhiên nâng cánh tay lên, 
 
 Trong đó có kiếm tu trẻ tuổi xuống núi lịch lãm mấy lần, thậm chí còn theo sư môn trưởng bối cùng đi qua cái gọi là trung bộ chiến trường, trong lúc bối rối, hắn liền dẫn đầu tế ra một thanh phi kiếm bản mạng, kiếm quang chợt lóe, lao thẳng đến Lưu Tiện Dương kia, kết quả bị người sau hai ngón kẹp lấy phi kiếm, ném trên mặt đất, một cước giẫm lên, Lưu Tiện Dương trừng mắt nói: "Còn chưa nói đánh, tiểu tử ngươi đã đánh lén? Có giảng đạo nghĩa giang hồ hay không?"
 
-Lưu Tiện Dương từ trong tay áo lấy ra một quyển tổ phổ phiên bản thô sơ giản lược, bắt đầu nhanh chóng lật trang, ngẫu nhiên ngẩng đầu, hỏi một câu người nào đó có phải hay không, có chút gật đầu, số phận vô cùng tốt, bình yên vô sự, có chút gật đầu, ra ngoài chưa lật hoàng lịch, bỗng nhiên thất khiếu đổ máu, thân bị thương nặng, trời không rét màng trời đổ xuống đất, một vị kiếm tu Long Môn cảnh trong đó, càng là bản mạng phi kiếm vỡ vụn ngay tại chỗ, hoàn toàn gãy đi trường sinh kiều, càng nhiều kiếm tu ngã xuống đất không dậy nổi, cũng có phi kiếm gãy, chỉ là khó khăn lắm bảo vệ được một con đường tu hành nhất định tương lai sẽ cực kỳ gian khổ.
+Lưu Tiện Dương từ trong tay áo lấy ra một quyển tổ phổ phiên bản thô sơ giản lược, bắt đầu nhanh chóng lật trang, ngẫu nhiên ngẩng đầu, hỏi một câu người nào đó có phải hay không, có chút gật đầu, số phận vô cùng tốt, bình yên vô sự, có chút gật đầu, ra ngoài chưa lật hoàng lịch, bỗng nhiên thất khiếu đổ máu, thân bị thương nặng, mềm nhũn ầm ầm ngã xuống đất, một vị kiếm tu Long Môn cảnh trong đó, càng là bản mạng phi kiếm vỡ vụn ngay tại chỗ, hoàn toàn gãy đi trường sinh kiều, càng nhiều kiếm tu ngã xuống đất không dậy nổi, cũng có phi kiếm gãy, chỉ là khó khăn lắm bảo vệ được một con đường tu hành nhất định tương lai sẽ cực kỳ gian khổ.
 
 Lưu Tiện Dương khép sách lại, sau đó toàn bộ kiếm tu Thủy Long phong đứng, toàn bộ bị thương không tính là quá nặng, ngã xuống đất ngủ.
 
 Lưu Tiện Dương tiếp tục lên cao, thấy Thu Lệnh sơn đám kiếm tu sắc mặt hơi trắng, lại lấy ra quyển sách kia, bắt đầu điểm danh.
 
-Dù sao nhiều năm như vậy, nhìn thấy nhiều gương hoa trăng trong nước của Chính Dương sơn, gần như đều là những khuôn mặt quen thuộc, nhưng mà không khớp với tên trên quyển sách, không biết tên họ của đối phương là gì.
+Dù sao nhiều năm như vậy, nhìn thấy nhiều Kính Hoa Thủy Nguyệt của Chính Dương sơn, gần như đều là những khuôn mặt quen thuộc, nhưng mà không khớp với tên trên quyển sách, không biết tên họ của đối phương là gì.
 
-Bên Thu Lệnh Sơn kiếm tu đều rất thông minh, người được điểm danh đều mặt không biểu cảm, nhưng mà không biết làm sao, người thông minh bên cạnh, luôn có chút dấu vết tầm mắt du di, như vậy Lưu Tiện Dương sẽ không khách khí, toàn bộ người bị điểm danh lại dám giả câm vờ điếc, đều bị thương nặng, hơn nữa không để cho bọn họ ngất ngay tại chỗ, mấy người đều lăn lộn trên mặt đất, trong đó một vị lão kiếm tu Quan Hải cảnh danh tiếng vô cùng tốt ở trên núi, kết cục đặc biệt thê thảm, đầu tiên là phi kiếm bản mạng đứt gãy lại vỡ nát, sau đó bị đánh gãy trường sinh kiều, cuối cùng còn bị Lưu Tiện Dương vung tay áo, ném thi thể ra khỏi một ngọn núi, nặng nề ngã ở cửa sơn môn bên kia làm bạn.
+Bên Thu Lệnh Sơn kiếm tu đều rất thông minh, người được điểm danh đều mặt không biểu cảm, nhưng mà không biết làm sao, người thông minh bên cạnh, luôn có chút dấu vết tầm mắt du di, như vậy Lưu Tiện Dương sẽ không khách khí, toàn bộ người bị điểm danh lại dám giả câm vờ điếc, đều bị thương nặng, hơn nữa không để cho bọn họ ngất ngay tại chỗ, mấy người đều lăn lộn trên mặt đất, trong đó một vị lão kiếm tu Quan Hải cảnh danh tiếng vô cùng tốt ở trên núi, kết cục đặc biệt thê thảm, đầu tiên là phi kiếm bản mạng đứt gãy lại vỡ nát, sau đó bị đánh gãy trường sinh kiều, cuối cùng còn bị Lưu Tiện Dương vung tay áo, ném thi thể ra khỏi Nhất Tuyến phong, nặng nề ngã ở cửa sơn môn bên chỗ Dữu Lẫm kia làm bạn.
 
 Ở trên sách, ghi chép lại công tích vĩ đại của vị kiếm tu Quan Hải cảnh này, từng cái từng cái, nhìn thấy mà giật mình.
 
@@ -136,17 +138,17 @@ Hoặc là dứt khoát không đến xem lễ, giống Long Tuyền Kiếm Tôn
 
 Nhưng nếu đã tới, cũng đã ngủ lại phủ đệ chư phong, lâm vào lại đi, điều này ở trên núi, sẽ phạm vào kiêng kị sơn thủy thật lớn, so với Hoàng Hà cùng Lưu Tiện Dương trước sau hai trận hỏi kiếm, càng không phù hợp quy củ trên núi.
 
-Thiên Quân Kỳ Chân của Thần Cáo tông, là lãnh tụ tu sĩ một châu trên danh nghĩa, mà Thần Cáo tông ở biên cảnh Nam Giản quốc, làm người chấp tai trâu của các tiên gia Bảo Bình châu, luôn luôn làm việc ổn trọng, đối đãi trên núi rất nhiều ân oán tranh cãi, không thiên vị gì. Thần Cáo tông chẳng những độc chiếm một tòa thanh đàm phúc địa, tông chủ Kỳ Chân càng là thân kiêm danh hiệu Chân quân tứ quốc. Cho nên độ thuyền vị đạo môn thiên quân này, đi được nhất khiến người xem kinh tâm động phách nhất, bởi vì lấy thuật pháp thần thông của Kỳ Chân, đi được lặng yên không một tiếng động cũng không khó, nhưng mà Kỳ Chân lại không có hành động như thế.
+Thiên Quân Kỳ Chân của Thần Cáo tông, là lãnh tụ tu sĩ một châu trên danh nghĩa, mà Thần Cáo tông ở biên cảnh Nam Giản quốc, làm người chấp ngưu nhĩ của các tiên gia Bảo Bình châu, luôn luôn làm việc ổn trọng, đối đãi trên núi rất nhiều ân oán tranh cãi, không thiên vị gì. Thần Cáo tông chẳng những độc chiếm một tòa thanh đàm phúc địa, tông chủ Kỳ Chân càng là thân kiêm danh hiệu Chân quân tứ quốc. Cho nên độ thuyền vị đạo môn thiên quân này, đi được nhất khiến người xem kinh tâm động phách, bởi vì lấy thuật pháp thần thông của Kỳ Chân, đi được lặng yên không một tiếng động cũng không khó, nhưng mà Kỳ Chân lại không có hành động như thế.
 
-Rút dây động rừng, chỉ nói hoàng đế quân chủ và tướng công khanh trên Phiêu Miểu phong, lại thêm lúc trước Trung Nhạc Sơn Quân Tấn Thanh nhắc nhở, lập tức liền đi hơn nửa số người.
+Rút dây động rừng, chỉ nói hoàng đế quân chủ và tướng công khanh trên Phiên Tiên phong, lại thêm lúc trước Trung Nhạc Sơn Quân Tấn Thanh nhắc nhở, lập tức liền đi hơn nửa số người.
 
 Người Chân cảnh tông chúc mừng, trực tiếp đi không còn một mống, tông chủ Tiên nhân cảnh Lưu lão thành, cùng lão bang chủ Vô Địch Thần Quyền Bang Cao Miện, hai vị lão hữu, dắt tay nhau đi xa rời đi.
 
-Thân là thủ tịch cung phụng Tiệt Giang Chân Quân Lưu Chí Mậu, thứ tịch cung phụng Lý Phù Quân, cũng không có che giấu tung tích, từng người chậm rãi ngự phong, rời khỏi Chính Dương Sơn.
+Thân là thủ tịch cung phụng Tiệt Giang Chân Quân Lưu Chí Mậu, thứ tịch cung phụng Lý Phù Cừ, cũng không có che giấu tung tích, từng người chậm rãi ngự phong, rời khỏi Chính Dương Sơn.
 
-Ở trên đường gia phả sơn thần linh sơn thủy, Đại Sơn Quân Tấn Thanh địa vị cực kỳ cao thượng, càng trực tiếp xé rách da mặt với Chính Dương sơn, đào góc tường, ở trước mắt bao người, thế mà mang đi kiếm tu nguyên bạch, mà nguyên bạch thì tại chỗ tuyên bố mình thoát ly Chính Dương sơn. Ngoài ra sơn thần Thái Chi sơn thái tử thái quân của Nam Nhạc, cùng thuỷ thần Ung Giang, đều tự dẫn một nhóm lớn sơn thủy thần linh trong lãnh thổ, một mạch địa sơn hà, cứ thế biến mất không dấu vết, lão giao có tiền hơn ao hồ phong thủy động, ngồi lên một độ thuyền đến từ vương triều Đại Tùy, đi theo vị Trình Long Chu thư viện Lâm Lộc từ thư viện Phi Vân Sơn thăng nhiệm thư viện sơn trưởng thư viện Đại Phục, cùng nhau rời đi.
+Ở trên đường gia phả sơn thần linh sơn thủy, Đại Sơn Quân Tấn Thanh địa vị cực kỳ cao thượng, càng trực tiếp xé rách da mặt với Chính Dương sơn, đào góc tường, ở trước mắt bao người, thế mà mang đi kiếm tu Nguyên Bạch, mà Nguyên Bạch thì tại chỗ tuyên bố mình thoát ly Chính Dương sơn. Ngoài ra Thải Chi sơn thần của núi Trữ Quân Nam Nhạc, cùng thủy thần Ung Giang, đều tự dẫn một nhóm lớn sơn thủy thần linh trong lãnh thổ, cùng nhau súc địa sơn hà, cứ thế biến mất không dấu vết, lão giao của phong thủy động sông Tiền Đường, ngồi lên một độ thuyền đến từ vương triều Đại Tùy, đi theo vị Trình Long Chu từ phó sơn trưởng thư viện Lâm Lộc Phi Vân Sơn thăng nhiệm sơn trưởng thư viện Đại Phục, cùng nhau rời đi.
 
-Tào Tuấn tự xưng quê quán ở ngõ Nê Bình, đồng hương với Lưu Tiện Dương, sau khi đưa ra ba kiếm hướng tới Quỳnh Chi phong, đại khái là cảm thấy chưa thỏa mãn, lén lút quay về địa giới Chính Dương sơn, đến bên kia đỉnh Bối Kiếm tiên nhân, tế ra một thanh bản mạng phi kiếm luyện chế, tu sửa nhiều năm, quay chung quanh chân núi bốn phía Bối Kiếm phong, trong khoảnh khắc hoa sen nở khắp, sau đó Tào Tuấn lại cầm bội kiếm trong tay, từ trên xuống dưới, kiếm quang tự chém xuống, chia bối kiếm phong không người trông coi thành hai nửa, con mẹ nó, cho vị lão tổ Bàn Sơn này, năm đó đạp sập nóc nhà tổ trạch Tào gia gia ở ngõ Nê Bình.
+Tào Tuấn tự xưng quê quán ở ngõ Nê Bình, đồng hương với Lưu Tiện Dương, sau khi đưa ra ba kiếm hướng tới Quỳnh Chi phong, đại khái là cảm thấy chưa thỏa mãn, lén lút quay về địa giới Chính Dương sơn, đến bên kia Tiên Nhân Bối Kiếm phong, tế ra một thanh bản mạng phi kiếm luyện chế, tu sửa nhiều năm, quay chung quanh chân núi bốn phía Bối Kiếm phong, trong khoảnh khắc hoa sen nở khắp, sau đó Tào Tuấn lại cầm bội kiếm trong tay, từ trên xuống dưới, kiếm quang tự chém xuống, chia Bối Kiếm phong không người trông coi thành hai nửa, con mẹ nó, cho vị lão tổ Bàn Sơn này, năm đó đạp sập nóc nhà tổ trạch Tào gia gia ở ngõ Nê Bình.
 
 Tào Tuấn sau khi chém ra một kiếm, lúc này mới một lần nữa ngự kiếm, nghênh ngang rời đi, ném lại một câu, "Người khai phong, Tào gia gia cũng vậy!"
 
@@ -160,17 +162,17 @@ Thái Kim Giản khuyên nhủ ân sư không có kết quả, cô đành phải
 
 Kết quả một lát sau, lão tiên sư đã đuổi kịp Thái Kim Giản, bởi vì vừa mới nhận được một đạo mật tín, tuần thú sứ Đại Ly Tào Bình đi rồi, chỉ để lại vị Lễ bộ thị lang đến từ kinh thành kia.
 
-Trên Mãn Nguyệt Phong, Khương Sơn đi ra phủ đệ, tới đình nghỉ mát bên kia, phát hiện Khương Uẩn, Vi Lượng cùng Phù Nam Hoa đều đã rời đi, chỉ để lại muội muội "móc người mập mạp".
+Trên Mãn Nguyệt Phong, Khương Sơn đi ra phủ đệ, tới đình nghỉ mát bên kia, phát hiện Khương Uẩn, Vi Lượng cùng Phù Nam Hoa đều đã rời đi, chỉ để lại muội muội "thân hình mập mạp".
 
 Khương Sanh hỏi: "Đại ca, huynh cũng nhận được phi kiếm truyền tin?"
 
 Khương Sơn lắc đầu.
 
-Khương Sanh hiếu kỳ hỏi: "Vi Lượng nói lần này tới đây, là vì thỉnh giáo người khác một hồi phá giải, nói mơ hồ, ngươi có biết là ý gì hay không?"
+Khương Sanh hiếu kỳ hỏi: "Vi Lượng nói lần này tới đây, là vì thỉnh giáo người khác một hồi tháo gỡ, nói mơ hồ, ngươi có biết là ý gì hay không?"
 
 Khương Sơn đưa tay chỉ chỉ những đò ngang rời khỏi Chính Dương Sơn, bất đắc dĩ nói: "Không phải rõ ràng lắm sao?"
 
-Khương Sanh vẻ mặt mờ mịt, "A? Không phải nói hủy tòa tổ sư đường Chính Dương sơn kia sao? Ta còn tưởng rằng có thể hủy đi một đóa hoa."
+Khương Sanh vẻ mặt mờ mịt, "A? Không phải nói hủy tòa tổ sư đường Chính Dương sơn kia sao? Ta còn tưởng rằng có thể phá ra một đóa hoa."
 
 Nói tới đây, nàng tự mình cười nói: "Lúc trước phi kiếm um tùm, như hoa nở đỉnh núi, phong cảnh thật là cực đẹp."
 
@@ -188,11 +190,11 @@ Khương Sanh hỏi: "Đại ca, nếu huynh đã ở lại, là tính toán đ�
 
 Khương Sơn vẫn nói câu kia: "Đúng vậy."
 
-Khương Sơn thẹn quá hóa giận nói: "Từng người một, từ Khương Uẩn đến Vi Lượng lại đến đại ca ngươi, còn có thể nói tiếng người hay không?!"
+Khương Sanh thẹn quá hóa giận nói: "Từng người một, từ Khương Uẩn đến Vi Lượng lại đến đại ca ngươi, còn có thể nói tiếng người hay không?!"
 
 Khương Sơn cười nói: " Mãn Nguyệt Phong cách Nhất Tuyến Phong gần như vậy, phong cảnh gì nhìn thấy, không cần nhất định phải đi kiếm đỉnh tham gia náo nhiệt."
 
-Trên Thủy Long phong, nữ tử Thù Du phong Điền Uyển phiêu nhiên hạ xuống, ở một chỗ phủ đệ, lặng lẽ tìm được một vị tu sĩ Long Môn cảnh khuôn mặt trẻ tuổi. Giờ phút này gia hỏa này như tang cha chết mẹ, trên bàn còn có một mâm rượu Bát Giải, ăn một nửa, còn lại một nửa, thật sự là không có tâm tình tiếp tục ăn.
+Trên Thủy Long phong, nữ tử Thù Du phong Điền Uyển phiêu nhiên hạ xuống, ở một chỗ phủ đệ, lặng lẽ tìm được một vị tu sĩ Long Môn cảnh khuôn mặt trẻ tuổi. Giờ phút này gia hỏa này như tang cha chết mẹ, trên bàn còn có một mâm cua ngâm rượu, ăn một nửa, còn lại một nửa, thật sự là không có tâm tình tiếp tục ăn.
 
 Sau khi hắn phát hiện Điền Uyển, chỉ thấy bà dì kia giống như phát điên, vẻ mặt cảm kích, dùng sức huy động tay áo, "Thiên tài huynh, thiên tài huynh, rốt cục có thể may mắn gặp mặt ngươi một lần! Lần này hỏi kiếm, nhất định phải ghi cho ngươi một công đầu!"
 
@@ -200,9 +202,9 @@ Tên kiếm tu kia ngẩn ra tại chỗ, đã không biết Điền Uyển vì 
 
 Điền Uyển ở trong ấn tượng của hắn, đối với ai cũng là ngoan ngoãn cười, vị trước mắt này, tựa hồ cười quá mức sáng lạn.
 
-Kỳ thực trên danh nghĩa quản lý tình báo Chính Dương sơn, là Điền Uyển trước mắt hắn đến từ chim không đứng, chẳng qua hắn là đệ tử đắc ý của chưởng luật Yến Sờ, rất được lão tổ coi trọng và tin cậy, những năm gần đây, dễ dàng đem Điền Uyển là bà dì này làm mất quyền lực, cho nên hắn đều cảm thấy Điền Uyển Không có một chiếc ghế ngồi tổ sư đường, quá mức ngu xuẩn, quả thực chính là không phí chút sức lực, mười phần tài trí, tựa như mới dùng một nửa, cũng đã nắm được quyền to điệp báo cực kỳ quan trọng.
+Kỳ thực trên danh nghĩa quản lý tình báo Chính Dương sơn, là Điền Uyển trước mắt hắn đến từ chim không đậu, chẳng qua hắn là đệ tử đắc ý của chưởng luật Yến Sờ, rất được lão tổ coi trọng và tin cậy, những năm gần đây, dễ dàng đem Điền Uyển là bà dì này làm mất quyền lực, cho nên hắn đều cảm thấy Điền Uyển chỉ có cái ghế ngồi tổ sư đường suông, quá mức ngu xuẩn, quả thực chính là không phí chút sức lực, mười phần tài trí, tựa như mới dùng một nửa, cũng đã nắm được quyền to điệp báo cực kỳ quan trọng.
 
-Mà hắn ở mấy năm nay, chỉ là chuyện tìm kiếm điệp báo Lạc Phách Sơn, hắn chịu mệt nhọc, cố gắng mọi cách, thủ đoạn xuất hiện nhiều lần, có thể nói thu hoạch không phải cạn, chẳng những lui tới chặt chẽ với Thanh Phong thành Hứa thị nơi đó, còn có mấy họ lớn ở phố Phúc Lộc, cùng với vài môn phái tiên gia ở ngọn núi lớn phía tây, đều có thư qua lại cực kỳ ẩn nấp, hắn thậm chí đã liên hệ với Trùng Đạm Giang thủy thần nương nương.
+Mà hắn ở mấy năm nay, chỉ là chuyện tìm kiếm điệp báo Lạc Phách Sơn, hắn chịu mệt nhọc, cố gắng mọi cách, thủ đoạn xuất hiện nhiều lần, có thể nói thu hoạch không phải cạn, chẳng những lui tới chặt chẽ với Thanh Phong thành Hứa thị nơi đó, còn có mấy họ lớn ở phố Phúc Lộc, cùng với vài môn phái tiên gia ở ngọn núi lớn phía tây, đều có thư qua lại cực kỳ ẩn nấp, hắn thậm chí đã liên hệ với thủy thần nương nương sông Xung Đạm.
 
 Chỉ là hắn như thế nào cũng không ngờ, Lưu Tiện Dương của Long Tuyền Kiếm Tông kia, tựa như không phải kiếm tu Kim Đan cảnh gì, chẳng lẽ thật sự là tình báo của mình sai sao?
 
@@ -230,21 +232,21 @@ Lưu Tiện Dương nói: "Hình như Tư Đồ Văn Anh là đệ tử đích t
 
 Chiếc độ thuyền quan gia Đại Ly kia vẫn còn lơ lửng ở ngoài Nhất Tuyến Phong, Tào Bình cũng đã ngồi phù thuyền rời đi, vừa không cố ý gióng trống khua chiêng, cũng không cố ý ẩn nấp tung tích, nhưng chỉ cần là người sáng suốt, trong lòng đều hiểu rõ.
 
-Trên trình độ rất lớn, Tào Bình tham gia xem lễ, so với Vân Lâm Khương thị chúc mừng còn có phân lượng hơn. Trên độ thuyền triều đình Đại Ly kia, cùng vị quan viên tuần thú sứ này đi cùng, chỉ là một vị Lễ bộ thị lang, chung quy không phải vị Thượng Thư đại nhân trên danh nghĩa quản lý gia phả sơn thủy của một quốc gia. Hơn nữa mặc dù là Lễ bộ Viên Thượng Thư kinh thành, thật sự cùng Tào Bình xuất thân dòng họ Thượng Trụ quốc, phá lệ "Viên Tào con đường khác", hai bên nguyện ý cùng nhau đích thân tới Chính Dương sơn, Chính Dương sơn vẫn không dám có bất cứ thiên vị nào.
+Trên trình độ rất lớn, Tào Bình tham gia xem lễ, so với Vân Lâm Khương thị chúc mừng còn có phân lượng hơn. Trên độ thuyền triều đình Đại Ly kia, cùng vị quan viên tuần thú sứ này đi cùng, chỉ là một vị Lễ bộ thị lang, chung quy không phải vị Thượng Thư đại nhân trên danh nghĩa quản lý gia phả sơn thủy của một quốc gia. Hơn nữa mặc dù là Lễ bộ Viên Thượng Thư kinh thành, thật sự cùng Tào Bình xuất thân dòng họ Thượng Trụ quốc, phá lệ "Viên Tào bất đồng lộ", hai bên nguyện ý cùng nhau đích thân tới Chính Dương sơn, Chính Dương sơn vẫn không dám có bất cứ thiên vị nào.
 
 Vị Lễ bộ thị lang "bị ép" một mình ở lại trên độ thuyền kia, chỉ đành vội vã phi kiếm truyền tin kinh thành Đại Ly, hy vọng vị Viên thượng thư kia của nha môn nhà mình cho ra giải thích rõ ràng, miễn cho mình làm sai nói sai.
 
-Quan Tông Nhiên và Lưu Khám Mỹ hai vị đệ tử xuất thân Ý Trì Hạng, hào phiệt phố Trì Trì, cùng nhau xem náo nhiệt trên đài ngắm cảnh trên thuyền, Ngu Sơn Phòng ở bên cạnh cho Thích Kỳ một khuỷu tay vào sườn, đành phải mở miệng hỏi Quan Tông: "Thật sự là động tĩnh do tiểu tử kia gây ra?"
+Quan Ế Nhiên và Lưu Khám Mỹ hai vị đệ tử xuất thân ngõ Ý Trì, phố Trì Nhi, cùng nhau xem náo nhiệt trên đài ngắm cảnh trên thuyền, Ngu Sơn Phòng ở bên cạnh cho Thích Kỳ một khuỷu tay vào sườn, đành phải mở miệng hỏi Quan Ế Nhiên: "Thật sự là động tĩnh do tiểu tử kia gây ra?"
 
 Ở hồ Thư Giản, có một tiên sinh phòng thu chi khuôn mặt gầy gò nhưng ánh mắt sáng ngời, từng cùng bọn họ đám vũ phu sa trường này uống rượu trên bàn rượu, tên kia tửu lượng tửu phẩm rất cao, công phu mời rượu càng xuất thần nhập hóa, người khác uống say, đều là liều mạng la hét lão tử không say, tên kia thì ngược lại, thấy thế nào cũng là uống nhiều hơn nửa chén là phải đi xuống dưới bàn xoay vòng, kết quả một chén lại một chén, quả thật người uống nhiều nhất kia, thế mà vẫn có thể lần lượt rời khỏi bàn rượu.
 
-Quan Tông cười cười không nói lời nào.
+Quan Ế Nhiên cười cười không nói lời nào.
 
-Cách độ thuyền không xa, nữ tu miếu Phong Tuyết Dư Huy đình, đứng ở bên cạnh một vị nam tử tuấn dật theo bối phận tính là sư thúc, nữ tử này ở trong quân tu sĩ Đại Ly quanh năm mặt lạnh, giết địch hung ác trứ danh, mặt nàng ửng đỏ, ôn nhu hỏi: "Ngụy sư thúc, sao ngươi lại tới đây?"
+Cách độ thuyền không xa, nữ tu miếu Phong Tuyết Dư Huy Đình, đứng ở bên cạnh một vị nam tử tuấn dật theo bối phận tính là sư thúc, nữ tử này ở trong quân tu sĩ Đại Ly quanh năm mặt lạnh, giết địch hung ác trứ danh, mặt nàng ửng đỏ, ôn nhu hỏi: "Ngụy sư thúc, sao ngươi lại tới đây?"
 
 Nam tử lạnh nhạt nói: "Rảnh rỗi không có việc gì, tùy tiện giải sầu."
 
-Hắn thật ra đã sớm hối hận khi làm khách khanh không ký danh. Chỉ Huyền Phong Viên Linh điện, rốt cuộc là tu sĩ Bắc Câu Lô Châu, Ngụy Tấn hắn cũng không phải là, cách Lạc Phách sơn không gần, cũng thật sự không xa. Cho nên Ngụy Tấn hạ quyết tâm, lần này chỉ cần rời khỏi địa giới Chính Dương sơn, sẽ vượt châu ra biển, trở về Kiếm Khí Trường Thành. Lần trước ở bên kia, là một trận thủ thành chiến, lần này quay lại cố địa, có thể đi về phía nam xuất kiếm.
+Hắn thật ra đã sớm hối hận khi làm khách khanh không ký danh. Chỉ Huyền Phong Viên Linh điện, rốt cuộc là tu sĩ Bắc Câu Lô Châu, Ngụy Tấn hắn thì không phải, cách Lạc Phách sơn không gần, cũng thật sự không xa. Cho nên Ngụy Tấn hạ quyết tâm, lần này chỉ cần rời khỏi địa giới Chính Dương sơn, sẽ vượt châu ra biển, trở về Kiếm Khí Trường Thành. Lần trước ở bên kia, là một trận thủ thành chiến, lần này quay lại cố địa, có thể đi về phía nam xuất kiếm.
 
 Trên một chiếc thuyền phù rời khỏi độ thuyền, Tuần Thú Sứ Tào Bình lại lấy ra bức mật tín kia.
 
@@ -256,7 +258,7 @@ Trong thư nói trong vòng ba trăm năm, Lạc Phách Sơn cam đoan hương k
 
 Chữ viết là chữ nhỏ cực tinh tế, khắp nơi đều thu liễm sắc bén, nếu như nói chữ thật là từ tâm sinh, như vậy sơn chủ trẻ tuổi viết phong thư này, hoặc là hạng người bụng dạ cực sâu cáo già, hoặc chính là một người rất biết quy củ.
 
-Trên thư còn nói, nếu Tào thị không hy vọng liên lụy quá sâu với Lạc Phách Sơn, Lạc Phách Sơn có thể âm thầm hỗ trợ dẫn tiến, đưa Thái Huy Kiếm Tông, hồ Phù Bình Kiếm Bắc Câu Lô Châu, hoặc là Phi Ma Tông, còn có thể là Nam Bà Sa Châu Long Tượng Kiếm Tông.
+Trên thư còn nói, nếu Tào thị không hy vọng liên lụy quá sâu với Lạc Phách Sơn, Lạc Phách Sơn có thể âm thầm hỗ trợ dẫn tiến, đưa tới Thái Huy Kiếm Tông, Phù Bình Kiếm Hồ ở Bắc Câu Lô Châu, hoặc là Phi Ma Tông, còn có thể là Nam Bà Sa Châu Long Tượng Kiếm Tông.
 
 Tào Bình buông thư mật trong tay xuống, ngón tay khẽ gõ lên mặt bàn.
 
@@ -264,7 +266,7 @@ Tào thị vốn là dòng họ Đại Ly Thượng Trụ quốc, mấu chốt c
 
 Từ đó về sau không lo? Hoàn toàn ngược lại, kế tiếp mới là một giai đoạn khảo nghiệm Tào thị gia tộc làm quan, vô ý cả bàn đều thua. Tào thị muốn an ổn, duy trì được phong cảnh không dễ có này, đáp án không ở triều đình, mà ở trên núi, hơn nữa chỉ có thể là trên núi.
 
-Cho nên Quan Hâm đột nhiên đưa ra phong mật thư này, không phải dệt hoa trên gấm, mà là đưa than sưởi ấm trong ngày tuyết rơi, là một cơ hội có thể giải quyết khẩn cấp của Tào thị.
+Cho nên Quan Ế Nhiên đưa ra phong mật thư này, không phải dệt hoa trên gấm, mà là đưa than sưởi ấm trong ngày tuyết rơi, là một cơ hội có thể giải quyết khẩn cấp của Tào thị.
 
 Nếu trong ba trăm năm tới, không ngừng có con em Tào thị gia tộc, cùng với các môn phiệt sĩ tộc phụ thuộc hóng mát dưới gốc cây to Tào thị này, hoặc là thông qua các con đường, bí mật tìm ra mầm mống tu đạo, có thể lục tục trở thành đích truyền năm sáu tông môn ở bên trong Lạc Phách Sơn, điều này ý nghĩa thế nào? Đây là một gia tộc, ở trên núi khai chi tán diệp. So với quan lại môn sinh trên quan trường triều đình, hoa hoa nở tạ ơn, một triều thiên tử thần tử, hương khói trên núi kéo dài, thật ra đâu chỉ ba trăm năm? Tự nhiên cần hạn lụt bảo vệ quá nhiều, chỉ cần trên núi kinh doanh thoả đáng, Tào thị thậm chí có thể chủ động ở trên triều đình Đại Ly, lui một hai bước.
 
@@ -274,7 +276,7 @@ Lạc Phách Sơn, trước đó không lâu vừa mới chen thân tiên gia đ
 
 Trên thư lại đề cập mấy tông môn bên ngoài Lạc Phách Sơn, hơn nữa có Long Tượng Kiếm Tông Nam Bà Sa Châu.
 
-Người đưa tin là Quan Diệp Nhiên. Đây là một người trẻ tuổi trên người như dán đầy bùa hộ mệnh trong quan trường, từ tiên đế, đến hoàng đế bệ hạ, đến toàn bộ Lại bộ Đại Ly từng đều họ "Quan", thậm chí hơn phân nửa lão nhân của nha môn lục bộ, không luận võ, đều ký thác kỳ vọng cao đối với Quan Diệp, hơn nữa nguyện ý xem hắn là nửa đệ tử nhà mình, đương nhiên cũng bao gồm bản thân Tào Bình, cực kỳ xem trọng Quan Diệp Nhiên.
+Người đưa tin là Quan Ế Nhiên. Đây là một người trẻ tuổi trên người như dán đầy bùa hộ mệnh trong quan trường, từ tiên đế, đến hoàng đế bệ hạ, đến toàn bộ Lại bộ Đại Ly từng đều họ "Quan", thậm chí hơn phân nửa lão nhân của nha môn lục bộ, không luận võ, đều ký thác kỳ vọng cao đối với Quan Ế Nhiên, hơn nữa nguyện ý xem hắn là nửa đệ tử nhà mình, đương nhiên cũng bao gồm bản thân Tào Bình, cực kỳ xem trọng Quan Ế Nhiên.
 
 Đợi cho một vị đại kiếm tiên của miếu Phong Tuyết nói người này có thể tin, như vậy trong lòng Tào Bình đã hiểu rõ. Cuộc mua bán trên núi này hoàn toàn có thể làm.
 
@@ -310,7 +312,7 @@ Lúc trước người trẻ tuổi này trong lúc uống trà, nói khoác kh�
 
 "Chính Dương sơn các ngươi vô địch một châu, gia đại nghiệp đại, sáng tạo hạ tông đã là chiều hướng phát triển, văn miếu Trung Thổ cùng Đại Ly Tống thị đáp ứng việc này, tự nhiên không có ai ngăn được, ta đương nhiên không ngoại lệ."
 
-"Nhưng ta cam đoan có thể làm được một việc, làm cho tất cả những chuyện này, đều trở nên không quan hệ gì với Trúc Hoàng, về sau đệ tử Chính Dương sơn mỗi lần nhắc tới Trúc Hoàng, nhiều nhất khen ngợi một tiếng tông chủ tiền nhiệm, phục hưng lão tổ, công lớn lao."
+"Nhưng ta cam đoan có thể làm được một việc, làm cho tất cả những chuyện này, đều trở nên không quan hệ gì với Trúc Hoàng, về sau đệ tử Chính Dương sơn mỗi lần nhắc tới Trúc Hoàng, nhiều nhất khen ngợi một tiếng tông chủ tiền nhiệm, phục hưng lão tổ, công lao lớn lao."
 
 "Bởi vì trên gia phả sơn thủy Chính Dương sơn, tông chủ cùng hộ sơn cung phụng, ngươi chỉ có thể chọn lấy một cái, chỉ có thể sống sót một cái."
 
@@ -366,15 +368,15 @@ Bên Thủy Long phong xuất hiện một vị thiếu niên áo trắng ngự 
 
 Dù sao hôm nay Tào Tình Lãng không ở đây, tiểu tử này tạm thời không thích hợp lộ diện.
 
-Bên cạnh thiếu niên áo trắng, có một tiểu cô nương đồ đen đứng, cầm gậy leo núi lục trúc, ngẩng cao đầu, lớn tiếng nói: "Lạc Phách Sơn hữu hộ pháp, hạt gạo chu!"
+Bên cạnh thiếu niên áo trắng, có một tiểu cô nương đồ đen đứng, cầm gậy leo núi lục trúc, ngẩng cao đầu, lớn tiếng nói: "Lạc Phách Sơn hữu hộ pháp, Chu Mễ Lạp!"
 
-Một nam tử trung niên mặc trường sam, đứng ở trên không đỉnh núi nhẹ nhàng, cười tủm tỉm nói: "Lạc Phách sơn thủ tịch cung phụng, Chu Phì."
+Một nam tử trung niên mặc trường sam, đứng ở trên không Phiên Tiên phong, cười tủm tỉm nói: "Lạc Phách sơn thủ tịch cung phụng, Chu Phì."
 
 Một vị kiếm tiên trẻ tuổi cực kỳ tuấn mỹ, tiếng nói ôn thuần, ở trên đỉnh Quỳnh Chi, tự giới thiệu: "Thứ tịch cung phụng, kiếm tu Mễ Dụ."
 
-Tất cả kiếm tu của Bạt Vân Phong và Phiên Bạt Phong đều ngây ngốc không nói gì, Phi Vân Sơn, Kiếm Tiên, Dư Mễ! Người này sát lực thật lớn, giết yêu động một tí liền chặt đứt ngang hông, hoặc là một đạo kiếm quang bổ vào đầu. Năm xưa trên chiến trường Lão Long thành, vị kiếm tiên này ngang trời xuất thế, gần với Đạo Môn Tiên Quân Tào Hòa.
+Tất cả kiếm tu của Bạt Vân Phong và Phiên Tiên Phong đều ngây ngốc không nói gì, Phi Vân Sơn, Kiếm Tiên, Dư Mễ! Người này sát lực thật lớn, giết yêu động một tí liền chặt đứt ngang hông, hoặc là một đạo kiếm quang bổ vào đầu. Năm xưa trên chiến trường Lão Long thành, vị kiếm tiên này ngang trời xuất thế, gần với Đạo Môn Tiên Quân Tào Dung.
 
-Một nữ tử dung mạo cực đẹp, ánh mắt lạnh lẽo, đứng ở trên không chân mưa, lạnh nhạt nói: "Kiếm tu, Tùy Hữu Biên."
+Một nữ tử dung mạo cực đẹp, ánh mắt lạnh lẽo, đứng ở trên không Vũ Cước phong, lạnh nhạt nói: "Kiếm tu, Tùy Hữu Biên."
 
 Là kiếm tiên Chân Cảnh tông xuất kiếm không muốn sống trên chiến trường kia?! Sao lại thành kiếm tu của Lạc Phách Sơn?
 
@@ -396,28 +398,28 @@ Không ai cảm thấy vấn quyền với Tào Từ, thua liền bốn trận, 
 
 Thứ nhất, không phải ai cũng dám vấn quyền với Tào Từ. Thứ hai, bất cứ võ phu nào hỏi quyền, Tào Từ nhất định tiếp quyền sao? Thứ ba, Trịnh Tiền hỏi quyền bốn trận, Tào Từ thế mà đều tiếp được!
 
-Một vị nữ tử cao lớn mặc trường bào trắng như tuyết, ý cười nhẹ nhàng, nhẹ nhàng nói: "Lạc Phách Sơn chưởng luật, trường mệnh."
+Một vị nữ tử cao lớn mặc trường bào trắng như tuyết, ý cười nhẹ nhàng, nhẹ nhàng nói: "Lạc Phách Sơn chưởng luật, Trường Mệnh."
 
-Đồng tử tóc trắng hóa ngoại thiên ma, mượn túi da của nàng cùng Thạch Nhu, đôi mắt xoay tròn, vốn rất đẹp nhìn một nữ tử, liền có vẻ có chút gian xảo, chỉ thấy nàng vênh váo tự đắc nói: "Lạc Phách Sơn Thạch chưởng quỹ!"
+Đồng tử tóc trắng hóa ngoại thiên ma, mượn bộ túi da của Thạch Nhu, đôi mắt xoay tròn, vốn là một nữ tử rất xinh đẹp, liền có vẻ có chút gian xảo, chỉ thấy nàng vênh váo tự đắc nói: "Lạc Phách Sơn Thạch chưởng quỹ!"
 
 Hôm nay tương đối thu liễm, chỉ lấy khí tượng Ngọc Phác cảnh xuất hiện trước người khác.
 
 Trần Linh Quân quan sát tòa Thủy Long phong dưới chân, cười lạnh nói: "Nhớ kỹ, đại gia ta đến từ Lạc Phách sơn, họ Trần tên Cảnh Thanh!"
 
-Một con thủy giao Nguyên Anh cảnh đầy người thủy vận nồng đậm đứng ở trên không Quỳnh Chi phong, chỉ là báo tên, "Dưới mông mông ngựa."
+Một con thủy giao Nguyên Anh cảnh đầy người thủy vận nồng đậm đứng ở trên không Quỳnh Chi phong, chỉ là báo tên, "Hoằng Hạ."
 
 Nàng giống như nói thêm một chữ, đều hận không thể đào một cái hố chui xuống.
 
-Hồ quốc chi chủ vốn nên lệ thuộc Thanh Phong thành thế mà hiện thân, tự báo danh hiệu, nàng thiên nhiên quyến rũ, không cười cũng cực có thể mê hoặc lòng người, chậm rãi nói: "Lạc Phách sơn. Bái Tương."
+Hồ quốc chi chủ vốn nên lệ thuộc Thanh Phong thành thế mà hiện thân, tự báo danh hiệu, nàng thiên nhiên quyến rũ, không cười cũng cực có thể mê hoặc lòng người, chậm rãi nói: "Lạc Phách sơn. Phái Tương."
 
-Một vị lão kiếm tu Ngọc Phác cảnh đến Bảo Bình châu chọn lựa đệ tử, vậy Vu Tranh, chỉ cảm thấy, hôm nay đắc chí, không chút nào che lấp một thân kiếm khí, ngự kiếm lên không, cất tiếng cười to nói: "Lạc Phách sơn ký danh cung phụng, kiếm tu Ngọc Phác cảnh, hôm nay tạm thời dùng tên giả treo ngược."
+Một vị lão kiếm tu Ngọc Phác cảnh đến Bảo Bình châu chọn lựa đệ tử, Vu Tranh kia, chỉ cảm thấy, hôm nay đắc chí, không chút nào che lấp một thân kiếm khí, ngự kiếm lên không, cất tiếng cười to nói: "Lạc Phách sơn ký danh cung phụng, kiếm tu Ngọc Phác cảnh, hôm nay tạm thời dùng tên giả Vu Đảo Huyền."
 
 Khách khanh? Không thể, ít nhất phải là ký danh cung phụng!
 
 Ngụy Tấn phát hiện một tầm mắt, thở dài, đứng ở lan can bên kia, thuận miệng nói: "Khách khanh, Ngụy Tấn."
 
-Bên Bạch Lộ Độ, cô nương mặt tròn có chút xấu hổ, mình làm sao bây giờ, đã nói cửa hàng thợ rèn bên bờ Long Tu hà, Dư Thiến Nguyệt? Suy nghĩ một chút, nàng chưa hiện thân, bẻ gãy một cây lau sậy, ngồi xổm bên cạnh Bạch Lộ, chán đến chết mà kê nước chơi. Lưu Tiện Dương tên lừa gạt này, Bàn Sơn Đại Thánh kia nào có cái gì Phi Thăng cảnh.
+Bên Bạch Lộ Độ, cô nương mặt tròn có chút xấu hổ, mình làm sao bây giờ, đã nói cửa hàng thợ rèn bên bờ Long Tu hà, Dư Thiến Nguyệt? Suy nghĩ một chút, nàng chưa hiện thân, bẻ gãy một cây lau sậy, ngồi xổm bên bờ nước Bạch Lộ độ, buồn chán nghịch nước chơi. Lưu Tiện Dương tên lừa gạt này, Bàn Sơn Đại Thánh kia nào có cái gì Phi Thăng cảnh.
 
-Bạch Lộ độ, có nữ tử đeo kiếm điểm mũi chân một cái, bay lên không huyền đình, thần sắc bình tĩnh nói: "Phi thăng thành, Trữ Diêu."
+Bạch Lộ độ, có nữ tử đeo kiếm điểm mũi chân một cái, bay lên không huyền đình, thần sắc bình tĩnh nói: "Phi thăng thành, Ninh Diêu."
 
-Mà một bộ thanh sam làm chủ nhân Lạc Phách Sơn, ở cửa Chính Dương sơn sơn bên kia ngự kiếm lơ lửng trên không, mỉm cười nói: "Lạc Phách Sơn đến đây xem lễ, sơn chủ Trần Bình An, bắt đầu hỏi kiếm."
+Mà một bộ thanh sam làm chủ nhân Lạc Phách Sơn, ở bên kia cửa núi Chính Dương sơn ngự kiếm lơ lửng trên không, mỉm cười nói: "Lạc Phách Sơn đến đây xem lễ, sơn chủ Trần Bình An, bắt đầu hỏi kiếm."

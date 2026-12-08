@@ -1,22 +1,24 @@
 # Chương 921: Phá thành
 
+**Tóm tắt chương:** Trần Bình An vận dụng tín vật và đạo pháp mười bốn cảnh của Lục Trầm, hiển hóa pháp tướng đạo nhân cao năm ngàn trượng rồi đọc 《Nam Hoa Kinh》 nâng lên tám ngàn trượng để dùng Thần Nhân Lôi Cổ Thức nện phá thành Tiên Trâm. Trước thế công chồng chất không ngừng, thành chủ Huyền Phố và phó thành chủ Ngân Lộc vừa cho phát động đại trận phòng ngự, vừa phi kiếm cầu viện Thác Nguyệt sơn và Duệ Lạc Hà nhưng bị chặn đánh tan. Huyền Phố bất đắc dĩ vào Tổ Sư Đường kính hương thêm dầu vàng thỉnh hai vị tổ sư giáng chân, nào ngờ âm thần của Trần Bình An đã sớm lẻn vào thành phá hỏng dầu thơm và bức họa. Lão tổ sư thứ ba bị dồn vào thế bí bèn ra tay giết chết Huyền Phố ngay tại chỗ, còn Trần Bình An ngoài thành tung ba quyền liên tiếp đánh gãy đôi tòa thiên hạ đệ nhất cao thành.
+
 Một pháp tướng đạo nhân, thân cao năm ngàn trượng, một quyền nặng nề nện ở phía trên thành Tiên Trâm.
 
 Không chỉ một quyền có thể xuyên thủng thành Tiên Trâm, thậm chí còn không thể chính thức chạm đến bản thể của thành này, chỉ là đánh nát vô số ánh sáng vàng, nhưng một quyền này, cương khí khuấy động, khiến cho hai thành trì phiên thuộc của thành Tiên Trâm nơi quyền rơi, thiên thời hỗn loạn, một chỗ chợt có mưa gió mãnh liệt, một chỗ mơ hồ có dấu hiệu tuyết lớn.
 
-Trong hai tòa thành, các tu sĩ Địa tiên Yêu tộc kia tâm thần mỗi người lay động, chấn động không thôi, Luyện khí sĩ chưa kết Kim Đan, không ở Thổ Nạp Luyện Hình, tình cảnh còn tốt chút, vội vàng tế ra vật bản mạng, hỗ trợ củng cố đạo tâm, chống đỡ phần hạo nhiên uy thế kia giống như "thiên kiếp trước mắt", đang tu hành, mỗi người chỉ cảm thấy tâm thần chịu một cái trọng chùy, buồn bực không thôi, nôn ra một ngụm lớn tụ huyết, không ít tu sĩ hạ ngũ cảnh thậm chí ngất đi ngay tại chỗ.
+Trong hai tòa thành, các tu sĩ Địa tiên Yêu tộc kia tâm thần mỗi người lay động, chấn động không thôi, Luyện khí sĩ chưa kết Kim Đan, không ở Thổ Nạp Luyện Hình, tình cảnh còn tốt chút, vội vàng tế ra vật bản mạng, hỗ trợ củng cố đạo tâm, chống đỡ phần hạo nhiên uy thế kia giống như "thiên kiếp trước mắt", đang tu hành, mỗi người chỉ cảm thấy tâm thần chịu một cái trọng chùy, buồn bực không thôi, nôn ra một ngụm lớn máu tụ, không ít tu sĩ hạ ngũ cảnh thậm chí ngất đi ngay tại chỗ.
 
 "Thật sự là Ẩn Quan đời cuối của Kiếm Khí Trường Thành?!"
 
-Vừa nghe nói có thể là vị ẩn quan kia làm khách tới từ thành Tiên Trâm, trong lúc nhất thời rất nhiều nữ quan trong thành Tiên trâm, như oanh yến ly chi, đều dắt tay nhau bay vút ra, từng người hoặc là ở những nơi có tầm nhìn trống trải, hoặc là ngưỡng mộ hoặc là quan sát pháp tướng kia, thần thái các nàng sáng láng, thu ba lưu chuyển, lại may mắn chính mắt nhìn thấy một vị ẩn quan còn sống. Một vài người hảo tâm khuyên can các nàng trở về nơi tu đạo, đều bị các nàng xem thường.
+Vừa nghe nói có thể là vị Ẩn Quan kia làm khách thành Tiên Trâm, trong lúc nhất thời rất nhiều nữ quan trong thành Tiên Trâm, như oanh yến lìa cành, đều dắt tay nhau bay vút ra, từng người hoặc là ở những nơi có tầm nhìn trống trải, hoặc là ngưỡng mộ hoặc là quan sát pháp tướng kia, thần thái các nàng sáng láng, thu ba lưu chuyển, lại may mắn chính mắt nhìn thấy một vị Ẩn Quan còn sống. Một vài người hảo tâm khuyên can các nàng trở về nơi tu đạo, đều bị các nàng xem thường.
 
 Lục Trầm ở trong đạo tràng Liên Hoa, kiễng mũi chân, rướn cổ lên, kinh ngạc nói: "Tòa thành này rất chịu đòn."
 
-Thành Tiên Trâm tựa như một vị luyện khí sĩ, có được một viên giáp hoàn binh gia đúc, khoác ở sau người, trừ phi có thể một quyền mang giáp trụ vỡ nát, bằng không sẽ luôn hoàn chỉnh làm một, tóm lại rất có mai rùa.
+Thành Tiên Trâm tựa như một vị luyện khí sĩ, có được một viên giáp hoàn binh gia đúc, khoác ở sau người, trừ phi có thể một quyền đánh nát giáp trụ, bằng không sẽ luôn hoàn chỉnh làm một, tóm lại rất giống mai rùa.
 
-Nói lớn chuyện ra, Kiếm Khí Trường Thành, còn có chiếc tàu hàng đêm kia, thật ra đều là trận pháp, phương pháp vận chuyển đại đạo giống nhau, loại đầu tiên đều thoát thai từ di chỉ Thiên Đình.
+Nói lớn chuyện ra, Kiếm Khí Trường Thành, còn có chiếc Dạ Hàng thuyền kia, thật ra đều là trận pháp đồng nguyên lý, phương pháp vận chuyển đại đạo, sớm nhất đều thoát thai từ loại hình đó ở di chỉ Thiên Đình.
 
-Năm đó Thác Nguyệt Sơn đại tổ thừa dịp Trần Thanh Đô cầm kiếm mở đường cho Phi Thăng thành, phi thăng thành tòa thiên hạ khác, lúc này mới tìm đúng cơ hội bổ đôi Kiếm Khí Trường Thành, phá vỡ cái thứ nhất kia.
+Năm đó Thác Nguyệt sơn đại tổ thừa dịp Trần Thanh Đô cầm kiếm mở đường cho Phi Thăng thành, cả thành phi thăng tòa thiên hạ khác, lúc này mới tìm đúng cơ hội bổ đôi Kiếm Khí Trường Thành, phá vỡ cái "một" kia.
 
 Lục Trầm nhìn thấy những nữ quan tạm thời còn chưa biết đại nạn sắp tới kia, cười lên, càng thêm chờ mong Trần Bình An tương lai đi Bạch Ngọc Kinh một chuyến.
 
@@ -24,7 +26,7 @@ Năm đó A Lương đi Bạch Ngọc Kinh một chuyến, là hắn tự mình 
 
 Các nữ quan trong thành Tiên Trâm trước mắt, thì là các nàng tự mình đa tình.
 
-Các tỷ muội tiên tử lầu mười hai thành, mặc dù ban đầu đối với A Lương có chút khát khao, ở sau khi tận mắt nhìn thấy nam nhân kia nhổ nước miếng gạt tóc, nhắm chừng những ái mộ kia cũng vỡ nát đầy đất, theo gió trôi qua, không đề cập tới nữa.
+Các tỷ muội tiên tử năm thành mười hai lầu, mặc dù ban đầu đối với A Lương có chút khát khao, ở sau khi tận mắt nhìn thấy nam nhân kia nhổ nước miếng gạt tóc, nhắm chừng những ái mộ kia cũng vỡ nát đầy đất, theo gió trôi qua, không đề cập tới nữa.
 
 Trên thực tế, Bạch Ngọc Kinh quả thật có mấy vị tỷ muội quan hệ quen biết với Tam chưởng giáo, có chút sầu não, nói gặp mặt không bằng nghe thấy. Phải biết rằng ở trước đó, A Lương trao đổi hai quyền với Nhị chưởng giáo, là người ngoài được đề cập nhiều nhất trong vòng trăm năm đó của Bạch Ngọc Kinh.
 
@@ -40,7 +42,7 @@ Thành Tiên Trâm giống như một vị thần nữ thướt tha duyên dáng
 
 Nắm đấm lơ lửng, chỉ cách sơn thành mấy chục trượng.
 
-Từ "giữa sườn núi" thành Tiên Trâm một phủ đệ tiên gia, một tu sĩ Yêu tộc dung mạo trẻ tuổi đảm nhiệm phó thành chủ, hắn từ trong một đống son phấn trắng nõn trên giường đứng dậy, không chút thương hương tiếc ngọc, tay đẩy chân đạp những nữ tu dung mạo tuyệt mỹ, một vị hồ mị nữ tử tới gần giường lăn xuống đất, run rẩy rẩy, ánh mắt nàng u oán, từ trên mặt đất đưa tay đưa tới một chiếc váy, che lấp xuân quang, hắn khoác áo dựng lên, do dự một chút, lựa chọn lấy chân thân lộ diện, hướng ngoài phòng phiêu đãng ra một pháp tướng tiên nhân thân cao nghìn trượng, tức giận nói: "Kẻ điên, vì sao phải cùng thành Tiên Trâm ta là địch, sống đủ rồi, sốt ruột đầu thai?!"
+Từ "giữa sườn núi" thành Tiên Trâm một phủ đệ tiên gia, một tu sĩ Yêu tộc dung mạo trẻ tuổi đảm nhiệm phó thành chủ, hắn từ trong một đống son phấn trắng nõn trên giường đứng dậy, không chút thương hương tiếc ngọc, tay đẩy chân đạp những nữ tu dung mạo tuyệt mỹ, một vị hồ mị nữ tử tới gần giường lăn xuống đất, run rẩy rẩy, ánh mắt nàng u oán, từ trên mặt đất đưa tay gọi tới một chiếc váy, che lấp xuân quang, hắn khoác áo dựng lên, do dự một chút, không chọn lộ diện bằng chân thân, hướng ngoài phòng phiêu đãng ra một pháp tướng tiên nhân thân cao nghìn trượng, tức giận nói: "Kẻ điên ở đâu tới, vì sao phải cùng thành Tiên Trâm ta là địch, sống đủ rồi, sốt ruột đầu thai?!"
 
 Đạo nhân pháp tướng kia, lại là một quyền.
 
@@ -64,35 +66,35 @@ Trong tầm mắt, đạo nhân kia cao nửa thành.
 
 Quyền Hám Cao Thành.
 
-Vị thành chủ Phi Thăng cảnh này tuy rằng thần sắc tự nhiên, kì thực lo lắng, người lương thiện không đến thì không thiện, không biết sao lại chọc phải một vị khách không mời mà đến như vậy.
+Vị thành chủ Phi Thăng cảnh này tuy rằng thần sắc tự nhiên, kỳ thực lo lắng, người thiện không đến, kẻ đến không thiện, không biết sao lại chọc phải một vị khách không mời mà đến như vậy.
 
-Theo lý thuyết Tiên Trâm thành ở thiên hạ man hoang, giống như vẫn luôn không có tử địch gì mới đúng, huống hồ Tiên Trâm thành và Thác Nguyệt sơn quan hệ luôn luôn không tệ, nhất là trận đại chiến quy mô xâm lấn Hạo Nhiên thiên hạ lúc trước, Man hoang sáu mươi quân trướng, trong đó gần nửa số đại yêu, đều từng buôn bán với Tiên Trâm thành. Trước đó không lâu, hắn còn chuyên môn phi kiếm gửi thư gửi Nguyệt Sơn, cùng kiếm tu vừa nhảy lên trở thành cộng chủ thiên hạ Phỉ Nhiên gửi ra một phong thư mời, hy vọng có thể đại giá quang lâm Tiên Trâm thành, tốt nhất là còn có thể không tiếc bút mực, bốn chữ bảng thư, thêm một tấm biển mới tinh cho nhà mình, chiếu rọi thiên cổ.
+Theo lý thuyết thành Tiên Trâm ở Man Hoang thiên hạ, giống như vẫn luôn không có tử địch gì mới đúng, huống hồ thành Tiên Trâm và Thác Nguyệt sơn quan hệ luôn luôn không tệ, nhất là trận đại chiến quy mô xâm lấn Hạo Nhiên thiên hạ lúc trước, Man Hoang sáu mươi quân trướng, trong đó gần nửa số đại yêu, đều từng buôn bán với thành Tiên Trâm. Trước đó không lâu, hắn còn chuyên môn phi kiếm truyền tin Thác Nguyệt sơn, gửi cho kiếm tu vừa nhảy lên trở thành thiên hạ cộng chủ Phỉ Nhiên một phong thư mời, hy vọng có thể đại giá quang lâm thành Tiên Trâm, tốt nhất là Phỉ Nhiên còn có thể không tiếc bút mực, bảng thư bốn chữ, thêm một tấm biển mới tinh cho nhà mình, chiếu rọi thiên cổ.
 
-Hơn nữa Phỉ Nhiên còn tự tay viết một phong thư trả lời, đồng ý việc này, nói sắp tới sẽ làm thành Khách Tiên Trâm.
+Hơn nữa Phỉ Nhiên còn tự tay viết một phong thư trả lời, đồng ý việc này, nói sắp tới sẽ làm khách thành Tiên Trâm.
 
 Nào ngờ Phỉ Nhiên còn chưa tới, ngược lại là đạo sĩ tới trước khí tượng kinh người.
 
-Lần trước gặp tai ương, vẫn là tai bay vạ gió, Bàn Sơn Lão Tổ tên thật là Chu Yếm kia, trước kia trên đường đi đến Duệ Lạc Hà chúc mừng vị nhân tình kia, từng vai gánh trường côn, ngự kiếm đi ngang qua nơi đây, chỉ cảm thấy thành này quá cao, quá chướng mắt, Chu Yếm liền hiện ra chân thân, dồn hết sức lực, gõ mười mấy gậy trong tòa thành Tiên Trâm.
+Lần trước gặp tai ương, vẫn là tai bay vạ gió, Bàn Sơn Lão Tổ tên thật là Chu Yếm kia, trước kia trên đường đi đến Duệ Lạc Hà chúc mừng vị nhân tình kia, từng vai gánh trường côn, ngự kiếm đi ngang qua nơi đây, chỉ cảm thấy thành này quá cao, quá chướng mắt, Chu Yếm liền hiện ra chân thân, dồn hết sức lực, nện mười mấy gậy vào tòa thành Tiên Trâm.
 
-Chỉ là không thể triệt để đánh vỡ cấm chế, tuy nói Tiên Thâm Thành lúc ấy xác thực tràn ngập nguy cơ, lung lay sắp đổ, nhưng cuối cùng chưa từng một côn đánh vào trong thành, nhưng về sau có chút tin tức nho nhỏ, chỉ lưu truyền ở đỉnh núi hoang dã, là thành chủ tiền nhiệm của Tiên Thâm Thành, bí mật phá tài tiêu tai. Sau trận hạo kiếp kia, Tiên Thâm Thành lại trải qua mấy ngàn năm khổ tâm kinh doanh, không ngừng xây dựng, tu sửa trận pháp sơn thủy, xưa đâu bằng nay.
+Chỉ là không thể triệt để đánh vỡ cấm chế, tuy nói thành Tiên Trâm lúc ấy xác thực tràn ngập nguy cơ, lung lay sắp đổ, nhưng cuối cùng chưa từng một côn đánh vào trong thành, nhưng về sau có chút tin tức nho nhỏ, chỉ lưu truyền ở đỉnh núi Man Hoang, là thành chủ tiền nhiệm của thành Tiên Trâm, bí mật phá tài tiêu tai cho xong chuyện. Sau trận hạo kiếp kia, thành Tiên Trâm lại trải qua mấy ngàn năm khổ tâm kinh doanh, không ngừng xây dựng, tu sửa trận pháp sơn thủy, xưa đâu bằng nay.
 
 Trần Bình An rung rung cổ tay, trước dùng ba quyền luyện tay.
 
-Tay áo phiêu diêu, địa giới xung quanh thành Tiên Trâm, biển mây vốn lơ lửng cao thấp không đồng nhất lại bị tay áo đạo bào màu xanh kia rung lên, tay áo tùy tiện lay động vài cái, đã quét sạch toàn bộ biển mây, trở thành mây cả vạn dặm không mây.
+Tay áo phiêu diêu, địa giới xung quanh thành Tiên Trâm, biển mây vốn lơ lửng cao thấp không đồng nhất lại bị tay áo đạo bào màu xanh kia rung lên, tay áo tùy tiện lay động vài cái, đã quét sạch toàn bộ biển mây, trở thành vạn dặm không mây.
 
-Lão phi thăng thân là thành chủ vẫn vẻ mặt ôn hoà như trước, lấy tiếng lòng nói: "Đạo hữu lần này làm khách tiên trâm thành, yêu cầu chuyện gì, cần vật gì, đều là có thể thương lượng, chỉ cần chúng ta lấy ra được, đều cam lòng tặng không cho đạo hữu, coi như là kết giao bằng hữu, cùng đạo hữu kết một phần tình hương khói."
+Lão Phi Thăng thân là thành chủ vẫn vẻ mặt ôn hòa như trước, lấy tiếng lòng nói: "Đạo hữu lần này làm khách thành Tiên Trâm, yêu cầu chuyện gì, cần vật gì, đều là có thể thương lượng, chỉ cần chúng ta lấy ra được, đều cam lòng tặng không cho đạo hữu, coi như là kết giao bằng hữu, cùng đạo hữu kết một phần tình hương khói."
 
-Đương nhiên sẽ không nhầm nhầm với đạo nhân Hợp Đạo thập tứ cảnh trước mắt này là Trần Bình An.
+Đương nhiên sẽ không nhận nhầm đạo nhân cực khả năng là Hợp Đạo thập tứ cảnh trước mắt này thành Trần Bình An.
 
 Vị đạo hữu che giấu thân phận trước mắt này, tất nhiên là thi triển thủ thuật che mắt, cái gì đạo nhân trang phục, cái gì khuôn mặt Ẩn Quan Kiếm Khí Trường Thành, Trần Bình An trở về Hạo Nhiên mới vài năm?
 
-Lui một vạn bước mà nói, cho dù thực sự có chuyện tốt từ trên trời rơi xuống cảnh giới, nhưng vừa rơi xuống chính là tam cảnh, bất cứ một vị Ngọc Phác cảnh nhân gian nào, đặt ở ai tiếp được phần món quà đại đạo này? Ly Chân năm đó nhờ Nguyệt Sơn không tiếp được, cho dù là quan môn đệ tử của Đạo Tổ hôm nay, Sơn Thanh cũng không tiếp nổi.
+Lui một vạn bước mà nói, cho dù thực sự có chuyện tốt từ trên trời rơi xuống cảnh giới, nhưng vừa rớt là rớt mất ba cảnh, bất cứ một vị Ngọc Phác cảnh nhân gian nào, đặt ở ai tiếp được phần món quà đại đạo này? Ly Chân của Thác Nguyệt sơn năm đó không tiếp nổi, cho dù là quan môn đệ tử của Đạo Tổ hôm nay, Sơn Thanh cũng không tiếp nổi.
 
 Vì vậy chỉ cần đối phương còn muốn che giấu thân phận, chắc chắn không phải tử thù không thể giải, vẫn còn đường sống.
 
 Trần Bình An nhìn về phía bắc xa xa, thu hồi tầm mắt, lấy tiếng lòng cùng Lục Trầm hỏi: "Pháp tướng cũng chỉ có thể cao như vậy? Lục chưởng giáo có phải giấu riêng hay không?"
 
-Nghe nói ở tầng cao nhất của thành Tiên Trâm, nếu tu sĩ nhìn thẳng về phương xa bằng lan can, chỉ cần nhãn lực đầy đủ, nhất định nhìn không thấy đỉnh núi của núi Tora Nguyệt, không nhìn thấy đầu tường của Kiếm Khí Trường Thành.
+Nghe nói ở tầng cao nhất của thành Tiên Trâm, nếu tu sĩ nhìn thẳng về phương xa bằng lan can, chỉ cần nhãn lực đầy đủ, nhất định nhìn không thấy đỉnh núi của Thác Nguyệt sơn, không nhìn thấy đầu tường của Kiếm Khí Trường Thành.
 
 Cho nên thành Tiên Trâm có lưu truyền một cách nói lấy làm kiêu ngạo, Hạo Nhiên Thi Thiên có nói, không dám cao giọng nói, sợ kinh động đến người trên trời. Nhưng ở chỗ chúng ta, phải đổi cách nói khác, là thiên nhân không dám thấp giọng, sợ bị tu sĩ thành ta nghe thấy.
 
@@ -100,13 +102,13 @@ Lục Trầm cười nói: "Một đại lão gia, tiền riêng mà, chung quy 
 
 Đạo nhân pháp tướng này lập tức là đại đạo chi bản, là đạo tổ thân truyền năm ngàn văn tự, cho nên cao tới năm ngàn trượng, một trượng không cao một trượng không thấp.
 
-Như vậy Lục Trầm làm Tam chưởng giáo Bạch Ngọc Kinh, làm tiểu đệ tử Đạo tổ mấy ngàn năm, đương nhiên sẽ có đạo pháp của mình. Nếu không phải Lục Trầm tự tiện chủ trương, nhất định phải thay sư phụ thu đồ đệ, như vậy Lục Trầm tam đệ tử này, chịu đựng thêm vài năm, sẽ tự nhiên mà vậy biến thành quan môn đệ tử Đạo tổ danh xứng với thực. Chỉ là không biết vì sao, hình như là Lục Trầm cố ý lách qua việc này, tự mình bỏ qua danh hiệu này.
+Như vậy Lục Trầm làm Tam chưởng giáo Bạch Ngọc Kinh, làm tiểu đệ tử Đạo tổ mấy ngàn năm, đương nhiên sẽ có đạo pháp của mình. Nếu không phải Lục Trầm tự tiện chủ trương, nhất định phải thay sư phụ thu đồ đệ, như vậy đệ tử thứ ba như Lục Trầm này, chịu đựng thêm vài năm, sẽ tự nhiên mà vậy biến thành quan môn đệ tử Đạo tổ danh xứng với thực. Chỉ là không biết vì sao, hình như là Lục Trầm cố ý lách qua việc này, tự mình bỏ qua danh hiệu này.
 
 Lục Trầm cười hỏi: "Muốn cao hơn chút nữa, thật ra rất đơn giản, ba thiên tác phẩm kia của ta, ngươi có phải cho tới bây giờ, còn chưa lật qua một trang hay không? Không có việc gì không có việc gì, vừa vặn mượn cơ hội này, xem lướt một phen..."
 
-Nếu Trần Bình An tạm thời chưa xem qua bộ  Nam Hoa Kinh, không thể đơn giản hơn, Trần Bình An hôm nay, chỉ cần chịu nghiên cứu đạo thư, mở ra sách là được, giống như thần trợ, tâm hữu linh tê một chút, xem qua một lần, sẽ được chân ý, tất cả nước chảy thành sông, bởi vì Trần Bình An, hôm nay dấn thân vào hoàn cảnh huyền diệu khó giải thích "Thượng sĩ văn đạo" đúng là một vị "đắc ý" danh xứng với thực.
+Nếu Trần Bình An tạm thời chưa xem qua bộ 《Nam Hoa Kinh》, không thể đơn giản hơn, Trần Bình An hôm nay, chỉ cần chịu nghiên cứu đạo thư, mở ra sách là được, giống như thần trợ, tâm hữu linh tê một chút, xem qua một lần, sẽ được chân ý, tất cả nước chảy thành sông, bởi vì Trần Bình An, hôm nay dấn thân vào hoàn cảnh huyền diệu khó giải thích "Thượng sĩ văn đạo" đúng là một vị "đắc ý chi nhân" danh xứng với thực.
 
-Trần Bình An cười nói: "So với Đạo tổ ít ỏi hơn năm ngàn văn, ba thiên hơn tám vạn chữ kia của ngươi, số lượng từ có phải là hơi nhiều hay không? Đại tri nhàn tiểu tri gian, đại ngôn viêm tiểu ngôn Chiêm Chiêm, chính là chính ngươi nói."
+Trần Bình An cười nói: "So với Đạo tổ ít ỏi năm ngàn văn, ba thiên hơn tám vạn chữ kia của ngươi, số lượng từ có phải là hơi nhiều hay không? Đại tri nhàn nhàn tiểu tri gián gián, đại ngôn viêm viêm tiểu ngôn chiêm chiêm, chính là chính ngươi nói."
 
 Rõ ràng dễ thấy, Trần Bình An từng đọc 《 Nam Hoa Kinh 》. Tòa Nam Hoa thành của Bạch Ngọc Kinh, đạo quan chính thức nhét vào nghi thức đạo mạch gia phả, không rườm rà nhất, chính là Lục Trầm tùy tay ném ra một quyển Nam Hoa Kinh phiên bản khắc đời sau.
 
@@ -122,11 +124,11 @@ Muốn lấy Thần Nhân Lôi Cổ Thức, hướng tòa thành cao này đánh
 
 Trần Bình An nhắc nhở: "Lục chưởng giáo cũng đừng nhàn rỗi, tiếp tục vẽ ba tấm Bôn Nguyệt Phù kia, nếu chậm trễ chính sự, ta bên này còn dễ nói, nhưng Tề lão kiếm tiên cùng Lục tiên sinh, chưa chắc dễ nói chuyện."
 
-Hình quan hào kiệt dẫn đầu phi thăng lên giữa ánh trăng, đến lúc đó hào tố sẽ lấy một thanh phi kiếm bản mạng thần thông, tiếp dẫn ba vị kiếm tu còn lại dắt tay nhau lên trời.
+Hình Quan Hào Tố dẫn đầu phi thăng lên giữa ánh trăng, đến lúc đó Hào Tố sẽ lấy một thanh phi kiếm bản mạng thần thông, tiếp dẫn ba vị kiếm tu còn lại dắt tay nhau lên trời.
 
 Lục Trầm khổ sở nói: "Các ngươi không thể bắt một người thành thật mà bắt nạt đến chết như vậy chứ."
 
-Mượn tín vật chưởng giáo cùng đạo pháp cảnh giới thứ mười bốn cho Trần Bình An, mượn hộp kiếm vẽ ra cho Long Tượng Kiếm Tông, bất kể phí tổn vẽ ra Tam Sơn Phù kia, cùng Tề Đình Tể mua bán Tẩy Kiếm Phù, còn muốn tặng Bôn Nguyệt Phù... Lần này đi xa, hóa ra đến cuối cùng là một người ngoài không phải kiếm tu như hắn, bận rộn nhất?
+Mượn tín vật chưởng giáo cùng đạo pháp cảnh giới thứ mười bốn cho Trần Bình An, mượn hộp kiếm cho Long Tượng Kiếm Tông, bất kể phí tổn vẽ ra Tam Sơn Phù kia, cùng Tề Đình Tể mua bán Tẩy Kiếm Phù, còn muốn tặng Bôn Nguyệt Phù... Lần này đi xa, hóa ra đến cuối cùng là một người ngoài không phải kiếm tu như hắn, bận rộn nhất?
 
 Trần Bình An đánh ra quyền thứ nhất về phía Tiên Trâm thành.
 
@@ -136,13 +138,13 @@ Thành Tiên Trâm theo đó nhoáng lên một cái, đại địa trong phạm
 
 Lục Trầm nghiêng đầu nheo mắt lại, có chút không đành lòng nhìn thẳng.
 
-Dựa theo hồ sơ của hành cung tránh nóng, đại đạo căn bản của tòa Tiên Thâm Thành này, là đạo trâm của vị tu sĩ tu đạo đầu tiên trong thiên địa luyện hóa mà thành.
+Dựa theo hồ sơ của hành cung tránh nóng, đại đạo căn bản của tòa thành Tiên Trâm này, là đạo trâm của vị tu sĩ tu đạo đầu tiên trong thiên địa luyện hóa mà thành.
 
-Chỉ là vị này một trong những người mở đường của chiến dịch viễn cổ kia, bất hạnh ngã xuống ở trên đường đăng thiên, đạo pháp vỡ nát, tiêu tán trong thiên địa, chỉ có một cây bạch ngọc pháp trâm cài tóc, có thể bảo tồn hoàn chỉnh, chỉ là thất lạc trên nhân gian đại địa, không biết tung tích, cuối cùng được hậu thế một vị nữ tu phúc duyên thâm hậu của Man Hoang thiên hạ, trong lúc vô tình nhặt được, xem như thu được phần đại đạo truyền thừa này, mà nàng chính là khai sơn lão tổ sư của Tiên Trâm thành. Nữ tu sau khi tễ thân thượng ngũ cảnh, đã bắt đầu bắt tay kiến tạo Tiên trâm thành, đồng thời khai tông lập phái, khai chi tán diệp, cuối cùng ở trong tay bốn đời thành chủ đại tu sĩ trước sau, chăm lo việc nước, phát tài có đạo, Tiên trâm thành xây dựng càng cao.
+Chỉ là vị này một trong những người mở đường của chiến dịch viễn cổ kia, bất hạnh ngã xuống ở trên đường đăng thiên, đạo pháp vỡ nát, tiêu tán trong thiên địa, chỉ có một cây bạch ngọc pháp trâm cài tóc, có thể bảo tồn hoàn chỉnh, chỉ là thất lạc trên nhân gian đại địa, không biết tung tích, cuối cùng được hậu thế một vị nữ tu phúc duyên thâm hậu của Man Hoang thiên hạ, trong lúc vô tình nhặt được, xem như thu được phần đại đạo truyền thừa này, mà nàng chính là khai sơn lão tổ sư của thành Tiên Trâm. Nữ tu sau khi tễ thân thượng ngũ cảnh, đã bắt đầu bắt tay kiến tạo thành Tiên Trâm, đồng thời khai tông lập phái, khai chi tán diệp, cuối cùng ở trong tay bốn đời thành chủ đại tu sĩ trước sau, chăm lo việc nước, phát tài có đạo, thành Tiên Trâm xây dựng càng cao.
 
-Thành chủ đương nhiệm của Tiên Trâm thành là một vị đại tu sĩ Phi Thăng cảnh, đạo hiệu Huyền Phố, tinh thông rèn đúc, trận pháp và luyện đan, bạn tốt tung hoành khắp thiên hạ.
+Thành chủ đương nhiệm của thành Tiên Trâm là một vị đại tu sĩ Phi Thăng cảnh, đạo hiệu Huyền Phố, tinh thông rèn đúc, trận pháp và luyện đan, bạn tốt tung hoành khắp thiên hạ.
 
-Còn có một vị phó thành chủ tu vi Tiên Nhân cảnh, đạo hiệu Ngân Lộc, là đệ tử đích truyền của thành chủ đương nhiệm, tinh nghiên Phòng Trung Thuật, đã từng mua một tòa nữ tu Vũ Long tông từ quân trướng Man Hoang trước, đáng tiếc bị đại yêu Vương Tọa cắt chân nhanh chân đến trước, l*t s*ch da mặt mỹ nhân. Nếu không hôm nay trong Tiên Trâm thành, chỉ sợ sẽ có thêm mấy trăm vị nữ tu Vũ Long tông.
+Còn có một vị phó thành chủ tu vi Tiên Nhân cảnh, đạo hiệu Ngân Lộc, là đệ tử đích truyền của thành chủ đương nhiệm, tinh nghiên Phòng Trung Thuật, đã từng mua trước một tòa nữ tu Vũ Long tông từ quân trướng Man Hoang, đáng tiếc bị đại yêu Vương Tọa Thiết Vận nhanh chân đến trước, lột sạch da mặt mỹ nhân. Nếu không hôm nay trong thành Tiên Trâm, chỉ sợ sẽ có thêm mấy trăm vị nữ tu Vũ Long tông.
 
 Đệ tử ký danh của Tiên Trâm thành, nếu là tu đạo trăm năm, mãi chưa thể chen thân Địa tiên, sẽ bị đuổi khỏi cảnh giới, xoá tên khỏi gia phả sơn thủy của tổ sư đường Tiên Trâm thành, từ nay về sau đi con đường nào, sống hay chết, đều dựa vào bản lãnh. Đệ tử Địa tiên, nếu ở trong vòng năm trăm năm, tu sĩ không thể chen thân thượng ngũ cảnh, Tiên Trâm thành không đuổi người, dựa theo tổ lệ, không nuôi phế vật, hao tổn linh khí, vừa đến kỳ hạn, trực tiếp đánh giết ngay tại chỗ, một thân đạo hạnh, sơn thủy khí vận, yêu đan, túi da, toàn bộ trả lại Tiên Trâm thành.
 
@@ -152,13 +154,13 @@ Ngoài ra, nữ quan Tiên Trâm thành tỉ mỉ vun trồng, lấy ra thông g
 
 Lục Trầm đương nhiên rõ ràng vì sao Trần Bình An, sẽ đặc biệt đi một chuyến đến thành Tiên trâm.
 
-Nếu chỉ là thành Tiên Trâm luôn khoe khoang mình, là cái gì thiên hạ đệ nhất cao thành, hoặc là cùng ngõ quan hệ thông gia với đại yêu vương tọa mới lên kia, là quan hệ thông gia gì, lấy tính cách của Trần Bình An, khẳng định đều không đến mức phân cao thấp với thành Tiên Trâm như thế.
+Nếu chỉ là thành Tiên Trâm luôn khoe khoang mình, là cái gì thiên hạ đệ nhất cao thành, hoặc có quan hệ thông gia gì với Ngõ Quan — đầu đại yêu Vương Tọa mới lên kia, lấy tính cách của Trần Bình An, khẳng định đều không đến mức phân cao thấp với thành Tiên Trâm như thế.
 
 Bởi vì binh khí rèn đúc ở thành Tiên Trâm, pháp bào luyện chế từ thành Kim Thúy, rượu tiên gia của Tửu Tuyền tông đều nằm trong Man Hoang Thập Tuyệt.
 
-Kiếm Khí Trường Thành bị Man Hoang công phá, Tiên Sâm Thành một mình tu sĩ gia phả lại được vinh dự cho là có thể chiếm một thành công lao.
+Kiếm Khí Trường Thành bị Man Hoang công phá, thành Tiên Trâm một tên tu sĩ gia phả cũng chưa từng xuất trận, lại được tán tụng là có thể chiếm một phần mười công lao.
 
-Thành Tiên Trâm không ngừng tiêu tiền, nâng cao thành trì, đương nhiên là bởi vì có thể kiếm tiền. Bất kỳ một vị tu sĩ đích truyền nào của thành Tiên Trâm, trước khi bị trục xuất khỏi thành hoặc đánh giết đều là đại gia hoàn toàn xứng đáng được đúc từ binh khí, rèn đúc, luyện hóa pháp bảo, bởi vì trong thành có một tòa phúc địa thượng đẳng, là một ngôi sao viễn cổ vỡ vụn rơi xuống đất, khiến cho thành Tiên Trâm có được một kho vũ khí thiên nhiên dồi dào tài nguyên., Có thể liên tục không ngừng đúc ra binh giáp, khí giới trên núi, cách mỗi ba mươi năm, các đại vương triều của Man Hoang thiên hạ, đều sẽ phái sứ giả tới đây mua binh khí, ai trả giá cao thì được. Tu sĩ thành Tiên Trâm sẽ đưa tới, lại là một khoản tiền thần tiên không nhỏ vào sổ sách, trước đó quy mô công phạt Kiếm Khí Trường Thành cùng Hạo Nhiên Thiên Hạ, thành Tiên Trâm lại triệu tập một nhóm Chú Tạo Sư lớn, vận chuyển binh giáp khí giới vô số kể cho các đại quân trướng.
+Thành Tiên Trâm không ngừng tiêu tiền, nâng cao thành trì, đương nhiên là bởi vì có thể kiếm tiền. Bất kỳ một vị tu sĩ đích truyền nào của thành Tiên Trâm, trước khi bị trục xuất khỏi thành hoặc đánh giết đều là đại gia đúc tạo hoàn toàn xứng đáng, tinh thông đúc binh khí, luyện hóa pháp bảo, bởi vì trong thành có một tòa phúc địa thượng đẳng, là một ngôi sao viễn cổ vỡ vụn rơi xuống đất, khiến cho thành Tiên Trâm có được một kho vũ khí thiên nhiên dồi dào tài nguyên, có thể liên tục không ngừng đúc ra binh giáp, khí giới trên núi, cách mỗi ba mươi năm, các đại vương triều của Man Hoang thiên hạ, đều sẽ phái sứ giả tới đây mua binh khí, ai trả giá cao thì được. Tu sĩ thành Tiên Trâm sẽ đưa tới, lại là một khoản tiền thần tiên không nhỏ vào sổ sách, trước đó quy mô công phạt Kiếm Khí Trường Thành cùng Hạo Nhiên thiên hạ, thành Tiên Trâm lại triệu tập một nhóm Chú Tạo Sư lớn, vận chuyển binh giáp khí giới vô số kể cho các đại quân trướng.
 
 Đại yêu Ngân Lộc Tiên Nhân cảnh đi tới tầng cao nhất, đứng chung một chỗ với sư tôn thành chủ, thầm nghĩ: "Không giống như là người hiền lành dễ nói chuyện."
 
@@ -166,11 +168,11 @@ Huyền Phố sắc mặt âm trầm, gật đầu nói: "Nhất định không 
 
 Ngân Lộc hỏi: "Sư tôn, còn có thể gánh vác được mấy quyền của tên điên kia?"
 
-Sau khi thành Tiên Trâm khởi động đại trận, mỗi lần chống đỡ một quyền của đối phương, liền cần hao phí lượng lớn tiền thần tiên. Tiên trâm thành nhà mình vốn liếng là dày, nhưng tiền thần tiên lại chồng chất thành núi, nội tình lại sâu không thấy đáy, chung quy là bị người ta một quyền hạ xuống, bút tiền thần tiên kia hao tổn, sẽ đau lòng, nếu nói tiền thần tiên chuyển đổi thành thiên địa linh khí, bị giam cầm ở trong thành, coi như nước phù sa không chảy ruộng người ngoài, nhưng mà trong thành Tiên Trâm tổng cộng ba mươi sáu món tiên binh đầu mối trong đại trận, hao tổn của bán tiên binh cùng trấn sơn chi bảo, chính là phí tổn hao thiên văn sổ.
+Sau khi thành Tiên Trâm khởi động đại trận, mỗi lần chống đỡ một quyền của đối phương, liền cần hao phí lượng lớn tiền thần tiên. Thành Tiên Trâm nhà mình vốn liếng là dày, nhưng tiền thần tiên lại chồng chất thành núi, nội tình lại sâu không thấy đáy, chung quy là bị người ta một quyền hạ xuống, bút tiền thần tiên kia hao tổn, sẽ đau lòng, nếu nói tiền thần tiên chuyển đổi thành thiên địa linh khí, bị giam cầm ở trong thành, coi như nước phù sa không chảy ruộng người ngoài, nhưng mà trong thành Tiên Trâm tổng cộng ba mươi sáu món tiên binh đầu mối trong đại trận, hao tổn của bán tiên binh cùng trấn sơn chi bảo, chính là chi phí tu sửa lớn đến con số thiên văn.
 
-Lão phi thăng cảnh tu sĩ vuốt râu cất tiếng nói: "Đâu phải quyền pháp gì, rõ ràng là đạo pháp. Chỉ cảnh võ phu cho dù tễ thân đến một tầng thần, nắm tay cứng nữa, còn có thể cứng rắn hơn một côn khuynh lực của vị Bàn Sơn lão tổ kia? Nói đi nói lại, muốn công phá trận pháp, cũng chỉ có thể là chuyện một tay đạo pháp, một kiếm phi kiếm. Trước mắt xem ra, vấn đề không lớn, năm đó Chu Yếm mười hai côn đập thành, mười côn phía sau, còn cần côn côn gõ cùng một chỗ, người trước mắt này, quá nửa là lực bất tòng tâm, tới đây tạo thứ, chỉ vì dương danh thiên hạ, căn bản không hy vọng phá thành."
+Lão Phi Thăng cảnh tu sĩ vuốt râu cất tiếng nói: "Đâu phải quyền pháp gì, rõ ràng là đạo pháp. Chỉ cảnh võ phu cho dù tễ thân đến Thần Đáo nhất tầng, nắm tay cứng nữa, còn có thể cứng rắn hơn một côn khuynh lực của vị Bàn Sơn lão tổ kia? Nói đi nói lại, muốn công phá trận pháp, cũng chỉ có thể là chuyện một tay đạo pháp, một kiếm phi kiếm. Trước mắt xem ra, vấn đề không lớn, năm đó Chu Yếm mười hai côn đập thành, mười côn phía sau, còn cần côn côn gõ cùng một chỗ, người trước mắt này, quá nửa là lực bất tòng tâm, tới đây làm càn, chỉ vì dương danh thiên hạ, căn bản không hy vọng phá thành."
 
-Sắc mặt Huyền Phố hơi tái đi, đúng là sửa lại chủ ý, "Mau phi kiếm truyền tin thác Nguyệt Sơn cùng Duệ Lạc Hà, liền nói với bọn họ, có cường địch đến xâm phạm Tiên Sâm Thành, thực lực tương đương với một vị Vương Tọa."
+Sắc mặt Huyền Phố hơi tái đi, đúng là sửa lại chủ ý, "Mau phi kiếm truyền tin Thác Nguyệt sơn cùng Duệ Lạc Hà, liền nói với bọn họ, có cường địch đến xâm phạm thành Tiên Trâm, thực lực tương đương với một vị Vương Tọa."
 
 Thì ra đạo nhân pháp tướng không thuận theo không buông tha kia, ra quyền ngang ngược vô cùng, không thể nói lý, giống như đạo pháp có thể không ngừng chồng chất, một quyền càng nặng hơn một quyền!
 
@@ -182,9 +184,9 @@ Bởi vì chúng nó đã là Chân Linh do phi kiếm luyện hóa mà thành, 
 
 Về phần thành Tiên Trâm học được đạo đại phù này từ Bạch Ngọc Kinh như thế nào, đương nhiên là dùng tiền mua.
 
-Huyền Phố nói: "Ngân Lộc, ngươi lập tức đi phụ trách mấy bộ đại trận công phạt của trụ trì, tận lực kéo dài thời gian, tốt nhất là có thể đánh gãy đạo ý liên miên ra quyền của đối phương."
+Huyền Phố nói: "Ngân Lộc, ngươi lập tức đi phụ trách chủ trì mấy bộ đại trận công phạt kia, tận lực kéo dài thời gian, tốt nhất là có thể đánh gãy đạo ý liên miên ra quyền của đối phương."
 
-Tiên nhân Ngân lộc ngự phong rời đi nghe được sư tôn luôn luôn tao nhã nho nhã, Phá Thiên Hoang dùng ngữ khí phẫn uất mắng một câu, "Một tu sĩ đỉnh núi, lại muốn học mãng phu đưa quyền, đồ chó chết, da mặt thật dày!"
+Tiên nhân Ngân Lộc ngự phong rời đi nghe được sư tôn luôn luôn tao nhã nho nhã, phá thiên hoang dùng ngữ khí phẫn uất mắng một câu, "Một tu sĩ đỉnh núi, lại muốn học mãng phu đưa quyền, đồ chó chết, da mặt thật dày!"
 
 Huyền Phố sắc mặt càng thêm khó coi, âm tình bất định, thì ra là hai vị đồng tử luyện đan biến thành phi kiếm, ở ngoài mấy ngàn dặm không hề có dấu hiệu chợt nổ lớn mà vỡ vụn, hai tấm phù lục tàn phá, ở trên đường bay xuống đất, tựa như hai tiểu đạo đồng Bạch Ngọc Kinh, đột nhiên như được tổ sư sắc lệnh, chỉ đành ngoan ngoãn tuân theo pháp chỉ, đúng là một đường bay vút quay về Tiên Trâm thành bên này, lao đầu vào một tay áo lớn của vị đạo nhân pháp tướng kia.
 
@@ -194,9 +196,9 @@ Hàng ngàn trường kiếm kết trận, từ một phủ đệ kiếm khí d�
 
 Ngoài ra còn có một đầu phù lục trường hà, tại chân núi chụm lại bay lên không, như một sợi dây thừng buộc dài nhất thế gian, ý đồ cuốn lấy một cánh tay đạo nhân kia.
 
-Ngân Lộc hừ lạnh một tiếng, lấy tiếng lòng truyền lời các nơi phủ đệ tiên gia của thành, thông báo các lộ thế ngoại ẩn sĩ tới đây tu đạo, đều đừng ngốc nghếch xem náo nhiệt, "Mọi người đừng khoanh tay đứng nhìn, thành Tiên Trâm thật sự sẽ bị con ác liêu này đánh vỡ cấm chế, tin tưởng không ai được lợi chút nào."
+Ngân Lộc hừ lạnh một tiếng, lấy tiếng lòng truyền lời các nơi phủ đệ tiên gia của thành, thông báo các lộ thế ngoại ẩn sĩ tới đây tu đạo, đều đừng ngốc nghếch xem náo nhiệt, "Mọi người đừng khoanh tay đứng nhìn, thành Tiên Trâm thật sự sẽ bị tên ác liêu này đánh vỡ cấm chế, tin tưởng không ai được lợi chút nào."
 
-Chỉ là kiếm trận kia cùng phù lục hai dòng sông dài, lại thêm đông đảo Luyện khí sĩ Tiên Thâm thành ra tay, mặc kệ là thuật pháp thần thông, hay là trọng bảo công phạt, đều không ngoại lệ, toàn bộ thất bại.
+Chỉ là kiếm trận kia cùng phù lục hai dòng sông dài, lại thêm đông đảo Luyện khí sĩ thành Tiên Trâm ra tay, mặc kệ là thuật pháp thần thông, hay là trọng bảo công phạt, đều không ngoại lệ, toàn bộ thất bại.
 
 Giống như pháp tướng đạo nhân kia, căn bản không tồn tại ở trong phương thiên địa này.
 
@@ -204,19 +206,19 @@ Nhưng mà đạo nhân lại có thể ra quyền không ngừng, rắn chắc 
 
 Kiếm trận trường hà kia lướt qua đầu pháp tướng của đạo nhân. Sợi dây thừng dài phù lục kia chỉ như thắt một sợi dây thừng lỏng lẻo trong hư không.
 
-Thành Tiên Trâm chỉ có thể lui mà cầu tiếp theo, chuyên tâm bày trận phòng ngự, phủ đệ to nhỏ nhỏ, cùng với tấm biển đền thờ, câu đối trên đường cái chính, khắp nơi bảo quang lưu chuyển, rạng rỡ tỏa sáng, chiếu khắp nơi phạm vi ngàn dặm.
+Thành Tiên Trâm chỉ có thể lui mà cầu tiếp theo, chuyên tâm bày trận phòng ngự, phủ đệ lớn nhỏ, cùng với tấm biển đền thờ, câu đối trên đường cái chính, khắp nơi bảo quang lưu chuyển, rạng rỡ tỏa sáng, chiếu khắp nơi phạm vi ngàn dặm.
 
-Nhất là những bảng dự thi kia, đều là những từ ngữ tràn đầy đạo ý, công đức vạn cổ. Thiên hạ hùng quan, không thể phá vỡ. Cao ngang trời. Phong thủy thịnh nhất. độc nhất vô nhị...
+Nhất là những tấm biển đề chữ kia, đều là những từ ngữ tràn đầy đạo ý, công đức vạn cổ. Thiên hạ hùng quan. Kiên bất khả tồi. Cao ngang trời. Phong thủy thịnh nhất. Độc nhất vô nhị...
 
 Đều có thể góp một viên gạch vào thành Tiên Trâm đã đủ kiên cố, cái giá phải trả chính là chân ý đạo pháp ẩn chứa trong những bảng thư này, theo đó dần dần tiêu tán, giống như đi hợp đạo với một thành.
 
 Đại tu sĩ trong thành còn tế ra mấy tấm phù lục, lá bùa lớn chừng bàn tay, trong chớp mắt lớn như núi cao, hoặc phù lục linh quang đạo ý như sông lớn trút xuống, cùng nhau phủ lên thành, giống như là mặc vào từng kiện pháp bào cho thành Tiên Trâm.
 
-Rõ ràng là ban ngày, nhưng có từng luồng ánh trăng sáng ngời chiếu lên trên bạch ngọc lan khô, lan can ngọc xây lên, ánh trăng như nước, bóng tùng đầy bậc, như mộng như ảo.
+Rõ ràng là ban ngày, nhưng có từng luồng ánh trăng sáng ngời chiếu lên trên lan can bạch ngọc, điêu lan ngọc thế, ánh trăng như nước, bóng tùng đầy bậc, như mộng như ảo.
 
-Trong thành gần thác nước, trong núi có cầu gỗ ngang trời, có một người Phù Lộc, phía sau là một đôi thư đồng hầu gái đang gánh rương hòm.
+Trong thành gần thác nước, trong núi có cầu gỗ ngang trời, có một người vịn hươu, phía sau là một đôi thư đồng hầu gái đang gánh rương hòm.
 
-Vị lão tu sĩ nghỉ chân trong cầu này, trước tiên vung vung tay áo, xua tan những thác nước bọt nước hỗn loạn như tuyết kia, lão giả tướng mạo thanh nhã, nhìn pháp tướng khổng lồ ra quyền không ngừng, thở dài một tiếng, khổ nỗi, mình chỉ là du lịch đi ngang qua, đến Tiên trâm thành thăm tiên, tiêu tiền mua mấy bức họa cuộn tròn, như thế nào lại dính vào tai họa ngàn năm không gặp này, lão nhân từ trong tay áo lấy ra một bức Thụy Viên đồ cổ sắc cổ hương trên lĩnh lĩnh, bức họa cuộn tròn sau khi bị ném ra ngoài cầu, từ trong bức họa hiện ra một lão viên cao ngàn trượng, một người giẫm đạp hư không, cao nhảy lên, nghênh đón một quyền của pháp tướng kia, kết quả lão viên chặn đường lưng có kim tuyến, bị một quyền của đạo nhân kia đánh thành phấn vụn trong nháy mắt.
+Vị lão tu sĩ nghỉ chân trong cầu này, trước tiên vung vung tay áo, xua tan những thác nước bọt nước hỗn loạn như tuyết kia, lão giả tướng mạo thanh nhã, nhìn pháp tướng khổng lồ ra quyền không ngừng, thở dài một tiếng, khổ nỗi, mình chỉ là du lịch đi ngang qua, đến thành Tiên Trâm thăm tiên, tiêu tiền mua mấy bức họa cuộn tròn, như thế nào lại dính vào tai họa ngàn năm không gặp này, lão nhân từ trong tay áo lấy ra một bức 《Lĩnh Thượng Thụy Viên Đồ》 cổ sắc cổ hương, bức họa cuộn tròn sau khi bị ném ra ngoài cầu, từ trong bức họa hiện ra một lão viên cao ngàn trượng, một người giẫm đạp hư không, cao nhảy lên, nghênh đón một quyền của pháp tướng kia, kết quả lão viên chặn đường lưng có kim tuyến, bị một quyền của đạo nhân kia đánh thành phấn vụn trong nháy mắt.
 
 Thác nước trên đỉnh, kiến tạo một tòa bảng thư Long Môn hai chữ cao ngất, có hai vị thế ngoại cao nhân cách nước ngồi đánh cờ, một người đang vẽ tranh,
 
@@ -226,15 +228,15 @@ Mô phỏng sơn thủy, lấy hình mị đạo. Phi điểu một tiếng mây
 
 Vị lão tu sĩ đảm nhiệm khách khanh này, đạo hiệu Sấu Mai, tự xưng bình sinh không có sở trường, chỉ có vẽ đến hoa mai không nhường người.
 
-Một người khác ném bùa vào nước, lập tức có một con ao be be khổng lồ, chậm rãi phù thủy ra mặt, nó đang lấy cân nặng bản thân cùng bản mạng thần thông, phân biệt giúp thành Tiên Trâm củng cố chân núi cùng thủy vận.
+Một người khác ném bùa vào nước, lập tức có một con giải ao khổng lồ, chậm rãi nổi lên mặt nước, nó đang lấy cân nặng bản thân cùng bản mạng thần thông, phân biệt giúp thành Tiên Trâm củng cố chân núi cùng thủy vận.
 
 Đủ loại kỳ cảnh dị tượng trong thành đều ở ngoài thành sau khi từng quyền từng quyền kia qua đi, lay động không thôi.
 
 Cho dù linh khí Tiên Trâm thành càng ngày càng dư thừa, lại có đại trận xuất phát từ tay tu sĩ khác nhau, nhiều như nấm mọc sau mưa, tầng tầng đạo pháp thêm vào Tiên Trâm thành, nhưng vẫn ngăn không được kích động kịch liệt do một quyền kia đấm thêm một quyền mang đến, biên độ chấn động của Cao Thành càng ngày càng khoa trương, một ít tu sĩ Yêu tộc cảnh giới không đủ sắc mặt trắng bệch, ai nấy kinh sợ, chỉ có thể nơm nớp lo sợ mang những thần tiên tiền trên người, chỉ cần không phải Cốc Vũ tiền, ngay cả Tiểu Thử tiền cũng bóp nát bấy, dốc hết sức lực, chỉ vì Tiên Trâm thành có thể thêm ra từng tia linh khí.
 
-Lão giả đạo hiệu gầy mai cảm thán nói: "Pháp tướng cao như vậy, không nói gặp được, chưa từng nghe thấy."
+Lão giả đạo hiệu Sấu Mai cảm thán nói: "Pháp tướng cao như vậy, không nói gặp được, chưa từng nghe thấy."
 
-Tu sĩ ném bùa tới đầu Trì Phi kia gật đầu, "Không chỉ đơn giản là cao như vậy. Đạo nhân này kim thân vô cấu, đạo đức vô lậu, nhìn kỹ lại, lại giống như Phật môn không khe tháp."
+Tu sĩ ném bùa triệu hồi con giải ao kia gật đầu, "Không chỉ đơn giản là cao như vậy. Đạo nhân này kim thân vô cấu, đạo đức vô lậu, nhìn kỹ lại, lại giống như Phật môn Vô Phùng Tháp."
 
 Man Hoang tu sĩ, nếu như khôi phục chân thân Yêu tộc, trên trình độ rất lớn chính là "Đại đạo hiển hóa" khác loại, cùng loại với đại đạo ngao du, hành động này lợi hại đều có, dù sao vất vả tu hành, liền vì luyện hình ra thân người, cho nên dưới tình huống bình thường, cho dù là gặp phải đại chiến sinh tử, không đến bất đắc dĩ, nhất định phải liều mạng đánh cược một lần, tu sĩ Yêu tộc vẫn sẽ không dễ dàng khôi phục chân thân, bởi vì sẽ hao tổn đạo hạnh, vô hình trung suy yếu đạo pháp bản thân.
 
@@ -242,7 +244,7 @@ Mà so với chân thân Yêu tộc, tu sĩ tế ra pháp tướng, cấm chế 
 
 Vị đạo nhân vô danh trước mắt này từ trên trời giáng xuống, ù ù cạc cạc đến thăm thành Tiên Trâm, sau đó không nói một câu đã động thủ đập thành, pháp tướng này của hắn, thật sự quá kinh thế hãi tục.
 
-Chỉ nói một cách, có lẽ Hà Hoa Am chủ chiếm cứ một vầng trăng sáng ở Man Hoang, cùng với vị Duệ Lạc Hà cựu chủ chiếm cứ rất nhiều thủy vận kia Ngưỡng Chỉ, hai vị này mới có thể miễn cưỡng làm đến một bước này. Chỉ là người trước đã thân tử đạo tiêu, người sau nghe nói đầu tiên là bị Liễu Thất trở về Hạo Nhiên Thiên Hạ chặn lại ở phụ cận Quy Khư, cuối cùng bị văn miếu Trung Thổ giam giữ ở trong núi lửa đại đạo áp thắng.
+Chỉ nói một cách, có lẽ Hà Hoa Am chủ chiếm cứ một vầng trăng sáng ở Man Hoang, cùng với vị Ngưỡng Chỉ — cựu chủ Duệ Lạc Hà chiếm cứ rất nhiều thủy vận kia, hai vị này mới có thể miễn cưỡng làm đến một bước này. Chỉ là người trước đã thân tử đạo tiêu, người sau nghe nói đầu tiên là bị Liễu Thất trở về Hạo Nhiên thiên hạ chặn lại ở phụ cận Quy Khư, cuối cùng bị Văn Miếu Trung Thổ giam giữ ở trong núi lửa đại đạo áp thắng.
 
 Lão tu sĩ đạo hiệu Sấu Mai nghi hoặc nói: "Thật sự là ẩn quan trẻ tuổi kia? Nhưng lúc hắn ở đầu tường, không phải mới là Ngọc Phác cảnh sao? Căn cứ tin tức bên phía Thác Nguyệt sơn truyền ra, lúc nghị sự, cảnh giới tu sĩ Trần Bình An vẫn như trước, chẳng qua là cảnh giới võ học, từ đỉnh núi biến thành chỉ cảnh."
 
@@ -266,9 +268,9 @@ Lão tu sĩ ngồi ngay ngắn hai bên Long Môn, thân hình lay động theo 
 
 "Bây giờ hy vọng duy nhất, cũng chỉ có thể khẩn cầu Phỉ Nhiên kia đang trên đường chạy tới thành Tiên Trâm."
 
-Nhưng vào lúc này, tấm biển cổng chào miếu rồng bên kia, truyền đến một tiếng nói ôn thuần mang theo ý cười, là một ngôn ngữ phong nhã man hoang địa đạo nhất, "Vị Phỉ Nhiên huynh kia của ta, cũng muốn đến Tiên Trâm thành làm khách?"
+Nhưng vào lúc này, tấm biển cổng chào Long Môn bên kia, truyền đến một tiếng nói ôn thuần mang theo ý cười, là một miệng Đại Nhã ngôn Man Hoang chuẩn mực nhất, "Vị Phỉ Nhiên huynh kia của ta, cũng muốn đến thành Tiên Trâm làm khách?"
 
-Một vị thanh sam khách lưng đeo trường kiếm, hai tay lồng tay áo, đứng ở bên trên, cúi đầu cười nhìn phía vị lão tu sĩ đạo hiệu mai gầy kia.
+Một vị thanh sam khách lưng đeo trường kiếm, hai tay lồng tay áo, đứng ở bên trên, cúi đầu cười nhìn phía vị lão tu sĩ đạo hiệu Sấu Mai kia.
 
 Nếu đã là cảnh giới thứ mười bốn, thì có thể làm được chuyện tương tự như âm thần đi xa xuất khiếu.
 
@@ -276,29 +278,29 @@ Cho nên nói, tu hành đăng cao còn cần chăm chỉ.
 
 Trước lúc ra quyền, Trần Bình An thật ra đã bí mật tiềm nhập Tiên Trâm thành, một đường du lịch, như vào chỗ không người, tìm kiếm trung tâm đại trận chung quanh, nhưng cũng không nóng nảy động thủ.
 
-Trong Liên Hoa đạo tràng trên đỉnh đầu pháp tướng ngoài thành, Lục Trầm ngồi xổm trên mặt đất, đưa tay che mặt, than thở, đột nhiên bắt đầu không chờ mong Trần Bình An du lịch thanh minh thiên hạ.
+Trong Liên Hoa đạo tràng trên đỉnh đầu pháp tướng ngoài thành, Lục Trầm ngồi xổm trên mặt đất, đưa tay che mặt, than thở, đột nhiên bắt đầu không chờ mong Trần Bình An du lịch Thanh Minh thiên hạ.
 
 Hai vị tu sĩ đồng thời ngẩng đầu, sắc mặt kinh hãi không thôi.
 
 Thân thể không tì vết, khí tượng thiên nhân hợp nhất.
 
-Lão tu sĩ đạo hiệu gầy mai ngơ ngác nhìn về phía vị khách áo xanh chưa đội đạo quan, chưa mặc đạo bào kia, khuôn mặt tự nhiên là quá quen thuộc, dù sao một pháp tướng cao như vậy, hôm nay liền đứng ở ngoài thành.
+Lão tu sĩ đạo hiệu Sấu Mai ngơ ngác nhìn về phía vị khách áo xanh chưa đội đạo quan, chưa mặc đạo bào kia, khuôn mặt tự nhiên là quá quen thuộc, dù sao một pháp tướng cao như vậy, hôm nay liền đứng ở ngoài thành.
 
 Chỉ thấy vị khách áo sam xanh kia cong ngón tay búng ra.
 
-Vị lão tu sĩ khách khanh thành Tiên Trâm không ngừng vẽ bùa nhảy xuống nước lúc trước, hồn phách thân thể tính cả Kim Đan Nguyên Anh, như một hạt đậu tương nổ tung tại chỗ.
+Vị lão tu sĩ khách khanh thành Tiên Trâm không ngừng vẽ bùa ném xuống nước lúc trước, hồn phách thân thể tính cả Kim Đan Nguyên Anh, như một hạt đậu tương nổ tung tại chỗ.
 
 Vị khách áo sam xanh cười tủm tỉm nói: "Hỏi ngươi đó."
 
 Lão tu sĩ câm miệng không nói, khoanh tay chịu chết.
 
-Trần Bình An giống như thay đổi chủ ý, cười nói: "Ngươi quay về giúp ta chuyển lời cho vị Phỉ Nhiên huynh kia, nói lần này Trần Bình An làm khách tiên trâm thành thật là trùng hợp, lần này đổi thành ta đi trước một bước, coi như là phần đáp lễ của Hoàng Hoa Quan năm xưa, sau đó ở bên Vô Định Hà còn có một phần hạ lễ, xem như chúc mừng Phỉ Nhiên huynh đệ vinh thăng thiên hạ cộng chủ Man Hoang."
+Trần Bình An giống như thay đổi chủ ý, cười nói: "Ngươi quay về giúp ta chuyển lời cho vị Phỉ Nhiên huynh kia, nói lần này Trần Bình An làm khách thành Tiên Trâm thật là trùng hợp, lần này đổi thành ta đi trước một bước, coi như là phần đáp lễ của Hoàng Hoa Quan năm xưa, sau đó ở bên Vô Định Hà còn có một phần hạ lễ, xem như chúc mừng Phỉ Nhiên huynh đệ vinh thăng thiên hạ cộng chủ Man Hoang."
 
 Lão tu sĩ dại ra không nói gì, lẩm bẩm nói: "Ngươi thật sự là ẩn quan Trần Bình An?!"
 
 Đáng tiếc thân hình đối phương chợt lóe rồi biến mất.
 
-Thành chủ Huyền Phố, cho dù là một vị đại tu sĩ Phi Thăng cảnh, nhưng căn bản không có d*c v*ng tự mình động thủ, không phải là không muốn đích thân lui địch, mà là căn bản không dám ra khỏi thành chịu chết.
+Thành chủ Huyền Phố, cho dù là một vị đại tu sĩ Phi Thăng cảnh, nhưng căn bản không có dục vọng tự mình động thủ, không phải là không muốn đích thân lui địch, mà là căn bản không dám ra khỏi thành chịu chết.
 
 Chuyện từng đôi chém giết, Huyền Phố thực sự không am hiểu.
 
@@ -316,13 +318,13 @@ Một bức họa khác, bối phận càng cao, là một nữ tu bộ dáng l�
 
 Huyền Phố run giọng đáp: "Hồi bẩm tổ sư, đồ tôn tạm thời còn chưa biết lai lịch đối phương, chỉ dám suy đoán hình như đối phương không phải tu sĩ Man Hoang."
 
-Thành Tiên Trâm thêm dầu cho hai vị tổ sư này, nhiều nhất là ba lần cơ hội, trước đó Chu Yếm đăng môn, đã từng người dùng hết một lần, cộng thêm hôm nay, có nghĩa là nếu như có một lần hạ chân thật nữa, hai vị tổ sư gia trăm phương ngàn kế mưu đồ đường lui, ẩn nấp vất vả tu hành trong Âm Minh bí cảnh, chỉ sợ sẽ không còn một chút cơ hội nào trở về dương gian, cho nên không phải Huyền Phố tiếc hai bình dầu thơm màu vàng giá trị liên thành kia, mà là hai vị tổ sư gia Tiên Trâm thành sẽ đau lòng tính mạng của mình, nếu thật sự có lần thứ ba, nếu như vẫn là thành chủ kính hương thêm dầu này, cho dù hai vị tổ sư bảo vệ được thành Tiên Trâm trong trận hạo kiếp tiếp theo, dù sao Huyền Phố khẳng định không bảo vệ được mạng của mình.
+Thành Tiên Trâm thêm dầu cho hai vị tổ sư này, nhiều nhất là ba lần cơ hội, trước đó Chu Yếm đăng môn, đã từng người dùng hết một lần, cộng thêm hôm nay, có nghĩa là nếu như có một lần giáng chân nữa, hai vị tổ sư gia trăm phương ngàn kế mưu đồ đường lui, ẩn nấp vất vả tu hành trong Âm Minh bí cảnh, chỉ sợ sẽ không còn một chút cơ hội nào trở về dương gian, cho nên không phải Huyền Phố tiếc hai bình dầu thơm màu vàng giá trị liên thành kia, mà là hai vị tổ sư gia thành Tiên Trâm sẽ đau lòng tính mạng của mình, nếu thật sự có lần thứ ba, nếu như vẫn là thành chủ kính hương thêm dầu này, cho dù hai vị tổ sư bảo vệ được thành Tiên Trâm trong trận hạo kiếp tiếp theo, dù sao Huyền Phố khẳng định không bảo vệ được mạng của mình.
 
-Lão già kia bước một bước ra giống như treo, cười to nói: "Vậy ta tới gặp tên khốn không chết không thôi này một chút."
+Lão già kia bước một bước ra khỏi bức họa treo, cười to nói: "Vậy ta tới gặp tên khốn không chết không thôi này một chút."
 
 Trong ba nén hương, hắn đều có thể ở lại dương gian, không cần lo lắng bị những Âm Minh quan sai khó chơi đến cực điểm kia tìm được dấu vết để lại.
 
-Chỉ là vị sư tôn huyền phố này, thân hình vừa mới rơi xuống đất tổ sư đường, bên kia ngưỡng cửa đã có thêm một người ngoài đeo kiếm mặc áo dài thanh sam, vai tựa đại môn, hai tay lồng tay áo, khuôn mặt tươi cười sáng lạn, "Chưa từng nghĩ còn có hai con cá lớn lọt lưới, đạo đãi khách của thành Tiên Trâm, thật sự làm cho người ta thụ sủng nhược kinh, về sau có cơ hội nhất định phải thường xuyên đến."
+Chỉ là vị sư tôn của Huyền Phố này, thân hình vừa mới rơi xuống đất tổ sư đường, bên kia ngưỡng cửa đã có thêm một người ngoài đeo kiếm mặc áo dài thanh sam, vai tựa đại môn, hai tay lồng tay áo, khuôn mặt tươi cười sáng lạn, "Chưa từng nghĩ còn có hai con cá lớn lọt lưới, đạo đãi khách của thành Tiên Trâm, thật sự làm cho người ta thụ sủng nhược kinh, về sau có cơ hội nhất định phải thường xuyên đến."
 
 Bà lão lập tức lấy tiếng lòng báo cho hai người còn lại, "Tốc chiến tốc thắng, chúng ta hợp lực chém giết vị âm thần này!"
 
@@ -332,11 +334,11 @@ Cho dù đối phương là một vị đại tu sĩ không biết tên mười 
 
 Trong chớp mắt, Trần Bình An đã lặng yên không một tiếng động ra tay, đem lư hương trên hai bàn thờ cùng với ngọn đèn cùng nhau đổ nhào, nhất là dầu thơm màu vàng trong ngọn đèn, phân biệt thẳng tắp lướt vào trong bức họa cuộn tròn, cười tủm tỉm nói: "Ngoan ngoãn cút về đi."
 
-Bà lão hét lên một tiếng, nhanh chóng lui về bức tranh, tay áo cuộn lại, gió lạnh cuồn cuộn, đúng là vẫn không thể nào đem sợi dây màu vàng kia đánh lui toàn bộ, một khi dầu thơm màu vàng đến từ dương gian, ở nơi tu đạo cho dù xuất hiện một giọt, cũng sẽ là cảnh tượng mặt trời lên không, vậy còn ẩn núp cái gì, bà ta chỉ đành hạ quyết tâm, ném ra cây phất trần kia, mới khó khăn không cho một giọt dầu thơm màu vàng tiến vào bức tranh, cùng lúc đó, bà ta lại đưa tay một trảo, bức tranh cuộn tròn thuộc về bà ta trong nháy mắt khép lại, giống như từ trong một chỗ lốc xoáy vươn ra một bàn tay khô héo, nhanh chóng nắm lấy quyển trục, cuối cùng bị bà ta mang đi Âm Minh, đúng là ngay cả cơ hội thỉnh thần hàng thật lần cuối cùng của Tiên Trâm thành cũng bị đánh tan.
+Bà lão hét lên một tiếng, nhanh chóng lui về bức tranh, tay áo cuộn lại, gió lạnh cuồn cuộn, đúng là vẫn không thể nào đem sợi dây màu vàng kia đánh lui toàn bộ, một khi dầu thơm màu vàng đến từ dương gian, ở nơi tu đạo cho dù xuất hiện một giọt, cũng sẽ là cảnh tượng mặt trời lên không, vậy còn ẩn núp cái gì, bà ta chỉ đành hạ quyết tâm, ném ra cây phất trần kia, mới khó khăn không cho một giọt dầu thơm màu vàng tiến vào bức tranh, cùng lúc đó, bà ta lại đưa tay một trảo, bức tranh cuộn tròn thuộc về bà ta trong nháy mắt khép lại, giống như từ trong một chỗ lốc xoáy vươn ra một bàn tay khô héo, nhanh chóng nắm lấy quyển trục, cuối cùng bị bà ta mang đi Âm Minh, đúng là ngay cả cơ hội thỉnh thần giáng chân lần cuối cùng của thành Tiên Trâm cũng bị đánh tan.
 
 Động tác của lão già kia chậm hơn một nhịp, hiển nhiên không bằng sư phụ kinh nghiệm lão luyện, tuy chặn được sợi chỉ vàng nhưng bức tranh lại bị vị khách áo xanh kia giơ tay nắm lấy.
 
-Huyền phổ ngây ra như phỗng, không biết làm sao.
+Huyền Phố ngây ra như phỗng, không biết làm sao.
 
 Trần Bình An nhìn phía lão thành chủ tiền nhiệm Tiên Trâm thành: "Hoặc là trong vòng ba nén hương, đánh sống đánh chết một trận với ta, đợi cho thân hình ngươi tiêu tán, ta sẽ mời Huyền Phố kính hương thêm dầu, chúng ta lại tiếp tục ôn chuyện. Hoặc là ngươi tự mình động thủ, đánh giết đệ tử thiếu chút nữa khi sư diệt tổ này, Huyền Phố vừa chết, Tiên Trâm thành nhắm chừng sẽ không ai biết được phương pháp hàng chân, như vậy bức họa cuộn tròn trong tay ta, đương nhiên sẽ thành một tờ giấy lộn không đáng tiền."
 
@@ -352,7 +354,7 @@ Kiếm khách áo sam xanh dừng bước, khi hắn quay đầu nhìn lại, m�
 
 Còn có một đôi mắt màu vàng kim, tinh khiết đến cực điểm.
 
-Vị lão tổ sư trong Tổ Sư đường câm như hến, lập tức không nhiều chuyện hỏi han nữa, chỉ để ý nhanh chóng g**t ch*t Huyền Phố, giải quyết hậu hoạn chết tiệt này.
+Vị lão tổ sư trong Tổ Sư đường câm như hến, lập tức không nhiều chuyện hỏi han nữa, chỉ để ý nhanh chóng giết chết Huyền Phố, giải quyết hậu hoạn chết tiệt này.
 
 Thầy trò hai người trong phòng, sư thừa nhất mạch, đều rất hiểu rõ. Tương đối mà nói, vẫn là Huyền Phố chịu thiệt nhiều lắm, dù sao sư tôn ở bên kia tu hành Quỷ Đạo ngàn năm.
 
@@ -360,13 +362,13 @@ Còn chưa tới một nén nhang, một tòa tổ sư đường đã nhanh chó
 
 Huyền Phố đại tu sĩ Phi Thăng cảnh, thành chủ đương nhiệm của thành Tiên Trâm, cứ như vậy chết ở trên tay sư tôn mình.
 
-Trần Bình An trong lúc rảnh rỗi, sau khi xác định huyền phố thân tử đạo tiêu, tiện tay đem bức họa trong tay ném ra, đi một chuyến tới nơi luyện đan trên đỉnh núi.
+Trần Bình An trong lúc rảnh rỗi, sau khi xác định Huyền Phố thân tử đạo tiêu, tiện tay đem bức họa trong tay ném ra, đi một chuyến tới nơi luyện đan trên đỉnh núi.
 
-Lúc trước một lần cuối cùng, Trần Bình An thật ra không phải nhìn đôi thầy trò trở mặt thành thù, mà là tổ sư khai sơn Tiên Trâm thành treo trên đó trâm cài tóc, cô gái bức họa giống như khai thiên nhãn, nhìn bóng lưng bộ áo sam xanh kia, nàng âm u thở dài một tiếng, giống như gặp cố nhân, lại tựa như không quá xác định thân phận đối phương, sau đó một bức họa cuộn tròn cứ thế tự thiêu đốt hầu như không còn.
+Lúc trước một lần cuối cùng, Trần Bình An thật ra không phải nhìn đôi thầy trò trở mặt thành thù, mà là bức họa treo của tổ sư khai sơn thành Tiên Trâm đầu cài trâm cài tóc, cô gái bức họa giống như khai thiên nhãn, nhìn bóng lưng bộ áo sam xanh kia, nàng âm u thở dài một tiếng, giống như gặp cố nhân, lại tựa như không quá xác định thân phận đối phương, sau đó một bức họa cuộn tròn cứ thế tự thiêu đốt hầu như không còn.
 
-Lục Trầm ngồi xổm bên trong đạo tràng, xoa cằm, nếu nói sơn chủ trẻ tuổi của Lạc Phách Sơn, kiếm đấu Chính Dương sơn, là vì kiếm chém xuống đỡ Nguyệt Sơn sắp đến, đang luyện tập.
+Lục Trầm ngồi xổm bên trong đạo tràng, xoa cằm, nếu nói sơn chủ trẻ tuổi của Lạc Phách Sơn, kiếm đấu Chính Dương sơn, là vì kiếm chém xuống Thác Nguyệt sơn sắp đến, đang luyện tập.
 
-Như vậy hôm nay không nhanh không chậm quyền Hám Tiên trâm thành, làm sao giống như vì tương lai xuất thủ với Bạch Ngọc Kinh mà làm nóng người? Nam Hoa thành chẳng phải sẽ bị tai bay vạ gió?
+Như vậy hôm nay không nhanh không chậm quyền hám thành Tiên Trâm, làm sao giống như vì tương lai xuất thủ với Bạch Ngọc Kinh mà làm nóng người? Nam Hoa thành chẳng phải sẽ bị tai bay vạ gió?
 
 Vì thế Lục Trầm lại bắt đầu không chờ mong Trần Bình An nhanh chóng chen thân cảnh giới thứ mười bốn.
 
@@ -378,9 +380,9 @@ Cùng một quyền, từng quyền đánh ra, giống như quyền ý chồng c
 
 Vạn dặm núi sông lấy thành Tiên Trâm làm trung tâm, đều cảm nhận được vô số sấm rền dưới mặt đất, đồng thời chấn động nổ tung ở chỗ cao nhân gian.
 
-Một quyền triệt để đánh xuyên qua cấm chế sơn thủy của thành Tiên Trâm, nắm đấm của pháp tướng đạo nhân kia rốt cuộc chạm đến chỗ chân thân của thành Cao.
+Một quyền triệt để đánh xuyên qua cấm chế sơn thủy của thành Tiên Trâm, nắm đấm của pháp tướng đạo nhân kia rốt cuộc chạm đến chỗ chân thân của thành cao.
 
-Lại một quyền đánh ra, hơn phân nửa cánh tay pháp tướng đạo nhân, đều như đục núi, lâm vào Tiên trâm thành.
+Lại một quyền đánh ra, hơn phân nửa cánh tay pháp tướng đạo nhân, đều như đục núi, lâm vào thành Tiên Trâm.
 
 Quyền thứ ba, trực tiếp đánh xuyên qua cả tòa thành Tiên Trâm, cả cánh tay vắt ngang ở trong thành, lại quét ngang qua quét lại một cánh tay, một tòa thành cao đệ nhất thiên hạ đã bị đánh thành hai đoạn.
 
