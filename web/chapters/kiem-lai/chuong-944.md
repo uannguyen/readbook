@@ -1,5 +1,7 @@
 # Chương 944: Tọa ẩn
 
+**Tóm tắt chương:** Trong hoa viên hoàng cung Đại Ly, Trần Bình An ngồi đối diện Thái hậu Nam Trâm và lão tổ Trung Thổ Lục thị là Lục Vĩ, đặt Thiêu Đăng phù cùng một nén sơn hương để định kỳ hạn. Lục Vĩ định lấy thế lực gia tộc và đại cục Bảo Bình châu ra ép thương lượng điều kiện trao trả mảnh gốm bản mạng, nhưng Trần Bình An dứt khoát bác bỏ rồi phóng kiếm chém tan Chân Tướng phù của lão. Tiểu Mạch lập tức tung lưới kiếm khí lôi chân thân Lục Vĩ từ dưới đất lên, còn Trần Bình An hất bàn vạch rõ thực lực cùng mạng lưới nhân mạch sau lưng Lạc Phách sơn, khiến Nam Trâm kinh hãi trước khí thế áp đảo của hắn.
+
 Trận tiệc rượu tư nhân mỹ danh viết là đón gió tẩy trần này, thiết lập ở trong một vườn hoa, bốn phía là sắc màu rực rỡ, hương thơm xông vào mũi, thấm vào ruột gan.
 
 Bàn tròn nhỏ bằng bạch ngọc đã được dọn đến từ sớm, Trần Bình An và Thái hậu Đại Ly ngồi đối diện nhau.
@@ -20,11 +22,11 @@ Trần Bình An từ trong tay áo kẹp ra một tấm Thiêu Đăng Phù, ch�
 
 Nam Trâm nhíu mày, nheo đôi mắt hoa đào kia lại.
 
-Chợt phú quý, quên hết tất cả, ở lầu mây son kia thể hiện uy phong thì thôi, dù sao cũng là nơi Thôi quốc sư trị học, nhưng tu sĩ bản thổ Đại Ly, tu sĩ gia phả, võ phu thuần túy toàn bộ đỉnh núi, đều cần ghi lại ở triều đình Tống thị, dám ở trong hoàng cung Đại Ly này, vẫn hùng hổ dọa người như thế?
+Chợt phú quý, quên hết tất cả, ở Nhân Vân Diệc Vân lâu kia thể hiện uy phong thì thôi, dù sao cũng là nơi Thôi quốc sư trị học, nhưng tu sĩ bản thổ Đại Ly, tu sĩ gia phả, võ phu thuần túy toàn bộ đỉnh núi, đều cần ghi lại ở triều đình Tống thị, dám ở trong hoàng cung Đại Ly này, vẫn hùng hổ dọa người như thế?
 
 Nàng vừa định nói vài câu với vị Lục thị lão tổ kia.
 
-Không ngờ đối phương đã nhận ra ý đồ của Nam Trâm, lập tức lắc đầu, dùng ánh mắt ra hiệu cho nàng đừng làm việc l* m*ng như thế.
+Không ngờ đối phương đã nhận ra ý đồ của Nam Trâm, lập tức lắc đầu, dùng ánh mắt ra hiệu cho nàng đừng làm việc lỗ mãng như thế.
 
 Một khi bị đối phương nhận định là Nam Trâm ngươi đưa ra đáp án, hai bên còn nói gì nữa.
 
@@ -36,13 +38,13 @@ Hôm nay Trần Bình An lần này đến thăm cung thành Đại Ly, chỉ m�
 
 Trần Bình An hai tay lồng trong tay áo, thế mà bắt đầu nhắm mắt dưỡng thần.
 
-Thanh niên tu sĩ mỉm cười nói: "Tự giới thiệu một chút, họ Lục tên Vĩ, đuôi đi phụ tu, ta và Lục Giáng và Lục Đài, đều xuất thân tông phòng Lục thị."
+Thanh niên tu sĩ mỉm cười nói: "Tự giới thiệu một chút, họ Lục tên Vĩ, chữ Vĩ trong phụ ký vĩ nhi hành, ta và Lục Giáng và Lục Đài, đều xuất thân tông phòng Lục thị."
 
 Vị Lục thị lão tổ tự báo thân phận này tiếp tục nói: "Như Trần sơn chủ trên đường lúc tới đây đã nói, Lục mỗ quả thật ở Ly Châu động thiên tu đạo nhiều năm, còn hơn năm tháng tu đạo ở gia tộc trước kia, cho nên ta có thể tính là nửa đồng hương."
 
 Nam Trâm hơi yên tâm một chút.
 
-Sự tồn tại của lão tổ Lục thị này, vừa là một loại uy h**p đến từ gia tộc khổng lồ kia, làm cho nàng trước tiên là Lục Giáng trong tôn phòng Lục thị, mới là Nam trâm của quận Dự Chương Đại Ly, nhưng Lục Vĩ cũng là chỗ dựa lớn nhất của nàng bây giờ.
+Sự tồn tại của lão tổ Lục thị này, vừa là một loại uy hiếp đến từ gia tộc khổng lồ kia, làm cho nàng trước tiên là Lục Giáng trong tôn phòng Lục thị, mới là Nam Trâm của quận Dự Chương Đại Ly, nhưng Lục Vĩ cũng là chỗ dựa lớn nhất của nàng bây giờ.
 
 Tuy nói Lục Vĩ không phải là gia chủ trung thổ Lục thị, nhưng mà một vị đại tu sĩ Âm Dương gia chỉ kém nửa bước là có thể tễ thân phi thăng, tu vi sâu cạn, sát lực cao thấp, thật ra không ở công phạt pháp bảo, thuật pháp thần thông, mà là chiếm hết tiên cơ.
 
@@ -58,7 +60,7 @@ Lục Vĩ mỉm cười, không hổ là người đứng đầu một tông d�
 
 Người bình thường, cho dù biết được con đường phát tích của vị Trần Sơn Chủ này, có lẽ sẽ càng chú ý đến cơ duyên của tiên gia hắn nhiều hơn.
 
-Nhưng Lục vĩ đối với phong thổ tập tục, tin tức lớn nhỏ của Ly Châu động thiên, thật sự quá mức quen thuộc, biết rõ một đứa trẻ mồ côi ngõ hẹp không chỗ nương tựa không chỗ nương tựa, có thể đi đến một bước hôm nay, sao mà không dễ.
+Nhưng Lục Vĩ đối với phong thổ tập tục, tin tức lớn nhỏ của Ly Châu động thiên, thật sự quá mức quen thuộc, biết rõ một đứa trẻ mồ côi ngõ hẹp không nơi nương tựa không gốc rễ, có thể đi đến một bước hôm nay, sao mà không dễ.
 
 Lục Vĩ làm người hoà giải hôm nay rất có thành ý, không có bất kỳ giấu giếm, lắc đầu nói: "Đứa nhỏ Lục Diễm kia chỉ là con thứ bàng tông. Hắn và Thái hậu nương nương còn không giống nhau lắm, đến nay vẫn không biết xuất thân của mình."
 
@@ -66,13 +68,13 @@ Trần Bình An nói: "Nếu ta là ngư nhân kết võng ở Lâm Uyên, có t
 
 Lục Vĩ gật đầu nói: "Lời vàng ngọc lương nghĩa, rất tán thành."
 
-Lúc trước lái xe hộ tống Nam Trâm đi ngõ nhỏ tìm lão xa phu Trần Bình An, đối tượng đặt cược trọng điểm, chính là Mã Khổ Huyền sau này đi hướng Chân Võ sơn tu hành ngõ Hạnh Hoa Mã.
+Lão xa phu trước kia lái xe hộ tống Nam Trâm đến ngõ nhỏ tìm Trần Bình An, đối tượng đặt cược trọng điểm chính là Mã Khổ Huyền ở ngõ Hạnh Hoa sau này tới Chân Võ sơn tu hành.
 
 Mà bà dì Phong gia kia, tuy cùng lão xa phu đều là xuất thân Viễn Cổ Thần Linh, lại không có lập trường gì đáng nói, ai cũng không đắc tội, quảng kết thiện duyên.
 
 Lục Vĩ cùng vị Phù Long Sĩ đến nay còn chưa từng hiện thân bên Trần Bình An kia, thì từng cùng nhau đặt cược lúc ấy vẫn chỉ là Đại Ly Tống thị phụ thuộc Lô thị.
 
-Mà Lục Vĩ ở trong lúc Ly Châu động thiên ngủ đông, bút tích đắc ý nhất, không phải ở sau màn giúp đỡ tiên đế Đại Ly Tống thị, mưu tính lựa chọn ngũ nhạc cũ của Đại Ly, mà là trước đó, Lục Vĩ tự tay bồi dưỡng lên hai người trẻ tuổi Ly Châu động thiên, dốc lòng bồi dưỡng, truyền thụ học vấn cho bọn họ. Về sau hai người này, đã thành trung hưng chi thần nổi tiếng nhất trong lịch sử Đại Ly Tống thị, Tào Lệ Viên Cương, một văn một võ, trụ cột quốc gia, giúp Đại Ly vượt qua năm tháng gian nan hiểm trở nhất, khiến cho lúc ấy vẫn là Đại Ly của Lô thị phiên thuộc quốc, miễn đi kết cục bị vương triều Lô thị triệt để thâu tóm.
+Mà Lục Vĩ ở trong lúc Ly Châu động thiên ngủ đông, bút tích đắc ý nhất, không phải ở sau màn giúp đỡ tiên đế Đại Ly Tống thị, mưu tính lựa chọn ngũ nhạc cũ của Đại Ly, mà là trước đó, Lục Vĩ tự tay bồi dưỡng lên hai người trẻ tuổi Ly Châu động thiên, dốc lòng bồi dưỡng, truyền thụ học vấn cho bọn họ. Về sau hai người này, đã thành trung hưng chi thần nổi tiếng nhất trong lịch sử Đại Ly Tống thị, Tào Hàng Viên Cương, một văn một võ, trụ cột quốc gia, giúp Đại Ly vượt qua năm tháng gian nan hiểm trở nhất, khiến cho lúc ấy vẫn là Đại Ly của Lô thị phiên thuộc quốc, miễn đi kết cục bị vương triều Lô thị triệt để thâu tóm.
 
 Nhưng vì che giấu dấu vết, lúc ấy Lục Vĩ mời dì Phong ra tay, do nàng mang hai người đưa ra Ly Châu động thiên.
 
@@ -90,7 +92,7 @@ Thấy hai người trò chuyện ôn hòa, Nam Trâm bắt đầu có chút lo 
 
 Hay là mình sẽ không bị Lục thị lão tổ coi như một quân cờ bị vứt bỏ? Hay là sẽ trở thành một lợi thế trong giao dịch?
 
-Lục Vĩ đột nhiên dời tầm mắt, nhìn phía tùy tùng cổ quái phía sau Trần Bình An, cười hỏi: "Trần sơn chủ, vị đạo hữu dùng tên giả "xa lạ" này, tựa như không phải người bản địa Hạo Nhiên chúng ta nhỉ?"
+Lục Vĩ đột nhiên dời tầm mắt, nhìn phía tùy tùng cổ quái phía sau Trần Bình An, cười hỏi: "Trần sơn chủ, vị đạo hữu dùng tên giả "Mạch Sinh" này, tựa như không phải người bản địa Hạo Nhiên chúng ta nhỉ?"
 
 Một Luyện Khí Sĩ ngay cả hắn cũng nhìn không ra nguồn gốc đại đạo, tu vi sâu cạn, ít nhất là Tiên Nhân cảnh cất bước.
 
@@ -98,15 +100,15 @@ Vừa rồi trong lúc dẫn đường, Lục Vĩ lặng lẽ diễn hóa thôi 
 
 Lục Vĩ cũng không dám thôi diễn tính toán quá nhiều, lo lắng đánh rắn động cỏ, rước lấy phiền toái không cần thiết cho mình.
 
-Chỉ là trong tối tăm, Lục Vĩ luôn cảm thấy "xa lạ" lai lịch không rõ ràng này, sau nụ cười ôn lương kiệm nhường nhịn kia, cất giấu sát khí cực lớn.
+Chỉ là trong tối tăm, Lục Vĩ luôn cảm thấy "Mạch Sinh" lai lịch không rõ ràng này, sau nụ cười ôn lương cung kiệm nhượng kia, cất giấu sát khí cực lớn.
 
 Trần Bình An giới thiệu nói: "Lục lão tiền bối đức cao vọng trọng ở trên núi, năm tháng tu đạo lại bày ở nơi đó, gọi hắn là Tiểu Mạch là được rồi, tăng bất kể danh đạo bất ngôn thọ, đều có chú ý, về phần Tiểu Mạch xuất thân nơi nào, tu đạo nơi nào, Tiểu Mạch dã tu sơn trạch phiêu bạt bất định như vậy, không nói tới sư thừa."
 
-Lục vĩ cười trừ, hắn chỉ có thể bằng vào một tia khí tức man hoang trên người đối phương, làm chút suy đoán không có tác dụng gì, hoặc là một vị lão kiếm tiên ẩn nấp nhiều năm ở nội địa Man Hoang Trường Thành, ở Man Hoang thiên hạ nhuộm dần quá nhiều khí vận đất khách quê người. Hoặc dứt khoát chính là một vị... tu sĩ Yêu tộc chủ động quy hàng với Kiếm Khí Trường Thành!
+Lục Vĩ cười trừ, hắn chỉ có thể bằng vào một tia khí tức man hoang trên người đối phương, làm chút suy đoán không có tác dụng gì, hoặc là một vị lão kiếm tiên ẩn nấp nhiều năm ở nội địa Man Hoang, ở Man Hoang thiên hạ nhuộm dần quá nhiều khí vận đất khách quê người. Hoặc dứt khoát chính là một vị... tu sĩ Yêu tộc chủ động quy hàng với Kiếm Khí Trường Thành!
 
 Tương tự như lão điếc kia.
 
-Mà Yêu tộc đại tu sĩ Hạo Nhiên Thiên Hạ phi thăng, tiên nhân lưỡng cảnh, ở đỉnh núi hầu như mọi người đều biết, ví dụ như Thiết Thụ Sơn, Quách Ngẫu Đinh đạo hiệu u minh, còn có sư đệ Liễu Đạo Thuần của Trịnh Cư ở Bạch Đế thành, nhưng hình như hôm nay đã đổi tên thành Liễu Xích Thành. Lục Vĩ không cảm thấy bất cứ một ai phù hợp hình tượng "xa lạ" trước mắt. Cần biết Lục Vĩ là một trong vọng khí sĩ đứng đầu thế gian, sơn thủy chướng nhãn pháp của tiên nhân tầm thường, ở trong mắt Lục Vĩ căn bản không có chút tác dụng nào.
+Mà Yêu tộc đại tu sĩ Hạo Nhiên Thiên Hạ phi thăng, tiên nhân lưỡng cảnh, ở đỉnh núi hầu như mọi người đều biết, ví dụ như Thiết Thụ Sơn, Quách Ngẫu Đinh đạo hiệu U Minh, còn có sư đệ Liễu Đạo Thuần của Trịnh Cư Trung ở Bạch Đế thành, nhưng hình như hôm nay đã đổi tên thành Liễu Xích Thành. Lục Vĩ không cảm thấy bất cứ một ai phù hợp hình tượng "Mạch Sinh" trước mắt. Cần biết Lục Vĩ là một trong vọng khí sĩ đứng đầu thế gian, sơn thủy chướng nhãn pháp của tiên nhân tầm thường, ở trong mắt Lục Vĩ căn bản không có chút tác dụng nào.
 
 Trần Bình An nếu đảm nhiệm Ẩn Quan đời cuối nhiều năm, về công về tư, bên người quả thật đều còn có một vị tùy tùng kiếm thuật cao diệu như vậy, để thế chết sống.
 
@@ -120,7 +122,7 @@ Tự mình giơ chén rượu lên, Lục Vĩ uống một hơi cạn sạch: "H
 
 Trần Bình An ngoảnh mặt làm ngơ, chỉ liếc mắt nhìn tấm Thiêu Đăng Phù chậm rãi thiêu đốt kia, đột nhiên lấy hai ngón tay từ trong tay áo vê ra một cây sơn hương, là Vân Hà Hương mua được từ Thái Kim Giản bên Vân Hà sơn cách đây không lâu.
 
-Nhẹ nhàng dập bàn đá, như ở trong lư hương dựng lên một nén hương, càng giống như... đang dâng mộ kính hương cho Lục Vĩ gần trong gang tấc.
+Nhẹ nhàng dập bàn đá, như ở trong lư hương dựng lên một nén hương, càng giống như... đang thắp hương viếng mộ cho Lục Vĩ gần trong gang tấc.
 
 Là đang nhắc nhở vị lão tiền bối Lục thị ẩn núp nhiều năm ở Ly Châu Động Thiên này, cái ngươi gọi là "Nửa đồng hương", tình hương khói của hai bên, chỉ có vậy mà thôi.
 
@@ -146,11 +148,11 @@ Lục vĩ nói: "Lục thị gia tộc thật sự quá lớn, cành lá tươi 
 
 Nửa câu đầu của Lục Vĩ quả thật không tính là nói khoác không biết ngượng, nửa câu sau cũng không phải là lời trái lương tâm. Học vấn của một họ Trung Thổ Lục thị, chiếm cứ nửa giang sơn của Âm Dương gia, một gia tộc, lúc cường thịnh, có được một phi thăng ba tiên nhân. Nếu không phải còn có một Trâu Tử thần long thấy đầu không thấy đuôi, địa vị của Lục thị ở Hạo Nhiên Thiên Hạ còn cao hơn.
 
-Trâu Tử Ngôn Thiên, Lục thị nói.
+Trâu Tử bàn trời, Lục thị nói đất.
 
 Nếu lấy ví dụ, chính là Bảo Bình châu hai trăm năm trước, Phong Lôi viên Lý Đoàn Cảnh, một người lực áp cả tòa kiếm tu chư phong Chính Dương sơn.
 
-Khi nhật nguyệt tinh tú dẫn dắt trời, sông núi kéo theo địa khí, thiên địa âm dương giao thái, lưỡng khí cương, vạn vật sinh sôi trong đó. Trời cao thùy tượng, thánh nhân chọn, có thể nói là thiên đạo, dư chính là địa đạo, cho nên phong thuỷ học chính là thiên địa chi học hạng nhất nhân gian, thiên địa lưỡng khí, thừa gió mà tan giới thủy mà dừng, gọi là phong thủy, cho nên một đường phong thuỷ, lại là địa học đứng đầu.
+Khi nhật nguyệt tinh tú dẫn dắt trời, sông núi kéo theo địa khí, thiên địa âm dương giao thái, lưỡng khí nhân uân, vạn vật sinh sôi trong đó. Trời cao thùy tượng, thánh nhân chọn, kham tức thiên đạo, dư chính là địa đạo, cho nên phong thuỷ học chính là thiên địa chi học hạng nhất nhân gian, thiên địa lưỡng khí, thừa gió mà tan giới thủy mà dừng, gọi là phong thủy, cho nên một đường phong thuỷ, lại là địa học đứng đầu.
 
 Trên thực tế, Kham dư gia và Vọng khí sĩ của Lục thị, khả năng nhìn lên thiên tượng và Tàng phong tụ thủy không hề thấp chút nào.
 
@@ -164,9 +166,9 @@ Lúc trước tu sĩ Âm Dương gia đến từ Trung Thổ Thần Châu kia, m
 
 Tiên đế Đại Ly âm thầm tu hành, trái với quy củ văn miếu chế định, chen thân Địa tiên, kết quả thiếu chút nữa trở thành con rối. Đợi sau khi sự tình bại lộ, tu sĩ Âm Dương gia kia ý đồ trốn xa, bị phiên vương Tống Trường Kính đánh chết ở trong kinh thành.
 
-Trần Bình An cười nói: "Hình như thiếu cái "việc đã đến nước này"? Thói quen, chung quy phải bỏ vào rổ, bằng không sẽ nát trong đất? Cho nên người nọ là tự chủ trương tạo nghiệt, các ngươi là đang thu thập cục diện rối rắm, đến cùng vẫn là lấy công chuộc tội, là cái lý này, đúng không? Loại đường xá phủi sạch quan hệ này, để cho ta học được."
+Trần Bình An cười nói: "Hình như thiếu cái "việc đã đến nước này"? Quả chín rụng cuống, chung quy phải bỏ vào rổ, bằng không sẽ nát trong đất? Cho nên người nọ là tự chủ trương tạo nghiệt, các ngươi là đang thu thập cục diện rối rắm, đến cùng vẫn là lấy công chuộc tội, là cái lý này, đúng không? Loại chiêu thức phủi sạch quan hệ này, để cho ta học được."
 
-Đưa tay ra khỏi tay áo, một ngón tay để ở trên bàn một chiếc đũa trúc xanh, nhẹ nhàng trượt về phía mép bàn, chiếc đũa kia hơi lơ lửng, lúc này Trần Bình An mới dừng động tác, cười lạnh nói: "Lúc ấy làm cũng sai, sau này lại nhìn chung quy có lý. Trung Thổ Lục thị các ngươi giỏi chọn rau như vậy, sao không đi làm đầu bếp đi."
+Đưa tay ra khỏi tay áo, một ngón tay để ở trên bàn một chiếc đũa trúc xanh, nhẹ nhàng trượt về phía mép bàn, chiếc đũa kia hơi lơ lửng, lúc này Trần Bình An mới dừng động tác, cười lạnh nói: "Lúc ấy làm cũng sai, sau này lại nhìn chung quy có lý. Trung Thổ Lục thị các ngươi giỏi nhặt rau như vậy, sao không đi làm đầu bếp đi."
 
 Lục Vĩ liếc nhìn chiếc đũa kia, mí mắt khẽ run lên.
 
@@ -178,7 +180,7 @@ Vấn đề ở chỗ, dựa theo cách nói phong mật thư gia tộc kia, Tr�
 
 Nam Trâm nghiến răng nghiến lợi, không hổ là Lục Giáng.
 
-Lục Vĩ thở dài, "Chuyện sứ bản mạng, Lục Giáng có thể nhượng bộ một bước, chỉ cần Trần sơn chủ đáp ứng một chuyện nhỏ, Nam Trâm sẽ giao ra mảnh vỡ, vật quy nguyên chủ."
+Lục Vĩ thở dài, "Chuyện gốm bản mạng, Lục Giáng có thể nhượng bộ một bước, chỉ cần Trần sơn chủ đáp ứng một chuyện nhỏ, Nam Trâm sẽ giao ra mảnh vỡ, vật quy nguyên chủ."
 
 Trần Bình An mặt không biểu cảm, nhìn Nam Trâm diễn xuất không đủ tinh xảo kia, lại liếc Lục Vĩ, giọng điệu lạnh nhạt nói: "Nghe khẩu khí, hôm nay ngươi có ý định ôm đồm hết à?"
 
@@ -188,15 +190,15 @@ Trung Thổ Lục thị tính toán cái gì, Trần Bình An biết rõ, lúc t
 
 Chỉ dựa vào Lục Vĩ ngươi mà cũng muốn học theo Trâu Tử?
 
-Trần Bình An lắc đầu, " Lãm sự một vai gánh, Lục vĩ ngươi gánh nổi sao? Không chịu nổi thì đi, Trung Thổ Lục thị các ngươi gánh được sao?"
+Trần Bình An lắc đầu, "Ôm việc một vai gánh, Lục Vĩ ngươi gánh nổi sao? Ăn không trôi phải gói mang về, Trung Thổ Lục thị các ngươi gánh được sao?"
 
 Lục Vĩ tu thân dưỡng tính công phu cho dù tốt đến đâu, nghe đến đó, sắc mặt cũng có chút mất tự nhiên.
 
 Chủ yếu là câu nói này, khơi mào một trong những tâm bệnh lớn nhất đời này của Lục Vĩ, ở Ly Châu động thiên, từng bị một người đọc sách ép đến muốn chết không được.
 
-Lục Vĩ hiển nhiên còn chưa hết hy vọng, "Mặc kệ là vương triều Đại Ly, hay là Bảo Bình châu, Lục mỗ chung quy chính là người ngoài, chỉ là khách qua đường, Trần sơn chủ lại bằng không."
+Lục Vĩ hiển nhiên còn chưa hết hy vọng, "Mặc kệ là vương triều Đại Ly, hay là Bảo Bình châu, Lục mỗ chung quy chính là người ngoài, chỉ là khách qua đường, Trần sơn chủ lại không như vậy."
 
-"Nếu bởi vì một việc nhỏ vốn có thể được lợi lẫn nhau, một trận tranh đấu ý khí hoàn toàn không cần thiết, gây ra động tĩnh lớn, binh đao nổi lên bốn phía, núi sông sụp đổ, sinh linh đồ thán? Huống hồ hôm nay chiến sự hai tòa thiên hạ vừa chạm là phát, tình thế Đại Ly biến đổi, Bảo Bình châu liền thay đổi theo, Bảo Bình châu có gì ngoài ý muốn nữa, rút dây động rừng. Vật có vật có tướng, người có nói, Lục thị chúng ta có một quyển sách Địa Kính, xuân có đại thủy, ngư hành nhân đạo, thu hãm có binh khởi quốc phân, nhân hành điểu đạo. Hậu quả không thể tưởng tượng, chẳng lẽ Trần sơn chủ muốn khiến Bảo Bình châu đã không còn ngoại hoạn biến thành Đồng Diệp châu thứ hai?"
+"Nếu bởi vì một việc nhỏ vốn có thể được lợi lẫn nhau, một trận tranh đấu ý khí hoàn toàn không cần thiết, gây ra động tĩnh lớn, binh đao nổi lên bốn phía, núi sông sụp đổ, sinh linh đồ thán? Huống hồ hôm nay chiến sự hai tòa thiên hạ vừa chạm là phát, tình thế Đại Ly biến đổi, Bảo Bình châu liền thay đổi theo, Bảo Bình châu có gì ngoài ý muốn nữa, rút dây động rừng. Vật có vật tướng, người có nhân ngôn, Lục thị chúng ta có sách Địa Kính thiên, xuân hãm có đại thủy, ngư hành nhân đạo, thu hãm có binh khởi quốc phân, nhân hành điểu đạo. Hậu quả không thể tưởng tượng, chẳng lẽ Trần sơn chủ muốn khiến Bảo Bình châu đã không còn ngoại hoạn biến thành Đồng Diệp châu thứ hai?"
 
 Lục Vĩ thần sắc chân thành, cảm khái nói: "Người giúp Bảo Bình châu ngăn trở thiên khuynh, là hai vị sư huynh của Trần sơn chủ."
 
@@ -234,7 +236,7 @@ Là một trong những lá bùa lớn đầu tiên Lục thị sáng tạo ra �
 
 Nhưng có hai hạn chế, một là số lượng phù lục, sẽ không đồng thời vượt qua ba tấm, lại chính là chân thân tu sĩ cùng phù lục khoảng cách sẽ không quá xa, lấy tu vi Lục Vĩ Tiên Nhân cảnh, xa không tới nơi nào.
 
-Tiểu Mạch một tay chắp sau lưng, một tay nhẹ nhàng vung cổ tay, lấy kiếm khí ngưng tụ ra một thanh trường kiếm sáng như tuyết, lúc nhìn quanh bốn phía, nhịn không được từ đáy lòng tán thán nói: "Kiếm này của công tử, đã thoát khỏi kiếm thuật, gần như là vậy."
+Tiểu Mạch một tay chắp sau lưng, một tay nhẹ nhàng vung cổ tay, lấy kiếm khí ngưng tụ ra một thanh trường kiếm sáng như tuyết, lúc nhìn quanh bốn phía, nhịn không được từ đáy lòng tán thán nói: "Kiếm này của công tử, đã thoát khỏi sáo cũ kiếm thuật, gần tới đạo rồi."
 
 Câu nói này là lời thật lòng của Tiểu Mạch.
 
@@ -262,9 +264,9 @@ Năm ngón tay như móc câu, đột nhiên kéo một cái, liền bóp cổ L
 
 Những Luyện khí sĩ âm dương gia thần thần đạo đạo này, bản lãnh đánh nhau, thật sự là quá không có tác dụng.
 
-Tiếng lòng vang to lớn, rơi vào trong tai của tiểu Mạch, giống như sét đánh.
+Tiếng dây lòng vang lớn như vậy, lọt vào tai của Tiểu Mạch, giống như sét đánh.
 
-Mấu chốt là thằng nhãi này còn may không chết dùng tới độn địa chi pháp, đùa giỡn thì sao.
+Mấu chốt là thằng nhãi này còn không khéo lại dùng tới độn địa chi pháp, đùa giỡn à.
 
 Nếu không chỉ sợ còn phải tốn hao mấy cái nháy mắt mới có thể tìm ra chân thân của vị Lục lão tiền bối này.
 
@@ -294,9 +296,9 @@ Hành động "hất bàn" này của Trần Bình An dọa Nam Trâm giật m�
 
 Trần Bình An hỏi: "Sơn hà vỡ vụn? Hai người các ngươi, có phải đánh giá quá cao bản thân hay không?"
 
-Nhìn phía thái hậu Đại Ly kia rốt cuộc không hề đóng kịch nữa, Trần Bình An nói: "Thật ra ngươi không có chút khó chịu, thật sự gian nan, là hai đứa con trai trao đổi họ tên của ngươi."
+Nhìn phía thái hậu Đại Ly kia rốt cuộc không hề đóng kịch nữa, Trần Bình An nói: "Thật ra ngươi nửa điểm cũng không khó chịu, thật sự gian nan, là hai đứa con trai trao đổi họ tên của ngươi."
 
-Tầm mắt chếch đi, nhìn chằm chằm Lục Vĩ, Trần Bình An hỏi: "Thật sự muốn chết một lần? Suy xét kỹ một phen, nhưng lát nữa lúc mở miệng nhớ rõ nói chuyện."
+Tầm mắt chếch đi, nhìn chằm chằm Lục Vĩ, Trần Bình An hỏi: "Thật sự muốn chết một lần? Suy xét kỹ một phen, nhưng lát nữa lúc mở miệng nhớ nói chuyện cho đàng hoàng."
 
 Nam Trâm im lặng.
 
@@ -304,9 +306,9 @@ Lục Vĩ cũng vậy.
 
 Sở dĩ có trận tiệc rượu hôm nay, bọn họ từng có một lần suy diễn kín đáo, bày ra một chuỗi danh sách lớn.
 
-Tuần thú sứ Tào Bình. Quan Tông Nhiên, Lưu Khám xinh đẹp. Viên Hóa Cảnh, con cháu Viên Thị, lại là tu sĩ Địa Chi. Con dâu Nam Trâm Dư Miễn, còn có Dư Du tiểu cô nương thiếu tâm nhãn kia.
+Tuần thú sứ Tào Bình. Quan Ế Nhiên. Lưu Khám Mỹ. Viên Hóa Cảnh, con cháu Viên Thị, lại là tu sĩ Địa Chi. Con dâu của Nam Trâm là Dư Miễn, còn có Dư Du tiểu cô nương thiếu tâm nhãn kia.
 
-Lưu Khám, Triệu Đoan Minh, Thiên Thủy Triệu thị.
+Lưu Phất, Triệu Đoan Minh, Thiên Thủy Triệu thị.
 
 Quân đội Đại Ly, có thể không nhận cái gì quan môn đệ tử của Văn Thánh nhất mạch, cái gì sơn chủ kiếm tiên Lạc Phách sơn.
 
@@ -322,17 +324,17 @@ Viên Thiên Phong của Khâm Thiên Giám, thật ra dùng phương thức c�
 
 Mà Hồng Lư tự khanh đa mưu túc trí kia, là bạn tri kỉ của Quan lão gia tử Lại bộ, hai người đều từng là sĩ tử cầu học của thư viện Sơn Nhai cũ Đại Ly.
 
-Võ quan trực phòng phụ trách cản đường ở cửa lớn hoàng thành bên kia, xuất thân Trụ quốc Kính Dương Mã thị. Hắn tuy không phải đại nhân vật gì của Mã thị, nhưng thái độ của hắn đối với kiếm tiên trẻ tuổi kia, trình độ rất lớn chính là thái độ của Bà Dương Mã thị đối với Lạc Phách Sơn.
+Võ quan trực phòng phụ trách cản đường ở cửa lớn hoàng thành bên kia, xuất thân Trụ quốc Phiên Dương Mã thị. Hắn tuy không phải đại nhân vật gì của Mã thị, nhưng thái độ của hắn đối với kiếm tiên trẻ tuổi kia, trình độ rất lớn chính là thái độ của Phiên Dương Mã thị đối với Lạc Phách Sơn.
 
 Nữ tử trận sư Địa Chi nhất mạch, Hàn Trú Cẩm, tuy rằng đến từ tòa thanh đàm phúc địa Thần Cáo tông quản lý kia. Nhưng mà chỗ dựa phía sau Hàn Trú Cẩm, lại là Tử Chiếu Yến gia. Tử Chiếu Yến gia ở trên người Hàn Trú Cẩm, khuynh hướng rất nhiều nhân mạch hương hỏa cùng thiên tài địa bảo.
 
 Đạo sĩ trung niên kia của Sùng Hư cục ở kinh thành Đại Ly, đến từ Thanh Loan quốc Bạch Vân quan.
 
-Liễu Thanh Phong, Vi Lượng, Lễ bộ thượng thư của đô. Thư Giản Hồ Chân Cảnh Tông, Lưu lão thành, Lưu Chí Mậu, Lý Phù Miểu. Phong Tuyết Miếu. Phong Lôi Viên...
+Liễu Thanh Phong, Vi Lượng, Lễ bộ thượng thư bồi đô. Thư Giản Hồ Chân Cảnh Tông, Lưu Lão Thành, Lưu Chí Mậu, Lý Phù Cừ. Phong Tuyết Miếu. Phong Lôi Viên...
 
 Thật ra còn có số lượng càng nhiều nhân vật triều đình, tiên sư trên núi, võ tướng sa trường, bị "lưới lớn" từ Lạc Phách Sơn lan tràn ra này lôi cuốn trong đó.
 
-Nếu lại thêm Biệt Châu, cộng thêm văn miếu Trung Thổ, cộng thêm thành phi thăng thiên hạ ngũ sắc... Như vậy bàn cờ to lớn, quân cờ nhiều, cũng chỉ có thể càng thêm khoa trương.
+Nếu lại thêm Biệt Châu, cộng thêm văn miếu Trung Thổ, cộng thêm thành phi thăng Thiên Hạ Ngũ Sắc... Như vậy bàn cờ to lớn, quân cờ nhiều, cũng chỉ có thể càng thêm khoa trương.
 
 Thật ra cái bàn trước mắt Lục Vĩ và Nam Trâm chính là một ván cờ bao gồm cả Đại Ly Tống thị.
 
