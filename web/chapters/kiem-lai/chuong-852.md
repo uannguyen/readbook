@@ -26,7 +26,7 @@ Vạn năm trước, trên đại địa, tình cảnh của Nhân tộc, có th
 
 Đây cũng là nguyên nhân vì sao độc kiếm tu có sát lực lớn nhất, lại bị Thiên Đạo vô hình áp thắng.
 
-Dư Đấu, đầu đội ngư vĩ quan, cõng một thanh tiên kiếm đạo tàng, một thân đạo khí cùng hộp kiếm kiếm kiếm khí đều nổi lên rung động, giống như vị Đạo lão nhị "Ngoài Tam Giáo tổ sư ra ta vô địch " này, cũng không thể áp chế một thanh kiếm ý hung hung.
+Dư Đấu, đầu đội ngư vĩ quan, cõng một thanh tiên kiếm đạo tàng, một thân đạo khí cùng hộp kiếm kiếm khí đều nổi lên rung động, giống như vị Đạo lão nhị "Ngoài Tam Giáo tổ sư ra ta vô địch" này cũng không thể áp chế kiếm ý hung hăng của một thanh tiên kiếm.
 
 Đương nhiên cũng có thể là Dư Đấu một loại tư thái tùy tâm sở dục hỏi kiếm.
 
@@ -60,13 +60,13 @@ Trần Bình An muốn nói lại thôi, cuối cùng im lặng không lên ti�
 
 Thật sự là không biết nên nói cái gì.
 
-Lục Trầm nhìn thấy sau khi thời gian trôi qua, dòng sông thời gian hiện lên kim loại, nhẹ nhàng cảm thán một câu nhân gian phúc lợi, trạch bị muôn dân trăm họ hưởng.
+Lục Trầm nhìn thấy dòng sông thời gian nổi lên sắc vàng, nhẹ nhàng cảm thán một câu nhân gian phúc lợi, trạch bị muôn dân.
 
 Vì thế Lục Trầm quay đầu cười hỏi Dư Đấu: "Sư huynh, ta bây giờ học kiếm còn kịp không? Ta cảm thấy tư chất mình cũng không tệ lắm."
 
 Đạo lão nhị lười nói chuyện.
 
-Lão tú tài phá lệ chưa làm hồ sơ, giao cho quan môn đệ tử tự mình đi xử trí cọc nhân quả phức tạp đến cực điểm này.
+Lão tú tài phá lệ không nói lấp liếm, giao cho quan môn đệ tử tự mình đi xử trí cọc nhân quả phức tạp đến cực điểm này.
 
 Kiếm linh là nàng, nàng lại không chỉ là kiếm linh, nàng muốn so kiếm linh cao hơn, bởi vì tích lũy thần tính càng toàn diện. Không đơn giản chỉ là thân phận, cảnh giới, sát lực đơn giản như vậy.
 
@@ -82,7 +82,7 @@ Lão nhân ở tiệm thuốc Dương gia kia, là Thanh Đồng Thiên Quân, m
 
 Tuy thần vị không cao bằng nàng, chỉ là một trong mười hai vị thần linh viễn cổ, nhưng thật ra Dương lão nhân là một trong những thần minh sớm nhất của nhân tộc năm đó, tay cầm con đường "Thành thần" của một nam tử địa tiên toàn bộ thiên hạ, quyền bính cực lớn. Cho nên Dương lão nhân ở tiệm thuốc quê nhà, cho dù đối mặt Nguyễn Tú cùng Lý Liễu hai vị thần linh chuyển thế này, vẫn không có chút sắc mặt tốt nào cho các nàng, thậm chí còn có thể trực tiếp răn dạy một câu, thiên đình bị diệt, các ngươi tội lớn lắm rồi.
 
-Hơn nữa thần linh viễn cổ cũng có phái khác, mỗi người có trận doanh, mỗi người có chức vụ riêng, tồn tại các loại phân rẽ cùng đại đạo chi tranh. Ví dụ như nữ tử Nam Nhạc sơn quân Bảo Bình châu sau này, Phạm Tuấn Mậu, đối mặt với khôi phục một nửa tư thái người cầm kiếm như nàng, liền tỏ ra cực kỳ kính sợ, thậm chí sẽ chết ở dưới kiếm của nàng làm vinh dự lớn lao. Mà rất nhiều thần linh nhất mạch mặc giáp lưu lại, hoặc là mua năm tháng, hoặc là mua về một mạch Thủy Thần, cho dù có thể gặp được nàng, cho dù mỗi người đều có sợ hãi, cũng sẽ không cam tâm tình nguyện giống như Phạm Tuấn Mậu, dẫn cổ liền giết.
+Hơn nữa thần linh viễn cổ cũng có phái khác, mỗi người một trận doanh, mỗi người có chức vụ riêng, tồn tại các loại phân rẽ cùng đại đạo chi tranh. Ví dụ như nữ tử Nam Nhạc sơn quân Bảo Bình châu sau này, Phạm Tuấn Mậu, đối mặt với nàng khi đã khôi phục một nửa tư thái người cầm kiếm, liền tỏ ra cực kỳ kính sợ, thậm chí coi việc chết dưới kiếm của nàng là vinh dự lớn lao. Mà rất nhiều thần linh nhất mạch mặc giáp còn sót lại, hoặc là Xa Nguyệt, hoặc là bọn Vũ Tứ nhất mạch Thủy Thần, cho dù có thể gặp được nàng, cho dù trong lòng đều có sợ hãi, cũng tuyệt sẽ không cam tâm tình nguyện giống như Phạm Tuấn Mậu, đưa cổ chịu chém.
 
 Nàng có một đôi mắt màu vàng đậm, tượng trưng cho thần tính túy nhiên tinh thuần nhất trong thiên địa, ý cười đầy mặt, đánh giá Trần Bình An.
 
@@ -96,7 +96,7 @@ Mặc kệ ước nguyện ban đầu của vị "thần tiên tỷ tỷ" này l
 
 Thật ra sát khí nặng nề.
 
-Dưới núi có sự khác nhau giữa tuổi mụ và tuổi mụ, dựa theo sự chú ý trên núi, "Nguyên thần sinh ra đã là người".
+Dưới núi có sự khác nhau giữa tuổi mụ và tuổi thật, dựa theo cách nói trên núi, "Nguyên thần sinh ra đã là người".
 
 Mà tu sĩ trên đỉnh núi chuyện binh giải chuyển thế, chỗ mấu chốt thật ra chính là ở chỗ có thể gom đủ hồn phách, khôi phục trí nhớ kiếp trước của kiếp trước hay không.
 
@@ -150,25 +150,25 @@ Năm xưa hai bên ở Bảo Bình châu Đại Ly biên quan gặp nhau, là �
 
 Bạch Trạch sau đó xem qua đoạn quá khứ ở hồ Thư Giản, đối với tiên sinh phòng thu chi tuổi còn trẻ này, đương nhiên rất không xa lạ.
 
-Dời gió dễ thế tục, lòng người hướng thiện tức là bổ thiên khuyết.
+Di phong dịch tục, lòng người hướng thiện tức là bổ thiên khuyết.
 
 Đây là kết quả Tề Tĩnh Xuân năm đó đưa tặng một bức quang âm trường hà đồ, thật sự hy vọng Bạch Trạch nhìn thấy. Hoàn toàn là dốc hết toàn lực, vẫn không thể đạt được ước muốn, nhưng phương hướng thế đạo chung quy là bị dần dần xoay chuyển, cho nên ngược lại càng thêm có thể khiến người xem động dung.
 
 Trần Bình An cùng Bạch Trạch chắp tay hành lễ.
 
-Ngô Sương Hàng trêu chọc nói: "Cháu trai chó, ăn xong liền đi."
+Ngô Sương Hàng trêu chọc nói: "Cháu ngoại chó, ăn xong liền đi."
 
 Trần Bình An ngoảnh mặt làm ngơ.
 
-Vị cung chủ thanh minh thiên hạ này, đương nhiên theo luật là thân phận đạo gia, một giáo độc tôn của thanh minh thiên hạ, hầu như không lưu lại đường sống cho học vấn khác, cho nên nho thuật so với độc tôn thiên hạ hạ độc nhất, càng thêm thuần túy chỉ có một. Thanh minh thiên hạ cũng có một ít nho gia thư viện, phật môn chùa miếu, nhưng mà địa vị thấp kém, thế lực cực nhỏ, một tòa tông tự cũng không có, so với Hạo Nhiên Thiên Hạ cũng không bài xích bách gia tranh minh, là hai loại khí tượng hoàn toàn khác nhau.
+Vị cung chủ Thanh Minh thiên hạ này đương nhiên theo luật là thân phận Đạo gia; một giáo độc tôn của Thanh Minh thiên hạ hầu như không lưu lại đường sống cho học vấn khác, cho nên còn thuần túy chỉ có một hơn nhiều so với việc Hạo Nhiên thiên hạ độc tôn Nho thuật. Thanh Minh thiên hạ cũng có một ít nho gia thư viện, phật môn chùa miếu, nhưng mà địa vị thấp kém, thế lực cực nhỏ, một tòa tông tự cũng không có, so với Hạo Nhiên thiên hạ không bài xích bách gia tranh minh là hai loại khí tượng hoàn toàn khác nhau.
 
 Ngô Sương Hàng là thân phận đạo quan không thể nghi ngờ, nhưng căn cơ tu đạo của hắn, lại là tu sĩ binh gia.
 
 Ngô Sương Hàng, tên gần âm với "vô song". Hắn luyện hóa tâm ma của đạo lữ, nhờ đó hợp đạo cảnh giới thứ mười bốn.
 
-Trên thuyền Dạ Hàng, khi nhắc đến Bạch Lạc, người thủ thành năm đó, Ngô Sương Hàng dùng cách nói "lên lên xuống". Chữ "lên" có hai nghĩa, vừa hé lộ lai lịch của Bạch Lạc, vừa hé lộ thân phận thật của hắn.
+Trên thuyền Dạ Hàng, khi nhắc đến Bạch Lạc người thủ tuế năm đó của Tuế Trừ cung, Ngô Sương Hàng dùng cách nói "khởi khởi lạc lạc", hai chữ "Khởi". Chữ này kỳ thật là nói hai nghĩa, vừa nói toạc lai lịch của Bạch Lạc, vừa nói toạc thân phận thật của chính mình.
 
-Hạo Nhiên Võ Miếu Thập Triết, vốn là có hai "lên". Chỉ là bởi vì công lao sự nghiệp có tỳ vết, vị trí bồi tự, đều từng lên lên xuống, nhưng nếu chỉ nói công nghiệp, không nói công đức, danh tướng top năm, song trong thiên hạ, đều có thể vững vàng chiếm cứ một chỗ cắm dùi.
+Hạo Nhiên Võ Miếu Thập Triết vốn có hai chữ "Khởi". Chỉ là bởi vì công nghiệp có tỳ vết, vị trí bồi tự đều từng khởi khởi lạc lạc; nhưng nếu chỉ nói công nghiệp, không nói công đức, danh tướng đứng đầu thiên hạ năm người, song "Khởi" đều có thể vững vàng chiếm cứ một chỗ.
 
 Về phần Ngô Sương Hàng đến Thanh Minh thiên hạ rồi vào Tuế Trừ cung, bắt đầu tu hành với thân phận tu sĩ trên gia phả đạo môn như thế nào, e rằng lại là một bí sử trên núi mây mù che phủ.
 
@@ -200,7 +200,7 @@ Ngô Sương Hàng ngược lại là cùng một vị nữ quan Thanh Minh Thi�
 
 Mười người trong Thanh Minh thiên hạ làm sao có được, kỳ thật lại đơn giản nông cạn, cùng vị "Chân vô địch" kia đánh qua, số lần càng nhiều, thứ tự càng cao.
 
-Huyền Đô quan sát người thứ năm trong lòng Tôn Hoài được coi là kiên trì, cũng là bởi vì luận bàn đạo pháp, kiếm thuật nhiều lần với Đạo lão nhị.
+Tôn Hoài Trung của Huyền Đô quán được coi là người thứ năm không lay chuyển nổi, cũng là bởi vì luận bàn đạo pháp, kiếm thuật nhiều lần với Đạo lão nhị.
 
 Mà vị nữ quan bên cạnh Ngô Sương Hàng này, từng đứng thứ tư trong lịch sử Thanh Minh thiên hạ.
 
@@ -250,11 +250,11 @@ Nàng chỉ chỉ thanh trường kiếm có thêm vỏ kiếm kia, nhẹ giọn
 
 Trần Bình An liếc mắt xem thường, chỉ là đưa tay vốc lên một vốc dòng chảy thời gian.
 
-Nàng cười nói: "Ui, tu sĩ Ngọc Phác cảnh tầm thường, không thể chân thành với những dòng nước thời gian, tiên nhân chân ướt nước này, đều phải bị mài mòn đạo hạnh, thế gian Phi Thăng cảnh, thì liều mạng cũng phải tránh đi dòng sông thời gian, chủ nhân thì hay rồi, một lòng một dạ muốn tìm hiểu đến cùng."
+Nàng cười nói: "Ui, tu sĩ Ngọc Phác cảnh tầm thường không vốc nổi những dòng nước thời gian này đâu, tiên nhân vốc nước đều phải bị mài mòn đạo hạnh, thế gian Phi Thăng cảnh thì liều mạng cũng phải tránh dòng sông thời gian, chủ nhân thì hay rồi, một lòng một dạ muốn tìm hiểu đến cùng."
 
-Trước kia Trần Bình An đã vài lần đi qua dòng sông thời gian, nhưng đều cần thật cẩn thận đi đường vòng tránh đi "ở sâu trong nước", hôm nay tu đạo tiểu thành, thật ra có thể thành công vốc nước trong tay, bản thân Trần Bình An cũng thực bất ngờ.
+Trước kia Trần Bình An đã vài lần đi qua dòng sông thời gian, nhưng đều cần thật cẩn thận đi đường vòng tránh đi "chỗ nước sâu", hôm nay tu đạo tiểu thành, thật ra có thể thành công vốc nước trong tay, bản thân Trần Bình An cũng thực bất ngờ.
 
-Trần Bình An phẫn nộ thu tay lại, chủ yếu là một người không nhịn được, cân nhắc phân lượng nước chảy, lại thuận tiện cân nhắc một chút, có đáng giá hay không.
+Trần Bình An tiếc nuối thu tay lại, chủ yếu là nhất thời không nhịn được, cân nhắc phân lượng nước chảy, lại thuận tiện cân nhắc một chút xem có đáng tiền hay không.
 
 Nếu như dựa theo phong cách hành sự trước kia, sơ ý một chút cũng thuận tay vào tay áo.
 
@@ -294,13 +294,13 @@ Trần Bình An là lần đầu tiên nghe được cái tên "Thần Thanh" n�
 
 Đối với lão hòa thượng canh gà, đương nhiên không xa lạ gì. Học sinh Thôi Đông Sơn bên kia từng nói chuyện. Nhưng Thôi Đông Sơn giống như từ đầu tới đuôi, đều gọi là Kê Thang lão hòa thượng, chưa nói đến pháp danh Phật môn "Thần Thanh" này.
 
-Lão tú tài lấy tiếng lòng giải thích: "Vị lão tăng có biệt hiệu là Kê Thang hòa thượng này, thật ra pháp hiệu Thần Thanh, ở trên sách Phật ghi lại không nhiều, bởi vì Hạo Nhiên Thiên Hạ chúng ta, hôm nay phần nhiều là điển tịch các nhà Nam Thiền lưu truyền, hướng lên trên lịch cũ tương đối ít, thật ra lão hòa thượng này, học vấn không được."
+Lão tú tài lấy tiếng lòng giải thích: "Vị lão tăng có biệt hiệu là Kê Thang hòa thượng này, thật ra pháp hiệu Thần Thanh, ở trên sách Phật ghi lại không nhiều, bởi vì Hạo Nhiên thiên hạ chúng ta hôm nay phần nhiều là điển tịch các nhà Nam Thiền lưu truyền, ngược lên lão hoàng lịch tương đối ít, thật ra lão hòa thượng này học vấn ghê gớm lắm."
 
-Lão tú tài cảm khái nói: "Thần Thanh hòa thượng, không phải Hạo Nhiên bản thổ nhân thị, sở dĩ đặt chân nhiều năm, là vì Thần Thanh từng hộ tống một vị tăng nhân quay về Trung Thổ Thần Châu, cùng nhau phiên dịch kinh Phật, phụ trách hiệu định văn tự, khám nghiệm nghi nan, kiêm bổ sung chứng nghĩa. Thần Thanh này, am hiểu các kinh văn Niết Bàn Hoa Nghiêm Đáo, tinh thông Thập Địa Trí Độ đối pháp các loại luật, nghiên cứu tỉ mỉ bốn phần luật pháp. Từng tham gia lần đầu tam giáo tranh luận, cho nên lại có "Vạn Nhân Chi Địch" kia, "Bắc Sơn thống nhiếp tam giáo huyền chỉ, là vì pháp nguyên" các loại mỹ dự. Bản lãnh cãi nhau, rất lợi hại."
+Lão tú tài cảm khái nói: "Thần Thanh hòa thượng không phải người bản thổ Hạo Nhiên, sở dĩ đặt chân ở Hạo Nhiên nhiều năm là vì Thần Thanh từng hộ tống một vị tăng nhân quay về Trung Thổ Thần Châu, cùng nhau phiên dịch kinh Phật, phụ trách hiệu định văn tự, khám nghiệm nghi nan, kiêm bổ sung chứng nghĩa. Thần Thanh này am hiểu các kinh Niết Bàn, Hoa Nghiêm, Lăng Già, tinh thông các luận Thập Địa, Trí Độ, Đối Pháp, nghiên cứu tỉ mỉ các sách luật như Tứ Phần Luật. Từng tham gia lần đầu Tam giáo tranh luận, cho nên lại có nhiều mỹ dự như 'Vạn Nhân Chi Địch', 'Bắc Sơn thống nhiếp tam giáo huyền chỉ, là vì pháp nguyên'. Bản lãnh cãi nhau rất lợi hại."
 
 Có thể bị lão tú tài nói một câu cãi nhau lợi hại, đủ để thấy Phật pháp cao thâm thế nào.
 
-Lão tú tài tiếp tục nói: "Sớm nhất Phật pháp tây lai, tăng nhân thường thường tùy duyên mà ở, độc lai độc vãng đầu đà hành, gần như vân thủy sinh hoạt. Tăng nhân bản thân cũng đến đi không chừng, đệ tử Phật môn học sinh, tự nhiên khó thụ thụ. Thẳng đến... song phong Hoằng pháp, chọn đất khai cư, dựng miếu dựng tượng, đánh vỡ truyền thống không lập văn tự, đồng thời sáng lập đàn tràng, Tạo tự viện lập tượng Phật, chính pháp trụ thế, tiếp nhận thiên hạ học chúng. Trong lúc này, Thần Thanh hòa thượng đều là có âm thầm bảo vệ, sau đó nữa, chính là..."
+Lão tú tài tiếp tục nói: "Sớm nhất Phật pháp tây lai, tăng nhân thường thường tùy duyên mà ở, độc lai độc vãng đầu đà hành, gần như vân thủy sinh hoạt. Tăng nhân bản thân cũng đến đi không chừng, đệ tử Phật môn học sinh tự nhiên khó truyền thụ. Thẳng đến... Song Phong hoằng pháp, chọn đất khai cư, dựng mái lập tượng, đánh vỡ truyền thống không ghi văn tự, đồng thời sáng lập đàn tràng, tạo tự viện lập tượng Phật, chính pháp trụ thế, tiếp nhận thiên hạ học chúng. Trong lúc này, Thần Thanh hòa thượng đều có âm thầm hộ trì, sau đó nữa, chính là..."
 
 Nói tới đây, lão tú tài đột nhiên ngừng câu chuyện.
 
@@ -316,7 +316,7 @@ Thôi Đông Sơn.
 
 Cổ Thục Giao Long da túi. Phật môn bát bộ chúng.
 
-Vô cùng có khả năng, Thôi Đông Sơn, hoặc là nói Thôi Sàm, ngay từ đầu đã chuẩn bị sẵn sàng, một khi Vương Chu không đỡ nổi, không thể trở thành con rồng thật duy nhất thế gian kia, Thôi Đông Sơn khẳng định sẽ thế thân thay nàng, thành công làm càn, chẳng lẽ cuối cùng còn có thể... quy y Phật môn?
+Vô cùng có khả năng, Thôi Đông Sơn, hoặc là nói Thôi Sàm, ngay từ đầu đã chuẩn bị sẵn sàng, một khi Vương Chu không đỡ nổi, không thể trở thành con rồng thật duy nhất thế gian kia, Thôi Đông Sơn khẳng định sẽ thế thân thay nàng, thành công tẩu độc xong, chẳng lẽ cuối cùng còn có thể... quy y Phật môn?
 
 Trần Bình An thở dài, đều là những mưu đồ sâu xa không thể tưởng tượng, về phần chân tướng như thế nào, về sau có thể hỏi học sinh kia một chút.
 
@@ -324,9 +324,9 @@ Lại tỷ như Diêu lão đầu, rốt cuộc là ai? Vì sao sẽ xuất hi�
 
 Có thể là bởi Diêu lão đầu nói không nhiều, cho nên mỗi lần mở miệng nói chuyện, chết sống không làm được học đồ chính thức Trần Bình An, ngược lại nhớ hết sức rõ ràng.
 
-Rõ ràng nhớ kỹ một lần vào núi, Diêu lão đầu đi ở phía trước từng thuận miệng nói một phen, bùn đất không bắt mắt nhất dưới lòng bàn chân rời khỏi mặt đất, cuối cùng là đắp thành Bồ Tát bùn, ăn hương khói kia, hay là đốt thành đồ sứ, hoặc là đưa vào trong nhà hoàng đế, hoặc là thành bình vỡ trong nhà dân chúng, khó thoát lửa sưởi ấm nước, đều là có nền móng, đều có các mạng người, tương tự với người...
+Rõ ràng nhớ kỹ một lần vào núi, Diêu lão đầu đi ở phía trước từng thuận miệng nói một phen, bùn đất không bắt mắt nhất dưới lòng bàn chân rời khỏi mặt đất, cuối cùng là đắp thành Bồ Tát bùn ăn hương khói kia, hay là đốt thành đồ sứ, hoặc là đưa vào trong nhà hoàng đế, hoặc là thành bình vỡ trong nhà dân chúng, khó thoát khỏi lửa đốt nước ngâm, đều là có căn cơ, đều có số mệnh riêng, tương tự với người...
 
-Lúc ấy lão nhân cùng thiếu niên cùng nhau chân đạp núi Chân Châu, Diêu lão nhân dậm chân, nói với học đồ lò nung lúc ấy đang đào đất, câu nơi này hương vị đất đai đầy đủ nhất, chỉ là địa phương nhỏ, tương tự như người co rúc ở góc tường, thò đầu liền chạm trán, duỗi chân cũng dập đầu, câu châm ngôn chính là vỏ ốc.
+Lúc ấy lão nhân cùng thiếu niên cùng nhau chân đạp núi Chân Châu, Diêu lão nhân dậm chân, nói với học đồ lò nung lúc ấy đang đào đất, câu nơi này hương vị đất đai đầy đủ nhất, chỉ là địa phương nhỏ, tương tự như người co rúc ở góc tường, thò đầu liền chạm trán, duỗi chân cũng đụng chân, người xưa nói chính là vỏ ốc.
 
 Diêu lão đầu còn nói những gốc cây già không đáng chú ý trong núi, có thể là ghế ngồi của sơn thần, không ngồi được. Nói núi lớn núi nhỏ trên đời này, nhất mạch tương thừa, nhưng có phân chia tổ tôn.
 
@@ -334,13 +334,13 @@ Chân Phật chỉ nói lời bình thường.
 
 Cho nên cho dù lão nhân đang nói chút chuyện thần thần đạo đạo, cho dù Trần Bình An lúc ấy chỉ là thiếu niên ngõ hẹp chưa từng đọc sách, lại đều có thể nghe hiểu, hơn nữa nhớ kỹ.
 
-Về sau Trần Bình An sở dĩ sẽ dùng một đồng tiền kim tinh, quyết đoán mua xuống Chân Châu sơn, trừ "Một đồng tiền có thể mua được tâm tính tham tiền của một ngọn núi", "Thụ vị toàn bộ nhất" theo như lời Diêu lão nhân nói, thật ra cũng là một lý do quan trọng. Thiếu niên giầy rơm lúc ấy, trong đầu suy nghĩ, đương nhiên là mua xuống đỉnh núi trước, lại kiếm càng nhiều tiền hơn, rồi mua một tòa long diêu, mình làm sư phụ nơi lò nung kia, hoặc là để Lưu Tiện Dương hỗ trợ, hai người dựa vào tay nghề nấu gốm kiếm tiền, nhỏ nhẹ như nước chảy, mình là tòa nhà lớn thế nào mua không nổi? Lưu Tiện Dương là dạng vợ gì không cưới được?
+Về sau Trần Bình An sở dĩ sẽ dùng một đồng tiền kim tinh, quyết đoán mua xuống Chân Châu sơn, trừ tâm tính tham tiền "một đồng tiền có thể mua được một ngọn núi", "hương vị đất đai đầy đủ nhất" theo như lời Diêu lão nhân nói thật ra cũng là một lý do quan trọng. Thiếu niên giày rơm lúc ấy trong đầu suy nghĩ, đương nhiên là mua xuống đỉnh núi trước, lại kiếm càng nhiều tiền hơn, rồi mua một tòa long diêu, mình làm sư phụ nơi lò nung kia, hoặc là để Lưu Tiện Dương hỗ trợ, hai người dựa vào tay nghề nấu gốm kiếm tiền, nhỏ nhẹ như nước chảy, mình là tòa nhà lớn thế nào mua không nổi? Lưu Tiện Dương là dạng vợ gì không cưới được?
 
 Hơn nữa về sau xuất môn đi xa, trèo non lội suối, Trần Bình An mặc dù không thật sự tu hành, nhưng vẫn luôn cấp bậc lễ nghĩa đầy đủ nhất, ở chỗ không người, vẫn tuân thủ nghiêm ngặt quy củ.
 
 Tích thổ thành núi, nước thành biển, mọi nơi cẩn thận theo khuôn phép cũ, liền diễn hóa thành một phần lễ kính thiên địa tự nhiên.
 
-Sau đó còn âm thầm thay đổi, ảnh hưởng đến một tiểu cô nương đen như than theo Trần Bình An cùng nhau rời khỏi Ngẫu Hoa phúc địa, Bùi Tiền không sợ trời không sợ đất đã sợ chịu khổ kia.
+Sau đó còn âm thầm thay đổi, ảnh hưởng đến một tiểu cô nương đen như than theo Trần Bình An cùng nhau rời khỏi Ngẫu Hoa phúc địa, Bùi Tiền không sợ trời không sợ đất chỉ sợ chịu khổ kia.
 
 Sau đó nữa, đợi Bùi Tiền một mình hành tẩu thiên hạ, trước sau mang lòng kính sợ đối với chùa miếu Phật môn.
 
@@ -348,7 +348,7 @@ Lão tú tài nói sang chuyện khác, cười nói: "Tiếp sau nữa, chính 
 
 Trần Bình An không phân tâm nghĩ những chuyện cũ năm xưa nữa, dụng tâm nghĩ nghĩ, đáp: "Pháp môn đại khải, căn cơ không tùy. Đồng thời đưa ra mấy đại thuận tiện, thứ tự. Ví dụ như trong đó có một hàng tam muội, niệm phật tâm tức phật."
 
-Lão tú tài gật gật đầu, quay đầu nhìn lão hòa thượng canh gà kia, thổn thức không thôi, "Chỉ là đao giết heo năm tháng dài lâu, không chỉ danh tướng mỹ nhân không buông tha, ngay cả một vị cao tăng đắc đạo như vậy cũng không buông tha, tăng nhân "mưu mạo cổ kỳ, rõ ràng bạch quang oánh", "Tàn nguyệt kỳ", tư thái đặc biệt, tuyệt đối là một mỹ nam tử, ài, không biết như thế nào lại biến thành lão hòa thượng gầy như củi. Năm đó ta dẫn theo sư huynh ngươi, lần đầu tiên đi bái hội thần thanh, gặp mặt, cũng không dám nhận."
+Lão tú tài gật gật đầu, quay đầu nhìn lão hòa thượng canh gà kia, thổn thức không thôi, "Chỉ là năm tháng dài lâu như đao giết heo, không chỉ danh tướng mỹ nhân không buông tha, ngay cả một vị cao tăng đắc đạo như vậy cũng không buông tha; trong sách ghi lại tăng nhân 'thanh mạo cổ kỳ, tích bạch quang oánh', 'túy thải đa kỳ, thù tư đặc mậu', tuyệt đối là một mỹ nam tử, ài, không biết như thế nào lại biến thành lão hòa thượng gầy như củi. Năm đó ta dẫn theo sư huynh ngươi, lần đầu tiên đi bái hội Thần Thanh, gặp mặt cũng không dám nhận."
 
 Trần Bình An nói: "Có thể là vị lão tiền bối Phật môn này, lợi cho pháp thân gầy của thiên hạ."
 
